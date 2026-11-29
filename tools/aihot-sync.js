@@ -504,9 +504,23 @@ function parseJsonFromLlm(content) {
   const start = candidate.indexOf('{');
   const end = candidate.lastIndexOf('}');
   if (start === -1 || end === -1 || end <= start) {
-    throw new Error('LLM response did not contain a JSON object');
+    throw new SyntaxError('LLM response did not contain a JSON object');
   }
-  return JSON.parse(candidate.slice(start, end + 1));
+  const object = candidate.slice(start, end + 1);
+  try {
+    return JSON.parse(object);
+  } catch (error) {
+    // Match complete strings so quoted commas, braces and Chinese punctuation survive.
+    const tokens = /"(?:\\.|[^"\\])*"|“((?:\\.|[^\\])*?)”(?=\s*[:,}\]])|‘((?:\\.|[^\\])*?)’(?=\s*[:,}\]])|,(?=\s*[}\]])/gs;
+    const repaired = object.replace(tokens, (token, double, single) => {
+      if (token === ',') return '';
+      const value = double ?? single;
+      if (value === undefined) return token;
+      return '"' + value.replace(/\\.|"/gs, part => part === '"' ? '\\"' : part) + '"';
+    });
+    if (repaired === object) throw error;
+    return JSON.parse(repaired);
+  }
 }
 
 function inferTopicsForItem(item) {
@@ -576,14 +590,15 @@ function inferTopicsForItem(item) {
   return topics.slice(0, 3);
 }
 
+function itemIndustry(item) {
+  const regions = Array.isArray(item.region) ? item.region : [item.region];
+  const legacyAi = String(item.id || '').startsWith('aihot-') || regions.some(region => String(region || '').includes('AI精选'));
+  return item.industry || (legacyAi ? 'AI' : '金融与政策');
+}
+
 function normalizeExistingNewsItem(item) {
   if (!item || typeof item !== 'object') return item;
-  const regionList = Array.isArray(item.region) ? item.region : item.region ? [item.region] : [];
-  const isAihot =
-    String(item.id || '').startsWith('aihot-') ||
-    regionList.some((r) => String(r).includes('AI精选'));
-
-  const industry = item.industry || (isAihot ? 'AI' : '金融与政策');
+  const industry = itemIndustry(item);
   const selected = typeof item.selected === 'boolean' ? item.selected : true;
   const existingTopics = Array.isArray(item.topics)
     ? item.topics.map((t) => String(t || '').trim()).filter(Boolean)
@@ -678,6 +693,34 @@ function buildNewsItem(candidate, curated, thresholds = DEFAULT_THRESHOLDS, opts
   };
 }
 
+function byIndustry(items) {
+  const groups = new Map();
+  for (const item of items) {
+    const industry = itemIndustry(item);
+    if (!groups.has(industry)) groups.set(industry, []);
+    groups.get(industry).push(item);
+  }
+  return [...groups.values()];
+}
+
+function selectCandidates(candidates, limit) {
+  const ranked = candidates.slice().sort((a, b) =>
+    Number(b.tier === 'T1') - Number(a.tier === 'T1') ||
+    publicationTime(b.publishedAt) - publicationTime(a.publishedAt)
+  );
+  const queues = byIndustry(ranked);
+  const selected = [];
+  const target = Math.min(Math.max(0, Math.floor(limit)), ranked.length);
+  // Interleave the evaluation order as well as the budget: maxNew can stop a run early.
+  for (let round = 0; selected.length < target; round++) {
+    for (const queue of queues) {
+      if (round < queue.length) selected.push(queue[round]);
+      if (selected.length === target) break;
+    }
+  }
+  return selected;
+}
+
 function mergeNewsLists(existingItems, newItems, maxTotal = 150) {
   const seenUrls = new Set();
   const seenTitles = new Set();
@@ -699,7 +742,16 @@ function mergeNewsLists(existingItems, newItems, maxTotal = 150) {
     return tb - ta;
   });
 
-  return combined.slice(0, maxTotal);
+  const capacity = Math.max(0, Math.floor(maxTotal));
+  if (combined.length <= capacity) return combined;
+  const groups = byIndustry(combined);
+  const floor = Math.min(30, Math.floor(capacity / groups.length));
+  const retained = new Set(groups.flatMap(group => group.slice(0, floor)));
+  for (const item of combined) {
+    if (retained.size >= capacity) break;
+    retained.add(item);
+  }
+  return combined.filter(item => retained.has(item));
 }
 
 function filterSources(sources, { industries = [], kinds = [] } = {}) {
@@ -1024,35 +1076,43 @@ async function curateWithLlm(candidate, { apiKey, baseUrl, model, systemPrompt, 
     `【正文摘要】${candidate.snippet || '（无正文摘要）'}`,
   ].join('\n');
 
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
-  try {
-    const res = await fetch(endpoint, {
-      method: 'POST',
-      signal: controller.signal,
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${apiKey}`,
-      },
-      body: JSON.stringify({
-        model,
-        temperature: 0.2,
-        max_tokens: 2048,
-        messages: [
-          { role: 'system', content: systemPrompt || buildCurationSystemPrompt(null, candidate.industry) },
-          { role: 'user', content: userPrompt },
-        ],
-      }),
-    });
-    if (!res.ok) {
-      const body = await res.text().catch(() => '');
-      throw new Error(`LLM HTTP ${res.status}: ${body.slice(0, 200)}`);
+  const messages = [
+    { role: 'system', content: systemPrompt || buildCurationSystemPrompt(null, candidate.industry) },
+    { role: 'user', content: userPrompt },
+  ];
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        signal: controller.signal,
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model,
+          temperature: 0.2,
+          max_tokens: 2048,
+          messages,
+        }),
+      });
+      if (!res.ok) {
+        const body = await res.text().catch(() => '');
+        throw new Error(`LLM HTTP ${res.status}: ${body.slice(0, 200)}`);
+      }
+      try {
+        const data = await res.json();
+        return parseJsonFromLlm(data?.choices?.[0]?.message?.content);
+      } catch (error) {
+        if (!(error instanceof SyntaxError) || attempt === 2) throw error;
+        console.warn('[aihot-sync] Invalid curation JSON from ' + model + ' for ' + candidate.source + ', retrying once.');
+        messages.push({ role: 'user', content: '请重新生成完整 JSON，使用标准双引号并去掉尾随逗号。' });
+      }
+    } finally {
+      clearTimeout(timer);
     }
-    const data = await res.json();
-    const content = data?.choices?.[0]?.message?.content;
-    return parseJsonFromLlm(content);
-  } finally {
-    clearTimeout(timer);
   }
 }
 
@@ -1254,13 +1314,7 @@ async function runSync(opts) {
     candidates.push(item);
   }
 
-  // Prioritize T1 official sources, then newest
-  candidates.sort((a, b) => {
-    if (a.tier !== b.tier) return a.tier === 'T1' ? -1 : 1;
-    return publicationTime(b.publishedAt) - publicationTime(a.publishedAt);
-  });
-
-  const selectedCandidates = candidates.slice(0, opts.maxCandidates);
+  const selectedCandidates = selectCandidates(candidates, opts.maxCandidates);
   console.log(
     `[aihot-sync] Sources OK: ${okCount}/${sources.length}, fetched: ${fetchedAll.length}, fresh candidates: ${candidates.length} (evaluating up to ${selectedCandidates.length})`
   );
@@ -1428,6 +1482,8 @@ module.exports = {
   normalizeNewsList,
   buildNewsItem,
   mergeNewsLists,
+  selectCandidates,
+  curateWithLlm,
   extractEventTokens,
   jaccardSimilarity,
   buildHotEvents,

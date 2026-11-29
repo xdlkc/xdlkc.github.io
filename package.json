@@ -13,6 +13,9 @@
     "news:digest": "node tools/generate-news-digest.js",
     "audio:generate": "python3 tools/generate_audio.py"
   },
+  "jest": {
+    "modulePathIgnorePatterns": ["<rootDir>/tmp/news-sync-worktree/"]
+  },
   "hexo": {
     "version": "7.3.0"
   },

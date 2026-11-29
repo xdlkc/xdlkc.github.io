@@ -12,6 +12,8 @@ const {
   filterSources,
   normalizeUrl,
   parseJsonFromLlm,
+  curateWithLlm,
+  selectCandidates,
   normalizeExistingNewsItem,
   buildNewsItem,
   mergeNewsLists,
@@ -573,4 +575,175 @@ test('sync curation writes real publication and separate fetch times and refresh
   t.mock.timers.setTime(Date.parse('2026-12-03T09:33:00Z'));
   await runSync(opts);
   assert.deepEqual(JSON.parse(fs.readFileSync(opts.hotPath, 'utf8')), []);
+});
+
+function wireItems(industry, count, newest, tier = 'T1') {
+  return Array.from({ length: count }, (_, i) => ({
+    title: industry + ' bulletin ' + i, url: 'https://wire.test/' + encodeURIComponent(industry) + '/' + i,
+    publishedAt: new Date(Date.parse(newest) - i * 60000).toISOString(), industry, tier
+  }));
+}
+
+test('candidate evaluation interleaves industries, ranks T1 then newest locally, and uses spare capacity', () => {
+  const finance = wireItems('金融与政策', 90, '2026-11-30T10:00Z');
+  const ai = wireItems('AI', 3, '2026-11-29T12:00Z', 'T2');
+  ai[2].tier = 'T1';
+  const engineering = wireItems('工程与开源', 1, '2026-11-28T12:00Z', 'T2');
+  const ranked = selectCandidates([...finance, ...ai, ...engineering], 30);
+  assert.equal(ranked.length, 30);
+  assert.deepEqual(ranked.slice(0, 3), [finance[0], ai[2], engineering[0]]);
+  assert.deepEqual(ranked.filter(item => item.industry === 'AI'), [ai[2], ai[0], ai[1]]);
+  assert.deepEqual(ranked.filter(item => item.industry === '金融与政策'), finance.slice(0, 26));
+  assert.deepEqual(selectCandidates(engineering, 30), engineering);
+  assert.deepEqual(selectCandidates([], 30), []);
+});
+
+test('early maxNew cutoff in runSync still admits stories from all active industries', async t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'news-allocation-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  t.mock.timers.enable({ apis: ['Date'], now: new Date('2026-11-30T12:00Z') });
+  const industries = ['金融与政策', 'AI', '工程与开源'];
+  const sources = industries.map((industry, i) => ({
+    id: 'wire-' + i, name: 'Wire ' + i, industry, kind: 'json', tier: i ? 'T2' : 'T1',
+    feedUrl: 'https://wire.test/' + i
+  }));
+  const opts = { ...parseCliArgs(['--no-llm', '--allow-raw']), maxCandidates: 9, maxNew: 3, perSource: 20,
+    industries: [], kinds: [], dueStatePath: '', sourcesPath: path.join(dir, 'sources.json'),
+    newsPath: path.join(dir, 'news.json'), hotPath: path.join(dir, 'hot.json') };
+  fs.writeFileSync(opts.sourcesPath, JSON.stringify({ sources }));
+  t.mock.method(globalThis, 'fetch', async url => {
+    const source = sources.find(s => s.feedUrl === url);
+    const rows = wireItems(source.industry, 20, source.tier === 'T1' ? '2026-11-30T11:00Z' : '2026-11-29T10:00Z');
+    return Response.json(rows);
+  });
+  await runSync(opts);
+  const stored = JSON.parse(fs.readFileSync(opts.newsPath, 'utf8'));
+  assert.equal(stored.length, 3);
+  assert.deepEqual(new Set(stored.map(i => i.industry)), new Set(industries));
+});
+
+test('retention protects the most recent 30 per industry, fills spare capacity by recency, and deduplicates first', () => {
+  const ai = wireItems('AI', 34, '2026-11-20T10:00Z');
+  const engineering = wireItems('工程与开源', 38, '2026-11-22T10:00Z');
+  const finance = wireItems('金融与政策', 160, '2026-11-30T10:00Z');
+  const updated = { ...ai[1], summary: 'New summary' };
+  const result = mergeNewsLists([...ai, ...engineering], [...finance, updated]);
+  assert.equal(result.length, 150);
+  assert.deepEqual(result, [...finance.slice(0, 90), ...engineering.slice(0, 30), ...[ai[0], updated, ...ai.slice(2, 30)]]);
+  assert.deepEqual(mergeNewsLists(ai.slice(0, 2), finance), [...finance.slice(0, 148), ...ai.slice(0, 2)]);
+  assert.deepEqual(mergeNewsLists([...ai, ...engineering], finance, 5), [...finance.slice(0, 3), engineering[0], ai[0]]);
+  assert.equal(mergeNewsLists(ai, [], 0).length, 0);
+});
+
+test('JSON repair preserves string content, quotes, escapes, and commas that belong to prose', () => {
+  const response = '{“score”: 82, “title”: “报告“完成”后发布”, "summary": "Keep ,} and ,] and “引语” and \\"quotes\\"", “tags”: [‘AI’,],}';
+  assert.deepEqual(parseJsonFromLlm(response), {
+    score: 82, title: '报告“完成”后发布', summary: 'Keep ,} and ,] and “引语” and "quotes"', tags: ['AI']
+  });
+  assert.deepEqual(parseJsonFromLlm('{"summary":"“原句”,}"}'), { summary: '“原句”,}' });
+  assert.throws(() => parseJsonFromLlm('{"score": '), SyntaxError);
+});
+
+test('curation retries malformed JSON once, propagates a second parse error, and does not retry HTTP errors', async t => {
+  const candidate = { source: 'Test', industry: 'AI', tier: 'T1', title: 'Launch' };
+  const options = { apiKey: 'fixture', model: 'test', baseUrl: 'https://llm.test' };
+  const reply = content => Response.json({ choices: [{ message: { content } }] });
+  let responses = [reply('incomplete'), reply('{"score":85}')];
+  const requests = [];
+  t.mock.method(globalThis, 'fetch', async (_, opts) => {
+    requests.push(JSON.parse(opts.body));
+    return responses.shift();
+  });
+  assert.deepEqual(await curateWithLlm(candidate, options), { score: 85 });
+  assert.equal(requests.length, 2);
+  assert.deepEqual(requests[1].messages.slice(0, 2), requests[0].messages);
+  responses = [reply('{bad}'), reply('still malformed')];
+  await assert.rejects(curateWithLlm(candidate, options), SyntaxError);
+  assert.equal(requests.length, 4);
+  responses = [new Response('', { status: 503 })];
+  await assert.rejects(curateWithLlm(candidate, options), /HTTP 503/);
+  assert.equal(requests.length, 5);
+});
+
+test('local runner heals a registered worktree missing .git, respects live PIDs, and advances state only after publication', t => {
+  const { execFileSync, spawnSync } = require('node:child_process');
+  const dir = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), 'local-news-runner-')));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const root = path.resolve(__dirname, '..');
+  const remote = path.join(dir, 'origin.git'), repo = path.join(dir, 'checkout');
+  const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
+  // Use existing Git objects, an offline origin, and no commits or pushes.
+  git('clone', '--quiet', '--bare', '--shared', root, remote);
+  git('-C', remote, 'update-ref', 'refs/heads/master', git('-C', root, 'rev-parse', 'HEAD'));
+  git('clone', '--quiet', '--shared', '--no-checkout', '--branch', 'master', remote, repo);
+  git('-C', repo, 'sparse-checkout', 'set', '--no-cone', '/source/_data/news.json', '/source/_data/news-hot.json');
+  const script = path.join(repo, 'tools/local-news-sync.sh');
+  fs.mkdirSync(path.dirname(script), { recursive: true });
+  fs.copyFileSync(path.join(root, 'tools/local-news-sync.sh'), script);
+  fs.mkdirSync(path.join(repo, 'node_modules'));
+  const home = path.join(dir, 'home'), bin = path.join(home, '.local/bin');
+  fs.mkdirSync(bin, { recursive: true });
+  const shim = (name, lines) => fs.writeFileSync(path.join(bin, name), '#!/bin/bash\nset -eu\n' + lines.join('\n'), { mode: 0o755 });
+  shim('git', [
+    'for arg in "$@"; do',
+    '  case "$arg" in',
+    '    fetch) if [ -f "$TEST_DIR/fail-fetch" ]; then rm "$TEST_DIR/fail-fetch"; exit 1; fi ;;',
+    '    commit|rebase) exit 0 ;;',
+    '    push) echo attempt >> "$TEST_DIR/pushes"; test ! -f "$TEST_DIR/fail-push"; exit ;;',
+    '  esac',
+    'done',
+    'exec "$REAL_GIT" "$@"'
+  ]);
+  shim('sleep', ['exit 0']);
+  shim('node', [
+    'for arg in "$@"; do case "$arg" in --due-state=*) state="${arg#--due-state=}" ;; esac; done',
+    'printf \'{"wire":%s}\\n\' "$TEST_STAMP" > "$state"',
+    'if [ -f "$TEST_DIR/publish" ]; then echo >> source/_data/news.json; fi'
+  ]);
+  const tmp = path.join(repo, 'tmp'), worktree = path.join(tmp, 'news-sync-worktree');
+  const pid = path.join(tmp, 'news-sync.lock/pid'), state = path.join(tmp, 'news-sync-state.json');
+  const run = (stamp, expected = 0) => {
+    const runResult = spawnSync('bash', [script], { encoding: 'utf8', env: {
+      ...process.env, HOME: home, TEST_DIR: dir, REAL_GIT: execFileSync('which', ['git'], { encoding: 'utf8' }).trim(),
+      AIHOT_LLM_API_KEY: 'offline-test', TEST_STAMP: String(stamp)
+    } });
+    assert.equal(runResult.status, expected, runResult.stderr + fs.readFileSync(path.join(tmp, 'local-news-sync.log'), 'utf8'));
+  };
+  fs.mkdirSync(path.dirname(pid), { recursive: true });
+  fs.writeFileSync(pid, String(process.pid));
+  run(1);
+  assert.equal(fs.existsSync(worktree), false);
+  fs.writeFileSync(pid, '2147483647');
+  fs.writeFileSync(path.join(dir, 'fail-fetch'), '');
+  run(2);
+  assert.equal(git('-C', worktree, 'rev-parse', '--show-toplevel'), worktree);
+  assert.equal(fs.realpathSync(path.join(worktree, 'node_modules')), path.join(repo, 'node_modules'));
+  assert.equal(JSON.parse(fs.readFileSync(state)).wire, 2);
+  fs.unlinkSync(path.join(worktree, '.git'));
+  // Git would now regard the primary checkout as the root of this directory.
+  assert.equal(git('-C', worktree, 'rev-parse', '--show-toplevel'), repo);
+  run(3);
+  assert.equal(git('-C', worktree, 'rev-parse', '--show-toplevel'), worktree);
+  assert.equal(git('-C', repo, 'branch', '--show-current'), 'master');
+  assert.equal(git('-C', worktree, 'branch', '--show-current'), '');
+  assert.equal(fs.existsSync(pid), false);
+  // A syntactically valid .git pointer can still belong to the primary checkout.
+  fs.writeFileSync(path.join(worktree, '.git'), 'gitdir: ' + path.join(repo, '.git') + '\n');
+  run(3);
+  assert.equal(git('-C', repo, 'branch', '--show-current'), 'master');
+  assert.equal(git('-C', worktree, 'branch', '--show-current'), '');
+
+  fs.writeFileSync(path.join(dir, 'publish'), '');
+  fs.writeFileSync(path.join(dir, 'fail-push'), '');
+  run(4, 1);
+  assert.equal(JSON.parse(fs.readFileSync(state)).wire, 3);
+  assert.equal(fs.readFileSync(path.join(dir, 'pushes'), 'utf8').trim().split('\n').length, 3);
+  fs.unlinkSync(path.join(dir, 'fail-push'));
+  run(5);
+  assert.equal(JSON.parse(fs.readFileSync(state)).wire, 5);
+  const log = fs.readFileSync(path.join(tmp, 'local-news-sync.log'), 'utf8');
+  assert.match(log, /Recovering stale sync lock/);
+  assert.match(log, /Fetch origin\/master failed \(attempt 1\/3\)/);
+  assert.match(log, /Push to origin\/master failed \(attempt 3\/3\)/);
+  assert.equal((log.match(/Recreating missing or invalid sync worktree/g) || []).length, 3);
 });

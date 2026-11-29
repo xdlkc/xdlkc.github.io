@@ -13,7 +13,7 @@ Evan Zhang 的个人技术博客源码仓库，线上站点位于 **[https://xdl
 - **文章音频播放器与同步文稿抽屉**（`_partial/post-audio-player.ejs`、`post-audio-player.js`）：支持 `podcast`（AI 语音精讲）与 `full`（全文朗读）模式，提供播放/暂停、`-15s`/`+15s` 快退快进、倍速切换、滚动实时字幕条，以及可展开的同步字幕段落与核心要点速览抽屉。
 - **吸顶活跃大纲与阅读辅助**（`post.ejs`、`toc-scrollspy.js`、`reading-progress.js`、`reading-time-countdown.js`）：桌面端 `280px` 吸顶侧边大纲（窗口宽度低于 `1100px` 时自动切换为移动端折叠 `<details>` 大纲），支持滚动高亮定位、顶部阅读进度条与剩余阅读时间倒计时。
 - **工程化阅读体验**：Mermaid v11 图表主题联动与点击放大、代码块语言标签/一键复制/折叠/行号切换、全站本地搜索（`site-search.js`）、快捷键帮助弹窗（`shortcut-help.js`）、打印友好样式、带 `rss.xsl` 样式表的 RSS 2.0 订阅以及随深浅主题同步的 Utterances 评论区。
-- **首页与新闻看板**（`index.ejs`、`news.ejs`）：展示近期开源项目、最新文章与结构化新闻摘要（`news.home_limit: 5`）。
+- **首页与新闻看板**（`index.ejs`、`news.ejs`）：展示近期开源项目、最新文章与结构化新闻摘要（`news.home_limit: 5`）。在 `/news/` 可按上海时区的日期、行业、主题和报道来源筛选精选、全部动态或热点榜。精选和全部动态按天分组，主题栏优先显示当前匹配数最多的八个主题，筛选结果可以加入书签。
 
 ---
 
@@ -81,6 +81,7 @@ npm run audio:generate -- source/_posts/your-slug.md
 ### 新闻摘要自动化
 
 - `node tools/aihot-sync.js`（由 [.github/workflows/sync-aihot-news.yml](.github/workflows/sync-aihot-news.yml) 定时触发，需 Node.js `24+`）：直接复用引入至 [vendor/aihot/](vendor/aihot/) 的 AIHOT 无数据库核心模块（`content/sanitize.ts`、`lib/page-content.ts`、`industry/selection.ts`、`industry/prompts/`）与 `@mozilla/readability` + `linkedom` + `cheerio` + `sanitize-html`，抓取多类信源（`rss`/`atom`/`json`/`web`）与多行业分类（`AI`、`工程与开源`、`金融与政策`），抽取原网页完整图文正文，按分级门槛（`T1 >= 60`、`T2 >= 76`）调用 OpenAI 兼容模型生成答案前置中文摘要与可选正文中文翻译（默认使用 GLM 国内版 Token Plan：`https://open.bigmodel.cn/api/coding/paas/v4` 与 `glm-5.3-flash`，配置 `AIHOT_LLM_API_KEY` 或 `GLM_API_KEY`，可选 `AIHOT_LLM_BASE_URL` 与 `AIHOT_LLM_MODEL`），聚簇生成 `source/_data/news-hot.json` 热点榜并写入 `source/_data/news.json`（静态生成 `/news/` 三视图与 `/news/<id>/` 详情页）。支持 `--dry-run`、`--no-llm`、`--backfill-content`、`--rebuild-hot`、`--industry=...`、`--kind=...`、`--hours=72` 与 `--max-new=15`。
+- 采集器轮流评估各行业的候选快讯，行业内优先评估 T1 信源，再按发布时间从新到旧排列。在默认 150 条容量下，每个行业优先保留最多 30 条已有快讯，余下名额按时间填充。macOS 本地同步脚本使用 `tmp/news-sync-worktree` 作为工作树，将信源轮询状态保存在 `tmp/news-sync-state.json`。
 - `node tools/add-benchmark.js --id=<slug> --name="<名称>" --category="<分类>" --unit="%"`：在 `source/_data/benchmarks/` 下快速新增一个声明式评测基准 JSON 文件，[scripts/models.js](scripts/models.js) 构建时会自动发现并聚合渲染到 `/models/`（支持五大领域加权校准榜单、价格与上下文视图、帕累托性价比斩杀线、`¥ / $` 一键切换，以及联动 `/news/` 相关动态的静态 `/models/<slug>/` 模型详情页）。
 - `node tools/sync-benchmarks.js`（由 [.github/workflows/sync-benchmarks.yml](.github/workflows/sync-benchmarks.yml) 每日定时触发）：自动同步公开基准（`SWE-bench Verified`、`LiveCodeBench`）以及 OpenRouter 实时 API 价格与上下文窗口至 `source/_data/models-catalog.json`。支持 `--dry-run` 与 `--bench=swe-bench-verified,livecodebench,openrouter-catalog`。
 - `npm run news:digest`（`tools/generate-news-digest.js`）：基于 `source/_data/news.json` 生成每日新闻摘要文章。

@@ -1,3 +1,5 @@
+const newsFilter = require('../themes/evan/source/js/news-filter');
+
 function toTime(publishedAt) {
   const t = new Date(publishedAt).getTime();
   return Number.isFinite(t) ? t : 0;
@@ -20,6 +22,8 @@ function slugifyNewsId(item, index) {
   const safe = raw.replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '');
   return safe || `item-${index + 1}`;
 }
+
+hexo.extend.helper.register('news_filter_model', () => newsFilter);
 
 hexo.extend.helper.register('news_sorted', function () {
   return getSortedNews(this.site);

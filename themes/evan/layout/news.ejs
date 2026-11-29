@@ -17,62 +17,13 @@ const format = (iso) => {
   return `${get('year')}-${get('month')}-${get('day')} ${get('hour')}:${get('minute')}`;
 };
 
-const normalizeTagLabel = (raw) => {
-  const clean = String(raw || '').trim();
-  if (!clean) return '';
-  const v = clean.toUpperCase();
-  if (v === 'INT' || v === 'INTERNATIONAL') return '国际';
-  if (v === 'CN' || v === 'DOMESTIC') return '国内';
-  return clean;
-};
-
-const toStringList = (val) => {
-  if (!val) return [];
-  if (Array.isArray(val)) return val;
-  if (typeof val === 'string') return [val];
-  return [];
-};
-
-const normalizeTags = (region, topics, fallbackTags) => {
-  const combined = [...toStringList(region), ...toStringList(topics)];
-  const sourceList = combined.length ? combined : toStringList(fallbackTags);
-  const seen = new Set();
-  const out = [];
-  sourceList.forEach((t) => {
-    const label = normalizeTagLabel(t);
-    if (label && !seen.has(label)) {
-      seen.add(label);
-      out.push(label);
-    }
-  });
-  return out;
-};
-
-const inferIndustry = (item, tags) => {
-  if (item && typeof item.industry === 'string' && item.industry.trim()) {
-    return item.industry.trim();
-  }
-  const id = String((item && item.id) || '');
-  if (id.startsWith('aihot-') || (Array.isArray(tags) && tags.includes('AI精选'))) {
-    return 'AI';
-  }
-  return '金融与政策';
-};
-
-const normalizedItems = newsItems.map((n, idx) => {
-  const tags = normalizeTags(n.region, n.topics, n.tags);
-  const industry = inferIndustry(n, tags);
-  const selected = n && n.selected !== false;
-  const detailUrl = typeof news_detail_path === 'function' ? url_for(news_detail_path(n, idx)) : n.url;
-  return {
-    item: n,
-    tags,
-    industry,
-    selected,
-    detailUrl,
-    idx
-  };
-});
+const filters = news_filter_model();
+const normalizedItems = newsItems.map((item, idx) => ({
+  item,
+  ...filters.itemFacets(item),
+  selected: item.selected !== false,
+  detailUrl: typeof news_detail_path === 'function' ? url_for(news_detail_path(item, idx)) : item.url
+}));
 
 const detailUrlById = new Map();
 normalizedItems.forEach(({ item, detailUrl }) => {
@@ -99,8 +50,6 @@ let hotEvents = [];
 
 if (rawHotEvents.length) {
   hotEvents = rawHotEvents.map((ev, idx) => {
-    const evTopics = normalizeTags(ev.region, ev.topics, ev.tags);
-    const evIndustry = inferIndustry(ev, evTopics);
     const subItems = Array.isArray(ev.items) ? ev.items.map((sub, sIdx) => ({
       id: sub.id || '',
       title: sub.title || '',
@@ -122,8 +71,7 @@ if (rawHotEvents.length) {
       id: ev.id || `hot-${idx + 1}`,
       rank: typeof ev.rank === 'number' && ev.rank > 0 ? Math.round(ev.rank) : (idx + 1),
       title: ev.title || (primaryItem && primaryItem.title) || '',
-      industry: evIndustry,
-      topics: evTopics,
+      ...filters.itemFacets({ ...ev, latestAt: ev.latestAt || primaryItem?.publishedAt }),
       heatScore,
       sourceCount,
       latestAt: ev.latestAt || (primaryItem && primaryItem.publishedAt) || '',
@@ -135,46 +83,13 @@ if (rawHotEvents.length) {
   });
 }
 
-// Canonical industries order
-const canonicalIndustries = ['AI', '工程与开源', '金融与政策'];
-const industryList = canonicalIndustries.slice();
-normalizedItems.forEach(({ industry }) => {
-  if (industry && !industryList.includes(industry)) {
-    industryList.push(industry);
-  }
-});
-
-// Initial industry counts (default curated view)
-const initialIndustryCounts = new Map();
-industryList.forEach((ind) => initialIndustryCounts.set(ind, 0));
-curatedItems.forEach(({ industry }) => {
-  initialIndustryCounts.set(industry, (initialIndustryCounts.get(industry) || 0) + 1);
-});
-
-// Collect all topic/tag labels across all items so switching to "all" or "hot" has chips ready
-const allTagCounts = new Map();
-normalizedItems.forEach(({ tags }) => {
-  tags.forEach((tag) => {
-    allTagCounts.set(tag, (allTagCounts.get(tag) || 0) + 1);
-  });
-});
-
-// Initial tag counts for the default curated view
-const curatedTagCounts = new Map();
-curatedItems.forEach(({ tags }) => {
-  tags.forEach((tag) => {
-    curatedTagCounts.set(tag, (curatedTagCounts.get(tag) || 0) + 1);
-  });
-});
-
-const sortedTags = Array.from(allTagCounts.entries())
-  .sort((a, b) => {
-    if (a[0] === 'AI精选') return -1;
-    if (b[0] === 'AI精选') return 1;
-    if (b[1] !== a[1]) return b[1] - a[1];
-    return a[0].localeCompare(b[0], 'zh-CN');
-  })
-  .map(([tag]) => [tag, curatedTagCounts.get(tag) || 0]);
+const initial = filters.facetResults(curatedItems, filters.DEFAULTS, filters.shanghaiDay(new Date()));
+const rankedTags = filters.rankedCounts(initial.topics).map(([tag]) => tag);
+const allTags = [...rankedTags, ...filters.topicKeys.filter(tag => !initial.topics.has(tag))];
+const firstPage = new Set(curatedItems.slice(0, filters.DEFAULT_PAGE_SIZE));
+const visibleDays = new Set([...firstPage].map(entry => entry.date));
+const aliases = filters.legacyAliases([...normalizedItems, ...hotEvents.map((ev, i) => ({ item: rawHotEvents[i], tags: ev.tags }))]);
+let lastDay = '';
 %>
 
 <link rel="stylesheet" href="<%- url_for('/css/news-filter.css') %>" />
@@ -186,7 +101,7 @@ const sortedTags = Array.from(allTagCounts.entries())
     <p class="tag" data-i18n-key="news.flash">Flash</p>
     <div class="section-page-hero-row">
       <div>
-        <h1><%= page.title || 'News Board' %></h1>
+        <h1<% if (!page.title || page.title === 'News') { %> data-i18n-key="nav.news"<% } %>><%= page.title || 'News Board' %></h1>
       </div>
       <div class="section-page-stats">
         <span class="section-stat-pill">
@@ -206,17 +121,18 @@ const sortedTags = Array.from(allTagCounts.entries())
   </header>
 
   <main id="main-content" class="news-board" tabindex="-1">
-    <% if (!normalizedItems.length) { %>
+    <% if (!normalizedItems.length && !hotEvents.length) { %>
       <div class="news-empty-card">
         <p data-i18n-key="news.empty">No news data yet. Add items to source/_data/news.json.</p>
       </div>
     <% } else { %>
       <!-- Primary 3-View Switcher -->
-      <nav class="news-view-tabs" role="tablist" aria-label="News views" data-news-view-tabs>
+      <nav class="news-view-tabs" role="tablist" aria-label="快讯视图" data-news-aria="viewTabsLabel" data-news-view-tabs>
         <button
           type="button"
           role="tab"
           class="news-view-tab is-active"
+          id="news-tab-curated" aria-controls="news-feed" tabindex="0"
           data-news-view-tab="curated"
           aria-selected="true"
         >
@@ -228,6 +144,7 @@ const sortedTags = Array.from(allTagCounts.entries())
           type="button"
           role="tab"
           class="news-view-tab"
+          id="news-tab-all" aria-controls="news-feed" tabindex="-1"
           data-news-view-tab="all"
           aria-selected="false"
         >
@@ -239,6 +156,7 @@ const sortedTags = Array.from(allTagCounts.entries())
           type="button"
           role="tab"
           class="news-view-tab"
+          id="news-tab-hot" aria-controls="news-hot-feed" tabindex="-1"
           data-news-view-tab="hot"
           aria-selected="false"
         >
@@ -248,68 +166,84 @@ const sortedTags = Array.from(allTagCounts.entries())
         </button>
       </nav>
 
-      <!-- 2-Level Filter Bar (Industry + Topic/Tag) -->
-      <div class="news-filter-bar" role="region" aria-label="Filter news by tag" data-news-filter-bar>
-        <div class="news-industry-bar" role="group" aria-label="Filter news by industry" data-news-industry-bar>
-          <button
-            type="button"
-            class="news-industry-chip is-active"
-            data-news-industry-chip="all"
-            aria-pressed="true"
-          >
-            <span class="news-industry-chip-label" data-news-i18n="industryAll">全部行业</span>
-            <span class="news-industry-chip-count" data-news-industry-count="all"><%= curatedItems.length %></span>
+      <div class="news-filter-bar" role="region" aria-label="筛选快讯" data-news-aria="filterBarLabel"
+           data-news-filter-bar data-news-topic-aliases="<%= JSON.stringify(aliases) %>">
+        <div class="news-filter-toolbar">
+          <div class="news-date-group" role="group" aria-labelledby="news-date-label">
+            <span class="news-facet-label" id="news-date-label" data-news-i18n="date">日期</span>
+            <div class="news-date-presets">
+              <% filters.DATE_PRESETS.forEach(preset => { %>
+                <button type="button" class="news-date-preset" data-news-date-preset="<%= preset %>"
+                        aria-pressed="<%= preset === 'all' %>" data-news-i18n="date-<%= preset %>"><%= filters.copy('zh', 'date-' + preset) %></button>
+              <% }) %>
+            </div>
+            <select class="news-filter-select" data-news-date-select aria-label="选择日期" data-news-aria="pickDate">
+              <option value="">选择日期</option>
+              <% [...initial.dates].sort(([a], [b]) => b.localeCompare(a)).forEach(([day, count]) => { %>
+                <option value="<%= day %>"><%= day %> (<%= count %>)</option>
+              <% }) %>
+            </select>
+          </div>
+          <label class="news-source-group">
+            <span class="news-facet-label" data-news-i18n="source">来源</span>
+            <select class="news-filter-select" data-news-source-select>
+              <option value="all">全部来源 (<%= initial.sourceTotal %>)</option>
+              <% filters.rankedCounts(initial.sources).forEach(([source, count]) => { %>
+                <option value="<%= source %>"><%= source %> (<%= count %>)</option>
+              <% }) %>
+            </select>
+          </label>
+        </div>
+        <div class="news-industry-bar" role="group" aria-labelledby="news-industry-label" data-news-industry-bar>
+          <span class="news-facet-label" id="news-industry-label" data-news-i18n="industry">行业</span>
+          <button type="button" class="news-industry-chip is-active" data-news-industry-chip="all" aria-pressed="true">
+            <span data-news-i18n="industryAll">全部行业</span>
+            <span class="news-industry-chip-count" data-news-industry-count="all"><%= initial.industryTotal %></span>
           </button>
-          <% industryList.forEach((ind) => { %>
-            <button
-              type="button"
-              class="news-industry-chip"
-              data-news-industry-chip="<%= ind %>"
-              aria-pressed="false"
-            >
-              <span class="news-industry-chip-label" data-news-industry-label="<%= ind %>"><%= ind %></span>
-              <span class="news-industry-chip-count" data-news-industry-count="<%= ind %>"><%= initialIndustryCounts.get(ind) || 0 %></span>
+          <% filters.INDUSTRIES.forEach(ind => { %>
+            <button type="button" class="news-industry-chip" data-news-industry-chip="<%= ind %>" aria-pressed="false">
+              <span data-news-industry-label="<%= ind %>"><%= ind %></span>
+              <span class="news-industry-chip-count" data-news-industry-count="<%= ind %>"><%= initial.industries.get(ind) || 0 %></span>
             </button>
           <% }) %>
         </div>
-
         <div class="news-topic-row">
-          <div class="news-filter-chips" role="group" aria-label="News category filters">
-            <button
-              type="button"
-              class="news-filter-chip is-active"
-              data-news-filter-chip="all"
-              aria-pressed="true"
-            >
-              <span class="news-filter-chip-label" data-news-i18n="all">All</span>
-              <span class="news-filter-chip-count" data-news-tag-count="all"><%= curatedItems.length %></span>
+          <span class="news-facet-label" id="news-topic-label" data-news-i18n="topic">主题</span>
+          <div id="news-topics" class="news-filter-chips" role="group" aria-labelledby="news-topic-label" data-news-topics>
+            <button type="button" class="news-filter-chip is-active" data-news-filter-chip="all" aria-pressed="true">
+              <span data-news-i18n="all">全部主题</span>
+              <span class="news-filter-chip-count" data-news-tag-count="all"><%= initial.topicTotal %></span>
             </button>
-            <% sortedTags.forEach(([tag, count]) => { %>
-              <button
-                type="button"
-                class="news-filter-chip"
-                data-news-filter-chip="<%= tag %>"
-                aria-pressed="false"
-              >
-                <span class="news-filter-chip-label">#<%= tag %></span>
+            <% allTags.forEach((tag, i) => { const count = initial.topics.get(tag) || 0; %>
+              <button type="button" class="news-filter-chip" data-news-filter-chip="<%= tag %>" aria-pressed="false"<% if (!count || i >= filters.TOPIC_LIMIT) { %> hidden<% } %>>
+                <span data-news-topic-label="<%= tag %>"><%= tag %></span>
                 <span class="news-filter-chip-count" data-news-tag-count="<%= tag %>"><%= count %></span>
               </button>
             <% }) %>
           </div>
-          <p class="news-filter-status" data-news-filter-status aria-live="polite"></p>
+          <button type="button" class="news-more-topics" data-news-more-topics aria-expanded="false" aria-controls="news-topics"<% if (rankedTags.length <= filters.TOPIC_LIMIT) { %> hidden<% } %>>更多主题</button>
+        </div>
+        <div class="news-filter-footer">
+          <p class="news-filter-status" data-news-filter-status role="status" aria-live="polite" aria-atomic="true">显示 <%= firstPage.size %> / <%= curatedItems.length %> 条快讯</p>
+          <button type="button" class="news-reset-btn" data-news-reset-filters data-news-i18n="resetFilters" hidden>重置筛选</button>
         </div>
       </div>
 
-      <!-- Curated / All News Feed -->
-      <div class="news-feed" data-news-feed data-news-page-size="15">
-        <% normalizedItems.forEach(({ item: n, tags, industry, selected, detailUrl }) => {
+      <div class="news-feed" id="news-feed" role="tabpanel" aria-labelledby="news-tab-curated" data-news-feed data-news-page-size="<%= filters.DEFAULT_PAGE_SIZE %>">
+        <% normalizedItems.forEach(entry => {
+          const { item: n, tags, industry, selected, detailUrl, date, sources } = entry;
           const scoreNum = typeof n.score === 'number' && Number.isFinite(n.score) ? Math.round(n.score) : null;
           const summaryText = (n.summary && String(n.summary).trim()) || '';
           const contextText = (n.context && String(n.context).trim()) || '';
         %>
+          <% if (date && date !== lastDay) { lastDay = date; %>
+            <h2 class="news-day-heading" data-news-day-heading="<%= date %>"<% if (!visibleDays.has(date)) { %> hidden<% } %>><%= date %></h2>
+          <% } %>
           <section
-            class="news-item"
+            class="news-item"<% if (!firstPage.has(entry)) { %> hidden<% } %>
             data-news-item
+            data-news-date="<%= date %>"
+            data-news-sources="<%= JSON.stringify(sources) %>"
             data-news-selected="<%= selected ? 'true' : 'false' %>"
             data-news-industry="<%= industry %>"
             data-news-tags="<%= tags.join('|') %>"
@@ -327,13 +261,13 @@ const sortedTags = Array.from(allTagCounts.entries())
                 <% if (scoreNum !== null) { %>
                   <span class="news-score-badge<%= scoreNum >= 80 ? ' is-high' : '' %>" title="AIHOT curated score">★ <%= scoreNum %></span>
                 <% } %>
-                <a class="news-item-ext" href="<%= n.url %>" target="_blank" rel="noreferrer" aria-label="Open original article">↗</a>
+                <a class="news-item-ext" href="<%= n.url %>" target="_blank" rel="noreferrer" aria-label="打开原文" data-news-aria="original">↗</a>
               </div>
             </div>
 
-            <h2 class="news-item-title">
+            <h3 class="news-item-title">
               <a href="<%= detailUrl %>"><%= n.title %></a>
-            </h2>
+            </h3>
 
             <% if (summaryText) { %>
               <p class="news-item-summary"><%= summaryText %></p>
@@ -345,13 +279,13 @@ const sortedTags = Array.from(allTagCounts.entries())
 
             <% if (tags.length) { %>
               <div class="news-item-tags">
-                <% tags.forEach((t) => { %>
+                <% tags.slice(0, 4).forEach((t) => { %>
                   <button
                     type="button"
                     class="news-tag-badge"
                     data-news-tag-badge="<%= t %>"
                     aria-pressed="false"
-                  >#<%= t %></button>
+                  ><%= t %></button>
                 <% }) %>
               </div>
             <% } %>
@@ -360,13 +294,15 @@ const sortedTags = Array.from(allTagCounts.entries())
       </div>
 
       <!-- Hot Events Ranked Feed -->
-      <div class="news-hot-feed" data-news-hot-feed hidden>
+      <div class="news-hot-feed" id="news-hot-feed" role="tabpanel" aria-labelledby="news-tab-hot" data-news-hot-feed hidden>
         <% hotEvents.forEach((ev) => { %>
           <article
             class="news-hot-card<%= ev.rank <= 3 ? ' is-top-rank' : '' %>"
             data-news-hot-item
             data-news-industry="<%= ev.industry %>"
-            data-news-tags="<%= ev.topics.join('|') %>"
+            data-news-date="<%= ev.date %>"
+            data-news-sources="<%= JSON.stringify(ev.sources) %>"
+            data-news-tags="<%= ev.tags.join('|') %>"
           >
             <div class="news-hot-top">
               <div class="news-hot-badges">
@@ -383,7 +319,7 @@ const sortedTags = Array.from(allTagCounts.entries())
                   <time class="news-item-time" datetime="<%= ev.latestAt %>"><%= format(ev.latestAt) %></time>
                 <% } %>
                 <% if (ev.primaryExtUrl) { %>
-                  <a class="news-item-ext" href="<%= ev.primaryExtUrl %>" target="_blank" rel="noreferrer" aria-label="Open original article">↗</a>
+                  <a class="news-item-ext" href="<%= ev.primaryExtUrl %>" target="_blank" rel="noreferrer" aria-label="打开原文" data-news-aria="original">↗</a>
                 <% } %>
               </div>
             </div>
@@ -399,13 +335,13 @@ const sortedTags = Array.from(allTagCounts.entries())
             <div class="news-hot-footer">
               <div class="news-hot-tags">
                 <span class="news-industry-pill" data-news-industry-pill="<%= ev.industry %>"><%= ev.industry %></span>
-                <% ev.topics.forEach((t) => { %>
+                <% ev.tags.slice(0, 4).forEach((t) => { %>
                   <button
                     type="button"
                     class="news-tag-badge"
                     data-news-tag-badge="<%= t %>"
                     aria-pressed="false"
-                  >#<%= t %></button>
+                  ><%= t %></button>
                 <% }) %>
               </div>
               <a class="news-hot-detail-link" href="<%= ev.primaryDetailUrl %>" data-news-i18n="viewDetail">查看详情 →</a>
@@ -428,7 +364,7 @@ const sortedTags = Array.from(allTagCounts.entries())
                           <time class="news-item-time" datetime="<%= sub.publishedAt %>"><%= format(sub.publishedAt) %></time>
                         <% } %>
                         <% if (sub.url) { %>
-                          <a class="news-item-ext" href="<%= sub.url %>" target="_blank" rel="noreferrer" aria-label="Open original article">↗</a>
+                          <a class="news-item-ext" href="<%= sub.url %>" target="_blank" rel="noreferrer" aria-label="打开原文" data-news-aria="original">↗</a>
                         <% } %>
                       </div>
                     </li>
@@ -441,14 +377,13 @@ const sortedTags = Array.from(allTagCounts.entries())
       </div>
 
       <!-- Empty Filter State -->
-      <div class="news-empty-card news-filter-empty" data-news-filter-empty hidden>
+      <div class="news-empty-card news-filter-empty" data-news-filter-empty<% if (curatedItems.length) { %> hidden<% } %>>
         <p data-news-i18n="emptyFiltered">当前筛选条件下暂无快讯。</p>
-        <button type="button" class="news-reset-btn" data-news-reset-filters data-news-i18n="resetFilters">重置筛选</button>
       </div>
 
-      <div class="news-pagination" data-news-pagination hidden>
+      <div class="news-pagination" data-news-pagination<% if (curatedItems.length <= firstPage.size) { %> hidden<% } %>>
         <button type="button" class="news-load-more-btn" data-news-load-more>
-          Load more
+          <%= filters.copy('zh', 'loadMore', curatedItems.length - firstPage.size) %>
         </button>
       </div>
     <% } %>
