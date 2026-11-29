@@ -119,6 +119,7 @@
     const dates = new Map();
     const sources = new Map();
     const matches = [];
+    let dateTotal = 0;
     let industryTotal = 0;
     let topicTotal = 0;
     let sourceTotal = 0;
@@ -143,10 +144,13 @@
         item.sources.forEach(s => add(sources, s));
         sourceTotal++;
       }
-      if (industry && topic && source && item.date) add(dates, item.date);
+      if (industry && topic && source) {
+        dateTotal++;
+        if (item.date) add(dates, item.date);
+      }
       if (industry && topic && source && date) matches.push(item);
     }
-    return { industries, topics, dates, sources, industryTotal, topicTotal, sourceTotal, matches };
+    return { industries, topics, dates, sources, industryTotal, topicTotal, dateTotal, sourceTotal, matches };
   }
 
   const COPY = {
@@ -239,7 +243,7 @@
     const presets = all('[data-news-date-preset]'), badges = all('[data-news-tag-badge]');
     const chips = new Map(all('[data-news-filter-chip]').map(el => [el.dataset.newsFilterChip, el]));
     const topicGroup = one('[data-news-topics]'), expand = one('[data-news-more-topics]');
-    const dateSelect = one('[data-news-date-select]'), sourceSelect = one('[data-news-source-select]');
+    const datePicker = bindPicker('date'), sourcePicker = bindPicker('source');
     const status = one('[data-news-filter-status]'), reset = one('[data-news-reset-filters]');
     const pagination = one('[data-news-pagination]'), more = one('[data-news-load-more]');
     const empty = one('[data-news-filter-empty]'), headings = all('[data-news-day-heading]');
@@ -280,15 +284,76 @@
       for (const el of all('.news-score-badge')) el.title = copy(lang, 'score');
     }
 
-    function setOptions(select, firstValue, firstLabel, entries, selected) {
-      const option = (value, label) => {
-        const el = root.createElement('option');
-        el.value = value;
-        el.textContent = label;
-        return el;
+    function bindPicker(key) {
+      const picker = one('[data-news-picker="' + key + '"]');
+      const trigger = picker.querySelector('button'), menu = picker.querySelector('[role="listbox"]');
+      const label = picker.querySelector('.news-picker-value');
+      function close(restoreFocus) {
+        if (menu.hidden) return;
+        menu.hidden = true;
+        trigger.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) trigger.focus();
+      }
+      function open() {
+        menu.hidden = false;
+        trigger.setAttribute('aria-expanded', 'true');
+        (menu.querySelector('[aria-selected="true"]') || menu.firstElementChild).focus();
+      }
+      function choose(option) {
+        close(true);
+        change(key, option.dataset.value);
+      }
+      trigger.addEventListener('click', () => menu.hidden ? open() : close(true));
+      menu.addEventListener('click', event => {
+        const option = event.target.closest('[role="option"]');
+        if (option) choose(option);
+      });
+      picker.addEventListener('keydown', event => {
+        const option = event.target.closest('[role="option"]');
+        if (event.key === 'Escape' && !menu.hidden) close(true);
+        else if (['ArrowDown', 'ArrowUp'].includes(event.key)) {
+          if (menu.hidden || !option) open();
+          else if (event.key === 'ArrowDown') (option.nextElementSibling || menu.firstElementChild).focus();
+          else (option.previousElementSibling || menu.lastElementChild).focus();
+        } else if (event.key === 'Enter' || event.key === ' ') {
+          if (option) choose(option);
+          else trigger.click();
+        } else return;
+        event.preventDefault();
+      });
+      picker.addEventListener('focusout', event => {
+        if (!picker.contains(event.relatedTarget)) close(false);
+      });
+      root.addEventListener('click', event => {
+        if (!picker.contains(event.target)) close(false);
+      });
+      return function update(entries, selected, allLabel, total, defaultLabel) {
+        close(menu.contains(root.activeElement));
+        label.textContent = defaultLabel || allLabel;
+        const options = [['all', total], ...entries].map(([value, count]) => {
+          const option = root.createElement('div');
+          option.setAttribute('role', 'option');
+          option.setAttribute('aria-selected', String(value === selected));
+          option.tabIndex = -1;
+          option.dataset.value = value;
+          const name = value === 'all' ? allLabel : value;
+          const badge = root.createElement('span');
+          badge.className = 'news-picker-count';
+          badge.textContent = count;
+          const caption = root.createElement('span');
+          caption.textContent = name;
+          option.append(caption, badge);
+          if (value === selected) label.textContent = defaultLabel && value === 'all' ? defaultLabel : name + ' (' + count + ')';
+          return option;
+        });
+        menu.replaceChildren(...options);
+        trigger.classList.toggle('is-active', Boolean(selected && selected !== 'all'));
       };
-      select.replaceChildren(option(firstValue, firstLabel), ...entries.map(([value, count]) => option(value, value + ' (' + count + ')')));
-      select.value = selected;
+    }
+
+    function updateTopicFade() {
+      topicGroup.classList.toggle('has-more-right', !expanded &&
+        topicGroup.scrollWidth - topicGroup.clientWidth - topicGroup.scrollLeft > 1);
     }
 
     function renderTopics(result, lang) {
@@ -342,10 +407,12 @@
       presets.forEach(el => press(el, el.dataset.newsDatePreset === filters.date));
       const exact = DATE_PRESETS.includes(filters.date) ? '' : filters.date;
       if (exact && !result.dates.has(exact)) result.dates.set(exact, 0);
-      setOptions(dateSelect, '', copy(lang, 'pickDate'), [...result.dates].sort(([a], [b]) => b.localeCompare(a)), exact);
+      datePicker([...result.dates].sort(([a], [b]) => b.localeCompare(a)), exact || (filters.date === 'all' ? 'all' : null),
+        copy(lang, 'date-all'), result.dateTotal, copy(lang, 'pickDate'));
       if (filters.source !== 'all' && !result.sources.has(filters.source)) result.sources.set(filters.source, 0);
-      setOptions(sourceSelect, 'all', copy(lang, 'allSources') + ' (' + result.sourceTotal + ')', rankedCounts(result.sources), filters.source);
+      sourcePicker(rankedCounts(result.sources), filters.source, copy(lang, 'allSources'), result.sourceTotal);
       renderTopics(result, lang);
+      updateTopicFade();
 
       const shown = result.matches.slice(0, visibleCount);
       const visible = new Set(shown);
@@ -412,8 +479,9 @@
     chips.forEach((el, key) => el.addEventListener('click', () => setFilter(key, { toggleIfActive: true })));
     badges.forEach(el => el.addEventListener('click', () => setFilter(el.dataset.newsTagBadge, { toggleIfActive: true })));
     presets.forEach(el => el.addEventListener('click', () => change('date', el.dataset.newsDatePreset)));
-    dateSelect.addEventListener('change', () => change('date', dateSelect.value || 'all'));
-    sourceSelect.addEventListener('change', () => change('source', sourceSelect.value));
+    topicGroup.addEventListener('scroll', updateTopicFade, { passive: true });
+    if (win?.ResizeObserver) new win.ResizeObserver(updateTopicFade).observe(topicGroup);
+    root.fonts?.ready.then(updateTopicFade);
     expand.addEventListener('click', () => { expanded = !expanded; render(); });
     reset.addEventListener('click', () => resetFilters());
     more.addEventListener('click', loadMore);

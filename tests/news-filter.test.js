@@ -49,13 +49,15 @@ function board(t, { items = news, events = hot, url = '', lang = 'en', pageSize,
   return {
     window, document, find, all, init, click: sel => find(sel).click(),
     select(sel, value) {
-      const el = find(sel);
-      el.value = value;
-      assert.equal(el.value, value, 'option exists in ' + sel);
-      el.dispatchEvent(new window.Event('change', { bubbles: true }));
+      find(sel + ' button').click();
+      const option = all(sel + ' [role="option"]').find(el => el.dataset.value === value);
+      assert.ok(option && !option.closest('[hidden]'), 'visible option in ' + sel);
+      option.click();
     },
     visible: (sel = '[data-news-item]') => all(sel).filter(el => !el.closest('[hidden]')),
-    options: sel => [...find(sel).options].map(opt => [opt.value, opt.textContent])
+    selected: sel => find(sel + ' [aria-selected="true"]')?.dataset.value,
+    options: sel => all(sel + ' [role="option"]').map(opt =>
+      [opt.dataset.value, opt.firstElementChild.textContent + ' (' + opt.lastElementChild.textContent + ')'])
   };
 }
 
@@ -64,7 +66,7 @@ const badge = key => '[data-news-tag-badge="' + key + '"]';
 const ind = key => '[data-news-industry-chip="' + key + '"]';
 const view = key => '[data-news-view-tab="' + key + '"]';
 const preset = key => '[data-news-date-preset="' + key + '"]';
-const dates = '[data-news-date-select]', sources = '[data-news-source-select]';
+const dates = '[data-news-picker="date"]', sources = '[data-news-picker="source"]';
 const headings = '[data-news-day-heading]', reset = '[data-news-reset-filters]';
 const toggle = '[data-news-more-topics]', status = '[data-news-filter-status]';
 const expandedTopics = b => b.visible('[data-news-filter-chip]').filter(el => el.dataset.newsFilterChip !== 'all');
@@ -184,7 +186,7 @@ test('Shanghai day headers track the visible page and exact dates; presets inclu
   assert.ok(b.visible().every(el => el.dataset.newsDate === '2026-11-29'));
   for (const [key, expected] of [['today', 1], ['3d', 4], ['7d', 5], ['all', 5]]) {
     b.click(preset(key));
-    assert.equal(b.find(dates).value, '');
+    assert.equal(b.selected(dates), key === 'all' ? 'all' : undefined);
     assert.equal(b.find(preset(key)).getAttribute('aria-pressed'), 'true');
     assert.match(b.find(status).textContent, new RegExp('1 / ' + expected + ' 条'));
     assert.equal(new URL(b.window.location.href).searchParams.get('date'), key === 'all' ? null : key);
@@ -223,15 +225,15 @@ test('links round-trip all five dimensions, preserve unrelated URL fields and lo
   assert.equal(b.visible().length, 1);
   assert.equal(b.visible()[0].querySelector('.news-item-title').textContent.trim(), 'broker');
   assert.equal(new URL(b.window.location.href).searchParams.get('tag'), 'A股与港股');
-  assert.equal(b.find(dates).value, '2026-11-29');
-  assert.equal(b.find(sources).value, 'Desk & Co.');
+  assert.equal(b.selected(dates), '2026-11-29');
+  assert.equal(b.selected(sources), 'Desk & Co.');
   assert.equal(b.find(reset).hidden, false);
   assert.equal(b.find(status).getAttribute('aria-live'), 'polite');
   assert.match(b.find(status).textContent, /Finance & Policy · A-shares & Hong Kong · 2026-11-29 · Desk & Co\./);
-  assert.equal(b.find('[data-news-aria="pickDate"]').getAttribute('aria-label'), 'Choose date');
+  assert.equal(b.find('#news-date-label').textContent, 'Date');
   b.document.documentElement.dataset.langMode = 'zh';
   b.window.dispatchEvent(new b.window.Event('xdlkc:lang-change'));
-  assert.equal(b.find('[data-news-source-select] option').textContent, '全部来源 (1)');
+  assert.equal(b.options(sources)[0][1], '全部来源 (1)');
   assert.match(b.find(status).textContent, /金融与政策 · A股与港股 · 2026-11-29 · Desk & Co\./);
   b.click(reset);
   assert.equal(b.window.location.search, '?from=home&view=all');
@@ -255,8 +257,8 @@ test('old freeform bookmarks resolve to a canonical topic and exact filters surv
   b.select(dates, today);
   b.click(view('hot'));
   assert.equal(b.find('[data-news-filter-empty]').hidden, false);
-  assert.equal(b.find(dates).value, today);
-  assert.equal(b.find(sources).value, 'Lab');
+  assert.equal(b.selected(dates), today);
+  assert.equal(b.selected(sources), 'Lab');
   assert.deepEqual(b.options(sources).at(-1), ['Lab', 'Lab (0)']);
   assert.equal(b.find(tag('模型发布')).hidden, false);
   b.click(reset);
@@ -294,7 +296,15 @@ test('collapsed topics scroll in one row and the footer reserves the reset butto
   assert.equal(css('.news-filter-footer').alignItems, 'center');
   assert.equal(css(reset).display, 'inline-flex');
   assert.equal(css(reset).visibility, 'hidden');
+  assert.equal(css('.news-picker-trigger').height, '2.125rem');
+  assert.equal(css(status).whiteSpace, 'nowrap');
+  assert.equal(css(dates).width, '10.5rem');
+  assert.equal(css(sources).width, '14.5rem');
+  b.click(dates + ' button');
+  assert.equal(css('.news-picker-menu').position, 'absolute');
+  assert.equal(css('.news-picker-menu').maxHeight, '280px');
   b.click(toggle);
+  assert.equal(css(chips).position, 'absolute');
   assert.equal(css(chips).flexWrap, 'wrap');
   b.click(ind(ai));
   assert.equal(b.find(toggle).hidden, true);
@@ -303,4 +313,57 @@ test('collapsed topics scroll in one row and the footer reserves the reset butto
   b.click(reset);
   assert.equal(b.find(toggle).hidden, false);
   assert.equal(css(chips).flexWrap, 'nowrap');
+});
+
+test('date and source listboxes toggle, dismiss and commit keyboard choices with focus restored', t => {
+  const b = board(t);
+  const key = (el, value) => el.dispatchEvent(new b.window.KeyboardEvent('keydown', { key: value, bubbles: true }));
+  for (const picker of [dates, sources]) {
+    const trigger = b.find(picker + ' button');
+    const menu = b.document.getElementById(trigger.getAttribute('aria-controls'));
+    assert.equal(menu.getAttribute('role'), trigger.getAttribute('aria-haspopup'));
+    trigger.click();
+    assert.equal(trigger.getAttribute('aria-expanded'), 'true');
+    trigger.click();
+    assert.ok(menu.hidden);
+    key(trigger, 'ArrowUp');
+    key(b.document.activeElement, 'Escape');
+    assert.ok(menu.hidden);
+    assert.equal(b.document.activeElement, trigger);
+    trigger.click();
+    b.document.body.click();
+    assert.ok(menu.hidden);
+    key(trigger, 'Enter');
+    key(b.document.activeElement, 'ArrowDown');
+    key(b.document.activeElement, 'ArrowUp');
+    assert.equal(b.document.activeElement, menu.firstElementChild);
+    key(b.document.activeElement, 'ArrowDown');
+    const value = b.document.activeElement.dataset.value;
+    key(b.document.activeElement, 'Enter');
+    assert.equal(b.selected(picker), value);
+    assert.equal(b.document.activeElement, trigger);
+    assert.equal(trigger.getAttribute('aria-expanded'), 'false');
+    assert.ok(menu.hidden);
+    b.click(reset);
+  }
+});
+
+test('picker labels follow the page language and the topic fade tracks remaining scroll distance', t => {
+  const b = board(t);
+  const label = picker => b.find(picker + ' .news-picker-value').textContent;
+  assert.equal(label(dates), 'Choose date');
+  assert.equal(label(sources), 'All sources (5)');
+  b.document.documentElement.dataset.langMode = 'zh';
+  b.window.dispatchEvent(new b.window.Event('xdlkc:lang-change'));
+  assert.equal(label(dates), '选择日期');
+  assert.equal(b.options(dates)[0][1], '全部日期 (5)');
+  assert.equal(label(sources), '全部来源 (5)');
+
+  const strip = b.find('[data-news-topics]');
+  Object.defineProperties(strip, { clientWidth: { value: 200 }, scrollWidth: { value: 320 } });
+  strip.dispatchEvent(new b.window.Event('scroll'));
+  assert.ok(strip.classList.contains('has-more-right'));
+  strip.scrollLeft = 120;
+  strip.dispatchEvent(new b.window.Event('scroll'));
+  assert.equal(strip.classList.contains('has-more-right'), false);
 });

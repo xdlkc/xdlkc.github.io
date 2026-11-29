@@ -169,30 +169,31 @@ let lastDay = '';
       <div class="news-filter-bar" role="region" aria-label="筛选快讯" data-news-aria="filterBarLabel"
            data-news-filter-bar data-news-topic-aliases="<%= JSON.stringify(aliases) %>">
         <div class="news-filter-toolbar">
-          <div class="news-date-group" role="group" aria-labelledby="news-date-label">
-            <span class="news-facet-label" id="news-date-label" data-news-i18n="date">日期</span>
+          <% for (const facet of ['date', 'source']) {
+            const isDate = facet === 'date';
+            const label = isDate ? filters.copy('zh', 'pickDate') : filters.copy('zh', 'allSources') + ' (' + initial.sourceTotal + ')';
+          %>
+          <div class="news-<%= facet %>-group" role="group" aria-labelledby="news-<%= facet %>-label">
+            <span class="news-facet-label" id="news-<%= facet %>-label" data-news-i18n="<%= facet %>"><%= filters.copy('zh', facet) %></span>
+            <% if (isDate) { %>
             <div class="news-date-presets">
               <% filters.DATE_PRESETS.forEach(preset => { %>
                 <button type="button" class="news-date-preset" data-news-date-preset="<%= preset %>"
                         aria-pressed="<%= preset === 'all' %>" data-news-i18n="date-<%= preset %>"><%= filters.copy('zh', 'date-' + preset) %></button>
               <% }) %>
             </div>
-            <select class="news-filter-select" data-news-date-select aria-label="选择日期" data-news-aria="pickDate">
-              <option value="">选择日期</option>
-              <% [...initial.dates].sort(([a], [b]) => b.localeCompare(a)).forEach(([day, count]) => { %>
-                <option value="<%= day %>"><%= day %> (<%= count %>)</option>
-              <% }) %>
-            </select>
+            <% } %>
+            <div class="news-picker" data-news-picker="<%= facet %>">
+              <button type="button" class="news-picker-trigger" aria-expanded="false" aria-haspopup="listbox"
+                      aria-controls="news-<%= facet %>-options" aria-labelledby="news-<%= facet %>-label news-<%= facet %>-value">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><% if (isDate) { %><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18"/><% } else { %><path d="m12 3 10 5-10 5L2 8Zm-9 10 9 4.5 9-4.5M3 17l9 4.5 9-4.5"/><% } %></svg>
+                <span class="news-picker-value" id="news-<%= facet %>-value"><%= label %></span>
+                <svg class="news-picker-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+              </button>
+              <div class="news-picker-menu" id="news-<%= facet %>-options" role="listbox" aria-labelledby="news-<%= facet %>-label" hidden></div>
+            </div>
           </div>
-          <label class="news-source-group">
-            <span class="news-facet-label" data-news-i18n="source">来源</span>
-            <select class="news-filter-select" data-news-source-select>
-              <option value="all">全部来源 (<%= initial.sourceTotal %>)</option>
-              <% filters.rankedCounts(initial.sources).forEach(([source, count]) => { %>
-                <option value="<%= source %>"><%= source %> (<%= count %>)</option>
-              <% }) %>
-            </select>
-          </label>
+          <% } %>
         </div>
         <div class="news-industry-bar" role="group" aria-labelledby="news-industry-label" data-news-industry-bar>
           <span class="news-facet-label" id="news-industry-label" data-news-i18n="industry">行业</span>
