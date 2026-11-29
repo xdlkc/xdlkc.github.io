@@ -376,10 +376,10 @@
       "intervalMinutes": 120
     },
     {
-      "id": "web-cncf-blog",
+      "id": "rss-cncf-blog",
       "name": "CNCF Blog",
-      "feedUrl": "https://www.cncf.io/blog/",
-      "kind": "web",
+      "feedUrl": "https://www.cncf.io/blog/feed/",
+      "kind": "rss",
       "industry": "工程与开源",
       "tier": "T1",
       "tags": [
@@ -390,13 +390,6 @@
         "云原生",
         "开源生态"
       ],
-      "webConfig": {
-        "itemSelector": "article, .post-archive__item, .wp-block-post",
-        "titleSelector": "h2 a, h3 a, .post-archive__title a",
-        "linkSelector": "h2 a, h3 a, .post-archive__title a",
-        "summarySelector": "p, .post-archive__excerpt",
-        "dateSelector": "time, .post-archive__date"
-      },
       "intervalMinutes": 180
     },
     {
@@ -917,6 +910,7 @@
       "name": "东方财富 · 7x24快讯",
       "feedUrl": "https://np-listapi.eastmoney.com/comm/web/getFastNewsList?client=web&biz=web_724&fastColumn=102&sortEnd=&pageSize=12&req_trace=1",
       "kind": "json",
+      "publicationUtcOffset": "+08:00",
       "industry": "金融与政策",
       "tier": "T2",
       "intervalMinutes": 60,

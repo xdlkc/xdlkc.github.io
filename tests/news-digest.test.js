@@ -92,3 +92,24 @@ test('generateNewsDigest is idempotent: second run with same news does not dupli
   assert.equal(second.status, 'skipped');
   assert.equal(after, before);
 });
+
+test('digest groups UTC instants by the Beijing calendar and preserves date-only entries', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'news-digest-day-'));
+  try {
+    const newsJsonPath = path.join(dir, 'news.json');
+    fs.writeFileSync(newsJsonPath, JSON.stringify([
+      { id: 'evening', title: 'Beijing evening', url: 'https://example.com/e', publishedAt: '2026-11-29T15:59:00Z' },
+      { id: 'midnight', title: 'Beijing midnight', url: 'https://example.com/m', publishedAt: '2026-11-29T16:00:00Z' },
+      { id: 'day', title: 'Date only', url: 'https://example.com/d', publishedAt: '2026-11-30' },
+    ]));
+    const result = generateNewsDigest({ newsJsonPath, postsDir: dir, now: new Date('2026-11-29T16:05:00Z') });
+    assert.equal(path.basename(result.filepath), 'news-digest-2026-11-30.md');
+    assert.equal(result.addedCount, 2);
+    const content = fs.readFileSync(result.filepath, 'utf8');
+    assert.match(content, /Beijing midnight/);
+    assert.match(content, /时间：2026-11-30\n/);
+    assert.doesNotMatch(content, /Beijing evening/);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});

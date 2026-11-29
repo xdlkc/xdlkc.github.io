@@ -1,7 +1,7 @@
 <%
 const newsItems = (typeof news_sorted === 'function' ? news_sorted() : []);
 const format = (iso) => {
-  if (!iso) return '';
+  if (!iso || /^\d{4}-\d{2}-\d{2}$/.test(iso)) return iso || '';
   const d = new Date(iso);
   if (!Number.isFinite(d.getTime())) return String(iso);
   const parts = new Intl.DateTimeFormat('zh-CN', {
@@ -93,7 +93,7 @@ const resolveItemDetailUrl = (sub, fallbackIdx = 0) => {
 
 const curatedItems = normalizedItems.filter((x) => x.selected);
 
-// Build hot events from site.data['news-hot'], with a clean fallback from top ranked newsItems
+// The sync produces the ranked feed. An empty ranking stays empty.
 const rawHotEvents = (site && site.data && Array.isArray(site.data['news-hot'])) ? site.data['news-hot'] : [];
 let hotEvents = [];
 
@@ -131,42 +131,6 @@ if (rawHotEvents.length) {
       primaryDetailUrl: (primaryItem && primaryItem.detailUrl) || resolveItemDetailUrl(ev, idx),
       primaryExtUrl: (primaryItem && primaryItem.url) || ev.url || '',
       items: subItems
-    };
-  });
-} else if (normalizedItems.length) {
-  const ranked = normalizedItems.slice().sort((a, b) => {
-    const scoreA = typeof a.item.score === 'number' && Number.isFinite(a.item.score) ? a.item.score : 50;
-    const scoreB = typeof b.item.score === 'number' && Number.isFinite(b.item.score) ? b.item.score : 50;
-    if (scoreB !== scoreA) return scoreB - scoreA;
-    const timeA = new Date(a.item.publishedAt || 0).getTime() || 0;
-    const timeB = new Date(b.item.publishedAt || 0).getTime() || 0;
-    return timeB - timeA;
-  }).slice(0, 12);
-
-  hotEvents = ranked.map(({ item: n, tags, industry, detailUrl }, idx) => {
-    const scoreNum = typeof n.score === 'number' && Number.isFinite(n.score) ? Math.round(n.score) : null;
-    const heatScore = scoreNum !== null ? scoreNum : Math.max(55, 88 - idx * 3);
-    return {
-      id: n.id || `hot-fallback-${idx + 1}`,
-      rank: idx + 1,
-      title: n.title || '',
-      industry,
-      topics: tags,
-      heatScore,
-      sourceCount: 1,
-      latestAt: n.publishedAt || '',
-      summary: (n.summary && String(n.summary).trim()) || (n.context && String(n.context).trim()) || '',
-      primaryDetailUrl: detailUrl,
-      primaryExtUrl: n.url || '',
-      items: [{
-        id: n.id || '',
-        title: n.title || '',
-        source: n.source || '',
-        publishedAt: n.publishedAt || '',
-        url: n.url || '',
-        score: scoreNum,
-        detailUrl
-      }]
     };
   });
 }
