@@ -188,23 +188,47 @@ function extractAtomLink(block) {
   return fallback;
 }
 
-function parseDateIso(raw) {
+function parseDateIso(raw, utcOffset) {
   if (raw == null || raw === '') return '';
-  if (typeof raw === 'number' && Number.isFinite(raw)) {
-    const ms = raw < 1e12 ? raw * 1000 : raw;
-    const d = new Date(ms);
-    return Number.isFinite(d.getTime()) ? d.toISOString() : '';
-  }
-  const cleaned = stripHtml(raw);
+  const cleaned = typeof raw === 'number' ? String(raw) : stripHtml(raw);
   if (!cleaned) return '';
+
   if (/^\d{10,13}$/.test(cleaned)) {
-    const num = Number(cleaned);
-    const ms = num < 1e12 ? num * 1000 : num;
-    const d = new Date(ms);
+    const value = Number(cleaned);
+    const d = new Date(value < 1e12 ? value * 1000 : value);
     return Number.isFinite(d.getTime()) ? d.toISOString() : '';
   }
+
+  const day = cleaned.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?=$|[Tt ])/);
+  if (day) {
+    const [, year, month, date] = day;
+    const isoDay = [year, month.padStart(2, '0'), date.padStart(2, '0')].join('-');
+    const dateCheck = new Date(isoDay);
+    if (!Number.isFinite(dateCheck.getTime()) || dateCheck.toISOString().slice(0, 10) !== isoDay) return '';
+    if (day[0] === cleaned) return isoDay; // Preserve publisher precision.
+
+    const time = cleaned.slice(day[0].length + 1)
+      .match(/^(\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?)\s*(Z|[+-]\d{2}:?\d{2})?$/i);
+    if (time) {
+      const zone = time[2] || utcOffset;
+      if (!zone || time[1].startsWith('24:')) return '';
+      const d = new Date(isoDay + 'T' + time[1] + zone);
+      return Number.isFinite(d.getTime()) ? d.toISOString() : '';
+    }
+  }
+
+  // RFC-style feed dates with an explicit zone; never infer the runner's zone.
+  if (!/\d:\d{2}.*(?:\b(?:GMT|UTC|UT|[ECMP][SD]T)\b|[+-]\d{4})(?:\s*\([^)]*\))?$/i.test(cleaned)) return '';
   const d = new Date(cleaned);
   return Number.isFinite(d.getTime()) ? d.toISOString() : '';
+}
+
+function publicationTime(publishedAt) {
+  if (!publishedAt) return NaN;
+  // For recency only, use the start of the site's day when no time is published.
+  return Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)
+    ? publishedAt + 'T00:00:00+08:00'
+    : publishedAt);
 }
 
 function sanitizeArticleHtml(html, maxLen = 24000) {
@@ -271,7 +295,7 @@ function parseFeedXml(xml, sourceMeta = {}) {
       url = extractAtomLink(block);
     }
     const publishedAt = parseDateIso(
-      extractTag(block, ['pubDate', 'published', 'updated', 'dc:date'])
+      extractTag(block, ['pubDate', 'published', 'dc:date']), sourceMeta.publicationUtcOffset
     );
     const author = extractAuthor(block);
     const rawFull = extractTag(block, ['content:encoded', 'content', 'description', 'summary']);
@@ -287,7 +311,7 @@ function parseFeedXml(xml, sourceMeta = {}) {
       author,
       snippet,
       contentHtml,
-      publishedAt: publishedAt || new Date().toISOString(),
+      publishedAt,
       source: sourceMeta.name || 'Unknown',
       sourceId: sourceMeta.id || 'unknown',
       sourceKind: sourceMeta.kind || (isAtom ? 'atom' : 'rss'),
@@ -342,7 +366,7 @@ function parseJsonFeed(payload, sourceMeta = {}) {
     const publishedRaw = fields.publishedAt
       ? getByPath(row, fields.publishedAt)
       : (row.publishedAt || row.published_at || row.created_at || row.date || row.time);
-    const publishedAt = parseDateIso(publishedRaw) || new Date().toISOString();
+    const publishedAt = parseDateIso(publishedRaw, sourceMeta.publicationUtcOffset);
 
     const authorRaw = fields.author ? getByPath(row, fields.author) : (row.author || row.by || row.creator);
     const author = stripHtml(typeof authorRaw === 'object' && authorRaw ? authorRaw.name : authorRaw).slice(0, 80);
@@ -411,7 +435,7 @@ function parseWebHtml(html, sourceMeta = {}) {
 
     const $dateEl = $el.find(dateSelector).first();
     const dateRaw = $dateEl.attr('datetime') || $dateEl.attr('data-published') || $dateEl.text();
-    const publishedAt = parseDateIso(dateRaw) || new Date().toISOString();
+    const publishedAt = parseDateIso(dateRaw, sourceMeta.publicationUtcOffset);
 
     const summaryText = stripHtml($el.find(summarySelector).first().text());
     const snippet = (summaryText || title).slice(0, 900);
@@ -641,6 +665,7 @@ function buildNewsItem(candidate, curated, thresholds = DEFAULT_THRESHOLDS, opts
     url: candidate.url,
     source: candidate.source,
     publishedAt: candidate.publishedAt,
+    ...(candidate.fetchedAt ? { fetchedAt: candidate.fetchedAt } : {}),
     score: Math.round(score),
     tier: candidate.tier,
     selected,
@@ -669,8 +694,8 @@ function mergeNewsLists(existingItems, newItems, maxTotal = 150) {
   }
 
   combined.sort((a, b) => {
-    const ta = new Date(a.publishedAt || 0).getTime() || 0;
-    const tb = new Date(b.publishedAt || 0).getTime() || 0;
+    const ta = publicationTime(a.publishedAt) || 0;
+    const tb = publicationTime(b.publishedAt) || 0;
     return tb - ta;
   });
 
@@ -860,7 +885,6 @@ function buildHotEvents(items, nowMs = Date.now(), options = {}) {
   const maxEvents = Number(options.maxEvents) || 20;
   const similarityThreshold =
     typeof options.similarityThreshold === 'number' ? options.similarityThreshold : 0.25;
-  const fallbackToLatest = options.fallbackToLatest !== false;
 
   const normalized = normalizeNewsList(Array.isArray(items) ? items : []).filter(
     (it) => it && it.id && it.title && it.url
@@ -869,25 +893,15 @@ function buildHotEvents(items, nowMs = Date.now(), options = {}) {
 
   const withTime = normalized.map((item) => ({
     item,
-    ts: new Date(item.publishedAt || 0).getTime() || 0,
+    ts: publicationTime(item.publishedAt),
     tokens: extractEventTokens(item),
   }));
 
   const windowMs = windowHours * 3600 * 1000;
-  let effectiveNowMs = Number.isFinite(nowMs) ? nowMs : Date.now();
-  let windowItems = withTime.filter(
-    (entry) => entry.ts > 0 && entry.ts >= effectiveNowMs - windowMs && entry.ts <= effectiveNowMs + 24 * 3600 * 1000
+  const effectiveNowMs = Number.isFinite(nowMs) ? nowMs : Date.now();
+  const windowItems = withTime.filter(
+    (entry) => entry.ts >= effectiveNowMs - windowMs && entry.ts <= effectiveNowMs
   );
-
-  if (windowItems.length === 0 && fallbackToLatest) {
-    const latestTs = Math.max(...withTime.map((e) => e.ts));
-    if (latestTs > 0) {
-      effectiveNowMs = latestTs;
-      windowItems = withTime.filter((entry) => entry.ts >= effectiveNowMs - windowMs);
-    } else {
-      windowItems = withTime.slice(0, 30);
-    }
-  }
 
   if (windowItems.length === 0) return [];
 
@@ -960,7 +974,7 @@ function buildHotEvents(items, nowMs = Date.now(), options = {}) {
       }
     }
 
-    const latestAt = new Date(cluster.latestMs || Date.now()).toISOString();
+    const latestAt = cluster.entries.find((entry) => entry.ts === cluster.latestMs).item.publishedAt;
     const idHash = crypto
       .createHash('sha1')
       .update(`${lead.id}:${cluster.entries.map((e) => e.item.id).sort().join(',')}`)
@@ -981,7 +995,7 @@ function buildHotEvents(items, nowMs = Date.now(), options = {}) {
         id: e.item.id,
         title: e.item.title,
         source: e.item.source || 'Unknown',
-        publishedAt: e.item.publishedAt || latestAt,
+        publishedAt: e.item.publishedAt,
         url: e.item.url,
         score: Number.isFinite(Number(e.item.score)) ? Number(e.item.score) : 65,
       })),
@@ -991,7 +1005,7 @@ function buildHotEvents(items, nowMs = Date.now(), options = {}) {
   scored.sort((a, b) => {
     if (b.heatScore !== a.heatScore) return b.heatScore - a.heatScore;
     if (b.sourceCount !== a.sourceCount) return b.sourceCount - a.sourceCount;
-    return new Date(b.latestAt).getTime() - new Date(a.latestAt).getTime();
+    return publicationTime(b.latestAt) - publicationTime(a.latestAt);
   });
 
   return scored.slice(0, maxEvents).map((ev, idx) => ({
@@ -1149,7 +1163,6 @@ async function runSync(opts) {
 
   const existingUrls = new Set(existing.map((i) => normalizeUrl(i.url)));
   const existingTitles = new Set(existing.map((i) => normalizeTitleFingerprint(i.title)));
-  const cutoffMs = Date.now() - opts.hours * 3600 * 1000;
 
   console.log(
     `[aihot-sync] Fetching ${sources.length}/${allSources.length} curated sources (window=${opts.hours}h, industries=${opts.industries.join(',') || 'all'}, kinds=${opts.kinds.join(',') || 'all'})...`
@@ -1163,7 +1176,9 @@ async function runSync(opts) {
     if (result.status === 'fulfilled') {
       okCount += 1;
       if (opts.dueStatePath) dueState[src.id] = Date.now();
-      fetchedAll.push(...result.value.slice(0, opts.backfillContent ? 25 : opts.perSource));
+      const fetchedAt = new Date().toISOString();
+      fetchedAll.push(...result.value.slice(0, opts.backfillContent ? 25 : opts.perSource)
+        .map((item) => ({ ...item, fetchedAt })));
     } else {
       console.warn(`[aihot-sync] Source failed (${src.name} [${src.kind || 'rss'}]): ${result.reason?.message || result.reason}`);
     }
@@ -1227,9 +1242,11 @@ async function runSync(opts) {
   // Deduplicate & keep within recency window
   const seenBatchUrls = new Set();
   const candidates = [];
+  const selectionNow = Date.now();
+  const cutoffMs = selectionNow - opts.hours * 3600 * 1000;
   for (const item of fetchedAll) {
-    const ts = new Date(item.publishedAt).getTime();
-    if (Number.isFinite(ts) && ts < cutoffMs) continue;
+    const ts = publicationTime(item.publishedAt);
+    if (!Number.isFinite(ts) || ts < cutoffMs || ts > selectionNow) continue;
     const uKey = normalizeUrl(item.url);
     const tKey = normalizeTitleFingerprint(item.title);
     if (existingUrls.has(uKey) || existingTitles.has(tKey) || seenBatchUrls.has(uKey)) continue;
@@ -1240,7 +1257,7 @@ async function runSync(opts) {
   // Prioritize T1 official sources, then newest
   candidates.sort((a, b) => {
     if (a.tier !== b.tier) return a.tier === 'T1' ? -1 : 1;
-    return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    return publicationTime(b.publishedAt) - publicationTime(a.publishedAt);
   });
 
   const selectedCandidates = candidates.slice(0, opts.maxCandidates);
@@ -1248,9 +1265,20 @@ async function runSync(opts) {
     `[aihot-sync] Sources OK: ${okCount}/${sources.length}, fetched: ${fetchedAll.length}, fresh candidates: ${candidates.length} (evaluating up to ${selectedCandidates.length})`
   );
 
+  function writeHotEvents(hotEvents) {
+    const hotPath = opts.hotPath || DEFAULT_HOT_PATH;
+    const content = JSON.stringify(hotEvents, null, 2) + '\n';
+    if (!opts.dryRun && (!fs.existsSync(hotPath) || fs.readFileSync(hotPath, 'utf8') !== content)) {
+      fs.writeFileSync(hotPath, content, 'utf8');
+      console.log('[aihot-sync] Updated ' + hotPath);
+    }
+  }
+
   if (selectedCandidates.length === 0) {
     console.log('[aihot-sync] No fresh candidates to curate.');
-    return { added: 0, total: existing.length };
+    const hotEvents = buildHotEvents(existing, selectionNow, { windowHours: opts.hours });
+    writeHotEvents(hotEvents);
+    return { added: 0, total: existing.length, hotEvents: hotEvents.length };
   }
 
   const apiKey =
@@ -1275,7 +1303,9 @@ async function runSync(opts) {
           console.log(`  - [${c.industry}/${c.sourceKind}/${c.tier}] ${c.source}: ${c.title} (${c.publishedAt.slice(0, 10)})`);
         });
       }
-      return { added: 0, total: existing.length };
+      const hotEvents = buildHotEvents(existing, selectionNow, { windowHours: opts.hours });
+      writeHotEvents(hotEvents);
+      return { added: 0, total: existing.length, hotEvents: hotEvents.length };
     }
 
     for (const candidate of selectedCandidates) {
@@ -1358,12 +1388,12 @@ async function runSync(opts) {
   );
 
   if (!opts.dryRun && curatedItems.length > 0) {
-    fs.writeFileSync(opts.newsPath, `${JSON.stringify(merged, null, 2)}\n`, 'utf8');
-    fs.writeFileSync(opts.hotPath || DEFAULT_HOT_PATH, `${JSON.stringify(hotEvents, null, 2)}\n`, 'utf8');
-    console.log(`[aihot-sync] Updated ${opts.newsPath} and ${opts.hotPath || DEFAULT_HOT_PATH}`);
+    fs.writeFileSync(opts.newsPath, JSON.stringify(merged, null, 2) + '\n', 'utf8');
+    console.log('[aihot-sync] Updated ' + opts.newsPath);
   } else if (opts.dryRun) {
     console.log('[aihot-sync] --dry-run enabled; no files written.');
   }
+  writeHotEvents(hotEvents);
 
   return { added: curatedItems.length, total: merged.length, hotEvents: hotEvents.length };
 }
@@ -1382,6 +1412,7 @@ module.exports = {
   decodeXmlEntities,
   stripHtml,
   parseDateIso,
+  publicationTime,
   parseFeedXml,
   parseJsonFeed,
   parseWebHtml,

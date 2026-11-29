@@ -2,8 +2,10 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const os = require('node:os');
 
 const {
+  parseDateIso,
   parseFeedXml,
   parseJsonFeed,
   parseWebHtml,
@@ -15,6 +17,7 @@ const {
   mergeNewsLists,
   buildHotEvents,
   parseCliArgs,
+  runSync,
 } = require('../tools/aihot-sync.js');
 
 const VALID_KINDS = new Set(['rss', 'atom', 'json', 'web']);
@@ -85,7 +88,8 @@ test('parseFeedXml parses RSS 2.0 and Atom entries with CDATA, entities, industr
     <entry>
       <title>Simon Willison on LLM tools</title>
       <link rel="alternate" href="https://simonwillison.net/2026/Nov/22/llm/"/>
-      <updated>2026-11-22T09:00:00Z</updated>
+      <published>2026-11-22T09:00:00Z</published>
+      <updated>2026-11-23T09:00:00Z</updated>
       <summary>Hands-on notes.</summary>
     </entry>
   </feed>`;
@@ -502,4 +506,71 @@ test('parseJsonFromLlm extracts fenced JSON and mergeNewsLists deduplicates and 
   assert.equal(merged.length, 2);
   assert.equal(merged[0].id, '4');
   assert.equal(merged[1].id, '3');
+});
+
+test('Eastmoney interprets local feed times in Beijing without changing explicit offsets or epochs', () => {
+  const source = require('../source/_data/aihot-sources.json').sources.find(s => s.id === 'json-eastmoney-724');
+  const local = '2026-11-29 16:40:42';
+  const expected = '2026-11-29T08:40:42.000Z';
+  const [item] = parseJsonFeed({ data: { fastNewsList: [
+    { title: 'Merger review', code: '202611293942482521', showTime: local }
+  ] } }, source);
+  assert.equal(item.publishedAt, expected);
+  for (const stamp of ['2026-11-29T10:40:42+02:00', expected, Date.parse(expected),
+    Date.parse(expected) / 1000, String(Date.parse(expected) / 1000), 'Sun, 29 Nov 2026 08:40:42 GMT']) {
+    assert.equal(parseDateIso(stamp, '+08:00'), expected);
+  }
+  assert.equal(parseDateIso(local), '');
+  assert.equal(parseDateIso('2026/11/9'), '2026-11-09');
+  assert.equal(parseDateIso('2026-02-30'), '');
+  assert.equal(parseDateIso('invalid'), '');
+});
+
+test('missing publication times are never replaced by crawl or Atom update times', () => {
+  const [rss] = parseFeedXml('<rss><channel><item><title>No date</title><link>https://example.com/1</link></item></channel></rss>');
+  const [atom] = parseFeedXml('<feed><entry><title>Edited</title><link href="https://example.com/2"/><updated>2026-11-29T08:00:00Z</updated></entry></feed>');
+  const [web] = parseWebHtml('<article><h2><a href="https://example.com/3">No date</a></h2><span class="date">invalid</span></article>');
+  const [json] = parseJsonFeed([{ title: 'No date', url: 'https://example.com/4' }]);
+  assert.deepEqual([rss, atom, web, json].map(x => x.publishedAt), ['', '', '', '']);
+});
+
+test('a hot feed with only future, undated, or expired news remains empty', () => {
+  const now = Date.parse('2026-11-29T09:33:00Z');
+  const item = { id: 'sample', title: 'Sample story', url: 'https://example.com/no-time', source: 'Example', score: 84 };
+  const dated = publishedAt => ({ ...item, publishedAt });
+  assert.deepEqual(buildHotEvents([
+    dated('2026-11-29T16:40:42.000Z'), dated(''), dated('2026-11-23')
+  ], now), []);
+  const [hot] = buildHotEvents([dated('2026-11-29')], now);
+  assert.equal(hot.latestAt, '2026-11-29');
+});
+
+test('sync curation writes real publication and separate fetch times and refreshes an empty hot list', async (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'news-sync-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const now = new Date('2026-11-29T09:33:00Z');
+  t.mock.timers.enable({ apis: ['Date'], now });
+  const opts = {
+    ...parseCliArgs(['--no-llm', '--allow-raw']), dueStatePath: '',
+    sourcesPath: path.join(dir, 'sources.json'), newsPath: path.join(dir, 'news.json'),
+    hotPath: path.join(dir, 'hot.json'),
+  };
+  const source = require('../source/_data/aihot-sources.json').sources.find(s => s.id === 'json-eastmoney-724');
+  fs.writeFileSync(opts.sourcesPath, JSON.stringify({ sources: [source] }));
+  const records = [
+    { title: 'Missing date', code: 'a' },
+    { title: 'Future date', code: 'b', showTime: '2026-11-29T16:40:42Z' },
+    { title: 'Old date', code: 'c', showTime: '2026-11-23' },
+    { title: 'Actual news', code: '202611293942482521', showTime: '2026-11-29 16:40:42' },
+  ];
+  t.mock.method(globalThis, 'fetch', async () => new Response(JSON.stringify({ data: { fastNewsList: records } })));
+  await runSync(opts);
+  const [item, ...rest] = JSON.parse(fs.readFileSync(opts.newsPath, 'utf8'));
+  assert.deepEqual(rest, []);
+  assert.equal(item.publishedAt, '2026-11-29T08:40:42.000Z');
+  assert.equal(item.fetchedAt, now.toISOString());
+  assert.equal(JSON.parse(fs.readFileSync(opts.hotPath, 'utf8'))[0].items[0].id, item.id);
+  t.mock.timers.setTime(Date.parse('2026-12-03T09:33:00Z'));
+  await runSync(opts);
+  assert.deepEqual(JSON.parse(fs.readFileSync(opts.hotPath, 'utf8')), []);
 });

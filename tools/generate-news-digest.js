@@ -5,12 +5,11 @@ const path = require('node:path');
 
 const { loadAndSortNews } = require('../lib/news');
 
-function formatDateYYYYMMDD(d) {
-  const yyyy = d.getFullYear();
-  const mm = String(d.getMonth() + 1).padStart(2, '0');
-  const dd = String(d.getDate()).padStart(2, '0');
-  return `${yyyy}-${mm}-${dd}`;
-}
+// Match the Hexo site's Asia/Shanghai calendar, regardless of the runner's timezone.
+const siteDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai',
+  year: 'numeric', month: '2-digit', day: '2-digit' });
+const siteTime = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Shanghai',
+  hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
 
 function escapeYamlInline(s) {
   if (typeof s !== 'string') return '';
@@ -55,7 +54,10 @@ function parseExistingKeys(markdown) {
 }
 
 function filterByDay(items, yyyyMMdd) {
-  return items.filter((n) => String(n.publishedAt).slice(0, 10) === yyyyMMdd);
+  return items.filter(({ publishedAt }) => (
+    /^\d{4}-\d{2}-\d{2}$/.test(publishedAt)
+      ? publishedAt : siteDate.format(new Date(publishedAt))
+  ) === yyyyMMdd);
 }
 
 function buildFrontMatter({ dateStr }) {
@@ -78,7 +80,7 @@ function generateNewsDigest({
   if (!newsJsonPath) throw new Error('newsJsonPath required');
   if (!postsDir) throw new Error('postsDir required');
 
-  const dateStr = date || formatDateYYYYMMDD(now);
+  const dateStr = date || siteDate.format(now);
   const filename = `news-digest-${dateStr}.md`;
   const filepath = path.join(postsDir, filename);
 
@@ -107,11 +109,8 @@ function generateNewsDigest({
     return { status: 'skipped', filepath, addedCount: 0 };
   }
 
-  const hh = String(now.getHours()).padStart(2, '0');
-  const mi = String(now.getMinutes()).padStart(2, '0');
-
   const appendBlock =
-    `\n\n## ${hh}:${mi} 更新\n\n` +
+    '\n\n## ' + siteTime.format(now) + ' 更新\n\n' +
     newOnes
       .map((n) => {
         const lines = [];
