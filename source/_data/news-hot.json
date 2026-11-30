@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 105.9,
+    "heatScore": 105.1,
     "sourceCount": 2,
     "latestAt": "2026-11-30T17:16:17.000Z",
     "summary": "高盛大宗经纪业务部门报告显示，截至11月26日当周，对冲基金一个月来首次转为美股净买家，恰逢市场大幅反弹。标普500指数上周录得2025年4月以来最佳单周表现。",
@@ -44,7 +44,7 @@
       "宏观",
       "美股"
     ],
-    "heatScore": 105.4,
+    "heatScore": 104.6,
     "sourceCount": 2,
     "latestAt": "2026-11-30T14:40:00.000Z",
     "summary": "商务部宣布对部分腿式机器人相关物项实施出口管制。此次管制范围限定为部分腿式机器人相关物项，相关出口活动将纳入管制管理。",
@@ -78,7 +78,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 102.8,
+    "heatScore": 102,
     "sourceCount": 2,
     "latestAt": "2026-11-30T13:47:50.000Z",
     "summary": "亚马逊 AWS 周一宣布升级其 agentic AI 工作区 AWS Quick，推出 Quick Docs、Quick Sheets 和 Quick Slides 三款 AI 原生生产力应用，直接对标微软和谷歌的办公套件。三款应用定位为传统文字处理、表格与演示软件的 AI 原生替代方案，是 AWS 进军 AI 原生办公领域的最新举措。",
@@ -112,7 +112,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 101.5,
+    "heatScore": 100.7,
     "sourceCount": 2,
     "latestAt": "2026-11-30T15:15:41.000Z",
     "summary": "苹果宣布与多家新闻媒体达成商业合作协议，让 Siri AI 的回答可引用全球新闻机构授权的过往及实时报道，以提供准确、最新的网络信息。此举延续了 Meta、Anthropic、OpenAI 等公司已开展新闻内容授权合作的做法。",
@@ -146,7 +146,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 87.5,
+    "heatScore": 86.8,
     "sourceCount": 2,
     "latestAt": "2026-11-30T10:17:26.000Z",
     "summary": "阿联酋同意帮助日本补充已枯竭的原油储备，并在日本境内扩大其自身的石油储存能力。这是继日本与沙特阿拉伯达成类似协议之后，日本再获海湾产油国的储备支持。",
@@ -180,7 +180,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 79.6,
+    "heatScore": 79,
     "sourceCount": 1,
     "latestAt": "2026-11-30T17:22:08.000Z",
     "summary": "Anthropic 决定推迟 AI 模型训练，以回应安全与“自我改进”方面的担忧。其新设的 14 天等待期，旨在为 AI“自我改进”施加一道“限速”。",
@@ -205,7 +205,7 @@
       "工程实践",
       "开源生态"
     ],
-    "heatScore": 78.7,
+    "heatScore": 78.1,
     "sourceCount": 1,
     "latestAt": "2026-11-30T18:56:37.000Z",
     "summary": "Netflix 技术博客介绍其借助 GlowNet 将低保真媒体素材转化为制作级 HDR 内容的工程做法。该文章源自 Netflix 官方博客，在 Hacker News 获得 34 points 与 14 条评论讨论。",
@@ -229,7 +229,7 @@
       "开源生态",
       "模型发布"
     ],
-    "heatScore": 78.2,
+    "heatScore": 77.6,
     "sourceCount": 1,
     "latestAt": "2026-11-30T16:17:39.000Z",
     "summary": "AI2（AllenAI）发布 Olmicro 系列小型高效混合架构模型，并全程以开放方式构建。模型主打小参数规模与混合架构带来的高效率，发布详情已通过 Hugging Face 官方博客公开。",
@@ -245,8 +245,34 @@
     ]
   },
   {
-    "id": "hot-79fac7ce",
+    "id": "hot-aedeb4e6",
     "rank": 9,
+    "title": "如何在 Amazon SageMaker AI 上进行 LLM 微调以满足欧盟 AI 法案要求",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "AI 监管合规",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 76.9,
+    "sourceCount": 1,
+    "latestAt": "2026-11-30T18:55:54.000Z",
+    "summary": "AWS 展示如何在 Amazon SageMaker AI 上使用开源 Fine-Tuning FLOPs Meter 工具包，在 LLM 微调过程中跟踪 FLOPs 计算量，以应对欧盟 AI 法案要求。用户只需一个配置项即可判定合规状态，并生成可直接用于审计的文档。",
+    "items": [
+      {
+        "id": "aihot-20261130-aws-ml-bbc0ed72",
+        "title": "如何在 Amazon SageMaker AI 上进行 LLM 微调以满足欧盟 AI 法案要求",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-11-30T18:55:54.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+        "score": 76
+      }
+    ]
+  },
+  {
+    "id": "hot-79fac7ce",
+    "rank": 10,
     "title": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高",
     "industry": "金融与政策",
     "topics": [
@@ -254,7 +280,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 77,
+    "heatScore": 76.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T18:58:35.000Z",
     "summary": "美股暴跌之际，企业高管逆势买入自家公司股票，推动内部人买入比例创下18个月新高。这波内部人抄底与大盘下跌方向形成明显背离。",
@@ -271,7 +297,7 @@
   },
   {
     "id": "hot-6d1da959",
-    "rank": 10,
+    "rank": 11,
     "title": "DoorDash 将 LLM 搜索成本降低 98%，且不损失准确率",
     "industry": "工程与开源",
     "topics": [
@@ -279,7 +305,7 @@
       "工程实践",
       "开源生态"
     ],
-    "heatScore": 77,
+    "heatScore": 76.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T18:11:45.000Z",
     "summary": "DoorDash 撰文介绍，其通过工程优化将 LLM 搜索成本降低 98%，同时保持准确率不损失。文章来自 DoorDash 官方博客，围绕这一降本实践的做法与效果展开讲解。",
@@ -296,7 +322,7 @@
   },
   {
     "id": "hot-37d17cc0",
-    "rank": 11,
+    "rank": 12,
     "title": "Anthropic 推迟下一代 AI 模型预训练，Amodei 呼吁立法为前沿减速",
     "industry": "AI",
     "topics": [
@@ -305,7 +331,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 75.9,
+    "heatScore": 75.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T15:59:45.000Z",
     "summary": "Anthropic 已将下一代模型的预训练推迟六周，Amodei 同时呼吁通过立法来减缓前沿 AI 的发展。批评者则指出，该公司的游说活动和泄露的立法草案呈现的是另一番情形。",
@@ -322,7 +348,7 @@
   },
   {
     "id": "hot-123307f7",
-    "rank": 12,
+    "rank": 13,
     "title": "更多智能体、更少盲区：深入解析 GitHub Copilot 代码审查",
     "industry": "AI",
     "topics": [
@@ -331,7 +357,7 @@
       "Agent 智能体",
       "开源生态"
     ],
-    "heatScore": 75.4,
+    "heatScore": 74.9,
     "sourceCount": 1,
     "latestAt": "2026-11-30T17:30:00.000Z",
     "summary": "GitHub Copilot 代码审查通过组合多个独立 AI 审查员，以更少噪音发现更多 bug。这篇 GitHub 官方工程解析介绍了其多智能体审查机制的设计思路。",
@@ -348,7 +374,7 @@
   },
   {
     "id": "hot-cf5324a4",
-    "rank": 13,
+    "rank": 14,
     "title": "Anthropic 暂停前沿模型发布，调逾百名员工转向安全团队，Amodei 力推 AI 立法",
     "industry": "AI",
     "topics": [
@@ -357,7 +383,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 75.2,
+    "heatScore": 74.6,
     "sourceCount": 1,
     "latestAt": "2026-11-30T14:55:18.000Z",
     "summary": "Anthropic 将下一代模型的预训练推迟至少六周，并把 100 多名员工调往安全团队。CEO Dario Amodei 同时推动一项具有约束力的 AI 法律，拟赋予政府阻止模型发布的权力，并设立 60 至 90 天的强制等待期以防递归自我改进。",
@@ -374,7 +400,7 @@
   },
   {
     "id": "hot-bdbf5f5a",
-    "rank": 14,
+    "rank": 15,
     "title": "Google Research 介绍 GenFocal，聚焦气候风险",
     "industry": "AI",
     "topics": [
@@ -383,7 +409,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 75.1,
+    "heatScore": 74.5,
     "sourceCount": 1,
     "latestAt": "2026-11-30T19:25:53.000Z",
     "summary": "Google Research 通过官方研究博客介绍 GenFocal，用于让气候风险更清晰地呈现。该内容归属其气候与可持续（Climate & Sustainability）研究方向。",
@@ -400,7 +426,7 @@
   },
   {
     "id": "hot-c021a9f8",
-    "rank": 15,
+    "rank": 16,
     "title": "英伟达宣布在以色列大规模建设人工智能基础设施",
     "industry": "金融与政策",
     "topics": [
@@ -409,7 +435,7 @@
       "海外动态",
       "A股"
     ],
-    "heatScore": 74.4,
+    "heatScore": 73.9,
     "sourceCount": 1,
     "latestAt": "2026-11-30T17:01:44.000Z",
     "summary": "英伟达宣布在以色列大规模建设人工智能基础设施，与Crusoe、Highrise AI、Nebius及SDS AI等本地和全球合作伙伴展开合作。人工智能工厂将部署超过20万颗NVIDIA GPU，相关设施计划于2030年前陆续投入运营。",
@@ -426,7 +452,7 @@
   },
   {
     "id": "hot-9b35c167",
-    "rank": 16,
+    "rank": 17,
     "title": "微软研究院研究：AI 模型的“遗忘”可能只是隐藏而非真正删除",
     "industry": "AI",
     "topics": [
@@ -435,7 +461,7 @@
       "研究",
       "Agent 智能体"
     ],
-    "heatScore": 74.4,
+    "heatScore": 73.8,
     "sourceCount": 1,
     "latestAt": "2026-11-30T17:00:54.000Z",
     "summary": "微软研究院一项受控研究发现，AI 模型看似已“遗忘”的信息，在更改提问方式并使用策略性提示后仍可能被恢复。研究指出，“看起来已遗忘”与“真正难以恢复”之间存在差距，标准遗忘测试可能呈现过于乐观的结果。",
@@ -452,7 +478,7 @@
   },
   {
     "id": "hot-0b878c5b",
-    "rank": 17,
+    "rank": 18,
     "title": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管",
     "industry": "金融与政策",
     "topics": [
@@ -461,7 +487,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 73.9,
+    "heatScore": 73.3,
     "sourceCount": 1,
     "latestAt": "2026-11-30T17:32:07.000Z",
     "summary": "Anthropic下一代模型训练至少推迟6周，公司CEO同时呼吁加强对AI的监管。该动态同时涉及头部实验室的前沿模型研发节奏与其监管立场。",
@@ -478,7 +504,7 @@
   },
   {
     "id": "hot-01656009",
-    "rank": 18,
+    "rank": 19,
     "title": "Google 撤回争议性 AI 训练政策",
     "industry": "AI",
     "topics": [
@@ -487,7 +513,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 73.8,
+    "heatScore": 73.3,
     "sourceCount": 1,
     "latestAt": "2026-11-30T16:44:41.000Z",
     "summary": "Google 决定撤回其备受争议的 AI 训练政策。这一政策反转是在消费者权益倡导者批评以及一家律师事务所对 Google AI 训练做法展开调查之后做出的。",
@@ -504,7 +530,7 @@
   },
   {
     "id": "hot-af5c2ad8",
-    "rank": 19,
+    "rank": 20,
     "title": "英伟达正考虑全面改组董事会，或撤换现任董事",
     "industry": "金融与政策",
     "topics": [
@@ -513,7 +539,7 @@
       "公司治理",
       "A股"
     ],
-    "heatScore": 73.5,
+    "heatScore": 73,
     "sourceCount": 1,
     "latestAt": "2026-11-30T16:36:27.000Z",
     "summary": "英伟达正考虑全面改组董事会，潜在措施包括扩大董事会规模或撤换现有成员。此前英伟达已宣布扩大国家安全和出口管制合规计划，并新设首席合规官职位。",
@@ -525,32 +551,6 @@
         "publishedAt": "2026-11-30T16:36:27.000Z",
         "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml",
         "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-7f721ae4",
-    "rank": 20,
-    "title": "\"美国梦\"大型购物中心债券持有人将获37%应付利息",
-    "industry": "金融与政策",
-    "topics": [
-      "债券市场",
-      "海外市场",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 73.4,
-    "sourceCount": 1,
-    "latestAt": "2026-11-30T18:39:39.000Z",
-    "summary": "据证券备案文件，约8亿美元市政债券持有人将于周二仅获得约37%的应付利息，该债券此前用于融资新泽西州\"美国梦\"大型购物中心及娱乐综合体。",
-    "items": [
-      {
-        "id": "aihot-20261130-bloomberg-markets-3a4d7390",
-        "title": "\"美国梦\"大型购物中心债券持有人将获37%应付利息",
-        "source": "Bloomberg Markets",
-        "publishedAt": "2026-11-30T18:39:39.000Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall",
-        "score": 70
       }
     ]
   }
