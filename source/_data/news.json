@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261130-google-research-84a76f5a",
+    "title": "Google Research 介绍 GenFocal，聚焦气候风险",
+    "originalTitle": "Bringing climate risk into focus with GenFocal",
+    "summary": "Google Research 通过官方研究博客介绍 GenFocal，用于让气候风险更清晰地呈现。该内容归属其气候与可持续（Climate & Sustainability）研究方向。",
+    "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+    "source": "Google Research",
+    "publishedAt": "2026-11-30T19:25:53.000Z",
+    "fetchedAt": "2026-11-30T20:12:09.117Z",
+    "score": 70,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 研究",
+      "气候与可持续",
+      "研究",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "研究",
+      "Google Research",
+      "GenFocal",
+      "气候风险",
+      "可持续"
+    ],
+    "context": "谷歌研究官方博客出品，反映其在气候与可持续方向的最新研究布局，值得关注。",
+    "contentHtml": "<p>Roads, power grids, hospitals, and coastal flood walls are built to stand for decades. To design infrastructure resilient to a changing climate, planners need reliable probabilities of local extremes: how often hurricane-force winds will strike a coastline, whether neighboring cities will hit peak electricity demand on the same afternoon, or how frequently five straight days of oppressive humid heat will occur.</p><p>Physics-based simulations of the Earth’s atmosphere, oceans, and land provide our primary window into how climate will change over coming decades. Climate, however, is both global and chaotic. Planetary-scale circulation shapes weather thousands of kilometers away, while small fluctuations accumulate over time and make future weather uncertain. Capturing both requires a global model run across ensembles of hundreds of simulations, forcing models to operate at low spatial resolution (roughly 100-kilometer grids) that smooth out coastlines, mountain valleys, and localized hazards such as hurricanes.</p><p>In “<a href=\"https://www.nature.com/articles/s42256-026-01308-7\">Regional climate risk assessment from climate models using probabilistic machine learning</a>”, published in <a href=\"https://www.nature.com/natmachintell/\"><i>Nature Machine Intelligence</i></a>, we introduce GenFocal, an end-to-end probabilistic machine learning (ML) framework that maps coarse global climate simulations directly to sharp, local weather trajectories. Trained on climate simulations and historical weather reanalyses, GenFocal generates 2-hourly regional weather on an approximately 25-kilometer grid. It captures complex hazards, such as hurricanes and multi-day humid heat waves, without the computational expense of regional physics simulations.</p><h2>Zooming in without matching calendar dates</h2><p>Translating coarse projections into local weather, known as <a href=\"https://en.wikipedia.org/wiki/Downscaling\">downscaling</a>, has traditionally faced a steep trade-off. High-resolution regional climate models resolve local terrain and storms accurately, yet they are too computationally expensive to run across hundreds of multi-decade simulations. Statistical downscaling models run cheaper, yet their simplifying assumptions distort how temperature, humidity, and wind <a href=\"https://www.pnas.org/doi/10.1073/pnas.2420288122\">covary</a> across space and time.</p><p>ML faces an additional obstacle. Unlike sharpening a blurry photograph, where models train on millions of matched blurry-and-sharp pairs of the same scene, free-running climate simulations have no day-by-day correspondence with historical weather. This mismatch, caused by the chaotic “<a href=\"https://en.wikipedia.org/wiki/Butterfly_effect\">butterfly effect</a>”, means that a climate model generates its own internal weather timeline. Its storms never fall on the same calendar dates as historical observations. Because simulated and observed days cannot be paired directly during training, existing direct downscaling methods (such as <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2001JD000659\">BCSD</a> or <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023EF004107\">STAR-ESDM</a>) typically rely on simplified statistical rules that break the physical links between temperature, humidity, and wind, and thus cannot capture complex environmental risks such as humid heatwaves.</p><p>GenFocal overcomes this hurdle with three components:</p><ul><li><b>Aligning unpaired climate statistics:</b> First, a generative <i>rectified flow</i> model maps the statistical distribution of coarse daily (~150 km) climate outputs onto coarsened historical weather from <a href=\"https://www.ecmwf.int/en/forecasts/dataset/ecmwf-reanalysis-v5\">ERA5</a> (a global reconstruction combining satellite and station observations), removing model biases without needing matching dates while preserving physical links across variables.</li><li><b>Zooming in across space and time:</b> Second, trained on paired coarse and sharp historical ERA5 data, a <i>conditional diffusion model</i> adds fine-scale details shaped by local terrain and coastlines, sharpening daily fields into 2-hourly, ~25-kilometer weather maps and sampling multiple realizations to quantify uncertainty.</li><li><b>Stitching continuous multi-day weather:</b> Both stages model multi-day sequences rather than isolated snapshots and blend overlapping windows smoothly across seasons, capturing both daytime heating cycles and week-long storm tracks.</li></ul><h2>Finding hurricanes hidden in coarse projections</h2><p>Coarse global climate models miss most hurricanes altogether, failing to generate hurricane-force wind fields and representing <a href=\"https://journals.ametsoc.org/view/journals/clim/26/24/jcli-d-12-00549.1.xml\">at best</a> a fraction of storms as weak, diffuse disturbances. Because they still resolve the warm seas, moisture, and large-scale wind patterns that spawn storms, GenFocal can reconstruct realistic tropical cyclone lifecycles directly from standard coarse climate variables, without specialized storm <a href=\"https://doi.org/10.1175/BAMS-89-3-347\">emulators</a> or hurricane-specific training rules.</p><p>Trained on 1980–1999 data and tested out of sample on 2010–2019 simulations from a 100-member global climate ensemble (CESM2-LENS2), GenFocal turns faint large-scale signals into realistic Atlantic storm seasons. Whereas a single 10-year raw <a href=\"https://www.cesm.ucar.edu/community-projects/lens2\">LENS2</a> simulation resolves only 17 distorted storms, GenFocal generates 80 tropical cyclones, closely matching the 78 observed in ERA5 across genesis zones, track lengths, wind speeds, and coastal landfalls.</p><h2>Capturing compound heat waves across cities</h2><p>Severe heat impacts rarely stem from temperature alone. Public health emergencies and grid blackouts depend on compounding factors: the <a href=\"https://www.weather.gov/ama/heatindex\"><i>heat index</i></a> (what heat plus humidity feels like to the human body), <i>persistence</i> (multi-day streaks with little relief), and <i>spatial patterns</i> (how sea breezes cool coastal cities while inland valleys bake).</p><p>Benchmarked across the contiguous United States during summer (2010–2019) against two widely used statistical methods, <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023EF004107\">STAR-ESDM</a> and <a href=\"https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2001JD000659\">BCSD</a>, GenFocal cuts extreme (99th-percentile) heat index bias by over 35% and reduces errors in concurrent heat-and-humidity extremes by 44%. For five-day streaks above the <a href=\"https://www.weather.gov/\">US National Weather Service</a> “extreme caution” heat index threshold (~32 °C / 90 °F), GenFocal lowers average bias by 44% compared to BCSD and 57% compared to STAR-ESDM, while reproducing how sea breezes keep San Francisco cool during inland California heat spikes.</p><h2>Projecting future local climate risks</h2><p>To test how well GenFocal preserves regional climate change signals over coming decades, we evaluated projections of Western US summer heat through 2080 and North Atlantic hurricanes in the 2050s.</p><p>For the hottest 10% of summer days between 2020 and 2080, statistical baselines (BCSD and STAR-ESDM) project nearly uniform warming of 2 to 3 °C across regions. GenFocal instead tracks high-resolution (9 km and 45 km) physics-based <a href=\"https://www.mmm.ucar.edu/models/wrf\">Weather Research and Forecasting</a> (WRF) simulations, projecting moderated coastal warming in San Diego alongside sharper inland warming across Sacramento, Phoenix, Albuquerque, and Portland. Across 8,000 downscaled August–October hurricane seasons comparing 2050–2059 against 2010–2019, GenFocal also projects more frequent tropical storm and hurricane landfalls along the US Gulf and East Coasts and stronger coastal winds shifting poleward toward the Carolinas and Mid-Atlantic.</p><h2>Looking ahead</h2><p>As climate science enters a new era with larger ensembles and ML-accelerated global simulators, such as <a href=\"https://research.google/blog/fast-accurate-climate-modeling-with-neuralgcm/\">NeuralGCM</a>, turning planetary projections into actionable local information is more valuable than ever. By removing the need for date-matched training pairs and costly regional simulations, GenFocal brings local climate risk into sharper focus for communities, grid operators, and adaptation planners. To support further research, we have open-sourced the <a href=\"https://github.com/google-research/swirl-dynamics/tree/main/swirl_dynamics/projects/genfocal\">GenFocal code</a> on GitHub alongside <a href=\"https://doi.org/10.5281/zenodo.21285802\">pretrained checkpoints</a>, <a href=\"https://doi.org/10.5281/zenodo.21268077\">evaluation benchmarks</a>, and <a href=\"https://console.cloud.google.com/storage/browser/genfocal\">downscaled climate ensembles</a> on Google Cloud.</p><h2>Acknowledgements</h2><p><i>This research was conducted by Zhong Yi Wan, Ignacio Lopez-Gomez, Robert Carver, Tapio Schneider, John Anderson, Fei Sha, and Leonardo Zepeda-Núñez. We thank Lizao Li and Stephan Hoyer for productive discussions, Daniel Worrall and John Platt for helpful feedback on the manuscript, and Tyler Russell for managing data acquisition and operational processes.</i></p>"
+  },
+  {
     "id": "aihot-20261130-wscn-global-347c2216",
     "title": "伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端",
     "author": "杨宸",
@@ -63,6 +97,40 @@
       "市场信号"
     ],
     "context": "内部人买入比例是观察产业资本对自身公司信心的常用市场指标，在暴跌中升至阶段高位值得留意。"
+  },
+  {
+    "id": "aihot-20261130-hacker-news-top-49c2a66a",
+    "title": "Netflix 如何用 GlowNet 将低保真媒体转化为制作级 HDR",
+    "originalTitle": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "author": "mfrw",
+    "summary": "Netflix 技术博客介绍其借助 GlowNet 将低保真媒体素材转化为制作级 HDR 内容的工程做法。该文章源自 Netflix 官方博客，在 Hacker News 获得 34 points 与 14 条评论讨论。",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-11-30T18:56:37.000Z",
+    "fetchedAt": "2026-11-30T20:12:09.117Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "研发效能",
+      "工程实践",
+      "开源生态"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Netflix",
+      "GlowNet",
+      "HDR",
+      "画质增强"
+    ],
+    "context": "低画质素材难以达到 HDR 制作标准，Netflix 公开的这套处理方案对流媒体内容修复与画质增强工程有直接参考价值。",
+    "contentHtml": "<p><a href=\"https://netflixtechblog.medium.com/?source=post_page---byline--a13b8b1ae8da------------------------------------------\"><img alt=\"Netflix Technology Blog\" src=\"https://miro.medium.com/v2/resize:fill:64:64/1*BJWRqfSMf9Da9vsXG9EBRQ.jpeg\" width=\"32\" height=\"32\"></a></p><p><span>8 min read</span></p><p><span>3 hours ago</span></p><p><span>--</span></p><p><a href=\"https://www.isikdogan.com/\"><em>Leo Isikdogan</em></a><em>, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec</em></p><p>Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finishing.</p><p>GlowNet is an image and video enhancement model that helps us meet those real production needs. It takes compressed, low-fidelity, display-referred SDR media and reconstructs an uncompressed, high-fidelity, scene-referred representation. Using a single workflow, it cleans up compression artifacts, increases bit depth from 8-bit to 16-bit, expands dynamic range and color gamut, and upscales resolution to 4K.</p><p>We had the first working version of GlowNet in late 2024 and improved it iteratively based on artist feedback. To the best of our knowledge, GlowNet was the first video model ever to produce production-grade, scene-referred HDR.</p><figure><p><span>Press enter or click to view image in full size</span></p><figcaption>GlowNet converts low-fidelity SDR images and video into high-fidelity, wide-color-gamut, scene-referred data. Color pipeline for visualization: ACES2065-1 → lower exposure by two stops → ACES2 Rec.709 ODT.</figcaption></figure><h2>Beyond More Pixels: Better Pixels</h2><p>Our goal with GlowNet is not only to make a video look better on screen but also to make the underlying data more useful to artists downstream.</p><p>Most consumer images are display-referred: their values represent what will be shown on a display. What you see is what you have. There are no values beyond what is already displayed. Bright highlights may already be clipped, shadow detail may be compressed, and the limited value steps of an 8-bit image can turn smooth gradients into visible bands, especially when the image is graded in post.</p><p>High-end cameras used in production capture more image information than most displays can show. They record original camera footage in scene-referred space, which represents the real world, rather than the light leaving the screen. This footage typically has a higher bit depth, wider dynamic range, and wider color gamut than conventional consumer images. That extra latitude is what lets a colorist change exposure, shape highlights and shadows, and build a look without the image falling apart.</p><p>Not every image has that same flexibility. An image can look convincing on a laptop and still be difficult to finish. Many generative image and video models, for example, produce 8-bit sRGB or Rec.709 output. The pixels may look polished, but the underlying data often lacks the latitude needed for professional color grading. The same challenge appears in archival footage, stock material, and footage from cameras that were never designed for a high-end HDR finish.</p><p>Preserving richer image information in a standardized, scene-referred format also makes assets more adaptable over time. Rather than baking today’s display limitations into the image, it gives future artists and tools greater freedom to remaster the material for new displays, delivery formats, and creative uses.</p><figure><p><span>Press enter or click to view image in full size</span></p><figcaption>GlowNet acts as a bridge between low-fidelity display-ready media and high-fidelity scene-referred production media. It allows for integrating lower fidelity media entering a production ACES pipeline.</figcaption></figure><p>In modern production, making that data useful downstream means bringing it into a shared, color-managed workspace. The industry standard for this is the Academy Color Encoding System (ACES), which lets footage from cameras, CGI, and other sources move predictably through compositing, visual effects, grading, and finishing. Because VFX studios commonly expect material in ACES, delivering it in this format removes a significant barrier to using restored and generative imagery in professional pipelines.</p><p>GlowNet natively produces scene-referred ACES2065-1 data, giving restored media a standardized, interoperable foundation for production. It can enter an ACES workflow directly and later be transformed consistently for SDR, HDR, or other display targets.</p><p>This distinguishes GlowNet from HDR models that produce display-referred output. By producing scene-referred data natively, GlowNet delivers outputs that are not only higher quality but also more useful throughout production.</p><h2>What GlowNet Does</h2><p>GlowNet combines several fidelity improvements in a single workflow. It cleans up compression artifacts without requiring the original codec settings, converts 8-bit inputs into 16-bit outputs, expands dynamic range and color gamut, and upscales resolution to 4K, using information from neighboring frames to recover detail faithfully.</p><p>These tasks are related, but are not identical. A monolithic model optimized simultaneously for pixel-level fidelity and large-scale color and tonal shifts would face conflicting objectives. For example, it could try to fix codec artifacts by shifting tone, or absorb tonal errors into what should be artifact correction. GlowNet therefore decomposes video fidelity enhancement into three cooperating modules: structure, scene, and color engines.</p><p><strong>Structure Engine:</strong></p><p>Performs structural enhancements (compression artifact removal, bit-depth upsampling, and super-resolution) on degraded inputs without changing color.</p><p>It is essentially a video restoration and upscaling model that addresses shortcomings of off-the-shelf models. For example, shallow depth of field and motion blur are often intentional in cinematography and this kind of blur shouldn’t be “corrected” during super-resolution. Video restoration and super-resolution models tend to oversharpen or add noise to those intentionally blurry areas.</p><p>We tuned our model to handle those cases as well as to reduce common video-restoration failures such as ghosting, banding, checkerboard patterns, text scrambling, flicker, color shifts, and unnatural texture in defocused backgrounds.</p><figure><p><span>Press enter or click to view image in full size</span></p><figcaption>The structure engine cleans up compression and downscaling artifacts. Images from StEM2 courtesy of the American Society of Cinematographers.</figcaption></figure><p><strong>Scene Engine:</strong></p><p>Looks at the image as a whole and estimates the luminance and color characteristics of the scene. It predicts how the input should move toward a plausible scene-referred representation.</p><p>This cannot retrieve the exact photons that were never recorded. It can, however, model how light, color, and materials typically interact in the real world, such as how bright the sun is relative to the sky at sunrise and how the greens in foliage vary between direct sunlight and shadow, and the way skin tones respond to warm and cool illumination.</p><p><strong>Color Engine:</strong></p><p>Adjusts colors based on scene features to expand dynamic range and color gamut. It captures complex cross-channel conditional relationships using a mixture of 3D Gaussians defined in ACEScct color space.</p><h2>Get Netflix Technology Blog’s stories in&nbsp;your&nbsp;inbox</h2><p>Join Medium for free to get updates from&nbsp;this&nbsp;writer.</p><p>Remember me for faster sign in</p><p>Together, these three components provide an end-to-end solution for scene-referred data restoration and reconstruction from incomplete data.</p><figure><p><span>Press enter or click to view image in full size</span></p><figcaption><em>Components of GlowNet.</em></figcaption></figure><h2>The HDR Media Table</h2><p>GlowNet needs examples that reflect the professional, color-managed workflows it is designed to support. Because it produces scene-referred data, display-referred HDR images are not sufficient training targets.</p><p>We built an HDR media dataset to provide that material. It is a curated, queryable collection of high dynamic range, wide color gamut media, curated for model development and evaluation. It builds on <a href=\"https://netflixtechblog.com/from-facts-metrics-to-media-machine-learning-evolving-the-data-engineering-function-at-netflix-6dcc91058d8d\">Netflix’s move from one-off datasets toward reusable data foundations for media machine learning</a>.</p><p>The pipeline selects representative frames from low-resolution proxies, retrieves clean scene-referred versions, normalizes their metadata, and calculates signals such as image quality and content similarity. These signals help us filter the material and sample a broad range of subjects and capture conditions.</p><p>The table also gives us a consistent way to examine how the model behaves across different kinds of content, which helps us assess image quality, identify the gaps, and assess production readiness.</p><h2>Artists’ Perspectives</h2><p>Image quality has objective components, but production readiness is ultimately experienced by artists. Colorists describe a useful image in terms such as malleability, predictability, and feel. They test it by changing exposure, looking at highlight and shadow behavior, switching into log views, and searching for artifacts such as noise, banding, and pixelation.</p><p>We therefore evaluated GlowNet in a blind study with professional colorists at EnergaCAMERIMAGE 2025. Participants used DaVinci Resolve to grade anonymized images toward creative references. The study compared GlowNet with conventional reconstruction techniques as well as commercial HDR models available at the time of the study. The order and labels were randomized to reduce bias.</p><blockquote><p><strong>GlowNet images were easier to grade.</strong></p></blockquote><p>Participants reported greater success matching the reference looks with GlowNet than with the other methods in the study.</p><blockquote><p><strong>GlowNet had the lowest rejection rate among the tested treatments.</strong></p></blockquote><p>Rejection is a last resort and it generally means more VFX work, more time, or replacement of the asset. Lower rejection suggests that more images can remain workable inside the finishing process.</p><blockquote><p><strong>Color depth and dynamic range mattered more than resolution.</strong></p></blockquote><p>Colorists treated 4K resolution as table stakes. Once that baseline was met, the ability to shape tone and color became more important than simply adding pixels.</p><p>We also received feedback on specific aspects of the model’s behavior and have already used it to improve GlowNet. For example, the latest version handles shadows significantly better and further expands dynamic range and color gamut. Its output comfortably supports exposure adjustments from −3 to +3 stops without causing images to fall apart.</p><figure><p><span>Press enter or click to view image in full size</span></p><figcaption>Comparison of GlowNet with other methods at different exposure-adjustment levels on AI-generated inputs. Inputs are shown at EV0. At EV+3 (top), GlowNet avoids the checkerboard and blocking artifacts and hard clipped shadows visible in others. At EV-3 (bottom), GlowNet produces scene-referred values that extend dynamic range and color gamut beyond display-referred HDR methods while better preserving detail. GlowNet preserves coherent highlight structure, color, and contrast under substantial exposure changes.</figcaption></figure><h2>What We Are Learning From The Pilot</h2><p>GlowNet is now being piloted with a small set of productions through Netflix’s media tools environment. We are using the pilot to learn not only whether the output is useful, but also what it takes to operate the capability responsibly: where it fits in a workflow, how teams discover and evaluate it, how much support they need, and how shared compute behaves under real production demand.</p><p>Several practical considerations are guiding how we use and evaluate GlowNet during the pilot:</p><p><strong>Place the tool before the creative work becomes expensive</strong></p><p>GlowNet is most useful on source elements before compositing and final color, not as a last-minute pass over an already finished grade. Earlier placement gives downstream artists more data to work with and reduces the chance of amplifying baked-in artifacts.</p><p><strong>Test on real material</strong></p><p>A useful pilot starts with a documented fidelity issue on material that matters to the production. Teams compare input and output and evaluate whether the outputs behave better for the artist and whether the result actually saves effort or avoids rework.</p><p><strong>Keep a human in the loop</strong></p><p>Fidelity restoration is context-dependent. GlowNet is designed to improve the fidelity and flexibility of source material, not to replace creative decision-making. Therefore, human review remains essential for any shot that may become a final pixel.</p><p><strong>Workflow fit can matter as much as model quality</strong></p><p>Colorists and VFX artists prefer capabilities that meet them in familiar tools and color-managed workflows. A strong model hidden behind a confusing handoff will not deliver its full value. Our current pilot favors controlled access and guided feedback so we can learn where future integrations will have the greatest impact.</p><h2>Where We Go Next</h2><p>We established a system that could turn degraded SDR media directly into production-grade ACES2065-1 scene-referred data.</p><p>The next phase is less about proving that the transformation is possible and more about learning where it creates durable production value. We are continuing to improve the failure modes that artists notice first, expanding evaluation from images to video, and studying how GlowNet can fit into the tools productions already use.</p><p>Building on this pilot, we are making GlowNet more broadly available within the Video Enhancement and Upscaler Tool in Netflix’s <a href=\"https://netflixtechblog.com/globalizing-productions-with-netflixs-media-production-suite-fc3c108c0a22\">Media Production Suite</a> Tool Library, making it easier for production teams to bring lower-fidelity material into production-ready, color-managed workflows.</p>"
   },
   {
     "id": "aihot-20261130-eastmoney-724-6a74dd47",
@@ -1005,6 +1073,39 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>铜价正走向自2011年9月以来的最大月度跌幅，原因是多重压力同时来袭，包括对AI支出的热情以及对美国利率的预期。Frank Monkam将在“Bloomberg Open Interest”节目中带来更多报道。（来源：Bloomberg）</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261130-hugging-face-777e4aec",
+    "title": "AllenAI 发布 Olmicro：以开放方式构建的小型高效混合模型",
+    "originalTitle": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "summary": "AI2（AllenAI）发布 Olmicro 系列小型高效混合架构模型，并全程以开放方式构建。模型主打小参数规模与混合架构带来的高效率，发布详情已通过 Hugging Face 官方博客公开。",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "Hugging Face Blog",
+    "publishedAt": "2026-11-30T16:17:39.000Z",
+    "fetchedAt": "2026-11-30T20:12:09.117Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "开源生态",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "开源",
+      "Olmicro",
+      "AllenAI",
+      "开源模型",
+      "混合架构"
+    ],
+    "context": "开源阵营在小参数、混合架构方向的新发布，由 AllenAI 以开放方式构建，值得关注。",
+    "contentHtml": "<p>📄 <a href=\"https://allenai.org/papers/olmicro\">Tech Report</a> | 🤗 <a href=\"https://huggingface.co/collections/allenai/olmicro\">Models</a> | 💻 <a href=\"https://github.com/allenai/olmicro\">Code</a></p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png\" alt=\"Olmicro cover art: five dark-teal circles along a pink line on a beige background\"></a></p><p>Today we’re releasing <a href=\"https://github.com/allenai/olmicro\"><strong>Olmicro</strong></a>, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources.</p><p>Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on MMLU and supports a context length of just 2,048 tokens.</p><p>Researchers have asked us for small, open models they can study on modest hardware. With Olmicro, we’re bringing Pythia’s approach to a newer generation of language models.</p><p>Our largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers. All five models support context lengths of up to 64K tokens, and their hybrid architecture reduces the memory required to work with long inputs. We also demonstrate that even the smallest Olmicro models can be post-trained to substantially improve their mathematical reasoning capabilities with relatively little compute.</p><p>We’re opening the entire training process, including all five models, intermediate checkpoints, training data and code, and evaluation results. We hope these resources make it easier for academic labs and independent developers to study how language models learn, test new training techniques, and build models for their own applications without access to frontier-scale compute.</p><p>Olmicro is the first of four releases in our <a href=\"https://allenai.org/blog/beyond-the-model\">Beyond the Model series</a>, a week of fully open research releases designed to enable greater transparency and accountability in AI.</p><h2>\n\t\n\t<span>\n\t\tFive sizes, one open recipe\n\t</span>\n</h2><p>All Olmicro models share a hybrid architecture that combines 80% recurrent Gated DeltaNet layers with 20% full-attention layers, building on our <a href=\"https://allenai.org/blog/olmohybrid\">Olmo Hybrid</a> architecture. Olmicro also dispenses with positional encodings, a design choice we explain below.</p><p>We train all five sizes (275M, 450M, 810M, 1.4B and 2.7B parameters) with the same three-stage recipe. Pretraining covers 423 billion to 5.07 trillion tokens, depending on size. Mid-training adds 100 billion curated tokens, and long-context extension adds another 100 billion, which extends the context length to 64k tokens.</p><p>Pretraining our smallest model, Olmicro 275M, takes about a day on a single eight-GPU NVIDIA B300 node. Training Olmicro 2.7B takes about a week on 16 such nodes.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/tDjONUwp0ifDmWDTqO53G.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/tDjONUwp0ifDmWDTqO53G.png\" alt=\"Architecture of each Olmicro model, showing layer stacks of recurrent Gated DeltaNet and full-attention layers for the five model sizes\"></a></p><p><em>The architecture of each Olmicro model. Dark teal represents recurrent Gated DeltaNet layers, and pink represents full-attention layers. Training token counts include pretraining, mid-training, and long-context extension.</em></p><p>Across all three training stages and five model sizes, we’re releasing 1,707 intermediate checkpoints, saved every 1,000 training steps (every 5,000 steps during long-context extension for models smaller than 2.7B). Researchers can use these checkpoints to investigate when particular capabilities emerge, resume training runs, or compare training methods from the same starting point.</p><h2>\n\t\n\t<span>\n\t\tHow Olmicro performs\n\t</span>\n</h2><p>We evaluated Olmicro alongside 37 other open base models on <a href=\"https://github.com/allenai/olmo-eval\">OlmoBaseEval</a>, the benchmark suite we introduced with Olmo 3 that covers multiple-choice questions, reading comprehension, math, and coding.</p><p>Olmicro is competitive with similarly sized models despite training on fewer tokens in many cases. For example, Olmicro 2.7B averages 56.5 across OlmoBaseEval’s five task clusters, roughly matching SmolLM3 3B at 56.7 while using less than half the training tokens (5.27 trillion versus 11.2 trillion). We also estimated training compute for non-distilled models with published token counts. In this comparison, only Falcon-H1 scored higher than Olmicro at a similar compute budget.</p><p>Training all five models with a consistent recipe also gives us insight into how performance scales. A trend line fitted to the results of the four smaller Olmicro models predicts the score of Olmicro 2.7B on OlmoBaseEval to within 0.3 points. This predictability makes Olmicro a useful testbed for small-scale experimentation.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u30IBttmNjAENwm4D7Ekf.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u30IBttmNjAENwm4D7Ekf.png\" alt=\"Chart of OlmoBaseEval average score versus model size for Olmicro, with a log-linear fit to the four smaller models extrapolated to the held-out 2.7B model\"></a></p><p><em>The solid line shows a log-linear fit to the four smaller Olmicro models. The dashed line extrapolates that fit to the held-out 2.7B model. Training budgets increase with model size.</em></p><p>We also examined the model sizes and compute budgets at which different capabilities begin to emerge. Many of the capabilities we measure are already evident at 275M parameters: our smallest model answers multiple-choice questions well above chance and solves math and coding problems on which older models like Pythia score at random chance or near zero.</p><p>Olmicro is particularly strong at reading comprehension and question answering. On OlmoBaseEval’s generative QA cluster, which includes reading comprehension, open-domain question answering, and commonsense tasks such as DROP, SQuAD, and CoQA, Olmicro matches or exceeds the best comparable open models at most sizes. Olmicro 2.7B scores 68.6, compared with 67.8 for SmolLM3 3B and 64.5 for Qwen2.5 3B.</p><p>While Olmicro trails some base models trained with a greater emphasis on math and code, our post-training experiments, described below, show that its math performance can be improved substantially with relatively little additional compute.</p><p>Olmicro also performs comparably to other open-model baselines on long-context tasks. At 32,768 tokens, the longest context length supported by all models in our comparison, Olmicro outperforms most similarly sized base models on HELMET, which evaluates realistic long-context tasks, and RULER, which tests capabilities such as retrieving information from long inputs.</p><h2>\n\t\n\t<span>\n\t\tHow Olmicro’s hybrid architecture reduces memory use\n\t</span>\n</h2><p>One of our goals with Olmicro was to make working with long documents more practical on hardware with limited GPU memory.</p><p>Standard transformers use full attention in every layer. To generate text efficiently, they maintain a key-value (KV) cache that stores representations of earlier tokens and grows with the length of the input. For long documents, this cache can consume a substantial amount of memory.</p><p>Olmicro builds on our Olmo Hybrid architecture, increasing the ratio of recurrent Gated DeltaNet layers to full-attention layers from 3:1 to 4:1. The recurrent layers maintain a fixed-size representation of earlier tokens, regardless of input length, while the full-attention layers allow tokens to attend directly to earlier tokens. As a result, only one in five layers requires a growing KV cache.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/hjImMsKNQkcLVN_zENYsY.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/hjImMsKNQkcLVN_zENYsY.png\" alt=\"Diagram of the repeating Olmicro block: four Gated DeltaNet layers followed by one full-attention layer\"></a></p><p><em>Olmicro repeats a block of four Gated DeltaNet layers followed by one full-attention layer. The recurrent layers maintain a fixed-size state, while the attention layers’ KV cache grows with context length.</em></p><p>At 65,536 tokens, we estimate that Olmicro 2.7B requires just 1.55 gibibytes (GiB) of context memory, roughly a fifth of what an equivalent all-attention model would require (7.50 GiB) and considerably less than SmolLM3 3B (4.50 GiB) or Llama 3.2 3B (7.00 GiB).</p><p>At 32,768 tokens, newer hybrid or sliding-window models such as Qwen3.5, Gemma 4, and Granite 4.0 H achieve higher aggregate long-context scores at similar or lower memory costs. However, Olmicro 2.7B outperforms Qwen3.5 4B and Gemma 4 E4B on long-document question answering and in-context learning, which measures how well models learn from examples provided in a prompt.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/5v-v89xkDs6XB6-7nOaBb.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/5v-v89xkDs6XB6-7nOaBb.png\" alt=\"Card reading 79% less context memory: estimated context memory at 65,536 tokens is 1.55 GiB for Olmicro 2.7B versus 7.50 GiB for a hypothetical all-attention 2.7B model\"></a></p><p>For Olmicro 2.7B, the memory required to track a full 65,536-token context is smaller than the memory occupied by the model’s weights. This makes working with long documents more feasible on laptops and consumer GPUs while reducing the memory needed to serve multiple long-context requests concurrently. Lower memory use per sequence can also leave room to generate more responses in parallel during reinforcement learning (RL), an advantage when training with limited GPU memory.</p><p>Olmicro’s recurrent layers offer another architectural benefit. Because they process tokens in sequence, we can eliminate explicit positional encodings, such as rotary positional encodings (RoPE), which conventional transformers often need to rescale when extending their context length. Without positional encodings to rescale, we can extend Olmicro’s context length while keeping the architecture unchanged across all three training stages. Thus, removing position encodings simplifies both the architecture and the methodology for long-context extension.</p><h2>\n\t\n\t<span>\n\t\tCapable starting points for post-training research\n\t</span>\n</h2><p>We also wanted to see how effectively small base models could be adapted to develop stronger reasoning capabilities. We experimented with post-training all five Olmicro models for mathematical reasoning using two approaches: reinforcement learning (RL) and supervised fine-tuning (SFT).</p><p>First, we experimented with applying RL directly to each base model, rewarding correct math answers without any prior instruction tuning. RL alone at least doubled accuracy on MATH-500 across all five model sizes in just 400 training steps. Larger Olmicro models consistently achieved higher MATH-500 scores following RL, as the chart below shows. Olmicro 2.7B improved from 37.4% to 77.3% on MATH-500, while its pass@1 accuracy on the challenging competition problems in AIME 2026 rose from 1.5% to 14.5%.</p><p>For models up to 1.4B parameters, these RL training runs finished in under seven hours on a single GPU node, making Olmicro a practical testbed for post-training research on modest compute budgets.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/KDQ9j8V2ZcXl3QVRhPB3F.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/KDQ9j8V2ZcXl3QVRhPB3F.png\" alt=\"Chart of MATH-500 accuracy before and after 400 RL steps for each Olmicro model size\"></a></p><p><em>Dark teal squares show base-model accuracy; pink squares show accuracy after 400 steps of RL directly from the base checkpoint, without SFT. For each model size, we show the run with the highest final MATH-500 accuracy. Evaluations use four samples per prompt, a 32,768-token response limit, temperature 1.0, and top-p 0.95. Responses reaching the token limit are scored as incorrect. The 275M and 450M runs filter constant-reward groups, and training prompt pools differ across sizes.</em></p><p>We also fine-tuned all five models on reasoning examples from <a href=\"https://huggingface.co/datasets/allenai/Dolci-Think-SFT-7B\">Dolci 3 Think SFT</a>, the dataset behind <a href=\"https://allenai.org/blog/olmo3\">Olmo 3</a>’s supervised reasoning training. Following fine-tuning, Olmicro 2.7B scores 35% on AIME 2026, approaching the performance of the larger Qwen3.5 4B (38.9%). We found that SFT performance generally improved with model size, although the 810M model outperforms the 1.4B model on several math benchmarks.</p><p>Together, these experiments demonstrate that even our smallest models provide capable starting points for post-training research. Researchers can use Olmicro to investigate how different training techniques affect reasoning capabilities or develop specialized models without the compute costs of working with much larger base models.</p><h2>\n\t\n\t<span>\n\t\tExplore Olmicro\n\t</span>\n</h2><p>Small-scale experiments are an important part of how we develop larger language models at Ai2. We’re incorporating improvements to the training recipe validated through Olmicro into upcoming Olmo training runs, and we plan to share more of our internal research artifacts, including scaling ladders like this one.</p><p>By opening the models, data, code, and intermediate checkpoints behind Olmicro, we hope to give more researchers the resources to conduct these kinds of experiments themselves. Whether you’re investigating how model capabilities develop, exploring new architectures or post-training techniques, or adapting a small language model for your own application, we invite you to build on Olmicro.</p><p>Read our <a href=\"https://allenai.org/papers/olmicro\">technical report</a> for the full experiments and evaluations, <a href=\"https://huggingface.co/collections/allenai/olmicro\">explore the Olmicro models on Hugging Face</a>, and <a href=\"https://github.com/allenai/olmicro\">access our training code on GitHub</a>.</p>",
+    "author": "Kyle Wiggers"
+  },
+  {
     "id": "aihot-20261130-techcrunch-ai-1977a61f",
     "title": "英伟达通过新增人手与追踪要求收紧芯片管控",
     "originalTitle": "Nvidia tightens chip controls with new hires and tracking requirements",
@@ -1105,6 +1206,40 @@
     ],
     "context": "围绕英伟达 AI 服务器如何出现在中国的报道持续受到关注，厂商出货流向成为焦点。",
     "contentHtml": "<p>Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.</p>"
+  },
+  {
+    "id": "aihot-20261130-hacker-news-top-f340a6ce",
+    "title": "Anthropic 密码分析成果论文标题泄露",
+    "originalTitle": "Cryptanalytic result from Anthropic: paper title leaked",
+    "author": "aklein",
+    "summary": "Anthropic 的一项密码分析研究成果论文标题提前泄露，成果本身尚未正式公开。相关讨论链接指向 The Guardian 报道与 Scott Aaronson 的博客文章，具体细节仍待官方披露。",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-11-30T15:41:36.000Z",
+    "fetchedAt": "2026-11-30T20:12:09.117Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "信息安全",
+      "人工智能",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Anthropic",
+      "密码分析",
+      "论文泄露",
+      "信息安全"
+    ],
+    "context": "AI 公司产出密码分析成果若属实将颇具分量，但目前仅有标题流出，信息有限。"
   },
   {
     "id": "aihot-20261130-eastmoney-724-04a6b184",
@@ -4306,40 +4441,6 @@
     "context": "回购股份用于注销将缩减股本，此类动向常被投资者视为股东回报与经营信心的信号。"
   },
   {
-    "id": "aihot-20261130-wscn-global-9ce04594",
-    "title": "全球股市强势延续：美股盘前存储芯片股走高，闪迪涨超6%，油涨金跌",
-    "originalTitle": "全球股市强势延续，美股盘前存储芯片股走高，闪迪涨超6%，油涨金跌",
-    "author": "李佳",
-    "summary": "全球股市延续强势行情，美股盘前存储芯片股集体走高，其中闪迪涨超6%。商品市场方面呈现油价上涨、黄金下跌的格局。",
-    "url": "https://wallstreetcn.com/articles/3786985",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-11-30T09:09:28.000Z",
-    "fetchedAt": "2026-11-30T09:23:40.322Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "宏观",
-      "市场政策",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "全球股市",
-      "美股盘前",
-      "存储芯片",
-      "大宗商品"
-    ],
-    "context": "盘前市场情绪快照，反映全球风险偏好与存储芯片板块热度，可作为当日盘中走势的参考信号。"
-  },
-  {
     "id": "aihot-20261130-hacker-news-top-6d464b9f",
     "title": "数独的隐藏规则",
     "originalTitle": "Sudoku's Hidden Rule",
@@ -4371,39 +4472,6 @@
       "博客"
     ],
     "context": "一篇登上 Hacker News 的小众谜题解析博文，适合对算法与求解思路感兴趣的开发者。"
-  },
-  {
-    "id": "aihot-20261129-simon-willison-c990ab2d",
-    "title": "Simon Willison 二度做客 Lenny's Podcast：编程已被解决，接下来怎么办？",
-    "originalTitle": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-    "summary": "Simon Willison 第二次做客 Lenny Rachitsky 的播客（11月16日录制），讨论编程代理普及过去一年来软件工程的变化。他认为资深工程师仍不可缺：判断该建什么、权衡取舍、保证性能与安全依旧是工程师职责，唯一在逐渐淡出的只是动手敲代码的能力。",
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-11-29T23:58:09.000Z",
-    "fetchedAt": "2026-11-30T00:08:09.077Z",
-    "score": 57,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI 编程",
-      "行业观点",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Simon Willison",
-      "播客访谈",
-      "编程代理",
-      "软件工程"
-    ],
-    "context": "编程代理正重塑软件工程分工，一线实践者 Willison 对工程师角色走向的判断具有行业参考价值。",
-    "contentHtml": "<p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p>\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>\n<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>\n<blockquote>\n<p>There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>\n<p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.</p>\n</blockquote>\n<p>We covered a whole lot of ground in the episode. Here's <a href=\"https://www.youtube.com/watch?v=izuAcwXLDso\">the YouTube version</a>:</p>\n<p><lite-youtube videoid=\"izuAcwXLDso\" js-api=\"js-api\"\n  title=\"Coding is solved: Now what do we do?\"\n  playlabel=\"Play: Coding is solved: Now what do we do?\"\n> </lite-youtube></p>\n\n<p>Here's a Claude-assisted index of other interesting topics we covered:</p>\n<ul>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=437s\">7:17</a> AI mania</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=660s\">11:00</a> The game that got fun overnight</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=873s\">14:33</a> Maybe robots don't need world models</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1035s\">17:15</a> Finding the beep in the box</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1694s\">28:14</a> The default moat is gone</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2058s\">34:18</a> Deep Blue: it doesn't get easier, you just get faster</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2230s\">37:10</a> The job is management now</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2426s\">40:26</a> Has any career been upended this quickly?</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2673s\">44:33</a> OpenAI accidentally hacking Hugging Face</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2965s\">49:25</a> The million fridges problem</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3179s\">52:59</a> The Challenger disaster that didn't happen: prompt injection</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3889s\">1:04:49</a> Agents don't have agency</li>\n</ul>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/prompt-injection\">prompt-injection</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/deep-blue\">deep-blue</a>, <a href=\"https://simonwillison.net/tags/november-2025-inflection\">november-2025-inflection</a></p>"
   },
   {
     "id": "aihot-20261129-hacker-news-top-ae5b6d4e",
@@ -4936,70 +5004,5 @@
       "GitHub Issues"
     ],
     "context": "配额消耗直接关系开发者的用量成本与额度规划，这一用量异常问题已成为社区热议话题。"
-  },
-  {
-    "id": "aihot-20261128-hacker-news-top-e92e4c13",
-    "title": "PocketBase 已迁出 GitHub",
-    "originalTitle": "PocketBase has moved off GitHub",
-    "author": "p2detar",
-    "summary": "开源项目 PocketBase 已迁出 GitHub，项目方通过 GitHub issue #7872 公布了这一变动。该消息在 Hacker News 引发社区讨论，目前获得 119 分与 48 条评论。",
-    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-11-28T22:12:15.000Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "PocketBase",
-      "GitHub",
-      "开源",
-      "代码托管"
-    ],
-    "context": "热门开源项目整体迁出 GitHub 的情况并不多见，这一动向牵动社区对代码托管平台依赖的关注。"
-  },
-  {
-    "id": "aihot-20261127-rust-blog-ea977563",
-    "title": "Rust 1.100.1 点版本发布：修复 Iterator impl 推断回归",
-    "originalTitle": "Announcing Rust 1.100.1",
-    "author": "The Rust Release Team",
-    "summary": "Rust 团队发布 1.100.1 点版本，修复了部分类型未被推断为具有 Iterator impl 的回归问题。此次修复通过回退 Rust 1.100.0 中对 Iterator 不稳定 const 版本的改动实现，该改动本无法被稳定代码使用，却意外影响了部分类型的推断。已通过 rustup 安装的用户执行 rustup update stable 即可升级。",
-    "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-    "source": "Rust Blog",
-    "publishedAt": "2026-11-27T00:00:00.000Z",
-    "score": 63,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "Rust & 系统编程",
-      "开源生态",
-      "Rust & 系统"
-    ],
-    "region": [
-      "工程与开源",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "开源",
-      "Rust",
-      "版本发布",
-      "Bug修复",
-      "rustup"
-    ],
-    "context": "官方快速跟进的点版本，修复上一版引入的推断回归，使用 1.100.0 的开发者建议尽快升级。",
-    "contentHtml": "<p>The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.</p><p>If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as:</p><pre><code><span><span>$</span><span> rustup update stable</span></span></code></pre><p>If you don't have it already, you can get <a href=\"https://www.rust-lang.org/install.html\"><code>rustup</code></a> from the appropriate page on our website.</p><p>If you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel (<code>rustup default beta</code>) or the nightly channel (<code>rustup default nightly</code>). Please <a href=\"https://github.com/rust-lang/rust/issues/new/choose\">report</a> any bugs you might come across!</p><h2>\nWhat's in 1.100.1</h2><p>Rust 1.100.1 fixes a <a href=\"https://github.com/rust-lang/rust/issues/166229\">regression where some types were not inferred as having <code>Iterator</code> impls</a>.</p><p>We reverted a change to the unstable <code>const</code> version of <code>Iterator</code> in Rust 1.100.0,\nwhich cannot actually be used by stable code, but accidentally prevented some types\nwith valid <code>Iterator</code> impls from being seen as actually implementing <code>Iterator</code>.</p><h3>\nContributors to 1.100.1</h3><p>Many people came together to create Rust 1.100.1. We couldn't have done it without all of you. <a href=\"https://thanks.rust-lang.org/rust/1.100.1/\">Thanks!</a></p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>Rust 团队发布了 Rust 的一个新的小版本：1.100.1。Rust 是一门赋能每个人构建可靠且高效软件的编程语言。</p><p>如果你已通过 rustup 安装了之前的 Rust 版本，获取 Rust 1.100.1 只需执行如下命令：</p><pre><code><span><span>$</span><span> rustup update stable</span></span></code></pre><p>如果你还没有安装过，可以从我们网站的相应页面获取 <a href=\"https://blog.rust-lang.org/%22https://www.rust-lang.org/install.html/%22\"><code>rustup</code></a>。</p><p>如果你愿意通过测试未来的版本来帮助我们，可以考虑在本地更新为使用 beta 通道（<code>rustup default beta</code>）或 nightly 通道（<code>rustup default nightly</code>）。如果遇到任何 bug，请向我们 <a href=\"https://blog.rust-lang.org/%22https://github.com/rust-lang/rust/issues/new/choose/%22\">报告</a>！</p><h2>\\n1.100.1 的新内容</h2><p>Rust 1.100.1 修复了一个 <a href=\"https://blog.rust-lang.org/%22https://github.com/rust-lang/rust/issues/166229/%22\">回归问题：某些类型未被推断为拥有 <code>Iterator</code> 实现</a>。</p><p>我们回退了 Rust 1.100.0 中对 <code>Iterator</code> 的不稳定 <code>const</code> 版本所做的一项更改，该版本实际上无法被稳定代码使用，但却意外地导致一些拥有有效 <code>Iterator</code> 实现的类型无法被视为真正实现了 <code>Iterator</code>。</p><h3>\\n1.100.1 的贡献者</h3><p>许多人齐心协力共同打造了 Rust 1.100.1。没有大家的参与，我们不可能做到这一切。<a href=\"https://blog.rust-lang.org/%22https://thanks.rust-lang.org/rust/1.100.1//%22\">感谢！</a></p><p>\"]}</p>"
   }
 ]
