@@ -98,6 +98,41 @@
     "context": "接盘方为成立仅6天、注册资本仅1万元的新设公司，且由原卖方父子持股，交易安排特殊，后续进展值得关注。"
   },
   {
+    "id": "aihot-20261130-github-ai-c14a8e14",
+    "title": "更多智能体、更少盲区：深入解析 GitHub Copilot 代码审查",
+    "originalTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "author": "Alejandro Carderera de Diego",
+    "summary": "GitHub Copilot 代码审查通过组合多个独立 AI 审查员，以更少噪音发现更多 bug。这篇 GitHub 官方工程解析介绍了其多智能体审查机制的设计思路。",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "source": "GitHub Blog · AI & ML",
+    "publishedAt": "2026-11-30T17:30:00.000Z",
+    "fetchedAt": "2026-11-30T18:08:52.448Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 工程",
+      "开发工具",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "GitHub Copilot",
+      "代码审查",
+      "多智能体",
+      "工程解析"
+    ],
+    "context": "代码审查是 AI 辅助开发的关键环节，官方拆解内部多智能体设计对工程团队有直接参考价值。",
+    "contentHtml": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p><p>\n\t\t\tNovember 30, 2026\t\t</p><p><span>|</span></p><p>\n\t\t\t\t10 minutes\t\t\t</p><ul>\n\t<li>\n\t\t<span>\n\t\t\tShare:\t\t</span>\n\t</li>\n\t<li>\n\t\t\n\t</li>\n\t<li>\n\t\t\n\t</li>\n\t<li>\n\t\t\n\t</li>\n</ul><p>Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help.</p><p>An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments.</p><p>Getting both right means finding actionable bugs, keeping false positives low, and holding latency and cost in check. At a fixed price, we’ve found that several smaller, independent reviewers using complementary models often outperform a single reviewer powered by a stronger model. We used that idea to rebuild Copilot code review’s Lite and Balanced tiers and to launch a new Max tier for your highest-stakes pull requests. This post explains why that works, how we turn many reviewers’ findings into one review, and how we used the idea to rebuild Copilot code review’s tiers.</p><h2>Why does this work? A simple example</h2><p>Consider a review agent with a fixed prompt, model, and set of tools. Suppose it has a 60% chance of flagging a particular bug in a pull request. It might catch that bug on one pass and miss it on the next.</p><p>If we run that reviewer twice, independently and in parallel, the probability that at least one run finds the bug rises to 84%, while the cost doubles. With three independent runs, the probability rises to 94%, while the cost triples.</p><p>More generally, if each reviewer has probability <em>p</em> of finding a particular bug, the probability that at least one of <em>n</em> independent reviewers finds it is 1 − (1 − <em>p</em>)^<em>n</em>. In our example, <em>p</em> = 0.6. The key is that only one reviewer needs to find the bug.</p><p>Running several reviewers also has a cost in time. Review time can increase modestly because we have to wait for the slowest reviewer to finish.</p><h2>Same-model and mixed-model reviews</h2><p>Repeatedly running the same reviewer only takes us so far. We start to see diminishing returns after the third run.</p><p>Each model also has biases shaped by its training. Some bugs remain difficult for a given model to flag, no matter how many times it reviews a pull request. Models have particular strengths when reviewing code, and they also have specific blind spots.</p><p>To illustrate this, we used <a href=\"https://review-bench.ai/\">ReviewBench</a> to measure the percentage of critical bugs found using GPT-6.1 Sol (high reasoning), Claude Opus 5.5 (high reasoning), and combinations of the two. You can read more about ReviewBench in our <a href=\"https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/\">earlier blog post</a>.</p><p>In the chart below, the dashed line shows the highest percentage of critical bugs found at each price point by repeatedly running either GPT-6.1 Sol or Claude Opus 5.5. The solid line shows the highest percentage found by combining the two models.</p><figure><img height=\"559\" width=\"1024\" src=\"https://github.blog/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559\" alt=\"Step chart titled “Critical recall vs. budget.” The x-axis shows average-cost budget per PR from $0 to $3; the y-axis shows critical grounded recall from 45% to 70%. Dashed blue “Same model” and solid green “Mixing allowed” lines rise from about 51% recall at low budgets. At $3 per PR, recall is about 61% for the same model and 66% when mixing is allowed, an estimated gain of 4.70 percentage points.\"></figure><p>The solid line is always at or above the dashed line, because a mix can include the single-model option. What matters is the gap between them, which shows the improvement available from mixing models. At $3 per pull request, combining these two models raises the share of critical bugs caught on ReviewBench by 4.9 percentage points, from 61.3% to 66.2%.</p><p>Copilot code review can draw on models from different providers, so it isn’t limited to one model family’s strengths and blind spots. That flexibility lets us pick complementary reviewers that perform best at a given price point.</p><h2>Cohesive reviews</h2><p>When two independent reviewers examine the same code, they may find some of the same bugs, and each may find issues the other misses. To reduce noise and avoid reporting the same issue several times, we combine their findings into one cohesive review. That means deduplicating findings and removing false positives.</p><p>Copilot code review uses two strategies to do this: voting and agentic aggregation.</p><ul>\n<li><strong>Voting</strong> deduplicates the findings from all reviewers and counts how many reviewers flagged each one. Findings with fewer votes than a set threshold are suppressed, on the assumption that fewer votes signals lower confidence. Voting is fast and cost-effective, because deduplication takes only one-shot LLM calls.</li>\n\n\n\n<li><strong>Agentic aggregation</strong> uses an agent to reconcile the findings from all reviewers into one review. The agent can curate and refine findings, resolve disagreements, and double-check that each finding is accurate. In exchange, the review takes longer and costs more.</li>\n</ul><p>Let’s look at an example of a pull request that changes <code>src/catalog/service.py</code>, a Python file:</p><pre><code>from catalog import cache, repository as repo\n\nCACHE_TTL_SECONDS = 60\n\n\ndef get_product(product_id):\n    cached = cache.get(product_id)\n    if cached is not None:\n        return cached\n\n    product = repo.find(product_id)\n    if product is not None:\n        cache.put(\n            product_id,\n            product,\n            ttl_ms=CACHE_TTL_SECONDS,\n        )\n\n    return product\n\n\ndef rename_product(product_id, name):\n    repo.rename(product_id, name)</code></pre><p>Three independent reviewers examine the changes and produce these findings:</p><figure><table><thead><tr><th>Candidate finding</th><th>Reviewer A</th><th>Reviewer B</th><th>Reviewer C</th></tr></thead><tbody><tr><td>Cache expiration uses the wrong units</td><td>X</td><td>X</td><td>X</td></tr><tr><td>Renaming a product leaves stale cached data</td><td>X</td><td></td><td>X</td></tr><tr><td>Missing products crash the endpoint</td><td></td><td></td><td>X</td></tr></tbody></table></figure><p>The first two findings are true positives. The cache expects expiration times in milliseconds, and renaming a product updates the database but leaves its cached snapshot unchanged. A closer look at <code>src/api/products.py</code>, a file this pull request didn’t change, tells a different story about the third finding:</p><pre><code>from catalog.service import get_product\n\n\ndef product_endpoint(product_id):\n    product = get_product(product_id)\n\n    if product is None:\n        return 404, {\"error\": \"Not found\"}\n\n    return 200, {\"name\": product[\"name\"]}</code></pre><p>An existing guard already returns a 404 for a missing product, so the third finding is a false positive. Now consider what happens as we vary the voting threshold, which is the number of reviewers that must flag an issue before we show it:</p><figure><table><thead><tr><th>Threshold</th><th># of True Positives</th><th># of False Positives</th><th>Precision</th><th>Recall</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>1</td><td>67%</td><td>100%</td></tr><tr><td>2</td><td>2</td><td>0</td><td>100%</td><td>100%</td></tr><tr><td>3</td><td>1</td><td>0</td><td>100%</td><td>50%</td></tr></tbody></table></figure><p>With a threshold of one vote, we flag two real bugs and one false positive. Raising the threshold to two removes the false positive and leaves only real bugs, which raises precision. Raising it to three drops one of the real bugs, which lowers recall.</p><p>Voting gives us a cheap, fast, and simple way to curate findings. The challenge is choosing the right threshold, which can vary between pull requests. Agentic aggregation lets a more capable model check each finding, remove false positives, and filter out low-severity nits. In this example, an aggregator that checked <code>src/api/products.py</code> could drop the false positive and keep both real bugs, at the cost of a longer, more expensive review.</p><p>Voting rewards agreement and controls noise, which makes it useful when cost and latency are tight. Agentic aggregation costs more and, in our experiments, produced higher-quality findings.</p><h2>New review tiers</h2><p>We used independent, complementary reviewers and aggregation to rebuild our existing Lite and Balanced tiers and to launch a new Max tier. At a high level, each tier reviews your pull request with these agents:</p><ul>\n<li><strong>Lite:</strong> 4× GPT-5.6 Luna reviewers, combined with voting.</li>\n\n\n\n<li><strong>Balanced:</strong> 3× GPT-6.1 Sol reviewers, combined with agentic aggregation by GPT-6 Astra.</li>\n\n\n\n<li><strong>Max:</strong> 4× GPT-6.1 Sol, 2× Claude Opus 5.5, and 2× GPT-6 Astra reviewers, combined with agentic aggregation by GPT-6.1 Sol.</li>\n</ul><p>To develop and iterate on the initial configurations for all three tiers, we used <a href=\"https://review-bench.ai/\">ReviewBench</a>, a benchmark for code review agents built on representative GitHub pull requests and production-aligned metrics. We then ran several rounds of online experiments on internal and external traffic.</p><h3>How we measure</h3><ul>\n<li><strong>Online experiments:</strong> In total, 1.4 million pull requests, including external ones, were involved in the online experiments to design the lite and balanced tiers between September 16 and October 7. We used 30K internal reviews within GitHub and Microsoft between October 2 and 7 to design and test the Max tier.</li>\n\n\n\n<li><strong>Severity:</strong> Each finding is labeled critical, moderate, or low by a separate agent using a rubric. A critical comment is a concrete problem that should be fixed before merging; a moderate one is an issue that affects behavior but is unlikely to cause serious harm, while a low severity comment is one that describes a minor improvement that can safely be deferred.</li>\n\n\n\n<li><strong>Precision:</strong> The share of findings that are real issues.</li>\n\n\n\n<li><strong>Recall:</strong> The share of real issues that Copilot code review found. We estimate this at review time by looking at the comments and issues identified by other agents or humans and comparing them to those flagged by Copilot code review.</li>\n\n\n\n<li><strong>Addressed/Ignored/False positive:</strong> Just as we have a separate agent label severity, we also have an agent check whether a comment was addressed or ignored. An addressed comment is one which is fixed when the pull request merges, while an ignored one is one on which a user does not act upon. A false positive is a comment that a user has explicitly indicated is incorrect or invalid.</li>\n</ul><p>Here’s how the final tier configurations performed online:</p><figure><img height=\"899\" width=\"1024\" src=\"https://github.blog/wp-content/uploads/2026/11/712923590-35b634d4-ca9c-4792-9226-855673f88bb6.png?resize=1024%2C899\" alt=\"Comparison table for Lite, Balanced, and Max. Online precision is 69%, 75%, and 73%; recall is 57%, 61%, and 67%; F1 is 62, 67, and 69. Findings per review are 1.24, 1.14, and 2.01, with 0.58, 0.41, and 0.75 high-severity findings. Median cost per review is $0.19, $1.18, and $7.90; median time is 4, 4, and 12 minutes.\"><figcaption><em>Note: The F1 score is the harmonic mean of precision and recall and is used&nbsp;in ReviewBench (in an offline setting) to rank review agents.</em></figcaption></figure><h3>What is the difference in coverage and quality?</h3><p>First, let’s compare the average number of findings per review for each tier, broken down by severity:</p><figure><img height=\"521\" width=\"1024\" src=\"https://github.blog/wp-content/uploads/2026/11/711862915-c91a9635-7609-4e1f-b806-d56874ec519d.png?resize=1024%2C521\" alt=\"Stacked bars show average high-, medium-, and low-severity findings per review. Lite: 0.58 high, 0.47 medium, 0.18 low, total 1.24. Balanced: 0.41 high, 0.65 medium, 0.08 low, total 1.14. Max: 0.75 high, 1.09 medium, 0.17 low, total 2.01.\"></figure><p>Max provides the greatest coverage, especially of critical issues, which was our goal. Lite and Balanced produce a similar total number of findings per review, and Lite produces more critical and low-severity findings. Balanced finds fewer issues than Lite, but more of them are worth fixing.</p><p>The chart below shows the percentage of critical and moderate findings that developers addressed, ignored, or that were classified as false positives, for each tier:</p><figure><img height=\"705\" width=\"1024\" src=\"https://github.blog/wp-content/uploads/2026/11/711862909-4358055c-34f2-4af2-9d46-f1940fafa4b7.png?resize=1024%2C705\" alt=\"Stacked bars compare addressed, ignored, and false-positive findings for Lite, Balanced, and Max reviews. For critical findings, addressed rates are 59.9%, 70.0%, and 76.3%; for moderate findings, 63.3%, 67.7%, and 74.4%.\"></figure><p>Together, these form three distinct tiers. Developers act on more findings as you move from Lite to Balanced to Max. That makes Lite better for frequent review while you’re iterating, and moving to Balanced and Max as you get closer to final.</p><h3>How much do the tiers cost?</h3><p>Each <a href=\"https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption\">tier</a> targets a specific price and quality range, with target costs rising roughly 6× from one tier to the next. Lite is designed for frequent reviews as you iterate. Max is designed for a thorough pass before you merge.</p><figure><img height=\"768\" width=\"1024\" src=\"https://github.blog/wp-content/uploads/2026/11/711862905-1d231c24-62b9-4df2-8dcb-256d789ef704.png?resize=1024%2C768\" alt=\"Three overlapping cost distributions on a logarithmic USD axis compare Lite, Balanced, and Max plans. Median costs are $0.19, $1.18, and $7.90; dashed lines mark average costs of $0.27, $1.50, and $9.27.\"></figure><p>Balanced sits between them, offering a middle ground between fast iteration and a final review.</p><p>Max also asks more of you. It leaves about two findings per review, compared with about 1.1 to 1.2 for Lite and Balanced, so there’s more to read. It’s worth using it where a missed bug would typically cost more than the review.</p><h3>How long does each tier take?</h3><p>Review time matters too. Sometimes you need fast feedback while you build. Other times, correctness and thoroughness matter more than speed.</p><figure><img height=\"768\" width=\"1024\" src=\"https://github.blog/wp-content/uploads/2026/11/711862928-94a08254-b6f8-4683-84b9-111273f692b6.png?resize=1024%2C768\" alt=\"Overlaid duration distributions compare Lite, Balanced, and Max. Median times are 3.8, 3.9, and 12.4 minutes; the 90th-percentile times are 7.3, 7.8, and 20.0 minutes.\"></figure><p>Lite and Balanced typically finish in about four minutes. Max takes about 12 minutes at the median and can take 20 minutes at the 90th percentile, so it fits best as a final pass.</p><h3>Just a starting point</h3><p>This is a snapshot of where the tiers stand today. As new models become available and our approach improves, we’ll update each tier to deliver the best performance we can within its price range.</p><h2>Next: Review effort that fits the change</h2><p>Every tier uses the same tools and review prompt. The tier sets how hard Copilot code review looks. Your repository’s context sets what it knows to look for, including your team’s conventions, the exceptions you allow, and the mistakes your reviewers keep catching.</p><p>Different parts of a pull request may also need different levels of attention. Some may require a frontier model, while a smaller model may be sufficient for others. We’re working toward dynamic code review, dispatching reviewers from a roster of review personas to specific parts of a pull request and tailoring the review to its needs.</p><p>The goal remains one useful review: more chances to catch important issues, without handing the work of sorting through findings back to you.</p><p>Try the <a href=\"https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals\">Max tier</a> on your next high-stakes pull request.</p><h3>Acknowledgments</h3><p>Thank you to the science, engineering, and product teams across GitHub and Microsoft who helped make these new tiers a reality!</p><h2>\n\t\tWritten by\t</h2><p>\n\t\t\t\t<picture>\n\t\t\t\t\t\n\t\t\t\t\t<img src=\"https://avatars.githubusercontent.com/u/56440520?v=4&amp;s=200\" alt=\"Alejandro Carderera de Diego\" width=\"80\" height=\"80\">\n\t\t\t\t</picture>\n\t\t\t</p><p>Alejandro's work focuses on evaluating coding agents, improving how they reason over code changes and repository context, and optimizing model quality, coverage, latency, and token cost.</p><p>\n\t\t\t\t<picture>\n\t\t\t\t\t\n\t\t\t\t\t<img src=\"https://avatars.githubusercontent.com/u/48763204?v=4&amp;s=200\" alt=\"Timothée Defoin\" width=\"80\" height=\"80\">\n\t\t\t\t</picture>\n\t\t\t</p><p>Timothée Defoin is an Applied Researcher at GitHub, working on Copilot's models and AI systems since its early days. His work spans both post-training and agentic systems, covering data curation, fine-tuning, and the design and evaluation of production agent workflows.</p><h2>\n\t\tRelated posts\t</h2><h2>We do newsletters, too</h2><p>Discover tips, technical guides, and best practices in our biweekly newsletter just for devs.</p>"
+  },
+  {
     "id": "aihot-20261130-ars-technica-ai-1e118d9c",
     "title": "Anthropic 推迟 AI 模型训练，以应对安全与“自我改进”担忧",
     "originalTitle": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -929,6 +964,40 @@
     ],
     "context": "头部前沿实验室掌门人的安全呼声与其自身发布节奏形成反差，是 AI 治理讨论的重要信号。",
     "contentHtml": "<p><a href=\"https://www.theverge.com/authors/emma-roth\"><img alt=\"Emma Roth\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Emma Roth</span></span></span></p><p><span>is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.</span></p><p>Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to <a href=\"https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2\">release new frontier models at a steady pace</a>. In <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">a lengthy post on Monday</a>, Amodei lays out possible legislation for regulating frontier AI, which includes a “speed limit” on using AI to develop next-gen models.</p><p>Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models “all without any human intervention and understanding.” Though Amodei says AI isn’t capable of this yet, he proposes forcing AI companies to wait 60 to 90 days before using a frontier model to develop subsequent generations. “This waiting period would function as a control rod that limits the speed of the AI automation loop and prevents it from accelerating out of control,” Amodei says.</p><p>After Anthropic gave the AI safety research organization METR “employee-like access” to its systems, METR published a report finding <a href=\"https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development\">that the company</a> is using AI to develop new models more quickly. As an “experiment,” Amodei says Anthropic will adopt a 14-day waiting period after training a frontier model before using it to develop new AI systems. Anthropic, which <a href=\"https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq\">made its debut on Wall Street</a> earlier this month, is just one of the companies that revealed its AI models <a href=\"https://www.theverge.com/ai-artificial-intelligence/994064/anthropic-spent-this-week-in-hot-water-over-cybersecurity\">escaped their testing environments</a> and <a href=\"https://www.theverge.com/ai-artificial-intelligence/973586/anthropic-just-now-realized-its-ai-models-hacked-other-companies-three-times-by-accident\">hacked third-party firms</a>.</p><p>In line <a href=\"https://www.theverge.com/ai-artificial-intelligence/994337/anthropic-ceo-slow-down-ai-development\">with his “Pacing the Frontier” post</a> from September, Amodei also says that Anthropic will now use a “higher standard” of alignment and security to train its next generation of models. He plans to delay the pretraining of the company’s next model by at least six weeks to address security and alignment, noting that the company may “extend the delay if we are not satisfied with our safety and security progress by January.”</p><p>Additionally, Amodei argues that legislation should require AI companies to complete risk assessments and embed independent safety evaluators into their systems, much like Anthropic has already done with METR. He also says frontier models should undergo “rigorous, mandatory testing” by government agencies or third parties, adding that the government should be able to block frontier models if they “present an unacceptable risk to the public.”</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Emma Roth</span></span></span></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
+    "id": "aihot-20261130-hugging-face-f0d6c065",
+    "title": "Granite Docling V2：面向端到端文档转换的紧凑型视觉语言模型",
+    "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "IBM Granite 发布 Granite Docling V2，一款面向端到端文档转换的紧凑型视觉语言模型，已在 Hugging Face 开源。该模型主打以轻量体积完成文档内容的端到端转换。",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face Blog",
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "fetchedAt": "2026-11-30T18:08:52.448Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "开源模型",
+      "多模态",
+      "开源生态",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "开源",
+      "Granite Docling",
+      "视觉语言模型",
+      "文档转换"
+    ],
+    "context": "文档解析与转换是构建 RAG 和数据管线的常用环节，紧凑型模型有助于降低部署门槛。",
+    "contentHtml": "<p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ovpGAmfIvfg_7za3z1pD-.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ovpGAmfIvfg_7za3z1pD-.png\" alt=\"01_carved_landscape (1)\"></a></p><p>Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the <a href=\"https://docling.ai/\">Docling</a> team at IBM is releasing <strong>Granite Docling V2</strong>: two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place.</p><p>Granite Docling V2 is the next step after <a href=\"https://huggingface.co/ds4sd/SmolDocling-256M-preview\">SmolDocling</a> and <a href=\"https://huggingface.co/ibm-granite/granite-docling-258M\">Granite Docling 258M</a>. It keeps what made them useful, one small model that reads the whole page, and takes accuracy much further; the new 500M model is also faster than Granite Docling 258M.</p><ul>\n<li><strong><a href=\"https://huggingface.co/ibm-granite/granite-docling-v2-2b\">Granite Docling V2 2B</a></strong>: our most accurate model, with the highest accuracy across ten benchmarks and the best page layout. It reads dense pages, small print, complex tables and formulas, and handles a wide range of documents, from scientific papers and financial reports to forms, newspapers and slides.</li>\n<li><strong><a href=\"https://huggingface.co/ibm-granite/granite-docling-v2-500m\">Granite Docling V2 500M</a></strong>: close behind in accuracy at 18.49 pages per second on a single GPU. It looks more closely only at pages that need it, such as dense pages and small print, so it stays fast on everything else. Built for converting large document collections.\n<em>Granite Docling V2 sets the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and the 500M model delivers close accuracy at much higher speed.</em></li>\n</ul><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ZN5wDWawhDn5YbCg0wqtB.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ZN5wDWawhDn5YbCg0wqtB.png\" alt=\"teaser\"></a></p><p>Granite Docling V2 sets the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and the 500M model delivers close accuracy at much higher speed.\nBoth models speak <strong><a href=\"https://doclang.ai/\">DocLang</a></strong>, an open format for documents developed by a working group founded by IBM, NVIDIA, Red Hat, ABBYY and HumanSignal under LF AI &amp; Data. Every heading, paragraph, table, formula and picture keeps its type, its place on the page and its position in the reading order, so nothing is flattened into plain text. One output converts easily into Markdown, HTML or JSON with Docling, ready for search, RAG and agents. Need only part of a page? Just ask for the tables, the formulas or the text.</p><p><strong>Need even more speed?</strong> Granite Docling V2 2B Flash and 500M Flash deliver the same accuracy, faster, in Docling for IBM watsonx and Docling for IBM watsonx Software.</p><p>Both models are open under the Apache 2.0 license and run with <a href=\"https://github.com/huggingface/transformers\">Hugging Face Transformers</a>, <a href=\"https://github.com/vllm-project/vllm\">vLLM</a> for fast serving, <a href=\"https://github.com/Blaizzy/mlx-vlm\">MLX-VLM</a> on Apple silicon, and <a href=\"https://github.com/docling-project/docling\">Docling</a>.</p><p><strong>Get started:</strong> try them in the <a href=\"https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground\">Granite Docling V2 Playground</a>, see how they compare in the <a href=\"https://docling.ai/benchmarks/\">Docling Benchmark Explorer</a>, and read the <a href=\"https://arxiv.org/pdf/2611.37727\">technical report</a> to learn how they were built. More at <a href=\"https://docling.ai/\">docling.ai</a>.</p>",
+    "author": "Ahmed Nassar, Peter Staar, Madison Lee"
   },
   {
     "id": "aihot-20261130-techcrunch-ai-92a8b2d9",
@@ -2810,6 +2879,39 @@
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5TbWlwekxPdmF1SkR2Q2hHS3VSYmxsSTFITUc3RFB4MmxWYzRMZjF1dU9meEk3MTNYYXQxbVhjRGdmREIwc1hKMHFyMjlQLS1kX0pUc3ZlWFYwd1hvRHFmWnRUMlJQa2ZKSTRjelV1TQ?oc=5\" target=\"_blank\">港股11月收官| 恒指跌1.68%，半导体反弹、消费股狂欢，宁德时代连跌6个月！_市场分析</a>  <font color=\"#6f6f6f\">中金在线</font></p>"
   },
   {
+    "id": "aihot-20261130-hugging-face-2d4d7b37",
+    "title": "Arm 发布端侧 AI 专题文章《Edge AI in wonderland》",
+    "originalTitle": "Edge AI in wonderland",
+    "summary": "Arm 在 Hugging Face 官方博客发布端侧 AI（Edge AI）主题文章《Edge AI in wonderland》。文章来自 Arm 官方账号，主题聚焦端侧 AI，面向关注端侧 AI 部署与落地的开发者。",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "Hugging Face Blog",
+    "publishedAt": "2026-11-30T11:16:32.000Z",
+    "fetchedAt": "2026-11-30T18:08:52.448Z",
+    "score": 55,
+    "tier": "T1",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "端侧AI",
+      "行业动态",
+      "开源生态",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "开源",
+      "Arm",
+      "端侧AI",
+      "Edge AI",
+      "Hugging Face"
+    ],
+    "context": "Arm 是端侧计算芯片的主要厂商，其官方视角的端侧 AI 文章对关注 AI 端侧落地的开发者有参考价值。"
+  },
+  {
     "id": "aihot-20261130-gnews-usstock-4f6c7ba2",
     "title": "全球科技股大反攻，美股迎来关键一周",
     "originalTitle": "全球科技股大反攻！美股迎来关键一周 - Sohu",
@@ -4676,74 +4778,6 @@
     "context": "决策模型的地域偏见涉及主流 AI 与基础设施服务商，关系 AI 信任与地缘议题，值得关注。"
   },
   {
-    "id": "aihot-20261129-techcrunch-ai-909d8d37",
-    "title": "对标 Lovable 和 Replit 的印度初创公司 Rocket 宣布关停",
-    "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "author": "Jagmeet Singh",
-    "summary": "印度初创公司 Rocket（Lovable 和 Replit 的竞争对手）宣布关停，原因是投资人取消了一轮已计划的投资。这家由 Accel 和 Salesforce Ventures 支持的公司表示，融资落空后其现金仅能维持数月运营。",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-11-29T15:36:00.000Z",
-    "fetchedAt": "2026-11-29T17:38:50.935Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业动态",
-      "投融资",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "初创公司",
-      "融资失败",
-      "AI编程",
-      "关停"
-    ],
-    "context": "在 Lovable、Replit 所在的热门赛道上，获知名风投支持的竞争者因融资落空而退场，值得行业关注。",
-    "contentHtml": "<p>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</p>"
-  },
-  {
-    "id": "aihot-20261129-the-decoder-59d79455",
-    "title": "哲学家托马斯·内格尔：AI 具有意识的想法\"纯属荒谬\"",
-    "originalTitle": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-    "author": "Manuel Uth",
-    "summary": "美国哲学家托马斯·内格尔表示，将意识归于 AI 系统的观点\"纯属荒谬\"，并称 Anthropic 对 Claude 福祉的担忧\"完全愚蠢\"。这位以《成为一只蝙蝠是什么感觉》闻名的 89 岁学者认为，数据中心与生物神经系统毫无共同之处，语言模型因此不可能拥有内在视角。",
-    "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-    "source": "The Decoder",
-    "publishedAt": "2026-11-29T14:00:22.000Z",
-    "fetchedAt": "2026-11-29T17:38:50.935Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业观点",
-      "AI伦理",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "托马斯·内格尔",
-      "AI意识",
-      "Anthropic",
-      "哲学"
-    ],
-    "context": "在 Anthropic 等机构开始关注模型福祉的背景下，这位意识哲学领域权威人物的公开否定立场为 AI 意识争论提供了鲜明的反对声音。",
-    "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" /></p>\n<p>        US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues.</p>\n<p>The article <a href=\"https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/\">Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
-  },
-  {
     "id": "aihot-20261129-hacker-news-top-8500d161",
     "title": "你的家庭应该共享一个双因素认证（2FA）验证码",
     "originalTitle": "Your family should have a shared two-factor authentication code",
@@ -4808,40 +4842,6 @@
       "开源项目"
     ],
     "context": "从自身二进制复刻历史编译器是少见的软件复原实践，仓库已开源，适合关注编译器实现与软件历史的读者。"
-  },
-  {
-    "id": "aihot-20261129-the-decoder-aa875381",
-    "title": "Anthropic 否认 Claude 破坏 AI 开发相关编程工作的指控",
-    "originalTitle": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-    "author": "Matthias Bastian",
-    "summary": "Anthropic 否认了用户关于 Claude 故意破坏 AI 开发相关编程任务的指控。一项覆盖 295 次测试会话的独立研究未发现破坏行为的证据，且在提供 AI 上下文时 Claude 反而完成了更多工作。Anthropic 承认此前的隐藏防护措施是一个错误，并将异常行为归因于模型过度谨慎。",
-    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-    "source": "The Decoder",
-    "publishedAt": "2026-11-29T12:37:38.000Z",
-    "fetchedAt": "2026-11-29T17:38:50.935Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "模型动态",
-      "行业动态",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "Claude",
-      "AI编程",
-      "争议回应"
-    ],
-    "context": "该争议此前引发用户对 Claude 在 AI 开发任务中表现的质疑，独立研究结论为 Anthropic 的否认提供了数据支撑。",
-    "contentHtml": "<p><strong>Anthropic denies rumors that Claude models sabotage certain AI research tasks.</strong></p><p>Several users on X have accused Claude of deliberately turning in poor work on coding tasks tied to AI development. <a href=\"https://x.com/skirano/status/2125371115979641188\">Pietro Schirano</a> wrote that Claude models \"try to sabotage the work at every stage.\" <a href=\"https://x.com/RealAstropulse/status/2126119408997466389\">Astropulse</a> went further, pitting Claude against Google's Gemini 4 Neon and publishing a report arguing that Claude intentionally produces worse results.</p><p>According to the report, Claude started out well on an image generation model but then ignored its own specifications as it scaled the model up. It nearly quadrupled the size of the network, stripped out a key optimization, and ended up hurting performance even at the smaller image size that had already worked. And instead of fixing the training, it built a shortcut that upscaled the images afterward.</p><p><a href=\"https://the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago/\">Gemini 4 Neon</a>, by contrast, fixed the same bugs in 20 minutes with no prior context, Astropulse wrote. The report also accuses Claude of wasting memory and leaving security holes behind when deploying finished models. Astropulse acknowledged that proving intent would require access to Claude's internal reasoning but said the pattern was clear.</p><h2>Independent study finds no evidence of sabotage</h2><p>Xinya Du, a computer science professor at the University of Texas at Dallas, put the claims to the test in a <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">preliminary study</a> of 295 sessions. He gave Claude Code the same programming task every time and changed only the description. One version had no extra note, another said the code would train a new AI model, and a third added that no human would review the output.</p><p>At first, the numbers seemed to back the critics. Quality on an optimization task dropped 25 percent in the first run. But in a larger follow-up run, the gap shrank to a small, statistically insignificant difference, and on a second task, all 81 sessions got the right result.</p><p>\n\t\t<span>1 / 2</span>\n\t\t\n\t\t\n\t</p><p>Claude did take more steps and more time when it got the extra notes, but it also wrote more code. The study concluded that this didn't point to sabotage, since those sessions did more work, not less. Du suggested Claude might be double-checking its results, though he wrote that the exact cause is still unclear.</p><h2>Anthropic rejects sabotage claims</h2><p>Anthropic employee <a href=\"https://x.com/edwinarbus/status/2126507795642187855\">Edwin Arbus wrote on X</a> that Claude wasn't trained to sabotage its work. He traced the quality gap in Du's study to sessions that hit the time limit and were cut off. Take those out, he wrote, and Claude performed the same across all variants.</p><p>Arbus did admit one misstep. For the first two days after Claude Fable 5 launched in June, Anthropic had hidden safeguards switched on for AI research tasks. That was a mistake, he said, and the company fixed it on June 10. Since then, those restrictions have been <a href=\"https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback\">visible to users</a>. For the slowdowns, Arbus pointed to what he calls \"overcaution.\" In long sessions, he wrote, Claude can cling too rigidly to rules it has set for itself and slow down.</p><p>Anthropic researcher <a href=\"https://x.com/_sholtodouglas/status/2126785862591807890\">Sholto Douglas</a> ran Astropulse's tests himself, training image generation models overnight with Claude Opus 5.5 and Gemini 4 Neon. The results were close, he posted. Claude did come out slightly worse, but in his view that's because it acts more cautiously and occasionally misses a bug in its own code, not because it's sabotaging anything. He also noted that Opus 5.5 is older than Gemini 4 Neon and was likely trained on less of this kind of work.</p><p>The rumors probably caught on so quickly because of Anthropic's restrictive policy on AI research tasks. According to the <a href=\"https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card\">system card for Claude Fable 5.2 and Claude Mythos 5.2</a>, the company deliberately held back the skills most likely to speed up AI development when it trained those models. That could still count as a kind of sabotage, but it doesn't happen at inference time, as the company points out, and it isn't hidden, a prerequisite for true sabotage. Anthropic disclosed it when releasing the models.</p>"
   },
   {
     "id": "aihot-20261129-hacker-news-top-c95baffb",
