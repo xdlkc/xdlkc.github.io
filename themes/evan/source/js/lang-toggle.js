@@ -81,6 +81,10 @@
       en: 'Local Google Compute Engine VM console with end-to-end Outline, Clash subscription, Prometheus, and Grafana observability tooling.',
       zh: '本地 Google Compute Engine 单机控制台，集成端到端 Outline、Clash 订阅、Prometheus 与 Grafana 可观测部署方案。'
     },
+    'index.project.sprout': {
+      en: 'Offline-first native WeChat first-year baby care journal with multi-family PostgreSQL RLS sync and a stateless Rust multimodal AI assistant.',
+      zh: '离线优先的原生微信首年育儿手记小程序（安芽记），集成 PostgreSQL 行级多家庭同步与无状态 Rust 多模态流式 AI 助手。'
+    },
     'index.aboutCard.role': { en: 'AI Infra & Agent Engineer', zh: 'AI Infra 与 Agent 工程师' },
     'index.aboutCard.bio': {
       en: 'Software engineer based in Beijing working on AI infrastructure and Agent platforms. Outside work, I enjoy exploring AI-native workflows and building local-first developer tools and native macOS apps.',

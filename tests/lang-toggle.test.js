@@ -97,6 +97,7 @@ test('P2-4: homepage hero, profile card, projects, about, and news CTA toggle cl
     'index.project.scribeleaf',
     'index.project.lstack',
     'index.project.agentForge',
+    'index.project.sprout',
     'index.aboutCard.role',
     'index.aboutCard.bio',
     'index.contactCard.title',
