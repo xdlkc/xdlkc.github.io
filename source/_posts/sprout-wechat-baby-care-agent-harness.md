@@ -13,6 +13,9 @@ tags:
   - Rust
   - WeChat Mini-Program
   - PostgreSQL
+audio: /uploads/sprout-wechat-baby-care-agent-harness/audio.mp3
+audio_mode: podcast
+audio_duration: "07:14"
 ---
 
 > 项目已开源：**[xdlkc/sprout](https://github.com/xdlkc/sprout)**（MIT License）。仓库采用三层配置解耦，克隆后无需配置任何云端凭据即可在本地完整运行离线手记与全部 194 项无头单测。
