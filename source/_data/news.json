@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261130-mit-tech-review-ai-95fd56fd",
+    "title": "AI 对加密技术的潜在威胁：你需要了解的要点",
+    "originalTitle": "Here’s what you need to know about AI’s potential threat to encryption",
+    "author": "Amit Katwala",
+    "summary": "MIT Technology Review 发布科普解读，梳理 AI 对加密技术的潜在威胁。文中提到有传言称某前沿实验室掌握一项使大数分解远比以往容易的数学突破，若属实可能对现有加密构成威胁。",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "source": "MIT Technology Review · AI",
+    "publishedAt": "2026-11-30T16:40:30.000Z",
+    "fetchedAt": "2026-11-30T17:32:08.256Z",
+    "score": 70,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI 安全",
+      "技术解读",
+      "研究",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "加密安全",
+      "AI",
+      "大数分解",
+      "前沿实验室"
+    ],
+    "context": "大数分解难度是主流加密安全的根基，该传言若被证实影响深远，值得持续关注。",
+    "contentHtml": "<div data-chronoton-summary=\"<ul><br><li><strong>A rumor is rattling the cryptography world:</strong> Influential computer scientist Scott Aaronson posted that he was \"virtually certain\" frontier AI labs had made breakthroughs relevant to breaking encryption.</li><br><li><strong>Why factoring numbers is such a big deal:</strong> RSA encryption — which secures vast swaths of the internet — relies on the near-impossibility of breaking large numbers into their prime factors. An AI that could do this efficiently would, in theory, unlock encrypted data without needing a quantum computer.</li><br><li><strong>There are real reasons not to panic yet:</strong> Even a working algorithm might still take thousands of years on the best supercomputer. Much of today's web traffic has already moved away from RSA, and the labs appear to be sitting on whatever they've found rather than releasing it publicly.</li><br><li><strong>But the longer-term picture is murkier:</strong> If factoring falls, other pillars of cryptography could follow — putting hospital networks, critical infrastructure, and stockpiled state secrets at risk. A cryptographer in Paris claims Anthropic plans to publish something significant within days.</li></ul>\" data-chronoton-post-id=\"1150115\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\"></div>\n\n\n<p class=\"wp-block-paragraph\">MIT Technology Review <em>Explains:</em> <em>Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next.</em> <a href=\"https://www.technologyreview.com/tag/tech-review-explains\"><em>You can read more from the series here</em></a><em>.</em></p>\n\n\n\n<p class=\"wp-block-paragraph\">A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation over the weekend, drawing comment from Elon Musk and warnings that financial data could be at risk. Others have urged caution in the absence of any evidence.</p>\n\n\n\n<h3 class=\"wp-block-heading\">What happened? </h3>\n\n\n\n<p class=\"wp-block-paragraph\">Last week, the influential computer scientist and blogger Scott Aaronson <a href=\"https://scottaaronson.blog/?p=10379\">posted</a> that he was “virtually certain” the frontier AI labs Anthropic and OpenAI had one or more “bombshells” that could be relevant to cryptanalysis, the study of breaking codes. He said his analysis was based on multiple reliable sources.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The story soon picked up steam, amplified by Elon Musk and others, and coalesced into a rumor that AI had made a breakthrough in the challenge of breaking numbers down into their smallest prime factors. For instance, the prime factors of 15 are 3 and 5. </p>\n\n\n\n<p class=\"wp-block-paragraph\">This is easy to do with small numbers, but it grows rapidly more difficult as the number gets bigger: With current technology and the best algorithm available, factoring the 617-digit numbers used in standard RSA keys would take longer than the age of the universe. That could be about to change.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<h3 class=\"wp-block-heading\">Why does this matter?</h3>\n\n\n\n<p class=\"wp-block-paragraph\">The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. In simple terms, it works like this: Every RSA key starts with two large secret prime numbers, which are multiplied together to create a public key. That public key can be used to lock messages, but only someone who knows the original prime numbers can unlock those messages or create valid digital signatures. Multiplying two numbers together is easy, but working backwards from the product to find them is exceptionally hard. It’s this lopsidedness that protects much online data.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Mathematicians make a distinction between problems that can be solved in “polynomial time”—meaning that they grow harder at a manageable and predictable rate—and those that cannot. There is already an algorithm—Shor’s algorithm—that can do factoring in polynomial time, but it requires a quantum computer that has not yet been built. </p>\n\n\n\n\n\n<p class=\"wp-block-paragraph\">Security experts have long been warning about “Q-Day”—a quantum apocalypse where encryption breaks down, online systems become vulnerable, and state secrets spill out into the public domain. There have also been rumors that state actors have been stockpiling encrypted data in the hopes that a future quantum computer could crack it. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Factoring large numbers in polynomial time would, theoretically, mean that RSA encryption could be broken without waiting for quantum hardware to be good enough. It’s also been rumored that elliptic curve cryptography, another widely used form of encryption, could be under threat. More broadly, if AI can solve a problem like factoring in polynomial time rather than “exponential time,” it suggests that many other mathematical problems could be much more easily solvable than previously thought.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<h3 class=\"wp-block-heading\">Is this credible?</h3>\n\n\n\n<p class=\"wp-block-paragraph\">Probably. There have been some astonishing mathematical breakthroughs in AI in recent weeks. Most notably, the Riemann hypothesis—arguably the most important unsolved problem in math—was solved by a mathematician employed by Anthropic, Levent Alpöge, in partnership with Claude. And the rumors didn’t come from nowhere: In September, an Anthropic engineer named Steve Weis used Claude to help factor a 270-digit number—although he did it not by discovering a new algorithm but by using AI to help coordinate computing capacity. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Earlier this month, researchers at Google DeepMind reported that AI agents working under human supervision had found two weaknesses in 1,024-bit RSA systems. So it’s clearly something the frontier labs are putting resources behind. </p>\n\n\n\n<p class=\"wp-block-paragraph\">What’s going on could also be something entirely unrelated to RSA encryption. Another <a href=\"https://x.com/andrENsobol/status/2127170381324890337\">rumor</a> suggests that lattice-based cryptography, which has been used as a replacement for RSA in some post-quantum cryptography systems, could be under threat. </p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<h3 class=\"wp-block-heading\">How bad is this?</h3>\n\n\n\n<p class=\"wp-block-paragraph\">It’s too early to tell, but there are a few reasons not to panic. Even if AI has discovered an algorithm that can solve factoring in polynomial time—and right now there’s no evidence of that beyond rumors—it doesn’t necessarily mean the algorithm will actually be able to factor large numbers quickly enough to be useful. It could still take thousands of years of computing time on the world’s best supercomputer, which—no offense—no one is going to be deploying to crack into your Instagram DMs. </p>\n\n\n\n<p class=\"wp-block-paragraph\">What’s more, because of the threat posed by Shor’s algorithm, much of today’s web traffic has already switched over to post-quantum key exchange, which doesn’t rely on factoring. Large messaging platforms like iMessage and WhatsApp don’t rely on RSA either. </p>\n\n\n\n<p class=\"wp-block-paragraph\">It’s possible that AI could make breaking down the math underpinning post-quantum encryption easier too, but there’s no compelling evidence of that just yet. Finally, if the rumors are indeed true, it seems the frontier labs are being relatively responsible and not releasing the algorithm to the public.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<h3 class=\"wp-block-heading\">But on the other hand …</h3>\n\n\n\n<p class=\"wp-block-paragraph\">This could be only the beginning. Proving that factoring can be solved in polynomial time could open the floodgates to more efficient factoring algorithms that can be run without access to huge computing power. The other foundations of cryptography could follow the same path. </p>\n\n\n\n<p class=\"wp-block-paragraph\">State-sponsored cyberattacks and hacks could become a lot easier, and we might move toward a post-security world where it’s difficult to trust that the messages you receive are coming from where you think they are. Any intelligence agency that has been stockpiling encrypted data might suddenly be able to read it, without waiting for a quantum computer. </p>\n\n\n\n<p class=\"wp-block-paragraph\">A lot of systems have been upgraded from RSA, which should buy a bit of time, but some systems cannot be modernized so easily: hospital networks, critical infrastructure, air traffic control. This is all extremely speculative, though—and the same AI systems that are breaking new ground in mathematics could help design even more effective methods for securing data. </p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<h3 class=\"wp-block-heading\">What will happen next?</h3>\n\n\n\n<p class=\"wp-block-paragraph\">Anthropic and OpenAI are yet to comment on the rumors or release any confirmation that they are true or false. Other recent rumors about mathematical breakthroughs have generally been confirmed quickly by the people involved. On Sunday, Steve Weis, the Anthropic software engineer who used Claude to factor RSA-896, posted the link to the website for the newly formed Cryptography Incident Review Group, a group of 21 cryptographers “aiming to review and help navigate cryptanalytic advances.” There’s a link on the site to a forthcoming statement, which has not yet been published. Weis later clarified this group is not officially linked to Anthropic and that his post was not intended to be an announcement of anything. </p>\n\n\n\n<p class=\"wp-block-paragraph\">On Monday, Nadim Kobeissi, a cryptographer in Paris, claimed to have seen a copy of a cryptanalytic result that Anthropic plans to publish in the next 24 hours. He <a href=\"https://x.com/kaepora/status/2127356379153211694\">posted</a> on X that it was “very significant” but did not concern RSA. </p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>"
+  },
+  {
     "id": "aihot-20261130-eastmoney-724-424942b3",
     "title": "ST三木子公司680万元违规担保引发仲裁 公司披露风险提示公告",
     "originalTitle": "子公司680万元违规担保引仲裁，ST三木面临叠加风险警示",
@@ -2442,6 +2476,38 @@
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOck1xM09sVkJyQnJwRWlzUk5jTXY0YzFsbUpwQXY2RG9nRWNaSEFWUXc4RjlPMjY1VFQzLUwtcmRLY05KRTc0LURfZzdvQnVMeVg5dll1VWRWUWhmWUFGU2hwWWlYc01KdXVJSkkxM09jM2Q2eEdKRGdOTlAyZkdTdmpqemFnM1drby0w?oc=5\" target=\"_blank\">全球科技股大反攻！美股迎来关键一周</a>  <font color=\"#6f6f6f\">Sohu</font></p>"
   },
   {
+    "id": "aihot-20261130-gnews-hkstock-c7e91696",
+    "title": "恒生科技指数六年来首次大修，港股科技资产迎来新变化",
+    "originalTitle": "恒生科技指数六年来首次大修，港股科技资产迎来新变化 - Sohu",
+    "summary": "恒生科技指数迎来六年来首次大修，港股科技资产随之出现新变化。作为港股科技板块的核心基准指数，此次指数层面的重大调整将带来成分与格局层面的新动向。",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPek43WnZCNUlmNGYxWjU1V2w0bDZ1WGhjNFowcHFYd1VENzlBQmJXQ3BiTW1qZl8zZFNLSEdxcnJsbGJqU29Xb2haQ3FPZzl1UEVFeDlZdGNwajFsRkR5NEFaNmJxVkRqMm41bkVyTGpraHZBeFJJWmV3ckhDdzZDaVp6ZFRIcjZz?oc=5",
+    "source": "Google News · 港股动态",
+    "publishedAt": "2026-11-30T10:58:00.000Z",
+    "fetchedAt": "2026-11-30T17:32:08.257Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "港股",
+      "市场动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "港股",
+      "恒生科技指数",
+      "指数修订",
+      "科技股"
+    ],
+    "context": "恒生科技指数是港股科技板块的核心基准，六年来首次大修对港股科技资产的定价与配置具有信号意义。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPek43WnZCNUlmNGYxWjU1V2w0bDZ1WGhjNFowcHFYd1VENzlBQmJXQ3BiTW1qZl8zZFNLSEdxcnJsbGJqU29Xb2haQ3FPZzl1UEVFeDlZdGNwajFsRkR5NEFaNmJxVkRqMm41bkVyTGpraHZBeFJJWmV3ckhDdzZDaVp6ZFRIcjZz?oc=5\">恒生科技指数六年来首次大修，港股科技资产迎来新变化</a>  Sohu</p>"
+  },
+  {
     "id": "aihot-20261130-bloomberg-markets-6ca8791c",
     "title": "Tata Sons 董事会据悉批准上市计划，未受大股东法律诉讼阻挠",
     "originalTitle": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
@@ -3873,38 +3939,6 @@
     "context": "发电机组延寿属监管审批事项，获批意味着两台机组可在原服役期届满后继续运行，保障电力生产连续性。"
   },
   {
-    "id": "aihot-20261130-eastmoney-724-822a8e15",
-    "title": "腾讯Hy4 flash限免延期至12月31日",
-    "summary": "腾讯WorkBuddy & 混元联合项目团队发布公告，将Hy4 flash限免期延长至12月31日。",
-    "url": "https://finance.eastmoney.com/a/202611303942851427.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-11-30T08:09:15.000Z",
-    "fetchedAt": "2026-11-30T08:14:06.416Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "AI大模型",
-      "国内快讯",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "腾讯",
-      "混元",
-      "Hy4 flash",
-      "限免延期"
-    ],
-    "context": "这是腾讯混元相关团队发布的官方限免延期公告，属常规运营调整，适合追踪腾讯AI产品动态的读者。"
-  },
-  {
     "id": "aihot-20261130-hacker-news-top-6d464b9f",
     "title": "数独的隐藏规则",
     "originalTitle": "Sudoku's Hidden Rule",
@@ -4839,40 +4873,6 @@
     ],
     "context": "AI 在档案考证这类人文学科难题上展现出远超人工的效率，被视为可能改变历史学研究方式的标志性案例。",
     "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png\" class=\"attachment-full size-full wp-post-image\" alt=\"Collage: AI magnifying glass over documents from 1808, a portrait of an officer, and a drawing of Fort William.\" decoding=\"async\" /></p>\n<p>        GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math.</p>\n<p>The article <a href=\"https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/\">AI's 22-minute archive find has historians wondering whether their math moment has arrived</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
-  },
-  {
-    "id": "aihot-20261129-the-decoder-07b1a42b",
-    "title": "业余天文爱好者用 OpenAI Codex 在 NASA 旧数据中发现疑似新系外行星",
-    "originalTitle": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-    "author": "Jonathan Kemper",
-    "summary": "两名业余天文爱好者借助 OpenAI 的 AI 工具检索 NASA 空间望远镜的旧观测数据，发现了疑似新系外行星。一名专家已独立确认其中两个候选发现，但这些行星是否真实存在仍不确定。",
-    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-    "source": "The Decoder",
-    "publishedAt": "2026-11-29T09:35:23.000Z",
-    "fetchedAt": "2026-11-29T18:10:31.439Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI应用",
-      "科学研究",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI Codex",
-      "系外行星",
-      "NASA",
-      "业余天文学"
-    ],
-    "context": "该案例显示 AI 编程工具正在降低科研门槛，让普通人也能参与前沿天文发现。",
-    "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" /></p>\n<p>        Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there.</p>\n<p>The article <a href=\"https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/\">Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   },
   {
     "id": "aihot-20261128-hacker-news-top-e92e4c13",
