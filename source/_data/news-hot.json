@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 98.8,
+    "heatScore": 98,
     "sourceCount": 2,
     "latestAt": "2026-11-30T17:16:17.000Z",
     "summary": "高盛大宗经纪业务部门报告显示，截至11月26日当周，对冲基金一个月来首次转为美股净买家，恰逢市场大幅反弹。标普500指数上周录得2025年4月以来最佳单周表现。",
@@ -44,7 +44,7 @@
       "宏观",
       "美股"
     ],
-    "heatScore": 98.3,
+    "heatScore": 97.5,
     "sourceCount": 2,
     "latestAt": "2026-11-30T14:40:00.000Z",
     "summary": "商务部宣布对部分腿式机器人相关物项实施出口管制。此次管制范围限定为部分腿式机器人相关物项，相关出口活动将纳入管制管理。",
@@ -78,7 +78,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 95.8,
+    "heatScore": 95.1,
     "sourceCount": 2,
     "latestAt": "2026-11-30T13:47:50.000Z",
     "summary": "亚马逊 AWS 周一宣布升级其 agentic AI 工作区 AWS Quick，推出 Quick Docs、Quick Sheets 和 Quick Slides 三款 AI 原生生产力应用，直接对标微软和谷歌的办公套件。三款应用定位为传统文字处理、表格与演示软件的 AI 原生替代方案，是 AWS 进军 AI 原生办公领域的最新举措。",
@@ -112,7 +112,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 94.7,
+    "heatScore": 93.9,
     "sourceCount": 2,
     "latestAt": "2026-11-30T15:15:41.000Z",
     "summary": "苹果宣布与多家新闻媒体达成商业合作协议，让 Siri AI 的回答可引用全球新闻机构授权的过往及实时报道，以提供准确、最新的网络信息。此举延续了 Meta、Anthropic、OpenAI 等公司已开展新闻内容授权合作的做法。",
@@ -146,7 +146,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 85.5,
+    "heatScore": 84.9,
     "sourceCount": 1,
     "latestAt": "2026-11-30T22:32:04.000Z",
     "summary": "IMF估算，人工智能循环融资规模已超过1万亿美元，其中约三分之二由债务支撑。这一量化数据直接刻画了当前AI投资热潮背后的杠杆化融资结构。",
@@ -172,7 +172,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 82.3,
+    "heatScore": 81.6,
     "sourceCount": 1,
     "latestAt": "2026-11-30T20:00:35.000Z",
     "summary": "SpaceXSI 将 Cursor 及其现有 AI 编程工具并入新品牌 Grok Build，八月以 600 亿美元收购的 Cursor 品牌就此停用。新桌面应用重写了 Agents Window，并新增多人协作项目与 computer use 功能。公司还宣布计划将算力扩展至超过 10 GW，并于 2027 年发射首颗 Starmind 卫星。",
@@ -198,7 +198,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 82.1,
+    "heatScore": 81.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T22:19:21.000Z",
     "summary": "Valve 宣布取消原定 2 月举办的 Steam Next Fest（Steam 新品节），原因是平台审核流程跟不上近期游戏数量的显著增长。Ars Technica 指出，大量 AI 辅助制作的低质演示游戏涌入 Steam，是造成审核积压的主要推手。",
@@ -224,7 +224,7 @@
       "供应链",
       "研究"
     ],
-    "heatScore": 81.6,
+    "heatScore": 80.9,
     "sourceCount": 1,
     "latestAt": "2026-11-30T22:07:30.000Z",
     "summary": "中国出台新的出口管制规则，可能阻断美国获取机器人硬件的渠道。特斯拉等美国公司仍然高度依赖中国的机器人供应链，新规或将冲击其硬件采购。",
@@ -240,8 +240,33 @@
     ]
   },
   {
-    "id": "hot-364625d3",
+    "id": "hot-faa42a79",
     "rank": 9,
+    "title": "从运行时告警到合并请求：用 Falco 与 Kyverno 缓解 Kubernetes 威胁的 AI 代理",
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "安全",
+      "开源生态"
+    ],
+    "heatScore": 79.3,
+    "sourceCount": 1,
+    "latestAt": "2026-11-30T21:25:45.000Z",
+    "summary": "一个 AI 代理可将 Falco 捕获的 Kubernetes 运行时威胁告警自动转化为 Kyverno 策略修复的合并请求，实现从检测到缓解的自动化闭环。文章指出 Kubernetes 工作负载每几分钟创建、扩缩与替换，每个容器都是潜在攻击入口。",
+    "items": [
+      {
+        "id": "aihot-20261130-cncf-blog-7dfd29a3",
+        "title": "从运行时告警到合并请求：用 Falco 与 Kyverno 缓解 Kubernetes 威胁的 AI 代理",
+        "source": "CNCF Blog",
+        "publishedAt": "2026-11-30T21:25:45.000Z",
+        "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-364625d3",
+    "rank": 10,
     "title": "Anthropic股价尾盘涨幅扩大至17%",
     "industry": "金融与政策",
     "topics": [
@@ -250,7 +275,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 79.7,
+    "heatScore": 79,
     "sourceCount": 1,
     "latestAt": "2026-11-30T20:53:16.000Z",
     "summary": "Anthropic股价尾盘涨幅扩大至17%，日内涨势延续至收盘前阶段。截至发稿，暂无消息面驱动因素披露。",
@@ -283,7 +308,7 @@
   },
   {
     "id": "hot-8673ceef",
-    "rank": 10,
+    "rank": 11,
     "title": "OpenAI 响应 Anthropic 放缓 AI 呼吁：主张限制超级智能但未提细节",
     "industry": "AI",
     "topics": [
@@ -292,7 +317,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 78.5,
+    "heatScore": 77.9,
     "sourceCount": 1,
     "latestAt": "2026-11-30T21:17:40.000Z",
     "summary": "OpenAI 的 Sam Altman 与 Greg Brockman 在 Anthropic CEO Dario Amodei 提出放缓 AI 立法数小时后，公开呼吁对超级智能设限。与 Amodei 的具体立法主张不同，两人未提及政府角色或任何执行机制。",
@@ -309,7 +334,7 @@
   },
   {
     "id": "hot-1b646b75",
-    "rank": 11,
+    "rank": 12,
     "title": "加州地震扰乱炼油生产，雪佛龙两大核心装置关停，11.8万桶日产能受影响",
     "industry": "金融与政策",
     "topics": [
@@ -318,7 +343,7 @@
       "市场政策",
       "美股"
     ],
-    "heatScore": 77.8,
+    "heatScore": 77.2,
     "sourceCount": 1,
     "latestAt": "2026-11-30T22:31:57.000Z",
     "summary": "加州地震扰乱炼油生产，雪佛龙两大核心炼油装置关停，11.8万桶/日的炼油产能受到影响。此次关停是地震对当地炼油生产造成的直接冲击，产能损失规模明确。",
@@ -335,7 +360,7 @@
   },
   {
     "id": "hot-81240f50",
-    "rank": 12,
+    "rank": 13,
     "title": "11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现",
     "industry": "金融与政策",
     "topics": [
@@ -344,7 +369,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 77.4,
+    "heatScore": 76.8,
     "sourceCount": 1,
     "latestAt": "2026-11-30T21:19:02.000Z",
     "summary": "11月大宗商品全线下挫，油价录得6月以来首次月度下跌，铜价创下十五年来最差的单月表现。原油与铜两大代表性品种同步走弱，是本月商品市场普遍承压的直接体现。",
@@ -361,7 +386,7 @@
   },
   {
     "id": "hot-52717547",
-    "rank": 13,
+    "rank": 14,
     "title": "美银：2027年油价将出现10至20美元的溢价",
     "industry": "金融与政策",
     "topics": [
@@ -370,7 +395,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 77.3,
+    "heatScore": 76.7,
     "sourceCount": 1,
     "latestAt": "2026-11-30T21:15:48.000Z",
     "summary": "美国银行预计，随着全球补充储备，2027年油价将出现10至20美元的溢价。该行全球大宗商品和衍生品研究主管弗朗西斯科·布兰奇表示，2027年各国将每日向储备注入约100万桶原油，以补充因美伊冲突消耗的库存，这一补库量占明年原油总需求预期300万桶反弹的三分之一。",
@@ -387,7 +412,7 @@
   },
   {
     "id": "hot-24e7080e",
-    "rank": 14,
+    "rank": 15,
     "title": "OpenAI 表态：宁可不要超级智能，也不造脱离人类掌控的超级智能",
     "industry": "AI",
     "topics": [
@@ -396,7 +421,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 77,
+    "heatScore": 76.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T19:38:08.000Z",
     "summary": "OpenAI 呼吁为超级智能开发建立共同标准，提出设置可调节的能力上限，并在跨越特定阈值前提供安全证明。Sam Altman、Greg Brockman 与 OpenAI 明确表示，宁愿放弃超级智能，也不会以牺牲人类对自身未来控制权的方式去构建它。",
@@ -413,7 +438,7 @@
   },
   {
     "id": "hot-fdc39916",
-    "rank": 15,
+    "rank": 16,
     "title": "OpenAI 反诉苹果涉嫌窃取商业秘密",
     "industry": "AI",
     "topics": [
@@ -422,7 +447,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 76.1,
+    "heatScore": 75.5,
     "sourceCount": 1,
     "latestAt": "2026-11-30T19:14:07.000Z",
     "summary": "OpenAI 周五在加州正式反诉苹果，指控其通过一名前 OpenAI 员工窃取机密信息。该反诉是对苹果数月前起诉 OpenAI 窃取商业秘密的回应，OpenAI 同时指苹果妨碍竞争、以“威胁和胁迫”破坏供应商关系。",
@@ -439,7 +464,7 @@
   },
   {
     "id": "hot-1e2411f7",
-    "rank": 16,
+    "rank": 17,
     "title": "OpenAI 最新模型破解 1808 匿名画册作者之谜：对未来也是警示",
     "industry": "AI",
     "topics": [
@@ -448,7 +473,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 76,
+    "heatScore": 75.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T20:09:28.000Z",
     "summary": "OpenAI 最新模型破解了一桩历史悬案，识别出 1808 年一份匿名画册的作者——一位鲜为人知的法国贵族。TechCrunch 撰文指出，模型能够追溯匿名作品的作者，这件事对未来是一个警示。",
@@ -465,7 +490,7 @@
   },
   {
     "id": "hot-e42fd7a1",
-    "rank": 17,
+    "rank": 18,
     "title": "海外资金持续进场 港股蓄力修复行情",
     "industry": "金融与政策",
     "topics": [
@@ -474,7 +499,7 @@
       "A股",
       "宏观"
     ],
-    "heatScore": 75.2,
+    "heatScore": 74.6,
     "sourceCount": 1,
     "latestAt": "2026-11-30T22:27:00.000Z",
     "summary": "港股年末积极信号增多：外资连续7周净流入，华尔街知名对冲基金经理迈克尔·巴里加仓腾讯、京东和比亚迪，摩根大通、高盛等国际投行积极唱多。今年前11个月，港股在美债利率与美元流动性扰动下走势震荡，整体呈指数偏弱、风格防御、成长板块内部分化显著的格局。",
@@ -491,7 +516,7 @@
   },
   {
     "id": "hot-fd967737",
-    "rank": 18,
+    "rank": 19,
     "title": "亚马逊再度尝试生产力软件，这次押注 AI 智能体",
     "industry": "AI",
     "topics": [
@@ -500,7 +525,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 75,
+    "heatScore": 74.4,
     "sourceCount": 1,
     "latestAt": "2026-11-30T20:13:36.000Z",
     "summary": "亚马逊再度向生产力软件领域发起冲击，这次以 AI 智能体为切入点，智能体可对文档、电子表格和演示文稿进行编辑并留下评论。这是该公司在生产力软件赛道上的又一次尝试。",
@@ -517,7 +542,7 @@
   },
   {
     "id": "hot-520e71c5",
-    "rank": 19,
+    "rank": 20,
     "title": "AI 助力破解数学界头号难题，接下来会怎样？",
     "industry": "AI",
     "topics": [
@@ -526,7 +551,7 @@
       "研究",
       "模型发布"
     ],
-    "heatScore": 74.2,
+    "heatScore": 73.6,
     "sourceCount": 1,
     "latestAt": "2026-11-30T18:19:07.000Z",
     "summary": "AI 已帮助破解数学界头号难题，MIT Technology Review 报道了这一突破并探讨其后续走向。上周在英国议会大厦举行的一场会议上，剑桥大学菲尔兹奖得主 Timothy Gowers 与会，AI 深度介入顶尖数学研究成为讨论焦点。",
@@ -538,32 +563,6 @@
         "publishedAt": "2026-11-30T18:19:07.000Z",
         "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
         "score": 82
-      }
-    ]
-  },
-  {
-    "id": "hot-4b9cee92",
-    "rank": 20,
-    "title": "Anthropic 推迟 AI 模型训练，以应对安全与“自我改进”担忧",
-    "industry": "AI",
-    "topics": [
-      "AI安全与治理",
-      "行业动态",
-      "研究",
-      "基础设施"
-    ],
-    "heatScore": 74.2,
-    "sourceCount": 1,
-    "latestAt": "2026-11-30T17:22:08.000Z",
-    "summary": "Anthropic 决定推迟 AI 模型训练，以回应安全与“自我改进”方面的担忧。其新设的 14 天等待期，旨在为 AI“自我改进”施加一道“限速”。",
-    "items": [
-      {
-        "id": "aihot-20261130-ars-technica-ai-1e118d9c",
-        "title": "Anthropic 推迟 AI 模型训练，以应对安全与“自我改进”担忧",
-        "source": "Ars Technica · AI",
-        "publishedAt": "2026-11-30T17:22:08.000Z",
-        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-        "score": 86
       }
     ]
   }
