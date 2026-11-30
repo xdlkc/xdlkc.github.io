@@ -701,6 +701,38 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>亚马逊计划将其自研 AI 芯片直接出售给其他公司，与英伟达、AMD 和谷歌展开竞争。</strong>迄今为止，这家云计算巨头仅通过 AWS 数据中心出租其 Trainium 芯片。首批向外部数据中心发货预计将于 2027 年底开始。</p><p>亚马逊 CEO Andy Jassy 表示，如果亚马逊此前一直在直接销售其芯片——包括销售给 AWS 自己——该业务本可以成为一项规模达 500 亿美元的生意。据 <a href=\"https://the-decoder.com/%22https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia/%22\">Bloomberg</a> 报道，由于现有芯片业务年增长率超过 100%，到 2027 年底，这一估值可能会翻倍至 1000 亿美元。</p><p>为了与英伟达的 CUDA 软件平台抗衡，亚马逊利用 AI 编程智能体构建了两个新的控制工具：一种模式可对硬件进行精确控制，另一种则可自动为 Trainium 转译 PyTorch 代码。亚马逊还在以 75 亿美元收购初创公司 Decart AI 的技术和团队。该业务目前仍在很大程度上依赖 Anthropic 和 OpenAI，但也已赢得 Pinterest、Uber 和纳斯达克等客户。芯片负责人 Peter DeSantis 表示，制造商 TSMC 的供应能力仍是一大主要障碍。更多细节预计将在 AWS 的 re:Invent 大会上公布。</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261130-hugging-face-7f24f033",
+    "title": "NVIDIA AutoFA：迈向定向 AI 改进",
+    "originalTitle": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "NVIDIA 在 Hugging Face 官方博客发布技术文章，介绍 AutoFA 这一面向定向 AI 改进的方法。该方法的目标是让对 AI 的改进更具针对性。",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face Blog",
+    "publishedAt": "2026-11-30T13:56:10.000Z",
+    "fetchedAt": "2026-11-30T16:00:48.361Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 技术",
+      "开源",
+      "开源生态",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "开源",
+      "AutoFA",
+      "NVIDIA",
+      "模型改进"
+    ],
+    "context": "英伟达官方博客的最新技术分享，聚焦如何让 AI 能力提升更有针对性。"
+  },
+  {
     "id": "aihot-20261130-eastmoney-724-1a591945",
     "title": "投资超12亿元 北方最大蛋业基地落地天津",
     "summary": "天津滨海建投集团与正大集团于11月29日签署合作框架协议，投资超12亿元的北方最大现代化、智能化蛋业全产业链项目正式落地滨海新区。该项目为天津滨海正大530万羽智慧全链蛋业产业园。",
@@ -4831,38 +4863,6 @@
     ],
     "context": "这是 Sakana AI 对自身战略定位的公开表态，凸显自主模型能力与国家产业战略的深度关联。",
     "contentHtml": "<p>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</p>"
-  },
-  {
-    "id": "aihot-20261128-simon-willison-1afcb8d6",
-    "title": "datasette-charts-pie 0.1a0 发布：为 Datasette 新增饼图等图表类型的插件",
-    "originalTitle": "datasette-charts-pie 0.1a0",
-    "summary": "Simon Willison 发布 datasette-charts-pie 0.1a0 插件，为 Datasette 补充饼图、环形图、旭日图和玫瑰图四种图表类型。作者此前因不喜欢饼图未将其纳入 datasette-charts，此次借插件验证了新增图表类型的扩展能力。四种图表已在 Datasette Lite 中提供在线演示。",
-    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-11-28T06:28:23.000Z",
-    "fetchedAt": "2026-11-29T21:27:15.244Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "开源项目",
-      "数据可视化",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Datasette",
-      "数据可视化",
-      "开源插件"
-    ],
-    "context": "插件由 datasette-charts 作者本人开发，展示了通过插件为该图表库扩展新图表类型的机制。",
-    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p>\n        <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p>\n<div>\n  <img src=\"https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png\" alt=\"Pie chart\">\n  <img src=\"https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/donut.png\" alt=\"Donut chart\">\n  <img src=\"https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/sunburst.png\" alt=\"Sunburst chart\">\n  <img src=\"https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/rose.png\" alt=\"Rose chart\">\n</div>\n\n<p>Here are live demos (in Datasette Lite) of <a href=\"https://lite.datasette.io/?install=datasette-charts-pie#/content/pypi_packages#chart=%7B%22v%22%3A1%2C%22type%22%3A%22pie%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22license%22%2C%22limit%22%3A10%2C%22other%22%3Atrue%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22labels%22%3A%22percent%22%2C%22sweep%22%3A%22full%22%7D%7D\">Pie</a>, <a href=\"https://lite.datasette.io/?install=datasette-charts-pie#/content/stats#chart=%7B%22v%22%3A1%2C%22type%22%3A%22donut%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22package%22%2C%22limit%22%3A6%2C%22other%22%3Atrue%7D%2C%22y%22%3A%7B%22column%22%3A%22downloads%22%2C%22aggregate%22%3A%22sum%22%7D%7D%2C%22options%22%3A%7B%22labels%22%3A%22percent%22%2C%22sweep%22%3A%22full%22%2C%22center%22%3A%22total%22%7D%7D\">Donut</a>, <a href=\"https://lite.datasette.io/?install=datasette-charts-pie#/content/releases#chart=%7B%22v%22%3A1%2C%22type%22%3A%22sunburst%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22author%22%2C%22limit%22%3A6%7D%2C%22series%22%3A%7B%22column%22%3A%22repo%22%2C%22limit%22%3A5%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%7D\">Sunburst</a>, <a href=\"https://lite.datasette.io/?install=datasette-charts-pie#/content/releases#chart=%7B%22v%22%3A1%2C%22type%22%3A%22rose%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22published_at%22%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22cycle%22%3A%22hour%22%7D%7D\">Rose</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/visualization\">visualization</a></p>"
   },
   {
     "id": "aihot-20261127-rust-blog-ea977563",
