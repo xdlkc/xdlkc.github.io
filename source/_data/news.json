@@ -293,6 +293,75 @@
     "contentHtml": "<figure>\n\n<img alt=\"Illustration of a closed combination lock turning into pixels, implying a data breach or a lack of security.\" data-caption=\"\" data-portal-copyright=\"Illustration by Cath Virginia / The Verge | Photo from Getty Images\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis <a href=\"https://x.com/sweis/status/2126956656768799014\">posted</a> a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones <a href=\"https://cirg.org/\">website</a>. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hasn't yet been published.</p>\n<p class=\"wp-block-paragraph\">Despite how little information it delivered, the post's impact was explosive. All weekend, AI commentators had speculated …</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world\">Read the full story at The Verge.</a></p>"
   },
   {
+    "id": "aihot-20261130-hacker-news-top-1f9a951c",
+    "title": "百思买将重新在门店销售实体媒体",
+    "originalTitle": "Best Buy will officially sell physical media in stores again",
+    "author": "kartik147",
+    "summary": "百思买（Best Buy）将重新在门店正式销售实体媒体，结束此前的线下停售状态。该消息在 Hacker News 上获得 99 分和 49 条评论，引发社区讨论。",
+    "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-11-30T22:58:26.000Z",
+    "fetchedAt": "2026-12-01T00:58:13.137Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "行业动态",
+      "社区",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Best Buy",
+      "实体媒体",
+      "零售",
+      "社区讨论"
+    ],
+    "context": "百思买此前已退出实体媒体线下零售，此次恢复售卖成为社区热议话题，被视为该品类的策略转变。"
+  },
+  {
+    "id": "aihot-20261130-hacker-news-top-5ee11591",
+    "title": "CIRG 初步评估 Anthropic 关于格密码学的研究发现",
+    "originalTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+    "author": "nwcs",
+    "summary": "密码学研究组织 CIRG 就 Anthropic 关于格密码学的研究结论发布了初步评估。该评估发布在 cirg.org 上，并在 Hacker News 获得 242 分和 158 条评论，讨论热度很高。",
+    "url": "https://cirg.org/statements/1/?dedupe",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-11-30T22:55:32.000Z",
+    "fetchedAt": "2026-12-01T00:58:13.137Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "密码学与安全",
+      "AI 研究影响",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "格密码学",
+      "Anthropic",
+      "CIRG",
+      "安全评估"
+    ],
+    "context": "这是密码学社区对 Anthropic 相关研究结论的早期第三方回应，涉及加密体系安全，因此备受关注。",
+    "contentHtml": "<p>November 30, 2026</p><p>On November 16th, Anthropic shared with several of us a <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">collection of mathematical results about lattice cryptography</a>, a leading category of “post-quantum” cryptography (PQC)&nbsp;— the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome cryptographic research of this kind by frontier AI labs, with responsible disclosure of the results.</p><p>Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones. A family of structured lattices called <em>module lattices</em> forms the basis of several NIST PQC standards. Unstructured lattices are the foundation for other cryptosystems that are less efficient, but may offer fewer avenues for attack.</p><p>Anthropic’s most prominent claim is a <em>quantum, quasi-polynomial-time</em> algorithm for attacking certain module-lattice problems, including some versions of Ring- and Module-LWE.<sup><a href=\"https://cirg.org/statements/1/?dedupe#fn1\">1</a></sup> This is discussed below.</p><p>By contrast, Anthropic said it found no improvement in <em>classical</em> (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the <em>unstructured</em> ones. Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices. We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems.</p><h2>NIST structured-lattice PQC standards.</h2><p><em>At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks.</em> Those earlier attacks are already far beyond practical reach, and the scale of the new attack is <em>galactic</em>.<sup><a href=\"https://cirg.org/statements/1/?dedupe#fn2\">2</a></sup> Moreover, the attack requires large-scale <em>quantum</em> computation, which is far more costly to carry out than classical computation of comparable scale.</p><p>The significance of the new attack is <em>asymptotic</em>: it says that if these standards were scaled up in a certain way, their quantum security would increase much more slowly than previously believed.<sup><a href=\"https://cirg.org/statements/1/?dedupe#fn3\">3</a></sup> This asymptotic improvement comes from exploiting the kind of algebraic structure used in these standards. It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems.</p><h2>Recommendations.</h2><p>We recommend continuing the transition to post-quantum cryptography. At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires. Researchers should continue to assess whether these or other techniques could threaten the standards’ intended security.</p><p>We recommend that those adopting the current NIST standards choose the highest security level each application can support. We also encourage hybrids that combine schemes based on different mathematical foundations, and we recommend designing agile systems so that individual schemes can be replaced quickly if the need arises.</p><p>To provide a wider choice of alternatives, we strongly recommend that NIST and other bodies prioritize standardizing additional public-key cryptosystems based on diverse designs, even at some cost in efficiency.</p><p>Finally, we urge frontier AI labs to work with the cryptographic community to assess the systems we rely on today and those we may rely on tomorrow, and to share their findings&nbsp;— including what they tried, which systems resisted attack, and how much effort they devoted to each. This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems.</p><ol>\n        <li>Specifically (and ignoring polynomial factors in the input length), the asymptotic running time is <span>n<sup>poly(k) log(n)</sup></span> for module lattices of rank k over power-of-two cyclotomic rings of degree n; this is <span>n<sup>O(log n)</sup></span> for fixed rank k. Anthropic’s result is separate from recent classical, slightly subexponential-time attacks on structured lattices using OpenAI’s refutation of the Exponential Time Hypothesis. <a href=\"https://cirg.org/statements/1/?dedupe#ref1\">↑</a></li>\n        <li>We used AI models to help optimize the current attack and estimate its cost. To give a sense of scale, even (say) <span>2<sup>1000</sup></span> quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44), even under assumptions favorable to the attacker. <a href=\"https://cirg.org/statements/1/?dedupe#ref2\">↑</a></li>\n        <li>More precisely, the asymptotic speedup applies as the degree n of each structured component grows. By contrast, ML-KEM and ML-DSA reach higher security levels by increasing the number of components (the rank k) while keeping <span>n=256</span> fixed. <a href=\"https://cirg.org/statements/1/?dedupe#ref3\">↑</a></li>\n      </ol>"
+  },
+  {
     "id": "aihot-20261130-wscn-global-d16c298d",
     "title": "Anthropic 破发后强势回血，但仍面临巨大风险",
     "originalTitle": "Anthropic破发之后强势回血 但仍面临巨大风险",
@@ -4949,69 +5018,5 @@
       "后门攻击"
     ],
     "context": "在权重层面直接注入后门对视觉语言模型的安全性构成新的警示，值得 AI 安全社区关注。"
-  },
-  {
-    "id": "aihot-20261129-hacker-news-top-5708bc5d",
-    "title": "想让故障转移真正可靠，就要经常实际演练",
-    "originalTitle": "If you want failover to work well, use it often",
-    "author": "madflojo",
-    "summary": "故障转移机制只有平时经常被实际使用和演练，才能在真实故障发生时可靠工作。这条工程实践观点认为不能把切换当作稀有事件来对待。",
-    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-11-29T17:02:54.000Z",
-    "fetchedAt": "2026-11-29T17:38:50.936Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "研发效能",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "故障转移",
-      "高可用",
-      "运维实践"
-    ],
-    "context": "故障切换平时很少被触发，真出事才发现不可用是运维常见痛点，这条提醒值得关注。"
-  },
-  {
-    "id": "aihot-20261129-hacker-news-top-72fa0af4",
-    "title": "「Salesforce」项目：把飞思卡尔开发板改造成一台 Macintosh",
-    "originalTitle": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-    "author": "wanderingjew",
-    "summary": "作者撰文记录了将一块飞思卡尔开发板改造成一台 Macintosh 的完整改造过程，项目被命名为「Salesforce」。该硬件动手实践登上了 Hacker News，引发社区讨论。",
-    "url": "https://bbenchoff.com/pages/Salesforce.html",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-11-29T16:32:52.000Z",
-    "fetchedAt": "2026-11-29T18:10:31.439Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "工程实践",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "硬件改造",
-      "Macintosh",
-      "开发板",
-      "复古计算"
-    ],
-    "context": "少见的把开发板变成经典 Macintosh 的硬件改造实录，对复古计算与嵌入式爱好者有参考价值。"
   }
 ]
