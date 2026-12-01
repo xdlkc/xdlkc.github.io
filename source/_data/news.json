@@ -33,6 +33,40 @@
     "contentHtml": "<p>亚马逊云服务与英伟达推出搭载Vera Rubin的EC2 P7 UltraServers服务器</p><p>2026年12月02日 02:10</p><p>\n                                    来源：\n财联社                                </p><p><span>小</span>\n                                <span>中</span>\n                                <span>大</span>\n                            </p><p>东方财富APP</p><p>方便，快捷  </p><p>手机查看财经快讯</p><p>专业，丰富</p><p>一手掌握市场脉搏</p><p>　　<span><a href=\"http://quote.eastmoney.com/unify/r/105.AMZN\">亚马逊</a></span><span></span>云服务与<span><a href=\"http://quote.eastmoney.com/unify/r/105.NVDA\">英伟达</a></span><span></span>推出搭载Vera Rubin的EC2 P7 UltraServers服务器。</p><p>（文章来源：财联社）</p><p><span>文章来源：财联社</span>\n                                        <span>责任编辑：161</span>\n                            </p><p>原标题：亚马逊云服务与英伟达推出搭载Vera Rubin的EC2 P7 UltraServers服务器。</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。\n                                    </p><p><a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e4%ba%9a%e9%a9%ac%e9%80%8a%e4%ba%91%e6%9c%8d%e5%8a%a1%e4%b8%8e%e8%8b%b1%e4%bc%9f%e8%be%be%e6%8e%a8%e5%87%ba%e6%90%ad%e8%bd%bdVera+Rubin%e7%9a%84EC2+P7+UltraServers%e6%9c%8d%e5%8a%a1%e5%99%a8&amp;systype=3&amp;id=202612023944604636\">举报</a>\n                            </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
   },
   {
+    "id": "aihot-20261201-nvidia-blog-d5bd7441",
+    "title": "NVIDIA 与 AWS 宣布 Vera Rubin 平台在 Amazon EC2 正式可用，推进智能体与物理 AI",
+    "originalTitle": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "author": "Ian Buck",
+    "summary": "NVIDIA 与 AWS 宣布，搭载 NVIDIA Vera Rubin 平台的 Amazon EC2 P7 UltraServers 及相关实例正式全面可用（GA），其中包括 Vera Rubin NVL72 系统。AWS 客户现可通过这些最新加速计算基础设施开展模型训练、推理与智能体 AI 应用。",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "source": "NVIDIA Blog",
+    "publishedAt": "2026-12-01T18:00:22.000Z",
+    "fetchedAt": "2026-12-01T18:40:28.505Z",
+    "score": 93,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "算力基础设施",
+      "云计算",
+      "AI芯片",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "NVIDIA",
+      "AWS",
+      "Vera Rubin",
+      "智能体AI"
+    ],
+    "context": "NVIDIA 最新一代加速计算平台正式登陆 AWS 旗舰云实例，云端客户可按需获取 Vera Rubin NVL72 算力。",
+    "contentHtml": "<p><span>Amazon EC2 P7 UltraServers and instances powered by the </span><a href=\"https://www.nvidia.com/en-us/data-center/technologies/rubin/\"><span>NVIDIA Vera Rubin</span></a><span> platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.</span></p><p><span>The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics.</span></p><p><span>For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment.</span></p><p><span>These announcements from AWS re:Invent build on the companies’ </span><a href=\"https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai\"><span>expanded strategic collaboration</span></a><span> announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, networking, open models, data processing and robotics. </span><span>AWS offers the widest range of GPU-based instances of any cloud provider to power a diverse set of AI and machine learning workloads.</span><span>&nbsp;</span></p><h2><strong>Bringing NVIDIA Vera Rubin to AWS Customers</strong></h2><p><span>Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning large models and, at EC2 UltraCluster scale, training and serving the largest frontier models.</span></p><p><span>In addition, Amazon EC2 P7-Rubin instances deliver 2.6x the GPU compute of previous-generation P6-B300 instances.&nbsp;</span></p><p><span>Accelerated by NVIDIA Rubin GPUs, they support medium- to large-scale training and inference, including reasoning and multimodal inference for models of up to approximately 1 trillion parameters, as well as reinforcement learning-based post-training. The instances help customers reduce training time and deliver high-throughput, low-latency inference for larger, more complex AI models.&nbsp;</span></p><p><span>Datadog</span><span>, a cloud observability and security platform, taps into Vera Rubin to help scale training and inference for its AI models, enabling faster, more affordable investigations into production issues.</span></p><p><span>“Datadog is building AI that helps teams keep production running. Our first-party models make that happen: Toto, our time-series foundation model, spots anomalies and forecasts problems, and Scout, the specialized SRE model behind Bits AI, investigates incidents with frontier-level performance at a fraction of the cost,” said</span><span> Julien Launay, senior director of cognitive systems at Datadog</span><span>.</span><span> “Vera Rubin’s leap in performance and efficiency will help us train and serve these models at greater scale. That means faster, more affordable AI-powered investigations for our customers.”</span></p><p><span>AWS and NVIDIA are also working to bring <a href=\"https://www.nvidia.com/en-us/data-center/vera-cpu/\">NVIDIA </a></span><a href=\"https://www.nvidia.com/en-us/data-center/vera-cpu/\"><span>Vera CPU</span></a><span>-based infrastructure to AWS.</span> <span>Agentic systems rely on CPUs to host sandboxes, run agents, tools and code, retrieve and process context, and support testing and training. Vera accelerates these CPU-intensive stages to improve agent responsiveness, task-completion time and the useful output of the overall system.</span></p><h2><strong>Making AI Infrastructure More Productive</strong></h2><p><span>The collaboration also extends NVIDIA software into AWS services, helping developers deploy models and run GPU-accelerated applications with less infrastructure management.</span></p><p><span>Last month,</span> <a href=\"https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference/\"><span>Amazon SageMaker HyperPod Inference added support for NVIDIA Dynamo</span></a><span> — combining Dynamo’s distributed inference capabilities with HyperPod’s infrastructure management to simplify deploying and serving large models in a managed environment.</span></p><p><span>With Amazon SageMaker HyperPod Inference, customers can serve models across multiple servers, scale the prompt-reading and answer-writing steps separately, and route requests to reuse work already done. These capabilities help teams address the memory and serving demands of large models and long-context applications.</span></p><p><span>“We expect NVIDIA Dynamo’s optimized KV-cache management and disaggregated serving to help us achieve better multi-GPU utilization, while built-in load balancing will keep latency more predictable, even during sudden traffic spikes,” said Richard Chang, software architect at Salesforce. “With support for multiple inference backends out of the box, Salesforce will be able to standardize on a single serving layer for today’s models and whatever comes next, without having to re-architect.</span></p><p><span>NVIDIA open models provide another building block.</span><a href=\"https://aws.amazon.com/blogs/machine-learning/nvidia-nemotron-3-5-super-vl-is-now-available-in-amazon-sagemaker-jumpstart/\"> <span>Nemotron 3.5 Super VL is available through Amazon SageMaker JumpStart</span></a><span>, bringing image, video and document understanding to applications such as computer-use agents and enterprise document workflows.</span></p><p><span>The open model collaboration is also expanding with AWS’s own models. At re:Invent, AWS announced Amazon Ergo, a new frontier open weight model built for the speed, low cost and adaptability that software engineering and agentic work demand. At launch, Ergo is supported in open source inference engines like vLLM and SGLang, and can run on NVIDIA GPU-powered instances. Initial benchmarks by NVIDIA show Ergo with a 10x performance increase with high interactivity on Vera Rubin compared with GB300. This expands on AWS and NVIDIA’s joint work bringing open models onto AWS. </span></p><p><span>AWS </span><a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/\"><span>introduced GPU support for Event Functions on </span><span>Lambda </span><span>Managed Instances</span></a><span> last month, letting developers run inference, media processing, 3D rendering, scientific computing and financial simulations on supported EC2 G-series instances while </span><span>Lambda </span><span>manages GPU drivers, frameworks and scaling.</span></p><p><span>To help customers govern these agentic applications, NVIDIA and AWS are working to integrate Cedar, an open source policy language originally developed by AWS and now part of the Cloud Native Computing Foundation, into OpenShell, a safe, private runtime built by NVIDIA for autonomous AI agents, to help developers define and enforce what AI agents are allowed to access and do.&nbsp;</span></p><p><span>Cedar makes these rules human-readable and supports formal analysis, enabling developers to mathematically verify properties of their authorization policies rather than relying solely on testing.&nbsp;</span></p><h2><strong>Accelerating the Data Behind AI</strong></h2><p><span>AI applications also depend on how quickly organizations can prepare, process and retrieve data.</span></p><p><a href=\"https://www.nvidia.com/en-us/technologies/cuda-x/\"><span>NVIDIA CUDA-X</span></a><span> libraries bring GPU acceleration to those workloads. NVIDIA cuDF supports accelerated data processing on Amazon EMR, while NVIDIA cuVS powers Blackwell GPU-accelerated vector index building in Amazon OpenSearch Service, a managed retrieval engine for AI.</span></p><p><span>Search and analytics built on OpenSearch builds vector indexes up to 10x faster at one-fourth the indexing cost compared to building without GPUs.</span></p><p><span>In addition, Amazon Catalog uses NVIDIA cuVS on AWS Batch to speed up index builds by 6x and reduce approximate neighbor retrieval costs by 75%.</span></p><h2><strong>Putting Agentic and Physical AI to Work</strong></h2><p><span>Customer applications demonstrate how the infrastructure and software come together.</span></p><p><span>Last month, </span><span>H Company</span> <a href=\"https://hcompany.ai/newsroom/h-company-aws-european-sovereign-cloud-press-release\"><span>brought its agentic platform to the AWS European Sovereign Cloud</span></a><span>, running inference on NVIDIA-powered infrastructure to keep customer data in the EU. </span><span>The AWS Physical AI Toolchain, introduced in October, connects AWS services with NVIDIA Cosmos and Isaac models and Jetson platforms. Teams can use it to move faster from simulation to deployment.</span></p><p><span>Fauna Robotics uses this workflow for its Sprout platform. Sprout runs on an NVIDIA Jetson AGX Orin, and its Whole-Body Controller was trained in NVIDIA Isaac Lab. Developers who have purchased a Sprout robot receive the same workflow out of the box with the Fauna software development kit.&nbsp;</span></p><p><span>“Our Sprout robot was walking and dancing minutes after unboxing, and running custom motion tracking policies in days,” said Tom Silver, director of the Princeton Robot Planning and Learning Lab. “On other platforms, that takes months, even for experienced engineers.”</span></p><p><span>To help more robotics companies develop and deploy robotic systems, AWS and NVIDIA, together with </span><span>MassRobotics</span><span>, have opened applications for the third cohort of the </span><a href=\"https://www.massrobotics.org/physical-ai-fellowship-supported-by-aws-nvidia-and-massrobotics/\"><span>Physical AI Fellowship</span></a><span>. This fellowship supports founders and technology leaders building AI-powered robotic systems, helping them bring the next generation of physical AI applications to market faster.&nbsp;</span></p><p><span>At re:Invent, AWS named NVIDIA its Industry Partner of the Year for Auto and Manufacturing, recognizing the companies’ collaboration to give automotive customers a practical path to developing autonomous, software-defined vehicles and modernizing engineering and manufacturing.</span></p><p><span>At GTC Washington, D.C., NVIDIA announced </span><a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform\"><span>GeoNeMo</span></a><span>, an open toolkit for building and deploying autonomous geospatial agents that analyze sensor data aboard satellites. AWS is exploring GeoNeMo deployment options across its cloud technologies.&nbsp;</span></p><p><i><span>Learn more about </span></i><a href=\"https://aws.amazon.com/ec2/instance-types/p7/\"><i><span>Vera Rubin on AWS</span></i></a><i><span>.</span></i></p>"
+  },
+  {
     "id": "aihot-20261201-bloomberg-markets-c22984d9",
     "title": "习近平在金正恩访华期间承诺深化中朝关系",
     "originalTitle": "Xi Pledges Stronger Ties With North Korea During Kim Visit",
@@ -4308,40 +4342,6 @@
       "博客文章"
     ],
     "context": "该条为 Hacker News 社区热榜聚合链接，正文信息有限，讨论度一般，仅可作为工程社区动态参考。"
-  },
-  {
-    "id": "aihot-20261201-techcrunch-ai-c4e1d52b",
-    "title": "印度领投 Soket AI 2700 万美元融资，此前风投对其 AI 模型雄心望而却步",
-    "originalTitle": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "author": "Jagmeet Singh",
-    "summary": "印度领投了 Soket AI 的 2700 万美元融资，此前风投曾对其开发 AI 模型的计划持保留态度。该公司计划在 2027 年开发万亿参数 AI 模型，目前已就超过 2 亿美元的新一轮融资进行洽谈。",
-    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-01T08:30:00.000Z",
-    "fetchedAt": "2026-12-01T09:20:18.104Z",
-    "score": 74,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "投融资",
-      "行业动态",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Soket AI",
-      "融资",
-      "印度",
-      "大模型"
-    ],
-    "context": "在风投犹豫之际印度出手领投，凸显其发展本土 AI 模型能力的动向，也反映前沿模型研发的高门槛。",
-    "contentHtml": "<p>Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.</p>"
   },
   {
     "id": "aihot-20261201-hacker-news-top-04624b96",
