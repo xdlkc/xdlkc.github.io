@@ -131,6 +131,74 @@
     "context": "概念股连续涨停后公司主动澄清尚无订单，对追涨SOFC题材的资金具有风险提示意义。"
   },
   {
+    "id": "aihot-20261201-nvidia-blog-db975f56",
+    "title": "NVIDIA 副总裁 Justin Boitano：为安全智能体构建技术底座",
+    "originalTitle": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "author": "Isha Salian",
+    "summary": "NVIDIA 企业业务副总裁 Justin Boitano 在 GTC 华盛顿站表示，让智能体投入实际工作需要安全可信的基础设施，NVIDIA 正与合作伙伴为各行业构建这类系统。他强调\"智能体是让 token 投入工作的新应用，信任需要专为智能体打造的基础设施控制\"。",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "source": "NVIDIA Blog",
+    "publishedAt": "2026-12-01T22:23:50.000Z",
+    "fetchedAt": "2026-12-01T23:03:58.413Z",
+    "score": 64,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI基础设施",
+      "智能体",
+      "基础设施",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "NVIDIA",
+      "AI智能体",
+      "安全基础设施",
+      "GTC"
+    ],
+    "context": "NVIDIA 官方对智能体安全基础设施的定调，显示企业级智能体落地将以信任与管控为核心命题。",
+    "contentHtml": "<p><span>Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C.</span></p><p><span>“Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” Boitano said. “And so, as an ecosystem, we need to reinvent the entire technology stack to harden it and prepare for this world of agents.”</span></p><p><span>Boitano identified the rise of OpenClaw earlier this year as the moment he realized personal agents were going to do useful work.&nbsp;</span></p><p><span>“Now, personal agents are everywhere,” he said. “You’ve got all these companies building personal agents for consumers…it is really the next frontier for all of us.”&nbsp;</span></p><p><span>The </span><a href=\"https://build.nvidia.com/openshell\"><span>OpenShell</span></a><span> secure runtime software, pioneered by NVIDIA and recently contributed to the Cloud Native Computing Foundation, gives organizations greater control over how agents operate, allowing them to customize permissions for how agents interact with enterprise systems, data and external services.</span></p><p><span>Boitano likened the development of agent safety tools to the development of automotive safety in the 1950s. It was decades after the popularization of the automobile that Volvo invented the three-point seatbelt, which then became an industry standard and regulatory requirement for vehicle safety.&nbsp;</span></p><p><span>“OpenShell is the three-point seatbelt for agents, and much like Volvo, we thought it was most important to freely license this to the industry,” he said.&nbsp;</span></p><p><span><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202560-1680x945.jpg\" alt=\"\" width=\"1200\" height=\"675\"></span></p><p><span>Anthropic is among the hundreds of organizations working with OpenShell. At GTC Washington, D.C., Anthropic and NVIDIA shared how OpenShell integrates with self-hosted Claude Managed Agents to give enterprises Claude’s frontier intelligence with control over what agents can access and do — enhanced security capabilities that support the needs of regulated industries.</span></p><p><span>“It means that basically even the most critical regulated industries can now put agents to work,” Boitano said. “This is really a huge unlock for the industry.”</span></p><p><span>Boitano also announced that cybersecurity leaders are building on with </span><a href=\"https://www.nvidia.com/en-us/data-center/lpx/\"><span>NVIDIA Groq 3 LPX</span></a><span> to accelerate agent safety and security model performance by up to 20x compared with existing systems. The LPX rack architecture’s 128GB of on-chip static random-access memory powers low-latency inference that enables safety and security models to run at agent speed.</span></p><p><span>“Tight latency budgets used to push the entire industry to smaller models that could run in that latency window. And with LPX, you can run bigger models,” Boitano said. “You can do deeper reasoning of what the agents are trying to do, and you can contain malicious action before it happens.”&nbsp;</span></p><p><span>CrowdStrike, for example, today announced it is evaluating Groq 3 LPX to accelerate inference for its SafeMind security models — and has further integrated its Falcon Guardian solution with OpenShell. Boitano invited George Kurtz, founder and CEO of CrowdStrike, onstage to discuss the collaboration.&nbsp;</span></p><p><span>“What’s exciting for me, and being in security for a long time, is that security for so long has been the brake. Keep everyone out. Keep the bad guys out,” Kurtz said. “And really, for the first time, it is the gas. It’s the accelerator, and it moves from security to safety.”</span></p><p><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB28765-1680x945.jpg\" alt=\"\" width=\"1200\" height=\"675\"></p><p><span>To wrap, Boitano reflected on the broad ecosystem collaboration behind this new generation of tools for agent safety.&nbsp;</span></p><p><span>“We have been working with global technology leaders across the ecosystem,” he said. “This is a huge ecosystem that we have to work with to build agent-native security and control.”</span></p><p><span>Read more in the </span><a href=\"https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer\"><span>NVIDIA press release</span></a><span>.</span></p><p><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202592-1680x945.jpg\" alt=\"\" width=\"1200\" height=\"675\"></p>"
+  },
+  {
+    "id": "aihot-20261201-nvidia-blog-0d854960",
+    "title": "NVIDIA 发布 Kyber Galaxy 轨道超算：与 SpaceX 合造 Vera Rubin NVL72 系统，2027 年发射",
+    "originalTitle": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "author": "Brian Caulfield",
+    "summary": "NVIDIA 在 GTC 华盛顿站发布 Kyber Galaxy，一套与 SpaceX 合作重新设计、面向轨道计算的完整 Vera Rubin NVL72 系统，计划 2027 年发射。NVIDIA 超算与 HPC 副总裁 Ian Buck 表示，Vera Rubin 超级计算机明年将进入轨道。",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "source": "NVIDIA Blog",
+    "publishedAt": "2026-12-01T22:12:59.000Z",
+    "fetchedAt": "2026-12-01T23:03:58.413Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI基础设施",
+      "算力与芯片",
+      "基础设施",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "NVIDIA",
+      "Kyber Galaxy",
+      "SpaceX",
+      "轨道计算"
+    ],
+    "context": "把数据中心级 AI 算力送入太空是 NVIDIA 与 SpaceX 的深度合作，标志着算力部署从地面延伸到轨道。",
+    "contentHtml": "<p><span>NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled </span><a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform\"><span>NVIDIA Kyber Galaxy</span></a><span>, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.</span></p><p><span>Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater.</span></p><p><span>He announced that Foxconn will be the first to manufacture NVIDIA DSX POD containers at its Houston, Texas, campus. Buck also introduced the NVIDIA Vera RTX PRO Server for agent tools and data, NVIDIA Groq 3 LPX for real-time agent safety, a partnership with Cerebras on disaggregated inference, the NVIDIA Space Computing Platform and the NVIDIA cuPlasma library for fusion research.</span></p><p><span>The super intelligence buildout is an industrial one. U.S. investment in infrastructure has reached $600 billion this year, Buck said, and SI is driving 25% of U.S. GDP growth, with data centers supporting 5.5 million U.S. jobs.</span></p><p><span>“It’s all happening here first in America,” Buck said.</span></p><p><span>Agents are pushing that demand higher, Buck explained. A single request can spin off tens of subagents and thousands of inference calls, producing tens of millions of tokens where a chatbot answer takes a few thousand, he said.</span></p><p><span>“Imagine every company, every engineer and every product having an agentic interface like this,” Buck said.&nbsp;</span></p><p><span>Buck said NVIDIA’s full-stack platform, from chips and systems to NVIDIA CUDA-X libraries and open models, makes infrastructure that’s</span> <a href=\"https://blogs.nvidia.com/blog/productive-durable-fungible-ai-factories/\"><span>productive, durable and fungible</span></a><span>.&nbsp;</span></p><p><span>He said Vera Rubin is NVIDIA’s fastest production ramp ever: It went from its first production rack to customers in one month, and it’s now at every hyperscaler and leading neocloud. It ships more than 1,000 racks a month and generates 10x more tokens per megawatt than Grace Blackwell.</span></p><p><span>Vera Rubin works alongside Vera CPU racks for tool calls and NVIDIA Groq 3 LPX for ultralow-latency inference. Groq 3 LPX, now shipping, cuts agent security decisions from a second to 50 milliseconds, Buck said. “One second is a lifetime in cybersecurity,” he said.</span></p><p><span>Agents also need accelerated tools and data, Buck said, and he announced the </span><a href=\"https://www.nvidia.com/en-us/data-center/products/rtx-pro-server/\"><span>NVIDIA Vera RTX PRO Server</span></a><span> to deliver them. Packing two Vera CPUs and eight NVIDIA Blackwell RTX GPUs, it runs every CUDA-X accelerated tool, he said, and can accelerate the </span><a href=\"https://www.nvidia.com/en-us/solutions/data-processing/\"><span>data processing</span></a><span> agents depend on.</span></p><p><span>Buck also announced a </span><a href=\"https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference\"><span>partnership with Cerebras</span></a><span> to accelerate agentic inference, with NVIDIA Dynamo software splitting the work between Cerebras and NVIDIA systems.</span></p><p><span>He then turned to how the latest modular SI infrastructure gets built. Packed with seven liquid-cooled Vera Rubin racks, fully cabled and factory tested,&nbsp; DSX POD goes from delivery to running in as little as 14 days, versus about six months for a traditional build. Foxconn’s facility in Houston will build the first DSX POD containers.</span></p><p><span>“We need data centers not to be a strain on the grid, but actually be a grid asset,” Buck said.</span></p><p><span>The </span><a href=\"https://www.nvidia.com/en-us/data-center/products/dsx/\"><span>NVIDIA DSX platform </span></a><span>can run on dry coolers that use no water, and </span><a href=\"https://www.nvidia.com/en-us/data-center/products/dsx/maxlps/\"><span>DSX MaxLPS</span></a><span> software, which steers power to the racks that need it, delivers the same output with about 30% less power. When the grid is strained, they can dial back and give power back.</span></p><p><span>Buck then made the case for space. Orbital data centers have unlimited solar power and room to scale, he said, so they can add inference capacity for users on Earth while processing satellite data where it’s collected. To fit inside a rocket, NVIDIA and SpaceX replaced the rack’s heavy cable cartridges with a single circuit-board midplane and used radiation-tolerant, space-qualified materials without giving up any performance, Buck said.</span></p><p><span>“At NVIDIA, we love an engineering challenge. How do we take a rack like this, put it in a rocket and make it work in space?” Buck said.</span></p><p><span>The new </span><a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\"><span>NVIDIA Space Computing Platform</span></a><span> pairs Kyber Galaxy with new libraries including </span><a href=\"https://blogs.nvidia.com/blog/geonemo-open-toolkit\"><span>GeoNeMo, cuGeo and cuRF</span></a><span>, so satellite data can be processed in orbit. That speeds up time-critical work like spotting wildfires early, when they’re easiest to put out, Buck said. It’s not just fast, it’s energy efficient.</span></p><p><span>“An orbital computer is effectively taking photons in through solar panels and photons out to the radiator, entirely clean once in space,” Buck said.</span></p><p><span>Buck closed with science. CUDA has passed 900 million downloads and 11 million developers in its 20 years, he said. NVIDIA is also supporting the U.S. Department of Energy’s Genesis Mission, which aims to double the productivity and impact of American science and engineering within a decade.</span></p><p><span>NVIDIA is partnering on all 14 Genesis projects that have advanced to phase two, Buck said. One is the new </span><a href=\"https://blogs.nvidia.com/blog/genesis-mission-fusion-research\"><span>NVIDIA cuPlasma</span></a><span> CUDA-X library, which compresses days of fusion plasma simulation into seconds on Vera Rubin.</span></p><p><span>“The economy runs on energy. That energy creates tokens. Those tokens create productivity and generate GDP growth,” Buck said. “The investment we’ve seen so far is a drop in the bucket.”</span><span><br>\n</span></p>"
+  },
+  {
     "id": "aihot-20261201-sina-finance-fbf4af66",
     "title": "12月2日热门中概股涨跌互现：蔚来跌超7%，理想汽车跌超2%，富途涨超2%",
     "originalTitle": "12月2日热门中概股涨跌互现 蔚来跌超7% 理想汽车跌超2% 富途涨超2%",
@@ -721,6 +789,110 @@
       "市场动态"
     ],
     "context": "美债收益率上行与股市连涨形成股债跷跷板，AI交易情绪再度成为影响风险偏好的重要变量。"
+  },
+  {
+    "id": "aihot-20261201-sec-press-bac8db4d",
+    "title": "SEC 指控摩根士丹利三家实体违反证券互换报告规定",
+    "originalTitle": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+    "summary": "美国证监会（SEC）今日宣布，就证券互换（SBS）报告违规对摩根士丹利旗下三家实体提出和解指控。涉案实体为注册证券互换交易商 Morgan Stanley Capital Services LLC、Morgan Stanley & Co. International PLC 和 Morgan Stanley Europe SE。",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+    "source": "美国证监会 (SEC)",
+    "publishedAt": "2026-12-01T21:00:52.000Z",
+    "fetchedAt": "2026-12-01T23:03:58.413Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融监管",
+      "投行动态",
+      "美股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "监管"
+    ],
+    "tags": [
+      "监管",
+      "政策",
+      "SEC",
+      "摩根士丹利",
+      "证券互换",
+      "监管执法"
+    ],
+    "context": "这是SEC针对头部投行衍生品报告合规的执法行动，显示证券互换报告义务仍是监管重点。",
+    "contentHtml": "<p>No civil penalty imposed in recognition of firms' cooperation and remediation</p><p>Washington D.C., Dec. 1, 2026 — </p><p>The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively, Morgan Stanley) for violations of Regulation SBSR's transaction reporting requirements. The Commission did not impose a civil penalty in recognition of Morgan Stanley’s cooperation and remediation.&nbsp;</p><p>\"Accurate and complete SBS reporting is an important investor-protection safeguard. It provides transparency into complex markets and enables the Commission to monitor trading activity, identify potential risks, and detect misconduct,\" said Eric Werner, Chief of the Enforcement Division’s Complex Financial Instruments Unit. \"This resolution also reflects the importance of meaningful cooperation and remediation, including Morgan Stanley's efforts to identify and report additional issues and address the deficiencies.\"</p><p>Regulation SBSR requires SBS dealers and certain other market participants to report information concerning SBS transactions to security-based swap data repositories (SBSDRs). SBSDRs publicly disseminate certain SBS transaction information and provide data to the Commission to facilitate regulatory oversight.&nbsp;</p><p>According to the SEC’s order, from November 2021 through June 2024, Morgan Stanley failed to establish, maintain, and enforce policies and procedures reasonably designed to ensure compliance with Regulation SBSR's transaction reporting requirements. Specifically, Morgan Stanley lacked policies and procedures reasonably designed to ensure accurate reporting of price and notional amounts to SBSDRs and the timely correction of erroneous transaction reports in accordance with Exchange Act Rules 905(a) and 901(h).</p><p>The SEC’s order finds that Morgan Stanley willfully violated Exchange Act Rule 906(c).&nbsp;Without admitting the SEC’s findings, Morgan Stanley consented to a cease-and-desist order and a censure.</p><p>Last Reviewed or Updated:  <span>Dec. 1, 2026</span></p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>鉴于公司配合并完成整改，未处以民事罚款</p><p>\", \"</p><p>华盛顿特区，2026年12月1日 — </p><p>\", \"</p><p>美国证券交易委员会（SEC）今日宣布，就注册的基于证券的互换（SBS）交易商 Morgan Stanley Capital Services LLC、Morgan Stanley &amp; Co. International PLC 以及 Morgan Stanley Europe SE（合称摩根士丹利）违反《SBSR条例》交易报告要求的行为达成和解。鉴于摩根士丹利的配合与整改，委员会未处以民事罚款。&nbsp;</p><p>\", \"</p><p>\\\"准确、完整的SBS报告是保护投资者的一项重要保障措施。它为复杂市场提供透明度，使委员会能够监控交易活动、识别潜在风险并发现不当行为。\\\"执法部复杂金融工具部门负责人Eric Werner表示。\\\"这一和解结果也体现了实质性配合与整改的重要性，包括摩根士丹利为识别并报告更多问题以及解决相关缺陷所作出的努力。\\\"</p><p>\", \"</p><p>《SBSR条例》要求基于证券的互换（SBS）交易商及某些其他市场参与者向基于证券的互换数据库（SBSDR）报告与SBS交易相关的信息。SBSDR会公开传播部分SBS交易信息，并向委员会提供数据，以便开展监管。&nbsp;</p><p>\", \"</p><p>根据SEC的命令，从2021年11月至2024年6月，摩根士丹利未能建立、维护并执行旨在合理确保遵守《SBSR条例》交易报告要求的政策与程序。具体而言，摩根士丹利缺乏旨在合理确保向SBSDR准确报告价格和名义金额，并按照《证券交易法》规则905(a)和901(h)及时更正错误交易报告的政策与程序。</p><p>\", \"</p><p>SEC的命令认定，摩根士丹利故意违反《证券交易法》规则906(c)。摩根士丹利在不承认SEC认定结果的前提下，同意接受停止及终止令和谴责。&nbsp;</p><p>\", \"</p><p>最后审阅或更新日期：  <span>2026年12月1日</span></p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261201-fed-press-ea741328",
+    "title": "美联储敲定新规：允许美国银行和信用合作社通过中介机构使用 FedNow 即时支付服务转账",
+    "originalTitle": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+    "summary": "美联储理事会敲定一项规则，允许美国银行和信用合作社通过中介机构经由 FedNow 服务转移资金，FedNow 是美联储的即时支付基础设施。该规则以最终定稿形式确立，为银行和信用合作社借助中介方式接入这一即时支付网络完成资金转移提供了监管依据。",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "source": "美联储官方新闻稿 (Fed)",
+    "publishedAt": "2026-12-01T21:00:00.000Z",
+    "fetchedAt": "2026-12-01T23:03:58.413Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融与政策",
+      "央行",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "央行"
+    ],
+    "tags": [
+      "央行",
+      "政策",
+      "美联储",
+      "FedNow",
+      "即时支付",
+      "央行政策"
+    ],
+    "context": "这是央行即时支付基础设施的规则更新，直接影响美国银行与信用合作社经 FedNow 转移资金的方式。",
+    "contentHtml": "<p>December 01, 2026</p><h3>Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure</h3><p>For release at 4:00 p.m. EST                     \n                \n                </p><ul>\n                    \n                </ul><p>The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow<sup>®</sup> Service, the Federal Reserve's instant payments infrastructure. The final rule is consistent with the proposal issued in April 2026.</p><p>This additional flexibility will support new private sector use cases for the FedNow Service. For example, the final rule would allow FedNow participants to use FedNow to transact with correspondent banks to facilitate the international portion of a cross-border payment. Prior to these amendments, a transfer of funds sent through the FedNow Service could include only two U.S. banks.</p><p>The final rule will become effective 30 days after publication in the <em>Federal Register</em>.</p><p>For media inquiries, please email <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/media@frb.gov\"><span>[email&nbsp;protected]</span></a> or call (202) 452-2955.</p><p>Last Update:\n            December 01, 2026\n        </p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>2026年12月1日</p><h3>美联储理事会敲定新规，将允许美国银行和信用合作社通过美联储即时支付基础设施 FedNow® 服务使用中介机构转移资金</h3><p>美国东部标准时间下午4:00发布                      \\n                \\n                </p><ul>\\n                    \\n                </ul><p>美联储理事会于周二敲定一项新规，将允许美国银行和信用合作社通过美联储即时支付基础设施 FedNow<sup>®</sup> 服务使用中介机构转移资金。最终规则与2026年4月发布的提案保持一致。</p><p>这一新增的灵活性将支持私营部门对 FedNow 服务的新用例。例如，最终规则将允许 FedNow 参与者使用 FedNow 与代理银行进行交易，以便利跨境支付的国际环节。在这些修订之前，通过 FedNow 服务发送的资金转账最多只能涉及两家美国银行。</p><p>最终规则将在《<em>联邦公报</em>》上发布30天后生效。</p><p>媒体垂询，请发送电子邮件至 <a href=\"https://www.federalreserve.gov/%22https://www.federalreserve.gov/newsevents/pressreleases/media@frb.gov/%22\"><span>[email&nbsp;protected]</span></a> 或致电 (202) 452-2955。</p><p>最后更新：\\n            2026年12月1日\\n        </p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261201-ft-markets-6d5639c9",
+    "title": "凯文·沃什会毁了圣诞行情吗？",
+    "originalTitle": "Will Kevin Warsh ruin Christmas?",
+    "summary": "英国《金融时报》市场专栏提出疑问：美联储加息是否可能在年末再度触发市场抛售。文章以凯文·沃什为切入点，探讨紧缩前景对圣诞行情的潜在冲击。",
+    "url": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-01T21:00:00.000Z",
+    "fetchedAt": "2026-12-01T23:03:58.413Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "美股市场",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "美联储",
+      "凯文·沃什",
+      "加息",
+      "圣诞行情"
+    ],
+    "context": "年末时段市场对货币政策高度敏感，加息与否直接关系到美股圣诞行情的成色。",
+    "contentHtml": "<p>Could a Federal Reserve rate increase trigger another market selloff?</p>"
   },
   {
     "id": "aihot-20261201-techcrunch-ai-912d9d40",
@@ -4133,176 +4305,6 @@
       "大宗商品"
     ],
     "context": "国际原油两大基准盘中同步大幅走高，涨幅均超3%，短线价格波动明显，值得关注。"
-  },
-  {
-    "id": "aihot-20261201-the-decoder-a2cda243",
-    "title": "OpenAI 200亿美元融资难以完成，投资者质疑其估值与135亿美元季度亏损",
-    "originalTitle": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-    "author": "Matthias Bastian",
-    "summary": "OpenAI 据报道难以完成200亿美元融资，目标估值从1.4万亿美元下调至1.25万亿美元，融资截止日期已延长。投资者观望情绪与 Anthropic 创纪录的1000亿美元 IPO 有关；OpenAI 每季度支出约135亿美元，接近 Anthropic 的24倍。",
-    "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-01T13:29:36.000Z",
-    "fetchedAt": "2026-12-01T15:46:50.940Z",
-    "score": 86,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "行业动态",
-      "市场与投资",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "融资",
-      "估值",
-      "Anthropic"
-    ],
-    "context": "头部 AI 公司巨额融资遇阻叠加估值下调，反映行业商业化与资本压力的关键变化。",
-    "contentHtml": "<p><strong>OpenAI is reportedly struggling to close a planned $20 billion funding round, even though it has already scaled back its original target.</strong></p><p>Investors are growing concerned about the company's valuation and capital needs, the <a href=\"https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1\">Financial Times</a> reports, citing several people familiar with the matter. Their caution comes after rival <a href=\"https://the-decoder.com/anthropics-81-3-billion-ipo-shatters-spacexs-record-as-rising-rates-and-political-headwinds-shake-the-sector/\">Anthropic raised more than $100 billion in the largest AI IPO ever</a>.</p><p>OpenAI <a href=\"https://the-decoder.com/openai-raises-just-11-billion-of-its-30-billion-target-as-big-investors-lose-their-ai-appetite/\">originally aimed to raise $30 billion at a valuation of at least $1.4 trillion</a>, but weak demand forced it to lower the target. It's now seeking up to $20 billion at a $1.25 trillion valuation and has extended the deadline for investors, according to the FT.</p><p>OpenAI told the FT that its annualized revenue run rate grew more than 70 percent in the third quarter, while its enterprise run rate doubled. The company says it has 1.2 billion weekly active users and nearly 100 million paying users. That's far more than Claude, which <a href=\"https://techcrunch.com/2026/06/16/chatgpts-market-share-slips-below-50-for-first-time/\">Sensor Tower</a> estimated at about 245 million monthly users in May. Anthropic doesn't publish user numbers.</p><h2>OpenAI expects revenue to triple in 2027</h2><p>According to the report, OpenAI projects $105 billion in revenue for 2027, up from $35 billion in 2026. After roughly tripling its revenue to about $13 billion in 2025, the company expects 2026 growth to fall slightly short of tripling, so hitting the 2027 forecast would mean growth is accelerating again.</p><p>Several investors who back both companies say OpenAI's operating losses far exceed Anthropic's. Including stock-based compensation, OpenAI lost about $13.5 billion last quarter, compared with $567 million at Anthropic.</p><p>Both companies' current two-year forecasts sit <a href=\"https://www.theinformation.com/articles/anthropic-projects-70-billion-revenue-17-billion-cash-flow-2028?rc=o1kubl\">well above leaked projections</a> from <a href=\"https://the-decoder.com/anthropic-is-betting-on-an-audacious-leap-from-4-7-billion-to-70-billion-in-revenue-by-2028/\">late 2025</a> and <a href=\"https://the-decoder.com/anthropic-is-betting-on-an-audacious-leap-from-4-7-billion-to-70-billion-in-revenue-by-2028/\">early 2026</a>. OpenAI had reportedly forecast revenue of $30 billion for 2026 and $60 billion for 2027, rising to $100 billion in 2028. Anthropic originally didn't expect to reach $70 billion in revenue until 2028, with an optimistic scenario of about $39 billion for 2027. At about $55 billion for 2026, the company is already well past that 2027 figure and far above the optimistic $15 billion scenario it forecast in November 2025.</p><p>It's still not clear whether that growth justifies the huge sums spent on data centers, a question Anthropic and OpenAI aren't alone in facing.</p>"
-  },
-  {
-    "id": "aihot-20261201-sina-finance-0f2ca8c1",
-    "title": "比特币重返61000美元，Anthropic旗下Claude引发的加密技术担忧被证实仅停留在理论层面",
-    "originalTitle": "比特币重返61000美元，Anthropic引发的加密技术担忧被证实仅停留在理论层面",
-    "summary": "研究人员表示，Anthropic旗下Claude发现的密码学攻击方法需要借助目前尚不存在的量子计算机，相关安全担忧仅停留在理论层面。比特币因此从隔夜约57800美元的低点反弹至61000美元，ZEC大涨10%，领涨主要加密货币。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw2894886.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-01T13:18:41.000Z",
-    "fetchedAt": "2026-12-01T13:25:54.123Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "AI安全",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "比特币",
-      "Anthropic",
-      "加密货币",
-      "量子计算"
-    ],
-    "context": "AI模型安全议题对加密市场情绪的冲击随着担忧被证伪而快速消化，风险资产随之企稳回升。"
-  },
-  {
-    "id": "aihot-20261201-wscn-global-6a5c53b0",
-    "title": "贝莱德2020年以来首次转向看多美债：美联储加息空间或低于预期",
-    "originalTitle": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
-    "author": "卜淑情",
-    "summary": "贝莱德自2020年以来首次调整立场，转为看多美国国债。该机构转向的核心判断是美联储加息空间或低于市场预期。",
-    "url": "https://wallstreetcn.com/articles/3787102",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-01T13:17:13.000Z",
-    "fetchedAt": "2026-12-01T13:25:54.123Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "债券市场",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "贝莱德",
-      "美债",
-      "美联储",
-      "利率"
-    ],
-    "context": "头部资管机构对美债态度出现数年来的首次转变，其利率判断对市场配置方向具有风向标意义。"
-  },
-  {
-    "id": "aihot-20261201-bloomberg-markets-012f85e0",
-    "title": "丹格特财富因巨型炼油厂IPO上市首日暴涨升至683亿美元",
-    "originalTitle": "Dangote’s Fortune Soars to $68.3 Billion on Giant Refinery IPO",
-    "author": "Alexander Sazonov, Devon Pendleton and Prinesha Naidoo",
-    "summary": "Aliko Dangote的财富激增294亿美元，达到683亿美元。财富飙升的来源是其巨型炼油厂股票在上市首日交易中大幅跳涨。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-01T13:13:15.000Z",
-    "fetchedAt": "2026-12-01T13:25:54.123Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "金融市场",
-      "IPO上市",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "Dangote",
-      "IPO",
-      "财富",
-      "炼油厂"
-    ],
-    "context": "巨型炼油厂IPO上市直接推动创始人财富大幅跃升，是全球市场与富豪追踪层面的关键动态。",
-    "contentHtml": "<p>Aliko Dangote’s wealth surged $29.4 billion after shares of his giant refinery jumped in their trading debut.</p>"
-  },
-  {
-    "id": "aihot-20261201-bloomberg-markets-885f085f",
-    "title": "以色列组阁人 Gadi Eisenkot 首次与总统特朗普通话",
-    "originalTitle": "Israel's Gadi Eisenkot's First Phone Call With President Trump",
-    "summary": "正在尝试组建以色列联合政府的 Gadi Eisenkot 首次与美国总统特朗普通话。Eisenkot 办公室表示，伊朗与哈马斯是双方讨论的话题之一。Bloomberg 的 Dan Williams 称，Eisenkot 的支持者将把这次通话视为一种认可。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/maia-digi-dan-williams-on-eisenkot-trump",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-01T13:00:13.000Z",
-    "fetchedAt": "2026-12-01T13:25:54.123Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "美国政治",
-      "市场与政策",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "以色列政治",
-      "特朗普",
-      "Gadi Eisenkot",
-      "中东局势"
-    ],
-    "context": "通话发生在 Eisenkot 组阁的关键阶段，伊朗与哈马斯议题关乎中东局势，其政治分量值得关注。",
-    "contentHtml": "<p>Gadi Eisenkot, who's trying to form a coalition government in Israel, has spoken with US President Donald Trump for the first time. Eisenkot's office says Iran and Hamas were among the topics they discussed. Bloomberg's Dan Williams says Eisenkot's supporters will see the call as an anointment of sorts. (Source: Bloomberg)</p>"
   },
   {
     "id": "aihot-20261201-hacker-news-top-75b0de38",
