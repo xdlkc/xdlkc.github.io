@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "usdToCny": 7.25,
   "priceSource": "OpenRouter Live API",
   "priceSourceUrl": "https://openrouter.ai/api/v1/models",
@@ -41,9 +41,9 @@
       "releaseDate": "2026-10-28",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 2,
-        "output": 10,
-        "cacheRead": 0.1
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2
       },
       "aliases": [
         "Gemini 4 Carbon (High)",
@@ -242,9 +242,9 @@
       "releaseDate": "2026-11-05",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 2,
-        "output": 10,
-        "cacheRead": 0.1
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2
       },
       "aliases": [
         "Gemini 4 Argon (High)",
@@ -390,9 +390,9 @@
       "releaseDate": "2026-10-17",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheRead": 0.003
+        "input": 0.02,
+        "output": 0.2,
+        "cacheRead": 0.001
       },
       "aliases": [
         "DeepSeek V4.1 Flash 1017",
@@ -517,9 +517,9 @@
       "releaseDate": "2026-10-26",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheRead": 0.015
+        "input": 0.075,
+        "output": 0.3,
+        "cacheRead": 0.0075
       },
       "aliases": [
         "minimax/minimax-m3.1-flash",
