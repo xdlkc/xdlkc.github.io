@@ -599,6 +599,39 @@
     "contentHtml": "<p>\n   \n    <b>Jason A. Donenfeld</b> \n    <a title=\"Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\">jason at zx2c4.com\n       </a><br>\n    <i>Wed Dec  2 21:05:49 UTC 2026</i>\n    </p><ul>\n        <li>Previous message (by thread): <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/009816.html\">[PATCH net v4] wireguard: drain per-peer queues with sentinels\n</a></li>\n        \n         <li> <b>Messages sorted by:</b> \n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/date.html#9817\">[ date ]</a>\n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/thread.html#9817\">[ thread ]</a>\n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/subject.html#9817\">[ subject ]</a>\n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/author.html#9817\">[ author ]</a>\n         </li>\n       </ul><hr><pre>Hey folks,\n\nIf you've been following the Internet lately, I'm sure you've noticed\nthe recent chatter [1] about mathematical advances via AI that might\nimpact cryptographic security. I wanted to email you all to let you\nknow that the WireGuard Project is aware of this, and is actively\ncharting a path forward.\n\nFirstly, it seems this is as good of a time as any to mention that\nWireGuard has a 256-bit pre-shared key option. If you have the ability\nto use this, and you're worried about the implications of the various\nadvances being made, you might consider using it. If you can actually\npre-share a key over a secure offline means, the security of the\nWireGuard protocol comes down to breaking that 256-bit ChaCha20 key,\nwhich isn't going to happen, rather than any asymmetric primitive. If\nyou can't pre-share a key like that, you can run a variety of PQ key\nexchanges (which I suppose now has come to implicitly stand in for,\n\"primitives that are not yet broken by AI\"), or multiple of such key\nexchanges combined, through an established WireGuard tunnel, and then\npop the result into the pre-shared key slot. I believe some VPN\nproviders are already doing this. These are both good solutions as\nthings stand now.\n\nMoving forward, I've already begun investigating updating the protocol\nfor a WireGuard v2. This is not an invitation to \"let's all design it\nin a mailing list thread\" or something. Rather, this is to inform you\nthat things are in the works. As you know, WireGuard is designed\naround \"versioned crypto.\" It seems like as things are broken, and we\nneed to roll out new primitives and new ideas, being able to increment\nthe version when needed is a good thing. When things are broken (well,\nhopefully before things are broken), we'll roll out new software, just\nlike every other software issue that gets fixed.\n\nI should be frank though - it is certainly challenging (though\nhopefully not impossible) to come up with something really elegant\nthat preserves all the properties we know and love about WireGuard,\nusing the current crop of PQ crypto primitives. ECC was really in an\nergonomic sweet spot, which we'll have to move on from. But so it\ngoes. Cryptanalytic progress moves forward, and so will WireGuard.\n\nJason\n\n[1] <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a>\n</pre><hr><ul>\n        \n\t<li>Previous message (by thread): <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/009816.html\">[PATCH net v4] wireguard: drain per-peer queues with sentinels\n</a></li>\n\t\n         <li> <b>Messages sorted by:</b> \n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/date.html#9817\">[ date ]</a>\n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/thread.html#9817\">[ thread ]</a>\n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/subject.html#9817\">[ subject ]</a>\n              <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/author.html#9817\">[ author ]</a>\n         </li>\n       </ul><hr><p><a href=\"https://lists.zx2c4.com/mailman/listinfo/wireguard\">More information about the WireGuard\nmailing list</a><br></p>"
   },
   {
+    "id": "aihot-20261202-ft-markets-ecf2e504",
+    "title": "英伟达CEO黄仁勋华盛顿作证后 美股科技股下跌",
+    "originalTitle": "US tech stocks fall after Huang’s testimony in Washington",
+    "summary": "美国科技股下跌，起因是英伟达CEO黄仁勋在华盛顿作证时承认有芯片被走私进入中国。英伟达股价也随这一表态走低。",
+    "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-02T21:18:00.000Z",
+    "fetchedAt": "2026-12-02T23:38:05.737Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "宏观与政策",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "美股",
+      "英伟达",
+      "黄仁勋",
+      "出口管制"
+    ],
+    "context": "芯片走私入华涉及对华出口管制敏感议题，CEO作证言论直接冲击科技板块市场情绪。",
+    "contentHtml": "<p>Nvidia shares lower following CEO’s admission that chips had been smuggled into China</p>"
+  },
+  {
     "id": "aihot-20261202-bloomberg-markets-f96e53c0",
     "title": "投资者关注特斯拉与SpaceX合并动向，特斯拉股价周一上涨",
     "originalTitle": "Investors Watch For Tesla, SpaceX Merger",
@@ -4438,38 +4471,6 @@
       "数字资产"
     ],
     "context": "家族政治与加密资产深度绑定后首度遭遇大额账面冲击，市场关注该商业网络的连锁风险。"
-  },
-  {
-    "id": "aihot-20261202-eastmoney-724-c2865d72",
-    "title": "圣元环保取得兴业银行1.35亿元股票回购专项贷款承诺函",
-    "originalTitle": "圣元环保：取得1.35亿元股票回购专项贷款承诺函",
-    "summary": "圣元环保（300867.SZ）公告称，近日取得兴业银行厦门分行出具的《贷款承诺函》，同意为其回购股份提供不超过1.35亿元专项贷款额度。此前公司已披露拟以自有资金和/或自筹资金1亿至1.5亿元回购A股股票。",
-    "url": "https://finance.eastmoney.com/a/202612023945383028.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-02T08:32:35.000Z",
-    "fetchedAt": "2026-12-02T08:36:52.164Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "公司公告",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "股票回购",
-      "圣元环保",
-      "专项贷款"
-    ],
-    "context": "回购专项贷款为此前披露的回购计划提供资金渠道，属A股上市公司回购资金安排的常规进展。"
   },
   {
     "id": "aihot-20261202-hacker-news-top-0e021bc3",
