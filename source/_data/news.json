@@ -1,5 +1,70 @@
 [
   {
+    "id": "aihot-20261202-ft-markets-e9b50a6e",
+    "title": "美国传奇投资人沃伦·巴菲特逝世，享年96岁",
+    "originalTitle": "Warren Buffett, America’s legendary investor, dies at 96",
+    "summary": "美国传奇投资人、“奥马哈先知”沃伦·巴菲特逝世，享年96岁。《金融时报》指出，他的离世标志着伯克希尔·哈撒韦一个时代的终结。",
+    "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-02T00:05:58.000Z",
+    "fetchedAt": "2026-12-02T00:11:11.286Z",
+    "score": 98,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "巴菲特",
+      "伯克希尔·哈撒韦",
+      "讣闻",
+      "美股"
+    ],
+    "context": "这位在全球投资界具有标志性地位的人物离世，市场目光转向伯克希尔·哈撒韦的未来。",
+    "contentHtml": "<p>Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway</p>"
+  },
+  {
+    "id": "aihot-20261201-simon-willison-841a43a4",
+    "title": "Datasette 支持大体积 CSV 导入（Datasette 降临日历第 1 天）",
+    "originalTitle": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "summary": "Simon Willison 启动 Datasette 降临日历系列短视频，首日演示刚落地的 Datasette 1.0a46 大体积 CSV 导入功能。现在可通过浏览器上传工具导入任意大小的 CSV 或 TSV 文件，文件在浏览器中流式解析并分批发送到 Datasette insert API。视频演示几秒内导入 26000 行 iNaturalist 观测数据，并展示了 faceting 数据分析及新的表格列选择与排序 UI。",
+    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-01T23:59:01.000Z",
+    "fetchedAt": "2026-12-02T00:11:11.286Z",
+    "score": 62,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "开源项目",
+      "数据工具",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Datasette",
+      "开源",
+      "CSV导入",
+      "Simon Willison"
+    ],
+    "context": "作者用降临日历形式补讲 Datasette 今年积累但缺乏讲解的新功能，每日更新一个演示视频直至圣诞节。",
+    "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>\nMy open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p>\n<p><lite-youtube videoid=\"_M0VqicJWqA\" js-api=\"js-api\"\n  title=\"Large CSV imports in Datasette (Datasette Advent Day 1)\"\n  playlabel=\"Play: Large CSV imports in Datasette (Datasette Advent Day 1)\"\n> </lite-youtube></p>\n\n<p>Today's covers a feature that I just landed in <a href=\"https://docs.datasette.io/en/latest/changelog.html#a46-2026-12-01\">Datasette 1.0a46</a> a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.</p>\n<p>In the video I import 26,000 rows of <a href=\"https://www.inaturalist.org/home\">iNaturalist</a> observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/csv\">csv</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/inaturalist\">inaturalist</a></p>"
+  },
+  {
     "id": "aihot-20261201-eastmoney-724-1890b540",
     "title": "Anthropic 离职研究员建议阿莫迪与奥尔特曼坐下来好好谈谈",
     "originalTitle": "Anthropic 离职研究员：阿莫迪和奥尔特曼不妨坐下来好好谈谈",
@@ -503,6 +568,40 @@
     "context": "每日交易提示汇集当日停复牌与重要公司公告，便于盘前快速掌握沪深公司动态。"
   },
   {
+    "id": "aihot-20261201-ft-markets-211089ee",
+    "title": "美国批准能源基础设施开发全面改革",
+    "originalTitle": "US approves sweeping overhaul of energy infrastructure development",
+    "summary": "美国批准对能源基础设施开发的全面改革，这项里程碑式改革预计将释放数十亿美元规模的投资。但改革削弱了相关环保保护措施，在环保团体之间引发分歧。",
+    "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-01T23:15:17.000Z",
+    "fetchedAt": "2026-12-02T00:11:11.286Z",
+    "score": 88,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "美国",
+      "能源基础设施",
+      "监管改革",
+      "投资"
+    ],
+    "context": "能源基建审批改革直接关系投资规模与项目建设节奏，是观察美国监管政策走向的重要信号。",
+    "contentHtml": "<p>Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections</p>"
+  },
+  {
     "id": "aihot-20261201-hacker-news-top-c086cf3b",
     "title": "沃伦·巴菲特去世",
     "originalTitle": "Warren Buffett has Died",
@@ -701,6 +800,40 @@
     "contentHtml": "<p><span>Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C.</span></p><p><span>“Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” Boitano said. “And so, as an ecosystem, we need to reinvent the entire technology stack to harden it and prepare for this world of agents.”</span></p><p><span>Boitano identified the rise of OpenClaw earlier this year as the moment he realized personal agents were going to do useful work.&nbsp;</span></p><p><span>“Now, personal agents are everywhere,” he said. “You’ve got all these companies building personal agents for consumers…it is really the next frontier for all of us.”&nbsp;</span></p><p><span>The </span><a href=\"https://build.nvidia.com/openshell\"><span>OpenShell</span></a><span> secure runtime software, pioneered by NVIDIA and recently contributed to the Cloud Native Computing Foundation, gives organizations greater control over how agents operate, allowing them to customize permissions for how agents interact with enterprise systems, data and external services.</span></p><p><span>Boitano likened the development of agent safety tools to the development of automotive safety in the 1950s. It was decades after the popularization of the automobile that Volvo invented the three-point seatbelt, which then became an industry standard and regulatory requirement for vehicle safety.&nbsp;</span></p><p><span>“OpenShell is the three-point seatbelt for agents, and much like Volvo, we thought it was most important to freely license this to the industry,” he said.&nbsp;</span></p><p><span><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202560-1680x945.jpg\" alt=\"\" width=\"1200\" height=\"675\"></span></p><p><span>Anthropic is among the hundreds of organizations working with OpenShell. At GTC Washington, D.C., Anthropic and NVIDIA shared how OpenShell integrates with self-hosted Claude Managed Agents to give enterprises Claude’s frontier intelligence with control over what agents can access and do — enhanced security capabilities that support the needs of regulated industries.</span></p><p><span>“It means that basically even the most critical regulated industries can now put agents to work,” Boitano said. “This is really a huge unlock for the industry.”</span></p><p><span>Boitano also announced that cybersecurity leaders are building on with </span><a href=\"https://www.nvidia.com/en-us/data-center/lpx/\"><span>NVIDIA Groq 3 LPX</span></a><span> to accelerate agent safety and security model performance by up to 20x compared with existing systems. The LPX rack architecture’s 128GB of on-chip static random-access memory powers low-latency inference that enables safety and security models to run at agent speed.</span></p><p><span>“Tight latency budgets used to push the entire industry to smaller models that could run in that latency window. And with LPX, you can run bigger models,” Boitano said. “You can do deeper reasoning of what the agents are trying to do, and you can contain malicious action before it happens.”&nbsp;</span></p><p><span>CrowdStrike, for example, today announced it is evaluating Groq 3 LPX to accelerate inference for its SafeMind security models — and has further integrated its Falcon Guardian solution with OpenShell. Boitano invited George Kurtz, founder and CEO of CrowdStrike, onstage to discuss the collaboration.&nbsp;</span></p><p><span>“What’s exciting for me, and being in security for a long time, is that security for so long has been the brake. Keep everyone out. Keep the bad guys out,” Kurtz said. “And really, for the first time, it is the gas. It’s the accelerator, and it moves from security to safety.”</span></p><p><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB28765-1680x945.jpg\" alt=\"\" width=\"1200\" height=\"675\"></p><p><span>To wrap, Boitano reflected on the broad ecosystem collaboration behind this new generation of tools for agent safety.&nbsp;</span></p><p><span>“We have been working with global technology leaders across the ecosystem,” he said. “This is a huge ecosystem that we have to work with to build agent-native security and control.”</span></p><p><span>Read more in the </span><a href=\"https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer\"><span>NVIDIA press release</span></a><span>.</span></p><p><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-YA202592-1680x945.jpg\" alt=\"\" width=\"1200\" height=\"675\"></p>"
   },
   {
+    "id": "aihot-20261201-the-verge-ai-2c1a61cb",
+    "title": "Google 推出新设置：不关闭搜索历史也能退出 AI 训练",
+    "originalTitle": "Google will allow you to opt out of AI training without losing your search history",
+    "author": "Emma Roth",
+    "summary": "Google 正在推出一项新设置，允许用户阻止其 AI 模型使用自己的活动数据进行训练，同时无需关闭搜索历史。此举逆转了今年早些时候的政策——当时用户必须关闭 Search Services History 选项才能阻止 AI 训练。",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-01T22:15:33.000Z",
+    "fetchedAt": "2026-12-02T00:11:11.286Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "隐私与数据",
+      "AI政策",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Google",
+      "AI训练",
+      "隐私",
+      "搜索历史"
+    ],
+    "context": "此前用户想阻止 AI 训练就得牺牲搜索记录，新设置化解了隐私保护与功能保留之间的两难。",
+    "contentHtml": "<p>The update reverses a policy that required you to turn off your search history to block AI training.</p><p>The update reverses a policy that required you to turn off your search history to block AI training.</p><p><span><span>by</span>  <span><span><span><span></span></span><span>Emma Roth</span></span></span></span></p><p><span>Dec 1, 2026, 10:15 PM UTC</span></p><p><img alt=\"STK093_GOOGLE_B\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400\"></p><p><img alt=\"STK093_GOOGLE_B\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=2400\"></p><p>Image: The Verge</p><p><a href=\"https://www.theverge.com/authors/emma-roth\"><img alt=\"Emma Roth\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Emma Roth</span></span></span></p><p><span>is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.</span></p><p>Google is <a href=\"https://blog.google/products-and-platforms/products/search/search-services-history-controls/\">rolling out a new setting</a> that lets you block its AI models from training on your activity without turning off your search history, as reported <a href=\"https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\">earlier by <em>TechCrunch</em></a>. It’s a reversal of <a href=\"https://www.theverge.com/tech/947836/google-search-privacy-settings-images-audio\">a policy change</a> from earlier this year, which required you to switch off the “Search Services History” option to block AI training across Google’s services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate.</p><p>Here’s how Google explained the change:</p><blockquote><p>We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.</p></blockquote><p>When the setting rolls out in the coming months, you’ll be able to adjust it from <a href=\"https://myactivity.google.com/search-services/settings\">Google’s Search Services History page</a>.</p><p>Aside from AI training, Google’s “Search Services History” setting determines whether the company can use your activity to personalize your experience on its apps. But with this update, you can keep autocomplete and review your past searches without Google using your activity to train its AI models.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Emma Roth</span></span></span></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
     "id": "aihot-20261201-nvidia-blog-0d854960",
     "title": "NVIDIA 发布 Kyber Galaxy 轨道超算：与 SpaceX 合造 Vera Rubin NVL72 系统，2027 年发射",
     "originalTitle": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
@@ -797,6 +930,41 @@
       "特朗普"
     ],
     "context": "美股每日成交榜例行盘点，当日焦点落在特朗普政府入股英伟达的言论上，或影响市场对英伟达的关注度。"
+  },
+  {
+    "id": "aihot-20261201-simon-willison-4900ee6a",
+    "title": "Astral 的 Python 高速类型检查器 ty 1.0 发布",
+    "originalTitle": "ty 1.0",
+    "summary": "Astral 的 Python 高速类型检查器 ty 发布 1.0 版本，官方现已建议用于生产环境。ty 已成为 OpenAI 内部默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码，迁移后中位数提速 24 倍、峰值内存占用降低 73%。安装 django-types 包后可内置支持 Django。",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-01T21:53:09.000Z",
+    "fetchedAt": "2026-12-02T00:11:11.286Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "开发者工具",
+      "Python",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Python",
+      "ty",
+      "Astral",
+      "类型检查"
+    ],
+    "context": "官方正式给出生产可用背书，配合 OpenAI 的大规模落地数据，对 Python 团队的类型检查工具选型有直接参考价值。",
+    "contentHtml": "<p>1st December 2026 - Link Blog</p><p><strong><a href=\"https://astral.sh/blog/ty-1.0\">ty 1.0</a></strong> (<a href=\"https://news.ycombinator.com/item?id=50717444\" title=\"Hacker News\">via</a>) Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".</p><blockquote>\n<p><a href=\"https://github.com/astral-sh/ty\">ty</a> is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median <strong>24x speedup</strong> and <strong>73% reduction in peak memory usage</strong>.</p>\n</blockquote><p>It has <a href=\"https://docs.astral.sh/ty/features/third-party/django/\">built-in support for Django</a> provided the <a href=\"https://pypi.org/project/django-types/\">django-types</a> package is also installed.</p>",
+    "author": "Simon Willison",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>2026年12月1日 - 链接博客</p><p><strong><a href=\"https://simonwillison.net/%22https://astral.sh/blog/ty-1.0/%22\">ty 1.0</a></strong>（<a href=\"https://simonwillison.net/%22https://news.ycombinator.com/item?id=50717444\\%22\" title=\"\\&quot;Hacker\">via</a>）Astral 的高速 Python 类型检查器已迎来 1.0 版本，他们现在“推荐将其用于生产环境”。</p><blockquote>\\n<p><a href=\"https://simonwillison.net/%22https://github.com/astral-sh/ty/%22\">ty</a> 现已成为 OpenAI 默认且部署最广泛的类型检查器，为数百万行关键 Python 代码提供覆盖。在内部，迁移到 ty 带来了中位数 <strong>24 倍提速</strong>和 <strong>峰值内存用量降低 73%</strong>。</p>\\n</blockquote><p>它提供了对 Django 的<a href=\"https://simonwillison.net/%22https://docs.astral.sh/ty/features/third-party/django//%22\">内置支持</a>，前提是同时安装了 <a href=\"https://simonwillison.net/%22https://pypi.org/project/django-types//%22\">django-types</a></p>"
   },
   {
     "id": "aihot-20261201-sina-finance-99d8bc24",
@@ -1602,6 +1770,41 @@
     "context": "开放权重叠加收入门槛的许可设计，折射美国厂商在中国顶级开源模型竞争压力下的新策略。",
     "contentHtml": "<p><strong>Amazon is pitching Ergo as an open US alternative to China's top models, but its license puts limits on large AI providers.</strong></p><p>The AI model, built specifically for software development and autonomous agents, has 1.1 trillion parameters, activates 55 billion parameters per token, and offers a 1-million-token context window. <a href=\"https://www.aboutamazon.com/amazon-ergo\">Amazon says</a> Ergo leads US open-weight models across seven coding benchmarks and ranks first or second overall, on par with Kimi K3.1 Pro and ahead of GLM 5.3.</p><p>According to Amazon, Ergo scores 74.2 percent on DeepSWE, a public benchmark for agentic coding, and 70.0 points on AutomationBench-AA, an independently run public benchmark for workplace tasks. That puts it just behind Kimi K3.1 Pro on both tests, but ahead of current closed models, including Opus 5.5 and GPT-6 Astra. Ergo completes a task on Amazon's internal AI SWE benchmark in 14.3 minutes on average, for $1.41. Amazon says that's 50 percent faster and about 10 percent cheaper than Kimi K3.1 Pro.</p><figure><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/amazon_ergo.png\" alt=\"\" width=\"1201\" height=\"746\"><figcaption>In Amazon's benchmarks, Ergo performs on par with China's top open models.</figcaption></figure><p>In internal real-world tests from retail to chip design, Ergo beats every tested open model and the older proprietary models GPT-5.5 and Opus 4.8, according to Amazon. But current top closed models, including Opus 5.5 and GPT-6 Astra, remain well ahead in those tests.</p><p>You can <a href=\"https://huggingface.co/Amazon-FMR/Ergo\">download the model weights</a> and run them locally through SGLang or vLLM. Ergo also works in coding tools including Claude Code, Codex, OpenCode, and Amazon's Kiro. It runs at more than 400 output tokens per second on <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\">Amazon Bedrock</a>, priced at $1 per million input tokens and $3 per million output tokens. Cached input costs $0.03 per million tokens.</p><h2>Ergo's license restricts AI providers with over $20 million in revenue</h2><p>The <a href=\"https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md\">Amazon Ergo Open-Weights License</a> allows free commercial use, with an exception for \"Model as a Service\" offerings, meaning AI resellers. Any company or affiliate running such a business must first sign a separate written agreement with Amazon if their combined gross revenue exceeds $20 million over 12 consecutive months.</p><p>Only then can it offer Ergo or modified versions as part of that service. Internal use and deployment in a company's own products or services outside of \"Model as a Service\" are unaffected. Under the license, \"Model as a Service\" refers to offerings where third parties run or fine-tune AI models through an API or hosted access. In those services, users control their own inputs or training data and receive the outputs.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Amazon 将 Ergo 定位为对标中国顶尖模型的美国开放替代方案，但其许可证对大型 AI 提供商设置了限制。</strong></p><p>这款专为软件开发和自主智能体打造的 AI 模型拥有 1.1 万亿参数，每个 token 激活 550 亿参数，并提供 100 万 token 的上下文窗口。<a href=\"https://the-decoder.com/%22https://www.aboutamazon.com/amazon-ergo/%22\">Amazon 表示</a>，Ergo 在七项编程基准测试中领先于美国开放权重模型，综合排名位列第一或第二，与 Kimi K3.1 Pro 相当，并领先于 GLM 5.3。</p><p>据 Amazon 介绍，Ergo 在 DeepSWE（一个公开的智能体编程基准测试）上得分 74.2%，在 AutomationBench-AA（一个独立运营的公开职场任务基准测试）上得分为 70.0。这使其在这两项测试中均略逊于 Kimi K3.1 Pro，但领先于包括 Opus 5.5 和 GPT-6 Astra 在内的现有封闭模型。在 Amazon 内部的 AI SWE 基准测试中，Ergo 平均用时 14.3 分钟完成一项任务，成本为 1.41 美元。Amazon 表示，这比 Kimi K3.1 Pro 快 50%，且成本约低 10%。</p><figure><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/amazon_ergo.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;1201\\&quot;\" height=\"\\&quot;746\\&quot;\"><figcaption>在 Amazon 的基准测试中，Ergo 的表现与中国顶尖开放模型相当。</figcaption></figure><p>据 Amazon 称，在从零售到芯片设计的内部实际测试中，Ergo 击败了所有受测开放模型以及较旧的专有模型 GPT-5.5 和 Opus 4.8。但在这些测试中，包括 Opus 5.5 和 GPT-6 Astra 在内的现有顶尖封闭模型仍大幅领先。</p><p>你可以<a href=\"https://the-decoder.com/%22https://huggingface.co/Amazon-FMR/Ergo/%22\">下载模型权重</a>，并通过 SGLang 或 vLLM 在本地运行。Ergo 还可以在 Claude Code、Codex、OpenCode 以及 Amazon 的 Kiro 等编程工具中使用。在 <a href=\"https://the-decoder.com/%22https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html/%22\">Amazon Bedrock</a> 上，它的输出速度超过每秒 400 个 token，价格为每百万输入 token 1 美元、每百万输出 token 3 美元。缓存输入的成本为每百万 token 0.03 美元。</p><h2>Ergo 的许可证限制收入超过 2000 万美元的 AI 提供商</h2><p><a href=\"https://the-decoder.com/%22https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md/%22\">Amazon Ergo 开放权重许可证</a>允许免费商业使用，但“模型即服务”（Model as a Service）产品除外，即转售 AI 服务的商家。任何经营此类业务的公司或关联实体，若其连续 12 个月的总收入超过 2000 万美元，必须先与 Amazon 签订单独的书面协议。</p><p>只有在签约之后，才能将 Ergo 或其修改版本作为该服务的一部分提供。在“模型即服务”之外，公司内部使用及在其自有产品或服务中的部署则不受影响。根据该许可证，“模型即服务”指第三方通过 API 或托管访问运行或微调 AI 模型的产品。在此类服务中，用户控制自己的输入或训练数据，并获得输出结果。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261201-latent-space-c482e5b4",
+    "title": "Gemini 4 如何让 Google DeepMind 重回前沿",
+    "originalTitle": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+    "author": "Latent.Space",
+    "summary": "Google DeepMind 的 Melvin Johnson 与 Omar Sanseviero 做客 AI Engineer CODE，详解 Gemini 4 如何学会承担真实的工程工作，以及它为何让 Google DeepMind 重回前沿。对谈配有带注释的 YouTube 视频，包含演示与幻灯片。",
+    "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+    "source": "Latent Space",
+    "publishedAt": "2026-12-01T20:18:12.000Z",
+    "fetchedAt": "2026-12-02T00:11:11.286Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "访谈",
+      "Agent 智能体",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Gemini 4",
+      "Google DeepMind",
+      "对谈",
+      "工程能力"
+    ],
+    "context": "前沿实验室成员第一手拆解旗舰模型的工程能力，对关注模型落地与前沿竞争格局的人有参考价值。",
+    "contentHtml": "<p><a href=\"https://latent.space/podcasts/\">← The conversations</a><span>Latent Space Podcast</span></p><p>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...</p><p><span>Listen to this conversation</span><span>29 min</span></p><p><a href=\"https://rss.beehiiv.com/podcasts/transcriptions/01a2332c-ab6c-7585-a7c6-38a6929cf3da.vtt\">Read transcript</a><a href=\"https://www.youtube.com/watch?v=RxhG9QCs7bI\">Watch on YouTube</a></p><p>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.</p><p>If you can watch, <a href=\"https://youtu.be/RxhG9QCs7bI\">see the annotated video on YouTube</a> for the demos, slides, and benchmark charts we discuss.</p><p>Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo.</p><ul>\n<li><p>Carbon, Hydrogen, and which model to use for which job</p></li>\n<li><p>Why a correct patch can still fail the mergeability test</p></li>\n<li><p>What changes when agents take on multi-day engineering tasks</p></li>\n<li><p>How 100,000+ internal Antigravity users shape post-training</p></li>\n<li><p>TPU co-design and Gemma 3n’s per-layer embeddings</p></li>\n</ul><p>Sponsored by <a href=\"https://jira.dev/\">Jira by Atlassian</a>.</p><p><a href=\"https://www.youtube.com/watch?v=fTHByDwTxGM\">Melvin’s AI Engineer CODE talk</a></p><p><b>Chapters</b></p><p>00:00 Cold open<br>00:18 Host intro<br>02:21 Jira by Atlassian<br>02:40 Gemini’s launch week<br>04:09 What post-training owns<br>06:16 Capability, behavior, and usability<br>09:38 Grading like an engineering reviewer<br>13:09 Kaggle and benchmark design<br>18:27 Antigravity and model training<br>21:05 Internal testing at Google<br>22:27 TPUs and Gemma<br>25:22 FelonyBench and model behavior<br>26:06 The Decisions API</p><p><span>Thanks for reading</span></p><h2>Stay a little ahead of the curve.</h2><p>Fresh ideas, original reporting, and deep conversations in your inbox.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><a href=\"https://latent.space/%22https://latent.space/podcasts//%22\">← 所有对话</a><span>Latent Space Podcast</span></p><p>Google DeepMind 的 Melvin Johnson 和 Omar Sanseviero 在 AI Engineer CODE 上做客，讲解 Gemini 4 如何学会做真正的工程工作。如果方便观看，可以在 YouTube（ https://youtu.be/RxhG9QCs7bI ）上查看带注释的视频，了解其中的演示、幻灯片和……</p><p><span>收听本期对话</span><span>29 分钟</span></p><p><a href=\"https://latent.space/%22https://rss.beehiiv.com/podcasts/transcriptions/01a2332c-ab6c-7585-a7c6-38a6929cf3da.vtt/%22\">阅读文字稿</a><a href=\"https://latent.space/%22https://www.youtube.com/watch?v=RxhG9QCs7bI\\%22\">在 YouTube 上观看</a></p><p>Google DeepMind 的 Melvin Johnson 和 Omar Sanseviero 在 AI Engineer CODE 上做客，讲解 Gemini 4 如何学会做真正的工程工作。</p><p>如果方便观看，可以在 <a href=\"https://latent.space/%22https://youtu.be/RxhG9QCs7bI/%22\">YouTube 上观看带注释的视频</a>，查看我们讨论的演示、幻灯片和基准测试图表。</p><p>Gemini 4 Neon 在本次对话录制完成后发布。主持人开场介绍中展示了它的 Blender 演示。</p><ul>\\n<li><p>Carbon、Hydrogen，以及什么任务该用什么模型</p></li>\\n<li><p>为什么正确的补丁仍可能无法通过可合并性测试</p></li>\\n<li><p>当智能体承担多日工程任务时，会有什么变化</p></li>\\n<li><p>100,000+ 名内部 Antigravity 用户如何塑造后训练</p></li>\\n<li><p>TPU 协同设计与 Gemma 3n 的逐层嵌入</p></li>\\n</ul><p>本节目由 <a href=\"https://latent.space/%22https://jira.dev//%22\">Atlassian 的 Jira</a> 赞助。</p><p><a href=\"https://latent.space/%22https://www.youtube.com/watch?v=fTHByDwTxGM\\%22\">Melvin 的 AI Engineer CODE 演讲</a></p><p><b>章节</b></p><p>00:00 冷开场<br>00:18 主持人开场介绍<br>02:21 Atlassian 的 Jira<br>02:40 Gemini 发布周<br>04:09 后训练负责什么<br>06:16 能力、行为与易用性<br>09:38 像工程评审员一样打分<br>13:09 Kaggle 与基准测试设计<br>18:27 Antigravity 与模型训练<br>21:05 Google 的内部测试<br>22:27 TPU 与 Gemma<br>25:22 FelonyBench 与模型行为<br>26:06 Decisions API</p><p><span>感谢阅读</span></p><h2>始终快人一步。</h2><p>新鲜的想法、原创报道与深度对话，尽在你的收件箱。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261201-techcrunch-ai-5576c1c1",
@@ -4047,206 +4250,6 @@
     ],
     "context": "美股例行盘面快讯，仅披露三大指数涨跌幅，未涉及驱动因素与个股信息。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WUE9reE1vOFFCeHhPRkZnVUg4UmdGQlZGci1YeDFISlc2TFMxRWxYUEVLeHdhZE9tS0xsLWpSdVZXNk9sZjdjUQ?oc=5\" target=\"_blank\">财联社12月1日电，美股三大股指回落，道琼斯指数跌0.11%，标普500指数涨0.24%，纳斯达克综合指数涨0.36%。</a>  <font color=\"#6f6f6f\">财联社</font></p>"
-  },
-  {
-    "id": "aihot-20261201-wscn-global-8b6393ad",
-    "title": "亚马逊拟发行130亿美元可转债，规模或增至150亿美元",
-    "author": "杨宸",
-    "summary": "亚马逊拟发行130亿美元可转债，发行规模或进一步增至150亿美元。若规模上调，该笔融资将达150亿美元量级，最终发行金额仍待确认。",
-    "url": "https://wallstreetcn.com/articles/3787110",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-01T15:19:36.000Z",
-    "fetchedAt": "2026-12-01T15:46:50.940Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "企业融资",
-      "市场动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "亚马逊",
-      "可转债",
-      "债券融资",
-      "美股"
-    ],
-    "context": "百亿美元级可转债融资是亚马逊近期重要资本市场动作，规模变化将牵动债券与科技股市场情绪。"
-  },
-  {
-    "id": "aihot-20261201-wscn-global-89bce7c0",
-    "title": "美国10月JOLTS职位空缺超预期升至2024年以来最高，裁员人数下降",
-    "originalTitle": "美国10月JOLTS职位空缺超预期升至2024年以来最高水平，裁员人数下降",
-    "author": "杨宸",
-    "summary": "美国10月JOLTS职位空缺超出市场预期，升至2024年以来最高水平。当月裁员人数同步下降。",
-    "url": "https://wallstreetcn.com/articles/3787111",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-01T15:16:57.000Z",
-    "fetchedAt": "2026-12-01T15:46:50.940Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "海外市场",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "JOLTS",
-      "美国经济",
-      "劳动力市场",
-      "宏观数据"
-    ],
-    "context": "JOLTS是美联储与市场评估美国劳动力市场需求的关键指标，空缺数据意外走高将影响对货币政策路径的预期。"
-  },
-  {
-    "id": "aihot-20261201-techcrunch-ai-acce1ef4",
-    "title": "黄仁勋为对华芯片战略辩护，否认违反国家安全规定",
-    "originalTitle": "Huang defends China chip strategy, denies national security violations",
-    "author": "Rebecca Bellan",
-    "summary": "英伟达 CEO 黄仁勋在国会作证时为向中国销售 AI 芯片的战略辩护，否认违反出口管制。他还回应了自己与一名疑似中国情报人员的关系问题，此事正处于国家安全审查之中。",
-    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-01T15:10:22.000Z",
-    "fetchedAt": "2026-12-01T16:09:12.689Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "政策监管",
-      "半导体",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "黄仁勋",
-      "英伟达",
-      "芯片出口管制",
-      "国会听证"
-    ],
-    "context": "对华 AI 芯片出口管制是行业核心争议，黄仁勋此次证词直接关系英伟达在华业务前景。",
-    "contentHtml": "<p>Nvidia CEO <a href=\"https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/\">Jensen Huang </a>doubled down on his belief that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure.</p><p>“Restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours, and expand Chinese influence around the world,” Huang wrote in his congressional testimony on Tuesday.&nbsp;</p><p>The five-page statement came minutes before Huang was set to begin his closed door hearing with the heads of the House Foreign Affairs and China Select Committees. During the hearing, Jensen Huang is expected to answer questions about <a href=\"https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/\">his affair with Alice Huang</a>, the former Megaspeed executive whom U.S. officials suspect of spying for Beijing, as well as allegations that Megaspeed diverted restricted Nvidia AI chips to China through Southeast Asia.&nbsp;</p><p>On the subject of Nvidia’s possible chip diversion by Megaspeed, Jensen Huang contended that Nvidia has “complied with all applicable export control and national security laws” and did not sell restricted chips to “any customer it believed was diverting or would divert chips to China.” He denied that Megaspeed had diverted chips to China, to the best of his knowledge.&nbsp;</p><p>Earlier this week, Nvidia introduced a <a href=\"https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/\">new set of controls on its chips</a>, including tracking requirements. </p><p>Jensen Huang also said he did “not believe” he ever provided “sensitive or confidential information about Nvidia or anything else to Alice Huang.”</p><p>“During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government,” the statement continues.</p><p>Defensive briefings are intended to warn potential targets of foreign intelligence operations. Secretary of State Marco Rubio <a href=\"https://www.nytimes.com/2026/11/08/us/politics/rubio-nvidia-ceo-chinese-spy.html\">reportedly</a> warned senior U.S. officials about Jensen Huang’s relationship with a suspected Chinese asset earlier this year.</p><p>For years, Jensen Huang has lobbied for looser export control restrictions to China, arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States. In his five-page statement on Tuesday, Huang admitted he doesn’t believe that every sale of chips should be permitted.&nbsp;</p><p>“Access to advanced technology carries risks, and national security must set the boundaries. Within those boundaries, I believe America is stronger when US companies compete—and win,” he wrote, adding that the U.S. should always have access to the most advanced chips first.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>Rebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications. </p><p>You can contact or verify outreach from Rebecca by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection#04766166616767652a66616868656a447061676c6776716a676c2a676b69\"><span>[email&nbsp;protected]</span></a> or via encrypted message at rebeccabellan.491 on Signal.</p><p>\n\t<a href=\"https://techcrunch.com/author/rebecca-bellan/\">View Bio </a>\n</p>"
-  },
-  {
-    "id": "aihot-20261201-eastmoney-724-e907b9de",
-    "title": "美国10月职位空缺数为773.9万个，高于预期的743.2万个",
-    "originalTitle": "美国10月职位空缺数为773.9万个 预期为743.2万个",
-    "summary": "美国10月职位空缺数为773.9万个，高于市场预期的743.2万个。实际值超出预期约30.7万个。",
-    "url": "https://finance.eastmoney.com/a/202612013944486048.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-01T15:01:06.000Z",
-    "fetchedAt": "2026-12-01T15:05:04.799Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "海外市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "美国就业",
-      "宏观经济",
-      "数据快讯"
-    ],
-    "context": "职位空缺是观察美国劳动力市场热度的重要指标，超预期表现或影响市场对美联储政策路径的判断。"
-  },
-  {
-    "id": "aihot-20261201-eastmoney-724-58516983",
-    "title": "美国11月ISM制造业指数降至55.4 预估为55.0",
-    "originalTitle": "美国11月份ISM制造业指数降至55.4 预估为55.0",
-    "summary": "美国11月份ISM制造业指数公布为55.4，市场预估为55.0。实际读数高于预估水平，该数据为市场跟踪美国制造业景气的月度指标。",
-    "url": "https://finance.eastmoney.com/a/202612013944486171.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-01T15:00:29.000Z",
-    "fetchedAt": "2026-12-01T15:05:04.799Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "ISM",
-      "美国经济",
-      "宏观数据",
-      "制造业"
-    ],
-    "context": "ISM制造业指数是观察美国制造业景气度的关键月度数据，与预期的偏差常影响全球市场对经济和政策路径的判断。"
-  },
-  {
-    "id": "aihot-20261201-mit-tech-review-ai-1a0919d1",
-    "title": "MIT Technology Review 探讨如何构建下一代认知网络",
-    "originalTitle": "Building the next cognitive network",
-    "author": "MIT Technology Review Insights",
-    "summary": "MIT Technology Review 发文探讨构建下一代认知网络，指出经典二进制计算以确定性规则见长，数十年来支撑了数学逻辑、电子表格与数据库管理。但智能体 AI、高级机器人与分子模拟等新负载本质上不可预测、连续且近似，正推动计算范式向超越传统二进制架构的方向演进。",
-    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "source": "MIT Technology Review · AI",
-    "publishedAt": "2026-12-01T15:00:00.000Z",
-    "fetchedAt": "2026-12-01T15:46:50.940Z",
-    "score": 57,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI 算力",
-      "行业趋势",
-      "研究",
-      "模型发布"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "认知网络",
-      "计算范式",
-      "AI 算力",
-      "智能体"
-    ],
-    "context": "随着概率性 AI 负载兴起，其与确定性二进制计算的错配正成为算力演进的行业议题，此文提供了前沿视角。",
-    "contentHtml": "<p class=\"wp-block-paragraph\">For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img fetchpriority=\"high\" decoding=\"async\" width=\"2190\" height=\"1369\" src=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840\" alt=\"\" class=\"wp-image-1150231\" srcset=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg 2190w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=300,188 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=768,480 768w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1536,960 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=2048,1280 2048w\" sizes=\"(max-width: 2190px) 100vw, 2190px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">“The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There’s never a binary answer with 100% certainty. Whether it’s drug discovery, logistics planning, financial modelling… there’s a massive state space and you’re doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For decades, the network’s main function was to simply move bits from point A to point B as quickly, affordably, and reliably as possible. But as workloads and compute become probabilistic, the network too must evolve.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In part, this means adding layers to current architectures to transform passive networks into active cognitive ecosystems, ones that can enable distributed systems of agentic AI to not only connect with each other but also think together, says Pandey. It also means fundamentally reimagining networks to do things like <a href=\"https://outshift.cisco.com/blog/quantum/quantum-data-center-scale-distributed-quantum-computing\" target=\"_blank\" rel=\"noopener\">support quantum entanglement</a> or create links that fluctuate in sync to connect oscillator and thermodynamic systems at the hardware layer.</p>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>The silent failures in multi-agent systems</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\">Multi-agent systems (MAS) are emerging as a means of solving complex tasks across models, clouds, and even organizations. Pandey envisions a future where multiple teams of specialized AI agents inside and outside an enterprise could work together to fulfil<ins>l</ins> a deal. For example, specialist engineering, coding, and security agents could handle the production side, while sales, legal, and finance agents handle the terms of the deal.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Today, AI agents can already connect on networks. Open source projects and protocols such as <ins><a href=\"https://agntcy.org/\" target=\"_blank\" rel=\"noopener\">AGNTCY</a></ins>, which Outshift contributed to and the Linux Foundation now governs, along with Anthropic’s MCP, and Google’s A2A enable discovery, identity, access control, observability, and message exchange across vendors, clouds, and organizational boundaries. But what agents are missing, says Pandey, is the ability to share goals, knowledge, and reasoning.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Without this, even connected systems can fail silently—when the systems run as designed but the reasoning breaks. “Each agent can do its local job well while the group moves toward the wrong outcome,” Pandey says. Traditional operational signals may remain healthy even while the quality of the collective outcome degrades.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">In <a href=\"https://outshift.cisco.com/blog/ai-ml/cognitive-challenges-in-multi-agent-systems?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&utm_channel=paid-link&utm_source=mit\" target=\"_blank\" rel=\"noopener\">an experiment run by Outshift</a> using multi-agent coding system ChatDev, the team found that all the sessions contained at least one situation where agents quietly misread each other, verified nothing, and arrived at a false consensus or wrong outcome—a cognitive failure. Overall session accuracy stood at 98% when one failure occurred, fell to 81% with two, and 16% with three. Outshift found that 75% of multi-agent debates ended with agents unanimously agreeing on the wrong answer.</p>\n\n\n\n<p class=\"wp-block-paragraph\">To understand where reasoning breaks down, a multi-agent system (MAS) must be cognitively observed, says Pandey. For this, Outshift developed SCOPE, which examines how MAS align, coordinate, and verify work by reading the traces a conventional OpenTelemetry system already collects.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The same gap appears when the tools are applied to a running application. In another <a href=\"https://outshift.cisco.com/blog/ai-ml/the-internet-of-cognition-is-here\" target=\"_blank\" rel=\"noopener\">Outshift experiment</a>, standard monitoring rated a multi-agent trip-planning application as “performing well,” with 66% operational health. When SCOPE read the same traces, it found four cognitive failures and rated the app’s completion score at 0%.</p>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Thinking endpoints: From connection to cognition</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\">To fix these challenges, a <a href=\"https://arxiv.org/abs/2511.19699\" target=\"_blank\" rel=\"noopener\">new category of protocols</a> is needed as <a href=\"https://outshift.cisco.com/blog/research/osi-stack-agent-communication-and-cognitive-architecture\" target=\"_blank\" rel=\"noopener\">two additional layers</a> atop the seven-layer Open Systems Interconnection (OSI) framework, Pandey believes. These protocols give agents three things, he says: Shared intent, context, and reasoning.Outshift has released <a href=\"https://outshift.cisco.com/blog/ai-ml/the-internet-of-cognition-is-here\" target=\"_blank\" rel=\"noopener\">open source tools</a> to run at different points in the work: ACCORD before it, CONCORD during it, and SCOPE after.</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>ACCORD creates an Intent Contract that makes objectives, definitions, constraints, and success criteria explicit before agents start acting.</li>\n\n\n\n<li>CONCORD coordinates decisions, including trade-offs during the work, making disagreements visible rather than hidden behind apparent consensus.</li>\n\n\n\n<li>SCOPE examines the traces after the work is complete. MAS-Lab, the open specification-driven environment Outshift released alongside the tools, lets teams reproduce the failure modes and verify whether a change improved the outcome.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">“Together, they begin to move MAS from connected intelligence toward coordinated intelligence—and form early building blocks of what we call the ‘<a href=\"https://outshift.cisco.com/internet-of-cognition/whitepaper\" target=\"_blank\" rel=\"noopener\">Internet of Cognition</a>,’” says Pandey. “If individual models scale intelligence vertically, cognition state protocols scale it horizontally.”</p>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Entangled and fluctuating endpoints</strong></h3>\n\n\n\n<p class=\"wp-block-paragraph\">On the substrate below, quantum computing is moving from theoretical lab experiments to <a href=\"https://outshift.cisco.com/blog/quantum/scalable-quantum-entanglement-networking\" target=\"_blank\" rel=\"noopener\">early practical systems</a> and <a href=\"https://www.ibm.com/quantum/blog/decade-of-quantum\">hybrid cloud architectures</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Connecting quantum machines requires an on-ramp from classical networks, then two kinds of scale: physical scale (distributing more qubits and entanglement links across machines) and logical scale (using those links so error-corrected logical qubits can be assembled into useful computation). The network must establish and preserve the entanglement until the computation consumes it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Other emerging but still highly experimental paradigms include thermodynamic and oscillatory computing, which both harness natural physical dynamics to solve complex problems by letting a system settle into a minimal energy or synchronized state.</p>\n\n\n\n<p class=\"wp-block-paragraph\">To create a network for these forms of probabilistic compute, oscillator or thermodynamic chips must “fluctuate or evolve together,” says Pandey. “Each must stay in step with the other. If the link adds even a fraction of a cycle of delay, the chips fall out of step and the answer changes.” The requirement is preservation of the richer physical state the computation depends on, not merely low latency.</p>\n\n\n\n<h3 class=\"wp-block-heading\"><a><strong>Moving endpoints: Preserving alignment in space and time</strong></a></h3>\n\n\n\n<p class=\"wp-block-paragraph\">Physical AI presents another challenge to networking. Across the board, as workloads and compute become more probabilistic and endpoints more complex, varied, and dynamic, the network must be reinvented to support it. “As that state gets richer, the network’s job moves from transport to coordination to computation,” Pandey explains. “Consider two robots handing off a part in a factory. If one robot’s view of the other is tens of milliseconds old, the handoff can fail.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">Here, what must be transferred is not only information but also “alignment between sensing, intent, and action in space and time,” says Pandey. “As embodied AI and quantum sensing extend computation further into the physical world, horizontal scale increasingly depends on preserving this relationship across machines, sensors, and networks.”</p>\n\n\n\n<p class=\"wp-block-paragraph\">For more information, <a href=\"https://outshift.cisco.com/?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&utm_channel=paid-link&utm_source=mit\">visit Outshift.com</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>"
   },
   {
     "id": "aihot-20261201-hacker-news-top-c73b689b",
