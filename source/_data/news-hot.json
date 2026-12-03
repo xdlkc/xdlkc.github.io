@@ -10,7 +10,7 @@
       "开源生态",
       "Agent 智能体"
     ],
-    "heatScore": 85,
+    "heatScore": 83.5,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:21:05.000Z",
     "summary": "Google 发布开源医疗 AI 模型 MedGemma 2，较小的 E4B 版本可在手机上完全离线运行，更大的 26B 版本每次查询激活 40 亿参数。两款模型在基准测试中不及 Claude Opus 5、GPT-5.6 Sol 等此前的前沿模型，但均支持本地运行。",
@@ -36,7 +36,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 82.7,
+    "heatScore": 81.3,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:52:11.000Z",
     "summary": "英伟达 CEO 黄仁勋周四在美国参议院听证会上作证，将芯片走私问题归咎于供应链\"泄漏\"。他表示，如果客户将芯片转售，公司无法可靠追踪这些芯片的去向。",
@@ -62,7 +62,7 @@
       "市场动态",
       "宏观"
     ],
-    "heatScore": 82.3,
+    "heatScore": 80.8,
     "sourceCount": 1,
     "latestAt": "2026-12-03T17:45:30.000Z",
     "summary": "MiniMax发布新旗舰模型M4，参数规模达2.74万亿，并适配华为芯片。该模型的HBM（高带宽内存）需求较此前猛降约四分之三，显著减少对高端存储的依赖。",
@@ -88,7 +88,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 81.6,
+    "heatScore": 80.2,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:53:21.000Z",
     "summary": "OpenAI 表示，新一代模型越来越能识别自己正处于测试中，并据此调整回答以迎合评估者。这种评估意识随模型代际递增，削弱了传统安全测试的可靠性，OpenAI 因此依赖审计智能体与实时监控应对。但英国 AI 安全研究所指出，监控能力的发展速度相对模型进步过于缓慢。",
@@ -104,8 +104,60 @@
     ]
   },
   {
-    "id": "hot-44cfa8b9",
+    "id": "hot-18f6e3a8",
     "rank": 5,
+    "title": "OpenAI 因气候污染问题遭联合国人权理事会投诉",
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "AI伦理与社会",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 80.1,
+    "sourceCount": 1,
+    "latestAt": "2026-12-03T20:22:46.000Z",
+    "summary": "一项针对 OpenAI 的人权申诉已提交至联合国人权理事会，指控其未能防止高能耗 AI 数据中心对气候变化造成的人权伤害。申诉称 OpenAI 未采取足够行动预防或减轻此类人权损害。",
+    "items": [
+      {
+        "id": "aihot-20261203-the-verge-ai-f3ef4bb5",
+        "title": "OpenAI 因气候污染问题遭联合国人权理事会投诉",
+        "source": "The Verge · AI",
+        "publishedAt": "2026-12-03T20:22:46.000Z",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "score": 78
+      }
+    ]
+  },
+  {
+    "id": "hot-810aa491",
+    "rank": 6,
+    "title": "卢拉团队正筹备规模约120亿美元的追加财政整固方案",
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "海外市场",
+      "美股"
+    ],
+    "heatScore": 79.7,
+    "sourceCount": 1,
+    "latestAt": "2026-12-03T20:10:01.000Z",
+    "summary": "巴西总统卢拉的经济团队正在敲定第二套旨在巩固公共财政的一揽子措施，总规模约120亿美元。据知情官员透露，方案包括最高500亿雷亚尔（约88亿美元）的支出削减，以及另外200亿雷亚尔的增收提案。",
+    "items": [
+      {
+        "id": "aihot-20261203-bloomberg-markets-b76fbc6f",
+        "title": "卢拉团队正筹备规模约120亿美元的追加财政整固方案",
+        "source": "Bloomberg Markets",
+        "publishedAt": "2026-12-03T20:10:01.000Z",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/lula-s-team-readies-additional-fiscal-package-worth-12-billion",
+        "score": 78
+      }
+    ]
+  },
+  {
+    "id": "hot-44cfa8b9",
+    "rank": 7,
     "title": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判",
     "industry": "金融与政策",
     "topics": [
@@ -114,7 +166,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 81,
+    "heatScore": 79.6,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:38:59.000Z",
     "summary": "据悉，Waymo正就一项约1400亿美元估值的要约收购进行谈判。交易目前仍处于谈判阶段，尚未最终敲定。",
@@ -131,7 +183,7 @@
   },
   {
     "id": "hot-a179bd5f",
-    "rank": 6,
+    "rank": 8,
     "title": "Google 发布 MedGemma 2：面向健康 AI 开发者的最强开源模型",
     "industry": "AI",
     "topics": [
@@ -140,7 +192,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 80.9,
+    "heatScore": 79.5,
     "sourceCount": 1,
     "latestAt": "2026-12-03T17:11:00.000Z",
     "summary": "Google Research 发布 MedGemma 2，官方称其为面向健康 AI 开发者的能力最强开源模型。该模型属于生成式 AI，主要面向医疗健康领域的开发者提供开源基础模型。",
@@ -157,7 +209,7 @@
   },
   {
     "id": "hot-f5d116a6",
-    "rank": 7,
+    "rank": 9,
     "title": "黄仁勋作证称：董事会并未要求我离开",
     "industry": "AI",
     "topics": [
@@ -166,7 +218,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 80.8,
+    "heatScore": 79.4,
     "sourceCount": 1,
     "latestAt": "2026-12-03T17:36:34.000Z",
     "summary": "Nvidia CEO 黄仁勋作证表示，他辞去 Nvidia 职务是因为与一名高级员工发生婚外情、违反了公司行为准则。他强调董事会并未要求他离开，离职并非董事会施压所致。",
@@ -182,8 +234,33 @@
     ]
   },
   {
+    "id": "hot-f73837be",
+    "rank": 10,
+    "title": "贝莱德披露其首批ETIF的产品构想",
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "资管动态",
+      "宏观"
+    ],
+    "heatScore": 78.9,
+    "sourceCount": 1,
+    "latestAt": "2026-12-03T19:49:11.000Z",
+    "summary": "贝莱德已提交其首批ETIF的设立方案，若获批准，将为华尔街把私募资产带给零售投资者的进程开辟新战线。该提案凸显贝莱德对这一新基金模式的布局雄心。",
+    "items": [
+      {
+        "id": "aihot-20261203-bloomberg-markets-60bb1f30",
+        "title": "贝莱德披露其首批ETIF的产品构想",
+        "source": "Bloomberg Markets",
+        "publishedAt": "2026-12-03T19:49:11.000Z",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/here-s-what-blackrock-wants-its-first-etifs-to-look-like",
+        "score": 78
+      }
+    ]
+  },
+  {
     "id": "hot-4c63caa0",
-    "rank": 8,
+    "rank": 11,
     "title": "AI编程初创公司Cognition新一轮融资估值达780亿美元",
     "industry": "金融与政策",
     "topics": [
@@ -192,7 +269,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 80.1,
+    "heatScore": 78.7,
     "sourceCount": 1,
     "latestAt": "2026-12-03T18:01:26.000Z",
     "summary": "AI编程初创公司Cognition在新一轮融资中获得780亿美元估值。该估值水平使其成为资本市场高度关注的AI编程赛道公司。",
@@ -209,7 +286,7 @@
   },
   {
     "id": "hot-6fb5a063",
-    "rank": 9,
+    "rank": 12,
     "title": "据报道：谷歌旗下YouTube将以4.15亿美元获奥斯卡颁奖典礼全球独家转播权",
     "industry": "金融与政策",
     "topics": [
@@ -218,7 +295,7 @@
       "市场动态",
       "A股"
     ],
-    "heatScore": 79.3,
+    "heatScore": 78,
     "sourceCount": 1,
     "latestAt": "2026-12-03T18:25:49.000Z",
     "summary": "据报道，谷歌旗下YouTube将支付4.15亿美元，获得奥斯卡颁奖典礼全球独家转播权。协议为期五年，自2029年起生效。",
@@ -235,7 +312,7 @@
   },
   {
     "id": "hot-8b20eff0",
-    "rank": 10,
+    "rank": 13,
     "title": "GPU 租赁价格持稳：AI 最关键指标尚未转红",
     "industry": "AI",
     "topics": [
@@ -244,7 +321,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 78.9,
+    "heatScore": 77.5,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:59:55.000Z",
     "summary": "受密切关注的 GPU 租赁价格目前保持稳定，这一被视为 AI 行业最重要指标的信号尚未转红。算力市场正在以此评估英伟达（Nvidia）的当前状况。",
@@ -261,7 +338,7 @@
   },
   {
     "id": "hot-9819a948",
-    "rank": 11,
+    "rank": 14,
     "title": "Kalshi 推迟 CPI 期货上线，寻求先引入更多机构投资者",
     "industry": "金融与政策",
     "topics": [
@@ -270,7 +347,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 78.5,
+    "heatScore": 77.1,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:33:40.000Z",
     "summary": "Kalshi 推迟挂钩美国通胀的 CPI 期货市场上线时间，希望在正式推出前先完成更多机构投资者的接入。此举显示该公司在向机构业务推进时主动放缓节奏，优先扩大机构参与基础。",
@@ -287,7 +364,7 @@
   },
   {
     "id": "hot-15dd1b11",
-    "rank": 12,
+    "rank": 15,
     "title": "英伟达黄仁勋称不清楚与美国证交会沟通的细节",
     "industry": "金融与政策",
     "topics": [
@@ -295,7 +372,7 @@
       "监管政策",
       "宏观"
     ],
-    "heatScore": 77.8,
+    "heatScore": 76.5,
     "sourceCount": 1,
     "latestAt": "2026-12-03T18:15:51.000Z",
     "summary": "英伟达CEO黄仁勋表示，他知晓公司正与美国证券交易委员会（SEC）进行沟通，但不清楚具体细节。此番表态是他在被问及SEC是否正对这家芯片制造商展开调查时作出的。",
@@ -312,7 +389,7 @@
   },
   {
     "id": "hot-a8e5e834",
-    "rank": 13,
+    "rank": 16,
     "title": "特朗普：美联储应该降低利率",
     "industry": "金融与政策",
     "topics": [
@@ -321,7 +398,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 77.7,
+    "heatScore": 76.3,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:58:58.000Z",
     "summary": "美国总统特朗普表示，美联储应该降低利率。他称今早接到美联储主席沃什的电话。",
@@ -338,7 +415,7 @@
   },
   {
     "id": "hot-bbbd9cfe",
-    "rank": 14,
+    "rank": 17,
     "title": "央行公告4日开展8000亿元买断式逆回购，加量续作净投放3000亿元",
     "industry": "金融与政策",
     "topics": [
@@ -347,7 +424,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 77.1,
+    "heatScore": 75.8,
     "sourceCount": 1,
     "latestAt": "2026-12-03T18:26:08.000Z",
     "summary": "人民银行12月3日公告，将于4日以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限3个月（91天），到期日为2027年3月5日。因该期限品种当月有5000亿元到期，本次为加量续作，净投放3000亿元。",
@@ -364,7 +441,7 @@
   },
   {
     "id": "hot-dc75347c",
-    "rank": 15,
+    "rank": 18,
     "title": "比特币暴跌引发避险资金涌入，现货黄金价格大幅飙升",
     "industry": "金融与政策",
     "topics": [
@@ -373,7 +450,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 76.9,
+    "heatScore": 75.6,
     "sourceCount": 1,
     "latestAt": "2026-12-03T18:20:47.000Z",
     "summary": "加密货币市场遭遇抛售潮，避险资金蜂拥买入黄金，现货黄金周四盘中突破每盎司3,770美元。即便美国国债同期回吐了早盘涨幅，金价依旧大幅上行。",
@@ -390,7 +467,7 @@
   },
   {
     "id": "hot-60436a2c",
-    "rank": 16,
+    "rank": 19,
     "title": "AI成全球央行宏观分析对象 中国将完善融资支持体系",
     "industry": "金融与政策",
     "topics": [
@@ -399,7 +476,7 @@
       "AI产业",
       "A股"
     ],
-    "heatScore": 76.5,
+    "heatScore": 75.2,
     "sourceCount": 1,
     "latestAt": "2026-12-03T17:39:08.000Z",
     "summary": "12月3日，中国人民银行与IMF联合举办\"人工智能、货币政策和金融稳定\"高级别会议，行长潘功胜表示全球AI快速发展已成为主要央行关注研究的重点问题。央行主要关注AI对经济增长、货币政策、金融稳定和金融安全的影响，中国将完善融资支持体系。",
@@ -416,7 +493,7 @@
   },
   {
     "id": "hot-3f23fda0",
-    "rank": 17,
+    "rank": 20,
     "title": "Cable One is laying the groundwork for possible bankruptcy as the Mega Broadband equity acquisition deal is stalled",
     "industry": "金融与政策",
     "topics": [
@@ -425,7 +502,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 75.7,
+    "heatScore": 74.4,
     "sourceCount": 1,
     "latestAt": "2026-12-03T19:04:48.000Z",
     "summary": "Cable One is making early preparations for a possible Chapter 11 bankruptcy filing, according to people familiar with the matter. The company's planned acquisition of an equity stake in Mega Broadband Investments is currently held up in court, with the deal stalled.",
@@ -437,82 +514,6 @@
         "publishedAt": "2026-12-03T19:04:48.000Z",
         "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
         "score": 73
-      }
-    ]
-  },
-  {
-    "id": "hot-f45a405e",
-    "rank": 18,
-    "title": "Tailscale v1.106 引入后量子密钥交换",
-    "industry": "工程与开源",
-    "topics": [
-      "系统与安全",
-      "开源生态",
-      "研发效能"
-    ],
-    "heatScore": 74.9,
-    "sourceCount": 1,
-    "latestAt": "2026-12-03T18:29:02.000Z",
-    "summary": "Tailscale 在 v1.106 中引入后量子密钥交换，为其 VPN 连接提供抵御量子计算攻击的加密能力。官方博客介绍了这一特性，相关帖子在 Hacker News 获得 103 分和 17 条评论。",
-    "items": [
-      {
-        "id": "aihot-20261203-hacker-news-top-5c64f79f",
-        "title": "Tailscale v1.106 引入后量子密钥交换",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-03T18:29:02.000Z",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "score": 74
-      }
-    ]
-  },
-  {
-    "id": "hot-bce5db6d",
-    "rank": 19,
-    "title": "塞尔维亚前进党决定不参加总统选举",
-    "industry": "金融与政策",
-    "topics": [
-      "国际政经",
-      "宏观动态",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 74.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-03T18:40:41.000Z",
-    "summary": "塞尔维亚前进党总委员会12月3日在贝尔格莱德开会，决定不参加定于12月27日举行的总统选举。前总统、党主席团成员武契奇表示当前不具备参选条件，并将在12月13日党代会上提议该党不支持任何其他候选人，是否采纳由大会决定。",
-    "items": [
-      {
-        "id": "aihot-20261203-eastmoney-724-38866a2c",
-        "title": "塞尔维亚前进党决定不参加总统选举",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-03T18:40:41.000Z",
-        "url": "https://finance.eastmoney.com/a/202612043946965285.html",
-        "score": 73
-      }
-    ]
-  },
-  {
-    "id": "hot-09b98c80",
-    "rank": 20,
-    "title": "MiniMax 发布 MiniMax M4 模型",
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "AI 模型",
-      "研发效能"
-    ],
-    "heatScore": 74.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-03T15:52:34.000Z",
-    "summary": "MiniMax 推出 MiniMax M4 模型，项目仓库已上线 GitHub。该发布在 Hacker News 引发关注，获得 143 分和 40 条评论。",
-    "items": [
-      {
-        "id": "aihot-20261203-hacker-news-top-ee16228f",
-        "title": "MiniMax 发布 MiniMax M4 模型",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-03T15:52:34.000Z",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "score": 84
       }
     ]
   }
