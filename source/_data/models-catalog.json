@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "usdToCny": 7.25,
   "priceSource": "OpenRouter Live API",
   "priceSourceUrl": "https://openrouter.ai/api/v1/models",
@@ -517,9 +517,9 @@
       "releaseDate": "2026-10-26",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.075,
-        "output": 0.3,
-        "cacheRead": 0.0075
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.015
       },
       "aliases": [
         "minimax/minimax-m3.1-flash",
@@ -591,8 +591,8 @@
       "releaseDate": "2026-10-12",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.0356,
-        "output": 0.0815,
+        "input": 0.15,
+        "output": 0.5,
         "cacheRead": 0.03
       },
       "aliases": [
