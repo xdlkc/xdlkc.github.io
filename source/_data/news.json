@@ -336,6 +336,40 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>在投资者寻求赎回约 15% 的份额后，Cliffwater 旗下旗舰私募信贷基金已连续第四个季度限制赎回。</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261203-nvidia-blog-32bb9f50",
+    "title": "NVIDIA Rory Kelleher：医疗 AI 智能体正走向病床与实验台",
+    "originalTitle": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "author": "Isha Salian",
+    "summary": "NVIDIA 高级总监 Rory Kelleher 在 GTC 华盛顿特区医疗焦点环节表示，超级智能可帮助为每位患者提供更多诊疗与突破。他指出到 2030 年全球预计面临 1100 万医护人员缺口，AI 智能体正走向病床与实验台。",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "source": "NVIDIA Blog",
+    "publishedAt": "2026-12-03T16:00:33.000Z",
+    "fetchedAt": "2026-12-03T16:59:59.492Z",
+    "score": 55,
+    "tier": "T1",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "医疗AI",
+      "行业动态",
+      "基础设施",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "NVIDIA",
+      "AI智能体",
+      "医疗AI",
+      "GTC"
+    ],
+    "context": "医疗人力短缺背景下，NVIDIA 官方阐释 AI 智能体在临床与科研场景的应用方向，值得关注。",
+    "contentHtml": "<div id=\"bsf_rt_marker\"></div><p><span>At a time when the world is expected to face a </span><a target=\"_blank\" href=\"https://www.oucru.org/world-health-worker-week-2025/\"><span>shortage of 11 million healthcare workers</span></a><span> by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. </span></p>\n<p><span>Kelleher, senior director and global head of business development for life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home.</span></p>\n<p><span>“At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.”  </span></p>\n<p><span>Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations. </span></p>\n<p><span>Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are: </span></p>\n<ul>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://docs.nvidia.com/clara/parabricks/about-parabricks\"><span>Parabricks</span></a><span>, a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools. </span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://developer.nvidia.com/blog/accelerate-molecular-dynamics-simulations-with-accurate-flexible-primitives-using-nvidia-cupotential/\"><span>cuPotential</span></a><span>, a library that accelerates molecular dynamics computations by up to 4x.</span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://project-monai.github.io/\"><span>MONAI</span></a><span>, a collection of medical imaging libraries with more than 13 million downloads.</span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://developer.nvidia.com/blog/design-proteins-with-rfd4-proteina-using-reward-guided-inference-time-search/\"><span>RFD4-Proteina</span></a><span>, a recently announced protein design model developed in collaboration with Nobel laureate David Baker and his team at the University of Washington Institute of Protein Design.</span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/\"><span>CodonFM 5B</span></a><span>, a new </span><a target=\"_blank\" href=\"https://www.nvidia.com/en-us/industries/healthcare-life-sciences/\"><span>NVIDIA BioNeMo</span></a><span> open model that translates biological language to detect disease and design better medicines.</span></li>\n</ul>\n<p><span>These tools are already in use by healthcare and life sciences companies like </span><a target=\"_blank\" href=\"https://mosaicclinical.ai/news/2026/12/mosaic-clinical-technologies-advances-access-to-ai-powered-radiology-with-nvidia/\"><span>Radiology Partners</span></a><span>, which tapped MONAI to build models that analyze chest X-rays to identify important findings and draft reports for clinicians. </span><span>In internal retrospective research involving 100,000 chest X-rays, Radiology Partners reported an average enhanced detection rate of over 40% across 10 conditions.</span></p>\n<p><span>During the talk, Kelleher invited to the stage Dr. Jesse Ehrenfeld, global chief medical officer at Aidoc, a company that helps flag suspected critical findings in medical scans with its aiOS platform. The company is now working on the security requirements needed to bring its diagnostic models to radiology workflows at Veterans Affairs Medical Centers.</span></p>\n<p><span>“There’s always more work than we can do, and the frightening thing is when you’ve got 100 scans to review, and you’re just going first in, first out,” Ehrenfeld said. “We help teams know where to look now, so that the thing that’s hiding on scan 47 that’s going to harm a patient, potentially kill them, we can deal with in the moment.”</span></p>\n<p><span>Kelleher also brought on Nazli Azimi, cofounder and CEO of Therna Biosciences, a biotech company that designs RNA medicines. Azimi shared how the company’s agentic model, built using NVIDIA technology, designed a personalized medicine for a sick baby in just three weeks — a process that would have traditionally taken years.</span></p>\n<p><span>“This technology was not available two, three years ago,” Azimi said. “It’s a new reality — it’s the dawn of a new era that personalized medicine addressing these individual patients is upon us. It’s here.” </span></p>\n<h2><b>Bringing Virtual Care to the Bedside</b></h2>\n<p><span>Kelleher also shared how healthcare staff in Texas are benefiting from technology solutions offered by companies like </span><span>Nesa</span><span>, which connects patients with remote nurses who help with admissions, questions and discharge instructions, giving bedside teams more time for hands-on care. </span></p>\n<p><span>The Nesa platform is deployed in about 8,000 patient rooms, mainly in the U.S. — including in every room at </span><span>UT Health San Antonio Multispecialty and Research Hospital</span><span>, where each virtual nurse supports about a dozen patients, supplementing floor nurses who typically care for four to six patients per shift. </span></p>\n<div class=\"wp-video\"><video class=\"wp-video-shortcode\" id=\"video-100431-1\" width=\"1200\" height=\"675\" loop autoplay preload=\"auto\" controls=\"controls\"><source type=\"video/mp4\" src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4?_=1\" /><a href=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4\">https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4</a></video></div>\n<p> </p>\n<p><span>“The majority of the time, patients are in hospital rooms by themselves, which is a real challenge for nurses because they want to know what’s going on with their patients all the time,” said Dr. Edward Sankary, vice president and chief health information and value officer at the UT Health San Antonio Regional Physician Network. “With virtual nurses and care intelligence, we can now monitor a whole group of patients simultaneously, which will likely become the expectation, not the exception, for patient care.”</span></p>\n<p><span>Sankary said virtual nursing contributes to the hospital’s top 2% ranking for patient satisfaction scores while also helping reduce nurse burnout and turnover.</span></p>\n<p><span>For its next phase, Nesa plans to combine </span><a target=\"_blank\" href=\"https://research.nvidia.com/labs/cosmos-lab/cosmos-reason1/\"><span>NVIDIA Cosmos reasoning</span></a><span> and </span><a target=\"_blank\" href=\"https://build.nvidia.com/nvidia/canary-1b-asr/modelcard\"><span>Canary speech</span></a><span> models to summarize patient-room activity in Epic, the leading electronic health record system. These summaries can give care teams insight into what’s happening in a patient’s room — such as by alerting a nurse if a patient falls getting out of bed. Across its care programs, Nesa reports 38% fewer falls causing injury.  </span></p>\n<p><i><span>Read more about </span></i><a href=\"https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/\"><i><span>NVIDIA’s healthcare announcements at GTC Washington, D.C</span></i></a><i><span>.</span></i></p>"
+  },
+  {
     "id": "aihot-20261203-techcrunch-ai-0cbff341",
     "title": "沃伦抨击英伟达黄仁勋：聚焦对华芯片销售与特朗普政府关系",
     "originalTitle": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -4402,40 +4436,6 @@
       "Hacker News"
     ],
     "context": "NSA 安全公告的动向受安全与开源社区关注，这篇热度文章提供了来自社区的分析视角。"
-  },
-  {
-    "id": "aihot-20261202-ars-technica-ai-307e1ed9",
-    "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，速度大幅提升",
-    "originalTitle": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "author": "Ryan Whitwam",
-    "summary": "Google 发布了 Gemini 4 Live 和 Gemini 4 Live Translate，主打大幅速度提升。Google 的语音模型至此迎来 Gemini 4 级别的升级。",
-    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "source": "Ars Technica · AI",
-    "publishedAt": "2026-12-02T19:21:36.000Z",
-    "fetchedAt": "2026-12-02T20:15:46.649Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "研究",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Gemini 4",
-      "Google",
-      "语音模型",
-      "实时翻译"
-    ],
-    "context": "实时语音与翻译是 Gemini 的核心交互能力，此次升级直接影响日常语音对话体验。",
-    "contentHtml": "<figure><p><a href=\"https://cdn.arstechnica.net/wp-content/uploads/2026/12/gemini-4-live-translate__benchma.width-2000.format-webp.png\">\n              <img width=\"2000\" height=\"1125\" src=\"https://cdn.arstechnica.net/wp-content/uploads/2026/12/gemini-4-live-translate__benchma.width-2000.format-webp.png\" alt=\"\">\n            </a></p><p>\n                  Credit:\n                                      Google\n                                  </p>\n                          \n          \n          <figcaption>\n        <p><span>\n          Credit:\n\n          \n          Google\n\n                  </span>\n          </p>\n  \n      </figcaption>\n      </figure><p>Google also promises more accurate translations with Gemini 4 Live Translate. In the S2S AutoMQM benchmark for translation quality, Gemini 4 Live Translate reached a score of 0.64 (on a scale of 0 to 1), improving on Gemini 3.5’s score of 0.54. Gemini is only slightly edged out by Qwen 3.8 in Google’s testing (0.66), but Qwen has almost twice the latency. Google claims Gemini 4 Live Translate is running near the Pareto frontier, meaning it offers the best possible mix of speed and latency in today’s AI translation models.</p><p>Developers accessing these models in Google AI Studio and the Gemini Live API will also have an easier time localizing their work. Google has created a library of more than 2,000 voice presets. Teams paying for higher rate limits can also replicate custom voices with Gemini 4. For Gemini app users, Gemini 4 Live adds new local accent options in the US, UK, India, Indonesia, South Korea, and Brazil.</p><figure>\n  <p>\n      <video width=\"1920\" height=\"1080\" preload=\"none\" controls=\"\" playsinline=\"\"><source type=\"video/mp4\" src=\"https://cdn.arstechnica.net/wp-content/uploads/2026/12/1124_LiveVoices_16x9_v06_ey.mp4?_=1\">New Gemini Live voices</video>\n    </p>\n\n    <figcaption>\n      <span></span>\n      <p>\n      New Gemini Live voices\n\n          </p>\n  \n    </figcaption>\n  \n</figure><p>The new models are being released today. Gemini 4 Live will be in the Gemini app, Antigravity, Search, AI Studio, and the API. Gemini 4 Live Translate is coming to the Google Translate app, AI Studio, the API, and Google Meet (with an AI subscription). Both models will be used on Google-powered smartglasses, which launch on December 10.</p>"
   },
   {
     "id": "aihot-20261202-hacker-news-top-cbb41229",
