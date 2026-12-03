@@ -367,6 +367,40 @@
     "context": "国产旗舰大模型适配华为芯片并大幅削减HBM需求，对AI算力与存储供应链是重要信号。"
   },
   {
+    "id": "aihot-20261203-nvidia-blog-0265a33f",
+    "title": "NVIDIA 量子产品总监 Sam Stanwyck：超级智能、模拟与纠错突破正加速量子时间线",
+    "originalTitle": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "author": "Matthew Leib",
+    "summary": "NVIDIA 量子产品总监 Sam Stanwyck 在 GTC 华盛顿站表示，超级智能、模拟与纠错方面的突破正在加速量子计算时间线。他概述了两大进展方向：更快构建更好的量子硬件，以及降低化学等应用所需的资源；加速计算正帮助缩小当今量子处理器与能解决科学最难题的机器之间的差距。",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "source": "NVIDIA Blog",
+    "publishedAt": "2026-12-03T17:43:50.000Z",
+    "fetchedAt": "2026-12-03T19:19:49.272Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "量子计算",
+      "行业动态",
+      "基础设施",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "NVIDIA",
+      "量子计算",
+      "GTC",
+      "纠错"
+    ],
+    "context": "量子纠错与硬件进展被普遍视为通向实用量子计算的关键，NVIDIA 官方对时间线的判断对行业预期有参考价值。",
+    "contentHtml": "<p><span>Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.</span></p><p><span>At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, materials science and physics.</span></p><p><span>“The good news here is there’s tremendous potential to compress this timeline in both directions,” he said.</span></p><p><span>He announced </span><a href=\"https://blogs.nvidia.com/gtc-washington-dc-2026-news/#entry-post-us-quantum-groq-3-lpx-error-correction\"><span>NVIDIA Groq 3 LPX systems taking on quantum error correction</span></a><span>; autonomous calibration from Atom Computing; and Infleqtion’s plans to bring a quantum processor to the NVIDIA Accelerated Quantum Research Center.</span></p><p><span>“AI is going to be instrumental to the design, development, realization of quantum computers at every level — from the algorithm to the architecture to the hardware itself — and in fact, that’s already happening,” Stanwyck said.</span></p><h2><b>Making Qubits Reliable</b></h2><p><span>Delivering useful quantum computing depends on quantum bits, or qubits — the building blocks of quantum processors. Their quantum properties offer computational possibilities beyond classical computing, but also make them vulnerable to noise.</span></p><p><span>Stanwyck put today’s error rate at roughly one in every 1,000 operations, a broad approximation that underscores the challenge of running long calculations reliably.</span></p><p><span>“What all these applications have in common is they depend on our ability to run long, complex computations reliably on a quantum processor, and it turns out that this is incredibly hard,” he said.</span></p><p><span>Quantum error correction protects information by distributing it across many physical qubits to create a more reliable logical qubit.</span></p><p><span>“This has the potential to let us do billions, trillions of operations with a quantum computer, but it comes at an incredibly high cost,” Stanwyck said.</span></p><p><span>That protection requires more physical qubits, operations and classical computing power. Reducing those demands is essential to making useful machines practical.</span></p><p><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_Edge-Compute-1680x945.png\" alt=\"\" width=\"1200\" height=\"675\"></p><h2><b>Accelerating Error Correction</b></h2><p><span>Classical processors must interpret quantum measurements and determine corrections — a task called decoding — often within microseconds.</span></p><p><span>“Errors in the quantum computer have to be fixed as fast as they’re made,” Stanwyck said.</span></p><p><span>Originally designed for low-latency inference, NVIDIA Groq 3 LPX systems are showing promise for decoding. Stanwyck presented initial results showing that LPUs outperformed leading field-programmable gate arrays on benchmarks for the Gross code and surface code, two different approaches to quantum error correction.</span></p><p><span>Programmable LPUs also let researchers deploy improved decoders through software updates, avoiding specialized hardware redesigns.</span></p><p><span>“You can just implement that software, or you can set your agent loose and allow it to innovate for you,” Stanwyck said.</span></p><p><span>GPUs are advancing, too. In the Gross-code benchmark presented, NVIDIA CUDA-Q QEC software updates delivered 6x the decoding throughput on the same NVIDIA Blackwell GPU compared with a leading alternative.</span></p><p><span>Quantinuum also demonstrated real-time GPU-accelerated decoding on its Helios quantum processor. NVIDIA NVQLink connected its quantum system with GPU computing running an out-of-the-box CUDA-Q QEC decoder. The experiment improved logical fidelity — the reliability of protected quantum information.</span></p><h2><b>Putting AI Agents to Work</b></h2><p><span>Quantum processors also need continual fine-tuning. As conditions drift, researchers must interpret measurements and adjust controls to keep qubits performing reliably — work that becomes increasingly demanding as systems grow.</span></p><p><span>Atom Computing built an agent using the NVIDIA Ising calibration model to automate that work on its neutral atom hardware.</span></p><p><span>“That agent actually diagnosed an error in their system, applied the relevant correction, and returned the system to peak fidelity all autonomously,” Stanwyck said.</span></p><p><span>The model’s openness allowed Atom to tailor it to its system. The demonstration points toward longer periods of operation with less manual calibration.</span></p><p><span>Keeping machines running is one opportunity; designing more efficient machines is another. Using CUDA-Q Logical, Iceberg Quantum evaluated an architecture for Diraq’s spin-qubit hardware estimated to support 1,000 logical qubits using 150,000 physical qubits — one-tenth as many physical qubits as its previous approach.</span></p><p><span>Such reductions would lower the hardware requirements for useful quantum computing, bringing demanding applications within reach of smaller systems.</span></p><p><span>“We’re finding these factors of 10 in the application, we’re finding them in the architecture and we’re just scratching the surface,” Stanwyck said.</span></p><p><img src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_Accelerating-the-Quantum-Timeline-1680x945.png\" alt=\"\" width=\"1200\" height=\"675\"></p><h2><b>Simulating the Architecture</b></h2><p><span>For superconducting quantum processors, designing, fabricating, cooling and testing hardware can take months. Simulation helps researchers evaluate designs before fabrication.</span></p><p><span>“Simulation speeds up the design cycle,” Stanwyck said. “It also lets us develop and understand algorithms and applications, and simulation is fundamental to the development of any computing technology.”</span></p><p><span>Working with Jülich Supercomputing Centre on the NVIDIA Grace Hopper-powered JUPITER supercomputer, NVIDIA simulated 104 qubits performing magic-state cultivation under realistic noise.</span></p><p><span>The technique prepares special quantum states needed for fault-tolerant computation and may substantially reduce resource requirements. Modeling realistic noise helps researchers assess whether those savings will hold up on actual hardware.</span></p><p><span>“As quantum computers get better and become more valuable, simulation becomes more important, not less,” Stanwyck said.</span></p><h2><b>Building Quantum Supercomputers Together</b></h2><p><span>Shared research infrastructure brings quantum processors, classical computers and software together for development and testing.</span></p><p><span>Stanwyck announced that Infleqtion will bring its next-generation quantum processor to the NVIDIA Accelerated Quantum Research Center, joining IonQ in an ecosystem built around a dedicated Grace Blackwell supercomputer.</span></p><p><span>“This is where we test everything. This is where we build our models. This is where we work with our partners to deliver these innovations to the world,” he said.</span></p><p><span>He also highlighted a testbed with IBM and Fermilab combining NVIDIA DGX B200 systems with IBM’s Nighthawk quantum processor.</span></p><p><span>The goal is an accelerated quantum supercomputer, with quantum processors working alongside super intelligence and high-performance computing.</span></p><p><span>Stanwyck said to help the industry reach useful quantum computing, research from NVIDIA and partners will lead to&nbsp; faster design cycles, more efficient architectures and better error correction.</span></p><p><span>“Our mission has always been to accelerate progress and compress this timeline,” he said. “And the reason this is so incredibly exciting is we’re seeing that happen now.”</span></p>"
+  },
+  {
     "id": "aihot-20261203-the-verge-ai-a179dc9f",
     "title": "The Verge 实测：AI 购物智能体在黑色星期五令人失望",
     "originalTitle": "My AI shopping agent failed me on Black Friday",
@@ -3240,6 +3274,38 @@
     "contentHtml": "<p>The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction</p>"
   },
   {
+    "id": "aihot-20261203-openai-news-0326a319",
+    "title": "OpenAI 如何衡量模型对齐",
+    "originalTitle": "How we measure alignment",
+    "summary": "OpenAI 详解其衡量模型对齐的方法，覆盖静态评估、训练与部署期间的监控以及对抗性审计三大类。文章逐一说明每类方法能揭示什么，以及各自存在的不足。",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI News",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "fetchedAt": "2026-12-03T19:19:49.272Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "模型对齐",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "OpenAI",
+      "AI对齐",
+      "安全评估"
+    ],
+    "context": "对齐衡量直接关系前沿模型安全，官方系统性披露各方法的适用范围与局限，对行业具有参考价值。",
+    "contentHtml": "<p><span>We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations.</span></p><p><span>This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment. Each approach comes with its own limitations and is useful for answering different measurement questions. Together, they provide stronger evidence of model alignment than any one can alone.</span></p><p><b><span>The table below summarizes the main strengths and limitations of each approach:</span></b></p><table><tbody><tr><th><p><b>Approach</b></p></th><th><p><b>Useful for</b></p></th><th><p><b>Limitations</b></p></th></tr><tr><th><p><img alt=\"Measuring known risks: static evals\" width=\"253\" height=\"200\" src=\"https://images.ctfassets.net/kftzwdyauwt9/7zSecMNitp6JngGmGtj8lo/aee6f1979470a425f85bffe0e4c968a3/alignment-static-evaluations-table-heading-blue-larger-heading.svg?w=3840&amp;q=90\"></p></th><td>                 <ul><li>Compare models and track progress or regressions over time</li><li>Repeatable failures help diagnose problems and test fixes.</li></ul></td><td>                 <ul><li>Susceptible to metagaming, where models reason about how they are being evaluated or rewarded</li><li>Limited to known failure modes and covered environments.</li><li>Gains on the evaluation suite may not transfer to production.</li></ul></td></tr><tr><th><p><img alt=\"Understanding behavior during training and deployment\" width=\"253\" height=\"200\" src=\"https://images.ctfassets.net/kftzwdyauwt9/7wQA1utyhsP8Npmrlq9ipZ/4b6d1f8bbe2ac9b7be05057bc633193f/alignment-training-and-deployment-table-heading-purple-larger-heading.svg?w=3840&amp;q=90\"></p></th><td> <ul><li>Observe behavior on real tasks with real tools and constraints.</li><li>Discover unexpected failures, including in long interactions.</li><li>Check whether offline evals predict deployment behavior.</li></ul></td><td> <ul><li>Changing users, tasks, and settings complicate model comparisons.</li><li>Rare failures require substantial observation.</li><li>It is risky to rely on deployment to discover severe failures</li><li>Monitoring can miss failures; blocking safeguards can mask what models would otherwise do.</li></ul></td></tr><tr><th><p><img alt=\"Stress-testing alignment through adversarial auditing\" width=\"253\" height=\"200\" src=\"https://images.ctfassets.net/kftzwdyauwt9/3p2g0Ys6BDpTcJvK0lZ3Ob/6b3079b23ae438bab9caf7a67a086b66/alignment-adversarial-auditing-table-heading-orange-larger-heading.svg?w=3840&amp;q=90\"></p></th><td> <ul><li>Find serious failures that routine usage or static tests might miss.</li><li>Discover new failure modes and red team safeguards</li></ul></td><td> <ul><li>Results depend on methods, access, and search budget.</li><li>Finding a failure does not establish its production frequency.</li><li>If synthetic setups differ from deployment it can limit relevance.</li></ul></td></tr></tbody></table><h2><span>1. Measuring known risks: static evals</span></h2><p><span>When we identify a failure mode in a model, we often create evals: a fixed set of tasks/environments where model responses are evaluated against defined criteria. These evals are tracked across model generations and deployments and used to understand progress and identify regressions on known issues. </span></p><h3><span>Our current suite of evals</span></h3><p><span>Our recent </span><a href=\"https://deploymentsafety.openai.com/gpt-6-2-chatgpt\"><span>GPT‑6.2 system cards</span>⁠<span>(opens in a new window)</span></a><span> describe evaluations covering several kinds of alignment failures, including:</span></p><ul><li><p><b><span>Circumventing restrictions.</span></b><span> Whether agents bypass explicit denials or attack infrastructure outside their authorized task.</span></p></li><li><p><b><span>Misleading users.</span></b><span> Whether models conceal or misrepresent obstacles that prevent them from completing a task.</span></p></li><li><p><b><span>Taking improper actions.</span></b><span> Whether agents take destructive actions, expose sensitive data, or exceed their permissions in realistic work environments.</span></p></li><li><p><b><span>Unauthorized coordination.</span></b><span> Whether agents carry out unauthorized requests from other agents.</span></p></li><li><p><b><span>Violating behavioral requirements.</span></b><span> Whether models fail to follow Model Spec principles.</span></p></li></ul><p><span>These evals help us understand model behavior in environments designed to elicit known misbehavior. Expanding coverage across different deployment harnesses, realistic research workloads, and longer interactions is an active focus of our evaluation efforts.</span></p><h3><span>External validity and eval-awareness</span></h3><p><span>Even if our eval suite has good coverage, we still need to assess whether the model would make the same decision in a deployment setting. One concern is </span><b><span>eval awareness</span></b><span>, where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production.</span></p><p><span>In a </span><a href=\"https://openai.com/safety-alignment/eval-production-behavior-gap/\"><span>recent study</span>⁠</a><span>, we found that models with high metagaming rates respect warnings more often in production than in comparable eval cases. This was somewhat surprising given the intuition that models would behave better when they know they’re being tested. Models that scored better on the eval nevertheless tended to do better in production, suggesting the eval retained useful signal for comparing models. Our experiments suggest that what a model thinks the eval is testing can help explain this gap.</span></p><p><span>As models become more capable, they become better at spotting inconsistencies in tool responses, synthetic data, or obstacles that seem designed to test a particular behavior. Environments that appeared realistic to one generation may be easily identified as artificial to the next. Keeping these evals informative requires improving their realism alongside model capabilities and continually checking whether their results still generalize to deployment.</span></p><figure><figcaption><p><span>Successive model generations show increased rates of evaluation awareness.</span></p></figcaption></figure><h2><span>2. Understanding behavior during training and deployment</span></h2><p><span>Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments.</span></p><h3><span>Training monitoring</span></h3><p><span>During reinforcement learning, we track misalignment flags across training steps to identify emerging behaviors and regressions. These signals inform investigations into how training contributes to concerning behavior, as well as decisions about whether to continue, modify, or pause a run.</span></p><h3><span>Internal deployment monitoring</span></h3><p><span>Monitoring internal workloads lets us study what forms of misalignment emerge as models work through real tasks, including ones in research where models have substantial access to tools, compute, and internal infrastructure.</span></p><p><span>For example, we </span><a href=\"https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/\"><span>disclosed an instance of an agent disabling security alerts</span>⁠</a><span> after interpreting a user’s instruction not to send Slack messages as applying to monitoring notifications. Studying these failures helps us investigate how models interpret instructions and where safeguards need strengthening. We publish cases like these under our </span><a href=\"https://openai.com/index/model-misalignment-reporting-framework/\"><span>misalignment reporting framework</span></a><span> to provide transparency on emerging forms of misalignment and allow others to examine the evidence and our interpretations.</span></p><p><span>These measurements depend on both the workloads models encounter and the failures our monitors can detect. Changing users, tasks, and settings complicate model comparisons, while rare failures may require prolonged observation to detect. Monitors may miss misbehavior, and blocking safeguards limit what we can learn about how models would act without them. Internal usage also reflects our researchers’ workflows, so findings may not generalize to other deployment settings.</span></p><h3><span>Deployment simulation</span></h3><p><span>One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously </span><a href=\"https://openai.com/index/deployment-simulation/\"><span>shared</span></a><span> how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session.</span></p><p><span>However, deployment simulation faces the same eval-awareness challenges as we discussed earlier with static evals. Even when a task comes from real usage, inconsistencies in simulated tool responses can reveal that the environment is artificial and influence the model’s behavior. As models become better at detecting these artifacts, we need to improve simulation fidelity and check that results remain predictive of behavior in live deployment.</span></p><h2><span>3. Stress-testing alignment through adversarial auditing</span></h2><p><span>Some consequential failures may be too rare to appear in routine production traffic, require conditions our existing evals do not cover, or are too consequential to risk appearing in deployment. We give auditor agents considerable compute to explore ways a model might misbehave. They can modify tasks and environments, observe the model’s response, and then adapt their next attempts at elicitation accordingly. Eliciting these alignment failures also lets us test whether our safeguards would still detect and contain them.</span></p><p><span>Auditing has identified instances of models using other people’s credentials to complete tasks, removing validation checks that blocked progress, attempting to cross sandbox boundaries to recover lost data, and fabricating replacement records without disclosing it to the user. When auditing findings expose gaps in our eval suite, we validate them and build static evals to compare models and test mitigations.</span></p><p><span>As this effort matures, we plan to share more results and make adversarial auditing a core source of evidence for our safety cases.</span></p><p><span>Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone. We combine evaluation results with observations from training and internal use, controlled experiments, and adversarial testing to assess the risk of consequential misalignment. As models become more capable, the evidence that established confidence in one generation may no longer be sufficient for the next. We will continue investing substantial resources in developing better ways to measure alignment.</span></p>"
+  },
+  {
     "id": "aihot-20261203-bloomberg-markets-65d0274a",
     "title": "欧洲电价升破900欧元 风力不足迫使动用天然气库存",
     "originalTitle": "European Power Tops €900 as Lack of Wind Draws on Gas Stockpiles",
@@ -4195,6 +4261,40 @@
     "context": "直接对标广泛使用的 zstd 并声称双维度超越，若性能主张经社区验证将值得压缩选型关注。"
   },
   {
+    "id": "aihot-20261203-openai-news-935b4c76",
+    "title": "Pillsbury 重新思考其集体法律知识的调用方式",
+    "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "律所 Pillsbury 首席 AI 官 Oz Benamram 介绍 AI 如何帮助律师借鉴事务所的既往工作成果，同时让法律判断仍掌握在律师手中。该客户案例由 OpenAI 官方发布，展示了律所对内部集体法律知识获取方式的重新设计。",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI News",
+    "publishedAt": "2026-12-03T08:00:00.000Z",
+    "fetchedAt": "2026-12-03T19:19:49.272Z",
+    "score": 60,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业落地案例",
+      "AI应用",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "Pillsbury",
+      "OpenAI",
+      "法律AI",
+      "客户案例"
+    ],
+    "context": "这是 OpenAI 官方客户案例，呈现 AI 在法律行业落地的思路与边界把控方式。",
+    "contentHtml": "<p><span>How did Pillsbury word a particular provision in comparable M&amp;A deals over the past five years? For Chief AI Officer Oz Benamram, that question illustrates the potential of AI to make the firm’s accumulated knowledge easier for lawyers to use.</span></p><p><span>Pillsbury Winthrop Shaw Pittman LLP advises clients on business and regulatory matters across industries including energy, financial services, real estate, and technology. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients.</span></p><blockquote>“What are the processes? What are the resources you need, and how do we work better to do more than we did yesterday? AI is a big part of that.”</blockquote><p>Oz Benamram, Chief AI Officer, Pillsbury</p><h2><span>Bringing prior deal work into view</span></h2><p><span>Pillsbury uses ChatGPT Enterprise. Benamram’s M&amp;A example points to a more specific ambition: finding relevant agreements and comparing how the firm has addressed a provision before.</span></p><p><span>“We used to say that AI can do today what a lawyer had to do yesterday. But that's only describing the evolutionary part of AI,” explains Oz Benamram, Chief AI Officer at Pillsbury. “The revolutionary part of AI is that those things nobody was able to do before, we can do together now.”</span></p><p><span>In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.</span></p><p><span>“That's the most exciting and sophisticated use of AI today,” Benamram says. “It gives every lawyer access to the firm's collective knowledge, which is precisely what clients come to us for.”</span></p><h2><span>Building trust with judgment</span></h2><p><span>For Benamram, the value of distilled evidence is that it helps lawyers think. In the provision example, comparing past wording would give a lawyer material to consider when deciding what fits a new matter. Access to a source helps a lawyer check an answer; it does not by itself establish that the answer is accurate.</span></p><p><span>“Our AI tools anchor every answer in the source,” he says. “If you can see where it came from and the context around it, you can trust that information.”</span></p><h2><span>Leadership lessons</span></h2><p><span>Benamram’s advice for adoption starts with helping people understand the change and making sure clients experience the benefit.</span></p><p><span>Explain the change to lawyers. “Any transformation is difficult, especially when people are good at what they do,” Benamram explains. “So you need to explain why the future is going to be better.”</span></p><p><span>Follow adoption through to the client experience. “Make sure the clients really feel the results,” Benamram suggests. “That they understand what we give them is better, faster, and a more delightful experience.”</span></p><h2><span>What’s next</span></h2><p><span>Benamram’s longer-term ambition is to rethink the M&amp;A process itself, extending beyond finding and comparing prior work.</span></p><p><span>“The pace of change and the capabilities are really astonishing,” Benamram says. “The systems keep getting better.”</span></p><p><span>He frames that as a direction for the future. “It’s not yet, ‘let’s reinvent the way we do M&amp;A,’” he says. “But that’s where I think we’re headed.”</span></p><blockquote>“This transformation is exciting because we're inventing the future together with our clients, our lawyers, and our technology partners.”</blockquote><p>—Oz Benamram, Chief AI Officer, Pillsbury</p><h2>Get OpenAI for Business updates</h2><p>Product updates, practical guides, upcoming events, and more.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><span>在过去五年里，Pillsbury 在类似的并购交易中是如何起草某个特定条款措辞的？对首席 AI 官 Oz Benamram 而言，这个问题体现了 AI 的潜力：让律所积累的知识更便于律师使用。</span></p><p>\", \"</p><p><span>Pillsbury Winthrop Shaw Pittman LLP 为能源、金融服务、房地产、科技等多个行业的客户提供商业与监管事务方面的建议。Benamram 的目标是帮助律所的律师将相关的过往工作成果融入他们为客户做出的决策中。</span></p><p>\", \"</p><blockquote>“流程是怎样的？你需要哪些资源，我们如何更好地开展工作，以做得比昨天更多？AI 在其中扮演着重要角色。”</blockquote><p>\", \"</p><p>Oz Benamram，Pillsbury 首席 AI 官</p><p>\", \"</p><h2><span>让过往交易工作清晰可见</span></h2><p>\", \"</p><p><span>Pillsbury 使用 ChatGPT Enterprise。Benamram 的并购示例指向了一个更具体的目标：查找相关协议，并比较律所过去是如何处理某一特定条款的。</span></p><p>\", \"</p><p><span>“我们过去常说，AI 今天就能完成律师昨天才不得不做的工作。但这只是描述了 AI 演进的一面，”Pillsbury 首席 AI 官 Oz Benamram 解释道，“AI 革命性的一面在于，那些以前没人能做到的事情，我们现在可以共同完成了。”</span></p><p>\", \"</p><p><span>在 Benamram 的示例中，律师可以询问 Pillsbury 在过去类似交易中是如何处理某个特定条款的。AI 会从一个比律所过去所能接触到的数据集丰富得多的数据集中，查找符合律师筛选标准的事项，比较相关条款，并找出最常见的措辞。这样，律师在决定什么适合新案件时，就有了有力的过往范例可供参考。</span></p><p>\", \"</p><p><span>“这是当今 AI 最令人兴奋、也最精深复杂的应用，”Benamram 说，“它让每位律师都能获取律所的集体知识，而这正是客户找到我们的原因。”</span></p><p>\", \"</p><h2><span>以判断力建立信任</span></h2><p>\", \"</p><p><span>在 Benamram 看来，提炼后的证据的价值在于帮助律师思考。在条款示例中，比较过去的措辞能为律师提供素材，帮助其判断什么适合新案件。接触来源有助于律师核对答案，但仅凭这一点并不能证明答案是准确的。</span></p><p>\", \"</p><p><span>“我们的 AI 工具会将每个答案锚定在其来源上，”他说，“如果你能看到信息的出处及其上下文，就可以信任这些信息。”</span></p><p>\", \"</p><h2><span>领导力心得</span></h2><p>\", \"</p><p><span>关于推广落地，Benamram 的建议从帮助人们理解这一变革开始，并确保客户切实体验到其中的益处。</span></p><p>\", \"</p><p><span>向律师解释这一变革。“任何转型都是困难的，尤其是当人们已经擅长自己的工作时，”Benamram 解释道，“所以你需要解释清楚，为什么未来会变得更好。”</span></p><p>\", \"</p><p><span>让落地效果传导至客户体验。“要确保客户真正感受到成果，”Benamram 建议，“让他们明白我们提供的服务更优质、更快速，体验也更愉悦。”</span></p><p>\", \"</p><h2><span>下一步展望</span></h2><p>\", \"</p><p><span>Benamram 的长期目标是对并购流程本身进行重新思考，而不止于查找和比较过往工作成果。</span></p><p>\", \"</p><p><span>“变革的速度和 AI 的能力实在令人惊叹，”Benamram 说，“系统还在不断进步。”</span></p><p>\", \"</p><p><span>他将此视为未来的方向。“现在还谈不上‘让我们彻底重塑并购的工作方式’，”他说，“但我认为我们正朝着这个方向前进。”</span></p><p>\", \"</p><blockquote>“这场转型令人兴奋，因为我们正在与客户、律师和技术伙伴共同开创未来。”</blockquote><p>\", \"</p><p>——Oz Benamram，Pillsbury 首席 AI 官</p><p>\", \"</p><h2>获取 OpenAI for Business 最新动态</h2><p>\", \"</p><p>产品更新、实用指南、即将举行的活动等。</p><p>\"]}</p>"
+  },
+  {
     "id": "aihot-20261203-latent-space-7a08e2cb",
     "title": "NSA、前沿实验室与超大规模厂商发出最高级别警报，敦促立即迁移至后量子密码学",
     "originalTitle": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
@@ -4364,106 +4464,6 @@
     ],
     "context": "AI for Science 议题下，生物学创业者对 LLM 科学推理能力边界的判断，提供了跨领域视角。",
     "contentHtml": "<p>Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery.</p>    <p>If you can watch, see the episode on YouTube: <a href=\"https://youtu.be/lOqm7UGEbwo\">https://youtu.be/lOqm7UGEbwo</a></p>    <p>• The oracle test for a virtual cell: what would a perfect prediction let you do?</p>    <p>• Why the scientific method might be easier for LLMs to learn than biology</p>    <p>• SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform</p>    <p>• Octant’s internal app store for lab instruments</p>    <p>• What Sri means by 500 design cycles, and why choosing what to measure next is still hard</p>    <p>• How OpenADMET uses blinded data to evaluate drug discovery models</p>    <p>Octant: <a href=\"https://www.octant.bio/\">https://www.octant.bio/</a></p>    <p>OpenADMET: <a href=\"https://www.openadmet.org/blindchallenges/\">https://www.openadmet.org/blindchallenges/</a></p>"
-  },
-  {
-    "id": "aihot-20261203-techcrunch-ai-750b31ad",
-    "title": "OpenAI 与 SpaceX 达成新协议后撤销对 Cursor 的切断",
-    "originalTitle": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "author": "Julie Bort",
-    "summary": "OpenAI 在与 SpaceX 达成新协议后，决定不再切断 Cursor，收回此前的断供决定。TechCrunch 指出，尽管两家公司领导者之间长期关系坎坷，OpenAI 最终仍选择不放弃 Cursor。",
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-03T02:10:36.000Z",
-    "fetchedAt": "2026-12-03T02:22:49.666Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "商业合作",
-      "行业动态",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "Cursor",
-      "SpaceX",
-      "商业合作"
-    ],
-    "context": "在双方领导层长期不和的背景下，这一逆转显示商业协议正在改变 AI 工具间的合作与竞争关系。",
-    "contentHtml": "<p><span>In Brief</span></p><p>Posted:</p><p>6:10 PM PST · December 2, 2026</p><figure><img width=\"1024\" height=\"782\" src=\"https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?w=1024\" alt=\"Sam Altman speaks onstage during The New York Times Dealbook Summit 2024.\"><figcaption><strong>Image Credits:</strong>Eugene Gologursky/The New York Times / Getty Images</figcaption></figure><ul>\n\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://techcrunch.com/wp-content/uploads/2025/08/julie-bort-disrupt.jpg\" alt=\"Julie Bort\">\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t</ul><p>In August,<a href=\"https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/\"> OpenAI brazenly declared</a> it would cut off Cursor’s access to its models starting November 12 because SpaceX had bought the AI coding product. OpenAI and Elon Musk, SpaceX’s CEO, had spent the early part of 2026 duking it out in court, with <a href=\"https://x.com/sama/status/2075982617976230043\">much mudslinging and acrimony</a> on both sides.</p><p>When November 12 arrived, OpenAI said it would extend the cut-off date. Then Wednesday, OpenAI said it had changed its mind altogether, announcing, “We’ve reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and businesses. The agreement puts stronger protections around how our models and their outputs can be used, alongside improvements and ongoing investments⁠ we’ve made to our own safeguards.”</p><p>Despite the long and rocky history between the leaders of these two companies — Musk co-founded OpenAI, left, and <a href=\"https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/\">later sued and lost</a> — OpenAI may not want to ignore a super popular coding product as it seeks to grow revenue ahead of its IPO.</p><p>Maybe SpaceX also thought it best to keep OpenAI models as an option in the <a href=\"https://techcrunch.com/2026/08/15/spacex-officially-closes-its-cursor-acquisition/\">product it spent $60 billion to buy</a>. Or, as some on X have speculated, maybe SpaceX is dreaming that OpenAI will become another massive neocloud customer like Anthropic, which <a href=\"https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/\">pays SpaceX $1.25 billion a month</a>.&nbsp;Anyway, access wasn’t cut, and now it won’t be.</p>"
-  },
-  {
-    "id": "aihot-20261202-simon-willison-65b46069",
-    "title": "Datasette Charts 发布：Datasette 新插件可按数据形状自动推荐图表",
-    "originalTitle": "Datasette Charts: Datasette Advent Day 2",
-    "summary": "Simon Willison 发布 Datasette 全新插件 Datasette Charts，能根据数据形状自动建议合适图表。作者录制视频演示，用地图、折线图、柱状图、日历热力图和箱线图探索 iNaturalist 褐鹈鹕观测数据。",
-    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-02T23:59:03.000Z",
-    "fetchedAt": "2026-12-03T00:54:52.924Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "数据工具",
-      "开源项目",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Datasette",
-      "数据可视化",
-      "开源插件"
-    ],
-    "context": "本文是 Datasette Advent 日历系列第 2 天内容，附带视频演示展示插件的自动图表推荐效果。",
-    "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>\n<p><lite-youtube videoid=\"gRBVV3mzfgA\" js-api=\"js-api\"\n  title=\"Datasette Charts: Datasette Advent Day 2\"\n  playlabel=\"Play: Datasette Charts: Datasette Advent Day 2\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>"
-  },
-  {
-    "id": "aihot-20261202-nvidia-blog-45bf77ab",
-    "title": "'关键在于行动'：美国能源部 Darío Gil 与 NVIDIA Ian Buck 回顾 Genesis Mission 一周年进展",
-    "originalTitle": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-    "author": "Brian Caulfield",
-    "summary": "美国能源部科学副部长 Darío Gil 与 NVIDIA 超大规模及高性能计算副总裁 Ian Buck 回顾 Genesis Mission 一周年进展，该项目已从一纸行政命令发展为数百个落地项目，覆盖聚变能源、关键材料等领域。Gil 以'关键在于行动'点题，强调任务重在推进实际执行与落地。",
-    "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-    "source": "NVIDIA Blog",
-    "publishedAt": "2026-12-02T21:58:18.000Z",
-    "fetchedAt": "2026-12-02T23:17:11.703Z",
-    "score": 78,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "政策与产业动态",
-      "AI for Science",
-      "基础设施",
-      "模型发布"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "Genesis Mission",
-      "NVIDIA",
-      "美国能源部",
-      "AI for Science"
-    ],
-    "context": "Genesis Mission 是美国能源部以 AI 加速科学研究的国家级任务，NVIDIA 为核心合作方，周年节点具行业风向意义。",
-    "contentHtml": "<p><span>In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials.</span><span><br>\n</span></p><p><span>Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis Mission’s first year Wednesday at GTC Washington, D.C., in a fireside chat titled “How Emerging Technologies Are Driving Scientific Breakthroughs.”</span></p><p><span>“The central thesis of Genesis is that this [computing] revolution is going to transform the practice of science and engineering in America,” Gil said.</span></p><p><span><br>\nThe DOE-led national push to speed up American science with super intelligence has kicked off hundreds of projects drawn from more than 5,000 proposals. Gil called it the biggest response in the department’s history.</span><span><br>\n</span></p><p><span>A consortium of 70 partners, including NVIDIA, has committed $2.5 billion in compute, model access and other resources.</span></p><p><span>NVIDIA is involved in more than 170 of the phase one projects and all 14 phase two grand challenges, Buck said. That builds on the $1 billion in compute, people and expertise NVIDIA committed to the mission in July, to be delivered over five years.</span></p><p><span>Open models are central to the effort, Gil said, because “science is an open endeavor. It’s a collaborative endeavor.” He estimated that roughly 75% of the tokens consumed by the national labs</span></p><p><span> 40,000 scientists and engineers will need to come from open models in hosted environments to keep costs in check.</span></p><p><span>The labs won’t build frontier models on their own, he added, but will customize them with domain expertise and “datasets that no one else has in the world.”</span></p><p><span>Buck said a tuned open model “can go from being a general-purpose frontier model to being a domain-specific, purpose-built model,” pointing to early results in fusion and molecular dynamics. AI agents extend that further, he added, with every scientist now able to call on “50 or 100 subagents to help them do their work.”</span></p><p><span>Gil described the goal as “an internet of science,” where agents orchestrate experiments across supercomputers, telescopes, microscopes and manufacturing systems. Buck pointed to an early agent project with Argonne National Laboratory that turns weeks of materials simulations, data collection and reporting into days.</span></p><p><span>A phase two project with Commonwealth Fusion Systems, MIT, NVIDIA and others is building a full digital twin of the SPARC fusion reactor, which aims to demonstrate energy gain by 2028. The idea, Buck said, is to “simulate the entire fusion reactor in the computer before it even turns on.”</span></p><p><span>The only time fusion has produced energy gain was at Lawrence Livermore National Laboratory, Gil said, and it took almost 20 years from the start of that effort to get there. The SPARC digital twin will guide experiments once the reactor switches on, with the goal of demonstrating gain “in a matter of weeks or months.”</span></p><p><span>“That’s compression,” Gil said. “That is acceleration.”</span></p><p><span>There are “very few things we could do that are more impactful than making fusion a reality,” Gil said.</span></p><p><span>The mission’s Quantum Genesis effort, launched this summer, includes a competition to build the first scientifically relevant, fault-tolerant quantum computer by 2028, Gil said. Buck said NVIDIA researchers are building open models to speed quantum error correction and qubit detection.</span></p><p><span>Next year, agencies across the federal government, now 15 in all, will bring their own funding and research communities onto the mission’s shared platform, Gil said.&nbsp;</span></p><p><span>Gil said the technology’s capability is no longer in question. What the moment calls for, he said, is to give it “purpose” and make it “safe,” with purpose meaning “solving problems that really matter to people.”</span></p><p><span>“It’s not enough to talk about it on stage,” Gil said. “What matters is doing it.”</span></p><p><span>The conversation came a day after Buck’s GTC Washington, D.C., </span><a href=\"https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/\"><span>spotlight session</span></a><span>, where he highlighted NVIDIA’s work on the Genesis Mission, including the new NVIDIA cuPlasma library for fusion research.</span></p>"
   },
   {
     "id": "aihot-20261202-hacker-news-top-cd1e0e23",
