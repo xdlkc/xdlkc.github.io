@@ -1,5 +1,37 @@
 [
   {
+    "id": "aihot-20261202-simon-willison-65b46069",
+    "title": "Datasette Charts 发布：Datasette 新插件可按数据形状自动推荐图表",
+    "originalTitle": "Datasette Charts: Datasette Advent Day 2",
+    "summary": "Simon Willison 发布 Datasette 全新插件 Datasette Charts，能根据数据形状自动建议合适图表。作者录制视频演示，用地图、折线图、柱状图、日历热力图和箱线图探索 iNaturalist 褐鹈鹕观测数据。",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-02T23:59:03.000Z",
+    "fetchedAt": "2026-12-03T00:54:52.924Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "数据工具",
+      "开源项目",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Datasette",
+      "数据可视化",
+      "开源插件"
+    ],
+    "context": "本文是 Datasette Advent 日历系列第 2 天内容，附带视频演示展示插件的自动图表推荐效果。",
+    "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>\n<p><lite-youtube videoid=\"gRBVV3mzfgA\" js-api=\"js-api\"\n  title=\"Datasette Charts: Datasette Advent Day 2\"\n  playlabel=\"Play: Datasette Charts: Datasette Advent Day 2\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>"
+  },
+  {
     "id": "aihot-20261202-sina-finance-e6c5e362",
     "title": "紫元元获肖西峰增持3187.6万股 每股作价约0.27港元",
     "summary": "香港联交所最新资料显示，11月27日肖西峰增持港股紫元元（08223）3187.6万股，每股作价0.2675港元，总金额852.68万港元。增持后其最新持股数目为3187.6万股，属交易所例行权益披露信息。",
@@ -226,6 +258,40 @@
       "12月展望"
     ],
     "context": "行情节奏与路径仍存不确定性，该研报给出的跟踪线索与配置思路对12月A股操作具有参考价值。"
+  },
+  {
+    "id": "aihot-20261202-ft-markets-b72feb7c",
+    "title": "尽管伊朗战争带来暴利，埃克森美孚与雪佛龙仍控制资本支出",
+    "originalTitle": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
+    "summary": "埃克森美孚与雪佛龙在伊朗战争带来暴利之际仍收紧资本支出，美国石油巨头将资金优先用于偿还债务和股东回报。尽管因战争溢价获得额外现金流，两家公司并未相应加大投资力度。",
+    "url": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-02T23:05:45.000Z",
+    "fetchedAt": "2026-12-03T00:54:52.924Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "宏观经济",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "埃克森美孚",
+      "雪佛龙",
+      "资本支出",
+      "石油巨头"
+    ],
+    "context": "巨头坐拥战争溢价却保持开支克制，释放对油市前景的谨慎信号，牵动能源板块与股东回报预期。",
+    "contentHtml": "<p>US oil majors prioritise paying down debt and shareholder returns</p>"
   },
   {
     "id": "aihot-20261202-wscn-global-c4e98cfe",
@@ -1196,6 +1262,39 @@
       "观点评论"
     ],
     "context": "前沿实验室内部能力与公开发布的差距是当前 AI 开放性争论的焦点，该文代表了要求公开的一派声音。"
+  },
+  {
+    "id": "aihot-20261202-simon-willison-307ee862",
+    "title": "Datasette 1.0a47 发布：表格列拖拽排序与关系行标签模板",
+    "originalTitle": "datasette 1.0a47",
+    "summary": "Datasette 发布 1.0a47 alpha 版，表格页的关系列现在可与常规列混合排序，桌面端支持直接拖拽调整列顺序，排序结果写入 URL 并保存到 localStorage。关系行标签新增 {first_name} {last_name} 这类模板配置能力，默认沿用名称或列名；多对一关联行也与多对多行采用相同的表格展示方式。",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-02T20:09:05.000Z",
+    "fetchedAt": "2026-12-03T00:54:52.924Z",
+    "score": 62,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "开源动态",
+      "数据工具",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Datasette",
+      "开源工具",
+      "数据查询",
+      "版本更新"
+    ],
+    "context": "Datasette 是 Simon Willison 主导的开源数据探索工具，此 alpha 版持续打磨 1.0 的表格交互体验。",
+    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p>\n        <p>Several neat new features in today's Datasette alpha:</p>\n<ul>\n<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li>\n<li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</li>\n<li>On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.</li>\n<li>This new column ordering is reflected in the URL, but is also be saved to <code>localStorage</code> so that when you return to a table it remembers your preferences.</li>\n<li>Related rows are displayed using a label. Datasette defaults to using a <code>name</code> or <code>column</code> table, but this release introduces the ability to configure a template like <code>{first_name} {last_name}</code> which brings in label data from more than one column.</li>\n<li>The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.</li>\n</ul>\n<p>Here's a short video showing how the new column sorting interface works:</p>\n<video controls playsinline preload=\"none\" width=\"1920\" height=\"1046\" poster=\"https://static.simonwillison.net/static/2026/column-drag-drop.webp\">\n  <source src=\"https://static.simonwillison.net/static/2026/column-drag-drop.mp4\" type=\"video/mp4\">\n</video>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>"
   },
   {
     "id": "aihot-20261202-openai-news-7ba944f6",
@@ -4369,105 +4468,6 @@
     ],
     "context": "生成式 AI 内容识别与溯源正成为行业和监管关注焦点，头部模型厂商自建检测工具具有行业参考意义。",
     "contentHtml": "<h2>What we are releasing today</h2><p>Today Mistral announces the availability of generative output marking and detection in its products and inference layer. Mistral relies on two complementary, but independent techniques to achieve this: metadata and watermarking.</p><p>Earlier this summer, we open-sourced a watermarking solution in close partnership with the Open Source community. We designed the solution with these partners and frameworks to add minimal latency so that the watermarked output is still generated with high throughput through our serving engines. In addition, we developed a new <a href=\"https://mistral.ai/news/keyrings-textorca-watermark/\">watermarking scheme</a> to further advance the frontier of watermarking and make it usable at scale.</p><p>The marking feature we are releasing today builds on this, and relies on two complementary but independent techniques: watermarking and metadata. A watermark is an imperceptible, machine-detectable signal embedded directly in the output content itself. In addition to watermarking, we are also adding metadata to file outputs: the metadata includes a digital signature and timestamp, and follows the Coalition for Content Provenance and Authenticity (C2PA) specification, which is also an open technical standard. These two marks can be detected by detection tools, including an API and a <a href=\"http://mistral.ai/verify\"><u>detection UI </u></a>that we created and are also making available today.</p><p>Vibe users now also have output marking always on. The solution applies to all Mistral and Third Party models hosted in Vibe, except our OCR models and our Speech transcription models.</p><p>Studio and API users also have access to marking capabilities, through an option to enable or disable marking at the inference level: this is because we recognise that some users or organisations using Studio or Mistral models to build their own AI systems may wish to deploy their own first-party or third-party marking solution downstream.</p><h2>Why we are doing this</h2><p>Knowing which content has been AI-generated, and which has not, is of critical importance to businesses, institutions, and individuals everywhere. Nearly every major generative AI provider has announced similar efforts to ensure provenance and to label generative outputs. With today’s release, Mistral joins the digital ecosystem's effort to ensure that AI outputs are marked with detectable metadata and a watermark. This helps us build trust and accountability in the information we share.</p><p>Today’s output marking features help individuals and businesses detect generative AI content that comes from Mistral, in line with current regulations around the world, including but not limited to the EU AI Act, that aim to ensure the integrity of human-created content.</p><h2>How It works</h2><p>The marking features are available in the API, Studio, and Vibe.</p><p>Marking is off by default on our API and in Studio. You can read our <a href=\"https://docs.mistral.ai/resources/ai-act-output-marking\">technical documentation</a> to learn more about how to opt-in to use the features. Enterprise users can toggle the marking functionality in Studio to enable this capability for organizations. In the API, the marking is controlled through a request parameter, which works like any other request parameter and which is set on each call where you want it applied.</p><p>Vibe users have output marking functionality built in.</p><h2>How exactly we are doing this</h2><p>Whenever technically possible, we combine both layers of marking: if one layer is not possible or fails for a given output, the output may still be marked with the other layer.</p><p>Some categories of output are not marked at all, for legal or technical reasons.</p><p>For files that can support metadata, we digitally sign the files (see the full list of supported file types in our technical documentation) using the C2PA standard metadata. You can inspect the files using Mistral's detection tools (our API detection tool or Mistral’s public detection page, <a href=\"http://mistral.ai/verify\">mistral.ai/verify</a>). You can also use third-party detection tools to detect content credentials, AI generation markers, and other metadata that helps establish provenance.</p><p>We implement watermarking by embedding an imperceptible statistical signal into the tokens generated by a model, without affecting the quality of its outputs.</p><p>To detect watermarks, we look at each individual token choice and calculate how much watermarking signal they contain: detection is more reliable on longer sequences of text where the model had more freedom in its generations. This detection is statistical by nature and there may be cases where watermarked text is not detected as such (a false negative) and unwatermarked text is flagged (a false positive). We do not distinguish between marked text, and marked text surrounded by unmarked text; if a portion of a document is AI-generated, the entire document may be flagged.</p><h2>Marking under different deployment modes</h2><p>How you use the marking and detection feature depends on where and how you deploy the Mistral products and models you are using.</p><p>Our SaaS customers get the marking and detection solutions today, with nothing to configure.</p><p>On Mistral Private Cloud, the rollout is in progress: please reach out to your Mistral account team to get specifics on deployment.</p><p>Self-hosted customers can use the marking and detection tools too, but a limited number of configuration steps (such as populating your watermarking secret values; signing generated content with your own certificate; and storing and preserving your watermarking keys and root certificate to be able to recognise past marks) remain under your responsibility for security reasons.</p><h2>Learn more</h2><p><a href=\"https://legal.mistral.ai/ai-governance/marking-and-detection/\"><u>Read our FAQ</u></a></p><p><a href=\"https://docs.mistral.ai/resources/ai-act-output-marking\"><u>Read our Output Marking technical documentation</u></a></p><p><a href=\"https://mistral.ai/news/keyrings-textorca-watermark/\"><u>Read our technical blog post on watermarking</u></a></p><p><a href=\"https://mistral.ai/verify\"><u>Use the Mistral Verification tool</u></a></p>"
-  },
-  {
-    "id": "aihot-20261202-eastmoney-724-2c7305bc",
-    "title": "腾讯云调整TokenHub内网连接服务计费",
-    "originalTitle": "腾讯云：网络管理内网连接服务计费调整",
-    "summary": "腾讯云12月2日发布通知，将调整网络管理内网连接服务的费用承担方式，该服务是大模型服务平台TokenHub基于私有连接（PrivateLink）实现的用户VPC内网访问通道。此前该功能上线以来产生的PrivateLink费用一直由平台承担，随着内网连接功能进入稳定服务阶段，腾讯云决定调整该项费用的承担方式。",
-    "url": "https://finance.eastmoney.com/a/202612023945476913.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-02T10:38:25.000Z",
-    "fetchedAt": "2026-12-02T10:40:14.260Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "云计算",
-      "公司动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "腾讯云",
-      "TokenHub",
-      "计费调整",
-      "私有连接"
-    ],
-    "context": "PrivateLink费用此前一直由平台承担，此次调整涉及通过内网连接使用TokenHub的用户。"
-  },
-  {
-    "id": "aihot-20261202-eastmoney-724-39255891",
-    "title": "福特宣布将于2028年6月停止在德国生产汽车",
-    "originalTitle": "福特将停止在德国生产汽车",
-    "summary": "福特汽车公司12月1日宣布，将于2028年6月停止在德国生产汽车，终结其在德国近百年的整车生产史。据新华社报道，这一决定意味着福特在德国的整车制造将全面收官。",
-    "url": "https://finance.eastmoney.com/a/202612023945476772.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-02T10:37:45.000Z",
-    "fetchedAt": "2026-12-02T10:40:14.260Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "产业动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "福特",
-      "德国",
-      "汽车制造",
-      "海外车企"
-    ],
-    "context": "近百年德国造车史画上句号，是福特欧洲产能布局的标志性收缩事件，值得汽车产业链关注。"
-  },
-  {
-    "id": "aihot-20261202-eastmoney-724-247e0dea",
-    "title": "奥精医疗三款人工骨修复材料获哥伦比亚注册证",
-    "originalTitle": "奥精医疗：三款人工骨修复材料获哥伦比亚注册证",
-    "summary": "奥精医疗(688613.SH)公告，公司近日收到哥伦比亚卫生部通知，BonGold、OssaNova、SkuHeal三款人工骨修复材料产品获得INVIMA批准，取得哥伦比亚注册证。此次获批为公司产品的海外注册进展公告。",
-    "url": "https://finance.eastmoney.com/a/202612023945476617.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-02T10:36:17.000Z",
-    "fetchedAt": "2026-12-02T10:40:14.260Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "医药医疗",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "奥精医疗",
-      "医疗器械",
-      "海外注册",
-      "A股公告"
-    ],
-    "context": "海外监管注册获批是医疗器械企业拓展国际市场的关键节点，可关注其对公司海外业务的后续影响。"
   },
   {
     "id": "aihot-20261202-hacker-news-top-0e021bc3",
