@@ -201,39 +201,6 @@
     "context": "存储供应紧张预期升温带动半导体板块走强，反映市场对存储产业链景气度的持续关注。"
   },
   {
-    "id": "aihot-20261204-eastmoney-724-b917a02c",
-    "title": "财政部部长蓝佛安会见世界银行行长彭安杰",
-    "originalTitle": "蓝佛安会见世界银行行长彭安杰",
-    "summary": "据财政部消息，12月2日财政部部长蓝佛安在福建厦门会见世界银行行长彭安杰，双方就中国与世界银行合作等问题交换意见。财政部部长助理常军红陪同会见。",
-    "url": "https://finance.eastmoney.com/a/202612043947471012.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-04T01:56:56.000Z",
-    "fetchedAt": "2026-12-04T02:05:56.401Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "财政部",
-      "世界银行",
-      "蓝佛安",
-      "国际机构合作"
-    ],
-    "context": "财政部门与世界银行的官方互动动态，可作为观察中国多边金融合作的窗口。"
-  },
-  {
     "id": "aihot-20261204-sina-finance-5598b90e",
     "title": "理想汽车-W早盘涨近3% 11月交付新车45250辆",
     "originalTitle": "理想汽车-W早盘涨近3% 11月新一代理想MEGA交付量超3000辆",
@@ -697,6 +664,39 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>据知情人士透露，由 Cantor Fitzgerald LP 支持的 BGC Group Inc. 就其一名燃料经纪人所经手的交易联系了新加坡警方和金融监管机构，这些交易涉及一家自去年起由其父亲部分持股的公司。</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261203-simon-willison-b68c8412",
+    "title": "Datasette 教程：创建表与数据录入（Datasette Advent Day 3）",
+    "originalTitle": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "summary": "Simon Willison 发布 Datasette Advent 系列第 3 天视频，演示如何在 Datasette 中创建表、插入与更新数据、修改表结构以及设置外键和多对多关系。视频介绍了 1.0a47 版新增的 label column 设置，可在表参与关联时指定概括所用列，并用 uvx --pre datasette sightings.db --create --root 命令免安装启动。",
+    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-03T23:59:21.000Z",
+    "fetchedAt": "2026-12-04T02:42:04.202Z",
+    "score": 63,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "开发工具",
+      "教程",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Datasette",
+      "教程",
+      "视频",
+      "数据管理"
+    ],
+    "context": "Datasette Advent 系列逐日更新教程，本篇集中展示了表结构管理与免安装运行的实用技巧，适合 Datasette 用户参考。",
+    "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column\">added in Datasette 1.0a47</a>), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>\n<p><lite-youtube videoid=\"i3dfR7xm3iI\" js-api=\"js-api\"\n  title=\"Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n  playlabel=\"Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n> </lite-youtube></p>\n\n<p>In this video I used this <code>uvx</code> command to launch Datasette without needing to first install it:</p>\n<pre><code>uvx --pre datasette sightings.db --create --root\n</code></pre>\n<p>The <code>--pre</code> gets me the latest Datasette alpha, <code>--create</code> causes it to create that <code>sightings.db</code> database if it does not yet exist, and the <code>--root</code> option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>"
+  },
+  {
     "id": "aihot-20261203-bloomberg-markets-eb88203c",
     "title": "加密货币信任危机加深：AI 崛起威胁其行业地位",
     "originalTitle": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
@@ -901,6 +901,40 @@
     "context": "亚洲最大股票遭遇二十年级别的资金外流，是全球AI交易降温与芯片限制影响的重要信号。",
     "contentHtml": "<p>Global investor interest in Taiwan Semiconductor Manufacturing Co. has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia’s largest stock.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>全球投资者对台积电的兴趣已降至二十年来的最低水平，美国芯片限制措施以及全球人工智能交易的平仓削弱了这支亚洲最大股票的吸引力。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261203-the-verge-ai-47a734ba",
+    "title": "The Verge 撰文批评黄仁勋参议院听证会表现",
+    "originalTitle": "Silicon Valley, is this your king?",
+    "author": "Elizabeth Lopatto",
+    "summary": "The Verge 发文批评英伟达 CEO 黄仁勋在参议院银行委员会听证会上的表现，称其远低于外界'不可或缺的天才'的预期。文章指出，AI 支持者曾宣称黄仁勋凭供应链谈判能力对整个 AI 行业不可替代，并以此次听证表现对这一叙事提出质疑。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-03T23:15:00.000Z",
+    "fetchedAt": "2026-12-04T02:42:04.202Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI行业",
+      "政策监管",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "黄仁勋",
+      "英伟达",
+      "国会听证",
+      "评论"
+    ],
+    "context": "这是一篇针对黄仁勋国会听证表现的评论文章，反映媒体舆论开始重新审视硅谷 AI 领袖的光环叙事。",
+    "contentHtml": "<figure>\n\n<img alt=\"Jensen Huang, chief executive officer of Nvidia Corp., arrives for a closed-door interview on Capitol Hill in Washington, DC, US, on Tuesday, Dec. 1, 2026. Huang and Nvidia General Counsel Tim Teter are poised for three sessions before key House and Senate committees in the coming days, with lawmakers seeking answers about the company's prized chips winding up in Chinese hands and whether Huang himself was targeted by a spying operation. Photographer: Daniel Heuer/Bloomberg via Getty Images\" data-caption=\"This guy is a genius? Him? | Bloomberg via Getty Images\" data-portal-copyright=\"Bloomberg via Getty Images\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\tThis guy is a genius? Him? | Bloomberg via Getty Images\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly …</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress\">Read the full story at The Verge.</a></p>"
   },
   {
     "id": "aihot-20261203-bloomberg-markets-b2c599a2",
@@ -3712,6 +3746,70 @@
     "contentHtml": "<div id=\"bsf_rt_marker\"></div><p><span>At a time when the world is expected to face a </span><a target=\"_blank\" href=\"https://www.oucru.org/world-health-worker-week-2025/\"><span>shortage of 11 million healthcare workers</span></a><span> by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. </span></p>\n<p><span>Kelleher, senior director and global head of business development for life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home.</span></p>\n<p><span>“At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.”  </span></p>\n<p><span>Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations. </span></p>\n<p><span>Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are: </span></p>\n<ul>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://docs.nvidia.com/clara/parabricks/about-parabricks\"><span>Parabricks</span></a><span>, a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools. </span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://developer.nvidia.com/blog/accelerate-molecular-dynamics-simulations-with-accurate-flexible-primitives-using-nvidia-cupotential/\"><span>cuPotential</span></a><span>, a library that accelerates molecular dynamics computations by up to 4x.</span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://project-monai.github.io/\"><span>MONAI</span></a><span>, a collection of medical imaging libraries with more than 13 million downloads.</span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://developer.nvidia.com/blog/design-proteins-with-rfd4-proteina-using-reward-guided-inference-time-search/\"><span>RFD4-Proteina</span></a><span>, a recently announced protein design model developed in collaboration with Nobel laureate David Baker and his team at the University of Washington Institute of Protein Design.</span></li>\n<li aria-level=\"1\"><a target=\"_blank\" href=\"https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/\"><span>CodonFM 5B</span></a><span>, a new </span><a target=\"_blank\" href=\"https://www.nvidia.com/en-us/industries/healthcare-life-sciences/\"><span>NVIDIA BioNeMo</span></a><span> open model that translates biological language to detect disease and design better medicines.</span></li>\n</ul>\n<p><span>These tools are already in use by healthcare and life sciences companies like </span><a target=\"_blank\" href=\"https://mosaicclinical.ai/news/2026/12/mosaic-clinical-technologies-advances-access-to-ai-powered-radiology-with-nvidia/\"><span>Radiology Partners</span></a><span>, which tapped MONAI to build models that analyze chest X-rays to identify important findings and draft reports for clinicians. </span><span>In internal retrospective research involving 100,000 chest X-rays, Radiology Partners reported an average enhanced detection rate of over 40% across 10 conditions.</span></p>\n<p><span>During the talk, Kelleher invited to the stage Dr. Jesse Ehrenfeld, global chief medical officer at Aidoc, a company that helps flag suspected critical findings in medical scans with its aiOS platform. The company is now working on the security requirements needed to bring its diagnostic models to radiology workflows at Veterans Affairs Medical Centers.</span></p>\n<p><span>“There’s always more work than we can do, and the frightening thing is when you’ve got 100 scans to review, and you’re just going first in, first out,” Ehrenfeld said. “We help teams know where to look now, so that the thing that’s hiding on scan 47 that’s going to harm a patient, potentially kill them, we can deal with in the moment.”</span></p>\n<p><span>Kelleher also brought on Nazli Azimi, cofounder and CEO of Therna Biosciences, a biotech company that designs RNA medicines. Azimi shared how the company’s agentic model, built using NVIDIA technology, designed a personalized medicine for a sick baby in just three weeks — a process that would have traditionally taken years.</span></p>\n<p><span>“This technology was not available two, three years ago,” Azimi said. “It’s a new reality — it’s the dawn of a new era that personalized medicine addressing these individual patients is upon us. It’s here.” </span></p>\n<h2><b>Bringing Virtual Care to the Bedside</b></h2>\n<p><span>Kelleher also shared how healthcare staff in Texas are benefiting from technology solutions offered by companies like </span><span>Nesa</span><span>, which connects patients with remote nurses who help with admissions, questions and discharge instructions, giving bedside teams more time for hands-on care. </span></p>\n<p><span>The Nesa platform is deployed in about 8,000 patient rooms, mainly in the U.S. — including in every room at </span><span>UT Health San Antonio Multispecialty and Research Hospital</span><span>, where each virtual nurse supports about a dozen patients, supplementing floor nurses who typically care for four to six patients per shift. </span></p>\n<div class=\"wp-video\"><video class=\"wp-video-shortcode\" id=\"video-100431-1\" width=\"1200\" height=\"675\" loop autoplay preload=\"auto\" controls=\"controls\"><source type=\"video/mp4\" src=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4?_=1\" /><a href=\"https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4\">https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4</a></video></div>\n<p> </p>\n<p><span>“The majority of the time, patients are in hospital rooms by themselves, which is a real challenge for nurses because they want to know what’s going on with their patients all the time,” said Dr. Edward Sankary, vice president and chief health information and value officer at the UT Health San Antonio Regional Physician Network. “With virtual nurses and care intelligence, we can now monitor a whole group of patients simultaneously, which will likely become the expectation, not the exception, for patient care.”</span></p>\n<p><span>Sankary said virtual nursing contributes to the hospital’s top 2% ranking for patient satisfaction scores while also helping reduce nurse burnout and turnover.</span></p>\n<p><span>For its next phase, Nesa plans to combine </span><a target=\"_blank\" href=\"https://research.nvidia.com/labs/cosmos-lab/cosmos-reason1/\"><span>NVIDIA Cosmos reasoning</span></a><span> and </span><a target=\"_blank\" href=\"https://build.nvidia.com/nvidia/canary-1b-asr/modelcard\"><span>Canary speech</span></a><span> models to summarize patient-room activity in Epic, the leading electronic health record system. These summaries can give care teams insight into what’s happening in a patient’s room — such as by alerting a nurse if a patient falls getting out of bed. Across its care programs, Nesa reports 38% fewer falls causing injury.  </span></p>\n<p><i><span>Read more about </span></i><a href=\"https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/\"><i><span>NVIDIA’s healthcare announcements at GTC Washington, D.C</span></i></a><i><span>.</span></i></p>"
   },
   {
+    "id": "aihot-20261204-stats-gov-cn-289c5b68",
+    "title": "国家统计局发布2026年11月下旬流通领域重要生产资料市场价格变动情况",
+    "originalTitle": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+    "summary": "国家统计局发布2026年11月下旬流通领域重要生产资料市场价格变动情况，公布该旬国内重要生产资料流通领域价格的监测结果。该数据按旬定期发布，反映生产资料价格的阶段性变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-04",
+    "fetchedAt": "2026-12-04T02:42:04.202Z",
+    "score": 55,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "生产资料价格",
+      "宏观经济"
+    ],
+    "context": "国家统计局按旬发布的价格监测数据，是观察工业原材料与生产资料价格走势的高频官方参考。"
+  },
+  {
+    "id": "aihot-20261204-mof-news-332f4b05",
+    "title": "财政部部长蓝佛安会见世界银行行长彭安杰",
+    "originalTitle": "蓝佛安会见世界银行行长彭安杰",
+    "summary": "财政部部长蓝佛安会见世界银行行长彭安杰，消息由财政部官网“财政要闻”栏目发布。双方会谈的具体内容暂未在摘要中披露。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261204_4005893.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-04",
+    "fetchedAt": "2026-12-04T02:42:04.202Z",
+    "score": 60,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策",
+      "宏观经济",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "世界银行",
+      "部委动态"
+    ],
+    "context": "中国财政部主要负责人与世界银行行长的会晤，是观察双方多边合作走向的直接窗口。"
+  },
+  {
     "id": "aihot-20261203-hugging-face-15deb23b",
     "title": "Molmo 3：为开源视觉语言模型带来 3D 理解与视觉定位能力",
     "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -4213,75 +4311,6 @@
     "contentHtml": "<figure>\n\n<img alt=\"A photo illustration of Zocdoc CEO Oliver Kharraz.\" data-caption=\"\" data-portal-copyright=\"Image: The Verge / Photo: Zocdoc\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics.</p>\n\n<p class=\"wp-block-paragraph\">I’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude toward AI-powered competitors was basically “go ahead and try.” His point was that the database of doctors Zocdoc maintains is not only extremely hard to replicate, but also just the tip of the iceberg when it comes to replicating all the things a platform like Zocdoc really does.</p>\n\n<p class=\"wp-block-paragraph\">Oliver is actually so confident in the value of Zocdoc’s platform that he’s actually all in on agents — he literally <a href=\"https://www.zocdoc.com/business/welcome-agents/\">published an open letter</a> titled “Welcome Agents,” and he told me he’s been working to prepare his employees for this future whether it arrives tomorrow or five years now. He tells me that Zocdoc’s agent bookings have doubled roughly every 12 days since September, though it’s still a small part of the overall business.</p>\n\n<p class=\"wp-block-paragraph\">At the same time, I really wanted to press Oliver on how Zocdoc’s brand can stay resilient in the face of this shift, and why he’s so confident that giant healthcare systems and private equity firms won’t simply build their own front doors to agents and undercut Zocdoc’s business model.</p>\n\n<p class=\"wp-block-paragraph\">You’ll hear him make the argument that what we’re really talking about here is trust and verification — two things that matter a whole lot in the world of healthcare and may only matter more in a world where AI agents make up an ever-larger share of activity on the internet. There’s a lot of ideas here, and Oliver is always ready to go deep in the weeds. I think you’ll like this one.</p>\n\n<p class=\"wp-block-paragraph\">Before we get going, do me a favor and <a href=\"https://www.youtube.com/@decoderpod\">subscribe to <em>Decoder</em> on YouTube</a>, where we put out new episodes every Monday and Thursday.</p>\n\n<p class=\"wp-block-paragraph\">Okay: Zocdoc CEO Dr. Oliver Kharraz. Here we go.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>This interview has been lightly edited for length and clarity.</em></p>\n\n<p class=\"wp-block-paragraph\"><strong>Oliver Kharraz, you’re the cofounder and CEO of Zocdoc. Welcome back to</strong> <strong><em>Decoder</em>.</strong></p>\n\n<p class=\"wp-block-paragraph\">Well, good to be here, Nilay.</p>\n\n<p class=\"wp-block-paragraph\"><strong>I’m really excited to talk to you. The last time we spoke, it was just over a year ago, and we were talking about AI disintermediating platforms like Zocdoc. What will the agents do? I’ve</strong> <a href=\"https://www.theverge.com/podcast/823909/the-doordash-problem-ai-agents-web-amazon-perplexity-lawsuit\"><strong>called it the “DoorDash Problem”</strong></a> <strong>because everyone’s just going to be a database.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>You’re in — you’re all in. Literally, there’s a sign on the Zocdoc website that says, “Welcome, agents.” You’re going the other way; tell me what’s going on.</strong></p>\n\n<p class=\"wp-block-paragraph\">Yeah. So, look, what a difference a year makes, right? As you say, a year ago, we were mostly a destination website, where people just came, found a doctor, and booked their appointment. We obviously had built the infrastructure for healthcare — 200,000 providers on and 10,000 insurance plans mapped and all that stuff. But we had just started to talk about opening this healthcare access infrastructure up to third parties.</p>\n\n<p class=\"wp-block-paragraph\">Now, we’re fully there. We have seen health insurance companies, consumer websites, and AI agents work with us, and obviously, as you point out, I just put out this open letter to agents welcoming them to Zocdoc, and we actually see enormous uptake of that.</p>\n\n<p class=\"wp-block-paragraph\">So, since early September, we’ve seen agent usage double every 12 days. One year ago it was a hypothetical whether an agent would book a doctor’s appointment; now it’s something that happens every day.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Okay. Double every 10 days, or every 12 days?</strong></p>\n\n<p class=\"wp-block-paragraph\">Every 12 days.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Every 12 days. Is that doubling from two? Is it doubling from 2000? The rate is impressive, but what are the numbers?</strong></p>\n\n<p class=\"wp-block-paragraph\">The numbers are still small, but not like Uber. They published that they had just <a href=\"https://www.theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation\">four people take them up</a> [last quarter]. We probably had four people booking through an agent since we started this conversation. So, we’re talking orders of magnitude more than that, but obviously relative to the total scale, it’s still small. But I think as sort of exponential movements go, if you keep doubling this rate, it will be very large much sooner. I would expect that we’ll see that flatten out at some point, but not so far.</p>\n\n<div class=\"wp-block-vox-media-highlight vox-media-highlight\"><img src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&strip=all&crop=0,0,100,100\" alt=\"\" title=\"\" data-has-syndication-rights=\"1\" data-caption=\"\" data-portal-copyright=\"\" />\n\n\n<p class=\"wp-block-paragraph\"><em>Verge</em> subscribers, don’t forget you get exclusive access to ad-free <em>Decoder</em> wherever you get your podcasts. Head <a href=\"https://www.theverge.com/account/podcasts\">here</a>. Not a subscriber? You can <a href=\"https://www.theverge.com/subscribe\">sign up here</a>. </p>\n</div>\n\n<p class=\"wp-block-paragraph\"><strong>What agent platforms are doing the booking? Is it Instinct? Is it Muse? Is it Gemini? I know you have some partnerships, but some of them are just free-for-alls.</strong></p>\n\n<p class=\"wp-block-paragraph\">Yeah, so we see them all doing some volume. I think this is going to be an interesting use case because in my conversation with all these agents, I hear that healthcare is actually 15 to 30 percent of the use cases that consumers ask these agents for help with, which makes sense.</p>\n\n<p class=\"wp-block-paragraph\">If you think about how complicated a healthcare transaction is, you need to know that this doctor is the right doctor to see for your problem, you need to know that they are in-network, and you need to know that they are available at times that work for you. So, there are a lot of things that need to be coordinated and managed that are on the administrative side of things, and that’s precisely what consumers seem to want to delegate to an agent.</p>\n\n<p class=\"wp-block-paragraph\"><strong>I have made references to our conversation from last year about agents in AI a lot, and I have often characterized your attitude toward the agent companies or the AI companies that try to make their own Zocdocs to talk to the doctors directly as “go ahead and try.”</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>The way you described it was that Zocdoc was really hard to make, and you can try to make a competitor, but they’re going to end up on your doorstep paying you money for access to Zocdoc’s database, services, and connectors. That seems to be where you are, right? You used to have a consumer application; maybe that consumer application will go away, but it’s your data, it’s your relationships, and it’s your understanding of the system that is now valuable.</strong></p>\n\n<p class=\"wp-block-paragraph\">Yeah, I think there’s a lot of value actually. So, one is the transaction, and the transaction in healthcare is extremely complicated, all the things we just talked about. Because if you order a sandwich and it doesn’t arrive, fine, you order another sandwich. If you go out and you book with a doctor that ends up not accepting your insurance, you’re potentially out thousands of dollars, right? You want to make sure that that really, really works.</p>\n\n<p class=\"wp-block-paragraph\">We can make this complicated transaction work for the agent in a deterministic fashion where they know that they actually did the right thing for their user, and if they do it any other way, they will just never know. But then there’s also the trust component that is really, really critical, and it’s like a two-sided trust element.</p>\n\n<p class=\"wp-block-paragraph\">One, on the agent side, they know that the doctors on Zocdoc are actually real. Those are not just websites created to fish for consumers’ healthcare information, which is extremely valuable on the dark net. And on the doctor’s side, they know that they’re not going to get agents that book hundreds of appointments with them, don’t respect their time, and disrupt their organizations. So, I think there is a lasting value in these kinds of transaction platforms like Zocdoc in the agent economy.</p>\n\n<p class=\"wp-block-paragraph\"><strong>One of the things that’s really interesting here is that booking a doctor is, historically, not a fun experience for the American consumer in particular. As you said, there are many, many parties involved, and even understanding what your insurance covers is very difficult. That seems like it’s well-suited to AI: “Go figure out what my insurance covers and which doctors take it. I need you to just reconcile a bunch of databases and tell me what’s going to happen.”</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Then there’s everything else. There’s shopping for sandwiches. Airbnb CEO Brian Chesky, who is a frequent</strong> <strong><em>Decoder</em></strong> <strong>guest, has said of agents in AI systems, “People don’t want that. They want to look at the pictures of the houses; they don’t want that to be automated.” It seems like there’s a spectrum here of things agents are well suited to doing: entertainment you might wish to have on the internet, and the experience of shopping.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>I’m just trying to figure out where you think Zocdoc is on that spectrum because every company that is encountering this problem is in one way or another placing itself there.</strong></p>\n\n<p class=\"wp-block-paragraph\">Yeah, I think healthcare is a very complex thing that actually keeps people from engaging with it in the way that they would in theory want to. I would like to go to all my preventative screenings, but it’s just such a hassle that I keep deferring it until it never happens. An agent can take that friction out and make sure that we have more screenings and fewer cancer treatments.</p>\n\n<p class=\"wp-block-paragraph\">So this is, I think, a very important bit, but I completely agree with you. Life consists of many things that we actually take pleasure in doing. No one would want to outsource living their life to an agent and say, “Hey, you know what? Just put me to sleep and wake me up shortly before I die.” All the steps in between are things that we enjoy doing. We like to go shopping; we like to touch things; we like to smell them, eat them, and there are certainly elements that will continue to be very much in the user’s domain.</p>\n\n<p class=\"wp-block-paragraph\">Our perspective is that when we see patients wanting to delegate that to an agent, we need to be available for them to do that, take the administrative burden, and let the agent complete that for them. That’s the consumer’s choice, and we should be there to empower them.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Did you see more take-up when Meta launched Muse, which I think is the first truly good consumer agent?</strong></p>\n\n<p class=\"wp-block-paragraph\">We’ve seen increasing pickup across the board, and this is just something that I think is an idea whose time has come. While it’s still small, given how fast it’s increasing, I think everyone is well advised to think about, “Hey, am I going to be someone who is more valuable because agents exist or is my business going to be diminished?”</p>\n\n<p class=\"wp-block-paragraph\"><strong>No, I understand the promise, but I’m very focused on the products as they exist today. OpenClaw is not a consumer product. If you were to tell me that all of your agent bookings are through OpenClaw, I’d be like, “That is great for the people in San Francisco, but that means nothing.”</strong></p>\n\n<p class=\"wp-block-paragraph\">Right.</p>\n\n<p class=\"wp-block-paragraph\"><strong>If you were to tell me that all of your bookings come through your Gemini partnership, I would say, “Wow, that is the most anyone has ever told me about using Gemini in this particular way.” Where is it coming from and where do you see the growth? Because I don’t think consumer agent products really exist outside of Muse.</strong></p>\n\n<p class=\"wp-block-paragraph\">I mean, we have a partnership with Instinct, and we definitely see-</p>\n\n<p class=\"wp-block-paragraph\"><strong>But Instinct is very small.</strong></p>\n\n<p class=\"wp-block-paragraph\">So, it’s growing very quickly, and I think what’s interesting, and it goes back to the necessity of these agents to actually work with execution platforms, is that as you make it easier for an Instinct or other agent to actually do the things that are important to the consumer, you see more usage.</p>\n\n<p class=\"wp-block-paragraph\">We have heard from our partners that healthcare is actually one of the largest dimensions that’s interesting for them. When you make that more seamless, if you make it work every single time because you welcome the agents to your service, you see tremendous pickup from that.</p>\n\n<p class=\"wp-block-paragraph\">I think that points towards agents in the future competing on actually being good stewards and chief of staff for their users, and being able to get everything done for them. And this is where I’m very, very optimistic for platforms that are actually good at the execution for the user, because that’s the dimension in which agents will have to compete for users themselves.</p>\n\n<p class=\"wp-block-paragraph\"><strong>So, you’re doubling every 12 days; it’s not four, which is what Uber said about [Uber Eats orders during] Halloween week. I’m just trying to figure out who’s using the agents and where, and which platforms are driving this increasing demand because there are not a lot of consumer agent platforms.</strong></p>\n\n<p class=\"wp-block-paragraph\">Well, there are more than you think. As it turns out, when you open your doors, they’ll come and find you. We expect to actually announce quite a few additional ones in the future, and I do see them all growing. I think this is really about making sure that you serve the user well is the ingredient here. I think we can be a great partner for these agents too.</p>\n\n<p class=\"wp-block-paragraph\"><strong>I’m curious about the economics of this as well. The way Meta talks about monetizing Muse, to me anyway, feels like it will lead to ultimate misalignment with the consumer. Meta’s plan to monetize Muse is that they will deliver demand to retailers, and then the retailers will pay a cut of the transaction, and that’s great. That has nothing to do with the consumer.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>If you have a butler, and it’s easy for the retailer to bribe the butler to buy from the retailer, you arrive at some misalignment with the user. You have a corrupt butler. How do you think these economics should work?</strong></p>\n\n<p class=\"wp-block-paragraph\">I think it’s ultimately true that the agent has to be a fiduciary for the user. People will reject agents that insert things that don’t work to their maximum benefit, but there’s enough value creation here for the user that someone will want to be in there.</p>\n\n<p class=\"wp-block-paragraph\">Let’s just assume there are 10 products to choose from, or 10 different doctors to choose from for an agent. Well, you want your agent to make the best possible decision. That agent needs information, and it needs it verified by a third party because otherwise you’re liable to just believe the claims that are being made about that. There’s value in that affirmation that, yes, these stats are actually correct and this is the doctor that can see you the soonest or mobilize you the soonest, et cetera.</p>\n\n<p class=\"wp-block-paragraph\">In that transaction, there will be some value. This is where I’m quite confident that this is actually going to create a huge amount of consumer surplus, but also retain the value and the platforms that put their brand behind the data that the agent needs to decide.</p>\n\n<p class=\"wp-block-paragraph\"><strong>So, in this scenario, you are providing an enormous amount of the value, right? You have the information about the doctors. You have the information about insurance companies. In many cases, you are directly integrated with the doctor’s booking systems.</strong></p>\n\n<p class=\"wp-block-paragraph\">We are, yes.</p>\n\n<p class=\"wp-block-paragraph\"><strong>So, you can do a lot of things, and you are giving up the front end of your interface, and you’re letting the agent come and talk to you over model context protocol (MCP) or whatever. Are you going to get paid for that value? Do you say to the Instincts and the Geminis of the world: if you want to connect to Zocdoc, you have to pay us money?</strong></p>\n\n<p class=\"wp-block-paragraph\">We’ll continue to get paid by the doctor, actually. And so, this model has been around since we were only a consumer-facing destination website; that model persists in the agent economy. Obviously Muse and others will have to find out how they ultimately make this a sustainable business as well. I think because the consumers that use it seem to really like it, there’s going to be an economic model that they’ll figure out over time.</p>\n\n<p class=\"wp-block-paragraph\"><strong>I keep going back to you basically saying go ahead and try. When I said, “Okay, the agents will show up, and then you will be disintermediated because you’ll just be one database among many,” and your argument was that Zocdoc is a very complicated database. It is not easy to just stand up a database of doctors that you can trust.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>That’s what you said to me a year ago, and I’ve come back to that over and over again because every company that has a marketplace of atoms has basically given me that answer — whether it’s doctors or sandwiches. When we had the CEO of TaskRabbit on, or anybody who’s trying to move people or atoms around the world will say, “Actually, these databases are very complicated.”</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>The issue with agents is that you can stand up another database; you can go to multiple as fast as you want</strong>. <strong>I mean, this is the promise of automating these systems. You’re going to say, “Find me a doctor,” and your agent can go to one or the other, and the rates you charge doctors might come under pressure because they say, “Well, I don’t need to pay for an interface. I don’t need to pay for a website.”</strong></p>\n\n<p class=\"wp-block-paragraph\">Let me give you another example. I just finished a renovation, and I wanted to buy furniture. So I sent my agents off to go find me that furniture in some store that has it already on display so that I don’t have to wait months to get it made and delivered. They found a store in Italy, and they were able to ship that to me right away because it was already there, and I felt comfortable doing that because it was on my credit card, what have you.</p>\n\n<p class=\"wp-block-paragraph\">But in the future, it could be very profitable to just create websites that my agents interact with and pretend to be a furniture store. And then my agents use my credit card around the world, and the money goes out, and the table never arrives. So with an agent, someone has to go and verify, “Oh no, no, this is an actual furniture store, and I sent someone there, and there is actually a table.”</p>\n\n<p class=\"wp-block-paragraph\">This is something that is frequently abstracted when people think about databases, et cetera. With databases that refer to things that are actually happening in the real world, someone has to create the trust that that database is accurate, and that requires verification. Verification isn’t free, and you need to pay people for that.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Yeah, and this is why I’m saying the companies that deal in people and goods seem much more confident about the agentic future than any company that’s moving digital things around. Or even Amazon, which is</strong> <a href=\"https://www.theverge.com/report/1015811/ai-shopping-agents-blocked-amazon-the-realreal-target-meta-muse\"><strong>keeping all the agents out</strong></a> <strong>and wants, I think, to be the front-end agent for a lot of services.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>My toughest read on Amazon is that it ships a lot of alphabet soup generic products around the world from 3PL systems. And if I’m buying USB cables, I actually don’t care if they come from Amazon or Walmart or whoever else. They’re more interchangeable than a Zocdoc.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>There are companies that can compete with Amazon in various ways that agents can go… I mean, the amount of just unbranded Amazon nonsense that I buy has no bearing on my actual relationship to Amazon.</strong></p>\n\n<p class=\"wp-block-paragraph\">Right. So, obviously, Amazon should speak for their own business, but I do think that there is a general tendency to underestimate what it actually means to get you something in the physical world — reserved, delivered, and verified — because there are just so many degrees of freedom.</p>\n\n<p class=\"wp-block-paragraph\">For what it’s worth, we expect everything to show up on our doorsteps within a day or so. That didn’t used to be the case. If you order food, we expect it to get to us piping hot. This is actually very, very difficult.</p>\n\n<p class=\"wp-block-paragraph\">I know about doctors, and I can tell you there are so many ways in which this can go wrong. If they were going to try and, like, “Oh, let’s replicate that,” well, would you ever use an agent that delivers you the food cold during the learning phase, makes sure your e-commerce orders arrive in two weeks or never at all, or books you a doctor that then charges you as if you’re out-of-network?</p>\n\n<p class=\"wp-block-paragraph\"><strong>Let me give you another example. I assure you, I have no designs on starting a competitor to Zocdoc. It seems very challenging. You seem stressed out sometimes. But my sister is a dermatologist, and she and her friends have a relationship with Zocdoc. It is good and bad across every possible dimension, as any industry that has a demand aggregator has some relationship.</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Her relationship to Zocdoc feels like my relationship to Google Search, right? It’s up, it’s down; whatever’s happening is whatever’s happening. Because agents can go to so many different sources of information, you could see a world in which dermatologists start their own source of booking. Or ophthalmologists, or just the people in Chicago or whatever. And because the agents can go and search so many things and they can do it so quic…"
   },
   {
-    "id": "aihot-20261203-bloomberg-markets-d18ee6af",
-    "title": "印度新晋车企JSW Motors瞄准首个完整运营年10万辆交付目标",
-    "originalTitle": "Newest India Carmaker Eyes 100,000-Unit Goal in First Full Year",
-    "author": "Alisha Sachdev",
-    "summary": "印度最新车企JSW Motors计划于2027年（其首个完整运营年）在四款车型上实现10万辆交付。该公司押注清洁能源产品、本土制造以及与全球同行的合作伙伴关系，以在印度这一全球增长最快的汽车市场之一抢占份额。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/newest-india-carmaker-eyes-100-000-unit-goal-in-first-full-year",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-03T14:50:13.000Z",
-    "fetchedAt": "2026-12-03T15:08:47.419Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "汽车产业",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "JSW Motors",
-      "印度汽车市场",
-      "销量目标",
-      "清洁能源"
-    ],
-    "context": "印度是全球增长最快的汽车市场之一，新晋车企首个完整年度的销量目标具有行业风向意义。",
-    "contentHtml": "<p>India’s newest carmaker JSW Motors aims to ship 100,000 vehicles across four models in 2027, its first full year of operations, betting on clean energy offerings, local manufacturing and partnerships with global peers to gain ground in one of the world’s fastest-growing auto markets.</p>"
-  },
-  {
-    "id": "aihot-20261203-bloomberg-markets-c60c1003",
-    "title": "美国初请失业金人数降至18.1万，创1969年以来新低，但数据或成'垃圾'",
-    "originalTitle": "US Initial Jobless Claims Fall, But They May Be 'Junk'",
-    "summary": "截至11月28日当周，美国初请失业金人数为18.1万，较前一周减少1万，为1969年以来最低水平。但由于当周因感恩节假期缩短，一些观点认为这份数据参考意义有限，可能属于'垃圾数据'。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-03T14:45:53.000Z",
-    "fetchedAt": "2026-12-03T15:08:47.419Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "美股市场",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美国经济",
-      "初请失业金",
-      "就业数据",
-      "宏观经济"
-    ],
-    "context": "初请失业金人数是观察美国就业状况的高频指标，假期扰动下的历史新低需要谨慎解读。",
-    "contentHtml": "<p>181,000 initial jobless claims were filed in the week ending November 28, that was down 10,000 from the previous week. It's the lowest number of claims since 1969, but since it was a short week due to Thanksgiving - some say these numbers don't mean much. Bloomberg's Michael McKee reports. (Source: Bloomberg)</p>"
-  },
-  {
     "id": "aihot-20261203-hacker-news-top-8f3c28c6",
     "title": "拜耳'Feed a Bee'活动被用于对抗蜜蜂保护措施",
     "originalTitle": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
@@ -4313,41 +4342,6 @@
       "企业游说"
     ],
     "context": "企业环保宣传与游说立场的落差引发 Hacker News 社区热议，对关注企业责任与监管的读者有参考价值。"
-  },
-  {
-    "id": "aihot-20261203-bloomberg-markets-dab1d165",
-    "title": "债务保守的危地马拉被敦促扩大支出以争取投资级评级",
-    "originalTitle": "Debt-Shy Guatemala Urged to Spend Its Way to Investment Grade",
-    "author": "Michael McDonald",
-    "summary": "长期回避举债的危地马拉正被敦促扩大财政支出，以赢得主权信用评级升至投资级。这一建议与全球各国政府在高企债务压力下控支减债的趋势形成鲜明反差。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/debt-shy-guatemala-urged-to-spend-its-way-to-investment-grade",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-03T14:42:19.000Z",
-    "fetchedAt": "2026-12-03T15:08:47.419Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "国际市场",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "危地马拉",
-      "主权信用评级",
-      "财政政策",
-      "政府债务"
-    ],
-    "context": "全球政府普遍聚焦控债之际，这种反向加杠杆换取评级上调的建议在财政讨论中显得尤为特别。",
-    "contentHtml": "<p>Debt-phobic Guatemala is being urged to spend more to win a credit-rating upgrade, bucking a global trend of governments under pressure to curb soaring debt.</p>"
   },
   {
     "id": "aihot-20261203-hacker-news-top-f6024975",
