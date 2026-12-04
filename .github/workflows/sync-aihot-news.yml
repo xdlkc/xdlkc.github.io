@@ -63,15 +63,5 @@ jobs:
           AIHOT_SOURCE_KINDS: ${{ inputs.source_kinds || '' }}
         run: node tools/aihot-sync.js
 
-      - name: Commit and push updated news.json and news-hot.json
-        run: |
-          if [ -n "$(git status --porcelain source/_data/news.json source/_data/news-hot.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add source/_data/news.json source/_data/news-hot.json
-            git commit -m "chore(news): sync multi-industry news and hot events"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          else
-            echo "No new curated news items or hot events to commit."
-          fi
+      - name: Publish updated news only if its inputs are still current
+        run: bash tools/aihot-publish.sh "${GITHUB_REF_NAME}"
