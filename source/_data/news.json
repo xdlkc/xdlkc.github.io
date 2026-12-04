@@ -1,5 +1,38 @@
 [
   {
+    "id": "aihot-20261204-hacker-news-top-4c1f8c51",
+    "title": "Ask HN：你正在开发哪些非 AI 产品？",
+    "originalTitle": "Ask HN: What non-AI products are you working on?",
+    "author": "simonkk",
+    "summary": "Hacker News 社区发起讨论帖，征集开发者正在开发的非 AI 产品，发起者认为许多产品根本不需要 AI 功能。帖子为社区成员展示项目、交流非 AI 产品方向的讨论入口。",
+    "url": "https://news.ycombinator.com/item?id=50760079",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-04T12:52:27.000Z",
+    "fetchedAt": "2026-12-04T13:08:21.301Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "社区动态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Hacker News",
+      "非AI产品",
+      "社区讨论",
+      "独立开发"
+    ],
+    "context": "在 AI 功能成为标配的当下，这一讨论聚合了关注非 AI 产品方向的开发者与项目。"
+  },
+  {
     "id": "aihot-20261204-sina-finance-dd94c856",
     "title": "美国银行发布2027年欧股行业展望：上调矿业股评级，下调能源股评级，首选防御性板块",
     "summary": "美国银行12月4日发布2027年欧洲股市行业展望，将矿业板块评级上调至“超配”，能源板块下调至“低配”。该行将以食品及饮料为代表的必需消费品板块列为明年首选配置方向，整体倾向防御性板块。",
@@ -298,6 +331,38 @@
     "contentHtml": "<p><strong>Google plans to change which certificates Chrome trusts as part of its push toward post-quantum cryptography.</strong></p><p>Starting March 15, 2027, Chrome will stop trusting certificate chains that use ECDSA P-256 keys for a root or intermediate certificate, the <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">Chrome Security Team announced</a>. Google says the change will speed up the shift to <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/\">post-quantum cryptography</a>. Operators of affected sites will need to switch to a new certificate chain before the deadline, ideally one that meets the <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">CNSA 1.0 standard</a>. Otherwise, visitors using Chrome will see a full-page warning.</p><p>The team recommends that site operators replace their server keys and adopt <a href=\"https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html\">hybrid ML-KEM key exchange</a>. To complete the transition, Chrome is developing quantum-safe <a href=\"https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/\">Merkle Tree Certificates</a> for early 2027. <a href=\"https://googlechrome.github.io/chromerootprogram/cqrp/testing/\">Compatibility tests</a> are already underway.</p><p>In the US, <a href=\"https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/\">the NSA, CISA, and ONCD have warned that AI could put current encryption systems at risk</a> after companies reported that new AI models can solve complex mathematical problems. <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">Germany's BSI has since urged a rapid shift to quantum-safe encryption</a>. Nine tech companies, including Google, OpenAI, and Microsoft, support the effort. Cloudflare moved its own transition up by two years, from 2029 to 2027.</p><h2>How to check whether your site is affected</h2><p>In desktop Chrome, click the site information icon at the left end of the address bar. Open \"Connection is secure,\" then \"Certificate is valid,\" and select the \"Details\" tab. In the certificate hierarchy, select each intermediate certificate and the root certificate at the top.</p><p>For each certificate, open \"Subject Public Key Info\" and look under \"Subject Public Key Algorithm\" for the key type and curve. If any root or intermediate certificate lists \"EC\" as the key type and \"prime256v1,\" \"secp256r1,\" or \"P-256\" as the curve, Chrome is set to stop trusting that chain on March 15, 2027. The exact field names may vary by language and Chrome version.</p><p>If you don't want to interpret the results yourself, give an AI tool screenshots or the \"Subject Public Key Algorithm\" entries for each level to analyze. You can also ask it directly for a check. An even easier option is the <a href=\"https://www.ssllabs.com/ssltest/\">SSL Server Test from Qualys SSL Labs</a>. It lists the full certificate chain with all key details.</p><figure><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/ssl_labs_test.png\" alt=\"\" width=\"1059\" height=\"640\"><figcaption>A <a href=\"https://www.ssllabs.com/ssltest/analyze.html?d=the-decoder.de\">site like SSL Labs</a> can test whether your website is ready for the AI-hacking era.</figcaption></figure><p>If your site is affected, ask your certificate authority or hosting provider to help you switch to a certificate chain that Chrome will continue to trust.</p>"
   },
   {
+    "id": "aihot-20261204-gnews-usstock-ae90e9e8",
+    "title": "华尔街押注年末美股再掀逼空式上涨：特斯拉、芯片股看涨期权吸金",
+    "originalTitle": "华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金-市场参考 - 金十数据",
+    "summary": "华尔街资金正押注美股年末再掀逼空式上涨，特斯拉与芯片股的看涨期权成为吸金焦点。该动向显示期权市场对年末行情的看涨布局升温。",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IemtxczZJQzR5cE5uc1ZFOFo4TFo4R1Fpdlp1eV9wX1BaU1lkOU9JaFlEbk1JOWttWlJ4em5GV2d3cFd6RWRmb19GWHFlc00?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-04T11:43:10.000Z",
+    "fetchedAt": "2026-12-04T13:08:21.301Z",
+    "score": 62,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "期权",
+      "特斯拉",
+      "芯片股"
+    ],
+    "context": "期权资金流向是观察市场情绪与年末行情节奏的重要窗口，值得短线投资者关注。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IemtxczZJQzR5cE5uc1ZFOFo4TFo4R1Fpdlp1eV9wX1BaU1lkOU9JaFlEbk1JOWttWlJ4em5GV2d3cFd6RWRmb19GWHFlc00?oc=5\" target=\"_blank\">华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金-市场参考</a>  <font color=\"#6f6f6f\">金十数据</font></p>"
+  },
+  {
     "id": "aihot-20261204-eastmoney-724-3db7f50e",
     "title": "雅艺科技实控人承诺：将分红资金的50%无息出借或用于增持股份",
     "originalTitle": "雅艺科技实控人承诺：将分红50%无息出借或增持股份",
@@ -467,6 +532,38 @@
     "context": "营收未达内部预期叠加对手巨额上市募资，凸显头部 AI 公司商业化能力与资本市场格局的分化。",
     "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png\" alt=\"\"></p><p>        OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO.</p><p>The article <a href=\"https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/\">OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says</a> appeared first on <a href=\"https://the-decoder.com/\">The Decoder</a>.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><img width=\"\\&quot;1376\\&quot;\" height=\"\\&quot;768\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png/%22\" alt=\"\\&quot;\\&quot;\"></p><p>\", \"</p><p>OpenAI 的营收距其内部预测缺口接近 20%。其年化营收停滞在 500 亿美元，主要原因是 GPT-6.2 发布表现疲软。与此同时，竞争对手 Anthropic 在 IPO 中募集了 810 亿美元。</p><p>\", \"</p><p>本文<a href=\"https://the-decoder.com/%22https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says//%22\">据报道，OpenAI 在潜在 IPO 前夕营收距自身预测缺口近 20%</a>最先发表于 <a href=\"https://the-decoder.com/%22https://the-decoder.com//%22\">The Decoder</a>。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261204-gnews-usstock-b03ab1b9",
+    "title": "标普500历史上10次出现10月、11月连跌，随后12月全部收涨，平均涨幅4%",
+    "originalTitle": "标普500历史上10次出现10月、11月连跌，随后12月全部收涨，平均涨幅4% - BlockBeats",
+    "summary": "标普500历史上共有10次出现10月与11月连续收跌，随后12月全部收涨，平均涨幅达4%。该数据来自BlockBeats整理的美股历史行情统计。",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xenF0cHNnTVV3UzVOVVFYSHJGMnROaXYtOHVQM1pFZTNhdWFodmo5b0dLYWNMd0IwWnVYZnJHanBSTVdoUWZxdGJ6cjhmRTc0UURRMkJn?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-04T11:07:10.000Z",
+    "fetchedAt": "2026-12-04T13:08:21.301Z",
+    "score": 61,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场数据",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "标普500",
+      "历史统计",
+      "季节性行情"
+    ],
+    "context": "年末季节性历史统计常被投资者用作观察美股12月行情的参考数据之一。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xenF0cHNnTVV3UzVOVVFYSHJGMnROaXYtOHVQM1pFZTNhdWFodmo5b0dLYWNMd0IwWnVYZnJHanBSTVdoUWZxdGJ6cjhmRTc0UURRMkJn?oc=5\" target=\"_blank\">标普500历史上10次出现10月、11月连跌，随后12月全部收涨，平均涨幅4%</a>  <font color=\"#6f6f6f\">BlockBeats</font></p>"
   },
   {
     "id": "aihot-20261204-the-decoder-2c52a5a4",
@@ -1759,38 +1856,6 @@
     ],
     "context": "布兰德案定罪具有标志性意义，肯尼迪作为英国知名律师的专业评论为理解该案及女性司法处境提供视角。",
     "contentHtml": "<p>Leading UK lawyer Helena Kennedy discusses the conviction of Russell Brand, and the treatment of women in the criminal justice system. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261204-gnews-usstock-6c9ab68d",
-    "title": "华尔街押注年末美股再掀“逼空式上涨” 特斯拉、芯片股看涨期权吸金",
-    "originalTitle": "华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金 - Sohu",
-    "summary": "华尔街正押注年末美股再度掀起“逼空式上涨”，特斯拉与芯片股的看涨期权成为资金追捧方向。该消息来自美股市场聚合快讯，聚焦期权市场年末仓位动向。",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVo3ZGt5dXp2bk1LMHRPckUwUlllbFRxTzlkZ09zTzZmenh5M3NZQjVFam5ZQXV6bXl0anMyWU5qLS1uQ0toeTJQeHpPbU03YWlXbmhsQ3h6cGhoUzZXd0J0T0Y2WGdEUnhjUzFCWVU4b0FJdTIwV1dYT3pDRnI2NS1UM3pRNDNK?oc=5",
-    "source": "Google News · 美股市场",
-    "publishedAt": "2026-12-04T05:54:38.000Z",
-    "fetchedAt": "2026-12-04T12:03:48.076Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股市场",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "美股",
-      "期权",
-      "特斯拉",
-      "芯片股"
-    ],
-    "context": "年末期权资金流向是观察美股短期情绪与逼空行情可能性的常用窗口。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVo3ZGt5dXp2bk1LMHRPckUwUlllbFRxTzlkZ09zTzZmenh5M3NZQjVFam5ZQXV6bXl0anMyWU5qLS1uQ0toeTJQeHpPbU03YWlXbmhsQ3h6cGhoUzZXd0J0T0Y2WGdEUnhjUzFCWVU4b0FJdTIwV1dYT3pDRnI2NS1UM3pRNDNK?oc=5\" target=\"_blank\">华尔街押注年末美股再掀“逼空式上涨”！特斯拉、芯片股看涨期权吸金</a>  <font color=\"#6f6f6f\">Sohu</font></p>"
   },
   {
     "id": "aihot-20261204-bloomberg-markets-bf8c26c3",
@@ -3317,41 +3382,6 @@
     "context": "若合并落地，将整合马斯克旗下两大核心资产，或对全球资本市场与科技行业格局产生重大影响。",
     "contentHtml": "<p>　　新浪科技讯 12月4日上午消息，有报道称，特斯拉与SpaceX之间的合并谈判正显著提速。马斯克旗下这两家公司正加紧敲定合并条款，目标是在圣诞节前宣布交易。</p><p>　　今年10月，马斯克曾在SpaceX财报电话会议上透露，两家公司已经分别成立特别委员会，正式就潜在交易展开谈判。马斯克当时表示，自己认为合并是一个“好主意”，但由于存在利益冲突，自己不会直接参与谈判。</p><p>　　在当地时间12月3日举行的特斯拉年度股东大会上，特斯拉董事长罗宾·丹霍姆确认，她正领导评估特斯拉与SpaceX潜在合并交易的特别委员会。丹霍姆表示，委员会正在推进相关讨论，但双方尚未达成协议，也无法保证最终能够达成协议。她称，公司不会在此次股东大会上进一步讨论这项潜在交易。</p><p>　　马斯克也在特斯拉年度股东大会上发表了讲话，强调公司将重点发展<span><a href=\"https://finance.sina.com.cn/realstock/company/sz300024/nc.shtml\">机器人</a></span><span></span>和人工智能业务。但对于特斯拉与SpaceX的潜在合并，马斯克未作回应。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：石秀珍 SF183</p>",
     "author": "新浪科技"
-  },
-  {
-    "id": "aihot-20261204-sina-finance-fec998af",
-    "title": "特朗普为黄仁勋撑腰，连发帖文攻击民主党参议员沃诺克与沃伦",
-    "originalTitle": "特朗普为黄仁勋撑腰，连发帖文攻击两名民主党参议员：翻出沃诺克、沃伦旧账！",
-    "summary": "美国总统特朗普在英伟达CEO黄仁勋出席国会听证会期间连续在社交媒体发文，一边公开为黄仁勋辩护，一边猛烈抨击民主党参议员拉斐尔·沃诺克与沃伦。其帖文中还翻出两名参议员的旧账。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxnvs9766183.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-04T02:02:12.000Z",
-    "fetchedAt": "2026-12-04T02:05:56.401Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "美股",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "特朗普",
-      "黄仁勋",
-      "英伟达",
-      "美国国会"
-    ],
-    "context": "总统在国会听证会期间直接下场表态，令围绕黄仁勋和英伟达的政治交锋获得更高市场关注度。",
-    "contentHtml": "<p>　　美国总统特朗普在英伟达CEO黄仁勋出席国会听证会期间，连续在社交媒体发文，一边公开为黄仁勋辩护，一边猛烈抨击民主党参议员拉斐尔·沃诺克（Raphael Warnock）和伊丽莎白·沃伦（Elizabeth Warren），甚至翻出两人多年前的争议事件。</p><p>　　当地时间12月3日，黄仁勋出席美国参议院银行委员会听证会，接受议员质询。在听证会进行期间，特朗普接连发布帖文，对两名民主党参议员展开攻击，同时表达了对黄仁勋及英伟达的支持。</p><p>　　<strong>特朗普：沃诺克曾被指开车轧到妻子的脚</strong></p><p>　　在第一条帖文中，特朗普直接点名佐治亚州民主党参议员沃诺克，称他曾试图开车撞倒当时的妻子，甚至差点得逞。</p><p>　　特朗普写道，沃诺克如今却在参议院银行委员会发表各种虚假和诽谤性言论。他还讽刺称，这些人似乎可以不顾自己不光彩的过去，随意发表任何言论。</p><p>　　特朗普所指的是2020年3月发生的一起家庭纠纷。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/275/w550h525/20261204/e3a3-b470929f83928bf6ab3ee9ac515014af.jpg\" alt=\"\"><span></span></p><p>　　当时，沃诺克与已经分居的妻子Oulèye Ndoye发生争执。根据警方报告，妻子指称沃诺克驾车时轧到了她的左脚。沃诺克否认伤害妻子，并表示事情并非如此。</p><p>　　值得注意的是，警方当时没有发现其妻子的脚部存在明显伤痕，医护人员也未发现肿胀、淤青或骨折等情况。沃诺克没有因此受到刑事指控。</p><p>　　<strong>特朗普再提沃伦“印第安血统”争议</strong></p><p>　　在另一条篇幅更长的帖文中，特朗普将矛头指向马萨诸塞州民主党参议员、参议院银行委员会成员伊丽莎白·沃伦。</p><p>　　特朗普再次使用“Pocahontas”（宝嘉康蒂）这一带有嘲讽意味的称呼，指责沃伦长期通过宣称自己拥有印第安血统，欺骗教育机构和联邦政府，从而获得本不应得到的教育机会和工作。</p><p>　　这场争议可以追溯到沃伦的学术生涯。</p><p>　　沃伦曾根据家族长辈的说法，称自己拥有美洲原住民血统。她在1986年至1995年间的部分学术名录中也曾将自己列为少数族裔。</p><p>　　2018年，沃伦公布了一份DNA检测结果。由斯坦福大学遗传学专家监督的分析认为，检测结果有力支持她的家族谱系中存在一位美洲原住民祖先，可能生活在6至10代以前。</p><p>　　不过，DNA检测并不能证明一个人属于某个特定原住民部落，也不能直接决定部落成员身份。</p><p>　　与此同时，事实核查机构FactCheck.org此前指出，没有证据证明沃伦是因为申报原住民背景而获得哈佛等高校的教职。</p><p>　　特朗普在最新帖文中仍将这一争议描述为已经证实的欺诈行为，但其有关沃伦通过血统申报骗取教育和工作机会的指控，缺乏公开证据支持。</p><p>　　<strong>特朗普还攻击布卢门撒尔，称其曾谎称参加越战</strong></p><p>　　特朗普的长帖还点名了康涅狄格州民主党参议员理查德·布卢门撒尔（Richard Blumenthal），并使用“Da Nang Dick”这一带有讽刺意味的称呼。</p><p>　　特朗普指责布卢门撒尔多年来错误地宣称自己参加过越南战争，并将自己塑造成战争英雄。</p><p>　　事实上，布卢门撒尔曾在美国海军陆战队预备役服役六年，但并未被派往越南。他过去的一些公开讲话确实曾使用容易让人误以为自己参加过越战的表述。</p><p>　　2010年，《纽约时报》披露这一问题后，布卢门撒尔承认自己在部分场合表述不准确，并为此道歉。</p><p>　　不过，特朗普所说的布卢门撒尔整个政治生涯都在谎称自己参加越战，带有明显的夸张成分。</p><p>　　<strong>特朗普力挺黄仁勋：如果没有发现重要问题，就应该结束调查</strong></p><p>　　相比对民主党议员的攻击，特朗普这条长帖中更值得关注的内容，是他对英伟达及黄仁勋的公开支持。</p><p>　　特朗普称，黄仁勋是芯片产业的“贝比·鲁斯”（Babe Ruth），将这位美国棒球传奇人物作为比喻，强调黄仁勋在半导体行业的重要地位。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/49/w550h1899/20261204/92a3-eca1c794d5675da25236209c4a6790ea.jpg\" alt=\"\"><span></span></p><p>　　他表示，对英伟达及其管理层的调查应该有力度、严肃且简明扼要，但<strong>如果没有发现重要问题，就应该结束调查，让黄仁勋继续专注于发展英伟达。</strong></p><p>　　特朗普还特别提到，英伟达在芯片领域的创新能力无人能及，Blackwell之后的新一代芯片也正在研发之中。他认为，芯片已经成为当今世界最重要的战略性武器之一，美国必须在这一领域继续保持领先。</p><p>　　对于此前英伟达股价波动引发的市场担忧，特朗普也表达了自己的顾虑。</p><p>　　他称，美国几周前几乎经历了一场全面的市场崩盘，而不仅仅是英伟达股价下跌。他不希望自己成为又一位任内遭遇金融崩溃的赫伯特·胡佛总统。</p><p>　　特朗普还强调，目前有数万亿美元资金正在投入美国，希望这一投资势头能够延续。</p><p>　　从这两条帖文来看，特朗普一方面借黄仁勋接受国会质询的机会，集中攻击民主党议员；另一方面也再次释放了对英伟达的支持信号。</p><p>　　他的态度并非要求国会停止调查，而是主张调查应该有明确结果：如果发现问题，就继续追查；如果没有发现重要问题，就应让黄仁勋和英伟达回归正常经营与技术研发。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：王永生 </p>",
-    "author": "环球市场播报"
   },
   {
     "id": "aihot-20261204-hacker-news-top-d34a7f0a",
@@ -4967,37 +4997,5 @@
       "开源社区"
     ],
     "context": "浮点数解析与格式化是系统语言运行时的基础能力，Zig 社区的这类底层改进值得系统编程开发者关注。"
-  },
-  {
-    "id": "aihot-20261202-hacker-news-top-89cad52f",
-    "title": "Amber Eye：接近顶级游玩水平的《杀戮尖塔》引擎",
-    "originalTitle": "Amber Eye: a Slay the Spire engine approaching top-level play",
-    "author": "gcmeplz",
-    "summary": "Amber Eye 是一个《杀戮尖塔》游戏引擎，其游玩水平已接近顶级水准。该项目在 Hacker News 上获得社区关注，引发讨论。",
-    "url": "https://8e9f.github.io/amber_eye/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-02T18:38:35.000Z",
-    "fetchedAt": "2026-12-02T19:38:43.339Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "游戏引擎",
-      "杀戮尖塔",
-      "开源项目",
-      "Hacker News"
-    ],
-    "context": "登 HN 热榜的社区项目，展示复杂卡牌游戏自动化游玩的工程实现，吸引游戏与工程爱好者关注。"
   }
 ]
