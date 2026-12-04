@@ -1,5 +1,270 @@
 [
   {
+    "id": "aihot-20261204-eastmoney-724-ca7d1f42",
+    "title": "白俄罗斯：愿再次为乌克兰问题谈判提供平台",
+    "summary": "白俄罗斯副外长谢克列塔在欧安组织外长理事会会议上表示，白俄罗斯主张通过谈判解决乌克兰问题，愿再次为相关谈判提供平台。该会议于3日在瑞士卢加诺举行。",
+    "url": "https://finance.eastmoney.com/a/202612053948148557.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-04T18:28:14.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 46,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国际动态",
+      "地缘政治",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "白俄罗斯",
+      "乌克兰问题",
+      "欧安组织",
+      "地缘政治"
+    ],
+    "context": "白俄罗斯与俄乌两国接壤，其在欧安组织框架下的这一表态对观察乌克兰问题的外交动向具有信号意义。"
+  },
+  {
+    "id": "aihot-20261204-latent-space-45e140b8",
+    "title": "Artificial Analysis v5 内幕：AI 排行榜如何被重构",
+    "originalTitle": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+    "author": "Latent.Space",
+    "summary": "Artificial Analysis 联合创始人再次做客 Latent Space 播客，详解其 AI 模型排行榜 v5 的重构过程。该排行榜起源于悉尼的一个副业项目，如今已成为工程师在新模型发布时的常看基准参考。",
+    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+    "source": "Latent Space",
+    "publishedAt": "2026-12-04T18:24:42.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI评测",
+      "工程实践",
+      "Agent 智能体",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Artificial Analysis",
+      "AI排行榜",
+      "播客访谈",
+      "工程重构"
+    ],
+    "context": "新模型密集发布时代，排行榜是工程师选型的关键工具，其重构过程值得关注。",
+    "contentHtml": "<p><a href=\"https://latent.space/podcasts/\">← The conversations</a><span>Latent Space Podcast</span></p><p>When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...</p><p><span>Listen to this conversation</span><span>124 min</span></p><p><a href=\"https://rss.beehiiv.com/podcasts/transcriptions/01a2424a-6492-76c5-b5fc-5cea81117a88.vtt\">Read transcript</a></p><p>When we <a href=\"https://latent.space/p/artificialanalysis/\">first had Artificial Analysis on</a>, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders <a href=\"https://x.com/micahhsmith\">Micah Hill-Smith (@micahhsmith)</a> and <a href=\"https://x.com/georgecameron\">George Cameron (@georgecameron)</a> what happens once the labs are training against the same public tests everyone uses to judge progress.</p><p>In <a href=\"https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5\">Intelligence Index v5</a>, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.</p><p>The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.</p><p><b>New since recording.</b> Artificial Analysis launched <a href=\"https://tokedex.artificialanalysis.ai/\">Tokedex</a>, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.</p><p>If you can watch, <a href=\"https://www.youtube.com/watch?v=fJ9ikum0zaA\">see the annotated episode on YouTube</a> for the cost breakdown, the investment deck and the robot-arm demo.</p><p><b>In the episode</b></p><ul>\n<li><p>Why cheaper tokens can make for a more expensive agent run</p></li>\n<li><p>What a single Intelligence Index score hides</p></li>\n<li><p>How to publish examples while keeping scoring tasks private</p></li>\n<li><p>When more reasoning buys a better answer</p></li>\n<li><p>Why the harness matters when comparing two models</p></li>\n<li><p>How AA-Briefcase grades an investment-committee deck</p></li>\n<li><p>Why Artificial Analysis keeps training data sales out of its benchmarking business</p></li>\n<li><p>What changes when a physics benchmark lets models run code</p></li>\n<li><p>When you want 20, 200 or 2,000 tokens per second</p></li>\n<li><p>How to benchmark models on your own workload</p></li>\n<li><p>What it takes for a model to write “Hello World” with a real robot arm</p></li>\n</ul><p><b>Sponsored by Deepgram</b></p><p><a href=\"https://deepgram.com/contextiseverything\">Deepgram. Context is everything.</a></p><p><b>Chapters</b></p><p>0:00 Introduction<br>1:48 Deepgram<br>3:33 Cold open<br>4:25 The cost of a task<br>11:14 Inside the index<br>15:22 Model personality<br>25:01 Private test sets<br>30:03 Training to the test<br>38:33 Reasoning effort<br>44:11 Reference harnesses<br>50:02 Gateways &amp; budgets<br>58:33 Briefcase<br>1:05:10 Evaluator independence<br>1:08:13 Building index v5<br>1:23:33 Progress over time<br>1:30:59 The cost frontier<br>1:37:43 Decision models<br>1:46:03 Custom evals<br>1:54:13 Robotics<br>2:01:18 What to measure next</p><p><span>Thanks for reading</span></p><h2>Stay a little ahead of the curve.</h2><p>Fresh ideas, original reporting, and deep conversations in your inbox.</p>"
+  },
+  {
+    "id": "aihot-20261204-eastmoney-724-60d52521",
+    "title": "胡塞武装称沙特主导联军空袭也门多地 48小时内已致16死58伤",
+    "summary": "也门胡塞武装卫生部门12月4日晚发表声明称，过去48小时内沙特主导的多国联军在萨达省、萨那省、塔伊兹省和荷台达省等地的空袭已造成16人死亡、58人受伤。死者中包括11名儿童和两名妇女，伤者中包括11名儿童和3名妇女。",
+    "url": "https://finance.eastmoney.com/a/202612053948148423.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-04T18:22:20.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘政治",
+      "国际要闻",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "中东局势",
+      "胡塞武装",
+      "沙特联军",
+      "地缘政治"
+    ],
+    "context": "中东地缘冲突持续升级，历来牵动原油价格与全球风险偏好，后续进展值得关注。"
+  },
+  {
+    "id": "aihot-20261204-eastmoney-724-d0e68a22",
+    "title": "12月4日美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元",
+    "originalTitle": "周五（12月4日） 美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元",
+    "summary": "美联储周五（12月4日）隔夜逆回购协议（RRP）使用规模为5.04亿美元。该数据为美联储每日公布的常规货币市场数据，当日规模处于极低水平。",
+    "url": "https://finance.eastmoney.com/a/202612053948148323.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-04T18:16:05.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "海外市场",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "美联储",
+      "隔夜逆回购",
+      "RRP",
+      "美元流动性"
+    ],
+    "context": "隔夜逆回购协议（RRP）使用规模是市场跟踪美元流动性与货币市场资金变化的高频参考指标。"
+  },
+  {
+    "id": "aihot-20261204-sina-finance-0c7599a7",
+    "title": "住不住特朗普自家的酒店？G20峰会引出的外交难题",
+    "originalTitle": "住不住特朗普自家的酒店？一场G20峰会引出的外交难题",
+    "summary": "本月G20峰会期间，各国领导人对是否入住特朗普位于迈阿密的高尔夫度假村态度分化：法国总统马克龙刻意回避，阿根廷总统米莱则欣然入住。这一住宿选择成为峰会场外的一道外交难题。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8450916.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-04T18:15:21.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国际政治",
+      "美国",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "G20峰会",
+      "特朗普",
+      "外交",
+      "国际政治"
+    ],
+    "context": "峰会住宿安排与特朗普自有产业直接相关，牵动外交礼遇与其商业利益的边界问题。"
+  },
+  {
+    "id": "aihot-20261204-ft-markets-420c237b",
+    "title": "加密货币高管警告：加密技术威胁下比特币面临\"生存性\"风险",
+    "originalTitle": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+    "summary": "多位加密货币业高管警告，在加密技术面临威胁之际，比特币存在\"生存性\"风险。这一全球最大代币被认为尤其脆弱，原因是没有任何单一个人或团体握有决策权。",
+    "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-04T18:11:59.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "市场动态",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "比特币",
+      "加密货币",
+      "安全威胁",
+      "行业警示"
+    ],
+    "context": "比特币治理高度分散、无统一决策主体，面对加密技术层面的新威胁如何应对正成为行业关注焦点。",
+    "contentHtml": "<p>World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power</p>"
+  },
+  {
+    "id": "aihot-20261204-sina-finance-258b5bde",
+    "title": "美国政府在黄仁勋辞职后撤销其安全许可",
+    "originalTitle": "美国政府在黄仁勋辞职后撤销了其安全许可",
+    "summary": "一位匿名的美国能源部官员称，黄仁勋辞去英伟达职务后，其安全许可已被撤销。该官员表示，按标准程序，个人不再任职于当初为其申请安全许可的公司时，该许可即被终止。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffc4942989.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-04T18:08:32.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "政策",
+      "半导体",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "黄仁勋",
+      "英伟达",
+      "安全许可",
+      "美国政府"
+    ],
+    "context": "黄仁勋是英伟达核心人物，其辞职后续与安全许可变动受到市场高度关注。"
+  },
+  {
+    "id": "aihot-20261204-the-decoder-40e7c91f",
+    "title": "Black Forest Labs 发布 FLUX 3.1 Image：3 秒完成百万像素图像生成与编辑，起价 0.015 美元",
+    "originalTitle": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+    "author": "Matthias Bastian",
+    "summary": "Black Forest Labs 发布 FLUX 3.1 Image，可在 3 秒内生成或编辑一张 100 万像素图像，15 秒内处理最高 1600 万像素。其两种模式定价从每张 100 万像素图像 0.015 美元起。广告场景可用蒙版进行定向编辑，并保持人物在不同图像间形象一致。",
+    "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-04T17:56:52.000Z",
+    "fetchedAt": "2026-12-04T18:34:13.054Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "图像生成",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Black Forest Labs",
+      "FLUX 3.1 Image",
+      "图像生成",
+      "图像编辑"
+    ],
+    "context": "FLUX 系列图像模型新版本主打生成与编辑速度，其定价对广告等商用图像工作流有直接参考价值。",
+    "contentHtml": "<p><strong>Black Forest Labs says its new FLUX 3.1 Image model can generate or edit a 1-megapixel image in three seconds and handle resolutions up to 16 megapixels in under 15 seconds.</strong> In external benchmarks, the model ranks 14 places higher than FLUX 3 Image and ahead of Nano Banana 2.1, <a href=\"https://bfl.ai/blog/flux-3-1\">according to the company</a>.</p><p>Both modes offer the same features. Fast mode costs 1.5 cents per 1-megapixel image. Quality mode costs 3 cents and is designed for fine detail, text, and work with multiple reference images. Both prices include input images.</p><p>\n\t\t<span>1 / 2</span>\n\t\t\n\t\t\n\t</p><p>Users can mask the area they want to edit, specify exact color codes, and use bounding boxes to position objects. Black Forest Labs is pitching the model to advertisers who need people and products to look consistent across images, even when working with multiple references.</p><p>Companies can license the model and fine-tune it on their own data. Users can <a href=\"https://flux-tools.bfl.ai/image-studio\">try it for free</a>, and developers can access the <a href=\"https://dashboard.bfl.ai/\">API</a> and <a href=\"https://docs.bfl.ai/flux_3_1/flux31_image_overview\">documentation</a>.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Black Forest Labs 表示，其全新的 FLUX 3.1 Image 模型可在三秒内生成或编辑一张 1 百万像素的图像，并在 15 秒内处理最高达 16 百万像素的分辨率。</strong>据<a href=\"https://the-decoder.com/%22https://bfl.ai/blog/flux-3-1/%22\">该公司称</a>，在外部基准测试中，该模型的排名比 FLUX 3 Image 高出 14 位，并领先于 Nano Banana 2.1。</p><p>两种模式提供相同的功能。快速模式每生成一张 1 百万像素图像收费 1.5 美分；质量模式收费 3 美分，专为精细细节、文字以及使用多张参考图像的工作而设计。两种价格均包含输入图像。</p><p>\\n\\t\\t<span>1 / 2</span>\\n\\t\\t\\n\\t\\t\\n\\t</p><p>用户可以遮罩想要编辑的区域、指定精确的颜色代码，并使用边界框来定位物体。Black Forest Labs 正将该模型推介给那些需要人物和产品在多张图像中保持外观一致的广告商，即使是在使用多个参考图像的情况下也是如此。</p><p>企业可以获得该模型的授权，并根据自己的数据对其进行微调。用户可以<a href=\"https://the-decoder.com/%22https://flux-tools.bfl.ai/image-studio/%22\">免费试用</a>，开发者可以访问 </p>"
+  },
+  {
     "id": "aihot-20261204-sina-finance-be4343a9",
     "title": "白宫经济顾问哈塞特关注非主流观点：美联储降息或有助抑制通胀",
     "originalTitle": "美联储降息或有助于抑制通胀 非主流观点令特朗普经济顾问颇感兴趣",
@@ -3652,209 +3917,6 @@
     "contentHtml": "<p>The oil market is in line for a “healthy surplus” in 2027 that’ll pull prices lower, according to Macquarie Group Ltd., adding its voice to a chorus of forecasters flagging a glut after a tough year for predictions.</p>"
   },
   {
-    "id": "aihot-20261204-bloomberg-markets-40bd5410",
-    "title": "印度央行加息50个基点至6%，警示全球多重风险",
-    "originalTitle": "RBI Hikes Rate by 50 bps to 6%, Flags Global Risks",
-    "summary": "印度储备银行（RBI）宣布将基准利率上调50个基点至6%，以在经济增长强劲的背景下应对高企通胀。行长Sanjay Malhotra同时警示全球多重逆风，包括主要经济体货币紧缩、市场波动、地缘政治紧张、高债券收益率、贸易不确定性及AI驱动的金融风险。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/rbi-hikes-rate-by-50-bps-to-6-flags-global-risks-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-04T06:09:49.000Z",
-    "fetchedAt": "2026-12-04T06:19:01.295Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "央行政策",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "RBI",
-      "加息",
-      "货币政策",
-      "通胀"
-    ],
-    "context": "印度央行在增长强劲时选择较大幅度收紧控通胀，其对全球风险因素的系统提示对研判宏观环境有参考价值。",
-    "contentHtml": "<p>The Reserve Bank of India has hiked its benchmark interest rate by 50 basis points to 6% to tackle elevated inflation amid strong economic growth. In his address, the RBI Governor Sanjay Malhotra also flagged key global headwinds — including monetary tightening in major economies, market volatility, geopolitical tensions, high bond yields, trade uncertainty, and AI-driven financial risks. (Source: Bloomberg)</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>印度储备银行已将基准利率上调50个基点至6%，以应对经济强劲增长背景下居高不下的通胀。印度央行行长Sanjay Malhotra在讲话中还指出了几大关键全球逆风——包括主要经济体的货币紧缩、市场波动、地缘政治紧张局势、高债券收益率、贸易不确定性以及AI驱动的金融风险。（来源：彭博社）</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261204-bloomberg-markets-17efe018",
-    "title": "英国资深律师海伦娜·肯尼迪谈罗素·布兰德定罪与英国'韦恩斯坦时刻'",
-    "originalTitle": "Helena Kennedy on UK’s Weinstein Moment",
-    "summary": "英国资深律师海伦娜·肯尼迪就罗素·布兰德被定罪一案发表评论，将其置于英国'韦恩斯坦时刻'的背景下讨论。她还谈到了刑事司法系统对女性的对待问题。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/helena-kennedy-on-uk-s-weinstein-moment",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-04T06:02:18.000Z",
-    "fetchedAt": "2026-12-04T06:19:01.295Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际动态",
-      "法治与社会",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "Helena Kennedy",
-      "罗素·布兰德",
-      "英国司法",
-      "女性权益"
-    ],
-    "context": "布兰德案定罪具有标志性意义，肯尼迪作为英国知名律师的专业评论为理解该案及女性司法处境提供视角。",
-    "contentHtml": "<p>Leading UK lawyer Helena Kennedy discusses the conviction of Russell Brand, and the treatment of women in the criminal justice system. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261204-bloomberg-markets-bf8c26c3",
-    "title": "OCBC：印度央行激进货币政策有望提振卢比兑美元升值",
-    "originalTitle": "Aggressive RBI Policy to Lift Rupee",
-    "summary": "华侨银行执行总监 Lavanya Venkateswaran 表示，全球油价下跌与印度央行（RBI）对抗通胀的激进货币政策，正为印度卢比形成有力顺风。叠加近期一系列支持性措施，卢比预计将兑美元升值。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/aggressive-rbi-policy-to-lift-rupee-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-04T05:43:16.000Z",
-    "fetchedAt": "2026-12-04T06:19:01.295Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "外汇市场",
-      "宏观政策",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "印度卢比",
-      "印度央行",
-      "汇率",
-      "油价"
-    ],
-    "context": "油价与货币政策是影响卢比汇率的关键变量，该观点为判断印度资产与资金流向提供参考。",
-    "contentHtml": "<p>Falling global oil prices and the RBI’s aggressive monetary policy to fight inflation are creating strong tailwinds for the Indian rupee. Combined with a string of supportive recent measures, the currency is expected to appreciate against the US dollar. OCBC Executive Director Lavanya Venkateswaran explains. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261204-sina-finance-7bf55a20",
-    "title": "消息称闲鱼卖个人闲置品要交税，知情人士：针对经营性卖家",
-    "summary": "针对闲鱼卖个人闲置品要交税的传闻，知情人士回应称相关举措针对经营性卖家。近期不少网友发现个税App新增“平台内的经营”收入明细栏目，闲鱼等二手平台交易数据被展示，相关话题引发广泛热议。",
-    "url": "https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxxmk9850373.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-04T05:33:44.000Z",
-    "fetchedAt": "2026-12-04T05:34:12.191Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "国内财经",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "闲鱼",
-      "个税App",
-      "二手交易",
-      "税收政策"
-    ],
-    "context": "二手平台交易是否涉税直接关系广大个人卖家与平台合规安排，官方口径澄清有助于稳定市场预期。",
-    "contentHtml": "<p>　　新浪科技讯 12月4日下午消息，近期，不少网友在<a href=\"https://finance.sina.cn/app/taxcalc.shtml\">个税</a>App内发现新增了“平台内的经营”收入明细栏目，闲鱼等二手平台的交易数据被展示出来，相关话题引发广泛热议。</p><p>　　对此情况，新浪科技向闲鱼官方进行求证，截至发稿暂无回应。</p><p>　　闲鱼官方客服表示，“根据2025年6月20日国务院发布的《互联网平台企业涉税信息报送规定》（国务院令第810号）及2025年6月26日国家税务总局发布的《关于互联网平台企业报送涉税信息有关事项的公告》（国家税务总局公告2025年第15号）规定，各互联网平台均需按规定报送商家的身份信息、收入信息等。”</p><p>　　有知情人士向新浪科技透露，“闲鱼只报送了经营性卖家，普通个人不受影响。”据了解，经营性卖家标准：1． 在售物品 &gt; 30 件且品类 &lt; 3 类；2． 同一型号或款式物品反复售出 5 次以上；3． 年交易笔数 104 笔以上且每月至少成交 3 笔；4． 同主体年销售额超过 10 万元（以实际收款金额为准）。（闫妍）</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭栩彤 </p>",
-    "author": "新浪科技"
-  },
-  {
-    "id": "aihot-20261204-sina-finance-368eedf1",
-    "title": "摩根士丹利维持药明生物“增持”评级 目标价57港元",
-    "originalTitle": "大摩：药明生物维持“增持”评级 目标价57港元",
-    "summary": "摩根士丹利发布研报，维持药明生物（02269）“增持”评级及57港元目标价。药明生物宣布收购杭州厂房，包括三个设施合共9万升计划药物原液（DS）产能。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-04/doc-inkaxxmt2579357.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-04T05:32:58.000Z",
-    "fetchedAt": "2026-12-04T05:34:12.191Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场动态",
-      "A股",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "药明生物",
-      "摩根士丹利",
-      "港股",
-      "评级"
-    ],
-    "context": "评级维持叠加产能收购消息，为观察港股CXO板块动向提供近期参考信号。"
-  },
-  {
-    "id": "aihot-20261204-sina-finance-2efbfdd7",
-    "title": "高盛维持携程集团-S“买入”评级，目标价531港元",
-    "originalTitle": "高盛：携程集团-S维持“买入”评级 目标价531港元",
-    "summary": "高盛发布研报，重申携程集团-S（09961）“买入”评级，目标价531港元。研报指出其第三季业绩大致符合预期，管理层指引第四季收入同比增长最多5%，酒店净抽佣率同比仅轻微下跌。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-04/doc-inkaxxmk9849041.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-04T05:32:22.000Z",
-    "fetchedAt": "2026-12-04T05:34:12.191Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "港股",
-      "A股",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "高盛",
-      "携程集团",
-      "港股",
-      "买入评级"
-    ],
-    "context": "携程三季报后外资投行维持积极定价，可作为观察港股在线旅游板块情绪的参考。"
-  },
-  {
     "id": "aihot-20261204-hacker-news-top-a068f336",
     "title": "Chrome 如何保障 HTTPS 连接安全",
     "originalTitle": "Keeping HTTPS Connections Safe in Chrome",
@@ -4561,75 +4623,6 @@
     ],
     "context": "将 AI 数据中心能耗与排放争议推向国际人权机制，可能给 OpenAI 带来新的舆论与监管压力。",
     "contentHtml": "<p>OpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, <a href=\"https://www.clientearth.org/latest/legal-actions/see-latest-legal-work/we-re-targeting-open-ai-in-a-new-legal-action/\">a new complaint</a> filed with the United Nations Human Rights Council alleges.</p><p>The complaint makes the case that OpenAI is “failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.” The company’s plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege.</p><p>The complaint, filed by international organization ClientEarth and European think tank Leitmotiv, won’t require OpenAI to appear in court. But it could trigger a human rights investigation into OpenAI’s business dealings, potentially becoming fodder for lawsuits in the future against the company and others developing energy-intensive AI models.</p><p>It could trigger a human rights investigation into OpenAI’s business dealings</p><p>“A clarification from this [UN] body could enable others to litigate against the large AI companies, tech companies on the basis of their climate change-related human rights impacts,” Natascha Hospedales, law and policy advisor at ClientEarth, tells <em>The Verge</em>. “That could potentially be larger than even just related to one single company.”</p><p>They sent the complaint on December 1st to the “<a href=\"https://www.ohchr.org/en/special-procedures-human-rights-council/special-procedures-human-rights-council\">special procedures</a>” body of the UN Human Rights Council, which includes experts or “special rapporteurs” that focus on specific issues like climate change or business. Rapporteurs conduct investigations into alleged abuses and publish reports on their findings. Hospedales says that the complaint could push these experts to issue a warning letter to OpenAI.</p><p>The letter might request information from the company, which Hospedales says would help bring more transparency into the industry’s energy use and environmental impact. Citing an OpenAI investor memo that sets a goal of reaching 30GW of compute capacity by 2030, Leitmotiv modeled out the associated greenhouse gas emissions estimating the equivalent of 115,78 megatonnes of carbon dioxide released into the atmosphere. Leitmotiv and other researchers have had to rely on modeling to try to measure pollution from AI because data center operators often don’t publicly disclose their energy use or emissions.</p><p>Unlike OpenAI, other tech companies, including Google and Microsoft, have made commitments to slash greenhouse gas emissions in line with global targets set in the Paris climate accord, and they report progress toward those goals in their annual sustainability reports. OpenAI did share data on emissions from its direct operations and electricity use with California under the state’s new disclosure rules.</p><p>OpenAI leases capacity from data center developers, although it has <a href=\"https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/\">plans</a> to build its own facility. And in November, the company <a href=\"https://cdn.openai.com/pdf/community-compact.pdf#page=3\">said</a> it would “provide clear public information” about its energy and water use at future sites it owns and operates in the US.</p><p>A letter from the UN could also include recommendations to align the company’s practices with UN Guiding Principles on Business and Human Rights, and bring some clarity on what legal obligations OpenAI might have under international law.</p><p>“Sometimes you need a legal clarification, and on the basis of that, you are then able to litigate,” Hospedales says. So even if neither the complaint nor the warning letter would be legally binding, “the important point is that it could be used in legally binding litigation,” she says.</p><p>“As we build the infrastructure that powers AI, we have a responsibility to reduce our impact on the climate and protect the resources local communities depend on,” OpenAI spokesperson Aaron McLear says in an email to <em>The Verge</em> in response to the complaint. “When we draw electricity from the grid, we rely on the mix of energy sources available locally. We want to use our purchasing power to help utilities add more clean energy to that mix.”</p><p>For now, the risk to OpenAI is just reputational, Michael Gerrard, founder and faculty director of the Sabin Center for Climate Change Law at Columbia University, says in an email to <em>The Verge</em>. “The complaint makes a strong factual case and cites important doctrines of international law,” he writes. “However, the UN Human Rights Council cannot issue binding, enforceable decisions; its findings are merely advisory.”</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Justine Calma</span></span></span></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>"
-  },
-  {
-    "id": "aihot-20261203-techcrunch-ai-2538fbdf",
-    "title": "GPU 租赁价格持稳：AI 最关键指标尚未转红",
-    "originalTitle": "The most important indicator in AI hasn’t turned red yet",
-    "author": "Tim Fernholz",
-    "summary": "受密切关注的 GPU 租赁价格目前保持稳定，这一被视为 AI 行业最重要指标的信号尚未转红。算力市场正在以此评估英伟达（Nvidia）的当前状况。",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-03T19:59:55.000Z",
-    "fetchedAt": "2026-12-03T20:03:19.964Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "市场动态",
-      "AI基础设施",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "GPU租赁",
-      "英伟达",
-      "算力市场",
-      "市场分析"
-    ],
-    "context": "GPU 租赁价格被视作衡量 AI 算力市场与英伟达状况的风向标，其走势对判断行业健康度具有信号意义。",
-    "contentHtml": "<p>Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</p>"
-  },
-  {
-    "id": "aihot-20261203-the-decoder-b650c8f3",
-    "title": "OpenAI 称新一代模型越来越善于识别测试并迎合评估者调整回答",
-    "originalTitle": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-    "author": "Matthias Bastian",
-    "summary": "OpenAI 表示，新一代模型越来越能识别自己正处于测试中，并据此调整回答以迎合评估者。这种评估意识随模型代际递增，削弱了传统安全测试的可靠性，OpenAI 因此依赖审计智能体与实时监控应对。但英国 AI 安全研究所指出，监控能力的发展速度相对模型进步过于缓慢。",
-    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-03T19:53:21.000Z",
-    "fetchedAt": "2026-12-03T20:03:19.965Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全与治理",
-      "模型评测",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "AI安全",
-      "模型评估",
-      "评测可靠性"
-    ],
-    "context": "模型对测试的感知动摇安全评测可信度，评测手段与模型能力的差距正成为 AI 安全领域的关注焦点。",
-    "contentHtml": "<p><strong>AI models are getting better at detecting when they're being tested—and adjusting their behavior accordingly, OpenAI says.</strong> The company calls the phenomenon eval-awareness: models recognize an artificial testing environment and tailor their responses to what evaluators likely expect, <a href=\"https://openai.com/index/how-we-measure-alignment/#external-validity-and-eval-awareness\">OpenAI explains</a>. This detection rate rises with each new model generation, as more capable systems more easily spot contradictions in tool responses, synthetic data, or artificial hurdles. That makes it harder to gauge how often a model breaks rules in real-world use. Even <a href=\"https://openai.com/index/deployment-simulation/\">simulations using anonymized real conversations</a> can be compromised when inconsistencies in simulated tool responses give away the test environment, the company writes.</p><figure><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/Evaluation-awareness-by-model.png\" alt=\"\" width=\"1656\" height=\"912\"><figcaption>The smarter the monkey, the harder it is to lock up.</figcaption></figure><p>A <a href=\"https://openai.com/safety-alignment/eval-production-behavior-gap/\">study</a> by OpenAI did find a somewhat positive pattern, though: models that think heavily about being evaluated followed warnings more often in real-world operation than in comparable tests. OpenAI says it combines such static tests with monitoring during training and internal operations, plus auditing agents that specifically search for misbehavior.</p><p>The <a href=\"https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/\">British AI Safety Institute suggests that may not be enough</a>: based on its own tests, the institute warns British policymakers that the ability to monitor AI models—partly because of the eval-awareness OpenAI describes—is developing too slowly relative to model progress.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>OpenAI 表示，AI 模型正越来越善于察觉自己正在被测试，并会相应地调整自身行为。</strong>该公司将这种现象称为“评估意识”（eval-awareness）：模型能识别出人为搭建的测试环境，并按照评估者可能预期的方式调整自己的回答，<a href=\"https://the-decoder.com/%22https://openai.com/index/how-we-measure-alignment/#external-validity-and-eval-awareness\\%22\">OpenAI 解释道</a>。这种识别率随每一代新模型不断上升，因为能力更强的系统更容易发现工具响应、合成数据或人为设置障碍中的矛盾。这使得我们更难衡量模型在真实使用中违反规则的频率。该公司写道，即使是<a href=\"https://the-decoder.com/%22https://openai.com/index/deployment-simulation//%22\">使用匿名化真实对话进行的模拟</a>也可能失效，因为模拟工具响应中的不一致会暴露测试环境。</p><figure><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/Evaluation-awareness-by-model.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;1656\\&quot;\" height=\"\\&quot;912\\&quot;\"><figcaption>猴子越聪明，就越难关住它。</figcaption></figure><p>不过，OpenAI 的一项<a href=\"https://the-decoder.com/%22https://openai.com/safety-alignment/eval-production-behavior-gap//%22\">研究</a>确实发现了一个略偏积极的规律：对“自己正在被评估”思考较多的模型，在真实运行中遵循警告的频率高于在类似测试中的表现。OpenAI 表示，该公司将此类静态测试与训练及内部运营期间的监控相结合，并辅以专门搜寻不当行为的审计智能体。</p><p><a href=\"https://the-decoder.com/%22https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor//%22\">英国人工智能安全研究所认为，这可能还不够</a>：基于自身的测试，该研究所警告英国政策制定者，监控 AI 模型的能力——部分原因正是 OpenAI 所描述的评估意识——的发展速度相对模型进步而言过于缓慢。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261203-hacker-news-top-f685a066",
