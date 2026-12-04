@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 99.6,
+    "heatScore": 96.9,
     "sourceCount": 1,
     "latestAt": "2026-12-04T06:36:24.000Z",
     "summary": "摩根士丹利发布研报，维持港交所（00388）“增持”评级，目标价495港元。研报提及港交所已发表咨询文件，建议增设清晨香港时间上午6时至9时及晚间下午6时至凌晨1时的现金交易时段。",
@@ -58,8 +58,86 @@
     ]
   },
   {
-    "id": "hot-806666f2",
+    "id": "hot-c875b0d9",
     "rank": 2,
+    "title": "Anthropic 与 OpenAI 机密研究促使美国机构呼吁转向后量子加密",
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "政策监管",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 86.9,
+    "sourceCount": 1,
+    "latestAt": "2026-12-04T11:27:36.000Z",
+    "summary": "据《金融时报》报道，OpenAI 与 Anthropic 的未公开研究促使美国机构发出最新加密安全警告。研究显示 AI 可能比预期更早威胁现有加密标准，但常用的 RSA-2048 目前尚未受影响。美国国安局（NSA）已要求两家公司暂停相关研究，并将后续工作限制在小团队范围内。",
+    "items": [
+      {
+        "id": "aihot-20261204-the-decoder-2f7b9da2",
+        "title": "Anthropic 与 OpenAI 机密研究促使美国机构呼吁转向后量子加密",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T11:27:36.000Z",
+        "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+        "score": 88
+      }
+    ]
+  },
+  {
+    "id": "hot-9baadad7",
+    "rank": 3,
+    "title": "阿里巴巴开源 Qwen4-35B-A3B：单任务成本 0.55 美元，约比前代便宜 6 倍",
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "开源生态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 82.9,
+    "sourceCount": 1,
+    "latestAt": "2026-12-04T10:17:36.000Z",
+    "summary": "阿里 Qwen 团队发布开源模型 Qwen4-35B-A3B，采用旗舰 Qwen4-Max 架构，350 亿参数中仅激活 30 亿，并支持图像处理。据 Artificial Analysis 评测，它是 1500 亿参数以下最智能的模型，单任务成本约 0.55 美元，比 Qwen3.8-27B 便宜约 6 倍。模型权重可在 Ollama、vLLM 和 SGLang 上本地运行。",
+    "items": [
+      {
+        "id": "aihot-20261204-the-decoder-2c52a5a4",
+        "title": "阿里巴巴开源 Qwen4-35B-A3B：单任务成本 0.55 美元，约比前代便宜 6 倍",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T10:17:36.000Z",
+        "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+        "score": 86
+      }
+    ]
+  },
+  {
+    "id": "hot-a5aaa316",
+    "rank": 4,
+    "title": "Meta 将未标注 AI 内容移出 Instagram 推荐，合成虚拟网红涌入平台",
+    "industry": "AI",
+    "topics": [
+      "平台政策",
+      "AI治理",
+      "内容生态",
+      "模型发布"
+    ],
+    "heatScore": 82.6,
+    "sourceCount": 1,
+    "latestAt": "2026-12-04T11:38:39.000Z",
+    "summary": "Meta 宣布把未标注的逼真 AI 生成内容排除出 Instagram 推荐系统，并将标注要求扩展至 AI 生成图片。屡次违规者的整个账号主页将被移出推荐，Meta 同时承认其自有检测技术容易出错。",
+    "items": [
+      {
+        "id": "aihot-20261204-the-decoder-cd32e9d7",
+        "title": "Meta 将未标注 AI 内容移出 Instagram 推荐，合成虚拟网红涌入平台",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T11:38:39.000Z",
+        "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-806666f2",
+    "rank": 5,
     "title": "阿里开源Qwen4系列首款模型Qwen4-35B-A3B 单显卡可跑",
     "industry": "金融与政策",
     "topics": [
@@ -68,7 +146,7 @@
       "科技",
       "A股"
     ],
-    "heatScore": 84.5,
+    "heatScore": 82.2,
     "sourceCount": 1,
     "latestAt": "2026-12-04T08:50:00.000Z",
     "summary": "阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，量化版单显卡即可流畅运行。新模型基于Qwen4新一代架构打造，原生支持多模态理解与百万上下文，在智能水平增强的同时进一步提升推理速度。这为开发者和企业在本地构建AI应用提供了新的高效选择。",
@@ -84,8 +162,60 @@
     ]
   },
   {
+    "id": "hot-0ba8361a",
+    "rank": 6,
+    "title": "据报道，OpenAI 营收较自身预测低近 20%，正值潜在 IPO 前夕",
+    "industry": "AI",
+    "topics": [
+      "市场与商业",
+      "行业动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 82,
+    "sourceCount": 1,
+    "latestAt": "2026-12-04T11:23:35.000Z",
+    "summary": "据报道，OpenAI 营收较内部预测低近 20%，年化营收停滞在 500 亿美元，主要因 GPT-6.2 发布表现疲软。与此同时，竞争对手 Anthropic 在 IPO 中募资 810 亿美元。这一营收缺口正值 OpenAI 考虑 IPO 之际。",
+    "items": [
+      {
+        "id": "aihot-20261204-the-decoder-49133d55",
+        "title": "据报道，OpenAI 营收较自身预测低近 20%，正值潜在 IPO 前夕",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T11:23:35.000Z",
+        "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-fa002e3b",
+    "rank": 7,
+    "title": "比特币囤币大户Metaplanet考虑减持 拟出售约15%的持仓",
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "heatScore": 81.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-04T11:38:22.000Z",
+    "summary": "全球第二大专注囤积比特币的公司Metaplanet表示，考虑出售约15%的比特币持仓以改善财务状况。该公司同时放弃年底前持有10万枚比特币的目标。",
+    "items": [
+      {
+        "id": "aihot-20261204-sina-finance-7dbd2ac1",
+        "title": "比特币囤币大户Metaplanet考虑减持 拟出售约15%的持仓",
+        "source": "新浪财经 · 实时滚动",
+        "publishedAt": "2026-12-04T11:38:22.000Z",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqim5121997.shtml",
+        "score": 78
+      }
+    ]
+  },
+  {
     "id": "hot-0bcbf059",
-    "rank": 3,
+    "rank": 8,
     "title": "特斯拉董事长：正与SpaceX就合并条款磋商 存在破裂可能",
     "industry": "金融与政策",
     "topics": [
@@ -94,7 +224,7 @@
       "市场动态",
       "A股"
     ],
-    "heatScore": 82.7,
+    "heatScore": 80.5,
     "sourceCount": 1,
     "latestAt": "2026-12-04T07:51:35.000Z",
     "summary": "特斯拉董事长表示，公司正与SpaceX董事会就一项3.6万亿美元的巨型合并交易推进条款磋商，该交易若达成将整合埃隆·马斯克旗下商业帝国。其同时提醒，这桩合并谈判存在破裂可能。",
@@ -111,7 +241,7 @@
   },
   {
     "id": "hot-4d9a1c1b",
-    "rank": 4,
+    "rank": 9,
     "title": "经合组织上调2026年全球经济增速预期至3.2%",
     "industry": "金融与政策",
     "topics": [
@@ -120,7 +250,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 79.9,
+    "heatScore": 77.7,
     "sourceCount": 1,
     "latestAt": "2026-12-04T10:01:07.000Z",
     "summary": "经济合作与发展组织4日发布最新经济展望报告，将2026年全球经济增速预期由今年9月预测的2.9%上调至3.2%。2027年增速预期同步由3%上调至3.3%。",
@@ -137,7 +267,7 @@
   },
   {
     "id": "hot-b9bd95e7",
-    "rank": 5,
+    "rank": 10,
     "title": "23/5 美股交易模式如何重塑金融市场",
     "industry": "金融与政策",
     "topics": [
@@ -145,7 +275,7 @@
       "市场动态",
       "宏观"
     ],
-    "heatScore": 78.7,
+    "heatScore": 76.5,
     "sourceCount": 1,
     "latestAt": "2026-12-04T10:00:27.000Z",
     "summary": "彭博分析美股 23/5（每天23小时、每周5天）交易模式可能如何重塑金融市场。多年来美股交易绝大部分集中在大型交易所的日间时段，纽交所与纳斯达克虽提供盘后交易，但成交普遍清淡。文章探讨这种近全天候交易对市场格局的潜在影响。",
@@ -162,7 +292,7 @@
   },
   {
     "id": "hot-aa672f19",
-    "rank": 6,
+    "rank": 11,
     "title": "印度央行加息50个基点至6%，警示全球多重风险",
     "industry": "金融与政策",
     "topics": [
@@ -171,7 +301,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 77.7,
+    "heatScore": 75.6,
     "sourceCount": 1,
     "latestAt": "2026-12-04T06:09:49.000Z",
     "summary": "印度储备银行（RBI）宣布将基准利率上调50个基点至6%，以在经济增长强劲的背景下应对高企通胀。行长Sanjay Malhotra同时警示全球多重逆风，包括主要经济体货币紧缩、市场波动、地缘政治紧张、高债券收益率、贸易不确定性及AI驱动的金融风险。",
@@ -188,7 +318,7 @@
   },
   {
     "id": "hot-e6c2d702",
-    "rank": 7,
+    "rank": 12,
     "title": "AI进步威胁加密货币安全根基 比特币跌至两年低点",
     "industry": "金融与政策",
     "topics": [
@@ -197,7 +327,7 @@
       "市场动态",
       "A股"
     ],
-    "heatScore": 77.2,
+    "heatScore": 75.1,
     "sourceCount": 1,
     "latestAt": "2026-12-04T07:51:21.000Z",
     "summary": "美国情报官员与全球大型科技公司紧急呼吁升级数字防护系统后，比特币周四重挫至两年低点，市场担忧AI技术进步动摇加密货币赖以立足的数学基础。此前在AI辅助下，密码学领域已出现一系列新发现，其中一些尚未公开。过去一年比特币未能成为市场动荡时期的避风港，AI已取代加密货币成为这个时代最具代表性的科技交易。",
@@ -214,7 +344,7 @@
   },
   {
     "id": "hot-b1c265cd",
-    "rank": 8,
+    "rank": 13,
     "title": "恒瑞医药氟唑帕利胶囊获批新增前列腺癌适应症",
     "industry": "金融与政策",
     "topics": [
@@ -223,7 +353,7 @@
       "港股",
       "宏观"
     ],
-    "heatScore": 77.1,
+    "heatScore": 75,
     "sourceCount": 1,
     "latestAt": "2026-12-04T08:48:31.000Z",
     "summary": "恒瑞医药公告，国家药监局批准其1类创新药氟唑帕利胶囊新增前列腺癌领域首个适应症。该药联合阿比特龙和泼尼松或泼尼松龙，用于治疗同源重组修复基因突变（HRRm）的转移性去势抵抗性前列腺癌（mCRPC）成人患者。",
@@ -240,7 +370,7 @@
   },
   {
     "id": "hot-8acc9b35",
-    "rank": 9,
+    "rank": 14,
     "title": "经合组织预计美联储还将加息两次，随后于2028年降息",
     "industry": "金融与政策",
     "topics": [
@@ -249,7 +379,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 76.4,
+    "heatScore": 74.3,
     "sourceCount": 1,
     "latestAt": "2026-12-04T10:01:28.000Z",
     "summary": "经合组织预计美联储还将加息两次，随后将于2028年降息。该预测给出了其对美联储利率路径的最新判断，可作跟踪全球货币政策走向的参考。",
@@ -266,7 +396,7 @@
   },
   {
     "id": "hot-2e994943",
-    "rank": 10,
+    "rank": 15,
     "title": "监管规范银行间债券市场参与者交易行为 禁止借远程控制软件、虚拟机等让渡交易权限",
     "industry": "金融与政策",
     "topics": [
@@ -275,7 +405,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 76,
+    "heatScore": 73.9,
     "sourceCount": 1,
     "latestAt": "2026-12-04T07:47:50.000Z",
     "summary": "监管部门规范银行间债券市场参与者交易行为，禁止机构借远程控制软件、虚拟机等技术工具让渡询价与交易权限。近期部分机构借此规避合规管理，监管已关注到这一现象。",
@@ -292,7 +422,7 @@
   },
   {
     "id": "hot-8485f2e1",
-    "rank": 11,
+    "rank": 16,
     "title": "印度央行拟允许银行发行新债券以缓解资金压力",
     "industry": "金融与政策",
     "topics": [
@@ -301,7 +431,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 74.5,
+    "heatScore": 72.5,
     "sourceCount": 1,
     "latestAt": "2026-12-04T07:06:59.000Z",
     "summary": "印度央行（RBI）周五提议，允许银行为一般业务需求而非特定用途发行债券，以缓解存款增长放缓带来的资金紧张。该提案旨在帮助银行扩大融资，放宽了此前发债须对应特定需求的限制。",
@@ -318,7 +448,7 @@
   },
   {
     "id": "hot-99e12f9f",
-    "rank": 12,
+    "rank": 17,
     "title": "俄罗斯拟对非生产企业实施液化石油气出口禁令",
     "industry": "金融与政策",
     "topics": [
@@ -327,7 +457,7 @@
       "市场政策",
       "A股"
     ],
-    "heatScore": 74.3,
+    "heatScore": 72.3,
     "sourceCount": 1,
     "latestAt": "2026-12-04T08:49:33.000Z",
     "summary": "俄罗斯能源部已拟定方案，拟禁止非液化石油气生产企业出口该产品，以遏制对外转售行为。据媒体援引俄能源部新闻部门消息，该方案主要针对非生产企业从事的出口活动。",
@@ -344,7 +474,7 @@
   },
   {
     "id": "hot-d1a57fc7",
-    "rank": 13,
+    "rank": 18,
     "title": "欧盟对中国和新加坡产可持续航空燃料发起反倾销调查",
     "industry": "金融与政策",
     "topics": [
@@ -353,7 +483,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 74.1,
+    "heatScore": 72.1,
     "sourceCount": 1,
     "latestAt": "2026-12-04T04:11:25.000Z",
     "summary": "欧盟委员会11月27日发布公告，应欧盟行业协会10月15日提交的申请，对原产于中国和新加坡的可持续航空燃料发起反倾销调查。涉案产品为碳足迹低于传统化石航空燃料的可再生原料制成品，涵盖纯形态和混合形态。本案倾销调查期为2025年7月1日至2026年6月30日，损害调查期为2023年1月1日至倾销调查期结束。",
@@ -378,7 +508,7 @@
   },
   {
     "id": "hot-97ee18f8",
-    "rank": 14,
+    "rank": 19,
     "title": "黄仁勋累计接受美国国会问询约15小时 英伟达回应",
     "industry": "金融与政策",
     "topics": [
@@ -387,7 +517,7 @@
       "半导体",
       "A股"
     ],
-    "heatScore": 72.8,
+    "heatScore": 70.8,
     "sourceCount": 1,
     "latestAt": "2026-12-04T06:34:12.000Z",
     "summary": "英伟达12月4日回应界面新闻称，黄仁勋本周接受美国国会问询总时长约15小时，公司总法律顾问Tim Teter另提供了10小时证词。英伟达表示，黄仁勋在问询中称公司始终遵守出口管制法规，并已采取多项新举措。",
@@ -404,7 +534,7 @@
   },
   {
     "id": "hot-b3ef3245",
-    "rank": 15,
+    "rank": 20,
     "title": "瑞银重申英矽智能\"买入\"评级，目标价下调至66港元",
     "industry": "金融与政策",
     "topics": [
@@ -413,7 +543,7 @@
       "AI制药",
       "A股"
     ],
-    "heatScore": 72.5,
+    "heatScore": 70.5,
     "sourceCount": 1,
     "latestAt": "2026-12-04T06:35:08.000Z",
     "summary": "瑞银发布研报，重申英矽智能（03696）\"买入\"评级，将目标价由77港元下调至66港元。瑞银表示，基于AIDD领域竞争加剧，对英矽智能的收入增长及长期利润率预测更趋保守。",
@@ -433,135 +563,6 @@
         "publishedAt": "2026-12-04T06:35:08.000Z",
         "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-04/doc-inkaxxmn9698257.shtml",
         "score": 58
-      }
-    ]
-  },
-  {
-    "id": "hot-b13869f2",
-    "rank": 16,
-    "title": "巴菲特曾挡住激进投资者，如今伯克希尔董事会严阵以待迎接新威胁",
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场动态",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 72.4,
-    "sourceCount": 1,
-    "latestAt": "2026-12-04T10:06:17.000Z",
-    "summary": "伯克希尔董事会正严阵以待应对激进投资者带来的新威胁，首席执行官格雷格·阿贝尔将要面对不再包容伯克希尔独特模式的投资者群体。这些投资者一旦股票跑输大盘，会更愿意直接表达不满，而巴菲特过去曾替公司挡住此类压力。",
-    "items": [
-      {
-        "id": "aihot-20261204-sina-finance-79d5c1ff",
-        "title": "巴菲特曾挡住激进投资者，如今伯克希尔董事会严阵以待迎接新威胁",
-        "source": "新浪财经 · 实时滚动",
-        "publishedAt": "2026-12-04T10:06:17.000Z",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayize9784550.shtml",
-        "score": 65
-      }
-    ]
-  },
-  {
-    "id": "hot-6e26696c",
-    "rank": 17,
-    "title": "印度央行超预期加息50个基点，通胀压力促出手",
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "央行政策",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 71.9,
-    "sourceCount": 1,
-    "latestAt": "2026-12-04T04:54:48.000Z",
-    "summary": "印度央行宣布加息50个基点，幅度超出市场预期，直接背景是通胀持续高企。印度10月零售通胀达6.09%，多位经济学家预计这一高位将维持至2027年年中。",
-    "items": [
-      {
-        "id": "aihot-20261204-cnbc-markets-a4610b7f",
-        "title": "印度央行超预期加息50个基点，通胀压力促出手",
-        "source": "CNBC Markets",
-        "publishedAt": "2026-12-04T04:54:48.000Z",
-        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-        "score": 84
-      }
-    ]
-  },
-  {
-    "id": "hot-72d1a54f",
-    "rank": 18,
-    "title": "Bot 热潮推动 Cognition 估值至 780 亿美元，Baseten 达 300 亿美元",
-    "industry": "AI",
-    "topics": [
-      "市场与融资",
-      "行业动态",
-      "Agent 智能体",
-      "基础设施"
-    ],
-    "heatScore": 71.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-04T04:47:10.000Z",
-    "summary": "Devin 开发商 Cognition 估值达 780 亿美元，其推理服务商 Baseten 估值达 300 亿美元，两家公司合计融资超 60 亿美元。智能体（Bot）热潮是本轮估值攀升的主要驱动力，凸显市场对 AI 编程智能体与推理基础设施的持续押注。",
-    "items": [
-      {
-        "id": "aihot-20261204-latent-space-6fba1a71",
-        "title": "Bot 热潮推动 Cognition 估值至 780 亿美元，Baseten 达 300 亿美元",
-        "source": "Latent Space",
-        "publishedAt": "2026-12-04T04:47:10.000Z",
-        "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-        "score": 84
-      }
-    ]
-  },
-  {
-    "id": "hot-bb27610b",
-    "rank": 19,
-    "title": "1.72万亿被动基金调仓，沪深300电子权重骤升2.13%",
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "市场政策"
-    ],
-    "heatScore": 71.2,
-    "sourceCount": 1,
-    "latestAt": "2026-12-04T06:32:42.000Z",
-    "summary": "1.72万亿元被动基金迎来调仓，沪深300指数中电子板块权重骤升2.13%。本轮调整涉及万亿级指数跟踪资金，电子板块在沪深300中的配置权重显著提升。",
-    "items": [
-      {
-        "id": "aihot-20261204-gnews-ashare-10e49418",
-        "title": "1.72万亿被动基金调仓，沪深300电子权重骤升2.13%",
-        "source": "Google News · A股市场",
-        "publishedAt": "2026-12-04T06:32:42.000Z",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tZGhMcE5lVlROZks4N0lXQktodkNiR1FDVGQ4M1BDeG9ZMExJN0hmLTZaelpYcHBzU09ReWxvMjlGSjVxaUliU2daRm5pcDNEdnpteUo3TktnTkRv?oc=5",
-        "score": 76
-      }
-    ]
-  },
-  {
-    "id": "hot-f6ef8072",
-    "rank": 20,
-    "title": "我国牵头制定！IEC正式发布核电安全仪控冷却剂泄漏探测国际标准",
-    "industry": "金融与政策",
-    "topics": [
-      "政策动态",
-      "A股",
-      "国内快讯",
-      "港股"
-    ],
-    "heatScore": 70.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-04T06:35:13.000Z",
-    "summary": "国际电工委员会（IEC）正式发布由我国牵头制定的《核电厂安全重要仪表和控制系统冷却剂系统泄漏探测》国际标准，由我国专家担任项目负责人。该标准联合法国、美国、德国、俄罗斯、韩国等多国核电专家共同完成，是我国在核电安全仪控国际标准化领域取得的又一项重要成果。",
-    "items": [
-      {
-        "id": "aihot-20261204-eastmoney-724-89314759",
-        "title": "我国牵头制定！IEC正式发布核电安全仪控冷却剂泄漏探测国际标准",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-04T06:35:13.000Z",
-        "url": "https://finance.eastmoney.com/a/202612043947607022.html",
-        "score": 75
       }
     ]
   }
