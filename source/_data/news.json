@@ -2719,6 +2719,40 @@
     "context": "日元持续走弱背景下的干预预期与美日态度，是当前外汇市场高度关注的敏感变量。"
   },
   {
+    "id": "aihot-20261205-openai-news-fa64fe07",
+    "title": "OpenAI 与 Anthropic 就密码学最新进展发布联合声明",
+    "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI 与 Anthropic 发布联合声明，指出当前互联网在用的部分密码学存在弱点，并支持加快采用 NIST 的后量子密码标准。两家明确表示 NIST 的后量子标准不受相关进展影响。",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI News",
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "fetchedAt": "2026-12-05T18:31:01.229Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "网络安全",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "OpenAI",
+      "Anthropic",
+      "密码学",
+      "后量子密码"
+    ],
+    "context": "两大头部 AI 实验室就全球网络安全基础罕见联合发声，其表态或直接影响业界密码标准迁移节奏。",
+    "contentHtml": "<p><span>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</span></p><p><span>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in </span><a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\"><span>its December 2 announcement</span>⁠<span>(opens in a new window)</span></a><span>.</span></p><p><span>We strongly support the </span><a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\"><span>government’s call</span>⁠<span>(opens in a new window)</span></a><span> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to </span><a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\"><span>Anthropic’s recent papers on lattice cryptography</span>⁠<span>(opens in a new window)</span></a><span>.</span></p><p><span>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.</span></p><p><span>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser </span><a href=\"https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk\"><span>wrote this week</span>⁠<span>(opens in a new window)</span></a><span>, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. </span><span>Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</span></p>",
+    "contentHtmlZh": "<p><span>近几个月来，OpenAI 和 Anthropic 的研究人员在测试未发布模型时，分别发现了保护互联网的某些密码学中存在的弱点。这些弱点存在于底层数学原理之中，且一直存在。这些发现不影响 NIST 的后量子密码标准，也不会对公众构成迫在眉睫的威胁。</span></p><p><span>我们已及时向美国政府报告了这些弱点，并自那时起与其密切合作，包括就披露内容及披露时机进行紧密磋商，同时强调必须负责任且迅速地采取行动。政府在其</span></p>"
+  },
+  {
     "id": "aihot-20261205-bair-1180e578",
     "title": "伯克利 BAIR 发布 FantasticML 基准：48 项专家验证任务评估 LLM 的 ML 研究能力",
     "originalTitle": "Fantastic ML Discoveries and Where to Find Them",
@@ -4633,40 +4667,6 @@
       "人文故事"
     ],
     "context": "一起偶然事故摧毁多年积累的珍本古籍，个体命运的无常转折引发社区广泛关注。"
-  },
-  {
-    "id": "aihot-20261204-the-decoder-ca494aa5",
-    "title": "阿里巴巴Qwen3.8-27B成为Hugging Face最受欢迎模型",
-    "originalTitle": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-    "author": "Jonathan Kemper",
-    "summary": "阿里巴巴Qwen3.8-27B登顶Hugging Face平台最受欢迎模型，点赞数前五中有三个来自中国。Hugging Face秋季报告同时显示，开源模型在基准测试上仍落后专有模型2至5个月；9月每七个新仓库中有一个由编码智能体创建，机器人数据集上传速度达到去年的15倍。",
-    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-04T17:12:56.000Z",
-    "fetchedAt": "2026-12-04T17:21:11.376Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "开源生态",
-      "行业动态",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Qwen",
-      "Hugging Face",
-      "开源模型",
-      "阿里巴巴"
-    ],
-    "context": "中国开源模型在Hugging Face社区影响力持续攀升，秋季报告数据折射出开源生态与智能体应用的最新走向。",
-    "contentHtml": "<p><strong>Qwen3.8-27B drew more than 13,000 likes in its first month, a Hugging Face record. The platform's fall report puts open models two to five months behind proprietary systems on benchmarks and tracks a surge in coding agents and robotics data.</strong></p><p>Alibaba's <a href=\"https://the-decoder.com/alibabas-qwen-team-releases-qwen-3-8-models-with-open-weights-under-the-apache-2-0-license/\">Qwen3.8-27B</a> has drawn nearly 19,000 likes since its August release, and three of Hugging Face's five most-liked models now come from China, according to its <a href=\"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\">fall State of Open Source report</a>.</p><p>One model has stayed near the top for almost two years. <a href=\"https://the-decoder.com/black-forest-labs-flux-1-merges-text-to-image-generation-with-image-editing-in-one-model/\">Flux.1-dev</a>, an image model from Freiburg-based Black Forest Labs, ranked first or second in all four snapshots in the report. Hugging Face credits updates and announcements such as <a href=\"https://the-decoder.com/flux-3-generates-videos-with-native-audio-up-to-20-seconds-long-a-first-for-black-forest-labs/\">Flux 3</a> with drawing fresh attention to the original repository, and only Qwen and Google models have more derivatives than those from Black Forest Labs. Nearly all Flux derivatives are adapters, small add-ons for customizing image styles.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-02-most-liked-models.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-02-most-liked-models.jpg\" alt=\"Rankings of the five most-liked Hugging Face models in January 2025, January 2026, August 2026, and October 2026, each with country of origin.\" width=\"1024\" height=\"768\"></a><figcaption>Qwen3.8-27B led the October ranking. | <span>Image: Hugging Face</span></figcaption></figure><h2>Open models come close on coding but lag on research</h2><p>On the independent <a href=\"https://deepswe.datacurve.ai/\">DeepSWE software development benchmark</a>, Z.ai's <a href=\"https://the-decoder.com/zhipu-ai-releases-glm-5-3-claims-its-the-strongest-open-weights-coding-model/\">GLM-5.3</a> and Moonshot AI's <a href=\"https://the-decoder.com/kimis-open-model-k3-nears-gpt-5-6-sol-and-fable-5-while-signaling-the-end-of-super-cheap-chinese-ai/\">Kimi K3</a> solve nearly as many tasks as <a href=\"https://the-decoder.com/anthropic-releases-claude-fable-5-and-mythos-5-with-major-gains-in-coding-and-science/\">Claude Fable 5</a>, and GLM-5.3 costs about 70 percent less per task.</p><p>Research is a different story. In October, Artificial Analysis <a href=\"https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5+\">added research tests</a> that account for a quarter of its Intelligence Index score, and on those tests the best open models earn just over half as many points as <a href=\"https://the-decoder.com/claude-opus-5-5-matches-fable-5-1-at-40-percent-lower-cost-as-anthropic-promises-to-fix-claudish-writing/\">Claude Opus 5.5</a>.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-01-composite-leaderboard.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-01-composite-leaderboard.jpg\" alt=\"Scatter plot from AI World showing overall AI model scores by release date from April 2025 to October 2026, with open models in blue and proprietary models in red.\" width=\"1118\" height=\"658\"></a><figcaption>Open models such as Kimi K3.1 Pro reach scores that leading proprietary models posted months earlier. | <span>Image: Hugging Face</span></figcaption></figure><p>Other estimates vary with the comparison. Earlier this year, Epoch AI found that Chinese models, nearly all of them open, <a href=\"https://the-decoder.com/china-captured-the-global-lead-in-open-weight-ai-development-during-2025-stanford-analysis-shows/\">trailed US models by seven months on average</a>. In July, the UK AI Security Institute put the <a href=\"https://the-decoder.com/open-weight-models-now-match-frontier-cyber-performance-from-just-four-months-ago-at-a-fraction-of-the-cost/\">gap in cyber capabilities between open and frontier models at four to seven months</a>, down from six to ten months in 2025. New <a href=\"https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/\">US restrictions on Chinese AI developers</a> could slow further gains.</p><h2>Coding agents created one in seven new repositories in September</h2><p>Claude Code created the most repositories among coding agents in September, followed by Codex. Agents are also shaping what developers build, with agent tools and MCP servers now accounting for about a fifth of new Spaces, Hugging Face's small web apps, up from 3 percent in 2024. Together they make up the largest category of new Spaces.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-03-agent-repos.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-03-agent-repos.jpg\" alt=\"Stacked bar chart showing repositories created by AI agents per week from April through September 2026, broken down by Claude Code, Codex, Cursor CLI, Antigravity, and other agents.\" width=\"580\" height=\"491\"></a><figcaption>Claude Code accounted for 36 percent of agent-created repositories from April through September. | <span>Image: Hugging Face</span></figcaption></figure><p>OpenRouter data shows that agent software such as OpenClaw and Hermes sends about a third of its requests to open models, with low-cost flash models from DeepSeek and Z.ai being the most popular choices.</p><h2>Robotics dataset uploads reach 15 times last year's monthly pace</h2><p>Robotics rose from 40th among Hugging Face's dataset categories in 2022 to second in 2026, behind only text generation, and thousands of people now record data with their own robots.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-05-robotics-datasets.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-05-robotics-datasets.jpg\" alt=\"Bar chart showing new robotics datasets per month on Hugging Face from 2023 through November 2026, split by LeRobot format and other formats, with a line for the cumulative total.\" width=\"1800\" height=\"893\"></a><figcaption>The report tracks fields including medicine, mathematics, and Earth observation. | <span>Image: Hugging Face</span></figcaption></figure><p>Scientific data uploads grew as well. From January through November, researchers shared about 4.4 times as many datasets as in the same period in 2025.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-06-science-datasets.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-06-science-datasets.jpg\" alt=\"Stacked bar chart showing new scientific datasets per quarter from 2023 through 2026, broken down by fields including medicine, mathematics, and Earth observation.\" width=\"579\" height=\"686\"></a><figcaption>From January through the end of November 2026, researchers uploaded about 4.4 times as many scientific datasets as during the same period in 2025. | <span>Image: Hugging Face</span></figcaption></figure><h2>Nvidia leads in training hardware as its Hugging Face deal faces review</h2><p>Nvidia chips trained 41.6 percent of the roughly 3,600 most-downloaded models on Hugging Face. About half the models don't disclose their training hardware, but Nvidia leads by a wide margin among those that do. Its <a href=\"https://the-decoder.com/nvidias-open-weight-nemotron-3-5-lightning-prioritizes-speed-over-maximum-intelligence/\">Nemotron 3.5 Lightning</a> was also the most-downloaded Western model released this fall.</p><figure><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/hugging-face-open-source-07-training-hardware.jpg\" alt=\"Area chart showing from 2022 through Q3 2026 the share of the roughly 3,600 most-downloaded Hugging Face models trained on Nvidia chips, other chips, or undisclosed hardware.\" width=\"1800\" height=\"1028\"><figcaption>The chart separates models trained on Nvidia chips from those trained on other or undisclosed hardware. | <span>Image: Hugging Face</span></figcaption></figure><p>The report makes no mention of Nvidia's pending acquisition of Hugging Face. The chipmaker <a href=\"https://the-decoder.com/nvidia-buys-the-front-door-to-open-ai-as-closed-labs-increasingly-design-their-own-silicon/\">announced the roughly $12.9 billion deal</a> in September and expects it to close in the first half of 2027. CEO Jensen Huang has pledged that Hugging Face will remain open to all hardware vendors and that developers will be able to train and run models without Nvidia chips, but the <a href=\"https://the-decoder.com/us-antitrust-regulators-are-scrutinizing-nvidias-hugging-face-deal-and-sales-practices/\">US Justice Department is reviewing</a> whether control of a major AI distribution platform would let Nvidia harm competitors.</p>"
   },
   {
     "id": "aihot-20261204-hacker-news-top-7140004a",
