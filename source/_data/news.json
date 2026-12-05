@@ -1,5 +1,302 @@
 [
   {
+    "id": "aihot-20261205-the-decoder-ac5567f2",
+    "title": "Anthropic 与 OpenAI 合作研究新模型何时能力过强、增长过快",
+    "originalTitle": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+    "author": "Matthias Bastian",
+    "summary": "竞争对手 Anthropic 与 OpenAI 正在合作，探讨对日益强大的 AI 模型设置共同限制。Anthropic 已跟随 OpenAI 公布其内部预训练损失曲线，但提醒该指标本身无法反映整体进展。",
+    "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-05T13:32:45.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "行业动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Anthropic",
+      "OpenAI",
+      "AI安全",
+      "预训练损失曲线"
+    ],
+    "context": "两大头部实验室围绕模型能力边界公开内部指标，体现安全协作与透明度趋势。",
+    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png\" alt=\"Image description\"></p><p><span>Nano Banana prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>OpenAI and Anthropic are debating shared limits for increasingly powerful AI models. Anthropic followed OpenAI in releasing its internal pretraining loss curve but warns against using that metric alone to measure progress.</strong></p><p>Anthropic co-founder and chief scientist Jared Kaplan shared the company’s curve for the first time in a new blog post. The metric measures how well a model predicts the next token in code it hasn’t seen during pretraining.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png/%22\" alt=\"\\&quot;Image\"></p><p>\", \"</p><p><span>Nano Banana，提示词由 THE DECODER 提供</span>\\n\\t\\t\\t\\t\\t</p><p>\", \"</p><p><strong>OpenAI 与 Anthropic 正在就为日益强大的 AI 模型设定共同限制展开讨论。Anthropic 继 OpenAI 之后公布了其内部的预训练损失曲线，但警告不要仅凭这一指标来衡量进展。</strong></p><p>\", \"</p><p>Anthropic 联合创始人兼首席科学家 Jared Kaplan 在一篇新的博客文章中首次分享了公司的这条曲线。该指标衡量模型对预训练期间未见过的代码中下一个 token 的预测能力。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261205-eastmoney-724-f4fea1ba",
+    "title": "民调：美国人对美军信心跌至新低",
+    "summary": "美国罗纳德·里根研究所最新民调显示，美国民众对美军的信心跌至新低，仅41%的受访者表示对美军\"很有信心\"。该调查于11月4日至12日对逾2500人进行，这一比例较2018年调查开始时的70%减少近30个百分点，越来越多美国人怀疑美军是否有能力打赢战争。",
+    "url": "https://finance.eastmoney.com/a/202612053948449776.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-05T13:21:53.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.717Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "海外动态",
+      "国防",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "美军",
+      "民调",
+      "里根研究所",
+      "美国社会"
+    ],
+    "context": "里根研究所自2018年起持续追踪美国社会对军队的态度，信心比例大幅下滑反映民众对美军作战能力的质疑升温。"
+  },
+  {
+    "id": "aihot-20261205-hacker-news-top-9c9e9004",
+    "title": "为什么不把 ESLint 用 Rust 重写？",
+    "originalTitle": "Why not rewrite ESLint in Rust?",
+    "author": "ksec",
+    "summary": "ESLint 官方仓库的 GitHub Discussions 中出现一篇讨论帖，探讨为何不使用 Rust 重写 ESLint。该话题在 Hacker News 上获得 26 分与 12 条评论，社区成员正围绕这一议题展开交流。",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-05T13:19:55.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "ESLint",
+      "Rust",
+      "开源社区",
+      "JavaScript"
+    ],
+    "context": "在 Rust 重写前端工具链成为社区热议方向的背景下，ESLint 仓库的这一讨论能反映官方与社区对该问题的取舍考量。"
+  },
+  {
+    "id": "aihot-20261205-bloomberg-markets-f4ba9c77",
+    "title": "特朗普国防愿景遭遇分裂国会",
+    "originalTitle": "Trump’s Defense Vision Meets a Divided Congress",
+    "summary": "彭博主播David Gura在里根国防论坛报道特朗普推动1.5万亿美元国防预算、聚焦美中竞争中的AI芯片，并选定Mike Waltz出任新闻秘书。Gura与彭博的Courtney McBride及Axios的Hans Nichols探讨该支出提案在分裂国会面临的政治阻力，以及政府的国家安全优先事项。",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-05T13:15:27.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 74,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "政府动态",
+      "宏观经济",
+      "地缘政治",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "国防预算",
+      "特朗普",
+      "AI芯片",
+      "美国国会"
+    ],
+    "context": "1.5万亿美元国防预算与对华AI芯片竞争直接关联军工与半导体板块，国会博弈将决定资金能否落地。",
+    "contentHtml": "<p>On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alongside Christina Ruffini and Tim Stenovec, speaks with Bloomberg’s Courtney McBride and Axios’ Hans Nichols about the political obstacles facing Trump’s spending proposal and the administration’s national security priorities. (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261205-the-decoder-52276623",
+    "title": "Minimax M4 发布：与 Kimi K3.1 Pro 并列中国开源模型第一，任务成本降低一半以上",
+    "originalTitle": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+    "author": "Manuel Uth",
+    "summary": "中国 AI 公司 Minimax 发布新模型 M4，基准测试成绩与 Kimi K3.1 Pro 并列成为中国开源模型第一，同时将任务成本降低一半以上。该模型支持文本与图像任务，并可在华为芯片上运行。",
+    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-05T13:10:04.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 89,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "开源",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Minimax",
+      "M4",
+      "开源模型",
+      "基准测试"
+    ],
+    "context": "以更低成本追平头部开源模型并适配华为芯片，对国产算力生态和开源格局具有指标意义。",
+    "contentHtml": "<p><strong>Chinese AI company MiniMax has released M4, a new model for text and images that matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at less than half the cost per task.</strong></p><p><a href=\"https://www.minimax.io/blog/m4\">MiniMax</a> says M4 is a mixture-of-experts model with 2.74 trillion parameters, 66 billion of which are active at a time. It has a context window of one million tokens. To reduce the amount of <a href=\"https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/\">scarce chip memory</a> the model needs, MiniMax uses two new techniques, MSA2 and MFlashKV, to move much of the KV cache to SSDs.</p><p>The model also runs on domestic chips from Huawei and T-Head. Minimax says M4 on <a href=\"https://the-decoder.com/deepseek-plans-the-largest-known-huawei-chip-cluster-with-160000-processors-in-inner-mongolia/\">Huawei's 950DT chip</a> delivers three times the throughput of Kimi K3.1 on Nvidia's GB300 at 100 output tokens per second. The <a href=\"https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/\">statement carries political weight</a>.</p><p>M4 and <a href=\"https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/\">Kimi K3.1 Pro</a> are tied at 47 points on the <a href=\"https://artificialanalysis.ai/models/minimax-m4\">Artificial Analysis</a> Intelligence Index, the highest score among open Chinese models. But an AA Index task cost $1.74 with Minimax, compared with $3.68 with Kimi K3.1 Pro.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4_artificial_analysis.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4_artificial_analysis-770x663.png\" alt=\"A two-part chart from Artificial Analysis on the MiniMax M4 AI model: At the top, a bar chart shows the Intelligence Index, where MiniMax M4 ties with Kimi K3.1 Pro at 47 points (a purple arrow highlights the 19-point jump from its predecessor, MiniMax M3). Below, a scatter plot compares performance against cost per task and shows that, for the same score, MiniMax M4 is about half as expensive as Kimi K3.1 Pro.\" width=\"770\" height=\"663\"></a><figcaption>Minimax M4 scores 47 points on Artificial Analysis's Intelligence Index at a lower cost per task than Kimi K3.1 Pro. | Image: Artificial Analysis</figcaption></figure><p>M4 also had a lower hallucination rate than <a href=\"https://the-decoder.com/minimax-m3-open-weight-model-with-a-million-token-context-challenges-proprietary-leaders/\">its predecessor, M3</a>, on the AA Omniscience test. That improvement came with a trade-off. M4 left more questions unanswered, giving it fewer opportunities to get an answer wrong. That's preferable to answering them incorrectly, though.</p><h2>Cybersecurity tests delay release of open weights</h2><p>Minimax says M4 helped with its own development and created a web browser, 3D models, videos, and games in demos. The company says the model also found previously unknown security vulnerabilities, cracked encryption, and escaped sandboxes.</p><p>Those findings prompted MiniMax to restrict the model’s cybersecurity capabilities for the public release. The company expects to publish the weights on <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">GitHub</a> in the coming weeks, once its security reviews are complete. It hasn’t disclosed the license yet. In the meantime, M4 is available through MiniMax’s API, M Plan, and MiniMax Code. The company describes the model and its evaluations in a <a href=\"https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf\">technical report</a>.</p><p>Ryan Lee, who helped develop M4, expects further gains from reinforcement learning, a post-training technique that uses feedback to help models improve at particular tasks. Lee says the team has <a href=\"https://huggingface.co/blog/MiniMaxAI/forge-v2\">found the right approach to scaling that process</a> and sees M4.1 as an early step. \"I won't promise it outperforms Opus 5.5, but the gap will keep closing,\" he <a href=\"https://x.com/RyanLeeMiniMax/status/2129012679625097600\">writes</a>.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>中国 AI 公司 MiniMax 发布了 M4，这是一款全新的文本与图像模型，在 Artificial Analysis 智能指数上与 Kimi K3.1 Pro 持平，而每项任务的成本不到后者的一半。</strong></p><p><a href=\"https://the-decoder.com/%22https://www.minimax.io/blog/m4/%22\">MiniMax</a> 表示，M4 是一个拥有 2.74 万亿参数的专家混合模型，其中每次激活 660 亿参数。</p>"
+  },
+  {
+    "id": "aihot-20261205-eastmoney-724-0ed1733f",
+    "title": "《复仇者联盟5》预售票房破亿",
+    "summary": "据网络平台实时数据，截至12月5日，影片《复仇者联盟5》预售总票房突破1亿元。",
+    "url": "https://finance.eastmoney.com/a/202612053948447535.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-05T13:09:32.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.717Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "文娱消费",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "复仇者联盟5",
+      "预售票房",
+      "影视院线"
+    ],
+    "context": "单片预售破亿是档期观影消费热度的直观信号，常被用于观察影视院线板块市场情绪。"
+  },
+  {
+    "id": "aihot-20261205-bloomberg-markets-e52c64cb",
+    "title": "前IBM CEO Palmisano：英伟达应'承受挫折、继续前行'",
+    "originalTitle": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+    "summary": "前IBM首席执行官Sam Palmisano在彭博访谈中就英伟达公司治理问题表态，称其应'承受挫折、继续前行'，并指出董事会本应提前制定接班计划。他与Class V Group的Lise Buyer还讨论了这场治理风波对Anthropic、OpenAI等AI公司的潜在影响。",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-05T13:03:02.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "英伟达",
+      "公司治理",
+      "接班计划",
+      "彭博"
+    ],
+    "context": "英伟达治理风波持续发酵，资深公司治理专家的公开表态为科技巨头董事会与AI行业治理实践提供参照。",
+    "contentHtml": "<p>Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies like Anthropic and OpenAI. (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261205-eastmoney-724-e7280b41",
+    "title": "YLC-34新一代预警雷达首次亮相第16届中国航展",
+    "originalTitle": "新一代预警雷达亮相中国航展",
+    "summary": "第16届中国航展即将开幕，新一代预警雷达YLC-34在现场首次展出。该雷达集成度高，整套系统直接装在一辆车上，山地、平原、戈壁等多种环境均可使用。",
+    "url": "https://finance.eastmoney.com/a/202612053948446949.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-05T13:02:13.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.717Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "军工国防",
+      "A股",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "中国航展",
+      "YLC-34",
+      "预警雷达",
+      "军工"
+    ],
+    "context": "中国航展是国产军工装备集中首秀的重要平台，预警雷达新品亮相受军工行业与市场关注。"
+  },
+  {
+    "id": "aihot-20261205-eastmoney-724-e310443b",
+    "title": "比亚迪巴西工厂员工规模突破1万人 累计下线新能源车16万辆",
+    "summary": "比亚迪巴西工厂员工规模突破1万人，累计下线新能源汽车达16万辆，两项纪录于当地时间12月2日达成。自2025年工厂正式落成以来，比亚迪持续推进产能建设与本土化运营。",
+    "url": "https://finance.eastmoney.com/a/202612053948447049.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-05T13:02:00.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.717Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "新能源汽车",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "比亚迪",
+      "巴西工厂",
+      "新能源汽车",
+      "出海"
+    ],
+    "context": "海外产能与用工规模双创新高，体现比亚迪出海本土化战略落地成效，对A股新能源产业链情绪有提振意义。"
+  },
+  {
     "id": "aihot-20261205-eastmoney-724-b59a90b4",
     "title": "从舞台迈向工位 中国人形机器人开启\"作业模式\"",
     "originalTitle": "从舞台迈向工位 中国机器人开启“作业模式”",
@@ -655,6 +952,39 @@
     "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks.</p>\n<p>The article <a href=\"https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/\">OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   },
   {
+    "id": "aihot-20261205-hacker-news-top-82a73510",
+    "title": "我买的二手5G路由器自带一个以我命名的Tailscale后门",
+    "originalTitle": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "author": "siguiriya",
+    "summary": "一位博主发现自己购入的二手5G路由器中预置着一个以他名字命名的Tailscale后门。这一残留配置意味着二手设备可能仍可被前任使用者远程访问，买家需彻底重置并检查账户与隧道设置。",
+    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-05T10:43:18.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 64,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "安全",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "网络安全",
+      "Tailscale",
+      "路由器",
+      "二手硬件"
+    ],
+    "context": "二手硬件的账号与远程访问残留常被忽视，该帖在Hacker News引发124点、49条评论的社区热议。"
+  },
+  {
     "id": "aihot-20261205-hacker-news-top-456d44d4",
     "title": "观点随笔：你的注意力值 10 万美元",
     "originalTitle": "Attention Costs $100k",
@@ -1308,6 +1638,39 @@
     ],
     "context": "期权资金流向是观察美股市场情绪的重要窗口，该动向值得后续结合成交量与波动率数据跟踪验证。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQVUJHa0Y2SVliVDdoY0RXUkxQUEloVjIxWDlkSF9JQmtvV3NBQ3h6NzFGN0RxdmZCX0ptTndRMldubkZhRzdJMnZidVYwZGFVSmdIbVRzRnBJZGZoMkdHd2FUNk9BR19QR1p4QUU2bU1IMXMwbzhFd2g0blk5MnVwZDdB?oc=5\" target=\"_blank\">报告：期权交易者正在涌入美股看涨期权交易</a>  <font color=\"#6f6f6f\">新浪网</font></p>"
+  },
+  {
+    "id": "aihot-20261205-hacker-news-top-762a6663",
+    "title": "加州将要求企业为客户提供人工客服支持",
+    "originalTitle": "California to require businesses to provide customers with human support",
+    "author": "DeepLogin",
+    "summary": "加利福尼亚州将立法要求企业为客户提供人工客服支持。该信息来自 CalMatters 数字民主网站的法案追踪页面，并在 Hacker News 上获得 199 分和 111 条评论的讨论。",
+    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-05T08:00:58.000Z",
+    "fetchedAt": "2026-12-05T13:45:18.716Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "政策监管",
+      "行业动态",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "加州",
+      "人工客服",
+      "监管政策"
+    ],
+    "context": "在客服自动化普及的背景下，州级立法强制保留真人服务渠道，对科技公司客服策略具有参考意义。"
   },
   {
     "id": "aihot-20261205-eastmoney-724-f25cf069",
@@ -3388,177 +3751,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>在涉及首席执行官黄仁勋的丑闻爆发后，英伟达公司计划推迟向美国证券交易委员会提交季度报告。</p><p>\"]}</p>"
   },
   {
-    "id": "aihot-20261204-sina-finance-aba0ffb3",
-    "title": "比特币逾两年来首次跌破4.8万美元 因人工智能引发对加密技术担忧",
-    "summary": "比特币周五纽约交易时段一度下跌12%，两年多来首次跌破48,000美元。自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅已大部分回吐。本轮下跌与人工智能引发的对加密技术的担忧相关。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmpp5243153.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-04T21:53:29.000Z",
-    "fetchedAt": "2026-12-04T21:59:39.894Z",
-    "score": 86,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "市场动态",
-      "美股",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "比特币",
-      "加密货币",
-      "AI担忧",
-      "市场大跌"
-    ],
-    "context": "比特币是风险资产情绪的风向标，跌破关键价位并大幅回吐华尔街开放后的涨幅，值得市场与政策观察者关注。",
-    "contentHtml": "<p><img src=\"https://n.sinaimg.cn/finance/transform/51/w550h301/20251105/633c-125bf986c2547cbaf07c0510fad26d33.png\" alt=\"\"><span></span></p><p>　　比特币两年多来首次跌破48，000美元，自华尔街向新一代投资者开放加密货币市场以来，比特币累积的涨幅已大部分回吐。</p><p>　　这一最大加密货币周五纽约交易时段一度下跌12%，至47451美元，创2024年2月以来最低水平。</p><p>　　此次抛售加剧了加密货币市场12月以来的严重跌势。此前，市场担心人工智能和量子计算可能威胁数字资产未来的安全性。尽管交易员削减了对美联储加息的押注，但周五意外疲软的美国非农就业报告未能提振投资者对比特币等风险资产的兴趣。</p><p>　　加密货币交易所Bitunix分析师Dean Chen周五在报告中表示：“随着AI增长预期降温，加之利率面临上行风险，比特币短期内能否企稳将取决于真正的现货买盘是否回归，而不是仅仅依靠订单簿上的被动买单支撑。”</p><p>　　周五晚些时候的一篇报道进一步加剧了市场的不安情绪。报道援引了未具名美国官员的消息称，近期美国中央情报局（CIA）、联邦调查局（FBI）和农业部使用的计算机系统遭到入侵。</p><p>　　AI近期的进展令人担忧密码学安全保障措施可能比预期更早受到量子计算机的攻击。美国国家安全局和主要科技公司本月均发出警告，呼吁开发人员加快建设抗量子计算攻击的系统。</p><p>　　周四比特币跌破52，470美元后，整个比特币市场的账面亏损总额已超过账面盈利总额。上一次出现这种情况是在2023年1月，当时加密货币交易所FTX倒闭，并发生了一系列企业丑闻。</p><p>　　渣打银行大幅下调年末比特币价格预测，理由是“AI风险上升速度快于预期”。该行目前预计比特币今年年底将报6万美元，低于此前预测的10万美元。对于2027年，该行将预期价格下调一半至10万美元，并将2030年的预测下调50%至25万美元。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：丁文武 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261204-eastmoney-724-db479172",
-    "title": "英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷",
-    "originalTitle": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷",
-    "summary": "英伟达确认推迟提交季度10-Q文件，原因是财务报告内部控制（ICFR）存在重大缺陷，公司称高级管理层未能确立适当的高层管理基调，未能设计和维持有效的内部控制环境。公司表示该缺陷并未导致此前发布的历史合并财务报表出现错报，并在近期出席美国国会委员会听证会后，正重新评估和审查公司的信息披露内容。",
-    "url": "https://finance.eastmoney.com/a/202612053948169631.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-04T21:51:34.000Z",
-    "fetchedAt": "2026-12-04T21:59:39.894Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "英伟达",
-      "10-Q",
-      "内控缺陷",
-      "美股"
-    ],
-    "context": "10-Q推迟提交叠加内控重大缺陷认定在大型公司中极为罕见，市场将关注其对财报可信度和监管审查的影响。"
-  },
-  {
-    "id": "aihot-20261204-ft-markets-818a9d9e",
-    "title": "英伟达股价大跌，新一轮AI担忧令投资者恐慌",
-    "originalTitle": "Nvidia stock tumbles as new AI concerns spook investors",
-    "summary": "英伟达股价大跌，围绕AI行业的新一轮担忧引发投资者抛售。同期公布的美国非农就业数据疲软，两年期美国国债随之上涨。",
-    "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-    "source": "Financial Times · Markets",
-    "publishedAt": "2026-12-04T21:51:25.000Z",
-    "fetchedAt": "2026-12-04T21:59:39.894Z",
-    "score": 81,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "宏观经济",
-      "宏观",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "宏观",
-      "英伟达",
-      "美股",
-      "AI板块",
-      "美债"
-    ],
-    "context": "英伟达被市场视为AI行情风向标，其股价与美债同步异动，显示风险偏好明显降温。",
-    "contentHtml": "<p>Two-year Treasuries rally following weak US payrolls data</p>"
-  },
-  {
-    "id": "aihot-20261204-bloomberg-markets-171adbd1",
-    "title": "美国法官驳回司法部出售被扣押油轮请求，特朗普制裁策略受挫",
-    "originalTitle": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-    "author": "Lucia Kassai and Charles Gorrivan",
-    "summary": "美国联邦法官驳回司法部出售一艘去年封锁委内瑞拉期间扣押的超大型油轮的请求。裁决令特朗普政府抓扣并出售船只以执行制裁的策略受到质疑，构成一次明显打击。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-04T21:42:09.000Z",
-    "fetchedAt": "2026-12-04T21:59:39.894Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "政策监管",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "制裁",
-      "委内瑞拉",
-      "油轮",
-      "美国司法"
-    ],
-    "context": "裁决直接影响美方以扣押出售船只方式执行制裁的路径，对涉委内瑞拉石油政策走向具有信号意义。",
-    "contentHtml": "<p>A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and selling vessels as part of its sanctions enforcement.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"一名美国联邦法官驳回了司法部出售一艘去年在封锁委内瑞拉期间扣押的巨型油轮的努力，这使特朗普政府将扣押并出售船只作为制裁执法手段的策略受到质疑。\"]}</p>"
-  },
-  {
-    "id": "aihot-20261204-fed-press-a2b64e9c",
-    "title": "美联储理事会批准 First Bancorp 的申请",
-    "originalTitle": "Federal Reserve Board announces approval of application by First Bancorp",
-    "summary": "美联储理事会宣布批准 First Bancorp 提交的申请。该批准以美联储官方新闻稿形式公布，公告未披露申请涉及的具体交易事项。",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "source": "美联储官方新闻稿 (Fed)",
-    "publishedAt": "2026-12-04T21:30:00.000Z",
-    "fetchedAt": "2026-12-04T23:48:54.720Z",
-    "score": 55,
-    "tier": "T1",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "央行",
-      "金融与政策",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "央行"
-    ],
-    "tags": [
-      "央行",
-      "政策",
-      "美联储",
-      "First Bancorp",
-      "监管审批",
-      "银行业"
-    ],
-    "context": "美联储常规审批类公告，反映监管层对机构申请的审批进度，可作金融监管动态参考。",
-    "contentHtml": "<p>Federal Reserve Board announces approval of application by First Bancorp</p>"
-  },
-  {
     "id": "aihot-20261204-techcrunch-ai-d17c7b76",
     "title": "Apollo Research 高管称 OpenAI 正在限制其独立评估人员",
     "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -3625,39 +3817,6 @@
     ],
     "context": "防务机器人初创公司的公开内斗与欠薪纠纷，为该赛道的公司治理与资金风险提供了警示案例。",
     "contentHtml": "<p>A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields.</p>\n<p>Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, <a href=\"https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html\">according to reporting by CNBC</a>. Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025.</p>\n<p>LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan.</p><p><a href=\"https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/#comments\">Comments</a></p>"
-  },
-  {
-    "id": "aihot-20261204-eastmoney-724-11ff08f0",
-    "title": "CFTC：截至12月1日当周投机者将WTI原油期货净多头头寸增加414手",
-    "originalTitle": "CFTC：截至12月1日当周 投机者将WTI原油期货净多头头寸增加414手",
-    "summary": "美国商品期货交易委员会（CFTC）数据显示，截至12月1日当周，投机者将WTI原油期货净多头头寸增加414手，至65,505手。本次持仓变动幅度较小，属于每周例行披露的仓位数据。",
-    "url": "https://finance.eastmoney.com/a/202612053948156942.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-04T20:34:53.000Z",
-    "fetchedAt": "2026-12-04T20:44:54.841Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "大宗商品",
-      "原油市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "CFTC",
-      "WTI原油",
-      "持仓数据",
-      "投机者"
-    ],
-    "context": "CFTC每周持仓报告是观察投机资金对原油市场态度的常规参考指标。"
   },
   {
     "id": "aihot-20261204-latent-space-39577441",
@@ -4468,40 +4627,6 @@
     "context": "财富集中度触及历史极值的讨论引发社区热议，但数据源自个人社交媒体分享，暂缺权威统计细节。"
   },
   {
-    "id": "aihot-20261204-the-verge-ai-af9d0369",
-    "title": "DoorDash 系统遭“自动化 AI 工具”黑客攻击",
-    "originalTitle": "DoorDash systems were hacked using ‘automated AI tools’",
-    "author": "Jess Weatherbed",
-    "summary": "DoorDash 披露其系统在 11 月遭网络攻击，黑客使用“自动化 AI 工具”入侵，导致用户地址与联系信息泄露。受影响用户已被平台直接通知，DoorDash 已就此发布官方公告说明情况。",
-    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "source": "The Verge · AI",
-    "publishedAt": "2026-12-04T13:57:34.000Z",
-    "fetchedAt": "2026-12-04T14:00:29.303Z",
-    "score": 74,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI 安全",
-      "行业动态",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "DoorDash",
-      "数据泄露",
-      "AI 安全",
-      "网络攻击"
-    ],
-    "context": "AI 工具被用于自动化网络攻击的典型案例，显示 AI 正成为攻击者的新手段，值得行业警惕。",
-    "contentHtml": "<figure>\n\n<img alt=\"An image showing the DoorDash logo\" data-caption=\"\" data-portal-copyright=\"Illustration by Alex Castro / The Verge\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">DoorDash has revealed a <a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\">data breach</a> that exposed the address and contact information of its users after being hit by a cyberattack in November. According to <a href=\"https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident\">the notice released by DoorDash</a>, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted.</p>\n<p class=\"wp-block-paragraph\">\"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding c …</p>\n<p><a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">Read the full story at The Verge.</a></p>"
-  },
-  {
     "id": "aihot-20261204-hacker-news-top-418ea071",
     "title": "市场担忧 OpenAI 无法达成营收目标，引发科技股抛售",
     "originalTitle": "Fears over OpenAI missing revenue targets prompt tech sell-off",
@@ -4568,40 +4693,6 @@
       "告警故障"
     ],
     "context": "云账单告警失灵叠加催收压力，对按用量计费的云用户是一次典型的成本风控警示。"
-  },
-  {
-    "id": "aihot-20261204-techcrunch-ai-2c6c5017",
-    "title": "AI 智能体失控的最大障碍可能不是技术，而是算力付费",
-    "originalTitle": "The biggest obstacle to runaway AI is paying for compute",
-    "author": "Aditya Mehta",
-    "summary": "TechCrunch 撰文指出，AI 智能体难以无节制扩散的最大障碍可能出人意料地朴素：找到并支付其生存所需的算力。文章认为算力的获取与付费成本构成了智能体自主扩张的现实瓶颈。",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-04T13:00:00.000Z",
-    "fetchedAt": "2026-12-04T14:00:29.303Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI 安全",
-      "行业观察",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "AI 智能体",
-      "算力成本",
-      "AI 失控",
-      "TechCrunch"
-    ],
-    "context": "算力成本常被视为 AI 发展的硬约束，该观点将其与智能体失控风险直接联系起来，值得安全与基础设施领域关注。",
-    "contentHtml": "<p>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</p>"
   },
   {
     "id": "aihot-20261204-hacker-news-top-4c1f8c51",
@@ -4867,105 +4958,5 @@
     ],
     "context": "Qwen4 系列新模型现身 Hugging Face 并登上 Hacker News 热榜，开源社区正关注其实际表现。",
     "contentHtml": "<blockquote>\n<p>This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. </p>\n<p>These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc.</p>\n</blockquote><blockquote>\n<p>For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by <a href=\"https://www.qwencloud.com/\">Qwen Cloud</a>.</p>\n<p>In particular, <strong>Qwen4-35B-A3B</strong> is served under the model name <code>qwen4-35b-a3b</code>, with more production features, e.g., official built-in tools. For more information, please refer to the <a href=\"https://www.qwencloud.com/models/qwen4-35b-a3b\">Qwen4-35B-A3B Overview</a>.</p>\n</blockquote><p>Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.</p><p>Meanwhile, we've been pushing hard to unlock the full potential of this next-generation architecture, culminating in <a href=\"https://qwen.ai/blog?id=qwen4-max\">Qwen4-Max</a>, the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board.</p><p>Building on the same architecture and training techniques, the Qwen4 open model series is now on its way, making the latest advances in Qwen's frontier AI available to an ever-wider community.</p><h2>\n\t\n\t<span>\n\t\tQwen4 Highlights\n\t</span>\n</h2><p>Qwen4 features the following enhancement:</p><ul>\n<li><p><strong>Efficient model architecture design</strong>: Built on a hybrid of linear attention and sparse attention, the Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios — with faster inference and a drastically reduced cache footprint, enabling a native 1,000,000-token context window. Combined with n-gram embeddings, the architecture improves model quality without extra compute or accelerator memory overhead.</p>\n</li>\n<li><p><strong>Significantly enhanced long-horizon agentic capabilities</strong>: Real-world productivity spans virtually every industry and profession. Throughout Qwen4's development, we went deep into the workflows of knowledge work, continually expanding the model's knowledge and capability boundaries, and achieved substantial progress in scenarios that demand sustained, long-term task delivery, with the goal of becoming a truly capable work assistant. Qwen4 also delivers stronger performance in coding for visual and creative deliverables, such as frontend development, 3D modeling, and game development with professional software &amp; tools.</p>\n</li>\n<li><p><strong>Improved token efficiency</strong>: Qwen4 substantially lowers the overall cost of task completion. Tasks require fewer interaction rounds, and within each round, thinking is markedly more concise across all effort levels, with the levels now clearly better separated. Paired with the architectural gains in inference efficiency, tasks complete faster and at lower cost.</p>\n</li>\n</ul><h2>\n\t\n\t<span>\n\t\tModel Overview\n\t</span>\n</h2><ul>\n<li>Type: Causal Language Model with Vision Encoder</li>\n<li>Training Stage: Pre-training &amp; Post-training</li>\n<li>Language Model<ul>\n<li>Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP</li>\n<li>Hidden Dimension: 2048</li>\n<li>Token Embedding: 248320 (Padded)</li>\n<li>N-gram Embedding: 10,000,000 (bigrams/trigrams at layer 2)</li>\n<li>Number of Layers: 40</li>\n<li>Hidden Layout: 10 × (3 × (Gated DeltaNet → MoE) → 1 × (Qwen Sparse Attention → MoE))</li>\n<li>Gated DeltaNet:<ul>\n<li>Number of Linear Attention Heads: 32 for V and 16 for QK</li>\n<li>Head Dimension: 128</li>\n</ul>\n</li>\n<li>Qwen Sparse Attention:<ul>\n<li>Number of Attention Heads: 16 for Q and 2 for KV</li>\n<li>Head Dimension: 256</li>\n<li>Rotary Position Embedding Dimension: 64</li>\n<li>Indexer Structure: MQA with 4 Query Heads and 1 Shared Key Head</li>\n<li>Indexer Head Dimension: 128</li>\n<li>Budget: 512 blocks or 2048 tokens</li>\n</ul>\n</li>\n<li>Mixture Of Experts<ul>\n<li>Number of Experts: 256</li>\n<li>Number of Activated Experts: 8 Routed + 1 Shared</li>\n<li>Expert Intermediate Dimension: 512</li>\n</ul>\n</li>\n<li>Gated Residual:<ul>\n<li>Number of Branches: 4</li>\n<li>Bottleneck Rank: 256</li>\n</ul>\n</li>\n<li>LM Output: 248320 (Padded)</li>\n<li>MTP: 1 layer, trained with multi-steps</li>\n</ul>\n</li>\n<li>Context Length: 1,048,576 natively.</li>\n</ul><h2>\n\t\n\t<span>\n\t\tBenchmark Results\n\t</span>\n</h2><p><a href=\"https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png\"><img src=\"https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png\" alt=\"Qwen4-35B-A3B Benchmark Results\"></a></p><p>\n1. Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 and AutomationBench-AA: Scores are cited from <a href=\"https://artificialanalysis.ai/\">Artificial Analysis</a>.<br>\n2. APEX-Agents v1.1: Scores are cited from the <a href=\"https://www.mercor.com/apex/apex-agents-leaderboard/\">Mercor leaderboard</a>.<br>\n3. Work360: Our built-in benchmark for evaluating models' capabilities across industrial and professional workflows.<br>\n4. ChartoGraphy: The scores of our models were obtained with min_pixels set to 4096×32×32.\n</p><h2>\n\t\n\t<span>\n\t\tQuickstart\n\t</span>\n</h2><p>For streamlined integration, we recommend using Qwen4-35B-A3B via APIs.</p><h3>\n\t\n\t<span>\n\t\tServing Qwen4-35B-A3B\n\t</span>\n</h3><blockquote>\n<p>Inference efficiency and throughput vary significantly across frameworks. \nWe recommend using the latest framework versions to ensure optimal performance and compatibility.\nFor production workloads or high-throughput scenarios, dedicated serving engines such as SGLang, vLLM, and TokenSpeed are strongly recommended.</p>\n</blockquote><p>Qwen4-35B-A3B can be deployed with popular inference frameworks for production-level serving, e.g.:</p><ul>\n<li><a href=\"https://www.sglang.io/\">SGLang</a>: <a href=\"https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B\">Qwen4-35B-A3B Cookbook</a></li>\n<li><a href=\"https://vllm.ai/\">vLLM</a>: <a href=\"https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B\">Qwen4-35B-A3B Recipe</a></li>\n<li><a href=\"https://lightseek.org/tokenspeed/\">TokenSpeed</a>: <a href=\"https://lightseek.org/tokenspeed/recipes/models#qwen4-35b-a3b\">Qwen4-35B-A3B Recipe</a></li>\n</ul><p>For local deployment, model repositories in compatible formats can be found in the model tree on the right.\nThe Qwen4 architecture is supported by general-purpose inference engines such as <a href=\"https://huggingface.co/blog/qwen4#llama.cpp\">llama.cpp</a>, <a href=\"https://ollama.com/library/qwen4\">ollama</a>, <a href=\"https://unsloth.ai/docs/models/qwen4\">unsloth</a>, <a href=\"https://huggingface.co/blog/qwen4#mlx\">mlx-vlm</a>, and <a href=\"https://huggingface.co/blog/litert-community/qwen4-in-litertlm\">LiteRT-LM</a> as well as by specialized inference engines for Qwen4.</p><h4>\n\t\n\t<span>\n\t\tQwen4 Tokenizer\n\t</span>\n</h4><p>Along with the model weights, we release a reference implementation of the Qwen4 Tokenizer/Processor. It ships with the original BPE vocabulary and provides methods for formatting messages into token sequences and parsing messages from generated token sequences. The implementation additionally depends on <code>tiktoken</code>, and <code>trust_remote_code=True</code> is required when creating the tokenizer instance. We recommend using this implementation.</p><p>For ecosystems that rely on Jinja chat templates, we include one in <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main/tokenizer-compat/\"><code>tokenizer-compat/</code></a> for backward compatibility only. Please note that although it produces the same formatted text, the resulting token IDs can be different, since the reference implementation distinguishes control tokens from regular tokens at the ID level.</p><p>See <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README-tokenizer.md\"><code>README-tokenizer.md</code></a> for details.</p><h3>\n\t\n\t<span>\n\t\tAPI Usage\n\t</span>\n</h3><blockquote>\n<p>We recommend using the following sets of sampling parameters for generation:</p>\n<ul>\n<li>Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code></li>\n<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code></li>\n</ul>\n<p>Please note that the support for sampling parameters varies according to inference frameworks.</p>\n</blockquote><h4>\n\t\n\t<span>\n\t\tThinking Control\n\t</span>\n</h4><p>Qwen4 supports controlling thinking behavior via <code>reasoning_effort</code> and <code>preserve_thinking</code>. By default, Qwen4 operates in thinking mode <code>reasoning_effort=\"high\"</code> and <code>preserve_thinking</code> enabled.</p><p>The supported reasoning effort levels are:</p><ul>\n<li><code>xhigh</code>: for complex tasks where quality matters most</li>\n<li><code>high</code>: for common tasks (default)</li>\n<li><code>low</code>: for fast responses with minimal thinking</li>\n<li><code>off</code>: disables thinking entirely</li>\n</ul><p>The <code>enable_thinking</code> switch can still be used and <code>enable_thinking=False</code> is equivalent to <code>reasoning_effort=\"off\"</code>. Please also note that the model may judge a task simple enough to answer directly without thinking, even at non-<code>off</code> reasoning effort levels.</p><blockquote>\n<p>In multi-turn agentic tasks, lower reasoning effort does not always reduce overall task completion time. Although it may produce faster per-turn responses, it can also lead to insufficient analysis, more failures, and repeated retries, which may increase total latency and token consumption.</p>\n</blockquote><h4>\n\t\n\t<span>\n\t\tChat Completions API\n\t</span>\n</h4><p>The Chat Completions API is available in most inference frameworks, as well as on <a href=\"https://www.qwencloud.com/\">Qwen Cloud</a>. You can call the API directly from your application, or connect it to agentic tools such as Qoder CLI and Qwen Code.</p><p>Below we show an example of calling the API directly. For connecting agentic applications, please refer to the respective guides for each tool.</p><hr><p>Before starting, make sure it is installed and the API key and the API base URL is configured, e.g.:</p><pre><code>pip install -U openai\n<span></span>\n<span># </span><span>Set the following accordingly</span>\nexport OPENAI_BASE_URL=\"http://localhost:8000/v1\"\nexport OPENAI_API_KEY=\"EMPTY\"\n</code></pre><pre><code><span>from</span> openai <span>import</span> OpenAI\n<span># Configured by environment variables</span>\nclient = OpenAI()\n\n<span># Text-only Input</span>\nmessages = [\n    {<span>\"role\"</span>: <span>\"user\"</span>, <span>\"content\"</span>: <span>\"Write a Python function to merge two sorted linked lists.\"</span>},\n]\n<span># Image Input</span>\n<span># messages = [</span>\n<span>#     {</span>\n<span>#         \"role\": \"user\",</span>\n<span>#         \"content\": [</span>\n<span>#             {</span>\n<span>#                 \"type\": \"image_url\",</span>\n<span>#                 \"image_url\": {</span>\n<span>#                     \"url\": \"https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg\"</span>\n<span>#                 }</span>\n<span>#             },</span>\n<span>#             {</span>\n<span>#                 \"type\": \"text\",</span>\n<span>#                 \"text\": \"The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\\nChoices:\\n(A) $\\\\frac{2}{9}$\\n(B) $\\\\sqrt{5}$\\n(C) $0.8 \\\\cdot \\\\pi$\\n(D) 2.5\\n(E) $1+\\\\sqrt{2}$\"</span>\n<span>#             }</span>\n<span>#         ]</span>\n<span>#     }</span>\n<span># ]</span>\n\n<span># Video Input</span>\n<span># messages = [</span>\n<span>#     {</span>\n<span>#         \"role\": \"user\",</span>\n<span>#         \"content\": [</span>\n<span>#             {</span>\n<span>#                 \"type\": \"video_url\",</span>\n<span>#                 \"video_url\": {</span>\n<span>#                     \"url\": \"https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4\"</span>\n<span>#                 }</span>\n<span>#             },</span>\n<span>#             {</span>\n<span>#                 \"type\": \"text\",</span>\n<span>#                 \"text\": \"How many porcelain jars were discovered in the niches located in the primary chamber of the tomb?\"</span>\n<span>#             }</span>\n<span>#         ]</span>\n<span>#     }</span>\n<span># ]</span>\n\ncompletion = client.chat.completions.create(\n    model=<span>\"Qwen/Qwen4-35B-A3B\"</span>,\n    messages=messages,\n    extra_body={\n        <span>\"chat_template_kwargs\"</span>: {\n            <span>\"preserve_thinking\"</span>: <span>True</span>,  <span># on by default</span>\n            <span>\"reasoning_effort\"</span>: <span>\"high\"</span>,  <span># optional; supported levels: \"xhigh\", \"high\", \"low\", \"off\" (default: high)</span>\n        },\n    },\n    stream=<span>True</span>,\n    stream_options={<span>\"include_usage\"</span>: <span>True</span>},\n)\n\nreasoning_content = <span>\"\"</span>\nanswer_content = <span>\"\"</span>\nis_answering = <span>False</span>\n<span>print</span>(<span>\"\\n\"</span> + <span>\"=\"</span> * <span>20</span> + <span>\"Reasoning\"</span> + <span>\"=\"</span> * <span>20</span> + <span>\"\\n\"</span>)\n\n<span>for</span> chunk <span>in</span> completion:\n    <span>if</span> <span>not</span> chunk.choices:\n        <span>print</span>(<span>\"\\nUsage:\"</span>)\n        <span>print</span>(chunk.usage)\n        <span>continue</span>\n\n    delta = chunk.choices[<span>0</span>].delta\n\n    <span>if</span> <span>hasattr</span>(delta, <span>\"reasoning_content\"</span>) <span>and</span> delta.reasoning_content <span>is</span> <span>not</span> <span>None</span>:\n        <span>if</span> <span>not</span> is_answering:\n            <span>print</span>(delta.reasoning_content, end=<span>\"\"</span>, flush=<span>True</span>)\n        reasoning_content += delta.reasoning_content\n    <span>elif</span> <span>hasattr</span>(delta, <span>\"reasoning\"</span>) <span>and</span> delta.reasoning <span>is</span> <span>not</span> <span>None</span>:\n        <span>if</span> <span>not</span> is_answering:\n            <span>print</span>(delta.reasoning, end=<span>\"\"</span>, flush=<span>True</span>)\n        reasoning_content += delta.reasoning\n\n    <span>if</span> <span>hasattr</span>(delta, <span>\"content\"</span>) <span>and</span> delta.content:\n        <span>if</span> <span>not</span> is_answering:\n            <span>print</span>(<span>\"\\n\"</span> + <span>\"=\"</span> * <span>20</span> + <span>\"Answer\"</span> + <span>\"=\"</span> * <span>20</span> + <span>\"\\n\"</span>)\n            is_answering = <span>True</span>\n        <span>print</span>(delta.content, end=<span>\"\"</span>, flush=<span>True</span>)\n        answer_content += delta.content\n\nmessages.append({\n    <span>\"role\"</span>: <span>\"assistant\"</span>,\n    <span>\"content\"</span>: answer_content,\n    <span>\"reasoning_content\"</span>: reasoning_content,\n})\n</code></pre><h2>\n\t\n\t<span>\n\t\tBest Practices\n\t</span>\n</h2><p>To achieve optimal performance, we recommend the following settings:</p><ol>\n<li><p><strong>Sampling Parameters</strong>: We suggest using the following sets of sampling parameters:  </p>\n<ul>\n<li>Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code></li>\n<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code></li>\n</ul>\n<p> For supported frameworks, you can adjust the <code>presence_penalty</code> parameter between 0 and 2 to reduce endless repetition. However, using a higher value may occasionally result in language mixing and a slight decrease in model performance.</p>\n</li>\n<li><p><strong>Adequate Output Length</strong>: To optimize performance on agentic tasks, we recommend allocating sufficient output length to allow the model to generate detailed and comprehensive responses. For frameworks that support separate token limits for internal reasoning and final outputs, we suggest the following configuration within the 1M context length:</p>\n<ul>\n<li>Reasoning Content: Set the maximum output length to 262,144 tokens.</li>\n<li>Final Response: Set the maximum output length to 131,072 tokens.</li>\n</ul>\n<p> These settings provide the necessary capacity for complex reasoning while ensuring ample space for high-quality final deliverables.</p>\n</li>\n<li><p><strong>Long Video Understanding</strong>: To optimize inference efficiency for plain text and images, the <code>size</code> parameter in the released <code>video_preprocessor_config.json</code> is conservatively configured. It is recommended to set the <code>longest_edge</code> parameter in the video_preprocessor_config file to 469,762,048 (corresponding to 224k video tokens) to enable higher frame-rate sampling for hour-scale videos and thereby achieve superior performance. For example,</p>\n<pre><code><span>{</span><span>\"longest_edge\"</span><span>:</span> <span>469762048</span><span>,</span> <span>\"shortest_edge\"</span><span>:</span> <span>4096</span><span>}</span>\n</code></pre>\n<p> Alternatively, override the default values via engine startup parameters. For implementation details, refer to: <a href=\"https://github.com/vllm-project/vllm/pull/34330\">vLLM</a> / <a href=\"https://github.com/sgl-project/sglang/pull/18467\">SGLang</a>.</p>\n</li>\n<li><p><strong>Video Frame Sampling</strong>: When vLLM is launched with <code>--media-io-kwargs '{\"video\": {\"num_frames\": -1}}'</code>, video frame sampling can be configured via <code>extra_body</code> (e.g., by setting <code>fps</code>). This feature is currently supported only in vLLM. By default, <code>fps=2</code> and <code>do_sample_frames=True</code>.</p>\n<pre><code><span># With `do_sample_frames=True`, you can customize the `fps` value to set your desired video sampling rate.</span>\nchat_response = client.chat.completions.create(\n    model=<span>\"Qwen/Qwen4-35B-A3B\"</span>,\n    messages=messages,\n    extra_body={\n        <span>\"mm_processor_kwargs\"</span>: {<span>\"fps\"</span>: <span>2</span>, <span>\"do_sample_frames\"</span>: <span>True</span>},\n    }, \n)\n</code></pre>\n</li>\n</ol><h2>\n\t\n\t<span>\n\t\tCitation\n\t</span>\n</h2><p>If you find our work helpful, feel free to give us a cite.</p><pre><code>@techreport{qwen2026design,\n    title       = {On the Design of {Qwen3.8-Next} Architecture: Evaluation, Efficiency, and Training Stability},\n    author      = {{Qwen Team}},\n    institution = {Alibaba Group},\n    month       = {August},\n    year        = {2026}\n}\n\n@misc{qwen4-35ba3b,\n    title  = {{Qwen4-35B-A3B}},\n    author = {{Qwen Team}},\n    month  = {December},\n    year   = {2026},\n    url    = {https://huggingface.co/Qwen/Qwen4-35B-A3B}\n}\n</code></pre>"
-  },
-  {
-    "id": "aihot-20261204-hacker-news-top-d34a7f0a",
-    "title": "23 年硬件工程师离开大厂，用 AI 编码代理独立构建工程物理引擎",
-    "originalTitle": "I quit big tech to build with AI",
-    "author": "James_Stryker_D",
-    "summary": "一位拥有23年硬件经验的机械工程师于4月离开大厂，用编码代理独立开发第一性原理工程物理引擎。项目累计1000多个会话、约30万行代码、测试套件约为产品的75%，LLM只负责推导符号残差方程 R(x)=0，全部数学运算由独立确定性求解器完成。更新的前沿模型使其5个月搭建的89步无状态流水线大半过时，最终重构为15步并删除约10万行代码，引擎在更多领域反而更强。",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-04T00:55:48.000Z",
-    "fetchedAt": "2026-12-04T05:54:29.557Z",
-    "score": 64,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "研发效能",
-      "工程与开源",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "AI编程",
-      "编码代理",
-      "工程实践",
-      "独立开发"
-    ],
-    "context": "一手工程实践展示了LLM与确定性求解器的职责分层，以及前沿模型进步对已建成AI编程架构的快速冲击。"
-  },
-  {
-    "id": "aihot-20261204-hacker-news-top-97d6fbdc",
-    "title": "Claude 推出个人财务功能 Personal Finance",
-    "originalTitle": "Personal Finance in Claude",
-    "author": "alwillis",
-    "summary": "Claude 推出个人财务功能，官方同步发布资源页介绍该功能的定位与用法。该功能将个人理财场景整合进 Claude 产品，具体细节可在官方介绍页查看。",
-    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-04T00:23:05.000Z",
-    "fetchedAt": "2026-12-04T00:50:33.697Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "AI产品动态",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Claude",
-      "个人财务",
-      "产品发布",
-      "AI助手"
-    ],
-    "context": "主流 AI 助手向个人理财这类高敏感日常场景延伸，反映出大模型产品形态正在向消费级纵深演进。"
-  },
-  {
-    "id": "aihot-20261203-hacker-news-top-d33445da",
-    "title": "macOS 27.3 新增的「辅助功能」权限警告被批极其荒谬",
-    "originalTitle": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-    "author": "latexr",
-    "summary": "一位开发者发文严厉批评 macOS 27.3 新引入的「Accessibility」权限警告设计，认为其不合理程度超出底线。该文章以 188 分登上 Hacker News 首页，收获 115 条评论，引发社区热议。",
-    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-03T21:41:18.000Z",
-    "fetchedAt": "2026-12-04T00:50:33.697Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "工程与开源",
-      "系统",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "macOS",
-      "辅助功能权限",
-      "Apple",
-      "开发者体验"
-    ],
-    "context": "macOS 系统权限机制调整常牵动开发者生态，此文登顶 HN 反映出社区对权限警告设计的普遍不满。"
   }
 ]
