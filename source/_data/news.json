@@ -1,5 +1,74 @@
 [
   {
+    "id": "aihot-20261206-the-decoder-39c6aa9a",
+    "title": "OpenAI 模型声称否定广义庞加莱猜想，若证明成立将终结百年数学难题",
+    "originalTitle": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+    "author": "Matthias Bastian",
+    "summary": "OpenAI 的 AI 模型据报道否定了千禧年大奖难题之一的广义庞加莱猜想，其中一个证明思路已通过形式化语言 Lean 验证。Anthropic 研究员 Levent Alpöge 似乎也得到类似结果。若证明最终经得起检验，数学界跨越百年的这一章或将就此了结。",
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-06T09:57:43.000Z",
+    "fetchedAt": "2026-12-06T10:24:48.639Z",
+    "score": 92,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI for Science",
+      "前沿研究",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "庞加莱猜想",
+      "数学证明",
+      "Lean"
+    ],
+    "context": "这是 AI 模型在千禧年大奖难题上的又一重大尝试，结果尚待数学界最终确认。",
+    "contentHtml": "<p><strong>OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology.</strong> The company presents its case in <a href=\"https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\">six manuscripts dated Dec. 4</a>, including a <a href=\"https://www.alphaxiv.org/pdf/2612.exotic-four-spheres-khovanov-homology\">preprint on alphaXiv</a>.</p><p>The original Poincaré conjecture dates to 1904 and concerns three-dimensional spaces. It is one of the <a href=\"https://www.claymath.org/millennium/poincare-conjecture/\">Millennium Prize Problems</a>, with a solution by Grigori Perelman dating to the early 2000s. OpenAI’s work addresses the last open case of the generalized conjecture. If the result holds up, it would close a chapter spanning more than a century in topology, the study of spaces and how they deform, <a href=\"https://www.nature.com/articles/d41586-026-03994-0\">according to Nature</a>.</p><p>Independent review is still pending. Hamburg-based mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been <a href=\"https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/\">verified in Lean</a>, a proof assistant. Stanford mathematician Ciprian Manolescu says the work draws in part on his own research but also \"involves some new ideas.\"</p><p>Nature reports that Levent Alpöge, a researcher at OpenAI rival Anthropic, has similar results but has yet to publish them online. Alpöge is also the author of an <a href=\"https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/\">earlier proposed proof of the Riemann hypothesis</a>.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>OpenAI 称其 AI 模型证伪了光滑四维庞加莱猜想——这是拓扑学中一个长期悬而未决的难题。</strong>该公司在<a href=\"https://the-decoder.com/%22https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/%22\">12 月 4 日发布的六份手稿</a>中阐述了其论证，其中包括<a href=\"https://the-decoder.com/%22https://www.alphaxiv.org/pdf/2612.exotic-four-spheres-khovanov-homology/%22\">一篇发布在 alphaXiv 上的预印本</a>。</p><p>最初的庞加莱猜想可追溯至 1904 年，涉及的是三维空间。它是<a href=\"https://the-decoder.com/%22https://www.claymath.org/millennium/poincare-conjecture//%22\">千禧年大奖难题</a>之一，Grigori Perelman 在 2000 年代初给出了它的解答。OpenAI 的这项工作针对的是广义猜想的最后一个未决情形。据<a href=\"https://the-decoder.com/%22https://www.nature.com/articles/d41586-026-03994-0/%22\">《自然》（Nature）报道</a>，如果这一结果站得住脚，它将为拓扑学——研究空间及其形变方式的学科——中横跨一个多世纪的篇章画上句号。</p><p>独立评审尚未完成。常驻汉堡的数学家 Paul Wedrich 告诉《自然》，该团队两个论证中的一个似乎已在证明助手 Lean 中</p>"
+  },
+  {
+    "id": "aihot-20261206-the-decoder-fc0b1e58",
+    "title": "Ai2 用不到20美元搭建的迷你仿真互联网训练 DR Tulu 2 研究代理，性能超越用实时网络训练的系统",
+    "originalTitle": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+    "author": "Jonathan Kemper",
+    "summary": "Ai2 在成本仅17.52美元搭建的仿真迷你互联网搜索环境中训练出40亿参数研究代理 DR Tulu 2，无需付费商业搜索API。该代理在10项测试中的9项击败更大的开源对手，仅以微弱差距落后于参数量100倍于它的 Qwen3.5-397B。",
+    "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-06T09:47:05.000Z",
+    "fetchedAt": "2026-12-06T10:24:48.639Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究",
+      "开源模型",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Ai2",
+      "DR Tulu 2",
+      "AI研究代理",
+      "低成本训练"
+    ],
+    "context": "用廉价仿真环境替代商业搜索API训练研究型代理，展示了小模型低成本训练出高性能AI的可行路径。",
+    "contentHtml": "<p><strong>Ai2 had AI agents write practice tasks and built a search environment for training. A 4-billion-parameter agent trained this way outperformed much larger open research agents.</strong></p><p>A single training run for a research agent generates about 10 million searches. For the original DR Tulu, commercial search API fees alone came to about $5,000 per run.</p><p>The <a href=\"https://allenai.org/blog/dr-tulu2\">Allen Institute for Artificial Intelligence (Ai2)</a> trained the successor, DR Tulu 2, in a simulated search environment on its own computers. The environment cost $17.52 to build, while running the same training queries, just over 9 million in all, through a search API would've cost about $4,548.</p><p>At 4 billion parameters, DR Tulu 2 is unusually small for a research agent. Yet on nine of 10 research tests, it beat every other open research agent Ai2 compared it with, including Alibaba's 30-billion-parameter Tongyi DeepResearch. <a href=\"https://the-decoder.com/alibabas-free-qwen3-5-signals-that-chinas-open-weight-ai-race-is-far-from-slowing-down/\">Qwen3.5-397B</a> has nearly 100 times as many parameters as DR Tulu 2 but scored just 0.9 points higher on average.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-02-accuracy-vs-cost.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-02-accuracy-vs-cost.jpg\" alt=\"\" width=\"1800\" height=\"990\"></a><figcaption>DR Tulu 2 nearly matched Qwen3.5-397B's accuracy at a fraction of the cost per question. | <span>Image: Ai2</span></figcaption></figure><h2>An AI agent writes the practice tasks</h2><p>Research agents search dozens of web pages on their own and use what they find to write answers or entire reports. Most learn through reinforcement learning, trying tasks repeatedly and earning rewards for good results. That takes plenty of practice questions, rules for scoring the answers, and a search engine to practice with.</p><p>Ai2's new tool, DR-Anything, generates all three from a collection of documents and a handful of seed terms. An already-trained research agent searches the documents for facts it can support, then uses those facts to write a difficult question along with either a model answer or criteria for scoring one.</p><p>One task began with a search for physiological measurements in capybaras. The agent ran 35 searches across a collection of scientific papers, read 17 pages, and collected 75 facts from 50 documents. It wrote a question asking whether the higher body weight of capybaras in human-altered landscapes in Brazil could count as a nutritional advantage, along with 20 criteria for scoring the answer.</p><p>DR-Anything also adds pages that would turn up in a real search, since a collection containing only relevant documents would make the task too easy. The tool generates likely queries, runs each on the web, and downloads the top 10 results for each query just once. For the capybara task, 11 queries yielded 73 additional pages. After that, training runs entirely on local machines.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-04-dr-anything-diagram.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-04-dr-anything-diagram.jpg\" alt=\"\" width=\"1800\" height=\"1185\"></a><figcaption>DR-Anything turns a seed question and a document collection into a complete practice task with its own search environment. | <span>Image: Ai2</span></figcaption></figure><h2>Agents trained in simulation beat live-trained agents on the real web</h2><p>Ai2 tested the prevailing assumption that agents trained in simulation performed worse on the real web than agents trained there. The team gave both groups the same training questions, then tested both on the real web. Across three benchmarks, the agents trained in simulation averaged 38.2 points, compared with 35.4 for the live-trained agents.</p><p>Agents spent an average of 0.8 seconds per practice run waiting for search results in the simulation, compared with 186 seconds on the live web. The shorter wait let Ai2 allow up to 150 search and reading actions per task, compared with as few as 10 for some earlier open agents.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-05-sim-vs-live.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-05-sim-vs-live.jpg\" alt=\"\" width=\"1200\" height=\"540\"></a><figcaption>Agents trained in simulation performed slightly better on the real web than live-trained agents, but their search costs were a fraction as high. | <span>Image: Ai2</span></figcaption></figure><p>Ai2 chose BM25, a simple keyword search algorithm, and compared it with a newer search model that could also match results by meaning. On the real web, the agent trained with the better search engine searched only half as often as the BM25 agent and gave up on 17.4 percent of questions, compared with 5.4 percent for the BM25 agent. The researchers concluded that a harder practice environment taught agents to search more persistently.</p><h2>Ai2 needed just 100 practice questions per specialty</h2><p>Ai2 built two specialized environments alongside its general web tasks based on Wikipedia. The finance environment used mandatory filings from US companies, while the science environment used research papers. Each needed just 100 practice questions, and each improved the model's performance outside its specialty.</p><p>After finance training, for example, the model's score on the FrontierScience-Research science benchmark rose from 28.8 to 39. Ai2 wants developers and researchers to be able to train specialized research agents this way using their own documents.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-08-training-stages.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-08-training-stages.jpg\" alt=\"\" width=\"1800\" height=\"924\"></a><figcaption>Each new training environment improved the model's scores, even on tests outside the specialties it trained on. | <span>Image: Ai2</span></figcaption></figure><p>DR Tulu 2 ran 24 searches and read 26 pages to answer a research question about the ALS protein TDP-43. Its answer came in at just under 3,200 words and received a perfect score.</p><p>Search accounted for almost all of DR Tulu 2's performance. Across nine of the 10 tests, the agent averaged 48.8 points with search and just 7.9 without it, barely ahead of its base model's 6.9 points without search. A small model can <a href=\"https://the-decoder.com/sinas-open-model-vibethinker-3b-aims-to-show-reasoning-compresses-well-but-factual-knowledge-doesnt/\">pack reasoning or retrieval skills into relatively few parameters</a>, but the broad knowledge larger models bring is much harder to compress. OpenAI's <a href=\"https://the-decoder.com/gpt-6-1-sol-comes-close-to-astra-at-a-fifth-of-the-price/\">GPT-6.1 Sol</a> averaged 37.3 points even without search and 65.7 with it.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-07-with-without-search.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/dr-tulu-2-07-with-without-search.jpg\" alt=\"\" width=\"1800\" height=\"972\"></a><figcaption>DR Tulu 2 knows little on its own and relies on search for almost all of its results. Larger models, by contrast, can answer many questions from memory. | <span>Image: Ai2</span></figcaption></figure><p>Ai2 released DR Tulu 2 on <a href=\"https://huggingface.co/allenai/DR-Tulu2-4B\">Hugging Face</a> under the Apache 2.0 license as part of its “Beyond the Model” week of open research projects. The model card recommends a GPU with 24 GB of video memory for research tasks. Ai2 also published the code, training environments, and <a href=\"https://allenai.org/papers/dr-tulu2\">technical report</a>.</p><p>Google recently built <a href=\"https://blog.google/security/mirror-dimension-for-agents/\">Mirror Dimension, a simulated web for agents in Chrome</a>, where AI agents create the pages themselves. In 2025, Alibaba's Tongyi Lab <a href=\"https://the-decoder.com/zerosearch-alibaba-trains-search-assistant-in-ai-simulation/\">trained search assistants with ZeroSearch</a> without using live web search at all. One study found that <a href=\"https://the-decoder.com/ai-search-agents-often-confirm-what-they-already-know-instead-of-actually-researching-the-web/\">leading AI search agents often search the web only to confirm what they learned during training</a>. Ai2's other projects include <a href=\"https://the-decoder.com/allen-ais-sera-brings-open-coding-agents-to-private-repos-for-as-little-as-400-in-training-costs/\">SERA, which trains coding agents inexpensively on custom codebases</a>, and <a href=\"https://the-decoder.com/ai2-releases-new-robotics-models-trained-entirely-in-simulation-to-skip-real-world-data-collection/\">MolmoBot, which trains robots entirely in simulation</a>.</p>"
+  },
+  {
     "id": "aihot-20261206-eastmoney-724-7863e709",
     "title": "MiniMax闫俊杰：下一代视频模型是智能的视觉表达层",
     "originalTitle": "MiniMax闫俊杰：下一代视频模型 是智能的视觉表达层",
@@ -4886,73 +4955,5 @@
     ],
     "context": "一期覆盖 Python 版本选择策略、Datasette 生态与社区动态的技术播客节目，适合 Python 开发者关注。",
     "contentHtml": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>\n<p>I got a plug in for the <a href=\"https://donate.python.org/\">PSF annual fundraiser</a> and the <a href=\"https://us.pycon.org/2027/speaking/guidelines/\">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/psf\">psf</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>"
-  },
-  {
-    "id": "aihot-20261204-simon-willison-bc63cac6",
-    "title": "Simon Willison 介绍 Datasette Lite：用 WebAssembly 在浏览器里运行 Datasette",
-    "originalTitle": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-    "summary": "Simon Willison 在 Datasette Advent 系列第 4 天发布视频，介绍 Datasette Lite 如何借助 WebAssembly 和 Pyodide，把服务端的 Datasette Python Web 应用完整运行在浏览器中，站点为 lite.datasette.io。视频演示了该工具的实际用途，包括将 2019 年松鼠普查数据呈现在地图上；各功能选项详见 Datasette Lite 官方文档。",
-    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-04T23:34:10.000Z",
-    "fetchedAt": "2026-12-05T00:20:05.285Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "开发者工具",
-      "开源项目",
-      "工程实践",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Datasette",
-      "WebAssembly",
-      "Pyodide",
-      "浏览器"
-    ],
-    "context": "这是 Datasette 倒数日历系列的一篇工具入门内容，展示了 WebAssembly 运行完整 Python Web 应用的可行性，对数据工具开发者有参考价值。",
-    "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p>\n<p>Also features data from the <a href=\"https://2019.thesquirrelcensus.com/\">2019 Squirrel Census</a>! Here are those squirrels <a href=\"https://lite.datasette.io/?ref=main&amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;_facet=highlight_fur_color&amp;_facet=eating#map=12.5/40.78343/-73.96661\">on a map in Datasette Lite</a>.</p>\n<p>See the <a href=\"https://github.com/simonw/datasette-lite/blob/main/README.md\">Datasette Lite documentation</a> for full coverage of the different options supported by the tool.</p>\n<p><lite-youtube videoid=\"NbAp4H3FQms\" js-api=\"js-api\"\n  title=\"Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n  playlabel=\"Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>"
-  },
-  {
-    "id": "aihot-20261204-techcrunch-ai-076b9a50",
-    "title": "台积电宣布为亚利桑那州芯片工厂追加 1000 亿美元投资",
-    "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "author": "Kirsten Korosec",
-    "summary": "台积电宣布为其亚利桑那州芯片工厂追加 1000 亿美元投资，以回应市场对芯片的旺盛需求。这是台积电在此前投入基础上再度大幅加码美国建厂。",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-04T22:07:35.000Z",
-    "fetchedAt": "2026-12-05T00:20:05.285Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "半导体",
-      "产业动态",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "台积电",
-      "芯片制造",
-      "投资",
-      "半导体"
-    ],
-    "context": "芯片需求持续升温，台积电扩大美国产能的动向对全球半导体供应链格局影响重大。",
-    "contentHtml": "<p><span>In Brief</span></p><p>Posted:</p><p>2:07 PM PST · December 4, 2026</p><figure><img width=\"1024\" height=\"672\" src=\"https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?w=1024\" alt=\"\"><figcaption><strong>Image Credits:</strong>Alex Wong / Getty Images</figcaption></figure><ul>\n\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png\" alt=\"Kirsten Korosec\">\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t</ul><p>Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide.</p><p>The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory.</p><p>“Well, thank you for…the signal to me,” Wei said <a href=\"https://www.youtube.com/watch?v=1wjlJqF8XK0\">during a livestream</a>, in response to cheers at the groundbreaking ceremony following his announcement. “I mean that every time if you meet with supporters, you need to add $100 billion. That’s quite a deal. Anyway, I’m committed to build a most advanced ecosystem in the U.S.”</p><p>The buyers of those chips were also on stage, although as <a href=\"https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html\">CNBC noted</a> in its report, Nvidia CEO Jensen Huang was notably absent. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks.  </p><p>In 2020, TSMC selected Phoenix for its first advanced U.S. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to <a href=\"https://www.tsmc.com/static/abouttsmcaz/index.htm\">$265 billion</a>, according to the company. </p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><span>简讯</span></p><p>发布时间：</p><p>太平洋标准时间下午 2:07 · 2026 年 12 月 4 日</p><figure><img width=\"\\&quot;1024\\&quot;\" height=\"\\&quot;672\\&quot;\" src=\"https://techcrunch.com/%22https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?w=1024\\%22\" alt=\"\\&quot;\\&quot;\"><figcaption><strong>图片来源：</strong>Alex Wong / Getty Images</figcaption></figure><ul>\\n\\t\\t\\t\\t\\t\\t\\t\\t<li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<img src=\"https://techcrunch.com/%22https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png/%22\" alt=\"\\&quot;Kirsten\">\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t</li>\\n\\t\\t\\t\\t\\t\\t</ul><p>台积电（TSMC）首席执行官魏哲家（C.C. Wei）深知，人人都想要——渴望、觊觎、祈求——更多芯片。这家台湾芯片巨头是全球领先的先进芯片制造商，正好能满足这一需求。</p><p>该公司于周五表示，将向其位于亚利桑那州的庞大芯片制造园区追加投资 1000 亿美元，该园区目前已拥有五座工厂。这一消息是在周五第五座晶圆厂的动工仪式上宣布的。</p><p>“那么，谢谢你们……给我的这个信号，”魏哲家<a href=\"https://techcrunch.com/%22https://www.youtube.com/watch?v=1wjlJqF8XK0\\%22\">在一场直播中</a>如此说道，回应他在动工仪式上宣布这一消息后现场爆发的欢呼。“我的意思是，每次只要见到支持者，就得追加 1000 亿美元。这可是笔不小的交易。无论如何，我承诺要在美国打造最先进的生态系统。”</p><p>这些芯片的买家们也登上了舞台，不过正如 <a href=\"https://techcrunch.com/%22https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html/%22\">CNBC 在报道中指出的</a>，英伟达 CEO 黄仁勋明显缺席。苹果的蒂姆·库克（Tim Cook）、AMD CEO 苏姿丰（Lisa Su）、博通 CEO 陈福阳（Hock Tan）以及高通 CEO 安蒙（Cristiano Amon）均出席并发表了讲话</p>"
   }
 ]
