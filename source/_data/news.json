@@ -95,6 +95,40 @@
     "context": "股票型ETF申赎数据是观察“国家队”资金动向与稳市政策托底力度的重要窗口。"
   },
   {
+    "id": "aihot-20261206-the-decoder-25594b9d",
+    "title": "Pangram CEO 承认：人们对其 AI 检测器的信任超过应有程度",
+    "originalTitle": "Pangram's own CEO says people trust the AI detector more than they should",
+    "author": "Matthias Bastian",
+    "summary": "Pangram CEO Max Spero 表示其 AI 文本检测器并非完全准确，人们对该工具的信任超出了它应得的程度。公司自测显示，检测器最薄弱的环节是识别人机混合写作，分类正确率仅为 65%。由于混合写作很可能正是多数人使用 AI 的方式，这一短板尤为值得关注。",
+    "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-06T11:44:43.000Z",
+    "fetchedAt": "2026-12-06T12:48:45.628Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI检测与安全",
+      "工具与产品",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI检测",
+      "Pangram",
+      "可靠性",
+      "文本检测"
+    ],
+    "context": "检测工具厂商负责人亲自承认检测准确率存在局限，为评估 AI 文本检测可靠性提供一手参考。",
+    "contentHtml": "<p><img width=\"2048\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI.</p>\n<p>The article <a href=\"https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/\">Pangram's own CEO says people trust the AI detector more than they should</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
+  },
+  {
     "id": "aihot-20261206-eastmoney-724-20707dc0",
     "title": "沪市主板24家公司年内开展51单回购，金额上限超200亿元",
     "originalTitle": "年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”",
@@ -4936,39 +4970,5 @@
     ],
     "context": "收入增长是检验 OpenAI 巨额投入与高估值的关键指标，该数字因此备受业界关注。",
     "contentHtml": "<p>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</p>"
-  },
-  {
-    "id": "aihot-20261205-anthropic-news-f9430cb2",
-    "title": "Anthropic 与 OpenAI 就密码学最新进展发布联合声明",
-    "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "summary": "Anthropic 与 OpenAI 发布联合声明，通报密码学领域的最新进展，双方研究人员在测试未发布模型时分别发现了密码学弱点。两家公司还阐述了支持美国政府加快向后量子密码标准迁移的原因。",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "source": "Anthropic News",
-    "publishedAt": "2026-12-05T00:00:00.000Z",
-    "fetchedAt": "2026-12-05T17:48:31.930Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "前沿实验室",
-      "政策动态",
-      "模型发布"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "Anthropic",
-      "OpenAI",
-      "密码学",
-      "后量子标准"
-    ],
-    "context": "两家竞争的前沿实验室罕见就同一安全议题联合发声，涉及模型测试中的安全发现与后量子迁移。",
-    "contentHtml": "<p>In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p><p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">its December 2 announcement</a>.</p><p>We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">government’s call</a><u> </u>to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">Anthropic’s recent papers on lattice cryptography</a>.</p><p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p><p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser <a href=\"https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk\">wrote this week</a>, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>",
-    "author": "Anthropic"
   }
 ]
