@@ -1,5 +1,74 @@
 [
   {
+    "id": "aihot-20261206-the-decoder-ae9fa9ee",
+    "title": "斯坦福研究：语言模型或正构建柏拉图式的统一事实世界",
+    "originalTitle": "AI models may be building Plato's vision of one shared factual world",
+    "author": "Manuel Uth",
+    "summary": "斯坦福研究人员在不重训练模型的前提下，将内部信号在来自8个系列的12个语言模型之间相互转移。借助简单的数学变换，一个模型能使用另一模型的查找键，甚至重新访问其已存储的事实。结果支持这些被测模型共享一个紧凑、通用知识空间的假说。",
+    "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-06T11:10:17.000Z",
+    "fetchedAt": "2026-12-06T11:36:27.726Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究",
+      "模型可解释性",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "斯坦福",
+      "语言模型",
+      "可解释性",
+      "知识空间"
+    ],
+    "context": "跨家族模型的内部知识可互相打通，为研究大模型如何统一表征事实提供了新证据。",
+    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png\" alt=\"Image description\"></p><p><span>Nano Banana Pro prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>Stanford researchers transferred certain internal signals from one language model to another without retraining either model. Eventually, that could make it easier for AI models to share knowledge or help each other recall facts. For now, it's basic research.</strong></p><p>The Stanford researchers wanted to know whether one language model could use another's activation patterns. Their experiments involved 12 models from eight families, ranging in size from 1.5 billion to 27 billion parameters.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png/%22\" alt=\"\\&quot;Image\"></p><p><span>Nano Banana Pro，提示词由 THE DECODER 提供</span>\\n\\t\\t\\t\\t</p><p><strong>斯坦福大学的研究人员在不重新训练任何一个模型的情况下，将某些内部信号从一个语言模型转移到了另一个语言模型。这最终可能让 AI 模型更容易共享知识，或相互帮助回忆事实。目前，这还只是一项基础研究。</strong></p><p>这些斯坦福大学的研究人员想弄清楚，一个语言模型能否使用另一个模型的激活模式。他们的实验涉及来自八个系列的 12 个模型，参数规模从 15 亿到 270 亿不等。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261206-ft-markets-37f5c2a8",
+    "title": "EQT称美国许可制度改革或引发管道建设热潮以满足需求增长",
+    "originalTitle": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+    "summary": "美国天然气巨头EQT首席执行官表示，许可制度改革可能引发一波天然气管道建设热潮，以满足不断上升的需求。他称特朗普阻止海上风电项目的决定，是促成这一里程碑式美国许可协议的催化剂。",
+    "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-06T11:00:07.000Z",
+    "fetchedAt": "2026-12-06T11:36:27.726Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "市场政策",
+      "能源",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "EQT",
+      "天然气管道",
+      "许可改革",
+      "能源政策"
+    ],
+    "context": "天然气巨头对政策环境的判断，或影响市场对美国能源基建节奏与供需格局的预期。",
+    "contentHtml": "<p>EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal</p>"
+  },
+  {
     "id": "aihot-20261206-eastmoney-724-d4ff712d",
     "title": "Anthropic与OpenAI联合声明：加快向后量子密码迁移",
     "originalTitle": "美人工智能企业说将加快向后量子密码迁移",
@@ -3416,39 +3485,6 @@
     "context": "储能出口热销由终端市场传导至生产端满产赶工，是观察A股储能产业链景气度的重要信号。"
   },
   {
-    "id": "aihot-20261205-eastmoney-724-e514d166",
-    "title": "英欧破镜重圆难：峰会达成72项共识，英国首相吁辩论重返欧盟",
-    "originalTitle": "英欧破镜重圆难",
-    "summary": "第二次英欧峰会上，英国与欧盟宣布在贸易、碳排放、安全防务、青年交流等领域达成72项共识，欧盟委员会主席冯德莱恩称此为英欧关系的\"转折点\"。英国首相伯纳姆借此呼吁英国社会就英欧长期关系方向展开辩论，重返欧盟成为可供探讨的方向之一。这让\"脱欧、悔脱欧、再入欧\"的政治链条第一次有了现实轮廓。",
-    "url": "https://finance.eastmoney.com/a/202612063948472915.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-05T22:12:27.000Z",
-    "fetchedAt": "2026-12-05T23:39:56.551Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "国际政策",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "英欧关系",
-      "重返欧盟",
-      "国际政治",
-      "宏观"
-    ],
-    "context": "英欧关系走向牵动欧洲贸易与碳排放规则，重返欧盟议题若成真将重塑英国经济与市场格局。"
-  },
-  {
     "id": "aihot-20261205-hacker-news-top-40348898",
     "title": "RSS 依然好用",
     "originalTitle": "RSS Still Works",
@@ -4926,38 +4962,5 @@
     "context": "两家竞争的前沿实验室罕见就同一安全议题联合发声，涉及模型测试中的安全发现与后量子迁移。",
     "contentHtml": "<p>In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p><p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">its December 2 announcement</a>.</p><p>We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">government’s call</a><u> </u>to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">Anthropic’s recent papers on lattice cryptography</a>.</p><p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p><p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser <a href=\"https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk\">wrote this week</a>, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>",
     "author": "Anthropic"
-  },
-  {
-    "id": "aihot-20261204-simon-willison-7fbb5238",
-    "title": "Simon Willison 做客 Talk Python 播客：聊 Python 3.15 与 Datasette 项目",
-    "originalTitle": "Talk Python: Hello Python 3.15, now we can use 3.11",
-    "summary": "Simon Willison 做客 Michael Kennedy 主持的 Talk Python 播客，讨论了 Datasette Lite、Datasette Agent，以及他关于 Python 3.15 的发布使其可以开始使用 Python 3.11 的文章观点。节目还涵盖多个延伸话题，片尾他推介了 PSF 年度募捐活动和 PyCon US 2027 提案征集，截止日期为 12 月 19 日。",
-    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-04T23:54:46.000Z",
-    "fetchedAt": "2026-12-05T00:20:05.285Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "开发者生态",
-      "开源社区",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Simon Willison",
-      "Python",
-      "Datasette",
-      "播客"
-    ],
-    "context": "一期覆盖 Python 版本选择策略、Datasette 生态与社区动态的技术播客节目，适合 Python 开发者关注。",
-    "contentHtml": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>\n<p>I got a plug in for the <a href=\"https://donate.python.org/\">PSF annual fundraiser</a> and the <a href=\"https://us.pycon.org/2027/speaking/guidelines/\">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/psf\">psf</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>"
   }
 ]
