@@ -1,5 +1,72 @@
 [
   {
+    "id": "aihot-20261207-ft-markets-09bc4ab5",
+    "title": "华尔街开启23小时交易",
+    "originalTitle": "Wall Street begins 23-hour trading",
+    "summary": "华尔街已开启23小时交易，美股交易所的开市时间提前至亚洲清晨时段。美股每日交易窗口由此延至23小时，与亚市早间时段衔接。",
+    "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-07T06:38:20.000Z",
+    "fetchedAt": "2026-12-07T06:40:55.502Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融市场",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "美股",
+      "23小时交易",
+      "交易时段",
+      "华尔街"
+    ],
+    "context": "美股开市起点前移至亚洲清晨是交易时段机制的重大调整，对全球跨时区资产配置具有直接影响。",
+    "contentHtml": "<p>Start of US stock exchange activity moves up to Asia morning</p>"
+  },
+  {
+    "id": "aihot-20261207-ft-markets-fd94c2e0",
+    "title": "FT Markets 专栏：真正的坏消息是工资而非就业人数",
+    "originalTitle": "The real bad news is wages, not payrolls",
+    "summary": "FT Markets 专栏认为，就业数据中真正的坏消息在于工资而非就业人数，工资走势才是更需要警惕的信号。文章同时讨论了本轮市场反弹的可持续性。",
+    "url": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-07T06:30:03.000Z",
+    "fetchedAt": "2026-12-07T06:40:55.502Z",
+    "score": 58,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "市场动态",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "FT",
+      "宏观经济",
+      "就业数据",
+      "工资"
+    ],
+    "context": "就业与工资数据是研判市场走向的关键宏观信号，这一视角为解读最新数据提供了不同角度。",
+    "contentHtml": "<p>Plus, the sustainability of the market recovery</p>"
+  },
+  {
     "id": "aihot-20261207-sina-finance-413919d2",
     "title": "谷歌、OpenAI和Anthropic应美国国家安全局要求暂停AI密码学研究",
     "summary": "谷歌、OpenAI和Anthropic已应美国国家安全局（NSA）要求，自愿暂停利用人工智能破解密码的相关研究。报道称，NSA正在考虑对此类AI密码破解研究实施广泛限制。",
@@ -357,6 +424,40 @@
     "context": "两位市场人士对明年AI、地产与利率走向的集中研判，对资产配置决策具有参考意义。"
   },
   {
+    "id": "aihot-20261207-ft-markets-f9a10cdb",
+    "title": "Strategy「激进透明」策略的局限",
+    "originalTitle": "The limits to Strategy’s radical transparency",
+    "summary": "《金融时报》市场版发表分析，探讨 Strategy 的「激进透明」策略所面临的局限。文章以「数字信贷紧缩」（digital credit crunch）为核心议题，关注该策略在当前信贷环境下的可持续性。",
+    "url": "https://www.ft.com/content/5ff0270f-81bd-4644-8771-d7b1c0417c61",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-07T06:00:05.000Z",
+    "fetchedAt": "2026-12-07T06:40:55.502Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "加密资产",
+      "宏观经济",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "Strategy",
+      "数字信贷",
+      "市场分析",
+      "FT"
+    ],
+    "context": "该文聚焦数字资产信贷收紧背景下的公司透明度问题，为判断相关风险传导提供参考。",
+    "contentHtml": "<p>Digital credit crunch</p>"
+  },
+  {
     "id": "aihot-20261207-simon-willison-08586e95",
     "title": "Simon Willison 谈 LLM 生成 UI 的典型\"坏味道\"与规避方法",
     "originalTitle": "LLM UI Smells & How to Avoid Them",
@@ -388,6 +489,40 @@
     ],
     "context": "AI 辅助生成 UI 越来越普遍，这些模板化特征正在成为 LLM 生成设计的可识别痕迹，值得关注和规避。",
     "contentHtml": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p>\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p>\n<p>Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in <a href=\"https://tools.simonwillison.net/\">my own experiments</a>:</p>\n<ul>\n<li><strong>Monospace \"Eyebrows\" &amp; Tactical Furniture</strong> - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.</li>\n<li><strong>Context Leakage in Copy &amp; Headers</strong> where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <code></code> without uploading to a server.</li>\n<li><strong>\"Fingernail\" Cards &amp; Card Inception</strong> - Claude loves those cards with a colored curved border on the top!</li>\n<li><strong>Performative Marketing Copy</strong>, which Taylor describes as \"Every screen reads like an insecure startup landing page\".</li>\n</ul>\n<p>The Gist <a href=\"https://news.ycombinator.com/item?id=50783703#50785494\">is designed</a> to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.\n\n    <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=50783703\">Hacker News</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>"
+  },
+  {
+    "id": "aihot-20261207-ft-markets-a53abf78",
+    "title": "美国私募股权集团 Clearlake 将向 Hunter Point Capital 出售股权",
+    "originalTitle": "US private equity group Clearlake to sell stake to Hunter Point Capital",
+    "summary": "美国私募股权集团 Clearlake 将向投资公司 Hunter Point Capital 出售股权，并放弃 IPO 计划。该公司转而从私人投资者处筹集资金，募得现金将用于开展收购交易和设立新基金。",
+    "url": "https://www.ft.com/content/686d7255-7ffd-4e83-b1af-cce3c80dac2f?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-07T05:24:37.000Z",
+    "fetchedAt": "2026-12-07T06:40:55.502Z",
+    "score": 75,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "私募市场",
+      "并购融资",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "Clearlake",
+      "私募股权",
+      "股权交易",
+      "IPO"
+    ],
+    "context": "PE 公司绕开上市、转向私募资本募资的路径选择，对行业融资方式具有参考意义。",
+    "contentHtml": "<p>PE firm foregoes IPO and will instead raise cash from private investors for acquisitions and new funds</p>"
   },
   {
     "id": "aihot-20261207-sina-finance-5b9d7b99",
@@ -3553,139 +3688,6 @@
     ],
     "context": "美联储利率路径预期直接影响股债定价，策略师观点为市场判断政策走向提供参考。",
     "contentHtml": "<p>MetLife Investment Management chief market strategist Drew Matus joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain why he expects the Federal Reserve to raise interest rates despite weaker November employment data, with at least one additional increase possible in 2027. He also discusses the economic implications of the AI boom, the risks facing consumer spending and the potential effects of expanded stock trading hours. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261206-eastmoney-724-0b083a41",
-    "title": "美国司法部长布兰奇：没有证据表明黄仁勋或英伟达曾有什么问题",
-    "originalTitle": "美国司法部长：没有证据表明黄仁勋或英伟达曾有什么问题",
-    "summary": "美国司法部长布兰奇表示，司法部没有证据表明黄仁勋或英伟达曾有什么问题。受此消息影响，英伟达暗盘日内涨超5.5%。",
-    "url": "https://finance.eastmoney.com/a/202612063948590259.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-06T14:22:52.000Z",
-    "fetchedAt": "2026-12-06T14:36:00.584Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "监管动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "英伟达",
-      "黄仁勋",
-      "美国司法部",
-      "美股"
-    ],
-    "context": "司法部高层公开表态直接触发英伟达股价明显异动，是当日美股科技板块最受关注的消息之一。"
-  },
-  {
-    "id": "aihot-20261206-wscn-ashare-c03c445d",
-    "title": "美国司法部长：无证据表明英伟达或黄仁勋犯有罪行",
-    "summary": "美国司法部长布兰奇表示，司法部没有证据表明英伟达或黄仁勋实施了任何犯罪行为。他称司法部正对可能违反美国出口法律的各类公司展开多项调查，而英伟达一直在这些调查中协助司法部。",
-    "url": "https://wallstreetcn.com/livenews/3211112",
-    "source": "华尔街见闻 · A股",
-    "publishedAt": "2026-12-06T14:22:00.000Z",
-    "fetchedAt": "2026-12-06T14:36:00.584Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "政策监管",
-      "A股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "A股",
-      "英伟达",
-      "黄仁勋",
-      "美国司法部",
-      "出口管制"
-    ],
-    "context": "该表态直接回应了市场对英伟达法律风险的担忧，对英伟达股价及AI芯片出口管制相关预期有重要影响。",
-    "contentHtml": "<p>美国司法部长布兰奇表示，司法部没有证据表明英伟达或黄仁勋实施了任何犯罪行为。他称司法部正对“可能违反美国出口法律的各类公司”展开多项调查，而英伟达一直在这些调查中协助司法部。（ABC新闻）</p>"
-  },
-  {
-    "id": "aihot-20261206-eastmoney-724-bcd959c9",
-    "title": "美国知名维权投资者卡尔·伊坎财富减少约3.5亿美元 已跌破10亿美元",
-    "originalTitle": "美国知名维权投资者卡尔·伊坎的财富减少约3.5亿美元 已跌破10亿美元",
-    "summary": "美国知名维权投资者卡尔·伊坎的财富减少约3.5亿美元，已跌破10亿美元大关。他此前曾跻身全球富豪榜前25名。",
-    "url": "https://finance.eastmoney.com/a/202612063948589276.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-06T14:12:30.000Z",
-    "fetchedAt": "2026-12-06T14:36:00.584Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "海外市场",
-      "市场动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "卡尔·伊坎",
-      "富豪榜",
-      "维权投资者",
-      "美股"
-    ],
-    "context": "伊坎曾长期位列全球顶级富豪行列，此番财富跌破10亿美元凸显其个人资产规模的显著收缩。"
-  },
-  {
-    "id": "aihot-20261206-bloomberg-markets-fd32f2bc",
-    "title": "美代理海军部长Hung Cao：中国正密切关注美军在伊朗周边行动",
-    "originalTitle": "Navy Chief Says China Is Watching US Iran Operations",
-    "summary": "美国代理海军部长Hung Cao在里根国防论坛接受彭博采访时表示，中国正密切注视美军在伊朗周边的军事行动，同时海军正致力于重建舰队。他还为军方继续使用较旧的战斧导弹辩护，回应了水兵心理健康担忧，并谈及五角大楼资金难题及其悬而未决的任命确认。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-06T14:11:56.000Z",
-    "fetchedAt": "2026-12-06T14:36:00.584Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "地缘政治",
-      "宏观经济",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "地缘政治",
-      "美国海军",
-      "中美关系",
-      "国防政策"
-    ],
-    "context": "该表态折射中美博弈与中东局势交织下的美军部署与舰队重建动向，对研判地缘政治风险和国防开支有参考价值。",
-    "contentHtml": "<p>Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that China is closely watching US military operations around Iran as the Navy works to rebuild its fleet. Cao also defends the military’s use of older Tomahawk missiles, addresses concerns about sailors’ mental health and discusses the challenges of Pentagon funding and his pending confirmation. (Source: Bloomberg)</p>"
   },
   {
     "id": "aihot-20261206-the-decoder-9679e5b2",
