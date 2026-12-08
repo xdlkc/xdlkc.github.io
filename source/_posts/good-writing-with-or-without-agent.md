@@ -11,6 +11,9 @@ tags:
   - Agent
 categories:
   - 翻译
+audio: /uploads/good-writing-with-or-without-agent/audio.mp3
+audio_mode: podcast
+audio_duration: "09:09"
 ---
 
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
