@@ -43,7 +43,7 @@
     <%- partial('_partial/post-audio-player') %>
   </header>
 
-  <div class="article-layout">
+  <div class="article-layout<%= postToc && postToc.trim() ? '' : ' article-layout-single' %>">
     <main id="main-content" class="article-card" tabindex="-1">
       <% if (postToc && postToc.trim()) { %>
         <div class="toc-sidebar-mobile"> <!-- Wrap for mobile-specific styles if needed -->
