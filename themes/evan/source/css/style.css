@@ -1096,7 +1096,7 @@ h2 {
 
 .article-content > :is(p, ul, ol, blockquote, h2, h3, h4, h5, h6) {
   max-width: 52rem;
-  margin-left: auto;
+  margin-left: 0;
   margin-right: auto;
 }
 
