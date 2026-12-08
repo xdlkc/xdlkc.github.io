@@ -10,7 +10,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 102.4,
+    "heatScore": 101.2,
     "sourceCount": 2,
     "latestAt": "2026-12-08T15:01:22.000Z",
     "summary": "《纽约时报》在旧金山联邦法院起诉马斯克旗下 SpaceX，指控其未经授权使用时报新闻文章来训练和运行 AI 聊天机器人 Grok。起诉书称 SpaceX 将 Grok 作为新闻来源推广，并指该聊天机器人会照搬或\"近似\"复述时报的报道内容。",
@@ -44,7 +44,7 @@
       "宏观",
       "美股市场"
     ],
-    "heatScore": 98.6,
+    "heatScore": 97.5,
     "sourceCount": 2,
     "latestAt": "2026-12-08T18:00:21.000Z",
     "summary": "摩根大通表示，未发现社交媒体上流传的数据泄露迹象，公司股价随后收窄盘中跌幅。该股此前一度快速跌至日内低点，并带动银行板块整体走低。",
@@ -78,7 +78,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 85,
+    "heatScore": 84.1,
     "sourceCount": 1,
     "latestAt": "2026-12-08T21:31:00.000Z",
     "summary": "Anthropic 更新使用政策，禁止 Claude 开发或改进破解密码学的新方法。Anthropic 称近期模型进展已使其 AI 发现密码学弱点，新的防护措施将阻止用户利用 Claude 开展此类可能威胁互联网安全的加密破解研究。",
@@ -104,7 +104,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 83.3,
+    "heatScore": 82.4,
     "sourceCount": 1,
     "latestAt": "2026-12-08T21:03:07.000Z",
     "summary": "Anthropic 禁止将 Claude 用于密码分析，此前有报告称 AI 模型在被广泛使用的互联网加密中发现了弱点。Anthropic 警告其过滤器可能也会拦截数论研究；与此同时，其数学家 Levent Alpöge 宣布了更多借助 Claude 完成的证明，称成果'拿在手中颇具科幻感'。",
@@ -120,8 +120,60 @@
     ]
   },
   {
-    "id": "hot-7f80accc",
+    "id": "hot-d70aa067",
     "rank": 5,
+    "title": "Odyssey 如何在 Amazon EC2 P6-B200 上实现实时世界模型推理",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "AI基础设施",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 82,
+    "sourceCount": 1,
+    "latestAt": "2026-12-08T21:36:23.000Z",
+    "summary": "Odyssey 与 AWS Forward Deployed Engineering 合作，将实时世界模型推理从 NVIDIA H100 迁移到 Amazon EC2 P6-B200 实例上的 NVIDIA B200，使 Blackwell 相对 Hopper 的提速从 1.6 倍提升到 2.1 倍。原文指出世界模型要求实时推理，延迟因此成为产品层面的硬约束。文章复盘了此次跨代 GPU 迁移中弥合性能差距的具体做法。",
+    "items": [
+      {
+        "id": "aihot-20261208-aws-ml-0ee9e413",
+        "title": "Odyssey 如何在 Amazon EC2 P6-B200 上实现实时世界模型推理",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-08T21:36:23.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-0f1356c7",
+    "rank": 6,
+    "title": "Amazon Transcribe 推出同步转写 API，一次请求秒级返回完整转写文本",
+    "industry": "AI",
+    "topics": [
+      "云服务",
+      "语音识别",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 81.8,
+    "sourceCount": 1,
+    "latestAt": "2026-12-08T21:31:51.000Z",
+    "summary": "Amazon Transcribe 推出同步转写 API TranscribeAudio，单次请求发送完整音频文件，即可在几秒内从单一响应中获取完整转写文本。新 API 具备批处理级转写准确度，无需启动任务、轮询状态或管理流式连接。",
+    "items": [
+      {
+        "id": "aihot-20261208-aws-ml-d12ba571",
+        "title": "Amazon Transcribe 推出同步转写 API，一次请求秒级返回完整转写文本",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-08T21:31:51.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-7f80accc",
+    "rank": 7,
     "title": "Anthropic 快速纳入主要股指遭遇美国州级官员反对",
     "industry": "金融与政策",
     "topics": [
@@ -129,7 +181,7 @@
       "市场政策",
       "宏观"
     ],
-    "heatScore": 82.5,
+    "heatScore": 81.6,
     "sourceCount": 1,
     "latestAt": "2026-12-08T21:26:06.000Z",
     "summary": "五名民主党州领导人要求推迟 Anthropic 纳入主要股指，担心超大型 IPO 可能给退休储蓄和公共雇员的投资带来风险。他们以 SpaceX 上市后引发的波动作为警示例证。",
@@ -146,7 +198,7 @@
   },
   {
     "id": "hot-c95986c2",
-    "rank": 6,
+    "rank": 8,
     "title": "伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸",
     "industry": "金融与政策",
     "topics": [
@@ -155,7 +207,7 @@
       "市场风险",
       "A股"
     ],
-    "heatScore": 81.8,
+    "heatScore": 80.9,
     "sourceCount": 1,
     "latestAt": "2026-12-08T17:57:49.000Z",
     "summary": "伊朗伊斯兰革命卫队海军称，过去几小时内两艘油轮在霍尔木兹海峡以东海域触雷，发生爆炸并起火，目前船只被迫停航滞留。伊朗方面表示，这两艘油轮在美军战机空中掩护和保护下，试图经由海峡内一条未经授权的南部航线航行途中触碰水雷。",
@@ -180,7 +232,7 @@
   },
   {
     "id": "hot-b0751454",
-    "rank": 7,
+    "rank": 9,
     "title": "SEC 指控经纪商涉嫌中国“拉高出货”欺诈案",
     "industry": "金融与政策",
     "topics": [
@@ -188,7 +240,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 81.1,
+    "heatScore": 80.2,
     "sourceCount": 1,
     "latestAt": "2026-12-08T21:21:53.000Z",
     "summary": "美国证券交易委员会（SEC）指控经纪商实施与中国“拉高出货”操纵计划相关的欺诈行为。此举标志着这一华尔街监管机构对涉嫌市场操纵行为审查的升级。",
@@ -205,7 +257,7 @@
   },
   {
     "id": "hot-2a61b5b0",
-    "rank": 8,
+    "rank": 10,
     "title": "SEC 因法律争议暂停 NYSE American 加速摘牌困境小公司的新规",
     "industry": "金融与政策",
     "topics": [
@@ -213,7 +265,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 80,
+    "heatScore": 79.1,
     "sourceCount": 1,
     "latestAt": "2026-12-08T21:23:34.000Z",
     "summary": "美国 SEC 暂停了一项允许 NYSE American 更快将经营困境公司踢出交易所的新规则，该规则此前遭遇了法律挑战。目前规则生效被搁置，相关微型上市公司暂时不受加速摘牌安排影响。",
@@ -230,7 +282,7 @@
   },
   {
     "id": "hot-b8b37175",
-    "rank": 9,
+    "rank": 11,
     "title": "Google 发布 Nano Banana 3 图像模型，支持透明度与图层",
     "industry": "AI",
     "topics": [
@@ -239,7 +291,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 79.9,
+    "heatScore": 79,
     "sourceCount": 1,
     "latestAt": "2026-12-08T17:14:00.000Z",
     "summary": "Google 发布 Nano Banana 3 图像模型，新增透明度与图层支持。新模型今日起在 Google Gemini 生态系统上线推送。",
@@ -256,7 +308,7 @@
   },
   {
     "id": "hot-4618637c",
-    "rank": 10,
+    "rank": 12,
     "title": "重估GPU耐用性，OpenAI CFO：算力短缺正让GPU融资演变为一种成熟的资产类别",
     "industry": "金融与政策",
     "topics": [
@@ -265,7 +317,7 @@
       "金融市场",
       "市场政策"
     ],
-    "heatScore": 77.9,
+    "heatScore": 77,
     "sourceCount": 1,
     "latestAt": "2026-12-08T18:58:07.000Z",
     "summary": "OpenAI CFO表示，算力短缺正推动GPU融资演变为一种成熟的资产类别，GPU耐用性也因此被重新评估。这一表态显示AI算力开始被资本市场当作可独立定价与融资的资产看待。",
@@ -282,7 +334,7 @@
   },
   {
     "id": "hot-59c76533",
-    "rank": 11,
+    "rank": 13,
     "title": "Google Nano Banana 3 发布：新增图层支持，剑指专业图像编辑",
     "industry": "AI",
     "topics": [
@@ -290,7 +342,7 @@
       "多模态",
       "基础设施"
     ],
-    "heatScore": 77.8,
+    "heatScore": 76.9,
     "sourceCount": 1,
     "latestAt": "2026-12-08T17:00:00.000Z",
     "summary": "Google 发布新一代图像模型 Nano Banana 3，支持将图片拆分为图层并进行非破坏性编辑，瞄准专业图像编辑场景。官方表示该模型在区分画面物体上优于前代，并能处理多轮连续编辑。",
@@ -307,7 +359,7 @@
   },
   {
     "id": "hot-0172f0cc",
-    "rank": 12,
+    "rank": 14,
     "title": "美国公布最终规则，退休基金正式向私募股权开放",
     "industry": "金融与政策",
     "topics": [
@@ -316,7 +368,7 @@
       "宏观",
       "美股"
     ],
-    "heatScore": 77.6,
+    "heatScore": 76.7,
     "sourceCount": 1,
     "latestAt": "2026-12-08T16:26:39.000Z",
     "summary": "特朗普政府公布最终规则，允许退休基金投资私募股权，为私募资本行业带来一场关键胜利。新规力度不及行业最初的期望，但标志着美国养老资金投向私募市场的重要政策转变。",
@@ -332,8 +384,33 @@
     ]
   },
   {
+    "id": "hot-26707537",
+    "rank": 15,
+    "title": "Cloudflare 让使用其服务的网站更容易被收录发现",
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "工程与开源",
+      "研发效能"
+    ],
+    "heatScore": 76.2,
+    "sourceCount": 1,
+    "latestAt": "2026-12-08T19:06:08.000Z",
+    "summary": "Cloudflare 正把网站可发现性优化能力推向所有使用其服务的网站。此前的试点仅用约 1% 的网络容量就帮助发现了数亿个新页面，如今每个 Cloudflare 网站都能获得同样收益。",
+    "items": [
+      {
+        "id": "aihot-20261208-cloudflare-blog-dab9f2fc",
+        "title": "Cloudflare 让使用其服务的网站更容易被收录发现",
+        "source": "Cloudflare Blog",
+        "publishedAt": "2026-12-08T19:06:08.000Z",
+        "url": "https://blog.cloudflare.com/ai-discovery/",
+        "score": 80
+      }
+    ]
+  },
+  {
     "id": "hot-4097b5f0",
-    "rank": 13,
+    "rank": 16,
     "title": "法国总理绕过议会表决强推社保预算，政府倒台风险再起，法德利差扩大2个基点",
     "industry": "金融与政策",
     "topics": [
@@ -342,7 +419,7 @@
       "欧洲政治",
       "市场政策"
     ],
-    "heatScore": 76.9,
+    "heatScore": 76,
     "sourceCount": 1,
     "latestAt": "2026-12-08T18:59:55.000Z",
     "summary": "法国总理绕过议会表决强行推进社保预算，政府倒台风险再度升温。法德利差随之扩大2个基点，反映市场对法国财政与政治僵局的担忧升温。",
@@ -359,7 +436,7 @@
   },
   {
     "id": "hot-66809571",
-    "rank": 14,
+    "rank": 17,
     "title": "Google 发布 Nano Banana 3 图像生成模型，支持匹配自定义风格",
     "industry": "AI",
     "topics": [
@@ -368,7 +445,7 @@
       "多模态",
       "模型发布"
     ],
-    "heatScore": 76.7,
+    "heatScore": 75.9,
     "sourceCount": 1,
     "latestAt": "2026-12-08T17:00:00.000Z",
     "summary": "Google 今日发布新图像生成模型 Nano Banana 3，并同步更新 Gemini 应用的图像生成体验。用户可创建用于图像的\"自定义风格\"，还能直接完成过去需要 Photoshop、Canva 等编辑器处理的简单调整。",
@@ -385,7 +462,7 @@
   },
   {
     "id": "hot-a546df36",
-    "rank": 15,
+    "rank": 18,
     "title": "在 Amazon Bedrock AgentCore 上用 Strands Box 以分层策略治理隔离部署 AI 智能体",
     "industry": "AI",
     "topics": [
@@ -394,7 +471,7 @@
       "基础设施",
       "Agent 智能体"
     ],
-    "heatScore": 76.4,
+    "heatScore": 75.5,
     "sourceCount": 1,
     "latestAt": "2026-12-08T19:17:05.000Z",
     "summary": "Strands Box 现已支持在 Amazon Bedrock AgentCore 上运行，让智能体在本地与生产环境使用同一套分层、策略治理的沙箱隔离。文中演示了用 AgentCore CLI 构建智能体、本地测试、经网关接入 GitHub 工具并部署到 AgentCore runtime 的完整流程，全程智能体无需持有工具凭据。",
@@ -411,7 +488,7 @@
   },
   {
     "id": "hot-57b5320f",
-    "rank": 16,
+    "rank": 19,
     "title": "摩根大通遭网络攻击被曝数据泄露，美股三大指数闪跌",
     "industry": "金融与政策",
     "topics": [
@@ -420,7 +497,7 @@
       "市场政策",
       "美股"
     ],
-    "heatScore": 75.7,
+    "heatScore": 74.8,
     "sourceCount": 1,
     "latestAt": "2026-12-08T18:58:11.000Z",
     "summary": "摩根大通被曝遭网络攻击发生数据泄露，消息扰动下美股三大指数出现闪跌。该事件将头部银行的信息安全风险与美股盘面波动直接关联，后续影响值得关注。",
@@ -437,7 +514,7 @@
   },
   {
     "id": "hot-db8e659e",
-    "rank": 17,
+    "rank": 20,
     "title": "Lululemon新任CEO首次战略调整：将退出鞋类业务并裁减相关员工",
     "industry": "金融与政策",
     "topics": [
@@ -446,7 +523,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 75,
+    "heatScore": 74.2,
     "sourceCount": 1,
     "latestAt": "2026-12-08T21:17:55.000Z",
     "summary": "Lululemon（露露乐蒙）将退出鞋类业务，并裁减相关员工，这是该瑜伽服饰制造商在新任首席执行官Heidi O'Neill领导下的首次战略调整。",
@@ -458,83 +535,6 @@
         "publishedAt": "2026-12-08T21:17:55.000Z",
         "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6451121.shtml",
         "score": 68
-      }
-    ]
-  },
-  {
-    "id": "hot-f99761e1",
-    "rank": 18,
-    "title": "Canva 推出全新 AI 代理 Cora，可跨整个平台进行设计",
-    "industry": "AI",
-    "topics": [
-      "AI产品",
-      "设计创意",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "heatScore": 74.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-08T18:00:00.000Z",
-    "summary": "Canva 推出名为 Cora 的 AI 代理，能更深入理解平台的格式与工具，更高效地生成优质设计。Cora 可调用 Canva 创意套件，生成演示文稿、文档、表格、网站、社交媒体帖子和视频等多种内容。",
-    "items": [
-      {
-        "id": "aihot-20261208-the-verge-ai-a8a0261e",
-        "title": "Canva 推出全新 AI 代理 Cora，可跨整个平台进行设计",
-        "source": "The Verge · AI",
-        "publishedAt": "2026-12-08T18:00:00.000Z",
-        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-        "score": 80
-      }
-    ]
-  },
-  {
-    "id": "hot-d22f628b",
-    "rank": 19,
-    "title": "微软警告“人类已失去对AI的控制”，呼吁国会迅速立法",
-    "industry": "AI",
-    "topics": [
-      "AI政策与监管",
-      "AI安全",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "heatScore": 74.4,
-    "sourceCount": 1,
-    "latestAt": "2026-12-08T18:21:20.000Z",
-    "summary": "微软总裁布拉德·史密斯周二在华盛顿发出警告：“人类已集体失去对所创造AI的控制”，并呼吁通过迅速的立法行动加以应对。他表示，随着国会权力格局的变化，现在是采取行动的时候。",
-    "items": [
-      {
-        "id": "aihot-20261208-the-verge-ai-320731b0",
-        "title": "微软警告“人类已失去对AI的控制”，呼吁国会迅速立法",
-        "source": "The Verge · AI",
-        "publishedAt": "2026-12-08T18:21:20.000Z",
-        "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-8c28591f",
-    "rank": 20,
-    "title": "私募市场进一步打开美国401(k)退休计划准入",
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 73.9,
-    "sourceCount": 1,
-    "latestAt": "2026-12-08T15:41:53.000Z",
-    "summary": "美国劳工部定于周二公布一项最终规则，限制针对雇主的集体诉讼威胁，为401(k)退休计划纳入另类资产清除障碍。在特朗普政府推动下，另类资产管理公司正获得更多进入401(k)市场的通道，潜在资产包括私募信贷、加密货币和私募基础设施。",
-    "items": [
-      {
-        "id": "aihot-20261208-bloomberg-markets-173430ca",
-        "title": "私募市场进一步打开美国401(k)退休计划准入",
-        "source": "Bloomberg Markets",
-        "publishedAt": "2026-12-08T15:41:53.000Z",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-08/private-markets-gain-more-access-to-401-k-plans-video",
-        "score": 88
       }
     ]
   }
