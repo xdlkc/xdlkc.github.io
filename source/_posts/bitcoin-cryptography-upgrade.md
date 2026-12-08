@@ -11,6 +11,9 @@ tags:
   - Delving Bitcoin
 categories:
   - 翻译
+audio: /uploads/bitcoin-cryptography-upgrade/audio.mp3
+audio_mode: podcast
+audio_duration: "07:11"
 ---
 
 中文翻译｜原作者 AntoineP
