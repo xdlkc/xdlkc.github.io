@@ -10,6 +10,9 @@ tags:
   - Bitcoin
 categories:
   - 翻译
+audio: /uploads/bitcoin-cryptography-upgrade/audio.mp3
+audio_mode: podcast
+audio_duration: "06:18"
 ---
 
 中文翻译｜原作者 [Michael Ford](https://x.com/fanquake)
