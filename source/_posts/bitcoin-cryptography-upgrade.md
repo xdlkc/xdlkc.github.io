@@ -10,6 +10,7 @@ tags:
   - Bitcoin
 categories:
   - 翻译
+skip_audio: true
 ---
 
 中文翻译｜原作者 [Michael Ford](https://x.com/fanquake)
