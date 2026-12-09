@@ -18,11 +18,7 @@ const modelsData = (page && page.modelsData) || {
 };
 const safeJson = JSON.stringify(modelsData).replace(/</g, '\\u003c');
 const rate = Number(modelsData.usdToCny) || 7.25;
-const fmtCny = (usd) => {
-  if (usd === null || usd === undefined || !Number.isFinite(Number(usd))) return '—';
-  const v = Number(usd) * rate;
-  return `¥${v < 1 ? v.toFixed(2) : v < 10 ? v.toFixed(2) : v.toFixed(1)}`;
-};
+const fmtCny = (usd) => model_price(usd, 'cny', rate);
 %>
 
 <link rel="stylesheet" href="<%- url_for('/css/models-board.css') %>" />
@@ -45,7 +41,7 @@ const fmtCny = (usd) => {
           <span data-i18n-key="models.stats.benchmarks">Benchmarks</span>
         </span>
         <span class="models-stat-pill">
-          <strong class="models-stat-num"><%= modelsData.rankedCount || modelsData.totalModels %></strong>
+          <strong class="models-stat-num"><%= modelsData.rankedCount %></strong>
           <span data-i18n-key="models.stats.ranked">Ranked</span>
         </span>
         <% if (modelsData.latestUpdatedAt) { %>
@@ -98,7 +94,7 @@ const fmtCny = (usd) => {
             aria-selected="true"
           >
             <span class="models-tab-label" data-i18n-key="models.tab.overview">Composite</span>
-            <span class="models-tab-count"><%= modelsData.totalBenchmarks %></span>
+            <span class="models-tab-count"><%= modelsData.activeBenchmarkCount %></span>
           </button>
           <% (modelsData.domains || []).forEach((dom) => { %>
             <button
@@ -173,7 +169,7 @@ const fmtCny = (usd) => {
           />
 
           <span class="models-status" data-models-status aria-live="polite">
-            <%= modelsData.rankedCount || modelsData.totalModels %> / <%= modelsData.rankedCount || modelsData.totalModels %>
+            <%= modelsData.rankedCount %> / <%= modelsData.rankedCount %>
           </span>
         </div>
       </section>
@@ -195,7 +191,7 @@ const fmtCny = (usd) => {
               </tr>
             </thead>
             <tbody data-models-tbody>
-              <% (modelsData.ranked.length ? modelsData.ranked : modelsData.overview).forEach((row, idx) => { %>
+              <% modelsData.ranked.forEach((row, idx) => { %>
                 <tr data-model-row="<%= row.model %>">
                   <td class="col-rank">
                     <span class="models-rank<%= idx < 3 ? ` is-top-${idx + 1}` : '' %>"><%= String(idx + 1).padStart(2, '0') %></span>
@@ -300,11 +296,20 @@ const fmtCny = (usd) => {
                 <tr>
                   <th scope="col" class="col-model" data-i18n-key="models.col.model">Model</th>
                   <th scope="col" class="col-coverage" data-i18n-key="models.col.coverage">Coverage</th>
-                  <th scope="col" class="col-composite" data-i18n-key="models.col.composite">Reference Score</th>
+                  <th scope="col" class="col-composite" data-i18n-key="models.col.composite">Composite Score</th>
                   <th scope="col" data-i18n-key="models.unranked.reason">Reason</th>
                 </tr>
               </thead>
-              <tbody data-models-unranked-tbody></tbody>
+              <tbody data-models-unranked-tbody>
+                <% modelsData.unranked.forEach((row) => { %>
+                  <tr>
+                    <td><a class="models-model-name" href="<%- url_for('/models/' + row.slug + '/') %>"><%= row.model %></a></td>
+                    <td><%= row.benchCount %> / <%= modelsData.activeBenchmarkCount %></td>
+                    <td>—</td>
+                    <td><%= row.benchCount ? 'Insufficient benchmark coverage.' : 'Only reference scores are available.' %></td>
+                  </tr>
+                <% }) %>
+              </tbody>
             </table>
           </div>
         </details>

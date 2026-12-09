@@ -1,0 +1,106 @@
+{
+  "id": "aa-intelligence-index",
+  "name": "AA Intelligence Index v5.0.2",
+  "status": "reference",
+  "domain": "general",
+  "category": "综合 / General",
+  "description": "Artificial Analysis 的九项评测指数，单位为指数点。表中选取本次收录的模型、同系列对照和两款领先模型，分数按来源取整。各行注明推理档位。",
+  "descriptionEn": "Artificial Analysis combines nine evaluations in this index. This selection compares the new releases with their peers and two leading models. Scores are shown in whole index points at the listed reasoning effort.",
+  "unit": "pts",
+  "higherIsBetter": true,
+  "sourceName": "Artificial Analysis",
+  "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+  "updatedAt": "2026-12-10",
+  "entries": [
+    {
+      "model": "Claude Fable 5.2",
+      "score": 65,
+      "notes": "Max · Default Fallback",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
+      "provider": "Anthropic",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "score": 62,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+      "provider": "OpenAI",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "Muse Wonder Full",
+      "score": 50,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full",
+      "provider": "Meta",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "MiniMax M4",
+      "score": 47,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+      "provider": "MiniMax",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "Muse Wonder",
+      "score": 44,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
+      "provider": "Meta",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "GLM-5.4",
+      "score": 42,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
+      "provider": "Zhipu AI",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "score": 41,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "provider": "Meta",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "Muse Spark 1.3",
+      "score": 37,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
+      "provider": "Meta",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "Muse Ember 1.0",
+      "score": 36,
+      "notes": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember",
+      "provider": "Meta",
+      "openWeights": false,
+      "reasoning": true
+    },
+    {
+      "model": "Muse Spark Open",
+      "score": 25,
+      "notes": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-open",
+      "provider": "Meta",
+      "openWeights": true,
+      "reasoning": true
+    }
+  ]
+}

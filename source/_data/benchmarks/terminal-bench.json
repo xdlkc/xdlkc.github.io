@@ -3,12 +3,13 @@
   "name": "Terminal-Bench 4.0",
   "domain": "coding",
   "category": "编程",
-  "description": "真实 Linux 容器终端 Agent 编程基准，考察复杂环境调试、系统运维、编译构建与端到端脚本修复能力（2026-11 快照）。",
+  "description": "真实终端任务解决率。原表取自 2026 年 11 月；12 月补录 Muse Code 在 Terminal-Bench 4.0 的公开结果。",
+  "descriptionEn": "Terminal task resolution rates. The December update adds Muse Code runs on Terminal-Bench 4.0 to the November snapshot.",
   "unit": "%",
   "higherIsBetter": true,
   "sourceName": "Terminal-Bench / Artificial Analysis",
   "sourceUrl": "https://www.tbench.ai/",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-10",
   "entries": [
     { "model": "Claude Fable 5.2", "provider": "Anthropic", "openWeights": false, "reasoning": true, "score": 76.4, "releaseDate": "2026-11-09" },
     { "model": "GPT-6.2 Astra", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 74.1, "releaseDate": "2026-11-17" },
@@ -32,6 +33,8 @@
     { "model": "MiniMax M3.1 Flash", "provider": "MiniMax", "openWeights": true, "reasoning": true, "score": 53.6, "releaseDate": "2026-10-26" },
     { "model": "MiMo-V2.6-Flash", "provider": "Xiaomi", "openWeights": true, "reasoning": true, "score": 51.2, "releaseDate": "2026-10-21" },
     { "model": "GPT-6 Luna", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 48.5, "releaseDate": "2026-10-08" },
-    { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 45.8, "releaseDate": "2026-10-12" }
+    { "model": "Muse Wonder", "provider": "Meta", "openWeights": false, "reasoning": true, "score": 47.0, "releaseDate": "2026-10-12", "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0", "notes": "Muse Code · xhigh · ±3.8%" },
+    { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 45.8, "releaseDate": "2026-10-12" },
+    { "model": "Muse Spark 1.3", "provider": "Meta", "openWeights": false, "reasoning": true, "score": 14.5, "releaseDate": "2026-09-02", "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0", "notes": "Muse Code · xhigh · ±2.9%" }
   ]
 }

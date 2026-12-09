@@ -9,6 +9,7 @@ const fmtScore = (val, unit) => {
   if (val === undefined || val === null || !Number.isFinite(Number(val))) return '—';
   const num = Number(val);
   if (unit === 'Elo') return String(Math.round(num));
+  if (unit === 'pts') return `${num} pts`;
   return unit === '%' ? `${num.toFixed(1)}%` : `${num.toFixed(1)} ${unit}`.trim();
 };
 
@@ -24,11 +25,7 @@ const fmtPriceAttr = (usd) => {
   return String(Number(usd));
 };
 
-const fmtCnyInit = (usd) => {
-  if (usd === null || usd === undefined || !Number.isFinite(Number(usd))) return '—';
-  const v = Number(usd) * rate;
-  return `¥${v < 10 ? v.toFixed(2) : v.toFixed(1)}`;
-};
+const fmtCnyInit = (usd) => model_price(usd, 'cny', rate);
 
 const evaluatedBenchmarks = benchmarks.filter(
   (b) => model.scores && model.scores[b.id] !== undefined
@@ -66,11 +63,16 @@ const evaluatedBenchmarks = benchmarks.filter(
             <% } else { %>
               <span class="models-badge is-open">Open Weights</span>
             <% } %>
+          <% } else if (model.subscriptionOnly) { %>
+            <span class="models-badge is-closed" data-en="Muse Code subscription" data-zh="Muse Code 订阅">Muse Code subscription</span>
           <% } else { %>
             <span class="models-badge is-closed">API</span>
           <% } %>
           <% if (model.domestic) { %>
             <span class="models-badge is-domestic">国产模型</span>
+          <% } %>
+          <% if (model.officialUrl) { %>
+            <a class="models-meta-badge" href="<%= model.officialUrl %>" data-en="Official model page ↗" data-zh="官方模型页 ↗">Official model page ↗</a>
           <% } %>
         </div>
       </div>
@@ -80,17 +82,17 @@ const evaluatedBenchmarks = benchmarks.filter(
       <div class="model-kpi-card">
         <span class="model-kpi-label" data-i18n-key="models.detail.rank">Overall Rank</span>
         <strong class="model-kpi-value is-accent">
-          <%= model.ranked ? `#${model.rank}` : 'Unranked' %>
-          <% if (model.ranked && totalRanked) { %><small>/ <%= totalRanked %></small><% } %>
+          <% if (model.ranked) { %>#<%= model.rank %> <small>/ <%= totalRanked %></small>
+          <% } else { %><span data-en="Unranked" data-zh="暂不排名">Unranked</span><% } %>
         </strong>
       </div>
       <div class="model-kpi-card">
         <span class="model-kpi-label" data-i18n-key="models.col.composite">Composite Score</span>
-        <strong class="model-kpi-value"><%= Number(model.compositeScore || 0).toFixed(1) %></strong>
+        <strong class="model-kpi-value"><%= model.ranked ? model.compositeScore.toFixed(1) : '—' %></strong>
       </div>
       <div class="model-kpi-card">
         <span class="model-kpi-label" data-i18n-key="models.col.coverage">Benchmark Coverage</span>
-        <strong class="model-kpi-value"><%= model.benchCount %> / <%= benchmarks.length %> <small>(<%= model.coveragePct %>%)</small></strong>
+        <strong class="model-kpi-value"><%= model.benchCount %> / <%= page.activeBenchmarkCount %> <small>(<%= model.coveragePct %>%)</small></strong>
       </div>
       <div class="model-kpi-card">
         <span class="model-kpi-label" data-i18n-key="models.col.context">Context Window</span>
@@ -98,7 +100,7 @@ const evaluatedBenchmarks = benchmarks.filter(
       </div>
       <div class="model-kpi-card">
         <span class="model-kpi-label" data-i18n-key="models.col.blended">7:2:1 Blended Cost</span>
-        <strong class="model-kpi-value" data-price-usd="<%= fmtPriceAttr(model.blendedUsd) %>"><%= fmtCnyInit(model.blendedUsd) %></strong>
+        <strong class="model-kpi-value" data-price-usd="<%= fmtPriceAttr(model.blendedUsd) %>" data-usd-label="<%= model_price(model.blendedUsd, 'usd', rate) %>"><%= fmtCnyInit(model.blendedUsd) %></strong>
         <span class="model-kpi-sub" data-detail-price-unit>¥ / 百万 Token</span>
       </div>
     </div>
@@ -112,21 +114,28 @@ const evaluatedBenchmarks = benchmarks.filter(
         <div class="model-price-grid">
           <div class="model-price-box">
             <span class="model-kpi-label" data-i18n-key="models.col.cachePrice">Cache Read</span>
-            <strong class="model-price-num" data-price-usd="<%= fmtPriceAttr(model.pricingUsd.cacheRead) %>"><%= fmtCnyInit(model.pricingUsd.cacheRead) %></strong>
+            <strong class="model-price-num" data-price-usd="<%= fmtPriceAttr(model.pricingUsd.cacheRead) %>" data-usd-label="<%= model_price(model.pricingUsd.cacheRead, 'usd', rate) %>"><%= fmtCnyInit(model.pricingUsd.cacheRead) %></strong>
           </div>
           <div class="model-price-box">
             <span class="model-kpi-label" data-i18n-key="models.col.inputPrice">Input</span>
-            <strong class="model-price-num" data-price-usd="<%= fmtPriceAttr(model.pricingUsd.input) %>"><%= fmtCnyInit(model.pricingUsd.input) %></strong>
+            <strong class="model-price-num" data-price-usd="<%= fmtPriceAttr(model.pricingUsd.input) %>" data-usd-label="<%= model_price(model.pricingUsd.input, 'usd', rate) %>"><%= fmtCnyInit(model.pricingUsd.input) %></strong>
           </div>
           <div class="model-price-box">
             <span class="model-kpi-label" data-i18n-key="models.col.outputPrice">Output</span>
-            <strong class="model-price-num" data-price-usd="<%= fmtPriceAttr(model.pricingUsd.output) %>"><%= fmtCnyInit(model.pricingUsd.output) %></strong>
+            <strong class="model-price-num" data-price-usd="<%= fmtPriceAttr(model.pricingUsd.output) %>" data-usd-label="<%= model_price(model.pricingUsd.output, 'usd', rate) %>"><%= fmtCnyInit(model.pricingUsd.output) %></strong>
           </div>
           <div class="model-price-box">
             <span class="model-kpi-label" data-i18n-key="models.col.blended">7:2:1 Blended</span>
-            <strong class="model-price-num is-accent" data-price-usd="<%= fmtPriceAttr(model.blendedUsd) %>"><%= fmtCnyInit(model.blendedUsd) %></strong>
+            <strong class="model-price-num is-accent" data-price-usd="<%= fmtPriceAttr(model.blendedUsd) %>" data-usd-label="<%= model_price(model.blendedUsd, 'usd', rate) %>"><%= fmtCnyInit(model.blendedUsd) %></strong>
           </div>
         </div>
+        <% if (model.pricingUrl) { %>
+          <p><a href="<%= model.pricingUrl %>" data-en="Provider pricing ↗" data-zh="官方定价 ↗">Provider pricing ↗</a>
+            <% if (model.pricingNote) { %>
+              <span data-en="<%= model.pricingNote.en %>" data-zh="<%= model.pricingNote.zh %>"><%= model.pricingNote.en %></span>
+            <% } %>
+          </p>
+        <% } %>
       </section>
     <% } %>
 
@@ -174,6 +183,7 @@ const evaluatedBenchmarks = benchmarks.filter(
               <% evaluatedBenchmarks.forEach((bench) => {
                 const rawVal = model.scores[bench.id];
                 const calVal = model.normalizedScores[bench.id];
+                const sourceUrl = bench.entries.find(entry => entry.slug === model.slug)?.sourceUrl || bench.sourceUrl;
               %>
                 <tr>
                   <td>
@@ -193,8 +203,8 @@ const evaluatedBenchmarks = benchmarks.filter(
                     </div>
                   </td>
                   <td>
-                    <% if (bench.sourceUrl) { %>
-                      <a class="models-meta-badge" href="<%= bench.sourceUrl %>" target="_blank" rel="noreferrer"><%= bench.sourceName || 'Source' %> ↗</a>
+                    <% if (sourceUrl) { %>
+                      <a class="models-meta-badge" href="<%= sourceUrl %>" target="_blank" rel="noreferrer"><%= bench.sourceName || 'Source' %> ↗</a>
                     <% } else { %>
                       <span class="models-provider-label"><%= bench.sourceName || '—' %></span>
                     <% } %>
@@ -236,19 +246,13 @@ const evaluatedBenchmarks = benchmarks.filter(
 (function () {
   var root = document.querySelector('[data-model-detail]');
   if (!root) return;
-  var rate = Number(root.getAttribute('data-usd-to-cny')) || 7.25;
   var btns = Array.from(root.querySelectorAll('[data-detail-currency]'));
   var unitEl = root.querySelector('[data-detail-price-unit]');
   var priceEls = Array.from(root.querySelectorAll('[data-price-usd]'));
 
-  function formatPrice(usdStr, cur) {
-    if (!usdStr) return '—';
-    var usd = Number(usdStr);
-    if (!Number.isFinite(usd)) return '—';
-    var val = cur === 'usd' ? usd : usd * rate;
-    var sym = cur === 'usd' ? '$' : '¥';
-    return sym + (val < 1 ? val.toFixed(2) : val < 10 ? val.toFixed(2) : val.toFixed(1));
-  }
+  priceEls.forEach(function (el) {
+    el.dataset.cnyLabel = el.textContent;
+  });
 
   function applyCurrency(cur) {
     var mode = cur === 'usd' ? 'usd' : 'cny';
@@ -265,7 +269,7 @@ const evaluatedBenchmarks = benchmarks.filter(
         : (isZh ? '¥ / 百万 Token' : '¥ / 1M Tokens');
     }
     priceEls.forEach(function (el) {
-      el.textContent = formatPrice(el.getAttribute('data-price-usd'), mode);
+      el.textContent = mode === 'usd' ? el.dataset.usdLabel : el.dataset.cnyLabel;
     });
   }
 

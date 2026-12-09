@@ -180,7 +180,8 @@ function normalizeEntry(raw, catalogLookup) {
     reasoning,
     score,
     releaseDate: (cat && cat.releaseDate) || (raw.releaseDate ? String(raw.releaseDate).trim() : ''),
-    notes: raw.notes ? String(raw.notes).trim() : ''
+    notes: raw.notes ? String(raw.notes).trim() : '',
+    sourceUrl: String(raw.sourceUrl || '').trim()
   };
 }
 
@@ -233,7 +234,9 @@ function normalizeBenchmark(raw, fallbackId = '', catalogLookup = null) {
   const entries = deduplicateBenchmarkEntries(normalized, higherIsBetter);
   const { maxScore, minScore, meanScore, stdScore } = computeBenchmarkStats(entries);
   const category = String(raw.category || 'Benchmark').trim();
-  const domain = inferDomain(raw.domain, category, id);
+  const domain = raw.status === 'reference' && raw.domain === 'general'
+    ? 'general'
+    : inferDomain(raw.domain, category, id);
 
   return {
     id,
@@ -242,6 +245,7 @@ function normalizeBenchmark(raw, fallbackId = '', catalogLookup = null) {
     status: raw.status === 'reference' ? 'reference' : 'active',
     category,
     description: String(raw.description || '').trim(),
+    descriptionEn: String(raw.descriptionEn || '').trim(),
     unit: String(raw.unit || '%').trim(),
     higherIsBetter,
     sourceName: String(raw.sourceName || '').trim(),
@@ -399,8 +403,7 @@ function computeParetoFrontier(rankedRows) {
 function buildOverviewMatrix(benchmarks, catalog = { models: [] }, newsIndex = []) {
   const catalogLookup = buildCatalogLookup(catalog);
   const catalogBySlug = new Map((catalog.models || []).map((m) => [m.slug, m]));
-  const activeBenchmarks = benchmarks.filter((b) => b.status !== 'reference');
-  const scoringBenchmarks = activeBenchmarks.length ? activeBenchmarks : benchmarks;
+  const scoringBenchmarks = benchmarks.filter((b) => b.status !== 'reference');
   const scoringBenchIds = new Set(scoringBenchmarks.map((b) => b.id));
   const totalScoringBenchmarks = scoringBenchmarks.length;
   const activeDomainSet = new Set(scoringBenchmarks.map((b) => b.domain));
@@ -432,6 +435,10 @@ function buildOverviewMatrix(benchmarks, catalog = { models: [] }, newsIndex = [
           domestic: cat ? Boolean(cat.domestic) : entry.domestic,
           openWeights: cat ? Boolean(cat.openWeights) : entry.openWeights,
           weightsUrl: (cat && cat.weightsUrl) || '',
+          officialUrl: cat?.officialUrl || '',
+          pricingUrl: cat?.pricingUrl || '',
+          pricingNote: cat?.pricingNote || null,
+          subscriptionOnly: Boolean(cat?.subscriptionOnly),
           reasoning: cat ? Boolean(cat.reasoning) : entry.reasoning,
           releaseDate: (cat && cat.releaseDate) || entry.releaseDate || '',
           contextLength: (cat && Number(cat.contextLength)) || null,
@@ -497,15 +504,12 @@ function buildOverviewMatrix(benchmarks, catalog = { models: [] }, newsIndex = [
     }
 
     const coveredDomains = Object.keys(domainScores).length;
-    const fallbackVals = Object.values(row.normalizedScores);
-    const compositeScore = weightTotal > 0
-      ? round1(weightedSum / weightTotal)
-      : (fallbackVals.length ? round1(fallbackVals.reduce((s, v) => s + v, 0) / fallbackVals.length) : 0);
     const ranked = benchCount >= minBenchmarksForRank && coveredDomains >= minDomainsForRank;
+    const compositeScore = ranked ? round1(weightedSum / weightTotal) : null;
     const unrankedReason = ranked
       ? ''
       : (benchCount === 0
-        ? '仅包含历史参考评测，未参与当前活跃综合排名'
+        ? '目前仅有参考项成绩，待补充综合榜所需评测'
         : `评测覆盖不足（当前 ${benchCount}/${totalScoringBenchmarks} 项，需至少 ${minBenchmarksForRank} 项且覆盖 ${minDomainsForRank} 个领域）`);
 
     const cat = catalogBySlug.get(row.slug);
@@ -565,8 +569,7 @@ function buildModelsPayload(
   const unranked = overview.filter((r) => !r.ranked);
   const paretoFrontier = computeParetoFrontier(ranked);
 
-  const activeBenchmarks = benchmarks.filter((b) => b.status !== 'reference');
-  const scoringBenchmarks = activeBenchmarks.length ? activeBenchmarks : benchmarks;
+  const scoringBenchmarks = benchmarks.filter((b) => b.status !== 'reference');
 
   const domains = DOMAIN_DEFS.map((def) => {
     const domainBenches = scoringBenchmarks.filter((b) => b.domain === def.id);
@@ -611,6 +614,8 @@ function buildModelsPayload(
 }
 
 if (typeof hexo !== 'undefined' && hexo.extend && hexo.extend.generator) {
+  const { formatPrice } = require('../themes/evan/source/js/models-board');
+  hexo.extend.helper.register('model_price', formatPrice);
   hexo.locals.set('modelBoard', () => {
     const dataDir = path.join(hexo.source_dir, '_data');
     return buildModelsPayload(path.join(dataDir, 'benchmarks'), {
@@ -652,6 +657,7 @@ if (typeof hexo !== 'undefined' && hexo.extend && hexo.extend.generator) {
           domains: modelsData.domains,
           usdToCny: modelsData.usdToCny,
           latestUpdatedAt: modelsData.latestUpdatedAt,
+          activeBenchmarkCount: modelsData.activeBenchmarkCount,
           totalRanked: modelsData.rankedCount
         }
       });
