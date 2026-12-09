@@ -47,6 +47,7 @@
     if (val === undefined || val === null || !Number.isFinite(Number(val))) return '—';
     const num = Number(val);
     if (unit === 'Elo') return String(Math.round(num));
+    if (unit === 'pts') return `${num} pts`;
     const fixed = num.toFixed(1);
     return unit === '%' ? `${fixed}%` : `${fixed} ${unit}`.trim();
   }
@@ -55,8 +56,9 @@
     if (usd === undefined || usd === null || !Number.isFinite(Number(usd))) return '—';
     const val = currency === 'usd' ? Number(usd) : Number(usd) * (Number(rate) || 7.25);
     const sym = currency === 'usd' ? '$' : '¥';
-    if (val === 0) return `${sym}0.00`;
-    if (val < 1) return `${sym}${val.toFixed(2)}`;
+    if (val > 0 && val < 0.1) {
+      return sym + val.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 4 });
+    }
     if (val < 10) return `${sym}${val.toFixed(2)}`;
     return `${sym}${val.toFixed(1)}`;
   }
@@ -88,7 +90,8 @@
   }
 
   function filterRows(rows, state) {
-    const query = String(state.search || '').trim().toLowerCase();
+    const searchKey = (text) => text.toLowerCase().replace(/[\s._-]+/g, '');
+    const query = searchKey(String(state.search || ''));
     return rows.filter((row) => {
       if (state.license === 'open' && !row.openWeights) return false;
       if (state.license === 'closed' && row.openWeights) return false;
@@ -96,7 +99,7 @@
       if (state.reasoningOnly && !row.reasoning) return false;
       if (state.provider && state.provider !== 'all' && row.provider !== state.provider) return false;
       if (query) {
-        const haystack = `${row.model || ''} ${row.provider || ''} ${row.notes || ''}`.toLowerCase();
+        const haystack = searchKey(`${row.model || ''} ${row.provider || ''} ${row.notes || ''}`);
         if (!haystack.includes(query)) return false;
       }
       return true;
@@ -332,7 +335,7 @@
     const benchmarks = Array.isArray(payload.benchmarks) ? payload.benchmarks : [];
     const domains = Array.isArray(payload.domains) ? payload.domains : [];
     const overview = Array.isArray(payload.overview) ? payload.overview : [];
-    const ranked = Array.isArray(payload.ranked) && payload.ranked.length ? payload.ranked : overview;
+    const ranked = Array.isArray(payload.ranked) ? payload.ranked : overview.filter(row => row.ranked !== false);
     const unranked = Array.isArray(payload.unranked) ? payload.unranked : [];
     const usdToCny = Number(payload.usdToCny) || 7.25;
     if (!benchmarks.length) return null;
@@ -494,9 +497,12 @@
 
       const bench = benchById.get(state.activeTab);
       if (!bench) return;
-      metaDescEl.textContent = bench.description || bench.name;
+      metaDescEl.textContent = (mode === 'en' && bench.descriptionEn) || bench.description || bench.name;
       const badges = [];
       if (bench.category) badges.push(`<span class="models-meta-badge">${escapeHtml(bench.category)}</span>`);
+      if (bench.status === 'reference') {
+        badges.push(`<span class="models-meta-badge">${mode === 'zh' ? '独立参考项' : 'Reference benchmark'}</span>`);
+      }
       if (bench.unit) {
         const dirText = bench.higherIsBetter !== false
           ? translate('models.meta.higherBetter', mode, 'Higher is better')
@@ -722,18 +728,20 @@
       const domesticLabel = translate('models.badge.domestic', mode, 'CN');
       const filteredUnranked = filterRows(unranked, state);
       if (unrankedCountEl) unrankedCountEl.textContent = String(filteredUnranked.length);
+      if (state.search.trim() && filteredUnranked.length) unrankedWrap.open = true;
 
       unrankedTbody.innerHTML = filteredUnranked
         .map((row) => `<tr>
           <td class="col-model">${renderModelIdentityCell(row, mode, openLabel, domesticLabel)}</td>
           <td class="col-coverage">
             <div class="models-coverage-cell">
-              <span class="models-coverage-count">${row.benchCount} / ${payload.totalBenchmarks}</span>
+              <span class="models-coverage-count">${row.benchCount} / ${payload.activeBenchmarkCount ?? payload.totalBenchmarks}</span>
               <span class="models-coverage-pct">${row.coveragePct}%</span>
             </div>
           </td>
-          <td class="col-composite"><span class="models-bench-val">${row.compositeScore.toFixed(1)}</span></td>
-          <td><span class="models-model-notes">${escapeHtml(row.unrankedReason || '')}</span></td>
+          <td class="col-composite">—</td>
+          <td><span class="models-model-notes">${mode === 'zh' ? escapeHtml(row.unrankedReason) :
+            (row.benchCount ? 'Insufficient coverage across ranking benchmarks and domains.' : 'Only reference scores are available.')}</span></td>
         </tr>`)
         .join('');
     }
@@ -795,7 +803,7 @@
               <td class="col-price"><span class="models-price-val">${escapeHtml(formatPrice(row.pricingUsd?.cacheRead, state.currency, usdToCny))}</span></td>
               <td class="col-price"><span class="models-price-val">${escapeHtml(formatPrice(row.pricingUsd?.input, state.currency, usdToCny))}</span></td>
               <td class="col-price"><span class="models-price-val">${escapeHtml(formatPrice(row.pricingUsd?.output, state.currency, usdToCny))}</span></td>
-              <td class="col-composite"><span class="models-score-val is-primary">${row.compositeScore.toFixed(1)}</span></td>
+              <td class="col-composite"><span class="models-score-val is-primary">${row.ranked ? row.compositeScore.toFixed(1) : '—'}</span></td>
             </tr>`)
             .join('');
         }

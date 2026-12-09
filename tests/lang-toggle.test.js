@@ -13,7 +13,8 @@ test('layout loads lang-toggle script and templates include toggle button', () =
   assert.match(layout, /\/js\/lang-toggle\.js/);
 
   const header = read('themes/evan/layout/_partial/header.ejs');
-  assert.match(header, /data-lang-toggle/);
+  assert.match(header, /partial\('_partial\/language-switch'/);
+  assert.match(read('themes/evan/layout/_partial/language-switch.ejs'), /data-lang="zh"/);
 
   const templates = [
     'themes/evan/layout/post.ejs',
@@ -67,7 +68,7 @@ test('all data-i18n-key attributes across templates and source/about/index.md ex
   files.forEach((file) => {
     const content = read(file);
     const keys = [...content.matchAll(/data-i18n-key="([^"]+)"/g)].map((m) => m[1]);
-    assert.ok(keys.length > 0, `${file} should contain data-i18n-key attributes`);
+    assert.ok(keys.length || content.includes('data-zh='), `${file} should have translated copy`);
     keys.forEach((key) => {
       const entry = LangToggle.DICT[key];
       assert.ok(entry, `Missing DICT entry for key "${key}" used in ${file}`);
@@ -79,143 +80,38 @@ test('all data-i18n-key attributes across templates and source/about/index.md ex
   });
 });
 
-test('P2-4: homepage hero, profile card, ecosystem strip, 3-pillar flagships, about, and news CTA toggle cleanly between EN and ZH', () => {
-  const LangToggle = require('../themes/evan/source/js/lang-toggle.js');
-  const indexTemplate = read('themes/evan/layout/index.ejs');
-
-  const requiredKeys = [
-    'index.hero.tag',
-    'index.hero.titleLine1',
-    'index.hero.titleLine2',
-    'index.hero.subtitle',
-    'index.hero.systems',
-    'index.hero.models',
-    'index.profile.eyebrow',
-    'index.profile.focusLabel',
-    'index.profile.focusValue',
-    'index.profile.stackLabel',
-    'index.profile.stackValue',
-    'index.profile.baseLabel',
-    'index.profile.baseValue',
-    'index.profile.latestLabel',
-    'index.ecosystem.label',
-    'index.ecosystem.trestle',
-    'index.ecosystem.nexus',
-    'index.ecosystem.apps',
-    'index.ecosystem.substrate',
-    'index.pillar.01.title',
-    'index.pillar.01.desc',
-    'index.pillar.02.title',
-    'index.pillar.02.desc',
-    'index.pillar.03.title',
-    'index.pillar.03.desc',
-    'index.pillar.moreLabel',
-    'index.pillar.memo.sprout',
-    'index.pillar.memo.deepseek',
-    'index.pillar.memo.notebooklm',
-    'index.pillar.memo.llmWiki',
-    'index.pillar.memo.models',
-    'index.project.nexus',
-    'index.project.loom',
-    'index.project.vitro',
-    'index.project.freesky',
-    'index.project.verba',
-    'index.project.sprout',
-    'index.project.trestle',
-    'index.project.lstack',
-    'index.project.sillage',
-    'index.latestWriting',
-    'index.writing.all',
-    'index.news.all',
-    'index.aboutCard.role',
-    'index.aboutCard.bio',
-    'index.aboutCard.more',
-    'index.contactCard.title',
-    'index.contactCard.emailLabel',
-    'index.contactCard.modelsLabel',
-    'index.contactCard.modelsValue',
-  ];
-
-  requiredKeys.forEach((key) => {
-    assert.ok(
-      indexTemplate.includes(`data-i18n-key="${key}"`),
-      `index.ejs should include data-i18n-key="${key}"`
-    );
-  });
-
-  const elementsHtml = requiredKeys
-    .map((key) => `<span data-i18n-key="${key}">${LangToggle.DICT[key].en}</span>`)
-    .join('');
-
-  const dom = new JSDOM(
-    `<!doctype html><html><body><button data-lang-toggle></button>${elementsHtml}</body></html>`,
-    { url: 'https://example.com/' }
-  );
-
-  const storage = {
-    _data: new Map(),
-    getItem(key) { return this._data.get(key) || null; },
-    setItem(key, value) { this._data.set(key, String(value)); },
-  };
-
-  LangToggle.initLangToggle({ document: dom.window.document, storage });
-
-  // EN defaults
-  requiredKeys.forEach((key) => {
-    assert.equal(
-      dom.window.document.querySelector(`[data-i18n-key="${key}"]`).textContent,
-      LangToggle.DICT[key].en
-    );
-  });
-
-  // Toggle to ZH
-  dom.window.document.querySelector('[data-lang-toggle]').click();
-  assert.equal(dom.window.document.documentElement.dataset.langMode, 'zh');
-  requiredKeys.forEach((key) => {
-    const zhVal = dom.window.document.querySelector(`[data-i18n-key="${key}"]`).textContent;
-    assert.equal(zhVal, LangToggle.DICT[key].zh);
-    assert.notEqual(zhVal, LangToggle.DICT[key].en, `ZH translation for "${key}" should differ from EN`);
-  });
-
-  // Toggle back to EN
-  dom.window.document.querySelector('[data-lang-toggle]').click();
-  assert.equal(dom.window.document.documentElement.dataset.langMode, 'en');
-  requiredKeys.forEach((key) => {
-    assert.equal(
-      dom.window.document.querySelector(`[data-i18n-key="${key}"]`).textContent,
-      LangToggle.DICT[key].en
-    );
-  });
+test('the header saves a site-wide language and section controls change only their own section', () => {
+  const LangToggle = require('../themes/evan/source/js/lang-toggle');
+  const control = read('themes/evan/layout/_partial/language-switch.ejs');
+  const dom = new JSDOM(`<header>${control}</header>
+    <section data-language-section>${control}<a href="/archives/" data-zh="归档" data-en="Archive">Archive</a></section>
+    <p data-zh="关于" data-en="About">About</p>`, { url: 'https://example.com/' });
+  const { document, localStorage } = dom.window;
+  LangToggle.initLangToggle({ document, storage: localStorage });
+  document.querySelector('section [data-lang="zh"]').click();
+  assert.equal(document.querySelector('section a').textContent, '归档');
+  assert.equal(document.querySelector('p').textContent, 'About');
+  assert.equal(document.documentElement.lang, 'en');
+  assert.equal(document.querySelector('section [data-lang="zh"]').getAttribute('aria-pressed'), 'true');
+  document.querySelector('header [data-lang="zh"]').click();
+  assert.equal(document.documentElement.lang, 'zh-CN');
+  assert.equal(document.querySelector('p').textContent, '关于');
+  assert.equal(localStorage.getItem(LangToggle.STORAGE_KEY), 'zh');
+  document.querySelector('header [data-lang="en"]').click();
+  assert.equal(document.querySelector('section a').textContent, 'Archive');
+  assert.equal(document.querySelector('section a').getAttribute('href'), '/archives/');
+  assert.equal(document.querySelector('section [data-lang="en"]').getAttribute('aria-pressed'), 'true');
 });
 
-test('index.ejs enforces 3-pillar structure, 9 flagship cards, original writing filter, and leaf-safe i18n hooks', () => {
-  const indexTemplate = read('themes/evan/layout/index.ejs');
-  const indexDom = new JSDOM(indexTemplate);
-  const doc = indexDom.window.document;
-
-  assert.ok(doc.querySelector('.ecosystem-strip'), 'index.ejs should render .ecosystem-strip');
-
-  const pillars = doc.querySelectorAll('.project-pillar');
-  assert.equal(pillars.length, 3, 'index.ejs should render exactly 3 .project-pillar blocks');
-  pillars.forEach((pillar, idx) => {
-    assert.ok(pillar.querySelector('.pillar-head'), `pillar ${idx + 1} should include .pillar-head`);
-    assert.ok(pillar.querySelector('.pillar-more'), `pillar ${idx + 1} should include .pillar-more`);
-    const grid = pillar.querySelector('.grid');
-    assert.ok(grid, `pillar ${idx + 1} should include .grid`);
-    const cards = grid.querySelectorAll('.card.card-project');
-    assert.equal(cards.length, 3, `pillar ${idx + 1} should contain exactly 3 .card.card-project cards`);
-  });
-
-  doc.querySelectorAll('[data-i18n-key]').forEach((el) => {
-    assert.equal(
-      el.querySelectorAll('a').length,
-      0,
-      `[data-i18n-key="${el.getAttribute('data-i18n-key')}"] in index.ejs must not wrap <a> tags`
-    );
-  });
-
-  assert.match(indexTemplate, /news-midday-summary-/);
-  assert.match(indexTemplate, /翻译/);
+test('homepage section translations stay on leaf elements and article links retain their original titles', () => {
+  const index = read('themes/evan/layout/index.ejs');
+  const dom = new JSDOM(index);
+  for (const element of dom.window.document.querySelectorAll('[data-en][data-zh]')) {
+    assert.equal(element.childElementCount, 0, 'language changes must preserve link and heading structure');
+  }
+  assert.match(index, /class="timeline-title">\s*<a[^\n]+post\.title/);
+  assert.match(index, /news-midday-summary-/);
+  assert.match(index, /翻译/);
 });
 
 test('source/about/index.md uses leaf-only data-i18n-key coverage and syncs TOC labels between EN and ZH', () => {

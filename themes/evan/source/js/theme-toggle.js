@@ -9,11 +9,11 @@ const STORAGE_KEY = 'xdlkc:theme';
 const PALETTE_STORAGE_KEY = 'xdlkc:theme-palette';
 
 const THEME_PRESETS = [
-  { id: 'system', mode: 'system', palette: 'auto', swatch: 'linear-gradient(135deg, #0f766e 50%, #0f172a 50%)', zh: '跟随系统', en: 'System', btnZh: '跟随系统', btnEn: 'System' },
-  { id: 'light', mode: 'light', palette: 'emerald', swatch: '#0f766e', zh: '松石青', en: 'Emerald', btnZh: '浅色 · 松石青', btnEn: 'Light · Emerald' },
+  { id: 'system', mode: 'system', palette: 'auto', swatch: 'linear-gradient(135deg, #e9e8e4 50%, #161614 50%)', zh: '跟随系统', en: 'System', btnZh: '跟随系统', btnEn: 'System' },
+  { id: 'light', mode: 'light', palette: 'emerald', swatch: '#e9e8e4', zh: '纸灰', en: 'Paper', btnZh: '浅色 · 纸灰', btnEn: 'Light · Paper' },
   { id: 'sepia', mode: 'light', palette: 'sepia', swatch: '#b45309', zh: '羊皮卷', en: 'Sepia', btnZh: '暖色 · 羊皮卷', btnEn: 'Light · Sepia' },
   { id: 'ocean', mode: 'light', palette: 'ocean', swatch: '#1d4ed8', zh: '极地蓝', en: 'Ocean', btnZh: '浅色 · 极地蓝', btnEn: 'Light · Ocean' },
-  { id: 'dark', mode: 'dark', palette: 'dark', swatch: '#111827', zh: '极夜黑', en: 'Dark', btnZh: '深色 · 极夜黑', btnEn: 'Dark · Slate' },
+  { id: 'dark', mode: 'dark', palette: 'dark', swatch: '#1e1e1b', zh: '极夜黑', en: 'Dark', btnZh: '深色 · 极夜黑', btnEn: 'Dark · Ink' },
   { id: 'midnight', mode: 'dark', palette: 'midnight', swatch: '#6d28d9', zh: '星云紫', en: 'Midnight', btnZh: '深色 · 星云紫', btnEn: 'Dark · Midnight' },
 ];
 

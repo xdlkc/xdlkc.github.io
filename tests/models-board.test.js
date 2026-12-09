@@ -21,12 +21,13 @@ function makeTempDir(prefix) {
   return fs.mkdtempSync(path.join(os.tmpdir(), prefix));
 }
 
-test('Registry: loads all 10 benchmarks across 5 domains, gates unranked models, and computes Pareto frontier', () => {
+test('Registry: discovers benchmarks across 5 domains, gates unranked models, and computes Pareto frontier', () => {
   const payload = ModelsGenerator.buildModelsPayload();
 
-  assert.equal(payload.totalBenchmarks, 10);
+  assert.equal(payload.totalBenchmarks, 11);
   const ids = payload.benchmarks.map((b) => b.id).sort();
   assert.deepEqual(ids, [
+    'aa-intelligence-index',
     'arc-agi-2',
     'arena-text',
     'frontier-code',
@@ -67,6 +68,40 @@ test('Registry: loads all 10 benchmarks across 5 domains, gates unranked models,
     assert.ok(payload.paretoFrontier[i].blendedUsd > payload.paretoFrontier[i - 1].blendedUsd);
     assert.ok(payload.paretoFrontier[i].compositeScore > payload.paretoFrontier[i - 1].compositeScore);
   }
+});
+
+test('Reference-only results retain the source score without producing a composite rank or price', () => {
+  const payload = ModelsGenerator.buildModelsPayload();
+  const index = payload.benchmarks.find(bench => bench.id === 'aa-intelligence-index');
+  const referenceRows = ModelsGenerator.buildOverviewMatrix([index], ModelsGenerator.loadCatalog());
+  const full = referenceRows.find(row => row.slug === 'muse-wonder-full');
+  assert.equal(full.scores[index.id], 50);
+  assert.equal(full.rank, null);
+  assert.equal(full.compositeScore, null);
+  assert.equal(full.benchCount, 0);
+  assert.equal(full.pricingUsd, null);
+  assert.equal(full.subscriptionOnly, true);
+  assert.ok(referenceRows.every(row => !row.ranked));
+});
+
+test('A search from the composite view reveals matching unranked models and the index compares their raw points', () => {
+  const payload = ModelsGenerator.buildModelsPayload();
+  const dom = buildBoardDom(payload);
+  const doc = dom.window.document;
+  const ctrl = ModelsBoard.initModelsBoard({ root: doc });
+  const search = doc.querySelector('[data-models-search]');
+  search.value = 'glm 5.4';
+  search.dispatchEvent(new dom.window.Event('input'));
+  assert.ok(doc.querySelector('[data-models-unranked-wrap]').open);
+  assert.ok(doc.querySelector('[data-models-unranked-tbody] a[href="/models/glm-5-4/"]'));
+
+  ctrl.selectTab('aa-intelligence-index');
+  const glm = doc.querySelector('[data-model-row="GLM-5.4"]');
+  assert.match(glm.textContent, /42 pts/);
+  ctrl.selectView('pricing');
+  assert.equal(doc.querySelector('[data-model-row="GLM-5.4"] .col-composite').textContent, '—');
+  assert.equal(ModelsBoard.formatPrice(0.002, 'usd', 7.25), '$0.002');
+  assert.equal(ModelsBoard.formatPrice(null, 'usd', 7.25), '—');
 });
 
 test('Dynamic discovery: dropping a new benchmark JSON file is automatically picked up', () => {
@@ -332,10 +367,9 @@ test('UI controller: 3 views, currency toggle, domestic/open/provider/search fil
   assert.equal(getVisibleModels()[0], sweSortedDesc[sweSortedDesc.length - 1].model);
 });
 
-test('Navbar & i18n: header includes Models link and all models.ejs + model-detail.ejs i18n keys exist in LangToggle.DICT', () => {
-  const header = read('themes/evan/layout/_partial/header.ejs');
-  assert.match(header, /data-i18n-key="nav\.models"/);
-  assert.match(header, /_rawPath\.startsWith\('models\/'\)/);
+test('the homepage and inner-page footer link to the leaderboard and its translations exist', () => {
+  assert.match(read('themes/evan/layout/index.ejs'), /url_for\('\/models\/'\)/);
+  assert.match(read('themes/evan/layout/_partial/footer.ejs'), /data-i18n-key="nav\.models"/);
 
   const templates = [
     read('themes/evan/layout/models.ejs'),

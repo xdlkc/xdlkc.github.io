@@ -42,8 +42,8 @@ const hasFullBody = Boolean(contentHtml || contentHtmlZh);
 
 <link rel="stylesheet" href="<%- url_for('/css/news-detail.css') %>" />
 
-<div class="article-shell news-detail-shell container">
-  <%- partial('_partial/header', { navClass: 'article-nav', activeSection: 'news' }) %>
+<%- partial('_partial/header') %>
+<div class="article-shell news-detail-shell container page-column journal-interior">
 
   <div class="news-detail-grid">
     <!-- Left metadata rail -->

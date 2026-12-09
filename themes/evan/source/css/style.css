@@ -1,95 +1,56 @@
-
-/* Base site theme & Multi-Palette Design Tokens */
-:root,
-[data-theme-palette="emerald"] {
-  --bg: #f7f7f2;
-  --bg-glow-1: #d8efe9;
-  --bg-glow-2: #fce6c8;
-  --text: #1f2328;
-  --muted: #5a6572;
-  --accent: #0f766e;
-  --accent-dark: #0b5d57;
-  --accent-soft: rgba(15, 118, 110, 0.09);
-  --accent-border: rgba(15, 118, 110, 0.22);
-  --card: #ffffff;
-  --surface-card: rgba(255, 255, 255, 0.84);
-  --surface-elevated: rgba(255, 255, 255, 0.92);
-  --surface-subtle: rgba(15, 118, 110, 0.05);
-  --border: rgba(31, 35, 40, 0.1);
+/* Existing components share the journal's paper, ink and surface colors. */
+:root {
+  --bg: var(--bg-paper);
+  --text: var(--ink);
+  --card: var(--bg-surface);
+  --surface-card: var(--bg-surface);
+  --surface-elevated: var(--bg-surface);
+  --surface-subtle: var(--bg-hover);
+  --border: var(--hairline);
+  --accent-dark: var(--ink);
+  --accent-soft: var(--bg-hover);
+  --accent-border: var(--hairline-strong);
+  --btn-primary-bg: var(--ink);
+  --btn-primary-hover: var(--muted-hover);
+  --btn-primary-text: var(--bg-surface);
 }
 
-[data-theme-palette="sepia"] {
-  --bg: #f4efe6;
-  --bg-glow-1: #efe2cc;
-  --bg-glow-2: #f7dfc2;
-  --text: #2c221e;
+/* Keep the reader's saved palette choices across the theme update. */
+html[data-theme-palette="sepia"] {
+  --bg-paper: #f4efe6;
+  --bg-surface: #fbf8f3;
+  --bg-hover: #efe2cc;
+  --ink: #2c221e;
   --muted: #6e5a4f;
+  --muted-hover: #594438;
+  --hairline: #d7c9b8;
+  --hairline-strong: #bcaa96;
   --accent: #b45309;
-  --accent-dark: #92400e;
-  --accent-soft: rgba(180, 83, 9, 0.1);
-  --accent-border: rgba(180, 83, 9, 0.24);
-  --card: #fbf8f3;
-  --surface-card: rgba(251, 248, 243, 0.88);
-  --surface-elevated: rgba(255, 252, 247, 0.94);
-  --surface-subtle: rgba(180, 83, 9, 0.06);
-  --border: rgba(68, 48, 34, 0.12);
 }
 
-[data-theme-palette="ocean"] {
-  --bg: #f0f6fc;
-  --bg-glow-1: #dbeafe;
-  --bg-glow-2: #e0f2fe;
-  --text: #0f172a;
+html[data-theme-palette="ocean"] {
+  --bg-paper: #f0f6fc;
+  --bg-surface: #ffffff;
+  --bg-hover: #dbeafe;
+  --ink: #0f172a;
   --muted: #475569;
+  --muted-hover: #334155;
+  --hairline: #c5d3e1;
+  --hairline-strong: #a1b5cc;
   --accent: #1d4ed8;
-  --accent-dark: #1e40af;
-  --accent-soft: rgba(29, 78, 216, 0.09);
-  --accent-border: rgba(29, 78, 216, 0.22);
-  --card: #ffffff;
-  --surface-card: rgba(255, 255, 255, 0.86);
-  --surface-elevated: rgba(255, 255, 255, 0.95);
-  --surface-subtle: rgba(29, 78, 216, 0.05);
-  --border: rgba(15, 23, 42, 0.1);
 }
 
-[data-theme="dark"],
-[data-theme-palette="dark"] {
-  --bg: #0b1120;
-  --bg-glow-1: rgba(15, 118, 110, 0.22);
-  --bg-glow-2: rgba(30, 58, 138, 0.18);
-  --text: #e5e7eb;
-  --muted: #94a3b8;
-  --accent: #2dd4bf;
-  --accent-dark: #14b8a6;
-  --accent-soft: rgba(45, 212, 191, 0.12);
-  --accent-border: rgba(45, 212, 191, 0.26);
-  --card: #111827;
-  --surface-card: rgba(17, 24, 39, 0.84);
-  --surface-elevated: rgba(30, 41, 59, 0.88);
-  --surface-subtle: rgba(45, 212, 191, 0.07);
-  --border: rgba(255, 255, 255, 0.1);
-  --btn-primary-bg: #2dd4bf;
-  --btn-primary-hover: #14b8a6;
-  --btn-primary-text: #042f2e;
-}
-
-[data-theme-palette="midnight"] {
-  --bg: #0f0d1d;
-  --bg-glow-1: rgba(109, 40, 217, 0.24);
-  --bg-glow-2: rgba(37, 99, 235, 0.18);
-  --text: #ede9fe;
+html[data-theme="dark"][data-theme-palette="midnight"] {
+  --bg-paper: #0f0d1d;
+  --bg-surface: #16132b;
+  --bg-hover: #211c40;
+  --ink: #ede9fe;
   --muted: #a5b4fc;
+  --muted-hover: #c7d2fe;
+  --hairline: #383153;
+  --hairline-strong: #574877;
   --accent: #a78bfa;
-  --accent-dark: #8b5cf6;
-  --accent-soft: rgba(167, 139, 250, 0.14);
-  --accent-border: rgba(167, 139, 250, 0.28);
-  --card: #16132b;
-  --surface-card: rgba(22, 19, 43, 0.86);
-  --surface-elevated: rgba(33, 28, 64, 0.9);
-  --surface-subtle: rgba(167, 139, 250, 0.08);
-  --border: rgba(237, 233, 254, 0.12);
   --btn-primary-bg: #6d28d9;
-  --btn-primary-hover: #5b21b6;
   --btn-primary-text: #ffffff;
 }
 
@@ -106,10 +67,7 @@ body {
   min-height: 100vh;
   font-family: "Noto Sans SC", sans-serif;
   color: var(--text);
-  background:
-    radial-gradient(circle at 10% 10%, var(--bg-glow-1) 0%, transparent 45%),
-    radial-gradient(circle at 85% 20%, var(--bg-glow-2) 0%, transparent 35%),
-    var(--bg);
+  background: var(--bg);
   line-height: 1.6;
   transition: background-color 0.22s ease, color 0.22s ease;
 }

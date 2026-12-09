@@ -8,28 +8,11 @@ function read(relativePath) {
   return fs.readFileSync(path.join(__dirname, '..', relativePath), 'utf8');
 }
 
-test('layout includes shortcut-help script, and templates include the trigger button', () => {
+test('shortcut help is available from the shared footer and keyboard', () => {
   const layout = read('themes/evan/layout/layout.ejs');
   assert.match(layout, /\/js\/shortcut-help\.js/);
-
-  const header = read('themes/evan/layout/_partial/header.ejs');
-  assert.match(header, /data-shortcut-help-trigger/, 'shared header partial should include shortcut help trigger button');
-
-  const templates = [
-    'themes/evan/layout/index.ejs',
-    'themes/evan/layout/post.ejs',
-    'themes/evan/layout/page.ejs',
-    'themes/evan/layout/archive.ejs',
-    'themes/evan/layout/news.ejs'
-  ];
-
-  templates.forEach((p) => {
-    const tpl = read(p);
-    assert.ok(
-      /data-shortcut-help-trigger/.test(tpl) || /partial\(['"]_partial\/header['"]/.test(tpl),
-      `${p} should include shortcut help trigger button or shared header partial`
-    );
-  });
+  assert.ok(layout.includes("partial('_partial/footer'"));
+  assert.match(read('themes/evan/layout/_partial/footer.ejs'), /data-shortcut-help-trigger/);
 });
 
 test('ShortcutHelp opens with ? and closes with Escape', () => {

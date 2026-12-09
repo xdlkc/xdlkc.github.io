@@ -284,8 +284,8 @@
       zh: '跨榜难度校准综合评分（均分 50 / 标准差 15），按编程 38%、科研 19%、专业办公 19%、知识问答 14%、真人盲选 10% 加权汇总。'
     },
     'models.pricing.desc': {
-      en: 'API pricing & context window comparison. 7:2:1 blended cost reflects typical agent workloads (70% cached input, 20% uncached input, 10% output).',
-      zh: 'API 定价与上下文窗口对比。7:2:1 综合价按 70% 缓存输入 + 20% 常规输入 + 10% 输出估算典型 Agent 场景成本。'
+      en: 'Prices use OpenRouter or the provider’s standard rates. Model details list applicable price tiers. Blended cost uses 70% cached input, 20% uncached input and 10% output.',
+      zh: '价格取自 OpenRouter 或厂商标准定价，适用档位见模型详情。综合价按 70% 缓存输入、20% 常规输入和 10% 输出计算。'
     },
     'models.frontier.title': { en: 'Pareto Cost-Performance Frontier', zh: '性价比斩杀线（帕累托前沿）' },
     'models.frontier.desc': {
@@ -435,12 +435,60 @@
     });
   }
 
+  function setLanguageSegment(group, mode) {
+    const slider = group.querySelector('.lang-slider');
+    group.querySelectorAll('[data-lang]').forEach(button => {
+      const active = button.dataset.lang === mode;
+      button.setAttribute('aria-pressed', String(active));
+      if (active && slider) {
+        slider.style.width = button.offsetWidth + 'px';
+        slider.style.transform = 'translateX(' + button.offsetLeft + 'px)';
+      }
+    });
+  }
+
+  function applySectionCopy(root, mode) {
+    root.querySelectorAll('[data-en][data-zh]').forEach(el => {
+      el.textContent = el.dataset[mode];
+    });
+  }
+
+  function initLanguageSegments(document, storage) {
+    const groups = Array.from(document.querySelectorAll('.lang-switch'));
+    if (!groups.length || groups[0].dataset.bound) return;
+    groups.forEach(group => {
+      group.dataset.bound = 'true';
+      group.addEventListener('click', event => {
+        const button = event.target.closest('[data-lang]');
+        if (!button) return;
+        const mode = button.dataset.lang;
+        const section = group.closest('[data-language-section]');
+        if (section) {
+          applySectionCopy(section, mode);
+          section.lang = mode === 'zh' ? 'zh-CN' : 'en';
+          setLanguageSegment(group, mode);
+        } else {
+          applyLanguageToDocument({ document, storage, mode });
+        }
+      });
+    });
+    const reposition = () => groups.forEach(group => {
+      const active = group.querySelector('[aria-pressed="true"]');
+      if (active) setLanguageSegment(group, active.dataset.lang);
+    });
+    document.fonts?.ready.then(reposition);
+    document.defaultView?.addEventListener('resize', reposition);
+  }
+
   function applyLanguageToDocument({ document = globalThis.document, storage = globalThis.localStorage, mode }) {
     if (!document?.documentElement) return;
     const m = normalizeMode(mode) || 'en';
     document.documentElement.dataset.langMode = m;
     document.documentElement.lang = m === 'zh' ? 'zh-CN' : 'en';
     applyCopy(document, m);
+    applySectionCopy(document, m);
+    document.querySelectorAll('[data-language-section]').forEach(section => section.removeAttribute('lang'));
+    document.querySelectorAll('.lang-switch').forEach(group => setLanguageSegment(group, m));
 
     try {
       storage?.setItem?.(STORAGE_KEY, m);
@@ -464,6 +512,7 @@
     if (!document?.querySelector) return;
     const initial = getMode(document, storage);
     applyLanguageToDocument({ document, storage, mode: initial });
+    initLanguageSegments(document, storage);
 
     const toggle = document.querySelector('[data-lang-toggle]');
     if (!toggle) return;

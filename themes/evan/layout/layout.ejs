@@ -37,16 +37,19 @@
   <% if (structured) { %><script type="application/ld+json"><%- JSON.stringify(structured) %></script><% } %>
   <% if (breadcrumb) { %><script type="application/ld+json"><%- JSON.stringify(breadcrumb) %></script><% } %>
   <title><%= page.title ? `${page.title} | ${config.title}` : config.title %></title>
+  <link rel="alternate" type="application/rss+xml" title="<%= config.title %>" href="<%- url_for('/rss.xml') %>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="<%- url_for('/css/style.css?v=20261208a') %>" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="<%- url_for('/css/style.css?v=journal') %>" />
   <link rel="stylesheet" href="<%- url_for('/css/font-size.css') %>" />
   <link rel="stylesheet" href="<%- url_for('/css/responsive-fixes.css') %>" />
   <link rel="stylesheet" href="<%- url_for('/css/code-collapse.css') %>" />
   <% if (page.deepseek_explorer) { %>
     <link rel="stylesheet" href="<%- url_for('/css/deepseek-harness.css') %>" />
   <% } %>
+  <link rel="stylesheet" href="<%- url_for('/css/journal.css') %>" />
+  <link rel="stylesheet" href="<%- url_for('/css/journal-pages.css') %>" />
   <link rel="stylesheet" href="<%- url_for('/css/print.css') %>" media="print" />
   <script>
     // Apply language as early as possible.
@@ -101,7 +104,7 @@
   </script>
 </head>
 <body>
-    <div id="reading-progress-bar" style="position: fixed; top: 0; left: 0; height: 3px; background: #007bff; width: 0%; z-index: 9999; transition: width 0.1s;"></div>
+    <div id="reading-progress-bar" style="position: fixed; top: 0; left: 0; height: 3px; background: var(--accent); width: 0%; z-index: 9999; transition: width 0.1s;"></div>
     <script>
       window.addEventListener("scroll", () => {
         const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
@@ -113,6 +116,9 @@
     </script>
   <a class="skip-link" href="#main-content" data-i18n-key="skip.main">Skip to content</a>
   <%- body %>
+  <% if (!is_home() || page.current > 1) { %>
+    <div class="page-column journal-end"><%- partial('_partial/footer', { utilities: true }) %></div>
+  <% } %>
   <script src="<%- url_for('/js/lang-toggle.js') %>" defer></script>
   <script src="<%- url_for('/js/theme-toggle.js') %>" defer></script>
   <script src="<%- url_for('/js/back-to-top.js') %>" defer></script>
@@ -123,13 +129,11 @@
   <script src="<%- url_for('/js/external-links.js') %>" defer></script>
   <script src="<%- url_for('/js/site-search.js') %>" defer></script>
   <script src="<%- url_for('/js/shortcut-help.js') %>" defer></script>
-  <script src="<%- url_for('/js/mobile-nav.js') %>" defer></script>
   <script>
     window.addEventListener('DOMContentLoaded', function() {
       window.LangToggle && window.LangToggle.initLangToggle && window.LangToggle.initLangToggle();
       window.SiteSearch && window.SiteSearch.initSiteSearch && window.SiteSearch.initSiteSearch();
       window.ShortcutHelp && window.ShortcutHelp.initShortcutHelp && window.ShortcutHelp.initShortcutHelp();
-      window.MobileNav && window.MobileNav.initMobileNav && window.MobileNav.initMobileNav();
       window.BackToTop && window.BackToTop.initBackToTop && window.BackToTop.initBackToTop();
       window.CodeCopy && window.CodeCopy.initCodeCopy && window.CodeCopy.initCodeCopy();
       window.CodeCollapse && window.CodeCollapse.initCodeCollapse && window.CodeCollapse.initCodeCollapse();

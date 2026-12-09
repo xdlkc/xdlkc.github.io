@@ -3,12 +3,13 @@
   "name": "SimpleQA Verified",
   "domain": "knowledge",
   "category": "知识问答",
-  "description": "事实准确性与抗幻觉校准基准，衡量模型在无联网检索下的长尾知识精确回答率与拒答诚实度（2026-11 快照）。",
+  "description": "事实准确性与抗幻觉校准基准，衡量模型在无联网检索下的长尾知识精确回答率与拒答诚实度。12 月补录 GLM-5.4 和 Muse Spark Open 的 Epoch AI 实测分数。",
+  "descriptionEn": "Factual accuracy on SimpleQA Verified. The December update includes Epoch AI measurements for GLM-5.4 and Muse Spark Open.",
   "unit": "%",
   "higherIsBetter": true,
   "sourceName": "SimpleQA / Artificial Analysis",
   "sourceUrl": "https://openai.com/index/introducing-simpleqa/",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-10",
   "entries": [
     { "model": "Gemini 4 Carbon", "provider": "Google", "openWeights": false, "reasoning": true, "score": 74.2, "releaseDate": "2026-10-28" },
     { "model": "Claude Fable 5.2", "provider": "Anthropic", "openWeights": false, "reasoning": true, "score": 72.8, "releaseDate": "2026-11-09" },
@@ -28,11 +29,12 @@
     { "model": "DeepSeek V4.1 Flash", "provider": "DeepSeek", "openWeights": true, "reasoning": true, "score": 59.5, "releaseDate": "2026-10-17" },
     { "model": "GLM-5.3 Prime", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 58.2, "releaseDate": "2026-10-10" },
     { "model": "GPT-6.1 Terra", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 57.6, "releaseDate": "2026-10-24" },
+    { "model": "Muse Spark Open", "provider": "Meta", "openWeights": true, "reasoning": true, "score": 56.6, "releaseDate": "2026-10-15", "sourceUrl": "https://epoch.ai/benchmarks/simple-qa-verified", "notes": "Epoch AI · Xhigh" },
     { "model": "MiMo-V2.6-Pro", "provider": "Xiaomi", "openWeights": true, "reasoning": true, "score": 55.9, "releaseDate": "2026-10-21" },
-    { "model": "Muse Spark Open", "provider": "Meta", "openWeights": true, "reasoning": true, "score": 54.4, "releaseDate": "2026-10-18" },
     { "model": "MiniMax M3.1 Flash", "provider": "MiniMax", "openWeights": true, "reasoning": true, "score": 53.1, "releaseDate": "2026-10-26" },
     { "model": "MiMo-V2.6-Flash", "provider": "Xiaomi", "openWeights": true, "reasoning": true, "score": 50.8, "releaseDate": "2026-10-21" },
     { "model": "GPT-6 Luna", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 48.2, "releaseDate": "2026-10-08" },
-    { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 45.6, "releaseDate": "2026-10-12" }
+    { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 45.6, "releaseDate": "2026-10-12" },
+    { "model": "GLM-5.4", "provider": "Zhipu AI", "openWeights": false, "reasoning": true, "score": 37.0, "releaseDate": "2026-11-23", "sourceUrl": "https://epoch.ai/benchmarks/simple-qa-verified", "notes": "Epoch AI · Max" }
   ]
 }

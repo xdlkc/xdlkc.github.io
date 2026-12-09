@@ -213,9 +213,9 @@
     const doc = document || globalThis.document;
     if (doc?.createElement) {
       try {
-        const div = doc.createElement('div');
-        div.innerHTML = html;
-        return String(div.textContent || '').replace(/\s+/g, ' ').trim();
+        const template = doc.createElement('template');
+        template.innerHTML = html;
+        return String(template.content.textContent || '').replace(/\s+/g, ' ').trim();
       } catch {
         // fall through
       }
@@ -766,23 +766,26 @@
     const langMode = root?.documentElement?.dataset?.langMode === 'zh' ? 'zh' : 'en';
     const i18n = {
       dialogLabel: langMode === 'zh' ? '站内搜索' : 'Site Search',
-      placeholder: langMode === 'zh' ? '搜索标题 / 标签…' : 'Search titles / tags...',
+      placeholder: langMode === 'zh' ? '搜索文章与项目…' : 'Search posts and projects...',
       close: langMode === 'zh' ? '关闭' : 'Close',
       hintStart: langMode === 'zh' ? '输入关键词开始搜索' : 'Type to start searching',
     };
 
     const overlay = root.createElement('div');
-    overlay.className = 'site-search-overlay';
+    overlay.className = 'site-search-overlay search-overlay';
     overlay.setAttribute('data-site-search-dialog', '');
     overlay.setAttribute('aria-hidden', 'true');
 
     overlay.innerHTML = `
-      <div class="site-search-modal" role="dialog" aria-modal="true" aria-label="${i18n.dialogLabel}">
-        <div class="site-search-header">
-          <input class="site-search-input" data-site-search-input type="search" placeholder="${i18n.placeholder}" autocomplete="off" />
+      <div class="site-search-modal search-dialog" role="dialog" aria-modal="true" aria-label="${i18n.dialogLabel}">
+        <div class="site-search-header search-input-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="m16.2 16.2 3.8 3.8"/>
+          </svg>
+          <input class="site-search-input search-input" data-site-search-input type="search" placeholder="${i18n.placeholder}" autocomplete="off" />
           <button class="site-search-close" data-site-search-close type="button" aria-label="${i18n.close}">${i18n.close}</button>
         </div>
-        <div class="site-search-body" data-site-search-scroll>
+        <div class="site-search-body search-results" data-site-search-scroll>
           <div class="site-search-hint" data-site-search-hint>${i18n.hintStart}</div>
           <div class="site-search-results" data-site-search-results></div>
         </div>
@@ -958,6 +961,30 @@
       const recentFromSuggestions = suggestions && Array.isArray(suggestions.recentQueries)
         ? suggestions.recentQueries.map((s) => String(s || '').trim()).filter(Boolean)
         : [];
+
+      const previews = suggestions?.previews || [];
+      if (previews.length && !recentFromSuggestions.length && !loadSearchHistory(storage).length) {
+        setOuterHintVisible(false);
+        const fragment = root.createDocumentFragment();
+        previews.forEach(post => {
+          const item = root.createElement('div');
+          item.className = 'site-search-item search-preview';
+          const link = root.createElement('a');
+          link.className = 'site-search-link search-result-item';
+          link.href = '/' + post.path.replace(/^\/+/, '');
+          const title = root.createElement('span');
+          title.className = 'search-result-title';
+          title.textContent = post.title;
+          const meta = root.createElement('span');
+          meta.className = 'search-result-meta';
+          meta.textContent = [formatPostDate(post.date), post.categories?.[0]].filter(Boolean).join(' · ');
+          link.append(title, meta);
+          item.append(link);
+          fragment.append(item);
+        });
+        container.append(fragment);
+        return;
+      }
 
       const recentHtml = recentFromSuggestions.length > 0
         ? `
@@ -1342,12 +1369,13 @@
     });
   }
 
-  async function fetchDbJson() {
+  async function fetchDbJson(view) {
     let lastStatus = null;
+    const fetchFromView = view.fetch?.bind(view) || globalThis.fetch;
 
     for (const url of DB_URLS) {
       try {
-        const res = await fetch(url, { credentials: 'same-origin' });
+        const res = await fetchFromView(url, { credentials: 'same-origin' });
         lastStatus = res.status;
         if (res.ok) return await res.json();
       } catch {
@@ -1438,7 +1466,7 @@
     function applyDialogI18n() {
       const langMode = root?.documentElement?.dataset?.langMode === 'zh' ? 'zh' : 'en';
       const dialogLabel = langMode === 'zh' ? '站内搜索' : 'Site Search';
-      const placeholder = langMode === 'zh' ? '搜索标题 / 标签 / 分类…' : 'Search titles / tags / categories...';
+      const placeholder = langMode === 'zh' ? '搜索文章与项目…' : 'Search posts and projects...';
       const closeText = langMode === 'zh' ? '关闭' : 'Close';
       const hintStart = langMode === 'zh' ? '输入关键词开始搜索' : 'Type to start searching';
       dialog.querySelector('.site-search-modal')?.setAttribute('aria-label', dialogLabel);
@@ -1460,15 +1488,23 @@
     let dbLoading = null;
     let cachedTopTags = null;
     let cachedAllTags = null;
+    let previews = [];
+
+    function defaultSuggestions() {
+      return { previews, topTags: cachedTopTags || [], allTags: cachedAllTags || [], recentQueries: loadRecentQueries(storageRef) };
+    }
 
     async function ensureDb() {
       if (cachedDb) return cachedDb;
       if (dbLoading) return dbLoading;
-      dbLoading = fetchDbJson()
+      dbLoading = fetchDbJson(win)
         .then((db) => {
           cachedDb = db;
           try {
             const posts = extractPostsFromDb(db);
+            previews = posts.filter(post => post.date && post.path).sort((a, b) =>
+              String(b.date).localeCompare(String(a.date))
+            ).slice(0, 6);
             cachedTopTags = getTopTags(posts, { limit: 10, minCount: 2 });
             cachedAllTags = getAllTags(posts);
           } catch {
@@ -1493,10 +1529,7 @@
         root,
         query: input.value,
         results: [],
-        suggestions: {
-          topTags: cachedTopTags || [],
-          recentQueries: loadRecentQueries(storageRef)
-        },
+        suggestions: defaultSuggestions(),
         storage: storageRef
       });
       resetSelection();
@@ -1522,41 +1555,43 @@
       closeDialog(dialog);
     }
 
-    root.querySelectorAll('[data-site-search-trigger]').forEach((btn) => {
-      btn.addEventListener('click', async () => {
-        handleOpen();
-        try {
-          await ensureDb();
-          if (!String(input?.value || '').trim()) {
-            renderResults({ root, query: '', results: [], suggestions: { topTags: cachedTopTags || [], allTags: cachedAllTags || [], recentQueries: loadRecentQueries(storageRef) }, storage: storageRef });
-          }
-        } catch (err) {
-          const outerHint = dialog.querySelector('[data-site-search-hint]')
-            || dialog.querySelector('[data-site-search-scroll] > .site-search-hint');
-          if (outerHint) {
-            outerHint.hidden = true;
-            if (outerHint.style) outerHint.style.display = 'none';
-          }
-          const container = dialog.querySelector('[data-site-search-results]');
-          if (container) {
-            const langMode = root?.documentElement?.dataset?.langMode === 'zh' ? 'zh' : 'en';
-            const loadFail = langMode === 'zh' ? '搜索索引加载失败' : 'Failed to load search index';
-            const retryLater = langMode === 'zh' ? '你可以稍后重试' : 'You can retry later';
-            const archivesHint = langMode === 'zh'
-              ? '或直接去 <a href="/archives/">文章</a>'
-              : 'Or jump to <a href="/archives/">Archives</a>';
-            container.innerHTML = `
-              <div class="site-search-empty" data-site-search-empty>
-                <p>${loadFail}</p>
-                <ul>
-                  <li>${retryLater}</li>
-                  <li>${archivesHint}</li>
-                </ul>
-              </div>
-            `.trim();
-          }
+    async function openWithIndex() {
+      handleOpen();
+      try {
+        await ensureDb();
+        if (!String(input?.value || '').trim()) {
+          renderResults({ root, query: '', results: [], suggestions: defaultSuggestions(), storage: storageRef });
         }
-      });
+      } catch (err) {
+        const outerHint = dialog.querySelector('[data-site-search-hint]')
+          || dialog.querySelector('[data-site-search-scroll] > .site-search-hint');
+        if (outerHint) {
+          outerHint.hidden = true;
+          if (outerHint.style) outerHint.style.display = 'none';
+        }
+        const container = dialog.querySelector('[data-site-search-results]');
+        if (container) {
+          const langMode = root?.documentElement?.dataset?.langMode === 'zh' ? 'zh' : 'en';
+          const loadFail = langMode === 'zh' ? '搜索索引加载失败' : 'Failed to load search index';
+          const retryLater = langMode === 'zh' ? '你可以稍后重试' : 'You can retry later';
+          const archivesHint = langMode === 'zh'
+            ? '或直接去 <a href="/archives/">文章</a>'
+            : 'Or jump to <a href="/archives/">Archives</a>';
+          container.innerHTML = `
+            <div class="site-search-empty" data-site-search-empty>
+              <p>${loadFail}</p>
+              <ul>
+                <li>${retryLater}</li>
+                <li>${archivesHint}</li>
+              </ul>
+            </div>
+          `.trim();
+        }
+      }
+    }
+
+    root.querySelectorAll('[data-site-search-trigger]').forEach(btn => {
+      btn.addEventListener('click', openWithIndex);
     });
 
     closeBtn?.addEventListener('click', handleClose);
@@ -1735,9 +1770,7 @@
 
       if (isSlash || isMetaOrCtrlK) {
         event.preventDefault();
-        handleOpen();
-        // Best-effort prefetch of DB index.
-        ensureDb().catch(() => {});
+        openWithIndex();
       }
     });
 
@@ -1928,13 +1961,14 @@
       debounce = win.setTimeout(async () => {
         const q = String(input.value || '').trim();
         if (!q) {
-          renderResults({ root, query: '', results: [], suggestions: { topTags: cachedTopTags || [], allTags: cachedAllTags || [], recentQueries: loadRecentQueries(storageRef) }, storage: storageRef });
+          renderResults({ root, query: '', results: [], suggestions: defaultSuggestions(), storage: storageRef });
           resetSelection();
           return;
         }
 
         try {
           const db = await ensureDb();
+          if (input.value.trim() !== q) return;
           const posts = extractPostsFromDb(db);
           const results = searchPosts(posts, q);
           // Save to search history whenever a search is executed

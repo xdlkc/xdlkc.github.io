@@ -1,12 +1,11 @@
 <% const pageToc = toc(page.content, { class: 'toc-nav', max_depth: 3, list_number: false }); %>
 <% const hasPageToc = Boolean(pageToc && pageToc.trim()); %>
 <% const isAboutPage = Boolean(page.path && String(page.path).startsWith('about')); %>
-<article class="article-shell container<%= hasPageToc ? '' : ' page-shell-single' %>">
+<%- partial('_partial/header') %>
+<article class="article-shell container page-column journal-interior<%= hasPageToc ? '' : ' page-shell-single' %>">
   <div class="reading-progress" data-reading-minutes="<%= reading_time(page.content) %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
     <div class="reading-progress-bar"></div>
   </div>
-
-  <%- partial('_partial/header', { navClass: 'article-nav' }) %>
 
   <header class="section-page-hero">
     <p class="tag"<%- isAboutPage ? ' data-i18n-key="about.hero.tag"' : '' %>><%= isAboutPage ? 'ABOUT' : 'PAGE' %></p>

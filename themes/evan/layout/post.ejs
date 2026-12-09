@@ -11,12 +11,11 @@
   ? (primaryCategory.path ? url_for(primaryCategory.path) : url_for('/categories/' + primaryCategoryName + '/'))
   : '';
 %>
-<article class="article-shell container<%= page.deepseek_explorer ? ' dsh-article' : '' %>">
+<%- partial('_partial/header') %>
+<article class="article-shell container page-column journal-interior<%= page.deepseek_explorer ? ' dsh-article' : '' %>">
   <div class="reading-progress" data-reading-minutes="<%= reading_time(page.content) %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
     <div class="reading-progress-bar"></div>
   </div>
-
-  <%- partial('_partial/header', { navClass: 'article-nav' }) %>
 
   <header class="article-hero">
     <p class="tag">

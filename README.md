@@ -2,18 +2,20 @@
 
 English | [简体中文](./README.zh-CN.md)
 
-Source repository for **Evan Zhang** (AI Agent Infrastructure & Local-First Systems Engineer) — technical blog, 3-pillar open-source ecosystem showcase, empirical model leaderboard (`/models/`), and multi-industry news curator (`/news/`), live at **[https://xdlkc.github.io](https://xdlkc.github.io)**, built with **Hexo 7.3** and the custom **`evan`** theme.
+Source repository for **Evan Zhang** (AI Agent Infrastructure & Local-First Systems Engineer) — technical writing, open-source projects, empirical model leaderboard (`/models/`), and multi-industry news curator (`/news/`), live at **[https://xdlkc.github.io](https://xdlkc.github.io)**, built with **Hexo 7.3** and the custom **`evan`** theme.
 
 ---
 
 ## Theme & Site Features (`themes/evan`)
 
-- **Theme & Multi-Palette System** (`theme-toggle.js`): Supports `system`, `light` (`Emerald`, `Sepia`, `Ocean`), and `dark` (`Dark`, `Midnight`) presets persisted in `localStorage` and pre-applied in `<head>` to minimize flash of unstyled content.
-- **UI Language Toggle** (`lang-toggle.js`): Switches site navigation, section headers, and UI metadata between English and Simplified Chinese while preserving each article's original prose.
+- **Theme & Multi-Palette System** (`theme-toggle.js`): Supports `system`, `light` (`Paper`, `Sepia`, `Ocean`), and `dark` (`Dark`, `Midnight`) presets persisted in `localStorage` and pre-applied in `<head>` to minimize flash of unstyled content.
+- **UI Language Toggle** (`lang-toggle.js`): The header saves the site language for subsequent visits. The timeline, news and project sections can also be switched independently. Essays retain their original language.
 - **Post Audio Player & Companion Drawer** (`_partial/post-audio-player.ejs`, `post-audio-player.js`): Supports `podcast` (AI audio guide) and `full` (full-text read-aloud) modes with play/pause, `-15s`/`+15s` seek, playback speed control, live caption marquee, and an expandable drawer for synced transcript paragraphs and key highlights.
 - **Sticky Active Outline & Reading Aids** (`post.ejs`, `toc-scrollspy.js`, `reading-progress.js`, `reading-time-countdown.js`): Sticky `280px` desktop outline sidebar (collapsing into a mobile `<details>` outline below `1100px` width) with active-heading scrollspy, reading progress bar, and remaining-time countdown.
 - **Developer Reading UX**: Mermaid v11 diagram rendering synced with light/dark theme plus click-to-zoom, code block language labels, copy buttons, collapse toggles, line-number toggles, client-side search (`site-search.js`), keyboard shortcut cheatsheet (`shortcut-help.js`), print styles, RSS 2.0 feed with custom XSL styling (`rss.xsl`), and theme-synced Utterances comments.
-- **Homepage & News Board** (`index.ejs`, `news.ejs`): Highlights the 3-pillar open-source ecosystem, selected original essays, and curated news digest entries (`news.home_limit: 6`). On `/news/`, filter Curated, All Updates, or Hot Events by Shanghai calendar date, industry, topic, and reporting source. The board groups the feeds by day and shows the eight most common matching topics first. Filtered views can be bookmarked. Use the arrow keys in either date or source picker, Enter to select, and Escape to close.
+- **Homepage and archives.** The latest original essay leads a dated timeline. The homepage also links to the author profile, open-source projects and the top five ranked models from the full leaderboard. Search finds articles and projects. The archive supports browsing by page, date, category and tag.
+- **Model comparisons.** The single-benchmark tabs include the Artificial Analysis Intelligence Index v5.0.2 with source scores and reasoning settings. Models with limited benchmark coverage appear under Unranked. Their detail pages link to available evaluations, provider information and applicable API price tiers.
+- **News board.** The homepage shows one headline by default. Set `news.home_limit` in `_config.yml` to display more. On `/news/`, filter Curated, All Updates, or Hot Events by Shanghai calendar date, industry, topic, and reporting source. The board groups the feeds by day and shows the eight most common matching topics first. Filtered views can be bookmarked. Use the arrow keys in either date or source picker, Enter to select, and Escape to close.
 
 ---
 

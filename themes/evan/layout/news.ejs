@@ -94,8 +94,8 @@ let lastDay = '';
 
 <link rel="stylesheet" href="<%- url_for('/css/news-filter.css') %>" />
 
-<article class="article-shell news-shell container">
-  <%- partial('_partial/header', { navClass: 'article-nav', activeSection: 'news' }) %>
+<%- partial('_partial/header') %>
+<article class="article-shell news-shell container page-column journal-interior">
 
   <header class="news-hero section-page-hero">
     <p class="tag" data-i18n-key="news.flash">Flash</p>

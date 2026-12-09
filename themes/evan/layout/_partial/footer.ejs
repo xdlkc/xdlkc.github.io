@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <span class="footer-mark" aria-hidden="true">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 5H7v14h11"/>
+      <line x1="7" y1="12" x2="16" y2="12"/>
+    </svg>
+  </span>
+  <span>© <%= new Date().getFullYear() %> <%= config.title %>. <span data-i18n-key="footer.copyright">All rights reserved.</span></span>
+  <% if (typeof utilities !== 'undefined' && utilities) { %>
+    <nav class="footer-links" aria-label="Resources">
+      <a href="<%- url_for('/news/') %>" data-i18n-key="nav.news">News</a>
+      <a href="<%- url_for('/models/') %>" data-i18n-key="nav.models">Models</a>
+      <a href="<%- url_for('/rss.xml') %>" aria-label="RSS">RSS</a>
+      <button type="button" data-shortcut-help-trigger aria-label="Keyboard shortcuts">?</button>
+    </nav>
+  <% } %>
+</footer>

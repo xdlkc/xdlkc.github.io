@@ -15,9 +15,9 @@ describe('Theme Toggle - Memory & Switch', () => {
 
   describe('Button exists in layout', () => {
     it('should have theme-toggle button with correct attributes', () => {
-      const hasDirect = /<button[^>]*class="theme-toggle"[^>]*data-theme-toggle/.test(htmlContent);
+      const hasDirect = /<button[^>]*(?=[^>]*type="button")[^>]*data-theme-toggle/.test(htmlContent);
       const hasPartial = /partial\(['"]_partial\/header['"]/.test(htmlContent)
-        && /<button[^>]*class="theme-toggle"[^>]*data-theme-toggle/.test(headerContent);
+        && /<button[^>]*(?=[^>]*type="button")[^>]*data-theme-toggle/.test(headerContent);
       assert.ok(
         hasDirect || hasPartial,
         'Theme toggle button should exist with data-theme-toggle attribute'

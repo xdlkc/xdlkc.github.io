@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "usdToCny": 7.25,
   "priceSource": "OpenRouter Live API",
   "priceSourceUrl": "https://openrouter.ai/api/v1/models",
@@ -312,7 +312,7 @@
       "domestic": false,
       "openWeights": false,
       "reasoning": true,
-      "releaseDate": "2026-10-28",
+      "releaseDate": "2026-10-12",
       "contextLength": 1048576,
       "pricingUsd": {
         "input": 4,
@@ -326,7 +326,8 @@
       "newsKeywords": [
         "Meta",
         "Muse"
-      ]
+      ],
+      "officialUrl": "https://research.meta.ai/blog/introducing-muse-wonder/"
     },
     {
       "slug": "kimi-k3-1-pro",
@@ -487,9 +488,9 @@
       "openRouterId": "meta/muse-spark-open",
       "domestic": false,
       "openWeights": true,
-      "weightsUrl": "https://huggingface.co/meta-llama",
+      "weightsUrl": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
       "reasoning": true,
-      "releaseDate": "2026-10-18",
+      "releaseDate": "2026-10-15",
       "contextLength": 1048576,
       "pricingUsd": {
         "input": 1.25,
@@ -503,7 +504,8 @@
         "Meta",
         "Llama",
         "Muse"
-      ]
+      ],
+      "officialUrl": "https://dev.meta.ai/docs/muse-spark-open"
     },
     {
       "slug": "minimax-m3-1-flash",
@@ -602,6 +604,157 @@
       "newsKeywords": [
         "GLM",
         "智谱"
+      ]
+    },
+    {
+      "slug": "glm-5-4",
+      "name": "GLM-5.4",
+      "provider": "Zhipu AI",
+      "openRouterId": "z-ai/glm-5.4",
+      "domestic": true,
+      "openWeights": false,
+      "reasoning": true,
+      "releaseDate": "2026-11-23",
+      "contextLength": 1048576,
+      "officialUrl": "https://docs.z.ai/guides/llm/glm-5.4",
+      "pricingUrl": "https://docs.z.ai/guides/overview/pricing",
+      "pricingUsd": {
+        "input": 1.4,
+        "output": 4.4,
+        "cacheRead": 0.26
+      },
+      "aliases": [
+        "GLM 5.4"
+      ],
+      "newsKeywords": [
+        "GLM-5.4",
+        "GLM 5.4"
+      ]
+    },
+    {
+      "slug": "minimax-m4",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "openRouterId": "minimax/minimax-m4",
+      "domestic": true,
+      "openWeights": false,
+      "reasoning": true,
+      "releaseDate": "2026-12-03",
+      "contextLength": 1000000,
+      "officialUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "pricingUrl": "https://www.minimax.io/blog/m4",
+      "pricingUsd": {
+        "input": 0.8,
+        "output": 3.1,
+        "cacheRead": 0.05
+      },
+      "aliases": [
+        "MiniMax-M4"
+      ],
+      "newsKeywords": [
+        "MiniMax-M4",
+        "MiniMax M4"
+      ]
+    },
+    {
+      "slug": "muse-ember-1-1",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "domestic": false,
+      "openWeights": false,
+      "reasoning": true,
+      "releaseDate": "2026-12-08",
+      "contextLength": 1048576,
+      "officialUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+      "pricingUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "pricingUsd": {
+        "input": 0.07,
+        "output": 0.35,
+        "cacheRead": 0.002
+      },
+      "pricingNote": {
+        "en": "Standard API rates. Meta’s free launch offer ends December 15, 2026 (Pacific time).",
+        "zh": "表中为标准 API 价格。Meta 的免费体验截至美国太平洋时间 2026 年 12 月 15 日。"
+      },
+      "aliases": [
+        "muse-ember-1.1"
+      ],
+      "newsKeywords": [
+        "Muse Ember 1.1",
+        "muse-ember-1.1"
+      ]
+    },
+    {
+      "slug": "muse-ember-1-0",
+      "name": "Muse Ember 1.0",
+      "provider": "Meta",
+      "openRouterId": "meta/muse-ember",
+      "domestic": false,
+      "openWeights": false,
+      "reasoning": true,
+      "releaseDate": "2026-11-09",
+      "contextLength": 1048576,
+      "officialUrl": "https://research.meta.ai/blog/muse-ember",
+      "pricingUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "pricingUsd": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheRead": 0.004
+      },
+      "pricingNote": {
+        "en": "These rates apply to requests with up to 200,000 input tokens. Longer requests use Meta’s long-context tier.",
+        "zh": "表中价格适用于输入不超过 20 万 Token 的请求。超过后按 Meta 的长上下文档计费。"
+      },
+      "aliases": [
+        "Muse Ember",
+        "muse-ember-1.0"
+      ],
+      "newsKeywords": [
+        "Muse Ember",
+        "muse-ember-1.0"
+      ]
+    },
+    {
+      "slug": "muse-wonder-full",
+      "name": "Muse Wonder Full",
+      "provider": "Meta",
+      "domestic": false,
+      "openWeights": false,
+      "reasoning": true,
+      "subscriptionOnly": true,
+      "releaseDate": "2026-10-12",
+      "contextLength": 1048576,
+      "officialUrl": "https://dev.meta.ai/docs/muse-wonder",
+      "aliases": [
+        "muse-wonder-full"
+      ],
+      "newsKeywords": [
+        "Muse Wonder Full"
+      ]
+    },
+    {
+      "slug": "muse-spark-1-3",
+      "name": "Muse Spark 1.3",
+      "provider": "Meta",
+      "openRouterId": "meta/muse-spark-1.3",
+      "domestic": false,
+      "openWeights": false,
+      "reasoning": true,
+      "releaseDate": "2026-09-02",
+      "contextLength": 1048576,
+      "officialUrl": "https://research.meta.ai/blog/introducing-muse-spark-1-3/",
+      "pricingUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "pricingUsd": {
+        "input": 1.25,
+        "output": 4.25,
+        "cacheRead": 0.15
+      },
+      "aliases": [
+        "muse-spark-1.3"
+      ],
+      "newsKeywords": [
+        "Muse Spark 1.3",
+        "muse-spark-1.3"
       ]
     }
   ]
