@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "usdToCny": 7.25,
   "priceSource": "OpenRouter Live API",
   "priceSourceUrl": "https://openrouter.ai/api/v1/models",
@@ -390,9 +390,9 @@
       "releaseDate": "2026-10-17",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.02,
-        "output": 0.2,
-        "cacheRead": 0.001
+        "input": 0.0019,
+        "output": 0.33,
+        "cacheRead": 0.0019
       },
       "aliases": [
         "DeepSeek V4.1 Flash 1017",
@@ -517,9 +517,9 @@
       "releaseDate": "2026-10-26",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheRead": 0.015
+        "input": 0.075,
+        "output": 0.3,
+        "cacheRead": 0.0075
       },
       "aliases": [
         "minimax/minimax-m3.1-flash",
@@ -591,9 +591,9 @@
       "releaseDate": "2026-10-12",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.0399,
-        "output": 0.0784,
-        "cacheRead": 0.03
+        "input": 0.042,
+        "output": 0.184,
+        "cacheRead": 0.041
       },
       "aliases": [
         "z-ai/glm-5.3-flash",
