@@ -3366,6 +3366,40 @@
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE84RnpBemNxZHhvWFBIbTBmQnA2QTBWNUp2YnNEWmNzNzNUdm9FMVhrdld2SFJBVVlVdVdYbERLRzY1TnBnaWxWWldEUnpTUmZzRE03VE5FUzA3b0JDREdfS1BiR1o1Zw?oc=5\" target=\"_blank\">美股芯片股反弹，SK海力士涨超2%，特斯拉跌3.29%；美团辟谣上线酷跑传闻；最高检挂牌督办福建宁德吉坑隧道火灾事故案丨每经晚参</a>  <font color=\"#6f6f6f\">每日经济新闻</font></p>"
   },
   {
+    "id": "aihot-20261208-latent-space-c6a33d6a",
+    "title": "Web Time Travel 如何助力模型进行预测后训练",
+    "originalTitle": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "author": "Richard MacManus",
+    "summary": "新一波 AI 搜索工具支持\"网络时光旅行\"（Web Time Travel），让实验室能够回溯到互联网的历史时间点，并据此训练 agent 的预测能力。Latent Space 这篇文章讲解了这类工具在模型预测后训练中的具体做法。",
+    "url": "https://latent.space/p/time-travel/",
+    "source": "Latent Space",
+    "publishedAt": "2026-12-08T15:00:00.000Z",
+    "fetchedAt": "2026-12-09T00:39:37.592Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型训练",
+      "AI 工具",
+      "Agent 智能体",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "后训练",
+      "AI 搜索",
+      "预测",
+      "Latent Space"
+    ],
+    "context": "让 agent 在只掌握历史信息的条件下练习预测，正在成为模型后训练的一个新兴方向，值得关注。",
+    "contentHtml": "<p><a href=\"https://latent.space/articles/\">← The reading room</a><span>Latent Space</span></p><p>A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.</p><p>On this page</p><p><picture><img alt=\"\" src=\"https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0e5076b-740d-4d62-9cf1-a799bbf5c00a/time-travel-feature3.png?t=1796655466\"></picture></p><p> The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is starting to be used in <b>model post-training — especially for forecasting</b>. </p><p> In this article, we look at the web time travel offerings of four different companies — <b>Parallel, Perplexity, Exa, and Epochal </b>— and how their tools can be used in post-training. We also speak to Parallel’s <a href=\"https://www.linkedin.com/in/ipshita-agarwal-32694475/?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Ipshita Agarwal</b></a>, product lead for the newly announced <b>Parallel for Model Labs</b> initiative. </p><p> The basic idea, which all four companies have implemented, is to enable agents to <b>answer a time-bound question</b> by searching archived web pages under a date cutoff. For forecasting, a separate grader can score the answer against what actually happened. The goal is to <b>use those scores during post-training</b> to improve a model’s ability to forecast future events. </p><p><picture><img alt=\"\" src=\"https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2ee9dfdf-f1c0-462d-b5df-19f6967d2b40/image.png?t=1796655523\"></picture></p><h2>Parallel and the neo labs</h2><p> This month<b> Parallel</b>, a <a href=\"https://parallel.ai/blog/series-b?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">$2 billion company</a> focused on building a search index for AI, announced <b>“</b><a href=\"https://parallel.ai/blog/parallel-for-model-labs?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Parallel for Model Labs</b></a><b>”</b> — its core index plus a new API product called <a href=\"https://docs.parallel.ai/search/lookback?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Lookback</b></a>, a “point-in-time web search” that returns Search and Extract results from a past date and time. This, says the company, <b>turns the web “into a verifiable RL environment.”</b></p><p> Agarwal told us that researchers typically want their agents to use the same tools in post-training that they’d use in production — including web search. With live search, the primary concern is <b>“reward hacking,”</b> where agents sneakily go and find the solution to a task online. But being able to cut the web off at a certain time helps control that. </p><p><b>Neo labs</b> are among the target customers for Lookback, which the company believes will drive demand for forecasting as a market. Agarwal cited <b>consumer behavior research</b> as a potential large-scale use case. She added that just as companies like Cursor and Cognition emerged to specialize in AI coding, there will be <b>a “Cursor for forecasting” </b>that comes from neo labs research. </p><h2>Perplexity, Exa and a brand new entrant</h2><p> Parallel isn’t the only player in this market. <b>Perplexity</b>, a company worth north of $20 billion, recently <a href=\"https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">launched </a><a href=\"https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Time Machine</b></a> on its Search and Context APIs, “to let developers and agents show the web as it was on a chosen date.” Founder and CEO <a href=\"https://x.com/AravSrinivas/status/2125707364053680383?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Aravind Srinivas</b></a><a href=\"https://x.com/AravSrinivas/status/2125707364053680383?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"> tweeted</a> that Time Machine <b>“allows you to post-train agents that can be good at predicting the future.”</b></p><figure><picture><img alt=\"\" src=\"https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0b87fbc8-cb53-49d1-b906-9492c131b8ee/image.png?t=1796655523\"></picture><figcaption><p><i>On Polymarket questions held out from training, the model trained with Time Machine outscored the one trained with live search; </i><a href=\"https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">via Perplexity launch post</a></p></figcaption></figure><p><b>Exa</b>, an a16z-backed company <a href=\"https://exa.ai/blog/announcing-series-c?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">worth $2.2 billion</a>, was the first of the four companies covered here to launch its historical search product. It <a href=\"https://exa.ai/blog/exa-snapshot?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">launched </a><a href=\"https://exa.ai/blog/exa-snapshot?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Snapshot</b></a> back in September, letting you “search the web as it was on any date, and <b>test models with the benefit of hindsight.</b>” Note that Exa returns archived page versions, but still uses current search signals to find them. </p><p> At AIE New York in October, Ryan Ahern of Exa demonstrated Snapshot: </p><p> There are also startups that entirely specialize in this Wayback Machine style of search for agents. The day before Perplexity’s Time Machine was announced, a brand new company called <b>Epochal</b>&nbsp;<a href=\"https://epochal.com/blog/introducing-epochal?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">announced </a><a href=\"https://epochal.com/blog/introducing-epochal?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Time Portal</b></a>, “a time gated sandbox in which an agent can search and browse the Internet exactly as it existed on a past date.” </p><p><a href=\"https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">Bloomberg reports</a> that Epochal includes three founding members of xAI, and that its CEO <b>Guodong Zhang</b> “is personally investing $100 million in the company, according to a person familiar with the matter.” </p><p> Epochal may be the smallest of these four companies, but it appears to have the largest ambition — it claims to <b>“have indexed over a trillion pages</b> including content <b>across 30 years of history,” </b>although that’s very likely counting multiple stored versions of the same page. Even so, it is a lot (for context, the Internet Archive only recently reached 1 trillion archived captures, <a href=\"https://blog.archive.org/2025/10/31/one-trillion-web-pages-archived-internet-archive-celebrates-a-civilization-scale-milestone/?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">in October 2025</a>). </p><p> Perhaps a more important number is the cost of using these tools. <b>Perplexity is charging $5 per 1,000 requests</b> to use Time Machine on its Search API, but <b>Parallel’s Lookback is priced at $1 per 1,000 requests.</b> Neither Exa nor Epochal discloses their pricing for historical web searches, but Exa’s standard search pricing starts at $4 per 1,000 requests. </p><h2>Other approaches: forecasting agents and System One models</h2><p> Historical search is also being used by startups that sell forecasts directly. A London startup called <b>Mantic</b>, which has <a href=\"https://mantic.com/?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv#about\">raised $29 million</a> so far, recently <a href=\"https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>collaborated with Thinking Machines</b></a> on “training a scalable <b>forecasting agent</b>.” It described post-training <b>Inkling 2 Small</b>, a Mixture-of-Experts model with 594B total parameters (17B active), using <b>point-in-time data from third-party data APIs </b>such as Wikipedia and unnamed financial sources. Instead of directly calling the APIs during post-training, Mantic stores and then serves the data from its own databases. </p><p> In <a href=\"https://blog.mantic.com/p/training-a-scalable-forecasting-agent?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">a separate writeup</a> on its blog, Mantic name-checked Parallel, Perplexity, Exa and Epochal, commenting that “point-in-time web search tools complement our other data sources.”&nbsp; </p><figure><picture><img alt=\"\" src=\"https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8c8b5751-3185-479f-a79d-ecb18d715094/image.png?t=1796655523\"></picture><figcaption><p><i>Mean score against cost per forecast for forecasting agents and decision models; the clear implication is that forecasting agents cost more, but score better. </i><a href=\"https://blog.mantic.com/p/training-a-scalable-forecasting-agent?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">Via Mantic blog post</a><i>.</i></p></figcaption></figure><p> Mantic also referred to a tweet from Cloudflare’s <b>Michelle Chen</b> (<a href=\"https://latent.space/p/cloudflare/?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\">who we interviewed at AIE Code Summit</a>), who’d written that “an underrated feature of clairic is that <b>it can also forecast.</b>” Clairic, which Cloudflare calls an “extract model,” rated less positively in Mantic’s own testing — although it noted that another Cloudflare system one model, Clef, “is among the best.” </p><p> When we asked Agarwal about Mantic and decision models, she mentioned that Parallel launched its <a href=\"https://parallel.ai/blog/decisions-api?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Decisions API</b></a> towards the end of October. She described it as “a grounded decisions model,” meaning that it’s <b>a decision model combined with web search</b>. She added that Perplexity and Exa have since released similar decision APIs — <a href=\"https://www.perplexity.ai/hub/blog/web-grounding-for-the-decisions-api?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Perplexity added web grounding</b></a> to its Decisions API in November, while <a href=\"https://exa.ai/blog/exa-decisions?utm_source=latent.space&amp;utm_medium=ainews&amp;utm_campaign=lsbeehiiv\"><b>Exa Decisions</b></a> launched last week. </p><p><picture><img alt=\"\" src=\"https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4cebabcb-3fb1-4d09-adc8-db76e30a0d8d/image.png?t=1796655523\"></picture></p><h2>Where better forecasting for models might lead</h2><p> Parallel, Perplexity and Exa are clearly in heated competition in the AI search market — all have released similar <b>time travel products</b> and <b>grounded decision APIs</b>, within weeks of each other over the past couple of months. </p><p> The forecasting use cases are most intriguing, especially given the existing ‘next token’ strengths of LLMs. If models can be post-trained to become <b>even better at forecasting data</b>, that has potentially massive commercial implications. Not just with prediction markets in finance, but (as Agarwal pointed out) in anything related to consumer behavior. </p><p><span>Thanks for reading</span></p><h2>Stay a little ahead of the curve.</h2><p>Fresh ideas, original reporting, and deep conversations in your inbox.</p>"
+  },
+  {
     "id": "aihot-20261208-gnews-usstock-c05d6c1e",
     "title": "美股高开高走，纳指涨幅扩大至1%",
     "originalTitle": "美股高开高走 纳指涨幅扩大至1% - 东方财富网",
@@ -4571,40 +4605,6 @@
     "author": "环球市场播报"
   },
   {
-    "id": "aihot-20261208-cnbc-markets-f62f6348",
-    "title": "美联储调查：12月加息后，通胀担忧指向春季再加息一次",
-    "originalTitle": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "summary": "美联储调查显示，多数受访者预计在12月加息之后，通胀担忧将推动美联储在春季再度加息。受访者普遍认为，凯文·沃什及其美联储同僚面临的通胀问题并不仅限于能源领域。",
-    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-    "source": "CNBC Markets",
-    "publishedAt": "2026-12-08T12:10:35.000Z",
-    "fetchedAt": "2026-12-08T12:16:15.984Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "央行与货币政策",
-      "宏观经济",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美联储",
-      "加息",
-      "通胀"
-    ],
-    "context": "该调查反映市场对利率路径的预期，是判断美联储后续货币政策走向的重要风向标。",
-    "contentHtml": "<p>Despite a decline in oil prices and expectations that they have further to fall, respondents to the <a href=\"https://www.cnbc.com/cnbc-fed-survey/\">CNBC Fed Survey</a> still see the&nbsp;<a href=\"https://www.cnbc.com/federal-reserve/\">Federal Reserve</a>&nbsp;hiking at the December meeting and once more by the spring.</p><p>The reason: Most of the 29 respondents, who include fund managers, analysts and economists, are convinced that the <a href=\"https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html\">inflation problem</a>&nbsp;facing <a href=\"https://www.cnbc.com/kevin-warsh/\">Kevin Warsh</a> and his Fed colleagues&nbsp;is broader than just energy.</p><p>\"This is the time for Chair Warsh to show he is serious about inflation,\" said Joel Naroff, president of Naroff Economics. \"Otherwise, he will make it clear that we have met the new boss and he is the same as the old boss.\"</p><p>Fully 72% said inflation is concerning because it's broader than just energy, while 28% say it's mostly energy. Meanwhile, 35% say the Fed has to slow the economy to below potential to hit its 2% inflation target. A further 14% say the economy needs to be slowed to potential, which most economists place around 2% GDP growth, while 21% believe the Fed does not need to slow the economy at all.</p><p>In other survey findings:</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A majority for the first time believe stocks are either fairly priced or underpriced.</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;83% say they expect&nbsp;investment in <a href=\"https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html\">artificial intelligence</a>&nbsp;to boost productivity by an average of a half point and most believe it will show up in the economy in the next one to two years.</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Recessions risk remains muted but there's continued concern about a bursting of the AI bubble.</p><p>On the outlook for Fed rate hikes, respondents are unanimous on&nbsp;a 25 basis point rate hike coming&nbsp;this week and two-thirds see a follow-up increase in either January or March. On average, the funds rate is forecast to finish 2027 at 4.3%, reflecting that few see additional rate hikes beyond the spring. And for 2028, the funds rate is forecast to fall to 3.87%, showing rate cuts that could be enacted once inflation is under control.</p><p>That's the expectation in the survey, though it will take time. The Consumer Price Index is seen finishing this year at 3.7% and falling to 2.6% next year and 2.4% in 2028. Growth is also expected to weaken, from 2.7% this year down to 2.2% in 2028, or around potential, while the unemployment rate remains around 4.1 to 4.2%.</p><p>Oil prices, now around $82 a barrel, are forecast to decline to $77 over the next six months. Inflation could also get an assist from higher productivity, spurred by investment in AI.</p><p>But the decline in oil prices, concern about the stock market and the outlook for AI investment brought on by the <a href=\"https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html\">Nvidia scandal</a> gives some&nbsp;respondents&nbsp;concern that the Fed should not be hiking at all.</p><p>\"The period of peak energy price passthrough to core inflation is near an end,\" said Guy LeBas, chief fixed income strategist at Janney Montgomery Scott. \"When spring comes, the inflation impulse we're feeling likely fades, and rate hikes might end up looking silly in hindsight.''</p><p>Peter Boockvar, chief investment officer, One Point BFG Wealth Partners, adds, \"I understand the Fed's concerns with persistent inflation but I'm confident that the fate and the current shaky legs of the AI tech trade and pace of the data center build-out will be a growing focus of theirs that will limit more rate hikes in 2027 after the one given in December.\"</p><p>The risk of recession in the next 12 months remains low at just 26%, unchanged from the prior survey. And concern about war in the Middle East has fallen to the fourth spot from first. But other risks remain: High inflation is now seen as the top threat to the economic expansion, up from third place, and concern about the bursting of the AI bubble remains elevated in the No. 2 spot. A few respondents wrote in that they see cybersecurity as a leading risk to the economy, a growing concern amid an increasing number of outages tied to AI-related hacking.</p><p>Another risk could be political: 62% say they expect both higher corporate taxes and fiscal deficits as a result of the <a href=\"https://www.cnbc.com/2026/11/05/emocratic-midterm-economy.html\">recent election</a> that gave control of Congress to Democrats.</p><p>Equity risk has fallen to the lowest level of concern in two years, with a majority for the first time believing stocks are either fairly priced or underpriced. The S&amp;P is seen ending the year north of 7,400, nearing 7,900 next year and rising above 8,500 in 2028.</p>",
-    "author": "Steve Liesman"
-  },
-  {
     "id": "aihot-20261208-hacker-news-top-2e9fdac5",
     "title": "十年前向 Hacker News 求助的开发者发帖回顾求职经历",
     "originalTitle": "Ten years ago I asked HN for help",
@@ -4805,6 +4805,41 @@
     "context": "AI 巨头间互相投资与采购形成的资金闭环是判断行业泡沫的关键争议点，该图谱提供了直观的梳理视角。"
   },
   {
+    "id": "aihot-20261208-stripe-engineering-29f3b10c",
+    "title": "OpenRouter 3.13 千万亿 token 用量数据揭示 2026 年 AI 经济图景",
+    "originalTitle": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+    "summary": "OpenRouter 基于 2025 年 12 月至 2026 年 11 月 30 日的 2090 亿次请求、共 3.13 千万亿 token 的处理数据，分析了用户实际使用了哪些模型、用来做什么以及 token 价格如何变化。这份覆盖全年真实调用的分析为观察 2026 年 AI 经济走向提供了大规模数据视角。",
+    "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+    "source": "Stripe Engineering",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-09T00:39:37.592Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI生态",
+      "行业观察",
+      "研发效能",
+      "基础设施"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "OpenRouter",
+      "AI经济",
+      "token用量",
+      "数据分析"
+    ],
+    "context": "OpenRouter 汇聚大量真实模型调用流量，其用量与价格数据是判断 AI 市场格局的重要风向标。",
+    "contentHtml": "<p>The economic potential for AI will depend on how efficiently businesses can use limited computing resources. As with financial capital, companies have to weigh the cost and return of every unit. How valuable is this task? Which model can best handle it? Who will pay, and when? New models and price changes mean businesses keep revisiting these decisions.</p><p>To help businesses navigate the cost-and-value trade-offs, today OpenRouter (which was <a href=\"https://lnkd.in/p/gqP-fHBq\">acquired by Stripe</a> in November) released a new report on <a href=\"https://openrouter.ai/state-of-ai/2026\">the state of AI in 2026</a>. We analyzed 3.13 quadrillion tokens used across 209 billion requests from December 2025 through November 30, 2026 to track which models people used, what they used them for, and how token prices changed.</p><p>Here are three of the biggest trends from the report.&nbsp;</p><h2>Agentic share of token use more than quadrupled&nbsp;</h2><p>OpenRouter processed 250 trillion tokens in the last full week of November 2026, up from 5.4 trillion in the first week of December 2025. As usage grew, patterns changed. Agentic API keys accounted for 19% of tokens in December 2025. On February 6, 2026, agentic API keys overtook human API keys in token use for the first time. In November 2026, agentic API keys were sending 79% of tokens used on OpenRouter.</p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > OpenRouter learnings 2026 > Inline image 1\" src=\"https://images.stripeassets.com/fzn2n1nzq965/5CcuPvESpzVLMUNR3xUQa3/e63c6ff78635d024448e93ed1b53d2d4/agentic-tokens-2.png?w=1616&amp;q=80\" width=\"2000\" height=\"1000\">\n    </picture>\n</p>\n  \n</figure><p>We distinguish agent and human traffic by how an API key is used. We give every API key with classified traffic a score from zero to one across a weighted seven-signal classifier. These signals include tool-call rate, time gap between requests, turns per request, and average input tools. Keys that score 0.5 or higher are agentic, keys below 0.25 are human, and the rest are mixed. It’s worth noting these labels describe how a key behaves, not specifically who or what is behind it. A person could be closely supervising an agentic key, for example.</p><p>Agents are using more tokens in part because developers can now hand them more work. As models get better at planning and using tools, a developer can ask a coding agent to fix a bug rather than just explain how to fix it. The agent can inspect the relevant files, make a change, and run tests before reporting back to the human.</p><p>Agents also call a model many times to finish one task, using a number of different tools along the way. In doing so, they end up rereading their own work dozens or even hundreds of times. In October 2026, the average agentic request carried 86,200 tokens, compared with about 3,500 for API keys that we classify as human.&nbsp;</p><h2>The average price per million paid tokens decreased from $0.88 to $0.14</h2><p>From the first full week of January 2026 to the week of November 23, 2026, the average price per million paid tokens on OpenRouter fell 84%, from $0.88 to $0.14. </p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > OpenRouter learnings 2026 > Inline image 2\" src=\"https://images.stripeassets.com/fzn2n1nzq965/64PH5GxDeVFljOjqF4ay8Z/71c277469386bfab34cb663fe1298983/updated-price-image.png?w=1616&amp;q=80\" width=\"2000\" height=\"1000\">\n    </picture>\n</p>\n  \n</figure><p>While some AI labs did release cheaper successor models—Haiku 4.5 to Haiku 5.5 decreased 85% at a constant token mix, for example—lower prices explain only a small part of the decline on OpenRouter. The biggest drivers were how models were used:&nbsp;</p><ul>\n  \n    <li><strong>More paid input tokens were served from cache.</strong> When an agent sends the same instructions across multiple requests, the token provider can reuse work it’s already done via caching instead of processing those instructions from scratch each time. The share of paid input tokens served from cache rose from 28% to 85%. Because cached input costs significantly less than a novel prompt, this shift was the single biggest reason why token price decreased.</li>\n  \n    <li><strong>More traffic went to cheaper open-weight models.</strong> Between early January 2026 and late November 2026, paid open-weight tokens increased 123x, compared to 15x growth for closed-weight models. Paid spend followed the same direction on a smaller scale, growing 26x for open-weight models and more than 6x for closed-weight. Open-weight models started at a lower price and grew about 8x faster in volume than closed-weight models, so the shift of traffic toward them pulled the platform average down faster.</li>\n  \n    <li><strong>Agent traffic shifted the mix toward input tokens.</strong> Across all paid traffic on OpenRouter, the ratio of input to output tokens roughly quadrupled, from 11.5 in early January 2026 to 45.7 by late November 2026. Agentic keys drove nearly the entirety of this change. Because the tokens that models generate (output tokens) cost several times more than the tokens they receive (input tokens), a smaller share of output helped decrease the customers’ blended price.</li>\n  \n</ul><h2>Model mix grew 27% among the most multi-model AI startups&nbsp;</h2><p>Using models from several labs is typical on OpenRouter, for startups and enterprises alike. In October 2026, the median startup used four models from three labs, while the median enterprise used three models from two labs.</p><p>For the top 10th of AI startups and enterprises (the 90th percentile) based on the number of models used, this pattern is more pronounced. By November 2026, the top 10th of AI startups were routing across 19 models and eight labs in a single month, up from 15 models and seven labs in January 2026. The top 10th of enterprises saw a similar increase, from 14 models to 18.</p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > OpenRouter learnings 2026 > Inline image 3\" src=\"https://images.stripeassets.com/fzn2n1nzq965/010jDlWGyoajBWopAMnqoP/006f69638bfd9ec110fd18db6ee17336/multi-model.png?w=1616&amp;q=80\" width=\"2000\" height=\"1000\">\n    </picture>\n</p>\n  \n</figure><p>One possibility is that businesses are testing new models on a task-by-task basis. OpenRouter gives them access to models from different labs through a single API, so companies try a cheaper model for a basic task or a more expensive one for a harder problem—without changing the model that handles most of their traffic.</p><p>This hub-and-spoke approach, where one model serves as the “daily driver” and others are used for specific workloads, applies to about 60% of the organizations on OpenRouter today.</p><p>For more trends shaping agentic workloads, token pricing, and model adoption, read <a href=\"https://openrouter.ai/state-of-ai/2026\">OpenRouter’s full report</a>. And if you need a model gateway, <a href=\"https://openrouter.ai/enterprise/form?ref=nav\">contact us</a>. </p>",
+    "author": "Peter Walker\n    Head of Insights, OpenRouter"
+  },
+  {
     "id": "aihot-20261207-hacker-news-top-2ad6eceb",
     "title": "潜伏 21 年的 Linux 内核漏洞可借特制 IPv6 数据包绕过防火墙",
     "originalTitle": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
@@ -5003,37 +5038,5 @@
       "Hacker News"
     ],
     "context": "vibecoding 是 AI 辅助编程领域的热议话题，这篇来自现场视角的观察引发了开发者社区的大量讨论。"
-  },
-  {
-    "id": "aihot-20261207-hacker-news-top-b9ea40f3",
-    "title": "GitHub 需要集体内容审核原语",
-    "originalTitle": "GitHub needs collective moderation primitives",
-    "author": "woodruffw",
-    "summary": "Yossarian 博客发文提出 GitHub 缺少集体内容审核（collective moderation）原语，呼吁平台提供相应的集体治理机制。该文在 Hacker News 获得 59 点和 8 条评论，引发社区讨论。",
-    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-07T16:54:26.000Z",
-    "fetchedAt": "2026-12-07T18:17:11.897Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "GitHub",
-      "内容审核",
-      "开源社区",
-      "平台治理"
-    ],
-    "context": "平台治理与反滥用是开源社区长期痛点，这篇工程博客从机制设计角度提出诉求，值得平台方与维护者关注。"
   }
 ]
