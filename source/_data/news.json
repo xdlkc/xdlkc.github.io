@@ -1,5 +1,374 @@
 [
   {
+    "id": "aihot-20261209-the-decoder-069d3dc5",
+    "title": "OpenAI 称内部模型算力驱动的性能跃升解锁“令人兴奋的前沿能力”",
+    "originalTitle": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+    "author": "Matthias Bastian",
+    "summary": "OpenAI 训练的内部 AI 模型可在流体力学、结构力学和机器人学仿真中自主优化工程设计，推理时间更长时其在未见任务上的平均分从 0.26 翻倍至 0.52。OpenAI 认为这一算力驱动的提升有望为其下一代模型解锁前沿能力。",
+    "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-09T18:51:07.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型研究",
+      "前沿模型",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "算力扩展",
+      "工程设计",
+      "推理"
+    ],
+    "context": "该结果为推理算力扩展带来的收益提供了实证，也与 OpenAI 下一代模型的能力方向直接相关。",
+    "contentHtml": "<p><strong>OpenAI trained an internal AI model to use simulations to improve designs across several engineering disciplines.</strong> The training included tasks in fluid mechanics, structural mechanics, and robotics. <a href=\"https://openai.com/index/mazda-openai-automotive-design-astra/#turning-workflows-into-training-tasks\">OpenAI says</a> it then tested the model on tasks it hadn’t seen during training. These included reducing drag on a car, designing a bicycle frame that could withstand different loads, and building a robotic hand that could manipulate objects. Simulation software scored each design on how well it met the task’s requirements.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/Performance-on-held-out-simulation-optimization-tasks.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/Performance-on-held-out-simulation-optimization-tasks.png\" alt=\"\" width=\"1290\" height=\"1006\"></a><figcaption>OpenAI's internal model performs better on unfamiliar simulation tasks when it has more computing time to reason. | Image: OpenAI</figcaption></figure><p>With more time to reason, the internal model’s average score rose from 0.26 to 0.52. Astra's scores stayed between 0.21 and 0.25 on the same tasks. \"We see this as unlocking exciting frontier capabilities for our next generation of models,\" OpenAI writes. The company doesn't say whether Astra trained on comparable tasks. The internal model clearly benefited more from additional computing time, but how much of that advantage came from its specialized training remains unclear.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>OpenAI 训练了一个内部 AI 模型，利用仿真来改进多个工程学科的设计。</strong>训练内容包括流体力学、结构力学和机器人学方面的任务。<a href=\"https://the-decoder.com/%22https://openai.com/index/mazda-openai-automotive-design-astra/#turning-workflows-into-training-tasks\\%22\">OpenAI 表示</a>，随后在训练中未曾见过的任务上对该模型进行了测试。这些任务包括降低汽车的空气阻力、设计能够承受不同载荷的自行车车架，以及制造能够操纵物体的机械手。仿真软件会根据每个设计满足任务要求的程度进行评分。</p><p>\", \"</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/Performance-on-held-out-simulation-optimization-tasks.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/Performance-on-held-out-simulation-optimization-tasks.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;1290\\&quot;\" height=\"\\&quot;1006\\&quot;\"></a><figcaption>当拥有更多计算时间进行推理时，OpenAI 的内部模型在不熟悉的仿真任务上表现更好。| 图片来源：OpenAI</figcaption></figure><p>\", \"</p><p>随着推理时间的增加，内部模型的平均得分从 0.26 升至 0.52。在同样的任务上，Astra 的得分则停留在 0.21 至 0.25 之间。“我们认为这为我们下一代模型解锁了令人兴奋的前沿能力，”OpenAI 写道。该公司没有说明 Astra 是否在类似的任务上训练过。内部模型显然从额外的计算时间中获益更多，但这一优势有多少来自其专门的训练仍不清楚。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261209-eastmoney-724-500b84e6",
+    "title": "城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱",
+    "summary": "城堡证券研究显示，随着AI服务价格大幅下跌，使用量激增并未转化为更高支出，杰文斯悖论效应或在减弱，AI研发企业盈利能力受到质疑。以每词元（token）成本衡量，AI执行任务的价格自7月下旬以来下降47%，使用量激增89%，价格降幅抵消用量增长，整体AI支出基本持平。该研究由城堡证券宏观策略主管Frank Flight与企业支出平台Ramp联合开展。",
+    "url": "https://finance.eastmoney.com/a/202612103951565829.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-09T18:50:37.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.215Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "人工智能",
+      "宏观策略",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "AI",
+      "杰文斯悖论",
+      "城堡证券",
+      "AI支出"
+    ],
+    "context": "杰文斯悖论此前常被用作看多AI基础设施支出的依据，该结论若成立或影响市场对AI企业盈利前景的预期。",
+    "contentHtml": "<p>　　城堡证券表示，随着<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0800\">人工智能</a></span><span></span>(AI)服务价格大幅下跌，AI使用量的激增并未转化为更高的支出，这让AI技术研发企业的盈利能力受到质疑。城堡证券宏观策略主管Frank Flight在与企业支出平台Ramp联合开展的一项研究中表示，以每词元(token)使用成本衡量，AI执行任务的价格自7月下旬以来下降了47%，而使用量激增89%。由于价格下降抵消了使用量增长，AI整体支出基本持平。</p><p>　　研究结果表明，所谓的“杰文斯悖论”(Jevons Paradox)可能正在失去动力。这一悖论认为，成本下降会刺激足够多的需求增长，从而推动整体支出增加。Flight表示，这一变化一直是“市场担忧的核心”。自去年DeepSeek发布低成本AI模型引发科技股抛售以来，看多者一直援引这一悖论，认为算力成本下降将刺激更大的需求。如今，投资者越来越怀疑对AI基础设施的巨额投资能否产生足够的回报。</p><p>（文章来源：财联社）</p><p><span>文章来源：财联社</span>\n                                        <span>责任编辑：119</span>\n                            </p><p>原标题：城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。\n                                    </p><p><a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e5%9f%8e%e5%a0%a1%e8%af%81%e5%88%b8%e8%ad%a6%e5%91%8aAI%e4%bd%bf%e7%94%a8%e9%87%8f%e6%bf%80%e5%a2%9e%e6%9c%aa%e8%83%bd%e5%b8%a6%e5%8a%a8%e6%94%af%e5%87%ba%e5%a2%9e%e9%95%bf+%e6%9d%b0%e6%96%87%e6%96%af%e6%82%96%e8%ae%ba%e6%95%88%e5%ba%94%e6%88%96%e5%9c%a8%e5%87%8f%e5%bc%b1&amp;systype=3&amp;id=202612103951565829\">举报</a>\n                            </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
+  },
+  {
+    "id": "aihot-20261209-sina-finance-ead10ec5",
+    "title": "法国总统马克龙周四将在巴黎会晤泽连斯基 讨论防空及安全保障",
+    "summary": "爱丽舍宫宣布，法国总统马克龙将于周四在巴黎会晤乌克兰总统泽连斯基，讨论乌克兰防空及安全保障等议题。此次会谈将为12月16日在巴黎举行的反弹道导弹联盟会议做准备。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwv3810012.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-09T18:49:00.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.215Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "政府动态",
+      "地缘政治",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "马克龙",
+      "泽连斯基",
+      "乌克兰",
+      "地缘政治"
+    ],
+    "context": "法乌高层就防空与安全保障的最新接触，为后续反弹道导弹联盟会议铺路。"
+  },
+  {
+    "id": "aihot-20261209-eastmoney-724-8722fc0e",
+    "title": "爱丽舍宫：马克龙原定周四在巴黎接待泽连斯基的计划已推迟",
+    "originalTitle": "据法国总统府爱丽舍宫消息：法国总统马克龙原定于周四在巴黎接待乌克兰总统泽连斯基的计划已推迟",
+    "summary": "据法国总统府爱丽舍宫消息，法国总统马克龙原定于周四在巴黎接待乌克兰总统泽连斯基的计划已推迟。通报未披露推迟原因及新的会晤安排。",
+    "url": "https://finance.eastmoney.com/a/202612103951565772.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-09T18:48:42.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.215Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国际政治",
+      "地缘政治",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "法国",
+      "乌克兰",
+      "马克龙",
+      "外交"
+    ],
+    "context": "法乌两国元首会晤日程出现变动，后续安排与推迟原因有待爱丽舍宫进一步说明。"
+  },
+  {
+    "id": "aihot-20261209-sina-finance-bc816297",
+    "title": "美国众议院有望通过临时拨款法案避免政府停摆",
+    "originalTitle": "美国众议院有望通过临时拨款法案以避免政府停摆",
+    "summary": "美国众议院正就临时拨款法案进行投票，料将获得通过，为联邦政府大部分部门提供资金至2027年3月19日，以避免政府停摆。该法案通过后还需参议院批准，随后提交总统特朗普签署。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwy6616232.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-09T18:48:38.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.215Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观政策",
+      "海外市场",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "临时拨款法案",
+      "美国国会",
+      "政府停摆"
+    ],
+    "context": "拨款能否及时落地直接关系政府停摆风险，影响美股情绪与全球市场风险偏好，后续两院进展值得关注。"
+  },
+  {
+    "id": "aihot-20261209-eastmoney-724-f89368f7",
+    "title": "美国众议院通过临时拨款法案，向避免政府停摆迈进一步",
+    "originalTitle": "美国众议院通过临时拨款法案 向避免政府停摆迈进一步",
+    "summary": "美国众议院通过临时拨款法案，向避免政府停摆迈进一步。此为避免停摆进程中的阶段性进展，最终结果仍待后续程序确认。",
+    "url": "https://finance.eastmoney.com/a/202612103951564137.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-09T18:39:25.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.215Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政策动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "美国",
+      "临时拨款法案",
+      "政府停摆",
+      "宏观政策"
+    ],
+    "context": "美国政府停摆与否关系联邦支出与市场风险偏好，拨款进展是近期值得关注的宏观政策变量。"
+  },
+  {
+    "id": "aihot-20261209-hacker-news-top-37aa2fb5",
+    "title": "Christopher Soghoian：互联网需要新的\"锁\"，别让 NSA 来挑选",
+    "originalTitle": "The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)",
+    "author": "charlieok",
+    "summary": "安全研究者 Christopher Soghoian 撰文主张，互联网需要更换新一代加密\"锁\"（密码学方案），并明确反对由 NSA 主导这一选择。该文登上 Hacker News 首页，目前获 35 分、暂无评论。",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-09T18:16:47.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 57,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "安全与隐私",
+      "工程与开源",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "密码学",
+      "NSA",
+      "互联网安全",
+      "观点"
+    ],
+    "context": "加密标准由谁定夺直接关系全球通信安全，安全研究者对 NSA 影响力的警惕值得关注。"
+  },
+  {
+    "id": "aihot-20261209-the-decoder-6ea80ba6",
+    "title": "Google 在 Gemini 商业智能体中接入 Claude 和 OpenAI 竞争模型，同时推出可作 AI 队友的 Minis",
+    "originalTitle": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+    "author": "Manuel Uth",
+    "summary": "Google 正向全球企业推出 Gemini 商业智能体，除自家模型外还可调用 Anthropic 的 Claude 和 OpenAI 模型。新发布的 Minis 定位为 AI 队友，将拥有自己独立的企业邮箱地址。",
+    "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-09T17:59:47.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "产品发布",
+      "企业应用",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Google",
+      "Gemini",
+      "Minis",
+      "AI智能体"
+    ],
+    "context": "头部厂商的企业级智能体开始兼容竞争对手模型，多模型协作与 AI 同事形态值得行业关注。",
+    "contentHtml": "<p><strong>Google began rolling out its Gemini agent to businesses worldwide on Wednesday. The agent supports Anthropic models, with OpenAI models to follow. Google is also introducing specialized AI assistants called \"Minis.\" </strong>Existing Workspace customers will get access in the coming weeks. The cloud agent integrates with Google Workspace and can connect to Microsoft 365, Salesforce, and Slack. Gemini powers the agent itself. Google says the agent is designed to select a model for each task automatically. At launch, it can choose from smaller Gemini models or, if an administrator enables Claude, models from Anthropic. Google plans to offer <a href=\"https://the-decoder.com/openai-announces-its-next-major-model-astra-by-dropping-ten-previously-unsolved-math-solutions/\">OpenAI models</a> on a trial basis starting December 14.</p><p>Minis are supposed to handle support work such as preparing client briefings and logging expenses. Google is rolling out preview access to personal and team Minis over 10 days starting today. Team Minis get their own company email addresses and, according to Google, can join group chats, track projects, and suggest edits to drafts. Customers can pay for what they use or choose a subscription with a usage allowance and a cap.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Google 于周三开始向全球企业推出其 Gemini 智能体。该智能体支持 Anthropic 模型，OpenAI 模型也将随后跟进。Google 还推出了名为“Minis”的专用 AI 助手。</strong>现有的 Workspace 客户将在未来几周内获得访问权限。这款云端智能体可与 Google Workspace 集成，并能连接 Microsoft 365、Salesforce 和 Slack。Gemini 为智能体本身提供动力。Google 表示，该智能体旨在自动为每项任务选择模型。在发布时，它可以从较小的 Gemini 模型中进行选择，或者在管理员启用 Claude 的情况下选择 Anthropic 的模型。Google 计划从 12 月 14 日起以试用方式提供 <a href=\"https://the-decoder.com/%22https://the-decoder.com/openai-announces-its-next-major-model-astra-by-dropping-ten-previously-unsolved-math-solutions//%22\">OpenAI 模型</a>。</p><p>\", \"</p><p>Minis 将负责处理辅助性工作，例如准备客户简报和记录开支。Google 从今天起在 10 天内向个人版和团队版 Minis 逐步推出预览访问权限。据 Google 称，团队 Minis 会获得各自的公司电子邮件地址，并可以加入群聊、跟踪项目以及对草稿提出修改建议。客户可以按使用量付费，或选择包含用量额度与上限的订阅方案。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261209-techcrunch-ai-ff157b16",
+    "title": "Meta Muse 上线 Messenger",
+    "originalTitle": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "author": "Sarah Perez",
+    "summary": "Meta 的 AI 助手 Muse 现已上线 Messenger 应用以及 Facebook 内的 Messenger。这一进展与 Google 推出 AI agent 'minis' 同期，Meta 正加速把 Muse 铺入旗下聊天场景。",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-09T17:50:19.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI产品",
+      "科技巨头",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Meta",
+      "Muse",
+      "Messenger",
+      "AI助手"
+    ],
+    "context": "Meta 此举恰逢 Google 推出 AI agent 'minis'，聊天应用正成为 AI 助手布局的重要入口。",
+    "contentHtml": "<p>Meta's Muse is now available in Messenger's app and in Messenger on Facebook.</p>"
+  },
+  {
+    "id": "aihot-20261209-techcrunch-ai-e7b86e24",
+    "title": "ChatGPT 再次登顶美国 App Store 免费 iPhone 应用下载榜",
+    "originalTitle": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "author": "Aisha Malik",
+    "summary": "ChatGPT 再次成为美国苹果 App Store 下载量最高的免费 iPhone 应用。Google Gemini 位居第二，其后依次为 TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。",
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-09T17:47:47.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "市场动态",
+      "AI应用",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "ChatGPT",
+      "App Store",
+      "下载榜",
+      "Google Gemini"
+    ],
+    "context": "App Store 下载榜是观察 AI 应用消费端吸引力的直观窗口，ChatGPT 与 Gemini 的排位之争仍在持续。",
+    "contentHtml": "<p>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</p>"
+  },
+  {
+    "id": "aihot-20261209-hacker-news-top-a65ad677",
+    "title": "Solitaire 在 Windows 11 上展示广告，去广告需每年支付 19.99 美元",
+    "originalTitle": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+    "author": "pierreneter",
+    "summary": "Windows 11 自带的纸牌游戏 Solitaire 现在会展示广告，用户需每年支付 19.99 美元且仅限一台电脑才能去广告，部分已付费玩家反映广告仍然出现。此前从 Windows 3.0 到 Windows 7，Solitaire 一直免费提供。",
+    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-09T17:39:04.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 70,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "行业动态",
+      "Windows",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Windows 11",
+      "Solitaire",
+      "广告",
+      "订阅收费"
+    ],
+    "context": "Windows 经典内置游戏从长期免费转向订阅去广告并出现付费后广告回归投诉，在 Hacker News 引发热议。"
+  },
+  {
     "id": "aihot-20261209-eastmoney-724-047c102a",
     "title": "摩根大通官宣成立AI Market Lab，开发基础模型预测资产价格",
     "originalTitle": "华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室",
@@ -443,6 +812,39 @@
     ],
     "context": "GitHub 作为全球最大代码托管平台，其漏洞赏金计划的调整方向对白帽社区和安全生态有参考价值。",
     "contentHtml": "<p>Every year, we <a href=\"https://github.blog/tag/bug-bounty/\">celebrate</a> the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks <strong>12 years of the GitHub Security Bug Bounty program</strong>, and it was one of our most eventful yet.</p><p>The idea behind the program hasn't changed since we <a href=\"https://github.blog/2014-01-30-github-security-bug-bounty/\">launched it in 2014</a>: security researchers find and report vulnerabilities through our coordinated disclosure process, and we reward them for the significant effort that goes into uncovering those bugs. What <em>has</em> changed is the landscape around us. More researchers than ever are hunting on GitHub, AI is reshaping how research gets done, and submission volume continues to climb. In 2026, we made some big decisions to ensure our program remains worth researchers' time, and we're excited to share how it all played out.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#2026-highlights\">2026 highlights</a></h2><p>Here are some highlights from 2026 (January 1 – November 30):</p><ul>\n<li>Awarded <strong>$967,280</strong> in bounties, already surpassing our 2025 total of $756,278.</li>\n<li>Surpassed <strong>$7.2 million</strong> in total rewards through HackerOne since 2016.</li>\n<li>Received over <strong>4,100</strong> submissions across our public and VIP programs, more than double our total for all of 2025 (+119%), driven in part by the rise of AI-assisted research.</li>\n<li>Paid our <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#our-highest-bounty-ever\">highest single reward ever: $100,000</a>.</li>\n<li><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#raising-the-bar-research-in-the-ai-era\">Raised the bar</a> on report quality and shared responsibility.</li>\n<li><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#the-next-chapter-a-restructured-program\">Restructured our program</a> with a renewed VIP focus and a new pay table.</li>\n<li>Continued our <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#vip-bounty-engagements\">VIP bounty engagements</a> on new and upcoming features.</li>\n<li>Gave <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#a-clearer-scope\">bounty.github.com</a> a clearer in-scope and out-of-scope breakdown.</li>\n<li>Hosted our <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#community-events\">first researcher appreciation event at DEF CON and supported Glass Firewall 2026</a> in New York.</li>\n<li>Celebrated <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#cybersecurity-awareness-month\">Cybersecurity Awareness Month</a> with two researcher spotlights.</li>\n<li>Refreshed our <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#a-refreshed-swag-store\">bug bounty swag store</a>.</li>\n</ul><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#our-highest-bounty-ever\">Our highest bounty ever</a></h2><p>In 2023, we set a program record with a $75,000 bounty. This year, we set a new record.</p><p>On March 4, 2026, researchers at <a href=\"https://www.wiz.io/blog/github-rce-vulnerability-cve-2026-3854\">Wiz</a> reported a critical remote code execution (RCE) vulnerability in the pipeline that processes git push operations, affecting github.com, GitHub Enterprise Cloud, and GitHub Enterprise Server. In under two hours, we validated the finding, deployed a fix to github.com, and launched a forensic investigation, which confirmed there was no exploitation. We shared the full story in <a href=\"https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/\">Securing the git push pipeline: Responding to a critical remote code execution vulnerability</a>, and the issue was assigned <a href=\"https://www.cve.org/cverecord?id=CVE-2026-3854\">CVE-2026-3854</a>.</p><p>We awarded the Wiz team <strong>$100,000</strong>, the largest single reward in our program's history. This is exactly the kind of deep, high-impact research our program exists to reward, and we're grateful to the Wiz team for their partnership throughout the disclosure process.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#raising-the-bar-research-in-the-ai-era\">Raising the bar: Research in the AI era</a></h2><p>AI has changed how security research gets done. Used well, it helps researchers move faster, explore larger codebases, and dig deeper into complex features. But we also saw a sharp rise in submissions that were unverified, theoretical, or generated without a real understanding of the underlying issue, and each one takes time away from the reports that matter most.</p><p>In May, we published <a href=\"https://github.blog/security/raising-the-bar-quality-shared-responsibility-and-the-future-of-githubs-bug-bounty-program/\">Raising the bar: Quality, shared responsibility, and the future of GitHub's bug bounty program</a>, where we clarified what makes a great report, where the shared responsibility boundaries lie, and how we reward low-risk findings. Our message to researchers is simple: use whatever tools help you do your best work, but validate your findings and demonstrate real impact. A clear, reproducible report with proven security impact will always stand out.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#the-next-chapter-a-restructured-program\">The next chapter: A restructured program</a></h2><p>In July, we announced <a href=\"https://github.blog/security/next-chapter-restructuring-githubs-bug-bounty-program/\">Next chapter: Restructuring GitHub's bug bounty program</a>. After months of reflecting on our program, studying trends across the industry, and listening to researcher feedback, we made meaningful changes to how the program works.</p><p>The biggest change is a renewed focus on our VIP program, including a new pay table with higher rewards for researchers who consistently deliver thoughtful, high-impact research. Our goal is a program where strong working relationships are built on more than a pay table: faster response times, clearer severity reasoning, and more direct engagement with our team.</p><p>Interested in joining? Learn how to earn a VIP invite on our <a href=\"https://bounty.github.com/faq#faq-7\">Bug Bounty FAQ</a>.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#vip-bounty-engagements\">VIP bounty engagements</a></h2><p>This year, we continued inviting our VIP researchers to private engagements on new features ahead of their release.</p><p><strong>For GitHub</strong>, these engagements put experienced researchers on new attack surfaces early, often before a feature is broadly available. The engineers building those features gain direct insight into how researchers think and what they look for, and issues are fixed before they ever reach a wider audience.</p><p><strong>For researchers</strong>, these engagements offer early access to new features, a focused scope with less competition, direct contact with our team and the engineers behind each feature, and enhanced rewards for their findings.</p><p>We look forward to bringing even more of these engagements to our VIP researcher community.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#a-clearer-scope\">A clearer scope</a></h2><p>A clear scope is one of the most valuable things a program can offer researchers. This year, we updated <a href=\"https://bounty.github.com/\">bounty.github.com</a> with a clearer breakdown of what's in scope and out of scope, so researchers can focus their time where it counts.</p><p>We've always believed that great bounty programs are built on relationships, and nothing beats meeting our community in person.</p><p><strong>DEF CON:</strong> This year, the bug bounty team attended DEF CON in Las Vegas, where we hosted our first-ever GitHub researcher appreciation event at Meow Wolf. Around 40 researchers and Hubbers joined us for an evening of art, conversation, and swag. It was a fantastic opportunity to put faces to handles and hear directly from our community.</p><p>Our very own <a href=\"https://github.com/plutonianfern\">@plutonianfern</a> also joined program managers from across the industry at the DEF CON 34 Bug Bounty Village for the panel <a href=\"https://www.youtube.com/watch?v=gWNif2IaMDU\">The Future of Bug Bounty: Program Manager Perspective</a>. The panel explored how AI is changing bug bounty, from rising submission volumes and LLM-generated reports to new AI assets showing up in scope, and where the industry is headed next.</p><p><strong>Glass Firewall:</strong> We also partnered with friends across the industry for <a href=\"https://glassfirewallconference.com/\">Glass Firewall 2026</a> in New York, a day of hands-on learning and community for women and people of marginalized genders exploring cybersecurity. Our team helped bring the event together, running an AI-assisted hacking session and a hands-on hardware workshop with soldering, Raspberry Pis, and a hardware CTF to help welcome more people into security research.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#cybersecurity-awareness-month\">Cybersecurity Awareness Month</a></h2><p>Every October, we celebrate Cybersecurity Awareness Month by spotlighting some of the talented researchers in our program. This year, we sat down with two of our VIP researchers to learn about their journeys, their methodologies, and how they use AI in their research:</p><ul>\n<li><a href=\"https://github.blog/security/how-one-bug-bounty-researcher-chooses-the-features-they-investigate/\">How one bug bounty researcher chooses the features they investigate</a>, featuring <a href=\"https://hackerone.com/vaib25vicky\">@vaib25vicky</a></li>\n<li><a href=\"https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/\">How bug bounty sharpens one researcher's security skills</a>, featuring <a href=\"https://hackerone.com/r31n\">@r31n</a></li>\n</ul><p>Thank you to both researchers for sharing their stories with the community!</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#a-refreshed-swag-store\">A refreshed swag store</a></h2><p>We also refreshed our <a href=\"https://bugbounty.printengine.com/\">bug bounty swag store</a> this year with some new items. Be sure to check it out!</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#whats-next\">What's next</a></h2><p>We'll keep building on this year's changes, with a continued focus on the researcher experience, our VIP community, and showing up wherever our community gathers.</p><h2><span></span><a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/#thank-you\">Thank you!</a></h2><p>We continue to be amazed by the talent and creativity of our hacker community. Every submission to our bug bounty program is an opportunity to make GitHub, our products, and the broader developer community more secure.</p><p>We encourage researchers of all experience levels to submit reports to our bug bounty program. For details on the program's scope, rules, and rewards, please <a href=\"https://bounty.github.com/\">visit our website</a>.</p><p>Thank you to every researcher who has participated in our program over the past 12 years.</p><p>Happy hacking!</p>"
+  },
+  {
+    "id": "aihot-20261209-hacker-news-top-8a227b32",
+    "title": "HashiCorp 发现 HCP Terraform 遭未授权访问",
+    "originalTitle": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "author": "jbrunclik",
+    "summary": "HashiCorp 披露发现 HCP Terraform 遭到未授权访问，并发布编号 HCSEC-2026-64 的安全更新公告。该公告同时涉及 HashiCorp CI 系统的相关安全情况，发布于官方论坛并将随调查进展更新。",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-09T17:01:47.000Z",
+    "fetchedAt": "2026-12-09T18:54:10.214Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "安全",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "HashiCorp",
+      "Terraform",
+      "安全事件",
+      "供应链安全"
+    ],
+    "context": "Terraform 是广泛使用的基础设施即代码平台，其托管服务的安全事件直接关系到大量用户的云上资源与供应链风险。"
   },
   {
     "id": "aihot-20261209-techcrunch-ai-3d059c8a",
@@ -3555,103 +3957,6 @@
     "author": "环球市场播报"
   },
   {
-    "id": "aihot-20261209-eastmoney-724-a53b2d63",
-    "title": "四方股份：重点布局固态变压器等关键电力电子设备",
-    "summary": "四方股份在2026年第三季度业绩说明会中表示，紧跟AIDC算力升级与供配电系统迭代需求，重点布局固态变压器（SST）等关键电力电子设备，海内外市场同步推进。公司数智SST1.0已发布并持续迭代验证，更高电压等级及功率的系列机型在研发迭代中，将结合研发验证与客户需求择机推出。",
-    "url": "https://finance.eastmoney.com/a/202612093951026821.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-09T04:20:21.000Z",
-    "fetchedAt": "2026-12-09T04:28:32.894Z",
-    "score": 64,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "电力设备",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "四方股份",
-      "固态变压器",
-      "AIDC"
-    ],
-    "context": "AI数据中心供配电升级带来电力电子设备新需求，公司业绩会披露面向AIDC与新型电力系统的最新布局。"
-  },
-  {
-    "id": "aihot-20261209-eastmoney-724-41e75286",
-    "title": "阿里成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队",
-    "summary": "阿里巴巴12月9日宣布在ATH成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品。该事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。此次调整将阿里多支企业级产品团队划入统一的AI业务架构。",
-    "url": "https://finance.eastmoney.com/a/202612093951025936.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-09T04:14:11.000Z",
-    "fetchedAt": "2026-12-09T04:28:32.894Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国内快讯",
-      "公司动态",
-      "人工智能",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "阿里巴巴",
-      "企业AI事业部",
-      "钉钉",
-      "组织架构"
-    ],
-    "context": "钉钉、千问办公等核心企业级产品团队统一并入新部门，是阿里在企业级AI应用侧的一次重要组织整合。",
-    "contentHtml": "<p>　　12月9日，<span><a href=\"http://quote.eastmoney.com/unify/r/106.BABA\">阿里巴巴</a></span><span></span>宣布在ATH成立企业AI事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品。企业AI事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。</p><p>　　在组织安排上，丁宇负责千问办公和Qoder的产研工作，同时在技术线上汇报给集团CTO吴泽明；朋新宇在原有职责基础上，负责组建企业AI事业部新的技术服务团队。</p><p>　　此前，千问办公主打企业办公Agent，Qoder侧重AI编程产品，瓴羊聚焦企业数据智能。此次整合后，<span>阿里巴巴</span>将在企业AI能力和客户服务方面形成合力。</p><p>（文章来源：第一财经）</p><p><span>文章来源：第一财经</span>\n                                        <span>责任编辑：17</span>\n                            </p><p>原标题：阿里成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。\n                                    </p><p><a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e9%98%bf%e9%87%8c%e6%88%90%e7%ab%8b%e4%bc%81%e4%b8%9aAI%e4%ba%8b%e4%b8%9a%e9%83%a8%ef%bc%8c%e6%95%b4%e5%90%88%e5%8d%83%e9%97%ae%e5%8a%9e%e5%85%ac%e3%80%81%e9%92%89%e9%92%89%e3%80%81Qoder%e3%80%81%e7%93%b4%e7%be%8a%e5%9b%a2%e9%98%9f&amp;systype=3&amp;id=202612093951025936\">举报</a>\n                            </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
-  },
-  {
-    "id": "aihot-20261209-wscn-global-51bac944",
-    "title": "霍华德·马克斯：投资不能靠预测",
-    "originalTitle": "霍华德马克斯：投资不能靠预测",
-    "summary": "橡树资本联合创始人霍华德·马克斯表示，投资不能依赖预测，宏观变量难以持续准确判断。他认为不能预测未来不等于不必思考未来，投资者应承认无知、保持谦逊，为不确定的未来构建多情景稳健组合，避免押注单一情景。他还借用马克·吐温的话提醒：确信无疑却不真实的东西更危险。",
-    "url": "https://wallstreetcn.com/charts/41960321",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-09T04:13:36.000Z",
-    "fetchedAt": "2026-12-09T04:28:32.894Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观",
-      "市场观点",
-      "市场政策",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "霍华德·马克斯",
-      "橡树资本",
-      "投资理念"
-    ],
-    "context": "马克斯是橡树资本联合创始人，其观点在投资界影响广泛，该文对其风险管理与组合配置思路有参考价值。",
-    "contentHtml": "<p>橡树资本管理公司的联合创始人 霍华德·马克斯认为，投资不能靠预测。</p>\n\n<p>宏观变量难以持续准确判断，但是不能预测未来并不意味着不必思考未来，而是承认无知、保持谦逊，为不确定未来构建多情景稳健组合，避免押注单一情景。他借用马克·吐温的话提醒投资者，确信无疑却不真实的东西更危险。</p>"
-  },
-  {
     "id": "aihot-20261209-simon-willison-e26b2d53",
     "title": "dbshare.town 上线：通过 AT Protocol 和 Bluesky 分享 SQLite 数据库",
     "originalTitle": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
@@ -3715,72 +4020,6 @@
       "开源"
     ],
     "context": "形式化验证可在 Rust 内存安全之外提供逻辑正确性证明，是系统软件可靠性方向受关注的前沿实践。"
-  },
-  {
-    "id": "aihot-20261209-sina-finance-250b617f",
-    "title": "小摩维持九龙仓置业“增持”评级 目标价35.7港元",
-    "originalTitle": "小摩：九龙仓置业维持“增持”评级 目标价35.7港元",
-    "summary": "摩根大通发布研报，维持九龙仓置业（01997）“增持”评级，目标价35.7港元。研报提到，其持股71.5%的附属公司海港企业（00051）自9月11日低位以来股价急升102%，同期恒指跌10%。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-09/doc-inkcpaup2738905.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-09T03:12:40.000Z",
-    "fetchedAt": "2026-12-09T03:13:05.571Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股市场",
-      "机构评级",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "港股",
-      "摩根大通",
-      "九龙仓置业",
-      "目标价"
-    ],
-    "context": "海港企业逆市翻倍与恒指下跌形成鲜明反差，母公司九龙仓置业的机构评级动向受港股投资者关注。"
-  },
-  {
-    "id": "aihot-20261209-sina-finance-48a806f4",
-    "title": "花旗：澳门博彩业11月市占率 银河娱乐料成最大赢家 金沙中国流失最多份额",
-    "originalTitle": "花旗：澳门博彩业11月市占率料银河娱乐成最大赢家 金沙中国流失最多份额",
-    "summary": "花旗发布研报研判澳门博彩业11月市占率格局，预计银河娱乐成为最大赢家，金沙中国流失份额最多。美高梅中国及永利澳门11月博彩收入市占率与上月持平，分别达18%及13%。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-09/doc-inkcpaup2737326.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-09T03:11:14.000Z",
-    "fetchedAt": "2026-12-09T03:13:05.571Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国内财经",
-      "市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "花旗",
-      "澳门博彩",
-      "市占率",
-      "濠赌股"
-    ],
-    "context": "月度市占率变化是观察澳门博彩板块经营格局的关键指标，花旗观点可作跟踪濠赌股的参考。"
   },
   {
     "id": "aihot-20261209-hacker-news-top-6605c36b",
@@ -4123,40 +4362,6 @@
     "contentHtml": "<p><a href=\"https://www.theverge.com/authors/emma-roth\"><img alt=\"Emma Roth\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Emma Roth</span></span></span></p><p><span>is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO.</span></p><p>Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. In <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">its announcement</a>, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.</p><p>The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.</p><p><a href=\"https://www.ibm.com/think/topics/cryptography\">Cryptography</a> involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency. Last week, major players in tech, including Google, Microsoft, Amazon, Apple, OpenAI, and Anthropic, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement\">announced their support</a> for the <a href=\"https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography\">US government’s push</a> to move to post-quantum cryptography standards. <a href=\"https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\">OpenAI and Anthropic later shared</a> that their unreleased AI models each found flaws in current cryptographic systems, but added that they don’t pose an “immediate threat to the public.”</p><p>Anthropic says its new safeguards aren’t meant to prevent users from adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. It also notes that the policy may block some “non-violative” work, like the design of new cryptography or certain math research, but the company plans to continue refining its safeguards in response to feedback.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Emma Roth</span></span></span></li><li></li><li></li><li></li><li></li><li></li></ul>"
   },
   {
-    "id": "aihot-20261208-the-decoder-5d40636f",
-    "title": "Anthropic 禁止用 Claude 进行密码分析，其数学家同时宣称数论研究取得突破",
-    "originalTitle": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-    "author": "Matthias Bastian",
-    "summary": "Anthropic 禁止将 Claude 用于密码分析，此前有报告称 AI 模型在被广泛使用的互联网加密中发现了弱点。Anthropic 警告其过滤器可能也会拦截数论研究；与此同时，其数学家 Levent Alpöge 宣布了更多借助 Claude 完成的证明，称成果'拿在手中颇具科幻感'。",
-    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-08T21:03:07.000Z",
-    "fetchedAt": "2026-12-08T21:32:39.018Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全与治理",
-      "基础研究",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "Claude",
-      "密码分析",
-      "AI安全"
-    ],
-    "context": "AI 能力逼近真实加密弱点，头部实验室收紧使用政策，安全管控与基础研究边界成为关注焦点。",
-    "contentHtml": "<p><strong>Anthropic has banned the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. The company warns that its filters could also block work in number theory. Around the same time, Anthropic mathematician Levent Alpöge announced plans to publish a series of new AI-assisted proofs.</strong></p><p>Anthropic's <a href=\"https://www.anthropic.com/legal/aup\">usage policy</a> now prohibits using Claude to develop methods for breaking widely used encryption or to solve the mathematical problems that keep it secure. The company cites <a href=\"https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/\">rapid gains in the mathematical abilities of modern language models</a>.</p><p>According to <a href=\"https://claude.com/changelog\">Anthropic's changelog</a>, the expanded filters are already active for Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The company expects them to affect fewer than 0.006 percent of Opus sessions. They apply to all customers, including participants in the <a href=\"https://support.claude.com/en/articles/14604842\">Cyber Verification Program</a>. Flagged requests will appear under the category \"cryptanalysis.\"</p><p>The policy still allows developers to add encryption to apps, work on noncryptographic quantum algorithms, and fix bugs in existing cryptographic code. Anthropic acknowledges that the filters could block permitted work, including the development of new cryptographic methods and research in number theory and complexity theory. Users can report false positives in Claude Code with <code>/feedback</code>.</p><h2>NSA fears AI could undermine internet encryption</h2><p>The restrictions follow recent advances in models trained on complex math. <a href=\"https://www.nytimes.com/2026/12/07/politics/nsa-encryption-ai.html\">The New York Times reported</a> that models from Anthropic and OpenAI found a weakness in elliptic curve cryptography, which secures cryptocurrencies such as Bitcoin, bank transactions, and some communications platforms.</p><p>In a <a href=\"https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/\">joint statement</a> over the weekend, OpenAI and Anthropic described \"weaknesses in parts of the cryptography that protects the internet.\" Neither company specified what kind of weakness the models might have found.</p><p>The Times, citing people familiar with the matter, reported that Anthropic first found the weakness in October and that OpenAI largely replicated the finding in November. The discoveries alarmed the Trump administration, the paper reported. US security agencies fear AI could one day break a form of encryption long considered virtually unbreakable and used to protect state secrets and other sensitive data.</p><h2>Alpöge announces new results but hasn't released the proofs</h2><p>As Anthropic restricts the use of Claude for cryptanalysis, <a href=\"https://x.com/__alpoge__/status/2130080183470411888\">Levent Alpöge claims that he and an \"anonymous-for-now colleague\" used Claude to solve several major problems in number theory</a>. Alpöge is the Anthropic mathematician <a href=\"https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/\">behind the Riemann result</a>.</p><p>The post lists eight topics, including a new proof of an extended version of the Riemann hypothesis, other conjectures and questions in number theory, a proposed new concept, and implications that extend beyond those problems. In Alpöge's account, number theorists had long suspected that something like this was at work behind the scenes, but the breakthrough came when he and his colleague \"eventually\" found \"the right definition.\"</p><p>Alpöge describes the experience as \"finally being able to meet the integers for the first time\" and the result as \"quite sci-fi to actually have in hand.\" He acknowledges that other researchers probably got to some of the ideas first.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/alpoege_math_x.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/alpoege_math_x.png\" alt=\"\" width=\"594\" height=\"998\"></a><figcaption><a href=\"https://x.com/__alpoge__/status/2130080183470411888\">via X</a> | <span>Image: Levent Alpöge via X</span></figcaption></figure><p>Alpöge has offered little evidence for his new claims. So far, he's released only an <a href=\"http://alpo.ge/statements_only.tar.gz\">archive of 41 Lean files</a> (direct download), with \"some garbage still in there,\" as he puts it. He says the proofs will follow soon. <a href=\"https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/\">An analysis at the University of Waterloo</a> found that each file states a proposition and ends with <code>sorry</code>, Lean's placeholder for a missing proof.</p><h2>Alpöge's earlier Riemann proof passed verification but remains controversial</h2><p>Alpöge's announcement has drawn more than 7 million views on X so far, in large part because of his earlier work. On Nov. 20, 2026, he presented an AI-assisted <a href=\"https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/\">proof of the Riemann hypothesis</a>. That time, he released a complete formal proof in Lean, with about 17 million lines across 175,187 files.</p><p><a href=\"https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/\">The Lean and Mathlib community officially confirmed that the proof was correct</a>, and <a href=\"https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/\">checks at the University of Waterloo</a> verified both the original and a shorter version using several independent kernels.</p><p>The proof remains controversial. Alpöge later <a href=\"https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/\">acknowledged embarrassing mistakes in how he communicated his findings</a>. The Clay Mathematics Institute is reviewing whether an AI-assisted proof can <a href=\"https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/\">qualify for the $1 million prize</a> and has stressed that <a href=\"https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/\">people must also understand the proof</a>.</p>"
-  },
-  {
     "id": "aihot-20261208-hacker-news-top-4b5dd923",
     "title": "爱荷华州铅爆事件之后",
     "originalTitle": "After the Lead Detonation in Iowa",
@@ -4188,109 +4393,6 @@
       "Hacker News"
     ],
     "context": "Science.org 博客文章，以科学视角跟进此次事故的后续进展，登上 Hacker News 热榜。"
-  },
-  {
-    "id": "aihot-20261208-techcrunch-ai-ec5f9566",
-    "title": "Concept 完成 1800 万美元融资，教 AI 智能体成为好同事",
-    "originalTitle": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "author": "Russell Brandom",
-    "summary": "初创公司 Concept 完成 1800 万美元融资，目标是教会 AI 智能体成为企业里合格的\"同事\"。其思路是让智能体像新入职员工一样理解公司使命、目标和自身职责范围，Kong 向 TechCrunch 表示这正是当今智能体\"巨大的缺失环节\"。",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-08T20:32:13.000Z",
-    "fetchedAt": "2026-12-08T21:32:39.018Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "创业融资",
-      "AI Agent",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Concept",
-      "融资",
-      "AI智能体",
-      "企业级Agent"
-    ],
-    "context": "AI 智能体普遍缺乏对组织目标与自身职责的理解，Concept 试图补上这一缺口。",
-    "contentHtml": "<p>“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”</p>"
-  },
-  {
-    "id": "aihot-20261208-techcrunch-ai-8ea40a42",
-    "title": "趣闻：英伟达接替安然占据了标普500指数的席位",
-    "originalTitle": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "author": "Julie Bort",
-    "summary": "英伟达目前在标普500指数中占据的席位，正是当年安然公司被除名后腾出的位置。TechCrunch 指出，对于将英伟达丑闻与昔日安然丑闻相提并论的人来说，两家公司存在这一有趣的交集。",
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-08T20:08:46.000Z",
-    "fetchedAt": "2026-12-08T21:32:39.018Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "市场动态",
-      "AI产业",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "英伟达",
-      "标普500",
-      "安然",
-      "市场"
-    ],
-    "context": "在市场将英伟达丑闻与昔日安然丑闻对比之际，这一指数席位上的历史巧合颇具话题性。",
-    "contentHtml": "<p>For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.</p>"
-  },
-  {
-    "id": "aihot-20261208-github-ai-8eb943fd",
-    "title": "用 gh secure 两分钟加固你的仓库安全",
-    "originalTitle": "Secure your repository in two minutes with gh secure",
-    "author": "Xavier René-Corail",
-    "summary": "GitHub 推出免费命令行扩展 gh secure，可一次性为公开仓库开启核心安全设置，全程约两分钟。该扩展将需要逐项配置的安全设置压缩为一遍完成，方便开发者快速完成仓库加固。",
-    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-    "source": "GitHub Blog · AI & ML",
-    "publishedAt": "2026-12-08T20:06:26.000Z",
-    "fetchedAt": "2026-12-08T21:54:45.626Z",
-    "score": 63,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "开发工具",
-      "安全",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "工程",
-      "GitHub",
-      "gh secure",
-      "仓库安全",
-      "命令行工具"
-    ],
-    "context": "GitHub 官方出品的安全工具，一条命令完成仓库核心安全配置，降低开源项目防护门槛。",
-    "contentHtml": "<p>Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. <a href=\"https://gh.io/gh-secure\"><code>gh secure</code></a>, a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing.</p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#getting-started\">Getting started</a></h2><p>With administrator access to a public repository, you can use gh secure to configure these five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL.</p><p>To get started, install with <code>gh extension install GitHubSecurityLab/gh-secure</code>  and run <code>gh secure --yes</code></p><p><code>gh secure</code> does not change your source code, only the repository settings. Enabling Dependabot, secret scanning, and code scanning will notify you when there are security issues in your codebase that need attention, but will not change your code without your approval.</p><p>You can preview every change without applying any by running with the <code>--dry-run</code> option.</p><p>Earlier this year, GitHub published <a href=\"https://blog.github.com/security/6-security-settings-every-github-maintainer-should-enable-this-week/\">\"6 security settings every GitHub maintainer should enable this week\"</a>. It's a good list, and <code>gh secure</code> covers most of the same ground without the clicking.</p><p>The rest of this post goes through the five settings <code>gh secure</code> activates, what each one does, and what an attacker can do to your project when it's off.</p><p><img src=\"https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png\" alt=\"A graphic showing the five features enabled by gh secure\"></p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#branch-protection-what-it-stops\">Branch protection: What it stops</a></h2><p>In 2021, an attacker pushed a backdoor into PHP’s source code under the commit message <code>[skip-ci] Fix typo</code>. Maintainers caught and reverted it before a release—but the malicious code had already reached the development branch. (<a href=\"https://php.watch/news/2021/03/git-php-net-hack\">php.watch</a>)</p><p>You shouldn’t have to watch every push to protect your project. Require a reviewed pull request so someone checks the change before it lands, not after.</p><p>If the repo already has active rulesets, <code>gh secure</code> warns you before enabling legacy branch protection. It asks rather than quietly stack rules you didn't want.</p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#private-vulnerability-reporting-what-it-adds\">Private vulnerability reporting: What it adds</a></h2><p>A vulnerability reporter shouldn’t have to open a public issue just to ask where to report a security bug. Private vulnerability reporting (PVR) gives them a confidential channel in your repository, with structured fields for the details, proof of concept, and impact you need to assess it.</p><p>With PVR enabled, anyone can file a confidential report on a public repo. No email hunt, no public issue. PVR doesn't only help maintainers by preventing zero-day leaks, but it also helps them receive high-quality information from the reporters thanks to <a href=\"https://github.blog/changelog/2026-10-01-structured-forms-for-private-vulnerability-reports/\">structured forms</a>.</p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#secret-scanning-and-push-protection-what-they-block\">Secret scanning and push protection: What they block</a></h2><p>In Uber’s 2014 breach, an attacker used an access key an engineer had posted publicly on GitHub to reach driver data. A credential in a repository can give someone access well beyond your code. (<a href=\"https://www.ftc.gov/news-events/press-releases/2018/04/uber-agrees-expanded-settlement-ftc-related-privacy-security\">FTC press release</a>)</p><p>Push protection blocks pushes containing supported secret types before they land. Secret scanning also checks repository history. If a credential has already leaked, revoke or rotate it; deleting it from the latest commit isn’t enough. <code>gh secure </code> will activate the protection for your public repositories, where leaking a secret is more critical. Private repositories aren’t a safe place to store credentials either.</p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#dependabot-alerts-and-security-updates\">Dependabot: Alerts and security updates</a></h2><p>A fix for the Apache Struts vulnerability used in the notorious Equifax breach was available months before the attack. It hadn’t been applied.</p><p>It's the class of failure Dependabot targets: a published advisory, an available fix, and a vulnerable version still in production. Dependabot alerts flag known vulnerabilities in supported dependencies, and security updates can open a pull request with a fix. But maintainers still need to review, test, merge, and actually deploy it.</p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#code-scanning-with-codeql-what-it-finds\">Code scanning with CodeQL: What it finds</a></h2><p>The GitHub Security Lab team found SQL injection in Meshery using CodeQL's SQL injection query. We sent the advisory on February 12, 2024, and the vulnerabilities were patched on February 18, tracked as CVE-2024-35181 and CVE-2024-35182. (<a href=\"https://securitylab.github.com/advisories/GHSL-2024-013_GHSL-2024-014_Meshery\">advisory</a>)</p><p>That's the pattern code scanning targets: a class of bug that a query can recognise, flagged in your project and in your pull requests. It also covers unsafe GitHub Actions workflow patterns, which matters because workflows are code with credentials attached.</p><p>Findings show up as alerts. They don't block merges unless you configure that separately.</p><h2><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#frequently-asked-questions\">Frequently asked questions</a></h2><h3><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#how-do-i-quickly-enable-all-the-free-security-scanning-features-on-my-repo\">How do I quickly enable all the free security scanning features on my repo?</a></h3><p>GitHub Security Lab's <code>gh secure</code> extension does it in two commands: <code>gh extension install GitHubSecurityLab/gh-secure</code>, then <code>gh secure</code>. It walks you through five settings: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL. Secret scanning, code scanning and Dependabot are free for public repositories. If you want to see every change before it happens, run <code>gh secure --yes --dry-run</code> first.</p><h3><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#how-do-i-set-up-branch-protection-rules-to-prevent-insecure-merges\">How do I set up branch protection rules to prevent insecure merges?</a></h3><p><code>gh secure</code> enables branch protection as one of its five settings. Branch protection may require contributors to open pull requests instead of pushing directly to the default branch, and a required review gives a second person the chance to catch a bad commit before it reaches the main branch. If your repo already has active rulesets, <code>gh secure</code> asks before enabling legacy branch protection, so you don't end up with overlapping rules.</p><h3><span></span><a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/#what-are-the-best-practices-for-securing-an-open-source-project\">What are the best practices for securing an open source project?</a></h3><p>Start with the controls that match the failures described above: a second look on changes, a private way for researchers to report bugs, a block on secrets before they land, patched dependencies, and code scanning. Those map to the five settings <code>gh secure</code> turns on. It's a starting point, not a full security program. GitHub's list of six settings, linked at the top of this post, also includes adding a <code>SECURITY.md</code> file, which <code>gh secure</code> doesn't do.</p><p>If you find something confusing or missing, open an issue in <a href=\"https://github.com/GitHubSecurityLab/gh-secure\">GitHubSecurityLab/gh-secure</a>.</p><p><strong>Make your repository more secure, today</strong>. Run <code>gh secure --dry-run</code> to preview the changes for your repository.</p>"
   },
   {
     "id": "aihot-20261208-hacker-news-top-a6445e30",
@@ -4893,103 +4995,5 @@
       "Hacker News"
     ],
     "context": "这个游戏论坛因多次意外成为军方机密文件曝光地而成为科技圈知名谈资，其关闭标志着一个独特社区现象的落幕。"
-  },
-  {
-    "id": "aihot-20261208-hacker-news-top-2e9fdac5",
-    "title": "十年前向 Hacker News 求助的开发者发帖回顾求职经历",
-    "originalTitle": "Ten years ago I asked HN for help",
-    "author": "throwAwayXYZ69",
-    "summary": "一名毕业三个月仍待业、搬回与父母同住的软件工程毕业生发帖，回顾十年前向 Hacker News 求助的经历：当时社区建议他先接受任何工作并去看医生。他采纳了找工作的建议，投出 250 多份申请后获得职位，2018 年再次发帖时已有工作、独立小住处并成功减重。",
-    "url": "https://news.ycombinator.com/item?id=50805617",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-08T08:17:34.000Z",
-    "fetchedAt": "2026-12-08T10:00:42.155Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "社区文化",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Hacker News",
-      "求职经历",
-      "开发者社区"
-    ],
-    "context": "一段从待业低谷到独立生活的真实求职历程，在 HN 社区引发共鸣，对处于职业低谷的开发者有参考意义。"
-  },
-  {
-    "id": "aihot-20261208-hacker-news-top-363deb27",
-    "title": "Jeveration：用冻结视觉语言模型一次决策生成 512 像素图像",
-    "originalTitle": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "author": "Naracion",
-    "summary": "Jeveration 项目展示了用冻结（不微调）的视觉语言模型直接生成 512 像素图像、把整图输出压缩为一次决策的做法。该项目页在 Hacker News 获得 69 分与 10 条评论。",
-    "url": "https://carol-lyh.github.io/Jeveration/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-08T07:54:20.000Z",
-    "fetchedAt": "2026-12-08T12:16:15.984Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "AI 工程",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "图像生成",
-      "VLM",
-      "Hacker News",
-      "开源项目"
-    ],
-    "context": "以冻结 VLM 单次决策出图的做法，为免训练的图像生成路线提供了工程参考。"
-  },
-  {
-    "id": "aihot-20261208-hacker-news-top-0f507c57",
-    "title": "Neural Deformable Optimizer：用于布料仿真的学习式迭代求解器",
-    "originalTitle": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-    "author": "lnyan",
-    "summary": "Neural Deformable Optimizer（NeDO）是一个面向布料仿真的学习式迭代求解器，作者通过项目主页公开介绍该方法。目前该项目在 Hacker News 上仅有 23 分、零评论，尚处于早期曝光阶段。",
-    "url": "https://zhoujingyu.com/nedo/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-08T02:03:23.000Z",
-    "fetchedAt": "2026-12-08T03:06:20.967Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "工程实践",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "布料仿真",
-      "深度学习",
-      "图形学",
-      "物理求解器"
-    ],
-    "context": "把学习方法引入布料这类形变体求解，是图形学仿真与深度学习结合的工程探索方向之一。"
   }
 ]
