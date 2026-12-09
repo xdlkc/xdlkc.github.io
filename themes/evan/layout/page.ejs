@@ -1,5 +1,6 @@
 <% const pageToc = toc(page.content, { class: 'toc-nav', max_depth: 3, list_number: false }); %>
 <% const hasPageToc = Boolean(pageToc && pageToc.trim()); %>
+<% const isAboutPage = Boolean(page.path && String(page.path).startsWith('about')); %>
 <article class="article-shell container<%= hasPageToc ? '' : ' page-shell-single' %>">
   <div class="reading-progress" data-reading-minutes="<%= reading_time(page.content) %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
     <div class="reading-progress-bar"></div>
@@ -8,35 +9,58 @@
   <%- partial('_partial/header', { navClass: 'article-nav' }) %>
 
   <header class="section-page-hero">
-    <p class="tag"><%= (page.path && String(page.path).startsWith('about')) ? 'ABOUT' : 'PAGE' %></p>
+    <p class="tag"<%- isAboutPage ? ' data-i18n-key="about.hero.tag"' : '' %>><%= isAboutPage ? 'ABOUT' : 'PAGE' %></p>
     <div class="section-page-hero-row">
       <div>
-        <h1><%= page.title %></h1>
+        <h1<%- isAboutPage ? ' data-i18n-key="about.hero.title"' : '' %>><%= page.title %></h1>
+        <% if (isAboutPage) { %>
+          <p class="section-page-subtitle" data-i18n-key="about.hero.subtitle">AI Agent Infrastructure &amp; Local-First Systems Engineer — architecture notes, open-source runtimes, native macOS tools, and empirical model evaluation.</p>
+        <% } %>
       </div>
+      <% if (isAboutPage) { %>
+        <div class="section-page-stats" aria-label="Profile highlights">
+          <span class="section-stat-pill">
+            <strong>3</strong>
+            <span data-i18n-key="about.hero.statPillars">Ecosystem Pillars</span>
+          </span>
+          <span class="section-stat-pill">
+            <strong>9</strong>
+            <span data-i18n-key="about.hero.statFlagships">Flagship Systems</span>
+          </span>
+          <span class="section-stat-pill">
+            <strong data-i18n-key="about.hero.statLocationValue">Beijing</strong>
+            <span data-i18n-key="about.hero.statLocationLabel">Base</span>
+          </span>
+        </div>
+      <% } %>
     </div>
   </header>
 
   <div class="article-layout<%= hasPageToc ? '' : ' article-layout-single' %>">
     <main id="main-content" class="article-card" tabindex="-1">
-      <% if (pageToc && pageToc.trim()) { %>
-        <details class="toc-mobile">
-          <summary data-i18n-key="post.toc">Outline</summary>
-          <div class="toc-mobile-body">
-            <%- pageToc %>
-          </div>
-        </details>
+      <% if (hasPageToc) { %>
+        <div class="toc-sidebar-mobile">
+          <details class="toc-mobile">
+            <summary data-i18n-key="post.toc">Outline</summary>
+            <div class="toc-mobile-body">
+              <%- pageToc %>
+            </div>
+          </details>
+        </div>
       <% } %>
 
       <article class="article-content"><%- page.content %></article>
     </main>
 
-    <% if (pageToc && pageToc.trim()) { %>
-      <aside class="toc-card">
+    <% if (hasPageToc) { %>
+      <aside class="toc-card" data-toc-sidebar>
         <div class="toc-header">
           <p class="toc-title" data-i18n-key="post.outline">Outline</p>
           <button class="toc-visibility-toggle" type="button" data-toc-visibility-toggle aria-label="隐藏目录" aria-pressed="false">Hide</button>
         </div>
-        <%- pageToc %>
+        <div class="toc-content" id="toc-content-desktop">
+          <%- pageToc %>
+        </div>
       </aside>
     <% } %>
   </div>

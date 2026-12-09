@@ -2,7 +2,7 @@
 
 [English](./README.md) | 简体中文
 
-Evan Zhang 的个人技术博客源码仓库，线上站点位于 **[https://xdlkc.github.io](https://xdlkc.github.io)**，基于 **Hexo 7.3** 与自定义 **`evan`** 主题构建。
+**Evan Zhang**（AI 基础设施与 Agent 工程师 / 本地优先系统开发者）的个人技术博客源码仓库，涵盖三大开源拼图展示、深度技术长文、AI 模型评测榜（`/models/`）与多行业新闻聚合看板（`/news/`），线上站点位于 **[https://xdlkc.github.io](https://xdlkc.github.io)**，基于 **Hexo 7.3** 与自定义 **`evan`** 主题构建。
 
 ---
 
@@ -13,7 +13,7 @@ Evan Zhang 的个人技术博客源码仓库，线上站点位于 **[https://xdl
 - **文章音频播放器与同步文稿抽屉**（`_partial/post-audio-player.ejs`、`post-audio-player.js`）：支持 `podcast`（AI 语音精讲）与 `full`（全文朗读）模式，提供播放/暂停、`-15s`/`+15s` 快退快进、倍速切换、滚动实时字幕条，以及可展开的同步字幕段落与核心要点速览抽屉。
 - **吸顶活跃大纲与阅读辅助**（`post.ejs`、`toc-scrollspy.js`、`reading-progress.js`、`reading-time-countdown.js`）：桌面端 `280px` 吸顶侧边大纲（窗口宽度低于 `1100px` 时自动切换为移动端折叠 `<details>` 大纲），支持滚动高亮定位、顶部阅读进度条与剩余阅读时间倒计时。
 - **工程化阅读体验**：Mermaid v11 图表主题联动与点击放大、代码块语言标签/一键复制/折叠/行号切换、全站本地搜索（`site-search.js`）、快捷键帮助弹窗（`shortcut-help.js`）、打印友好样式、带 `rss.xsl` 样式表的 RSS 2.0 订阅以及随深浅主题同步的 Utterances 评论区。
-- **首页与新闻看板**（`index.ejs`、`news.ejs`）：展示近期开源项目、最新文章与结构化新闻摘要（`news.home_limit: 5`）。在 `/news/` 可按上海时区的日期、行业、主题和报道来源筛选精选、全部动态或热点榜。精选和全部动态按天分组，主题栏优先显示当前匹配数最多的八个主题，筛选结果可以加入书签。在日期和来源菜单中，可用方向键浏览、回车键选择、Esc 键关闭。
+- **首页与新闻看板**（`index.ejs`、`news.ejs`）：以三大开源方向展示核心项目、精选原创长文与结构化新闻摘要（`news.home_limit: 6`）。在 `/news/` 可按上海时区的日期、行业、主题和报道来源筛选精选、全部动态或热点榜。精选和全部动态按天分组，主题栏优先显示当前匹配数最多的八个主题，筛选结果可以加入书签。在日期和来源菜单中，可用方向键浏览、回车键选择、Esc 键关闭。
 
 ---
 
@@ -91,7 +91,7 @@ npm run audio:generate -- source/_posts/your-slug.md
 
 ## 测试
 
-`tests/` 目录（共 `200` 个测试文件）覆盖文章布局、TOC 滚动定位、音频播放器控制、主题/语言切换、RSS 生成与交互行为，包含 Jest 用例与基于 Node 原生 `node:test` 的用例：
+`tests/` 目录（超过 `200` 个测试文件）覆盖文章布局、TOC 滚动定位、音频播放器控制、主题/语言切换、RSS 生成与交互行为，包含 Jest 用例与基于 Node 原生 `node:test` 的用例：
 
 ```bash
 # 运行 package.json 配置的 Jest 测试套件

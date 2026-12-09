@@ -22,87 +22,216 @@
     'nav.theme': { en: 'Theme', zh: '主题' },
     'nav.lang': { en: '中文', zh: 'English' },
     'skip.main': { en: 'Skip to content', zh: '跳转到正文' },
-    'index.hero.tag': { en: 'HELLO', zh: '你好' },
+    'index.hero.tag': { en: 'AI AGENT INFRASTRUCTURE', zh: 'AI 基础设施与本地优先工程' },
     'index.hero.titleLine1': { en: "Hi, I'm Evan Zhang.", zh: '你好，我是 Evan Zhang。' },
-    'index.hero.titleLine2': { en: 'AI Infra & Agent Engineer.', zh: 'AI Infra 与 Agent 工程师。' },
-    'index.hero.subtitle': {
-      en: 'Working on AI Agent infrastructure and crafting local-first developer tools.',
-      zh: '专注 AI Agent 基础设施研发，业余打磨本地优先的开发工具与原生应用。'
+    'index.hero.titleLine2': {
+      en: 'AI Agent Infrastructure & Local-First Systems Engineer.',
+      zh: 'AI 基础设施与 Agent 工程师。'
     },
+    'index.hero.subtitle': {
+      en: 'Building local-first AI agent runtimes, an agent-first systems language, and native macOS tools.',
+      zh: '打造本地优先的 AI Agent 运行底座、面向智能体的系统语言与原生 macOS 工具。'
+    },
+    'index.hero.systems': { en: 'Systems', zh: '开源系统' },
+    'index.hero.models': { en: 'Models', zh: '模型评测榜' },
     'index.profile.eyebrow': { en: 'PROFILE', zh: '个人名片' },
     'index.profile.focusLabel': { en: 'Focus', zh: '方向' },
-    'index.profile.focusValue': { en: 'AI Infra · Agent', zh: 'AI 基础设施 · Agent' },
+    'index.profile.focusValue': { en: 'Agent Runtime · Local-First', zh: 'Agent 底座 · 本地优先' },
     'index.profile.stackLabel': { en: 'Stack', zh: '技术栈' },
-    'index.profile.stackValue': { en: 'Rust · Python · Go · TS · Swift', zh: '全栈 · Rust · Python · Go · Swift' },
+    'index.profile.stackValue': {
+      en: 'Rust · Swift · TypeScript · Python',
+      zh: 'Rust · Swift · TS · Python（全栈系统）'
+    },
     'index.profile.baseLabel': { en: 'Base', zh: '坐标' },
-    'index.profile.baseValue': { en: 'Beijing', zh: '北京' },
-    'index.profile.latestLabel': { en: 'Latest', zh: '最新文章' },
+    'index.profile.baseValue': { en: 'Beijing, China', zh: '北京' },
+    'index.profile.latestLabel': { en: 'Latest', zh: '最新原创' },
+    'index.ecosystem.label': { en: 'Architecture', zh: '系统脉络' },
+    'index.ecosystem.trestle': { en: 'Task Lineage', zh: '任务谱系' },
+    'index.ecosystem.nexus': { en: 'Control Plane', zh: '控制面' },
+    'index.ecosystem.apps': { en: 'Native Apps', zh: '原生应用' },
+    'index.ecosystem.substrate': { en: 'Gateway · Language', zh: '网关 · 语言底座' },
+    'index.pillar.01.title': { en: 'Agent Runtime & Language', zh: '智能体运行底座与语言' },
+    'index.pillar.01.desc': {
+      en: 'Local-first foundations for orchestrating coding agents, unifying model inference, and making generated code verifiable.',
+      zh: '面向本地优先的智能体编排底座、统一模型网关与可验证的编程语言基础。'
+    },
+    'index.pillar.02.title': { en: 'Local-First Native Craft', zh: '本地优先原生应用' },
+    'index.pillar.02.desc': {
+      en: 'Fast, privacy-respecting macOS and everyday apps that bring AI capabilities smoothly into daily work and family life.',
+      zh: '轻量、尊重隐私的原生 macOS 与日常应用，把 AI 能力自然融入工作与真实生活。'
+    },
+    'index.pillar.03.title': { en: 'Workflows, Verification & Research', zh: '工作流、验证与研究' },
+    'index.pillar.03.desc': {
+      en: 'Decoupled task verification, reusable agent skills, and empirical methods for auditing models and harnesses.',
+      zh: '与代码仓库解耦的任务验证、可复用智能体技能，以及模型与 Harness 的实证评测方法。'
+    },
+    'index.pillar.moreLabel': { en: 'More & Deep-Dives:', zh: '延伸仓库与手记：' },
+    'index.pillar.memo.sprout': { en: 'Sprout Architecture Note', zh: 'Sprout 架构手记' },
+    'index.pillar.memo.deepseek': { en: 'DeepSeek Harness Teardown', zh: 'DeepSeek Harness 拆解' },
+    'index.pillar.memo.notebooklm': { en: 'AI Book Attendant', zh: 'AI 书童实战' },
+    'index.pillar.memo.llmWiki': { en: 'LLM Wiki Essay', zh: 'LLM Wiki 编译知识' },
+    'index.pillar.memo.models': { en: 'Models Value Frontier', zh: '模型性价比斩杀线' },
     'index.project.nexus': {
-      en: 'Event-driven, dual-engine Super-Agent control plane and polymorphic worker runtime built in Rust and TypeScript.',
-      zh: '基于 Rust 与 TypeScript 的事件驱动双引擎 Super-Agent 控制面与多态 Worker 运行时。'
+      en: 'Always-on AI agent control plane orchestrating isolated coding workers across chat and GitHub.',
+      zh: '常驻运行的 AI Agent 控制面，在聊天工具与 GitHub 间调度隔离工作的编程智能体。'
     },
     'index.project.loom': {
-      en: 'Local-only unified Rust model gateway (OpenAI & Anthropic APIs) with a loopback observability console.',
-      zh: '纯本地运行的 Rust 统一模型网关（兼容 OpenAI / Anthropic API）与可观测控制台。'
+      en: 'Local-only unified model gateway with built-in trace observability powering downstream apps and agents.',
+      zh: '纯本地运行的统一模型网关，内置链路可观测性，为本地应用与智能体提供统一推理入口。'
+    },
+    'index.project.vitro': {
+      en: 'Agent-first systems programming language built around explicit side effects, contracts, and fast local verification.',
+      zh: '面向智能体的系统编程语言，以显式副作用、契约约束与毫秒级本地校验为核心。'
+    },
+    'index.project.freesky': {
+      en: 'Native macOS background Computer Use engine giving any AI agent safe, focus-free desktop control.',
+      zh: '原生 macOS 后台 Computer Use 引擎，让任意 AI Agent 安全执行不抢占焦点的桌面操作。'
     },
     'index.project.verba': {
-      en: 'Local-first macOS live bilingual subtitles and structured meeting notes with pinyin search and Obsidian sync.',
-      zh: '本地优先的 macOS 实时双语字幕与结构化会议笔记工具，支持拼音检索与 Obsidian 同步。'
-    },
-    'index.project.scribeleaf': {
-      en: 'Native macOS Markdown editor built with AppKit, WKWebView & CodeMirror 6 for live preview and multi-format export.',
-      zh: '基于 AppKit、WKWebView 与 CodeMirror 6 打造的原生 macOS Markdown 编辑器，支持实时预览与多格式导出。'
-    },
-    'index.project.lstack': {
-      en: 'Personal Agent Skills stack for engineering and productivity across Antigravity, Claude Code, Codex, Gemini CLI, and Cursor.',
-      zh: '面向工程与效率场景的个人 Agent Skills 套件，适配 Antigravity、Claude Code、Codex、Gemini CLI 与 Cursor。'
-    },
-    'index.project.agentForge': {
-      en: 'Agent Skills package implementing Spec-Driven Development (SDD) with a six-phase workflow, EARS templates, and validation scripts.',
-      zh: '实现规格驱动开发（SDD）的 Agent Skills 工具包，提供六阶段工作流、EARS 模板与校验脚本。'
-    },
-    'index.project.shuttle': {
-      en: 'Local-first Rust daemon dispatching GitHub Issues and PRs to coding agents through a recoverable queue and draft PRs.',
-      zh: '本机优先的 Rust 后台服务，通过可恢复队列将 GitHub Issue / PR 派发给本地编程 Agent 并发布草稿 PR。'
-    },
-    'index.project.harnessSwarm': {
-      en: 'CLI and Codex plugin dispatching 9 coding harnesses into isolated Git worktrees with unified session history and rules/skills sync.',
-      zh: 'CLI 与 Codex 插件，将 9 款编程 Harness 调度至独立 Git worktree，支持统一会话检索与全局规则/Skill 同步。'
-    },
-    'index.project.sillage': {
-      en: 'Zero-dependency Python CLI for text-only model fingerprinting and SHA-256 committed blind model-family identification across LLM gateways.',
-      zh: '零第三方依赖的 Python CLI，面向统一大模型网关提供纯文本输出指纹与带 SHA-256 承诺的模型家族盲测识别。'
-    },
-    'index.project.stillpin': {
-      en: 'Native local macOS region capture, irreversible flattened annotation, and floating image pins built with Swift, AppKit, and ScreenCaptureKit.',
-      zh: '基于 Swift、AppKit 与 ScreenCaptureKit 的本地优先原生 macOS 区域截图、不可逆打码标注与悬浮贴图工具。'
-    },
-    'index.project.keel': {
-      en: 'Local Google Compute Engine VM console with end-to-end Outline, Clash subscription, Prometheus, and Grafana observability tooling.',
-      zh: '本地 Google Compute Engine 单机控制台，集成端到端 Outline、Clash 订阅、Prometheus 与 Grafana 可观测部署方案。'
+      en: 'Local-first macOS live bilingual subtitles and structured meeting notes powered by Loom.',
+      zh: '基于 Loom 的本地优先 macOS 实时双语字幕与结构化会议纪要工具，支持拼音检索与笔记同步。'
     },
     'index.project.sprout': {
-      en: 'Offline-first native WeChat first-year baby care journal with multi-family PostgreSQL RLS sync and a stateless Rust multimodal AI assistant.',
-      zh: '离线优先的原生微信首年育儿手记小程序（安芽记），集成 PostgreSQL 行级多家庭同步与无状态 Rust 多模态流式 AI 助手。'
+      en: 'Offline-first baby care journal and multimodal AI companion built for real family life.',
+      zh: '离线优先的微信首年育儿手记与多模态 AI 陪伴助手，面向真实家庭场景长期打磨。'
     },
-    'index.aboutCard.role': { en: 'AI Infra & Agent Engineer', zh: 'AI Infra 与 Agent 工程师' },
+    'index.project.trestle': {
+      en: 'Local-first task workbench keeping specs, handoffs, and verification receipts decoupled from codebases.',
+      zh: '本地优先的任务工作台，让任务谱系、交接上下文与交付验收凭证独立于具体代码仓库。'
+    },
+    'index.project.lstack': {
+      en: 'Reusable Agent Skills and repository governance hooks shared across modern AI coding tools.',
+      zh: '跨主流 AI 编程工具复用的个人 Agent Skills 套件与仓库工程治理规则。'
+    },
+    'index.project.sillage': {
+      en: 'Text fingerprinting and blind model-family verification for auditing unified LLM gateways.',
+      zh: '面向统一大模型网关的纯文本输出指纹与盲测模型家族验证工具。'
+    },
+    'index.aboutCard.role': {
+      en: 'AI Agent Infrastructure & Local-First Systems Engineer',
+      zh: 'AI 基础设施与 Agent 工程师'
+    },
     'index.aboutCard.bio': {
-      en: 'Software engineer based in Beijing working on AI infrastructure and Agent platforms. Outside work, I enjoy exploring AI-native workflows and building local-first developer tools and native macOS apps.',
-      zh: '现居北京，从事 AI 基础设施与 Agent 平台研发。业余喜欢探索 AI-Native 研发工作流，在 GitHub 持续打磨本地优先的效率工具与原生 macOS 小应用。'
+      en: 'Software engineer in Beijing building local-first AI agent runtimes, an agent-first systems language, and native macOS tools. Previously built large-scale Java backend systems; now focused on verifiable agent delivery and empirical model evaluation.',
+      zh: '现居北京，专注 AI Agent 基础设施、本地优先运行底座与原生 macOS 工具研发。早期深耕 Java 后端系统，如今致力于构建可验证的智能体交付体系与实证模型评测。'
     },
+    'index.aboutCard.more': { en: 'Read full profile', zh: '阅读完整介绍' },
     'index.contactCard.title': { en: 'Find Me', zh: '找到我' },
     'index.contactCard.emailLabel': { en: 'Email', zh: '邮箱' },
+    'index.contactCard.modelsLabel': { en: 'Models', zh: '模型榜' },
+    'index.contactCard.modelsValue': { en: 'Value Frontier →', zh: '性价比斩杀线 →' },
     'index.news.latest': { en: 'Latest News', zh: '最新新闻' },
     'index.news.all': { en: 'View all news →', zh: '查看全部新闻 →' },
-    'index.projects': { en: 'Projects', zh: '项目' },
-    'index.projects.all': { en: 'View all repos →', zh: '查看全部项目 →' },
-    'index.latestWriting': { en: 'Latest Writing', zh: '最新文章' },
+    'index.projects': { en: 'Systems & Tools', zh: '开源系统与工具' },
+    'index.projects.all': { en: 'View all repos →', zh: '查看全部仓库 →' },
+    'index.latestWriting': { en: 'Selected Writing', zh: '精选原创' },
     'index.writing.all': { en: 'View all articles →', zh: '查看全部文章 →' },
     'index.currentFocus': { en: 'Current Focus', zh: '当前关注' },
     'index.about': { en: 'About', zh: '关于' },
     'index.contact': { en: 'Contact', zh: '联系' },
     'index.viewRepo': { en: 'View Repository', zh: '查看仓库' },
     'index.readArticle': { en: 'Read Article', zh: '阅读文章' },
+    'about.hero.tag': { en: 'ABOUT', zh: '关于' },
+    'about.hero.title': { en: 'About', zh: '关于我与工程脉络' },
+    'about.hero.subtitle': {
+      en: 'AI Agent Infrastructure & Local-First Systems Engineer — architecture notes, open-source runtimes, native macOS tools, and empirical model evaluation.',
+      zh: 'AI 基础设施与 Agent 工程师——这里记录本地优先的运行底座、原生 macOS 工具、开源架构手记与实证模型评测。'
+    },
+    'about.hero.statPillars': { en: 'Ecosystem Pillars', zh: '大开源方向' },
+    'about.hero.statFlagships': { en: 'Flagship Systems', zh: '个核心项目' },
+    'about.hero.statLocationValue': { en: 'Beijing', zh: '北京' },
+    'about.hero.statLocationLabel': { en: 'Base', zh: '坐标' },
+    'about.who.heading': { en: 'Who I Am', zh: '关于我' },
+    'about.who.p1': {
+      en: "I'm Evan Zhang (@xdlkc), a software engineer based in Beijing focused on AI agent infrastructure, local-first developer runtimes, and native macOS tools.",
+      zh: '你好，我是 Evan Zhang（@xdlkc），现居北京，一名专注于 AI Agent 基础设施、本地优先开发者运行时与原生 macOS 应用的软件工程师。'
+    },
+    'about.who.p2': {
+      en: 'After years of building high-concurrency Java backend services and distributed systems, my focus shifted to the core engineering bottleneck of the AI era: moving coding agents beyond fragile chat prompts into deterministic, inspectable, local-first software systems.',
+      zh: '早年深耕高并发 Java 后端服务与分布式系统研发；进入 AI 时代后，我把精力转向 Agent 落地的核心工程瓶颈——让编程智能体跳出脆弱的对话式试错，进入确定、可观测、本地优先的软件系统。'
+    },
+    'about.who.p3': {
+      en: 'This site brings together my four connected threads: open-source systems on GitHub, deep-dive engineering essays, a calibrated AI model leaderboard, and a curated daily tech & markets news board.',
+      zh: '这个站点串联了我的四条主线：GitHub 上的开源系统拼图、一线工程与源码拆解文章、校准后的 AI 模型评测榜，以及多行业 AI 新闻聚合看板。'
+    },
+    'about.principles.heading': { en: 'Engineering Principles', zh: '工程理念' },
+    'about.principles.1.title': { en: 'Local-First Privacy & Ownership', zh: '本地优先与数据主权' },
+    'about.principles.1.desc': {
+      en: 'Inference traces, meeting transcripts, clipboard history, and task specs should live on your own machine by default—fast offline and free from silent cloud lock-in.',
+      zh: '推理链路追踪、会议字幕笔记、剪贴板历史与任务规格默认留在用户本机——离线可用、低延迟，且不依赖隐蔽的云端锁定。'
+    },
+    'about.principles.2.title': { en: 'Explicit Isolation & Observability', zh: '显式隔离与全链路可观测' },
+    'about.principles.2.desc': {
+      en: 'Autonomous agents scale only when side effects, worktrees, credentials, and model gateway requests are strictly isolated and inspectable end to end.',
+      zh: '只有当副作用、Git 工作树、凭证权限与模型网关请求都被显式隔离并可端到端回溯时，自主智能体才能可靠地规模化运行。'
+    },
+    'about.principles.3.title': { en: 'Verifiable Delivery Over Prompt Prose', zh: '用可验证交付替代口头提示词' },
+    'about.principles.3.desc': {
+      en: 'Prose rules alone drift under high agent throughput; deterministic type checks, contracts, receipts, and empirical evaluations turn AI speed into trustworthy software.',
+      zh: '高吞吐编程场景下，纯自然语言规则很容易漂移；确定性类型检查、契约约束、交付凭证与实证评测，才能把 AI 的生成速度转化为可信赖的软件交付。'
+    },
+    'about.ecosystem.heading': { en: '3-Pillar Ecosystem', zh: '三大开源拼图' },
+    'about.ecosystem.flowLabel': { en: 'How the pieces connect:', zh: '系统协同链路：' },
+    'about.ecosystem.flowDesc': {
+      en: 'task specs and delivery receipts flow into a multi-channel control plane, drive native execution and verification tools, and share a unified local model gateway atop a verifiable language and skills substrate.',
+      zh: '任务谱系与验收凭证流入多通道控制面，调度原生桌面执行与评测工具，并通过统一的本地模型网关与可验证语言、可复用技能底座闭环运行。'
+    },
+    'about.p1.heading': { en: '01 · Agent Runtime & Language', zh: '01 · 智能体运行底座与语言' },
+    'about.p1.supporting': { en: 'Supporting runtime & harness tools:', zh: '配套运行时与调度工具：' },
+    'about.p2.heading': { en: '02 · Local-First Native Craft', zh: '02 · 本地优先原生应用' },
+    'about.p2.supporting': { en: 'Supporting macOS & browser utilities:', zh: '配套 macOS 与浏览器小工具：' },
+    'about.p3.heading': { en: '03 · Workflows, Verification & Research', zh: '03 · 工作流、验证与研究' },
+    'about.p3.supporting': { en: 'Supporting skills, harnesses & evals:', zh: '配套技能库、工程门禁与评测研究：' },
+    'about.writing.heading': { en: 'Selected Writing & Living Boards', zh: '精选文章与动态看板' },
+    'about.writing.intro': {
+      en: 'Six original technical essays pairing first-hand systems practice with source-level architecture teardowns:',
+      zh: '六篇代表性原创技术长文，涵盖一线工程实践与源码级架构拆解：'
+    },
+    'about.writing.e1.desc': {
+      en: 'Dual-kernel architecture and design evolution across 12,293 commits, with an interactive explorer and audio breakdown.',
+      zh: '从两套内核与 12,293 次提交记录拆解 DeepSeek Harness 的演进脉络，附交互式浏览器与语音精讲。'
+    },
+    'about.writing.e2.desc': {
+      en: 'Engineering tradeoffs behind an offline-first WeChat baby care journal and a stateless Rust multimodal harness.',
+      zh: '离线优先微信小程序与无状态 Rust 多模态育儿助手的工程边界与真机实战取舍。'
+    },
+    'about.writing.e3.desc': {
+      en: 'Why natural-language agent rules break at 11,000 PRs/month and how deterministic guardrails restore engineering trust.',
+      zh: '单月 11,000 个 PR 的高吞吐下自然语言规则为何失效，以及确定性工程护栏的重建路径。'
+    },
+    'about.writing.e4.desc': {
+      en: 'Orchestrating an AI reading companion around NotebookLM without outsourcing human reading and critical thought.',
+      zh: '用 Hermes Agent 与 NotebookLM 打造协作式读书工作流，让 AI 做助教而非替身。'
+    },
+    'about.writing.e5.desc': {
+      en: 'Moving from stateless vector retrieval to agent-compiled persistent Markdown knowledge bases.',
+      zh: '从无状态 RAG 检索转向由 Agent 持续编译维护的结构化 Markdown 知识库。'
+    },
+    'about.writing.e6.desc': {
+      en: 'Reverse-engineering how major model labs customize SOUL, AGENTS, and TOOLS prompt layers inside OpenClaw.',
+      zh: '对比拆解多家大模型团队如何改写 OpenClaw 的灵魂层、规则层与工具层。'
+    },
+    'about.boards.intro': {
+      en: 'Living automated boards refreshed daily via GitHub Actions:',
+      zh: '由 GitHub Actions 每日自动同步的两大在线看板：'
+    },
+    'about.boards.modelsDesc': {
+      en: 'Cross-benchmark difficulty-calibrated model rankings, live API pricing, and log-scale Pareto cost-performance frontier.',
+      zh: '跨榜难度校准的 AI 模型综合榜单、实时 API 定价对比与帕累托性价比斩杀线。'
+    },
+    'about.boards.newsDesc': {
+      en: 'Automated multi-industry tech, open-source, and policy intelligence feed with hot-event clustering and bilingual summaries.',
+      zh: '多行业科技、开源与金融政策动态聚合流，支持热点聚类与中文答案前置摘要。'
+    },
+    'about.opensource.heading': { en: 'Open Source & Contact', zh: '开源协作与联系' },
+    'about.opensource.upstream': {
+      en: 'Beyond personal local-first projects, I also follow and collaborate around upstream open-source agent and inference infrastructure such as',
+      zh: '除了个人本地优先开源项目之外，我也在上游基础设施生态中持续交流与协作，包括'
+    },
+    'about.opensource.and': { en: 'and', zh: '与' },
+    'about.contact.emailLabel': { en: 'Email', zh: '邮箱' },
+    'about.contact.rssLabel': { en: 'RSS Feed', zh: 'RSS 订阅' },
+    'about.contact.archivesLabel': { en: 'All Articles', zh: '全部文章归档' },
     'footer.copyright': { en: 'All rights reserved.', zh: '保留所有权利。' },
     'archive.totalPrefix': { en: 'Total', zh: '目前共计' },
     'archive.totalSuffix': { en: 'posts.', zh: '篇文章。' },
@@ -253,8 +382,38 @@
     return mode === 'zh' ? row.zh : row.en;
   }
 
+  function syncTocI18nKeys(document) {
+    if (!document?.querySelectorAll || !document?.getElementById) return;
+    document.querySelectorAll('.toc-nav a[href^="#"]').forEach((link) => {
+      const labelEl = link.querySelector('.toc-nav-text') || link;
+      if (labelEl.getAttribute('data-i18n-key')) return;
+      if (labelEl === link && link.querySelector('*')) return;
+      const rawHref = String(link.getAttribute('href') || '');
+      if (!rawHref.startsWith('#') || rawHref.length < 2) return;
+      let targetId = rawHref.slice(1);
+      try {
+        targetId = decodeURIComponent(targetId);
+      } catch {
+        // ignore
+      }
+      const targetHeading = document.getElementById(targetId);
+      if (!targetHeading) return;
+      const headingI18n = targetHeading.querySelector('[data-i18n-key]');
+      if (!headingI18n) return;
+      const key = headingI18n.getAttribute('data-i18n-key');
+      if (!key) return;
+      const headingClone = targetHeading.cloneNode(true);
+      headingClone.querySelectorAll('.headerlink, .heading-anchor').forEach((n) => n.remove());
+      if (headingClone.textContent.trim() === headingI18n.textContent.trim()) {
+        labelEl.setAttribute('data-i18n-key', key);
+      }
+    });
+  }
+
   function applyCopy(document, mode) {
     if (!document?.querySelectorAll) return;
+
+    syncTocI18nKeys(document);
 
     document.querySelectorAll('[data-i18n-key]').forEach((el) => {
       const key = el.getAttribute('data-i18n-key');

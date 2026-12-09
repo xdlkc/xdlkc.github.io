@@ -2,7 +2,7 @@
 
 English | [简体中文](./README.zh-CN.md)
 
-Source repository for Evan Zhang's technical blog, live at **[https://xdlkc.github.io](https://xdlkc.github.io)**, built with **Hexo 7.3** and the custom **`evan`** theme.
+Source repository for **Evan Zhang** (AI Agent Infrastructure & Local-First Systems Engineer) — technical blog, 3-pillar open-source ecosystem showcase, empirical model leaderboard (`/models/`), and multi-industry news curator (`/news/`), live at **[https://xdlkc.github.io](https://xdlkc.github.io)**, built with **Hexo 7.3** and the custom **`evan`** theme.
 
 ---
 
@@ -13,7 +13,7 @@ Source repository for Evan Zhang's technical blog, live at **[https://xdlkc.gith
 - **Post Audio Player & Companion Drawer** (`_partial/post-audio-player.ejs`, `post-audio-player.js`): Supports `podcast` (AI audio guide) and `full` (full-text read-aloud) modes with play/pause, `-15s`/`+15s` seek, playback speed control, live caption marquee, and an expandable drawer for synced transcript paragraphs and key highlights.
 - **Sticky Active Outline & Reading Aids** (`post.ejs`, `toc-scrollspy.js`, `reading-progress.js`, `reading-time-countdown.js`): Sticky `280px` desktop outline sidebar (collapsing into a mobile `<details>` outline below `1100px` width) with active-heading scrollspy, reading progress bar, and remaining-time countdown.
 - **Developer Reading UX**: Mermaid v11 diagram rendering synced with light/dark theme plus click-to-zoom, code block language labels, copy buttons, collapse toggles, line-number toggles, client-side search (`site-search.js`), keyboard shortcut cheatsheet (`shortcut-help.js`), print styles, RSS 2.0 feed with custom XSL styling (`rss.xsl`), and theme-synced Utterances comments.
-- **Homepage & News Board** (`index.ejs`, `news.ejs`): Highlights featured engineering repositories, latest articles, and curated news digest entries (`news.home_limit: 5`). On `/news/`, filter Curated, All Updates, or Hot Events by Shanghai calendar date, industry, topic, and reporting source. The board groups the feeds by day and shows the eight most common matching topics first. Filtered views can be bookmarked. Use the arrow keys in either date or source picker, Enter to select, and Escape to close.
+- **Homepage & News Board** (`index.ejs`, `news.ejs`): Highlights the 3-pillar open-source ecosystem, selected original essays, and curated news digest entries (`news.home_limit: 6`). On `/news/`, filter Curated, All Updates, or Hot Events by Shanghai calendar date, industry, topic, and reporting source. The board groups the feeds by day and shows the eight most common matching topics first. Filtered views can be bookmarked. Use the arrow keys in either date or source picker, Enter to select, and Escape to close.
 
 ---
 
@@ -91,7 +91,7 @@ Supports `--mode podcast|full`, `--voice-id`, `--tts-model`, `--llm-model`, `--s
 
 ## Testing
 
-The `tests/` directory (`200` test files) covers layout invariants, TOC scrollspy, audio player controls, theme/language toggles, RSS generation, and UI interactions using both Jest and Node's built-in `node:test` runner:
+The `tests/` directory (`200+` test files) covers layout invariants, TOC scrollspy, audio player controls, theme/language toggles, RSS generation, and UI interactions using both Jest and Node's built-in `node:test` runner:
 
 ```bash
 # Run Jest suite (configured in package.json)

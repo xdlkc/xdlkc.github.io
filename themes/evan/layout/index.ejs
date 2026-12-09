@@ -1,6 +1,55 @@
 <%
-const posts = (page.posts ? page.posts.toArray() : site.posts.sort('date', -1).toArray());
-const latestPost = posts[0];
+const posts = (site && site.posts)
+  ? site.posts.sort('date', -1).toArray()
+  : (page.posts ? page.posts.toArray() : []);
+const isDigestPost = (post) => /^news-midday-summary-/.test(String((post && post.slug) || ''));
+const toCategoryNames = (post) => {
+  const raw = post && post.categories;
+  const arr = raw && typeof raw.toArray === 'function' ? raw.toArray() : (Array.isArray(raw) ? raw : []);
+  return arr.map((c) => String((c && c.name) || c || '').trim()).filter(Boolean);
+};
+const toTagNames = (post) => {
+  const raw = post && post.tags;
+  const arr = raw && typeof raw.toArray === 'function' ? raw.toArray() : (Array.isArray(raw) ? raw : []);
+  return arr.map((t) => String((t && t.name) || t || '').trim()).filter(Boolean);
+};
+const isTranslationPost = (post) => {
+  const cats = toCategoryNames(post);
+  const tags = toTagNames(post);
+  return cats.includes('翻译') || tags.includes('中文翻译') || tags.includes('Translate');
+};
+const nonDigestPosts = posts.filter((p) => !isDigestPost(p));
+const originalPosts = nonDigestPosts.filter((p) => !isTranslationPost(p));
+const latestPost = originalPosts[0] || nonDigestPosts[0] || posts[0];
+
+const flagshipSlugs = [
+  'deepseek-harness-deep-dive',
+  'sprout-wechat-baby-care-agent-harness',
+  'all-code-is-slop-agent-harness-pyramid',
+  'ai-book-attendant-notebooklm-workflow',
+  'karpathy-llm-wiki-deep-dive',
+  'openclaw-agent-architecture-tech-memo',
+];
+const flagshipSet = new Set(flagshipSlugs);
+const flagshipCutoff = new Date('2026-12-01T00:00:00Z').getTime();
+const newerOriginalPosts = originalPosts.filter((p) => {
+  if (flagshipSet.has(p.slug)) return false;
+  const t = p.date ? new Date(p.date).getTime() : 0;
+  return t >= flagshipCutoff;
+});
+const flagshipPosts = originalPosts.filter((p) => flagshipSet.has(p.slug));
+const fallbackOriginalPosts = originalPosts.filter((p) => {
+  if (flagshipSet.has(p.slug)) return false;
+  const t = p.date ? new Date(p.date).getTime() : 0;
+  return t < flagshipCutoff;
+});
+const writingSeed = [...newerOriginalPosts, ...flagshipPosts, ...fallbackOriginalPosts];
+const writingSeedIds = new Set(writingSeed.map((p) => p.slug || p.path));
+const writingPosts = [
+  ...writingSeed,
+  ...nonDigestPosts.filter((p) => !writingSeedIds.has(p.slug || p.path)),
+].slice(0, 6);
+
 const summarize = (input, limit = 140) => {
   const plain = String(input || '')
     .replace(/<[^>]+>/g, ' ')
@@ -18,11 +67,13 @@ const summarize = (input, limit = 140) => {
   <section class="hero-content container">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="tag" data-i18n-key="index.hero.tag">HELLO</p>
-        <h1><span data-i18n-key="index.hero.titleLine1">Hi, I'm Evan Zhang.</span><br /><span class="hero-title-muted" data-i18n-key="index.hero.titleLine2">AI Infra &amp; Agent Engineer.</span></h1>
-        <p class="subtitle" data-i18n-key="index.hero.subtitle">Working on AI Agent infrastructure and crafting local-first developer tools.</p>
+        <p class="tag" data-i18n-key="index.hero.tag">AI AGENT INFRASTRUCTURE</p>
+        <h1><span data-i18n-key="index.hero.titleLine1">Hi, I'm Evan Zhang.</span><br /><span class="hero-title-muted" data-i18n-key="index.hero.titleLine2">AI Agent Infrastructure &amp; Local-First Systems Engineer.</span></h1>
+        <p class="subtitle" data-i18n-key="index.hero.subtitle">Building local-first AI agent runtimes, an agent-first systems language, and native macOS tools.</p>
         <div class="actions">
-          <a class="btn primary" href="#writing" data-i18n-key="index.latestWriting">Latest Writing</a>
+          <a class="btn primary" href="#writing" data-i18n-key="index.latestWriting">Selected Writing</a>
+          <a class="btn ghost" href="#projects" data-i18n-key="index.hero.systems">Systems</a>
+          <a class="btn ghost" href="<%- url_for('/models/') %>" data-i18n-key="index.hero.models">Models</a>
           <a class="btn ghost" href="https://github.com/xdlkc" target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
       </div>
@@ -32,15 +83,15 @@ const summarize = (input, limit = 140) => {
         <dl class="hero-profile-list">
           <div class="hero-profile-row">
             <dt class="hero-panel-label" data-i18n-key="index.profile.focusLabel">Focus</dt>
-            <dd data-i18n-key="index.profile.focusValue">AI Infra · Agent</dd>
+            <dd data-i18n-key="index.profile.focusValue">Agent Runtime · Local-First</dd>
           </div>
           <div class="hero-profile-row">
             <dt class="hero-panel-label" data-i18n-key="index.profile.stackLabel">Stack</dt>
-            <dd data-i18n-key="index.profile.stackValue">Rust · Python · Go · TS · Swift</dd>
+            <dd data-i18n-key="index.profile.stackValue">Rust · Swift · TypeScript · Python</dd>
           </div>
           <div class="hero-profile-row">
             <dt class="hero-panel-label" data-i18n-key="index.profile.baseLabel">Base</dt>
-            <dd data-i18n-key="index.profile.baseValue">Beijing</dd>
+            <dd data-i18n-key="index.profile.baseValue">Beijing, China</dd>
           </div>
         </dl>
         <% if (latestPost) { %>
@@ -57,163 +108,220 @@ const summarize = (input, limit = 140) => {
 <main id="main-content" tabindex="-1">
   <section id="projects" class="section container">
     <div class="section-head">
-      <h2 data-i18n-key="index.projects">Projects</h2>
+      <h2 data-i18n-key="index.projects">Systems &amp; Tools</h2>
       <a class="section-cta" href="https://github.com/xdlkc?tab=repositories" target="_blank" rel="noreferrer" data-i18n-key="index.projects.all">View all repos →</a>
     </div>
-    <div class="grid">
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/nexus" target="_blank" rel="noreferrer">nexus</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.nexus">Event-driven, dual-engine Super-Agent control plane and polymorphic worker runtime built in Rust and TypeScript.</p>
-        <div class="card-tags">
-          <span class="card-tag">Rust</span>
-          <span class="card-tag">Agent</span>
-        </div>
-      </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/loom" target="_blank" rel="noreferrer">loom</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
+    <div class="ecosystem-strip" aria-label="Ecosystem architecture flow">
+      <span class="ecosystem-strip-label" data-i18n-key="index.ecosystem.label">Architecture</span>
+      <div class="ecosystem-flow">
+        <a class="ecosystem-node" href="https://github.com/xdlkc/trestle" target="_blank" rel="noreferrer">
+          <strong class="ecosystem-node-name">trestle</strong>
+          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.trestle">Task Lineage</span>
+        </a>
+        <span class="ecosystem-arrow" aria-hidden="true">→</span>
+        <a class="ecosystem-node" href="https://github.com/xdlkc/nexus" target="_blank" rel="noreferrer">
+          <strong class="ecosystem-node-name">nexus</strong>
+          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.nexus">Control Plane</span>
+        </a>
+        <span class="ecosystem-arrow" aria-hidden="true">→</span>
+        <div class="ecosystem-node ecosystem-node-group">
+          <span class="ecosystem-node-links">
+            <a href="https://github.com/xdlkc/freesky" target="_blank" rel="noreferrer">freesky</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/xdlkc/verba" target="_blank" rel="noreferrer">verba</a>
+          </span>
+          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.apps">Native Apps</span>
         </div>
-        <p class="card-desc" data-i18n-key="index.project.loom">Local-only unified Rust model gateway (OpenAI &amp; Anthropic APIs) with a loopback observability console.</p>
-        <div class="card-tags">
-          <span class="card-tag">Rust</span>
-          <span class="card-tag">Gateway</span>
+        <span class="ecosystem-arrow" aria-hidden="true">→</span>
+        <div class="ecosystem-node ecosystem-node-group">
+          <span class="ecosystem-node-links">
+            <a href="https://github.com/xdlkc/loom" target="_blank" rel="noreferrer">loom</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/xdlkc/vitro" target="_blank" rel="noreferrer">vitro</a>
+          </span>
+          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.substrate">Gateway · Language</span>
         </div>
-      </article>
+      </div>
+    </div>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/verba" target="_blank" rel="noreferrer">verba</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
+    <div class="project-pillar">
+      <div class="pillar-head">
+        <div class="pillar-title-row">
+          <span class="pillar-index">01</span>
+          <h3 data-i18n-key="index.pillar.01.title">Agent Runtime &amp; Language</h3>
         </div>
-        <p class="card-desc" data-i18n-key="index.project.verba">Local-first macOS live bilingual subtitles and structured meeting notes with pinyin search and Obsidian sync.</p>
-        <div class="card-tags">
-          <span class="card-tag">Rust</span>
-          <span class="card-tag">macOS</span>
-        </div>
-      </article>
+        <p class="pillar-desc" data-i18n-key="index.pillar.01.desc">Local-first foundations for orchestrating coding agents, unifying model inference, and making generated code verifiable.</p>
+      </div>
+      <div class="grid">
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/nexus" target="_blank" rel="noreferrer">nexus</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.nexus">Always-on AI agent control plane orchestrating isolated coding workers across chat and GitHub.</p>
+          <div class="card-tags">
+            <span class="card-tag">Rust</span>
+            <span class="card-tag">Agent</span>
+          </div>
+        </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/scribeleaf" target="_blank" rel="noreferrer">scribeleaf</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.scribeleaf">Native macOS Markdown editor built with AppKit, WKWebView &amp; CodeMirror 6 for live preview and multi-format export.</p>
-        <div class="card-tags">
-          <span class="card-tag">macOS</span>
-          <span class="card-tag">Markdown</span>
-        </div>
-      </article>
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/loom" target="_blank" rel="noreferrer">loom</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.loom">Local-only unified model gateway with built-in trace observability powering downstream apps and agents.</p>
+          <div class="card-tags">
+            <span class="card-tag">Rust</span>
+            <span class="card-tag">Gateway</span>
+          </div>
+        </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/lstack" target="_blank" rel="noreferrer">lstack</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.lstack">Personal Agent Skills stack for engineering and productivity across Antigravity, Claude Code, Codex, Gemini CLI, and Cursor.</p>
-        <div class="card-tags">
-          <span class="card-tag">Agent Skills</span>
-          <span class="card-tag">Workflow</span>
-        </div>
-      </article>
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/vitro" target="_blank" rel="noreferrer">vitro</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.vitro">Agent-first systems programming language built around explicit side effects, contracts, and fast local verification.</p>
+          <div class="card-tags">
+            <span class="card-tag">Rust</span>
+            <span class="card-tag">Language</span>
+          </div>
+        </article>
+      </div>
+      <div class="pillar-more">
+        <span class="pillar-more-label" data-i18n-key="index.pillar.moreLabel">More &amp; Deep-Dives:</span>
+        <a href="https://github.com/xdlkc/harness-swarm" target="_blank" rel="noreferrer">harness-swarm ↗</a>
+        <a href="https://github.com/xdlkc/shuttle" target="_blank" rel="noreferrer">shuttle ↗</a>
+        <a href="https://github.com/xdlkc/mini-codex" target="_blank" rel="noreferrer">mini-codex ↗</a>
+        <a href="https://github.com/xdlkc/rock-marketplace" target="_blank" rel="noreferrer">rock-marketplace ↗</a>
+      </div>
+    </div>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/AgentForge" target="_blank" rel="noreferrer">AgentForge</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
+    <div class="project-pillar">
+      <div class="pillar-head">
+        <div class="pillar-title-row">
+          <span class="pillar-index">02</span>
+          <h3 data-i18n-key="index.pillar.02.title">Local-First Native Craft</h3>
         </div>
-        <p class="card-desc" data-i18n-key="index.project.agentForge">Agent Skills package implementing Spec-Driven Development (SDD) with a six-phase workflow, EARS templates, and validation scripts.</p>
-        <div class="card-tags">
-          <span class="card-tag">SDD</span>
-          <span class="card-tag">Agent</span>
-        </div>
-      </article>
+        <p class="pillar-desc" data-i18n-key="index.pillar.02.desc">Fast, privacy-respecting macOS and everyday apps that bring AI capabilities smoothly into daily work and family life.</p>
+      </div>
+      <div class="grid">
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/freesky" target="_blank" rel="noreferrer">freesky</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.freesky">Native macOS background Computer Use engine giving any AI agent safe, focus-free desktop control.</p>
+          <div class="card-tags">
+            <span class="card-tag">Swift</span>
+            <span class="card-tag">macOS</span>
+          </div>
+        </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/shuttle" target="_blank" rel="noreferrer">shuttle</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.shuttle">Local-first Rust daemon dispatching GitHub Issues and PRs to coding agents through a recoverable queue and draft PRs.</p>
-        <div class="card-tags">
-          <span class="card-tag">Rust</span>
-          <span class="card-tag">Agent</span>
-        </div>
-      </article>
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/verba" target="_blank" rel="noreferrer">verba</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.verba">Local-first macOS live bilingual subtitles and structured meeting notes powered by Loom.</p>
+          <div class="card-tags">
+            <span class="card-tag">Rust</span>
+            <span class="card-tag">macOS</span>
+          </div>
+        </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/harness-swarm" target="_blank" rel="noreferrer">harness-swarm</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.harnessSwarm">CLI and Codex plugin dispatching 9 coding harnesses into isolated Git worktrees with unified session history and rules/skills sync.</p>
-        <div class="card-tags">
-          <span class="card-tag">TypeScript</span>
-          <span class="card-tag">MCP</span>
-        </div>
-      </article>
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/sprout" target="_blank" rel="noreferrer">sprout</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.sprout">Offline-first baby care journal and multimodal AI companion built for real family life.</p>
+          <div class="card-tags">
+            <span class="card-tag">WeChat</span>
+            <span class="card-tag">Rust</span>
+          </div>
+        </article>
+      </div>
+      <div class="pillar-more">
+        <span class="pillar-more-label" data-i18n-key="index.pillar.moreLabel">More &amp; Deep-Dives:</span>
+        <a href="https://github.com/xdlkc/gloss" target="_blank" rel="noreferrer">gloss ↗</a>
+        <a href="https://github.com/xdlkc/stillpin" target="_blank" rel="noreferrer">stillpin ↗</a>
+        <a href="https://github.com/xdlkc/vestige" target="_blank" rel="noreferrer">vestige ↗</a>
+        <a href="https://github.com/xdlkc/scribeleaf" target="_blank" rel="noreferrer">scribeleaf ↗</a>
+        <a class="pillar-more-memo" href="<%- url_for('/sprout-agent-harness/') %>"><span data-i18n-key="index.pillar.memo.sprout">Sprout Architecture Note</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/sillage" target="_blank" rel="noreferrer">sillage</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
+    <div class="project-pillar">
+      <div class="pillar-head">
+        <div class="pillar-title-row">
+          <span class="pillar-index">03</span>
+          <h3 data-i18n-key="index.pillar.03.title">Workflows, Verification &amp; Research</h3>
         </div>
-        <p class="card-desc" data-i18n-key="index.project.sillage">Zero-dependency Python CLI for text-only model fingerprinting and SHA-256 committed blind model-family identification across LLM gateways.</p>
-        <div class="card-tags">
-          <span class="card-tag">Python</span>
-          <span class="card-tag">Eval</span>
-        </div>
-      </article>
+        <p class="pillar-desc" data-i18n-key="index.pillar.03.desc">Decoupled task verification, reusable agent skills, and empirical methods for auditing models and harnesses.</p>
+      </div>
+      <div class="grid">
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/trestle" target="_blank" rel="noreferrer">trestle</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.trestle">Local-first task workbench keeping specs, handoffs, and verification receipts decoupled from codebases.</p>
+          <div class="card-tags">
+            <span class="card-tag">Rust</span>
+            <span class="card-tag">Verification</span>
+          </div>
+        </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/stillpin" target="_blank" rel="noreferrer">stillpin</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.stillpin">Native local macOS region capture, irreversible flattened annotation, and floating image pins built with Swift, AppKit, and ScreenCaptureKit.</p>
-        <div class="card-tags">
-          <span class="card-tag">Swift</span>
-          <span class="card-tag">macOS</span>
-        </div>
-      </article>
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/lstack" target="_blank" rel="noreferrer">lstack</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.lstack">Reusable Agent Skills and repository governance hooks shared across modern AI coding tools.</p>
+          <div class="card-tags">
+            <span class="card-tag">Skills</span>
+            <span class="card-tag">Workflow</span>
+          </div>
+        </article>
 
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/keel" target="_blank" rel="noreferrer">keel</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.keel">Local Google Compute Engine VM console with end-to-end Outline, Clash subscription, Prometheus, and Grafana observability tooling.</p>
-        <div class="card-tags">
-          <span class="card-tag">Python</span>
-          <span class="card-tag">GCP</span>
-        </div>
-      </article>
-
-      <article class="card card-project">
-        <div class="card-head">
-          <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/sprout" target="_blank" rel="noreferrer">sprout</a></h3>
-          <span class="card-ext-icon" aria-hidden="true">↗</span>
-        </div>
-        <p class="card-desc" data-i18n-key="index.project.sprout">Offline-first native WeChat first-year baby care journal with multi-family PostgreSQL RLS sync and a stateless Rust multimodal AI assistant.</p>
-        <div class="card-tags">
-          <span class="card-tag">Rust</span>
-          <span class="card-tag">Mini-Program</span>
-        </div>
-      </article>
+        <article class="card card-project">
+          <div class="card-head">
+            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/sillage" target="_blank" rel="noreferrer">sillage</a></h3>
+            <span class="card-ext-icon" aria-hidden="true">↗</span>
+          </div>
+          <p class="card-desc" data-i18n-key="index.project.sillage">Text fingerprinting and blind model-family verification for auditing unified LLM gateways.</p>
+          <div class="card-tags">
+            <span class="card-tag">Python</span>
+            <span class="card-tag">Eval</span>
+          </div>
+        </article>
+      </div>
+      <div class="pillar-more">
+        <span class="pillar-more-label" data-i18n-key="index.pillar.moreLabel">More &amp; Deep-Dives:</span>
+        <a href="https://github.com/xdlkc/SkillHub" target="_blank" rel="noreferrer">SkillHub ↗</a>
+        <a href="https://github.com/xdlkc/uncle-bob-harness" target="_blank" rel="noreferrer">uncle-bob-harness ↗</a>
+        <a href="https://github.com/xdlkc/AgentForge" target="_blank" rel="noreferrer">AgentForge ↗</a>
+        <a href="https://github.com/xdlkc/deepseek-harness-explained" target="_blank" rel="noreferrer">deepseek-harness-explained ↗</a>
+        <a class="pillar-more-memo" href="<%- url_for('/deepseek-harness/') %>"><span data-i18n-key="index.pillar.memo.deepseek">DeepSeek Harness Teardown</span> <span aria-hidden="true">→</span></a>
+        <a href="https://github.com/xdlkc/notebooklm-workflow" target="_blank" rel="noreferrer">notebooklm-workflow ↗</a>
+        <a class="pillar-more-memo" href="<%- url_for('/2026/05/11/ai-book-attendant-notebooklm-workflow/') %>"><span data-i18n-key="index.pillar.memo.notebooklm">AI Book Attendant</span> <span aria-hidden="true">→</span></a>
+        <a href="https://github.com/xdlkc/evan-llm-wiki" target="_blank" rel="noreferrer">evan-llm-wiki ↗</a>
+        <a class="pillar-more-memo" href="<%- url_for('/2026/04/11/karpathy-llm-wiki-deep-dive/') %>"><span data-i18n-key="index.pillar.memo.llmWiki">LLM Wiki Essay</span> <span aria-hidden="true">→</span></a>
+        <a class="pillar-more-memo" href="<%- url_for('/models/') %>"><span data-i18n-key="index.pillar.memo.models">Models Value Frontier</span> <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
   <section id="writing" class="section container">
     <div class="section-head">
-      <h2 data-i18n-key="index.latestWriting">Latest Writing</h2>
+      <h2 data-i18n-key="index.latestWriting">Selected Writing</h2>
       <a class="section-cta" href="<%- url_for('/archives/') %>" data-i18n-key="index.writing.all">View all articles →</a>
     </div>
     <div class="writing-grid">
-      <% posts.slice(0, 6).forEach((post) => {
+      <% writingPosts.forEach((post) => {
         const postDate = post.date ? (typeof date === 'function' ? date(post.date, 'YYYY-MM-DD') : String(post.date).slice(0, 10)) : '';
         const postTags = (post.tags && post.tags.length) ? post.tags.toArray().slice(0, 3) : [];
       %>
@@ -276,14 +384,17 @@ const summarize = (input, limit = 140) => {
     </div>
     <div class="about-grid">
       <article class="card about-bio-card">
-        <h3 data-i18n-key="index.aboutCard.role">AI Infra &amp; Agent Engineer</h3>
+        <h3 data-i18n-key="index.aboutCard.role">AI Agent Infrastructure &amp; Local-First Systems Engineer</h3>
         <p data-i18n-key="index.aboutCard.bio">
-          Software engineer based in Beijing working on AI infrastructure and Agent platforms. Outside work, I enjoy exploring AI-native workflows and building local-first developer tools and native macOS apps.
+          Software engineer in Beijing building local-first AI agent runtimes, an agent-first systems language, and native macOS tools. Previously built large-scale Java backend systems; now focused on verifiable agent delivery and empirical model evaluation.
         </p>
-        <div class="card-tags">
-          <span class="card-tag">AI Infra</span>
-          <span class="card-tag">Agent Tooling</span>
-          <span class="card-tag">macOS</span>
+        <div class="about-bio-footer">
+          <div class="card-tags">
+            <span class="card-tag">Agent Infra</span>
+            <span class="card-tag">Local-First</span>
+            <span class="card-tag">Rust · Swift</span>
+          </div>
+          <a class="about-more-link" href="<%- url_for('/about/') %>"><span data-i18n-key="index.aboutCard.more">Read full profile</span> <span aria-hidden="true">→</span></a>
         </div>
       </article>
 
@@ -297,6 +408,10 @@ const summarize = (input, limit = 140) => {
           <a class="contact-row" href="https://github.com/xdlkc" target="_blank" rel="noreferrer">
             <span class="contact-label">GitHub</span>
             <span class="contact-value">@xdlkc ↗</span>
+          </a>
+          <a class="contact-row" href="<%- url_for('/models/') %>">
+            <span class="contact-label" data-i18n-key="index.contactCard.modelsLabel">Models</span>
+            <span class="contact-value" data-i18n-key="index.contactCard.modelsValue">Value Frontier →</span>
           </a>
           <a class="contact-row" href="<%- url_for('/rss.xml') %>">
             <span class="contact-label">RSS</span>
