@@ -7,43 +7,45 @@ function read(relativePath) {
   return fs.readFileSync(path.join(__dirname, '..', relativePath), 'utf8');
 }
 
-test('P0-3: shared header partial defines all 8 nav items, hooks, and active state', () => {
+test('the shared masthead links to the site sections and provides search, theme and language controls', () => {
   const header = read('themes/evan/layout/_partial/header.ejs');
-
-  assert.match(header, /data-i18n-key="nav\.archives"/);
-  assert.match(header, /data-i18n-key="nav\.news"/);
-  assert.match(header, /data-i18n-key="nav\.about"/);
-  assert.match(header, /aria-label="RSS"/);
+  for (const destination of ['/archives/', '/#projects', '/news/', '/about/']) {
+    assert.ok(header.includes(`url_for('${destination}')`));
+  }
   assert.match(header, /data-site-search-trigger/);
   assert.match(header, /data-theme-toggle/);
-  assert.match(header, /data-shortcut-help-trigger/);
-  assert.match(header, /data-lang-toggle/);
-  assert.match(header, /class="is-active" aria-current="page"/);
-
-  const pages = [
-    'themes/evan/layout/index.ejs',
-    'themes/evan/layout/post.ejs',
-    'themes/evan/layout/archive.ejs',
-    'themes/evan/layout/page.ejs',
-    'themes/evan/layout/news.ejs',
-  ];
-
-  pages.forEach((file) => {
-    const content = read(file);
-    assert.match(content, /partial\(['"]_partial\/header['"]/, `${file} should include _partial/header`);
-  });
+  assert.match(header, /_partial\/language-switch/);
+  assert.match(header, /aria-current="page"/);
+  for (const page of ['index', 'post', 'archive', 'page', 'news', 'news-detail', 'models', 'model-detail', '404']) {
+    assert.ok(read(`themes/evan/layout/${page}.ejs`).includes("partial('_partial/header'"));
+  }
 });
 
-test('P1-1: homepage uses 3-column desktop grid, 6 news items, styled CTA, and URL-free excerpts', () => {
-  const index = read('themes/evan/layout/index.ejs');
-  const css = read('themes/evan/source/css/style.css');
-
-  assert.match(css, /\.grid\s*\{[^}]*grid-template-columns:\s*repeat\(3,\s*minmax\(0,\s*1fr\)\)/s);
-  assert.match(index, /latest_news\(6\)/);
-  assert.match(index, /class="section-cta"/);
-  assert.match(css, /\.section-cta\s*\{[^}]*border-radius:\s*999px/s);
-  assert.match(index, /post\.description \|\| post\.excerpt \|\| post\.content/);
-  assert.match(index, /https\?:\\\/\\\//);
+test('the homepage links its featured essay, timeline, latest news and ranked models to real routes', () => {
+  const ejs = require('ejs');
+  const { JSDOM } = require('jsdom');
+  const terms = names => ({ toArray: () => names.map(name => ({ name })) });
+  const post = (slug, day, categories = []) => ({
+    slug, path: slug + '/', title: slug, date: new Date(2026, 0, day),
+    description: 'A source-backed excerpt.', content: slug,
+    tags: terms([]), categories: terms(categories)
+  });
+  const posts = [post('translation', 4, ['翻译']), post('news-midday-summary-test', 3), post('lead', 2), post('previous', 1)];
+  const html = ejs.render(read('themes/evan/layout/index.ejs'), {
+    page: { current: 1 }, site: {
+      posts: { sort: () => ({ toArray: () => posts }) }, data: { projects: [] },
+      modelBoard: { ranked: [{ model: 'Ranked model', rank: 1, slug: 'ranked-model' }] }
+    }, config: { author: 'Evan Zhang' }, partial: () => '', reading_time: () => 3,
+    url_for: path => '/' + path.replace(/^\/+/, ''), date: value => value.toISOString().slice(0, 10),
+    date_xml: value => value.toISOString(), latest_news: () => [{ title: 'News item' }],
+    news_detail_path: () => 'news/item/'
+  });
+  const doc = new JSDOM(html).window.document;
+  assert.equal(doc.querySelector('.featured-title a').getAttribute('href'), '/lead/');
+  assert.equal(doc.querySelector('.featured-action a').getAttribute('href'), '/lead/');
+  assert.deepEqual([...doc.querySelectorAll('.timeline-title a')].map(a => a.getAttribute('href')), ['/previous/']);
+  assert.equal(doc.querySelector('.news-title a').getAttribute('href'), '/news/item/');
+  assert.equal(doc.querySelector('.leaderboard-model').getAttribute('href'), '/models/ranked-model/');
 });
 
 test('P1-3: single-column static pages center and balance content width when no TOC is present', () => {

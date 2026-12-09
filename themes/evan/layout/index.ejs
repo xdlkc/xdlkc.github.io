@@ -1,55 +1,24 @@
-<%
-const posts = (site && site.posts)
-  ? site.posts.sort('date', -1).toArray()
-  : (page.posts ? page.posts.toArray() : []);
-const isDigestPost = (post) => /^news-midday-summary-/.test(String((post && post.slug) || ''));
-const toCategoryNames = (post) => {
-  const raw = post && post.categories;
-  const arr = raw && typeof raw.toArray === 'function' ? raw.toArray() : (Array.isArray(raw) ? raw : []);
-  return arr.map((c) => String((c && c.name) || c || '').trim()).filter(Boolean);
-};
-const toTagNames = (post) => {
-  const raw = post && post.tags;
-  const arr = raw && typeof raw.toArray === 'function' ? raw.toArray() : (Array.isArray(raw) ? raw : []);
-  return arr.map((t) => String((t && t.name) || t || '').trim()).filter(Boolean);
-};
-const isTranslationPost = (post) => {
-  const cats = toCategoryNames(post);
-  const tags = toTagNames(post);
-  return cats.includes('翻译') || tags.includes('中文翻译') || tags.includes('Translate');
-};
-const nonDigestPosts = posts.filter((p) => !isDigestPost(p));
-const originalPosts = nonDigestPosts.filter((p) => !isTranslationPost(p));
-const latestPost = originalPosts[0] || nonDigestPosts[0] || posts[0];
-
-const flagshipSlugs = [
-  'deepseek-harness-deep-dive',
-  'sprout-wechat-baby-care-agent-harness',
-  'all-code-is-slop-agent-harness-pyramid',
-  'ai-book-attendant-notebooklm-workflow',
-  'karpathy-llm-wiki-deep-dive',
-  'openclaw-agent-architecture-tech-memo',
-];
-const flagshipSet = new Set(flagshipSlugs);
-const flagshipCutoff = new Date('2026-12-01T00:00:00Z').getTime();
-const newerOriginalPosts = originalPosts.filter((p) => {
-  if (flagshipSet.has(p.slug)) return false;
-  const t = p.date ? new Date(p.date).getTime() : 0;
-  return t >= flagshipCutoff;
-});
-const flagshipPosts = originalPosts.filter((p) => flagshipSet.has(p.slug));
-const fallbackOriginalPosts = originalPosts.filter((p) => {
-  if (flagshipSet.has(p.slug)) return false;
-  const t = p.date ? new Date(p.date).getTime() : 0;
-  return t < flagshipCutoff;
-});
-const writingSeed = [...newerOriginalPosts, ...flagshipPosts, ...fallbackOriginalPosts];
-const writingSeedIds = new Set(writingSeed.map((p) => p.slug || p.path));
-const writingPosts = [
-  ...writingSeed,
-  ...nonDigestPosts.filter((p) => !writingSeedIds.has(p.slug || p.path)),
-].slice(0, 6);
-
+<% if (page.current > 1) { %>
+  <%- partial('archive') %>
+<% } else {
+const essays = site.posts.sort('date', -1).toArray().filter(post => !/^news-midday-summary-/.test(post.slug));
+const original = essays.filter(post =>
+  !post.categories.toArray().some(category => category.name === '翻译') &&
+  !post.tags.toArray().some(tag => ['中文翻译', 'Translate'].includes(tag.name))
+);
+const picks = new Set([
+  'sprout-wechat-baby-care-agent-harness', 'all-code-is-slop-agent-harness-pyramid',
+  'deepseek-harness-deep-dive', 'ai-book-attendant-notebooklm-workflow',
+  'karpathy-llm-wiki-deep-dive', 'openclaw-agent-architecture-tech-memo'
+]);
+const featured = original[0] || essays[0];
+const remaining = original.filter(post => post !== featured);
+const timeline = [
+  ...remaining.filter(post => picks.has(post.slug)),
+  ...remaining.filter(post => !picks.has(post.slug))
+].slice(0, 6).sort((a, b) => b.date - a.date);
+const news = latest_news();
+const board = site.modelBoard;
 const summarize = (input, limit = 140) => {
   const plain = String(input || '')
     .replace(/<[^>]+>/g, ' ')
@@ -61,368 +30,133 @@ const summarize = (input, limit = 140) => {
   return plain.length > limit ? `${plain.slice(0, limit).trim()}...` : plain;
 };
 %>
-<header class="hero">
-  <%- partial('_partial/header', { navClass: 'nav container', activeSection: 'home' }) %>
+<%- partial('_partial/header') %>
 
-  <section class="hero-content container">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <p class="tag" data-i18n-key="index.hero.tag">AI AGENT INFRASTRUCTURE</p>
-        <h1><span data-i18n-key="index.hero.titleLine1">Hi, I'm Evan Zhang.</span><br /><span class="hero-title-muted" data-i18n-key="index.hero.titleLine2">AI Agent Infrastructure &amp; Local-First Systems Engineer.</span></h1>
-        <p class="subtitle" data-i18n-key="index.hero.subtitle">Building local-first AI agent runtimes, an agent-first systems language, and native macOS tools.</p>
-        <div class="actions">
-          <a class="btn primary" href="#writing" data-i18n-key="index.latestWriting">Selected Writing</a>
-          <a class="btn ghost" href="#projects" data-i18n-key="index.hero.systems">Systems</a>
-          <a class="btn ghost" href="<%- url_for('/models/') %>" data-i18n-key="index.hero.models">Models</a>
-          <a class="btn ghost" href="https://github.com/xdlkc" target="_blank" rel="noreferrer">GitHub ↗</a>
+<main id="main-content" class="page-column home-column" tabindex="-1">
+  <% if (featured) { const minutes = reading_time(featured.content); %>
+    <section class="featured-band" aria-label="Featured post">
+      <article class="featured-card" id="featured-card">
+        <svg class="featured-card-trace" aria-hidden="true">
+          <rect id="featured-trace-rect" x="0.5" y="0.5" rx="14" ry="14" fill="none" stroke="var(--hairline)" stroke-width="1"/>
+        </svg>
+        <div class="featured-meta">
+          <time datetime="<%= date_xml(featured.date) %>"><%= date(featured.date, 'YYYY-MM-DD') %></time>
+          <span data-en="<%= minutes %> min read" data-zh="预计阅读 <%= minutes %> 分钟"><%= minutes %> min read</span>
         </div>
-      </div>
-
-      <aside class="hero-panel">
-        <p class="hero-panel-eyebrow" data-i18n-key="index.profile.eyebrow">PROFILE</p>
-        <dl class="hero-profile-list">
-          <div class="hero-profile-row">
-            <dt class="hero-panel-label" data-i18n-key="index.profile.focusLabel">Focus</dt>
-            <dd data-i18n-key="index.profile.focusValue">Agent Runtime · Local-First</dd>
-          </div>
-          <div class="hero-profile-row">
-            <dt class="hero-panel-label" data-i18n-key="index.profile.stackLabel">Stack</dt>
-            <dd data-i18n-key="index.profile.stackValue">Rust · Swift · TypeScript · Python</dd>
-          </div>
-          <div class="hero-profile-row">
-            <dt class="hero-panel-label" data-i18n-key="index.profile.baseLabel">Base</dt>
-            <dd data-i18n-key="index.profile.baseValue">Beijing, China</dd>
-          </div>
-        </dl>
-        <% if (latestPost) { %>
-          <a class="hero-panel-latest" href="<%- url_for(latestPost.path) %>">
-            <span class="hero-panel-label" data-i18n-key="index.profile.latestLabel">Latest</span>
-            <span class="hero-panel-latest-title"><%= latestPost.title %> <span aria-hidden="true">→</span></span>
-          </a>
-        <% } %>
-      </aside>
-    </div>
-  </section>
-</header>
-
-<main id="main-content" tabindex="-1">
-  <section id="projects" class="section container">
-    <div class="section-head">
-      <h2 data-i18n-key="index.projects">Systems &amp; Tools</h2>
-      <a class="section-cta" href="https://github.com/xdlkc?tab=repositories" target="_blank" rel="noreferrer" data-i18n-key="index.projects.all">View all repos →</a>
-    </div>
-
-    <div class="ecosystem-strip" aria-label="Ecosystem architecture flow">
-      <span class="ecosystem-strip-label" data-i18n-key="index.ecosystem.label">Architecture</span>
-      <div class="ecosystem-flow">
-        <a class="ecosystem-node" href="https://github.com/xdlkc/trestle" target="_blank" rel="noreferrer">
-          <strong class="ecosystem-node-name">trestle</strong>
-          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.trestle">Task Lineage</span>
-        </a>
-        <span class="ecosystem-arrow" aria-hidden="true">→</span>
-        <a class="ecosystem-node" href="https://github.com/xdlkc/nexus" target="_blank" rel="noreferrer">
-          <strong class="ecosystem-node-name">nexus</strong>
-          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.nexus">Control Plane</span>
-        </a>
-        <span class="ecosystem-arrow" aria-hidden="true">→</span>
-        <div class="ecosystem-node ecosystem-node-group">
-          <span class="ecosystem-node-links">
-            <a href="https://github.com/xdlkc/freesky" target="_blank" rel="noreferrer">freesky</a>
-            <span aria-hidden="true">·</span>
-            <a href="https://github.com/xdlkc/verba" target="_blank" rel="noreferrer">verba</a>
-          </span>
-          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.apps">Native Apps</span>
+        <h1 class="featured-title"><a href="<%- url_for(featured.path) %>"><%= featured.title %></a></h1>
+        <div class="featured-action">
+          <a href="<%- url_for(featured.path) %>" class="read-more"><span class="read-more-text" data-en="Read More" data-zh="阅读全文">Read More</span></a>
         </div>
-        <span class="ecosystem-arrow" aria-hidden="true">→</span>
-        <div class="ecosystem-node ecosystem-node-group">
-          <span class="ecosystem-node-links">
-            <a href="https://github.com/xdlkc/loom" target="_blank" rel="noreferrer">loom</a>
-            <span aria-hidden="true">·</span>
-            <a href="https://github.com/xdlkc/vitro" target="_blank" rel="noreferrer">vitro</a>
-          </span>
-          <span class="ecosystem-node-role" data-i18n-key="index.ecosystem.substrate">Gateway · Language</span>
-        </div>
-      </div>
+      </article>
+    </section>
+  <% } %>
+
+  <section id="timeline" aria-labelledby="timeline-heading" data-language-section>
+    <div class="section-header">
+      <h2 class="section-heading" id="timeline-heading"><a href="<%- url_for('/archives/') %>" data-en="Timeline" data-zh="文章归档">Timeline</a></h2>
+      <%- partial('_partial/language-switch', { scope: 'timeline', label: 'Timeline language' }) %>
     </div>
-
-    <div class="project-pillar">
-      <div class="pillar-head">
-        <div class="pillar-title-row">
-          <span class="pillar-index">01</span>
-          <h3 data-i18n-key="index.pillar.01.title">Agent Runtime &amp; Language</h3>
-        </div>
-        <p class="pillar-desc" data-i18n-key="index.pillar.01.desc">Local-first foundations for orchestrating coding agents, unifying model inference, and making generated code verifiable.</p>
-      </div>
-      <div class="grid">
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/nexus" target="_blank" rel="noreferrer">nexus</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.nexus">Always-on AI agent control plane orchestrating isolated coding workers across chat and GitHub.</p>
-          <div class="card-tags">
-            <span class="card-tag">Rust</span>
-            <span class="card-tag">Agent</span>
-          </div>
-        </article>
-
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/loom" target="_blank" rel="noreferrer">loom</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.loom">Local-only unified model gateway with built-in trace observability powering downstream apps and agents.</p>
-          <div class="card-tags">
-            <span class="card-tag">Rust</span>
-            <span class="card-tag">Gateway</span>
-          </div>
-        </article>
-
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/vitro" target="_blank" rel="noreferrer">vitro</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.vitro">Agent-first systems programming language built around explicit side effects, contracts, and fast local verification.</p>
-          <div class="card-tags">
-            <span class="card-tag">Rust</span>
-            <span class="card-tag">Language</span>
-          </div>
-        </article>
-      </div>
-      <div class="pillar-more">
-        <span class="pillar-more-label" data-i18n-key="index.pillar.moreLabel">More &amp; Deep-Dives:</span>
-        <a href="https://github.com/xdlkc/harness-swarm" target="_blank" rel="noreferrer">harness-swarm ↗</a>
-        <a href="https://github.com/xdlkc/shuttle" target="_blank" rel="noreferrer">shuttle ↗</a>
-        <a href="https://github.com/xdlkc/mini-codex" target="_blank" rel="noreferrer">mini-codex ↗</a>
-        <a href="https://github.com/xdlkc/rock-marketplace" target="_blank" rel="noreferrer">rock-marketplace ↗</a>
-      </div>
-    </div>
-
-    <div class="project-pillar">
-      <div class="pillar-head">
-        <div class="pillar-title-row">
-          <span class="pillar-index">02</span>
-          <h3 data-i18n-key="index.pillar.02.title">Local-First Native Craft</h3>
-        </div>
-        <p class="pillar-desc" data-i18n-key="index.pillar.02.desc">Fast, privacy-respecting macOS and everyday apps that bring AI capabilities smoothly into daily work and family life.</p>
-      </div>
-      <div class="grid">
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/freesky" target="_blank" rel="noreferrer">freesky</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.freesky">Native macOS background Computer Use engine giving any AI agent safe, focus-free desktop control.</p>
-          <div class="card-tags">
-            <span class="card-tag">Swift</span>
-            <span class="card-tag">macOS</span>
-          </div>
-        </article>
-
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/verba" target="_blank" rel="noreferrer">verba</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.verba">Local-first macOS live bilingual subtitles and structured meeting notes powered by Loom.</p>
-          <div class="card-tags">
-            <span class="card-tag">Rust</span>
-            <span class="card-tag">macOS</span>
-          </div>
-        </article>
-
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/sprout" target="_blank" rel="noreferrer">sprout</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.sprout">Offline-first baby care journal and multimodal AI companion built for real family life.</p>
-          <div class="card-tags">
-            <span class="card-tag">WeChat</span>
-            <span class="card-tag">Rust</span>
-          </div>
-        </article>
-      </div>
-      <div class="pillar-more">
-        <span class="pillar-more-label" data-i18n-key="index.pillar.moreLabel">More &amp; Deep-Dives:</span>
-        <a href="https://github.com/xdlkc/gloss" target="_blank" rel="noreferrer">gloss ↗</a>
-        <a href="https://github.com/xdlkc/stillpin" target="_blank" rel="noreferrer">stillpin ↗</a>
-        <a href="https://github.com/xdlkc/vestige" target="_blank" rel="noreferrer">vestige ↗</a>
-        <a href="https://github.com/xdlkc/scribeleaf" target="_blank" rel="noreferrer">scribeleaf ↗</a>
-        <a class="pillar-more-memo" href="<%- url_for('/sprout-agent-harness/') %>"><span data-i18n-key="index.pillar.memo.sprout">Sprout Architecture Note</span> <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <div class="project-pillar">
-      <div class="pillar-head">
-        <div class="pillar-title-row">
-          <span class="pillar-index">03</span>
-          <h3 data-i18n-key="index.pillar.03.title">Workflows, Verification &amp; Research</h3>
-        </div>
-        <p class="pillar-desc" data-i18n-key="index.pillar.03.desc">Decoupled task verification, reusable agent skills, and empirical methods for auditing models and harnesses.</p>
-      </div>
-      <div class="grid">
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/trestle" target="_blank" rel="noreferrer">trestle</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.trestle">Local-first task workbench keeping specs, handoffs, and verification receipts decoupled from codebases.</p>
-          <div class="card-tags">
-            <span class="card-tag">Rust</span>
-            <span class="card-tag">Verification</span>
-          </div>
-        </article>
-
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/lstack" target="_blank" rel="noreferrer">lstack</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.lstack">Reusable Agent Skills and repository governance hooks shared across modern AI coding tools.</p>
-          <div class="card-tags">
-            <span class="card-tag">Skills</span>
-            <span class="card-tag">Workflow</span>
-          </div>
-        </article>
-
-        <article class="card card-project">
-          <div class="card-head">
-            <h3><a class="card-title-link card-link-stretched" href="https://github.com/xdlkc/sillage" target="_blank" rel="noreferrer">sillage</a></h3>
-            <span class="card-ext-icon" aria-hidden="true">↗</span>
-          </div>
-          <p class="card-desc" data-i18n-key="index.project.sillage">Text fingerprinting and blind model-family verification for auditing unified LLM gateways.</p>
-          <div class="card-tags">
-            <span class="card-tag">Python</span>
-            <span class="card-tag">Eval</span>
-          </div>
-        </article>
-      </div>
-      <div class="pillar-more">
-        <span class="pillar-more-label" data-i18n-key="index.pillar.moreLabel">More &amp; Deep-Dives:</span>
-        <a href="https://github.com/xdlkc/SkillHub" target="_blank" rel="noreferrer">SkillHub ↗</a>
-        <a href="https://github.com/xdlkc/uncle-bob-harness" target="_blank" rel="noreferrer">uncle-bob-harness ↗</a>
-        <a href="https://github.com/xdlkc/AgentForge" target="_blank" rel="noreferrer">AgentForge ↗</a>
-        <a href="https://github.com/xdlkc/deepseek-harness-explained" target="_blank" rel="noreferrer">deepseek-harness-explained ↗</a>
-        <a class="pillar-more-memo" href="<%- url_for('/deepseek-harness/') %>"><span data-i18n-key="index.pillar.memo.deepseek">DeepSeek Harness Teardown</span> <span aria-hidden="true">→</span></a>
-        <a href="https://github.com/xdlkc/notebooklm-workflow" target="_blank" rel="noreferrer">notebooklm-workflow ↗</a>
-        <a class="pillar-more-memo" href="<%- url_for('/2026/05/11/ai-book-attendant-notebooklm-workflow/') %>"><span data-i18n-key="index.pillar.memo.notebooklm">AI Book Attendant</span> <span aria-hidden="true">→</span></a>
-        <a href="https://github.com/xdlkc/evan-llm-wiki" target="_blank" rel="noreferrer">evan-llm-wiki ↗</a>
-        <a class="pillar-more-memo" href="<%- url_for('/2026/04/11/karpathy-llm-wiki-deep-dive/') %>"><span data-i18n-key="index.pillar.memo.llmWiki">LLM Wiki Essay</span> <span aria-hidden="true">→</span></a>
-        <a class="pillar-more-memo" href="<%- url_for('/models/') %>"><span data-i18n-key="index.pillar.memo.models">Models Value Frontier</span> <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="writing" class="section container">
-    <div class="section-head">
-      <h2 data-i18n-key="index.latestWriting">Selected Writing</h2>
-      <a class="section-cta" href="<%- url_for('/archives/') %>" data-i18n-key="index.writing.all">View all articles →</a>
-    </div>
-    <div class="writing-grid">
-      <% writingPosts.forEach((post) => {
-        const postDate = post.date ? (typeof date === 'function' ? date(post.date, 'YYYY-MM-DD') : String(post.date).slice(0, 10)) : '';
-        const postTags = (post.tags && post.tags.length) ? post.tags.toArray().slice(0, 3) : [];
-      %>
-        <article class="card card-post">
-          <% if (postDate) { %>
-            <div class="card-meta">
-              <time datetime="<%= postDate %>"><%= postDate %></time>
+    <div class="timeline-list" id="writing">
+      <% timeline.forEach(post => { %>
+        <article class="timeline-row">
+          <time class="timeline-date" datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'YYYY-MM-DD') %></time>
+          <div class="timeline-content">
+            <h3 class="timeline-title"><a href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
+            <p class="timeline-desc"><%= summarize(post.description || post.excerpt || post.content, 120) %></p>
+            <div class="timeline-action">
+              <a href="<%- url_for(post.path) %>" class="read-more"><span class="read-more-text" data-en="Read More" data-zh="阅读全文">Read More</span></a>
             </div>
-          <% } %>
-          <h3 class="card-title-clamp"><a class="card-title-link card-link-stretched" href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
-          <p class="card-desc card-desc-2"><%= summarize(post.description || post.excerpt || post.content, 120) %></p>
-          <% if (postTags.length) { %>
-            <div class="card-tags">
-              <% postTags.forEach((tag) => { %>
-                <span class="card-tag">#<%= tag.name %></span>
-              <% }) %>
-            </div>
-          <% } %>
+          </div>
+          <span class="timeline-row-rule" aria-hidden="true"></span>
         </article>
       <% }) %>
     </div>
   </section>
 
-  <%
-  const latestNews = (typeof latest_news === 'function' ? latest_news(6) : []);
-  const formatNewsTime = (iso) => {
-    if (!iso) return '';
-    const d = new Date(iso);
-    return Number.isFinite(d.getTime())
-      ? d.toLocaleDateString('zh-CN', { timeZone: 'Asia/Shanghai' })
-      : String(iso).slice(0, 10);
-  };
-  %>
-  <% if (latestNews.length) { %>
-    <section id="news" class="section container">
-      <div class="section-head">
-        <h2 data-i18n-key="index.news.latest">Latest News</h2>
-        <a class="section-cta" href="<%- url_for('/news/') %>" data-i18n-key="index.news.all">View all news →</a>
+  <section class="split-band" id="news" aria-label="Latest News and About" data-language-section>
+    <div class="split-half">
+      <div class="section-header section-header--compact">
+        <h2 class="section-heading"><a href="<%- url_for('/news/') %>" data-en="Latest News" data-zh="最新动态">Latest News</a></h2>
+        <%- partial('_partial/language-switch', { scope: 'news', label: 'News language' }) %>
       </div>
-      <div class="news-grid">
-        <% latestNews.forEach((n, idx) => {
-          const detailUrl = typeof news_detail_path === 'function' ? url_for(news_detail_path(n, idx)) : n.url;
-        %>
-          <article class="card card-news">
-            <div class="card-meta">
-              <time><%= formatNewsTime(n.publishedAt) %></time>
-              <% if (n.source) { %><span class="card-meta-sep" aria-hidden="true">·</span><span><%= n.source %></span><% } %>
-            </div>
-            <h3 class="card-title-clamp"><a class="card-title-link card-link-stretched" href="<%= detailUrl %>"><%= n.title %></a></h3>
-            <% if (n.summary) { %><p class="card-desc card-desc-2"><%= n.summary %></p><% } %>
-          </article>
+      <div class="news-body">
+        <% if (news.length) { %><span class="badge-new" data-en="New" data-zh="新动态">New</span><% } %>
+        <% news.forEach((item, index) => { %>
+          <p class="news-title"><a href="<%- url_for(news_detail_path(item, index)) %>" data-en="<%= item.originalTitle || item.title %>" data-zh="<%= item.title %>"><%= item.originalTitle || item.title %></a></p>
         <% }) %>
       </div>
-    </section>
-  <% } %>
-
-  <section id="about" class="section container">
-    <div class="section-head">
-      <h2 data-i18n-key="index.about">About</h2>
     </div>
-    <div class="about-grid">
-      <article class="card about-bio-card">
-        <h3 data-i18n-key="index.aboutCard.role">AI Agent Infrastructure &amp; Local-First Systems Engineer</h3>
-        <p data-i18n-key="index.aboutCard.bio">
-          Software engineer in Beijing building local-first AI agent runtimes, an agent-first systems language, and native macOS tools. Previously built large-scale Java backend systems; now focused on verifiable agent delivery and empirical model evaluation.
-        </p>
-        <div class="about-bio-footer">
-          <div class="card-tags">
-            <span class="card-tag">Agent Infra</span>
-            <span class="card-tag">Local-First</span>
-            <span class="card-tag">Rust · Swift</span>
+    <span class="split-divider" aria-hidden="true"></span>
+    <div class="split-half" id="about">
+      <div class="profile-body">
+        <h2 class="profile-name"><a href="<%- url_for('/about/') %>"><%= config.author %></a></h2>
+        <div class="profile-grid">
+          <div class="profile-col">
+            <div class="profile-item">
+              <span class="profile-label" data-en="Role" data-zh="角色">Role</span>
+              <span class="profile-value" data-en="AI Agent Infrastructure &amp; Local-First Systems" data-zh="AI Agent 基础设施与本地优先系统">AI Agent Infrastructure &amp; Local-First Systems</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label" data-en="Based in" data-zh="所在地">Based in</span>
+              <span class="profile-value" data-en="Beijing, China" data-zh="中国，北京">Beijing, China</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label" data-en="Email" data-zh="邮箱">Email</span>
+              <span class="profile-value"><a href="mailto:wimness@163.com">wimness@163.com</a></span>
+            </div>
           </div>
-          <a class="about-more-link" href="<%- url_for('/about/') %>"><span data-i18n-key="index.aboutCard.more">Read full profile</span> <span aria-hidden="true">→</span></a>
+          <div class="profile-col">
+            <div class="profile-item">
+              <span class="profile-label" data-en="Focus" data-zh="方向">Focus</span>
+              <span class="profile-value" data-en="Agent runtimes, native macOS tools" data-zh="Agent 运行时、原生 macOS 工具">Agent runtimes, native macOS tools</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">GitHub</span>
+              <span class="profile-value"><a href="https://github.com/xdlkc" target="_blank" rel="noopener noreferrer">@xdlkc</a></span>
+            </div>
+          </div>
         </div>
-      </article>
-
-      <article class="card about-contact-card">
-        <h3 data-i18n-key="index.contactCard.title">Find Me</h3>
-        <div class="contact-list">
-          <a class="contact-row" href="mailto:wimness@163.com">
-            <span class="contact-label" data-i18n-key="index.contactCard.emailLabel">Email</span>
-            <span class="contact-value">wimness@163.com ↗</span>
-          </a>
-          <a class="contact-row" href="https://github.com/xdlkc" target="_blank" rel="noreferrer">
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">@xdlkc ↗</span>
-          </a>
-          <a class="contact-row" href="<%- url_for('/models/') %>">
-            <span class="contact-label" data-i18n-key="index.contactCard.modelsLabel">Models</span>
-            <span class="contact-value" data-i18n-key="index.contactCard.modelsValue">Value Frontier →</span>
-          </a>
-          <a class="contact-row" href="<%- url_for('/rss.xml') %>">
-            <span class="contact-label">RSS</span>
-            <span class="contact-value">/rss.xml ↗</span>
-          </a>
-        </div>
-      </article>
+      </div>
     </div>
   </section>
-</main>
 
-<footer class="footer">
-  <p>© <%= new Date().getFullYear() %> <%= config.title %>. <span data-i18n-key="footer.copyright">All rights reserved.</span></p>
-</footer>
+  <section class="split-band projects-band" id="projects" aria-label="Open Source Projects and Leaderboard" data-language-section>
+    <div class="split-half">
+      <div class="section-header">
+        <h2 class="section-heading"><a href="https://github.com/xdlkc?tab=repositories" data-en="Open Source Projects" data-zh="开源项目">Open Source Projects</a></h2>
+        <%- partial('_partial/language-switch', { scope: 'projects', label: 'Projects language' }) %>
+      </div>
+      <div class="projects-list">
+        <% (site.data.projects || []).forEach((project, index) => { %>
+          <a id="project-<%= project.name %>" href="https://github.com/xdlkc/<%= project.name %>" target="_blank" rel="noopener noreferrer" class="project-row" style="--delay: <%= index * 50 %>ms">
+            <span class="project-badge" aria-hidden="true"><svg width="14" height="14"><use href="<%- url_for('/images/project-marks.svg') %>#<%= project.name %>"/></svg></span>
+            <div class="project-info">
+              <span class="project-name"><%= project.name %></span>
+              <p class="project-desc" data-en="<%= project.en %>" data-zh="<%= project.zh %>"><%= project.en %></p>
+            </div>
+          </a>
+        <% }) %>
+      </div>
+    </div>
+    <span class="split-divider" aria-hidden="true"></span>
+    <div class="split-half">
+      <div class="section-header">
+        <h2 class="section-heading"><a href="<%- url_for('/models/') %>" data-en="Leaderboard" data-zh="模型评测榜">Leaderboard</a></h2>
+      </div>
+      <div class="leaderboard-body">
+        <ol class="leaderboard-list">
+          <% board.ranked.slice(0, 5).forEach(model => { %>
+            <li class="leaderboard-row">
+              <span class="leaderboard-rank"><%= String(model.rank).padStart(2, '0') %></span>
+              <a class="leaderboard-model" href="<%- url_for('/models/' + model.slug + '/') %>"><%= model.model %></a>
+            </li>
+          <% }) %>
+        </ol>
+        <p class="leaderboard-note"><a href="<%- url_for('/models/') %>"><span data-en="Source: Models Leaderboard" data-zh="来源：模型评测榜">Source: Models Leaderboard</span><% if (board.latestUpdatedAt) { %>, <time><%= board.latestUpdatedAt %></time><% } %></a></p>
+      </div>
+    </div>
+  </section>
+  <%- partial('_partial/footer') %>
+</main>
+<script src="<%- url_for('/js/journal-motion.js') %>" defer></script>
+<% } %>

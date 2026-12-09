@@ -1,57 +1,46 @@
 <%
-const posts = site.posts.sort('date', -1).toArray();
-const grouped = {};
-posts.forEach((post) => {
+const posts = (page.posts || site.posts).sort('date', -1).toArray();
+const groups = new Map();
+posts.forEach(post => {
   const year = date(post.date, 'YYYY');
-  grouped[year] = grouped[year] || [];
-  grouped[year].push(post);
+  if (!groups.has(year)) groups.set(year, []);
+  groups.get(year).push(post);
 });
-const years = Object.keys(grouped).sort((a, b) => Number(b) - Number(a));
+const period = [page.year, page.month && String(page.month).padStart(2, '0'), page.day && String(page.day).padStart(2, '0')].filter(Boolean).join('-');
+const section = page.tag || page.category || period;
 %>
-<div class="archive-shell container">
-  <%- partial('_partial/header', { navClass: 'article-nav', activeSection: 'archives' }) %>
-
+<%- partial('_partial/header') %>
+<div class="archive-shell container page-column journal-interior">
   <header class="section-page-hero">
-    <p class="tag">ARCHIVES</p>
-    <div class="section-page-hero-row">
-      <div>
-        <h1 data-i18n-key="nav.archives">Archives</h1>
-        <p class="section-page-subtitle">
-          <span data-i18n-key="archive.totalPrefix">Total</span> <%= posts.length %> <span data-i18n-key="archive.totalSuffix">posts.</span>
-        </p>
-      </div>
-      <div class="section-page-stats">
-        <span class="section-stat-pill">
-          <strong><%= posts.length %></strong>
-          <span>Posts</span>
-        </span>
-        <span class="section-stat-pill">
-          <strong><%= years.length %></strong>
-          <span>Years</span>
-        </span>
-      </div>
-    </div>
+    <% if (section) { %>
+      <a class="timeline-date" href="<%- url_for('/archives/') %>" data-en="Archive" data-zh="归档">Archive</a>
+      <h1><%= section %></h1>
+    <% } else { %>
+      <h1 data-en="Archive" data-zh="文章归档">Archive</h1>
+    <% } %>
   </header>
-
-  <main id="main-content" tabindex="-1">
-    <section class="archive-card">
-      <% years.forEach((year) => { %>
-        <div class="archive-year">
-          <h2><%= year %></h2>
-          <div class="archive-items-list">
-            <% grouped[year].forEach((post) => { %>
-              <article class="archive-item">
-                <time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'MM-DD') %></time>
-                <a href="<%- url_for(post.path) %>"><%= post.title %></a>
-              </article>
-            <% }) %>
-          </div>
+  <main id="main-content" class="archive-card" tabindex="-1">
+    <% groups.forEach((items, year) => { %>
+      <section class="archive-year">
+        <h2><%= year %></h2>
+        <div class="archive-items-list">
+          <% items.forEach(post => { %>
+            <article class="archive-item">
+              <time class="timeline-date" datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'MM-DD') %></time>
+              <a class="timeline-title" href="<%- url_for(post.path) %>"><%= post.title %></a>
+            </article>
+          <% }) %>
         </div>
-      <% }) %>
-
-      <%- partial('_partial/hot-tags-cloud') %>
-    </section>
+      </section>
+    <% }) %>
+    <% if (page.total > 1) { %>
+      <nav class="archive-pages" aria-label="Archive pages">
+        <% if (page.prev) { %><a rel="prev" class="read-more" href="<%- url_for(page.prev_link) %>"><span class="read-more-text" data-en="Previous page" data-zh="上一页">Previous page</span></a><% } %>
+        <span class="timeline-date"><%= page.current %> / <%= page.total %></span>
+        <% if (page.next) { %><a rel="next" class="read-more" href="<%- url_for(page.next_link) %>"><span class="read-more-text" data-en="Next page" data-zh="下一页">Next page</span></a><% } %>
+      </nav>
+    <% } %>
+    <div id="tags"><%- partial('_partial/hot-tags-cloud') %></div>
   </main>
-
   <script src="<%- url_for('/js/archive-year-collapsible.js') %>" defer></script>
 </div>

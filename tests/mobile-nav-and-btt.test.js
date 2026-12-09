@@ -39,30 +39,17 @@ function buildNavDom() {
   </html>`, { url: 'https://example.com/' });
 }
 
-test('P2-1: header.ejs includes accessible mobile actions, drawer markup, and preserves all hooks', () => {
+test('the compact header keeps archive, profile, search, theme and language within reach', () => {
   const header = read('themes/evan/layout/_partial/header.ejs');
-  const layout = read('themes/evan/layout/layout.ejs');
-
-  assert.match(header, /data-mobile-nav/);
-  assert.match(header, /class="nav-mobile-actions"/);
-  assert.match(header, /data-mobile-nav-toggle/);
-  assert.match(header, /aria-expanded="false"/);
-  assert.match(header, /aria-controls="primary-nav-menu"/);
-  assert.match(header, /id="primary-nav-menu"[^>]*data-mobile-nav-menu/);
-
-  // Existing selectors & i18n hooks preserved
-  assert.match(header, /data-i18n-key="nav\.archives"/);
-  assert.match(header, /data-i18n-key="nav\.news"/);
-  assert.match(header, /data-i18n-key="nav\.about"/);
-  assert.match(header, /aria-label="RSS"/);
+  const css = read('themes/evan/source/css/journal.css');
+  assert.match(header, /aria-label="Primary"/);
+  assert.match(header, /data-nav="archive"/);
+  assert.match(header, /data-nav="about"/);
   assert.match(header, /data-site-search-trigger/);
   assert.match(header, /data-theme-toggle/);
-  assert.match(header, /data-shortcut-help-trigger/);
-  assert.match(header, /data-lang-toggle/);
-
-  // layout.ejs loads and initializes mobile-nav.js
-  assert.match(layout, /\/js\/mobile-nav\.js/);
-  assert.match(layout, /window\.MobileNav\s*&&\s*window\.MobileNav\.initMobileNav/);
+  assert.match(header, /_partial\/language-switch/);
+  assert.match(css, /@media \(max-width: 600px\)/);
+  assert.doesNotMatch(css, /\.nav-link\[data-nav="(?:archive|about)"\][^{]*\{\s*display: none/);
 });
 
 test('P2-1: MobileNav toggles open/closed and closes on Escape, outside click, nav link, search, and resize', () => {

@@ -37,8 +37,8 @@ const evaluatedBenchmarks = benchmarks.filter(
 
 <link rel="stylesheet" href="<%- url_for('/css/models-board.css') %>" />
 
-<article class="article-shell models-shell container" data-model-detail data-usd-to-cny="<%= rate %>">
-  <%- partial('_partial/header', { navClass: 'article-nav', activeSection: 'models' }) %>
+<%- partial('_partial/header') %>
+<article class="article-shell models-shell container page-column journal-interior" data-model-detail data-usd-to-cny="<%= rate %>">
 
   <nav class="model-detail-breadcrumb" aria-label="Breadcrumb">
     <a href="<%- url_for('/models/') %>">← <span data-i18n-key="models.detail.back">Back to Leaderboard</span></a>

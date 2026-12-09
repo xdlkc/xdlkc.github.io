@@ -27,8 +27,8 @@ const fmtCny = (usd) => {
 
 <link rel="stylesheet" href="<%- url_for('/css/models-board.css') %>" />
 
-<article class="article-shell models-shell container">
-  <%- partial('_partial/header', { navClass: 'article-nav', activeSection: 'models' }) %>
+<%- partial('_partial/header') %>
+<article class="article-shell models-shell container page-column journal-interior">
 
   <header class="models-hero">
     <p class="tag" data-i18n-key="models.tag">BENCHMARKS</p>

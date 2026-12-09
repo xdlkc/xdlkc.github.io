@@ -34,7 +34,7 @@
 
 <% if (tags.length > 0) { %>
   <div class="hot-tags-cloud">
-    <h3><%= __('Hot Tags') %></h3>
+    <h3 data-en="Hot Tags" data-zh="热门标签">Hot Tags</h3>
     <div class="tags-cloud">
       <% tags.forEach((tag) => { %>
         <% const size = calculateTagSize(tag.posts.length); %>

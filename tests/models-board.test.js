@@ -332,10 +332,9 @@ test('UI controller: 3 views, currency toggle, domestic/open/provider/search fil
   assert.equal(getVisibleModels()[0], sweSortedDesc[sweSortedDesc.length - 1].model);
 });
 
-test('Navbar & i18n: header includes Models link and all models.ejs + model-detail.ejs i18n keys exist in LangToggle.DICT', () => {
-  const header = read('themes/evan/layout/_partial/header.ejs');
-  assert.match(header, /data-i18n-key="nav\.models"/);
-  assert.match(header, /_rawPath\.startsWith\('models\/'\)/);
+test('the homepage and inner-page footer link to the leaderboard and its translations exist', () => {
+  assert.match(read('themes/evan/layout/index.ejs'), /url_for\('\/models\/'\)/);
+  assert.match(read('themes/evan/layout/_partial/footer.ejs'), /data-i18n-key="nav\.models"/);
 
   const templates = [
     read('themes/evan/layout/models.ejs'),

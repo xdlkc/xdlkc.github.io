@@ -33,6 +33,7 @@ function normalizePost(post) {
     title,
     path,
     tags: normalizeTags(post.tags),
+    categories: normalizeTags(post.categories),
     date: toDateString(post.date || post.updated),
     excerpt: typeof post.excerpt === 'string' ? post.excerpt : '',
     content: typeof post.content === 'string' ? post.content : ''
@@ -41,9 +42,16 @@ function normalizePost(post) {
 
 hexo.extend.generator.register('search-index', function (locals) {
   const posts = locals && locals.posts ? locals.posts.toArray() : [];
+  const projects = (locals?.data?.projects || []).map(project => ({
+    title: project.name,
+    path: '#project-' + project.name,
+    categories: ['Projects', '开源项目'],
+    excerpt: project.en + ' ' + project.zh
+  }));
   const data = posts
     .map(normalizePost)
-    .filter(Boolean);
+    .filter(Boolean)
+    .concat(projects);
 
   return {
     path: 'search.json',

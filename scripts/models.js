@@ -611,11 +611,16 @@ function buildModelsPayload(
 }
 
 if (typeof hexo !== 'undefined' && hexo.extend && hexo.extend.generator) {
-  hexo.extend.generator.register('models-leaderboard', function () {
-    const benchmarksDir = path.join(this.source_dir, '_data', 'benchmarks');
-    const catalogPath = path.join(this.source_dir, '_data', 'models-catalog.json');
-    const newsPath = path.join(this.source_dir, '_data', 'news.json');
-    const modelsData = buildModelsPayload(benchmarksDir, { catalogPath, newsPath });
+  hexo.locals.set('modelBoard', () => {
+    const dataDir = path.join(hexo.source_dir, '_data');
+    return buildModelsPayload(path.join(dataDir, 'benchmarks'), {
+      catalogPath: path.join(dataDir, 'models-catalog.json'),
+      newsPath: path.join(dataDir, 'news.json')
+    });
+  });
+
+  hexo.extend.generator.register('models-leaderboard', function (locals) {
+    const modelsData = locals.modelBoard;
 
     // Strip relatedNews from main index payload to keep embedded JSON lean
     const boardPayload = {
