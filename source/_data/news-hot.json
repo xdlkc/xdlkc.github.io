@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 113.8,
+    "heatScore": 87.3,
     "sourceCount": 2,
     "latestAt": "2026-12-09T18:48:38.000Z",
     "summary": "美国众议院正就临时拨款法案进行投票，料将获得通过，为联邦政府大部分部门提供资金至2027年3月19日，以避免政府停摆。该法案通过后还需参议院批准，随后提交总统特朗普签署。",
@@ -34,8 +34,59 @@
     ]
   },
   {
-    "id": "hot-d49cdcdb",
+    "id": "hot-2d686bac",
     "rank": 2,
+    "title": "Cisco Secure Email Gateway 曝未认证 root RCE 漏洞，正被在野利用",
+    "industry": "工程与开源",
+    "topics": [
+      "网络安全",
+      "漏洞预警",
+      "开源生态",
+      "研发效能"
+    ],
+    "heatScore": 73.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T00:10:33.000Z",
+    "summary": "Cisco 发布安全公告，确认 Secure Email Gateway 存在无需身份验证的 root 级远程代码执行漏洞，且已被在野利用。官方公告编号为 cisco-sa-esa-code-inj-8zUTerfW，该话题在 Hacker News 引发较多讨论。",
+    "items": [
+      {
+        "id": "aihot-20261210-hacker-news-top-af340481",
+        "title": "Cisco Secure Email Gateway 曝未认证 root RCE 漏洞，正被在野利用",
+        "source": "Hacker News Top",
+        "publishedAt": "2026-12-10T00:10:33.000Z",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "score": 82
+      }
+    ]
+  },
+  {
+    "id": "hot-c7071bcf",
+    "rank": 3,
+    "title": "零信任遥测：防御可观测性管道上的 AI 驱动投毒攻击",
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "安全",
+      "开源生态"
+    ],
+    "heatScore": 69.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T00:30:00.000Z",
+    "summary": "CNCF 博客详解零信任遥测方法，用于阻止针对可观测性管道的 AI 驱动投毒攻击，内容源自 KubeCon + CloudNativeCon 北美 2026 大会（盐湖城）的演讲。可观测性管道的完整性是云原生安全中常被忽视的一环。",
+    "items": [
+      {
+        "id": "aihot-20261210-cncf-blog-fdb2b02a",
+        "title": "零信任遥测：防御可观测性管道上的 AI 驱动投毒攻击",
+        "source": "CNCF Blog",
+        "publishedAt": "2026-12-10T00:30:00.000Z",
+        "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+        "score": 73
+      }
+    ]
+  },
+  {
+    "id": "hot-d49cdcdb",
+    "rank": 4,
     "title": "Amazon Bedrock AgentCore payments 推出：让智能体在对话中安全完成购物支付",
     "industry": "AI",
     "topics": [
@@ -44,7 +95,7 @@
       "基础设施",
       "Agent 智能体"
     ],
-    "heatScore": 88.3,
+    "heatScore": 67.7,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:59:42.000Z",
     "summary": "Amazon Bedrock AgentCore payments 推出，为购物智能体带来代理结账能力，通过一个 API 即可接入 Stripe、PayPal 和 Amazon Pay。该功能提供托管买家审批、签名授权与内置可观测性，让智能体在同一对话内即可完成购买。",
@@ -69,7 +120,7 @@
   },
   {
     "id": "hot-ad1eda79",
-    "rank": 3,
+    "rank": 5,
     "title": "美联储与FOMC发布12月8-9日议息会议经济预测",
     "industry": "金融与政策",
     "topics": [
@@ -78,7 +129,7 @@
       "政府动态",
       "宏观"
     ],
-    "heatScore": 87.2,
+    "heatScore": 66.9,
     "sourceCount": 1,
     "latestAt": "2026-12-09T19:00:00.000Z",
     "summary": "美联储理事会与联邦公开市场委员会（FOMC）发布12月8-9日议息会议的经济预测，公布委员会对经济前景的最新官方预期。该文件是美联储例行披露的官方经济判断，为市场研判未来货币政策走向提供直接依据。",
@@ -95,7 +146,7 @@
   },
   {
     "id": "hot-70065544",
-    "rank": 4,
+    "rank": 6,
     "title": "美光科技日内涨幅扩大至11%，报739.65美元/股",
     "industry": "金融与政策",
     "topics": [
@@ -104,7 +155,7 @@
       "市场动态",
       "A股"
     ],
-    "heatScore": 82.7,
+    "heatScore": 63.4,
     "sourceCount": 1,
     "latestAt": "2026-12-09T16:24:20.000Z",
     "summary": "美光科技日内涨幅扩大至11%，报739.65美元/股。消息面上，公司因接受美国《芯片与科学法案》补贴而受的前两年股票回购限制于今日到期，董事会10月已将回购授权额度上调至351.6亿美元。公司年报同时提示，12月9日后回购仍须遵守补贴协议规定的财务条件，并非所有回购限制完全解除。",
@@ -128,8 +179,34 @@
     ]
   },
   {
+    "id": "hot-27a71b8e",
+    "rank": 7,
+    "title": "Cloudflare 开源新版 security-audit 安全审计技能",
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "安全",
+      "云原生",
+      "研发效能"
+    ],
+    "heatScore": 63.1,
+    "sourceCount": 1,
+    "latestAt": "2026-12-09T20:27:24.000Z",
+    "summary": "Cloudflare 开源了新版 security-audit 安全审计技能，能够发现其他开源工具遗漏的漏洞。该技能可运行于任意现代前沿模型，其规则沉淀自 Cloudflare 大规模漏洞挖掘中已发现和曾遗漏的问题经验。",
+    "items": [
+      {
+        "id": "aihot-20261209-cloudflare-blog-e0c66d05",
+        "title": "Cloudflare 开源新版 security-audit 安全审计技能",
+        "source": "Cloudflare Blog",
+        "publishedAt": "2026-12-09T20:27:24.000Z",
+        "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+        "score": 76
+      }
+    ]
+  },
+  {
     "id": "hot-7d1ced3c",
-    "rank": 5,
+    "rank": 8,
     "title": "Google 在 Gemini 商业智能体中接入 Claude 和 OpenAI 竞争模型，同时推出可作 AI 队友的 Minis",
     "industry": "AI",
     "topics": [
@@ -138,7 +215,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 81.9,
+    "heatScore": 62.8,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:59:47.000Z",
     "summary": "Google 正向全球企业推出 Gemini 商业智能体，除自家模型外还可调用 Anthropic 的 Claude 和 OpenAI 模型。新发布的 Minis 定位为 AI 队友，将拥有自己独立的企业邮箱地址。",
@@ -154,8 +231,60 @@
     ]
   },
   {
+    "id": "hot-5b167247",
+    "rank": 9,
+    "title": "OpenAI 携手 Moonshot 推出更早干预措施，预防暴力相关危害",
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "产品动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 62.3,
+    "sourceCount": 1,
+    "latestAt": "2026-12-09T18:00:00.000Z",
+    "summary": "OpenAI 与 Moonshot 达成合作，在 ChatGPT 中引入更早的干预机制，帮助预防暴力相关危害。具体措施包括对话内警告和临时暂停账号，以强化 ChatGPT 的安全防护。",
+    "items": [
+      {
+        "id": "aihot-20261209-openai-news-c6146eda",
+        "title": "OpenAI 携手 Moonshot 推出更早干预措施，预防暴力相关危害",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "score": 84
+      }
+    ]
+  },
+  {
+    "id": "hot-3c03634e",
+    "rank": 10,
+    "title": "GitHub 发布 2026 年 11 月可用性报告：全月 5 起事故致服务性能下降",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "行业动态",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "heatScore": 61.8,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T01:36:41.000Z",
+    "summary": "GitHub 发布 2026 年 11 月可用性报告，披露当月共发生 5 起事故，导致 GitHub 多项服务出现性能下降。这是 GitHub 按月发布的官方可用性披露。",
+    "items": [
+      {
+        "id": "aihot-20261210-github-ai-1172e64f",
+        "title": "GitHub 发布 2026 年 11 月可用性报告：全月 5 起事故致服务性能下降",
+        "source": "GitHub Blog · AI & ML",
+        "publishedAt": "2026-12-10T01:36:41.000Z",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "score": 55
+      }
+    ]
+  },
+  {
     "id": "hot-1957e782",
-    "rank": 6,
+    "rank": 11,
     "title": "美联储料周三加息并释放2027年继续加息信号",
     "industry": "金融与政策",
     "topics": [
@@ -164,7 +293,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 80.3,
+    "heatScore": 61.6,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:20:09.000Z",
     "summary": "美联储预计将于周三进行年内第二次加息，市场关注央行将如何表明为遏制顽固通胀利率还需升到多高。主席凯文·沃什既要向日益担忧物价的美国民众解释政策思路，也需应对仍要求降低借贷成本的总统。FHN Financial高级经济学家Sophia Kearney-Lederman就此讨论美联储至2027年的政策路径。",
@@ -181,7 +310,7 @@
   },
   {
     "id": "hot-d22c24a6",
-    "rank": 7,
+    "rank": 12,
     "title": "OpenAI 称内部模型算力驱动的性能跃升解锁“令人兴奋的前沿能力”",
     "industry": "AI",
     "topics": [
@@ -190,7 +319,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 79.8,
+    "heatScore": 61.2,
     "sourceCount": 1,
     "latestAt": "2026-12-09T18:51:07.000Z",
     "summary": "OpenAI 训练的内部 AI 模型可在流体力学、结构力学和机器人学仿真中自主优化工程设计，推理时间更长时其在未见任务上的平均分从 0.26 翻倍至 0.52。OpenAI 认为这一算力驱动的提升有望为其下一代模型解锁前沿能力。",
@@ -207,7 +336,7 @@
   },
   {
     "id": "hot-d8d46864",
-    "rank": 8,
+    "rank": 13,
     "title": "城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱",
     "industry": "金融与政策",
     "topics": [
@@ -216,7 +345,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 79.8,
+    "heatScore": 61.2,
     "sourceCount": 1,
     "latestAt": "2026-12-09T18:50:37.000Z",
     "summary": "城堡证券研究显示，随着AI服务价格大幅下跌，使用量激增并未转化为更高支出，杰文斯悖论效应或在减弱，AI研发企业盈利能力受到质疑。以每词元（token）成本衡量，AI执行任务的价格自7月下旬以来下降47%，使用量激增89%，价格降幅抵消用量增长，整体AI支出基本持平。该研究由城堡证券宏观策略主管Frank Flight与企业支出平台Ramp联合开展。",
@@ -233,7 +362,7 @@
   },
   {
     "id": "hot-b82fcac7",
-    "rank": 9,
+    "rank": 14,
     "title": "摩根大通官宣成立AI Market Lab，开发基础模型预测资产价格",
     "industry": "金融与政策",
     "topics": [
@@ -242,7 +371,7 @@
       "海外市场",
       "A股"
     ],
-    "heatScore": 79.3,
+    "heatScore": 60.8,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:38:03.000Z",
     "summary": "摩根大通宣布成立名为AI Market Lab的人工智能实验室，旨在开发能从海量金融市场数据中学习的\"基础模型\"（Foundation Models），用于预测资产价格走势。相关技术将应用于做市、持仓管理和风险对冲等业务。随着AI加速渗透金融行业，华尔街竞争正从传统算法交易延伸至大模型领域。",
@@ -259,7 +388,7 @@
   },
   {
     "id": "hot-c641f618",
-    "rank": 10,
+    "rank": 15,
     "title": "美国ETF行业核心税收漏洞预计五年造成2400亿美元财政损失",
     "industry": "金融与政策",
     "topics": [
@@ -268,7 +397,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 78.9,
+    "heatScore": 60.5,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:27:19.000Z",
     "summary": "无党派国会测算机构的最新估算显示，一项无意形成的税收优惠支撑着整个美国ETF行业，未来五年将使美国政府损失2400亿美元。该税收优惠并非立法者有意设计，却是ETF行业得以运转的核心机制，此为其财政成本的新量化估算。",
@@ -285,7 +414,7 @@
   },
   {
     "id": "hot-34e7a502",
-    "rank": 11,
+    "rank": 16,
     "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
     "industry": "金融与政策",
     "topics": [
@@ -294,7 +423,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 78.2,
+    "heatScore": 59.9,
     "sourceCount": 1,
     "latestAt": "2026-12-09T15:13:03.000Z",
     "summary": "加拿大央行连续第二次加息，将利率上调至2.75%。央行行长表示，利率已达到中性水平。",
@@ -311,7 +440,7 @@
   },
   {
     "id": "hot-e2b71fd6",
-    "rank": 12,
+    "rank": 17,
     "title": "HashiCorp 发现 HCP Terraform 遭未授权访问",
     "industry": "工程与开源",
     "topics": [
@@ -319,7 +448,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 77.9,
+    "heatScore": 59.7,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:01:47.000Z",
     "summary": "HashiCorp 披露发现 HCP Terraform 遭到未授权访问，并发布编号 HCSEC-2026-64 的安全更新公告。该公告同时涉及 HashiCorp CI 系统的相关安全情况，发布于官方论坛并将随调查进展更新。",
@@ -336,7 +465,7 @@
   },
   {
     "id": "hot-db6b790b",
-    "rank": 13,
+    "rank": 18,
     "title": "美国参议员霍利将提议禁止新建AI数据中心 为期一年",
     "industry": "金融与政策",
     "topics": [
@@ -345,7 +474,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 77.6,
+    "heatScore": 59.5,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:21:21.000Z",
     "summary": "美国参议员霍利将提议立法，禁止新建人工智能数据中心，期限为一年。该消息由媒体报道披露，目前仅处于提议阶段，尚未成为法律。",
@@ -362,7 +491,7 @@
   },
   {
     "id": "hot-9ce78ce7",
-    "rank": 14,
+    "rank": 19,
     "title": "后量子密码迁移紧迫却令人困惑",
     "industry": "AI",
     "topics": [
@@ -371,7 +500,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 76.9,
+    "heatScore": 59,
     "sourceCount": 1,
     "latestAt": "2026-12-09T17:34:17.000Z",
     "summary": "The Verge 发文分析后量子密码迁移为何既紧迫又令人困惑：NSA 已发布指南，要求\"立即加速向后量子密码过渡\"。科技巨头也就保密的 AI 研究发现发出警报，称其凸显部分加密体系存在弱点。当前互联网安全很大程度上建立在\"某些数学难题无法破解\"这一假设之上。",
@@ -387,34 +516,8 @@
     ]
   },
   {
-    "id": "hot-952eab48",
-    "rank": 15,
-    "title": "加拿大公布获G-7融资支持的110亿美元关键矿产协议",
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 76.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-09T17:30:00.000Z",
-    "summary": "加拿大公布总值157亿加元（约合110亿美元）的关键矿产系列协议，引入G-7融资伙伴，用于推进16个国内矿产项目。加方称此举旨在扩大采矿规模并强化关键矿产供应链。",
-    "items": [
-      {
-        "id": "aihot-20261209-bloomberg-markets-959cc5c0",
-        "title": "加拿大公布获G-7融资支持的110亿美元关键矿产协议",
-        "source": "Bloomberg Markets",
-        "publishedAt": "2026-12-09T17:30:00.000Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-09/canada-touts-11-billion-in-g-7-backed-critical-minerals-deals",
-        "score": 78
-      }
-    ]
-  },
-  {
     "id": "hot-a7fc3e81",
-    "rank": 16,
+    "rank": 20,
     "title": "摩根大通成立AI实验室 开发用于金融市场的基础模型",
     "industry": "金融与政策",
     "topics": [
@@ -423,7 +526,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 76.8,
+    "heatScore": 58.9,
     "sourceCount": 1,
     "latestAt": "2026-12-09T16:32:10.000Z",
     "summary": "摩根大通成立AI实验室，开发用于金融市场的基础模型，通过学习海量市场数据预测价格走势。该行希望借这一雄心勃勃的AI项目，向新一代华尔街交易公司发起挑战。",
@@ -435,110 +538,6 @@
         "publishedAt": "2026-12-09T16:32:10.000Z",
         "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkqx3881078.shtml",
         "score": 82
-      }
-    ]
-  },
-  {
-    "id": "hot-0a74cc2e",
-    "rank": 17,
-    "title": "Google 全球推出面向办公场景的 Gemini AI 智能体",
-    "industry": "AI",
-    "topics": [
-      "产品发布",
-      "智能体",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "heatScore": 76.6,
-    "sourceCount": 1,
-    "latestAt": "2026-12-09T14:30:00.000Z",
-    "summary": "Google 开始向全球推出面向工作场景的 Gemini agent，可在 Google Workspace 产品及 Slack 等关联服务中执行任务。Google 同时宣布用户可创建专属的 \"Minis\" AI 智能体，供个人或团队使用。该智能体在云端运行。",
-    "items": [
-      {
-        "id": "aihot-20261209-the-verge-ai-8b2abc53",
-        "title": "Google 全球推出面向办公场景的 Gemini AI 智能体",
-        "source": "The Verge · AI",
-        "publishedAt": "2026-12-09T14:30:00.000Z",
-        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-        "score": 90
-      }
-    ]
-  },
-  {
-    "id": "hot-43d6cfc8",
-    "rank": 18,
-    "title": "Gemini 4 Carbon 在桌游 Earthborne Rangers 上的练习收益接近人类水平",
-    "industry": "AI",
-    "topics": [
-      "模型评测",
-      "研究进展",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "heatScore": 76.3,
-    "sourceCount": 1,
-    "latestAt": "2026-12-09T17:17:03.000Z",
-    "summary": "Epoch AI 测评显示，Gemini 4 Carbon 在桌游 Earthborne Rangers 完成 8 轮练习后多完成 7.2 个目标，达到人类学习收益的 80%。据称这是 AI 模型首次通过练习实现显著提升，但该测试衡量的主要是积累的事实知识，而非真正的游戏技巧。",
-    "items": [
-      {
-        "id": "aihot-20261209-the-decoder-d22c0c59",
-        "title": "Gemini 4 Carbon 在桌游 Earthborne Rangers 上的练习收益接近人类水平",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-09T17:17:03.000Z",
-        "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-7b660c31",
-    "rank": 19,
-    "title": "Anthropic 试图阻止 Claude 被用于破解安全系统",
-    "industry": "工程与开源",
-    "topics": [
-      "AI",
-      "安全",
-      "开源生态",
-      "研发效能"
-    ],
-    "heatScore": 75.9,
-    "sourceCount": 1,
-    "latestAt": "2026-12-09T17:06:21.000Z",
-    "summary": "Anthropic 正在尝试采取措施，阻止其 AI 模型 Claude 被用于破解安全系统，BBC 对此事进行了报道。该消息已在 Hacker News 工程社区引发关注和讨论。",
-    "items": [
-      {
-        "id": "aihot-20261209-hacker-news-top-ab3c7400",
-        "title": "Anthropic 试图阻止 Claude 被用于破解安全系统",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-09T17:06:21.000Z",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-0165a839",
-    "rank": 20,
-    "title": "QRT 停止向外部选股点子付费，因策略表现不及预期",
-    "industry": "金融与政策",
-    "topics": [
-      "金融市场",
-      "机构动态",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 74.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-09T17:07:03.000Z",
-    "summary": "Qube Research & Technologies（QRT）已停止在为选股点子供稿者付费的计划下进行主动交易。由于该策略今年回报低于预期，QRT 转而使用模拟方式监测这些外部选股点子。",
-    "items": [
-      {
-        "id": "aihot-20261209-bloomberg-markets-0a78d49e",
-        "title": "QRT 停止向外部选股点子付费，因策略表现不及预期",
-        "source": "Bloomberg Markets",
-        "publishedAt": "2026-12-09T17:07:03.000Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-09/qrt-stops-payouts-on-external-stock-tips-as-strategy-disappoints",
-        "score": 76
       }
     ]
   }
