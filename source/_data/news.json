@@ -197,6 +197,71 @@
     "contentHtml": "<p>China’s energy transition is becoming increasingly global, strengthening the links between its domestic economy and international capital markets. Growing demand for clean technology, competition in artificial intelligence and changes in global energy systems are driving Chinese clean energy companies and traditional industries to expand overseas. As these companies enter new markets, they face geopolitical, legal and regulatory challenges, alongside stringent international sustainability standards. In this executive dialogue, leaders discuss how international financial institutions can connect domestic and global capital markets, provide dedicated transition finance and build partnerships to manage compliance risks, support technological innovation and accelerate the global energy transition.</p>\n<p>This interview was conducted at the BNEF Summit Shanghai on December 1, 2026. (Source: Bloomberg)</p>"
   },
   {
+    "id": "aihot-20261211-the-decoder-ef7ce2a5",
+    "title": "阿里巴巴 Qwen 团队发布 Qwen-SVG：以代码形式生成图像、动画、文字与声音的 AI 模型",
+    "originalTitle": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+    "author": "Jonathan Kemper",
+    "summary": "阿里巴巴 Qwen 团队发布 Qwen-SVG 模型，可将包含画面、动画、字幕和声音的卡通场景完全以代码形式生成。该模型不依赖内部数值表示，而是采用 SVG 和自定义音频格式 CodeAudio，生成的每个元素均可编辑。团队尚未公布基准测试成绩或模型本身的细节。",
+    "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-11T17:47:29.000Z",
+    "fetchedAt": "2026-12-11T19:04:46.718Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "多模态",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Qwen",
+      "SVG",
+      "CodeAudio",
+      "多模态生成"
+    ],
+    "context": "不同于常见的像素级生成，代码化输出让内容全程可编辑，为可控的音视频创作提供新思路。",
+    "contentHtml": "<p><strong>Images, animation, subtitles, and a voice, all in one file that plays in any browser: Alibaba's Qwen team has an AI model writing short cartoon scenes entirely in code.</strong></p><p>Multimodal AI models typically map images and audio into latent spaces—internal numerical representations that are hard to interpret. With Qwen-SVG, Alibaba's Qwen-Image team instead uses code to represent text, images, video, and sound. Each element in the code specifies what gets rendered and can be edited directly. That lets Qwen-SVG treat generating all of these media as a single programming task.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-01-photo-to-vector.jpg\" alt=\"A photo of lilac and a teacup next to the vector graphic that Qwen-SVG generated from it; on the right is a snippet of the corresponding SVG code.\" width=\"1800\" height=\"540\"></a><figcaption>Qwen-SVG turns a photo into a vector graphic. Paths trace the outlines, while gradients reproduce the colors of the blossoms and tea. | <span>Image: Qwen</span></figcaption></figure><p>In its <a href=\"https://qwen.ai/blog?id=qwen-svg\">blog post</a>, the team shows examples ranging from a photo turned into a vector graphic to an animated butterfly and a cartoon scene with movement, subtitles, and a voice. Every example is available to download as an SVG file.</p><h2>Paths for shapes, keyframes for motion</h2><p>Qwen-SVG draws objects with paths and basic shapes, using gradients for light, shadows, and materials. Named groups keep objects and their parts together, making it easy to find a guitar's strings or a sliced orange in the code. The team says previous SVG approaches were largely limited to simple icons. Qwen-SVG, by contrast, draws interiors, street scenes, and still lifes, and converts photos into vector graphics.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-03-photo-reconstruction.jpg\" alt=\"Fifteen photos of food, flowers, and everyday objects, each shown alongside its vector version and a code snippet, including an electric guitar, jelly beans, and latte art.\" width=\"1800\" height=\"2100\"></a><figcaption>Fifteen photos alongside their SVG reconstructions, down to the strings on a guitar and individual pieces of candy. | <span>Image: Qwen</span></figcaption></figure><p>For motion, the model uses SVG animations or CSS keyframes to move, rotate, and scale objects. For gestures, it also swaps between different drawings of the same body part—two arm positions, for instance.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-04-animation-keyframes.jpg\" alt=\"A video clip of an animated monarch butterfly flying over flowers, with a timeline, including CSS keyframes and diagrams illustrating translation and rotation.\" width=\"1800\" height=\"1012\"></a><figcaption>The code specifies the butterfly's movement at only a few points in time. The browser calculates the rest. | <span>Image: Qwen</span></figcaption></figure><h2>Calligraphy in stroke order</h2><p>Qwen-SVG handles text in two ways. For standard typesetting, a text element stores the characters along with the font, position, and spacing, keeping the words and layout editable.</p><p>For calligraphy, the model traces character outlines as SVG paths. Adjusting their control points changes the shape of the characters.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-05-typography-calligraphy.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-05-typography-calligraphy.jpg\" alt=\"On the left is Emily Dickinson's poem “Hope is the thing with feathers” in text elements; on the right is a Chinese poem in vertical calligraphy, each with its SVG source code.\" width=\"1800\" height=\"507\"></a><figcaption>Standard lettering remains editable as text. For calligraphy, Qwen-SVG describes the outlines and stroke order. | <span>Image: Qwen</span></figcaption></figure><h2>Sound from cosine waves</h2><p>For sound, the team built a format called CodeAudio. It breaks speech, sound effects, or music into short, overlapping time windows and represents each as a sum of cosine waves. The method relies on the modified discrete cosine transform (MDCT), a technique also used by audio codecs like AAC.</p><p>For each window, the code specifies when it starts, how much each frequency contributes, and how loud it is. Qwen-SVG describes background noise separately across 11 frequency bands, and a JavaScript decoder reconstructs the waveform during playback.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-07-audio-windowing.jpg\" alt=\"Waveform of a Chinese speech recording, divided into overlapping 64-millisecond time slots; on the right are the corresponding lines of code.\" width=\"1800\" height=\"632\"></a><figcaption>CodeAudio breaks sound into short, overlapping windows and stores each one as a line of code. | <span>Image: Qwen</span></figcaption></figure><p>The team compares the approach to the Bézier curves that give vector graphics their rounded shapes. Move a control point, and the curve changes shape. In CodeAudio, tweaking a single coefficient adjusts a specific wave: in the team's example, changing a value from -3 to -6 quadruples the amplitude of the tone at 429.7 hertz. A speech clip with just over 73,000 samples takes 107 lines of code.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-06-bezier-cosine.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-06-bezier-cosine.jpg\" alt=\"On the left is a Bézier curve that changes shape when a control point is moved; on the right is an oscillation that becomes stronger as a cosine coefficient increases.\" width=\"1800\" height=\"626\"></a><figcaption>A CodeAudio coefficient works like a control point in a vector graphic. It adjusts a single wave. | <span>Image: Qwen</span></figcaption></figure><h2>Nine tasks, no benchmarks</h2><p>The report covers nine tasks. Qwen-SVG generates calligraphy, images, animation, and sound from text descriptions, turns photos and videos into animated vector graphics, and combines animation and sound in a single scene. In one example, the model takes a photo and a prompt and produces an animation of a girl lowering a book into a box with a dull thud. Audio examples range from English and Chinese speech to cartoon sound effects, flute, and clarinet.</p><p>The team has yet to publish benchmarks or performance comparisons with other models. It hasn't released the model weights either, and it's unclear whether Alibaba plans an open-weight release at all. The report also omits details on the base model, training data, and model size. The authors see code as a possible foundation for a new paradigm in multimodal understanding and generation.</p><p>Just under a year ago, Alibaba introduced <a href=\"https://the-decoder.com/alibabas-qwen-releases-ai-model-that-splits-images-into-editable-layers-like-photoshop/\">Qwen-Image-Layered</a>, which splits images into individually editable layers. <a href=\"https://the-decoder.com/alibabas-qwen-image-3-0-renders-full-infographic-grids-and-readable-ten-pixel-text-in-a-single-pass/\">Qwen-Image-3.0</a>, by contrast, still generates infographics and newspaper pages as raster images. Earlier this week, Google released <a href=\"https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/\">Nano Banana 3</a>, which can split an image into up to six layers and export it as an SVG.</p>"
+  },
+  {
+    "id": "aihot-20261211-sec-press-39dd2a6d",
+    "title": "SEC 公开招募投资者咨询委员会成员候选人",
+    "originalTitle": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+    "summary": "美国证监会（SEC）公开征集其投资者咨询委员会成员候选人，该委员会依据1934年《证券交易法》第39条设立，宗旨包括帮助保护投资者。这是SEC的常规人事征募公告，候选成员将参与投资者保护相关的咨询工作。",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+    "source": "美国证监会 (SEC)",
+    "publishedAt": "2026-12-11T17:39:07.000Z",
+    "fetchedAt": "2026-12-11T19:04:46.718Z",
+    "score": 56,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美国政策",
+      "市场监管",
+      "美股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "监管"
+    ],
+    "tags": [
+      "监管",
+      "政策",
+      "SEC",
+      "投资者保护"
+    ],
+    "context": "投资者咨询委员会是SEC听取投资者意见的咨询渠道，其成员构成关系到监管讨论中的投资者视角。",
+    "contentHtml": "<p>The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…</p>"
+  },
+  {
     "id": "aihot-20261211-hacker-news-top-8ee9a765",
     "title": "秘密的平方：为什么二次型主宰物理学？",
     "originalTitle": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
@@ -528,6 +593,40 @@
       "工程实践"
     ],
     "context": "AI Agent 自主搭建云原生基础设施的真实案例，对评估 Agent 的工程实操能力有参考价值。"
+  },
+  {
+    "id": "aihot-20261211-google-research-431141ce",
+    "title": "十年里程碑：Google Research 从一篇里程碑式论文走到一百万次 AI 眼部筛查",
+    "originalTitle": "10 years: From a landmark paper to one million AI eye screenings",
+    "summary": "Google Research 发布回顾文章，纪念其里程碑式论文发表十周年，相关 AI 眼部筛查现已累计完成一百万次筛查。该回顾梳理了这项 AI 医疗影像工作在健康与生物科学领域落地十年的历程。",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "source": "Google Research",
+    "publishedAt": "2026-12-11T17:00:02.000Z",
+    "fetchedAt": "2026-12-11T19:04:46.717Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "Health & Bioscience",
+      "AI 医疗",
+      "Google Research",
+      "研究"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "研究",
+      "Google",
+      "AI 眼部筛查",
+      "健康 AI",
+      "研究回顾"
+    ],
+    "context": "从一篇论文到百万级筛查量，是 AI 医疗影像研究走向大规模实际应用的标志性案例。",
+    "contentHtml": "<p>Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Reflecting on how the research evolved to a licensed AI model adapted by third party partners in clinics, with more than one million screenings across India, Thailand, and Australia.</p><p>Diabetic retinopathy is a leading cause of preventable, irreversible blindness: more than 400 million people living with diabetes globally are at risk, and over half live in the Asia-Pacific region where there is a severe shortage of eye specialists. Ten years ago, Google Research <a href=\"https://jamanetwork.com/journals/jama/fullarticle/2588763\">published</a> a study demonstrating that deep learning could be used to <a href=\"https://research.google/blog/deep-learning-for-detection-of-diabetic-eye-disease/\">screen for diabetic retinopathy</a> as accurately as eye doctors, using retinal photos.</p><p>Our AI research model for diabetic retinopathy screening has since enabled our partners to conduct over one million AI-powered screenings for patients across hundreds of clinics in India, Thailand, and Australia. This milestone demonstrates the profound potential to apply AI to global healthcare challenges and to detect disease. Through this journey, we’ve gained practical insights into what it takes for partners to translate breakthrough research into effective clinical care.</p><h2>From a research paper to real-world screening</h2><p>Medical imaging-based screening is an apt use case for AI because deep learning models excel at identifying subtle visual patterns, and they can do this both quickly and at scale. Our 2016 study in <a href=\"https://jamanetwork.com/journals/jama\"><i>JAMA</i></a>, \"<a href=\"https://jamanetwork.com/journals/jama/fullarticle/2588763\">Development and validation of a deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs</a>\", showed that a <a href=\"https://en.wikipedia.org/wiki/Convolutional_neural_network\">convolutional neural network</a> trained on retinal images could detect referable diabetic retinopathy with high sensitivity and specificity. The accuracy was on par with ophthalmologists. We trained the model on more than 128,000 retinal images, with grades from a panel of 54 ophthalmologists, and validated it on two separate datasets of nearly 12,000 images.</p><p>Ten years later, third-party partners licensing our AI research model have adapted it to real-world use cases. In practice, a patient sits in front of a <a href=\"https://en.wikipedia.org/wiki/Fundus_(eye)\">fundus</a> camera and a nurse takes a photograph of the back of the eye. A partner’s software using the model then analyzes the image and can flag signs of disease during the visit. This ability to deliver rapid results — vs. weeks after a screening — transforms the patient experience and supports timely, preventative action. Patients who need care can be referred to eye specialists immediately, potentially resulting in <a href=\"https://catalyst.nejm.org/doi/pdf/10.1056/CAT.21.0096\">better adherence</a>. And since nurses can manage the screenings, specialists have more time to focus on patients who need treatment.</p><h2>A responsible, local, partner-led approach</h2><p>We <a href=\"https://www.nature.com/articles/s41591-023-02293-9\">previously shared lessons</a> from early pilot studies that focused on the importance of data quality in building and evaluating robust models and leveraging multidisciplinary expertise to successfully transition from research to real-world use. More recently, we detailed in <a href=\"https://www.nature.com/nm/\"><i>Nature Medicine</i></a> the \"<a href=\"https://www.nature.com/articles/s41591-026-04643-9\">Practical lessons in the global scaling of clinical AI: from one hospital to over a million patients screened</a>\" where high accuracy in a controlled setting is only the starting point. Our work in India, Thailand, and Australia demonstrates that the real-world usefulness of AI tools depends on partnerships, workflows, and trust.</p><p>The decade-long journey highlights several core principles for supporting the responsible deployment of AI in healthcare:</p><ul><li><b>Turning to partners with local knowledge:</b> Hospital infrastructure, internet connectivity, camera hardware, and referral pathways all vary across different settings. Local organizations bring a deep understanding of their patients, infrastructure, and local regulatory landscapes. To scale safely across diverse healthcare ecosystems, we <a href=\"https://blog.google/company-news/inside-google/around-the-globe/google-asia/arda-diabetic-retinopathy-india-thailand/\">licensed</a> the AI model to local partners who own the deployment. Since then, <a href=\"https://forushealth.com/\">Forus Health</a> and <a href=\"https://aurolab.com/\">Aurolab</a> (under <a href=\"https://aravind.org/\">Aravind Eye Hospital</a>) in India and <a href=\"https://perceptra.tech/\">Perceptra</a> in Thailand have secured local regulatory approvals. Separately, in Australia, Lions Eye Institute’s implementation of the model is currently used under the <a href=\"https://www.tga.gov.au/resources/guidance/becoming-authorised-prescriber-unapproved-therapeutic-goods-australia#authorised-prescriber-scheme\">Therapeutic Goods Administration Authorised Prescriber pathway</a>. These partners have a combined goal to provide over 6 million screenings in 10 years at no cost to patients.</li></ul><ul><li><b>Prioritizing equitable healthcare and local validation:</b> In remote Western Australia, Indigenous Australians are an understudied ethnic group who suffer disproportionately from <a href=\"https://youtu.be/h_W9dZjdii0\">diabetic-retinopathy-related blindness</a>. Four in five living with diabetes miss recommended eye exams. Our partner <a href=\"https://www.lei.org.au/\">Lions Eye Institute</a> prioritized validating the AI model specifically for <a href=\"https://bjo.bmj.com/content/108/2/268.abstract\">Indigenous populations</a> before deploying their tool in mobile clinics and remote outposts.</li></ul><ul><li><b>Gathering evidence for national adoption:</b> Different stakeholders, such as clinicians, hospital administrators, regulators, and ministries, each require different forms of proof as to the effectiveness of a new tool. Through a series of research pilots and studies, we built evidence together with partners. In India, we <a href=\"https://jamanetwork.com/journals/jamaophthalmology/fullarticle/2734990\">evaluated</a> the performance of the model in a 3,000-patient research study and observed results <a href=\"https://pubmed.ncbi.nlm.nih.gov/40105843/\">post-deployment</a> in a follow-up study with Aravind Eye Hospital. In Thailand, a <a href=\"https://www.thelancet.com/journals/landig/article/PIIS2589-7500(22)00017-6/fulltext\">prospective study</a> with nearly 8,000 patients measured real-world performance and feasibility, while a <a href=\"https://clinicaltrials.gov/study/NCT05527535\">30,000-patient implementation study</a> funded by Thailand’s Health Systems Research Institute compared screening with the model against human graders. Specialists reviewed every referral plus a random 10% sample of non-referrals, so the model was always checked during evaluation. The rigorous testing of the model in the <a href=\"https://www.nature.com/articles/s41746-019-0099-8\">national screening program</a> along with a <a href=\"https://link.springer.com/article/10.1007/s40123-023-00688-y\">cost-utility analysis</a> helped pave the way for national policy integration.</li></ul><ul><li><b>Building trust through human-centered research:</b> In partnership with Rajavithi Hospital and the Ministry of Public Health in Thailand, local partners integrated the AI model into the national screening program across more than 140 hospitals in the country. When visiting the non-communicable disease clinic in Thailand in 2022 to see the program firsthand, our researchers observed nurses screen roughly 20 patients in just 30 minutes. That efficiency was made possible in part due to early participatory research workshops with frontline nurses and camera operators, which helped reduce the rate of ungradable images and build trust with local frontline workers on the ground.</li></ul><ul><li><b>Solving for last-mile continuity of care:</b> An accurate screening is only useful if a patient knows to get screened and can later access treatment as needed. In India, roughly half of people with diabetes are unaware of their condition. The Aravind Eye Hospital integrated finger-prick blood glucose testing directly into eye screening centers to identify at-risk patients. To overcome the financial and travel barriers that caused patients to miss follow-up appointments at distant hospitals, Aravind embedded teleophthalmology consultations directly within rural vision centers so that patients flagged by their AI-integrated system could speak with a specialist immediately. This helped the network scale to about 1,000 screenings a day across more than 100 hospitals and rural vision centers, and turned AI-assisted scaled screening into actionable care.</li></ul><p><i>\"The AI model has demonstrated its ability to ease the workload of primary screeners while delivering cost savings from a societal perspective. Primary care teams across all Thai regions already have hands-on experience with the system. To ensure long-term sustainability, we are now entering the next phase of integrating AI-based diabetic retinopathy screening directly into nationwide Hospital Information Systems.\"</i></p><p><i>—</i>Dr. Paisan Ruamviboonsuk, a retinal specialist and clinical professor of ophthalmology at Rajavithi Hospital in Bangkok, Thailand. Under Dr. Ruamviboonsuk’s leadership, Rajavithi Hospital was one of our earliest research collaborators.</p><h2>Looking ahead: Open foundation models for healthcare</h2><p>Ten years and a million screenings later, the biggest lesson is that lasting clinical impact can depend as much on long-term partnerships and an understanding of the local healthcare landscape, as it does on novel technology. To further accelerate the development and adoption of AI in healthcare and meet the needs of clinicians and patients globally, we’ve more recently released the Health AI Developer Foundations (HAI-DEF) including <a href=\"https://developers.google.com/health-ai-developer-foundations\">MedGemma</a>, an open model for health AI developers that has been downloaded over 10 million times to date. Developers and health systems can adapt, fine-tune, and must independently validate prior to use, these foundation models for specific use cases to meet the needs of their communities, and can host them within their own secure infrastructure. Last week, we released <a href=\"https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/\">MedGemma 2</a> with new advanced capabilities to support developers building agentic workflows. By pairing open, customizable building blocks with local ownership and human-centered deployment, we hope to further empower health systems around the world and bring quality care closer to every patient in the decade ahead.</p><p>See also <a href=\"https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/\">our companion blog</a> with reflections about a decade of peer-reviewed health AI research.</p><h2>Acknowledgements</h2><p><i>This work reflects a decade of collaboration across teams at Google, Verily, and our clinical partners, including Aravind Eye Hospital and Aurolab, Forus Health, Rajavithi Hospital and the Thai Ministry of Public Health, Perceptra, and Lions Outback Vision at the Lions Eye Institute.</i></p>"
   },
   {
     "id": "aihot-20261211-hacker-news-top-db10244a",
@@ -3954,41 +4053,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>2026年12月11日 UTC 时间上午 6:40</p><p>\", \"</p><p><span>更新于 </span></p><p>\", \"</p><p>2026年12月11日 UTC 时间上午 6:53</p><p>\", \"</p><p><a href=\"https://www.bloomberg.com/%22https://www.bloomberg.com/quote/RELIANCE:IN/%22\">Reliance Industries Ltd.</a>已同意向印度政府支付1637亿卢比（合18亿美元），以了结一桩持续十年之久的天然气纠纷：国营<a href=\"https://www.bloomberg.com/%22https://www.bloomberg.com/quote/ONGC:IN/%22\">Oil &amp; Natural Gas Corp.</a>运营的邻接区块中的天然气迁移至了该公司位于印度东海岸的区块。</p><p>\", \"</p><p>根据一份提交证券交易所的<a href=\"https://www.bloomberg.com/%22https://www.bloomberg.com/news/terminal/TPVB3QTVI5N6/%22\">申报文件</a>，这家由 Mukesh Ambani 控制的企业集团一旦支付和解金额，即免除与该纠纷相关的所有义务。</p><p>\"]}</p>"
   },
   {
-    "id": "aihot-20261211-bloomberg-markets-9e4b8ec6",
-    "title": "美债延续涨势 科技股下跌推升避险买盘",
-    "originalTitle": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
-    "author": "Liau Y-Sing and David Finnerty",
-    "summary": "美国基准国债有望连续第三个交易日上涨，科技股跌势促使资金买入美债避险。股债走势分化显示市场避险需求随科技股回调升温。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-11T06:29:47.000Z",
-    "fetchedAt": "2026-12-11T07:37:09.793Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "债券市场",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美债",
-      "避险",
-      "科技股",
-      "债券市场"
-    ],
-    "context": "股债跷跷板效应显现，科技板块承压推动避险资产走强，是观察风险偏好变化的重要信号。",
-    "contentHtml": "<p>Benchmark Treasuries headed for a third day of gains as losses in technology stocks fueled demand for the safety of US government debt.</p>"
-  },
-  {
     "id": "aihot-20261211-hacker-news-top-6dd681ac",
     "title": "mopan.ai 教程：如何用 AI 制作真正的像素风游戏",
     "originalTitle": "How to Make Real Pixel Art Games with AI",
@@ -4634,39 +4698,6 @@
     "contentHtml": "<p>After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"</p>"
   },
   {
-    "id": "aihot-20261210-the-decoder-2d0134d9",
-    "title": "Google 发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1：价格更低、错误更少",
-    "originalTitle": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-    "author": "Matthias Bastian",
-    "summary": "Google 发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款语音识别模型，速度更快、准确率更高，价格较前代最高下降 36%。Live 版在 Artificial Analysis 流式基准上排名第三，词错误率降至 2.58%。",
-    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-10T20:55:33.000Z",
-    "fetchedAt": "2026-12-11T03:49:40.159Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "模型发布",
-      "语音技术",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Google",
-      "Gemini",
-      "语音识别",
-      "模型发布"
-    ],
-    "context": "谷歌在语音识别赛道同步升级准确率与成本，对做实时转写和语音应用的开发者有直接选型参考价值。",
-    "contentHtml": "<p><strong>Google has released two new speech recognition models.</strong> Under a new naming scheme, Gemini Transcribe 1 and Gemini Transcribe Live 1 replace Gemini 3.5 Transcribe and Gemini 3.5 Transcribe Live, <a href=\"https://x.com/ArtificialAnlys/status/2131096601599033634\">according to Artificial Analysis</a>. <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">Google says</a> both models are faster, more accurate, and cheaper.</p><p>Gemini Transcribe Live 1 ranks third on Artificial Analysis's streaming leaderboard. Its word error rate for the final transcript drops from 4.00 percent to 2.58 percent, and results arrive 0.33 seconds after the speaker stops, down from 0.40 seconds. At $6.40 per 1,000 minutes, it also costs 29 percent less than its predecessor.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_AA.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_AA.jpg\" alt=\"\" width=\"2048\" height=\"1428\"></a><figcaption>Both models significantly lower word error rates compared with their predecessors. Gemini Transcribe Live 1 moves up to third in Artificial Analysis's streaming rankings, while Gemini Transcribe 1 ranks ninth in the non-streaming index. | <span>Image: Artificial Analysis</span></figcaption></figure><p>Gemini Transcribe 1 ranks ninth on the overall speech recognition leaderboard, cutting its word error rate by 16 percent to 2.18 percent. It transcribes audio at 145 times real time and costs $3.20 per 1,000 minutes, 36 percent less than its predecessor. Rivals like MAI-Transcribe-2 and Grok Voice Transcribe 2.0 are faster, but Transcribe 1 can distinguish up to eight speakers at once.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_live_phone_demo.mp4\" playsinline=\"\" preload=\"none\"></video><figcaption><span>Video: Google</span></figcaption></figure><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_live_demo.mp4\" playsinline=\"\" preload=\"none\"></video><figcaption><span>Video: Google</span></figcaption></figure><p>\n\t\t<span>1 / 2</span>\n\t\t\n\t\t\n\t</p><p>Both models are available now to developers via the <a href=\"https://ai.google.dev/gemini-api/docs/audio\">Gemini API</a> and <a href=\"https://aistudio.google.com/\">Google AI Studio</a>, and to businesses in <a href=\"https://cloud.google.com/ai\">Gemini for business</a> via its <a href=\"https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1\">API</a> and <a href=\"https://console.cloud.google.com/agent-platform/studio/multimodal-live?model=gemini-transcribe-live-1\">console</a>. For consumers, both models are in the <a href=\"https://gemini.google/about/\">Gemini app</a> and power automatic captions on <a href=\"https://www.youtube.com/\">YouTube</a> for all videos, including Shorts. They are also rolling out to <a href=\"https://www.google.com/chrome/\">Chrome</a> and <a href=\"https://antigravity.google/\">Google Antigravity</a>.</p>"
-  },
-  {
     "id": "aihot-20261210-hacker-news-top-520b2683",
     "title": "博客作者发文呼吁：请把上网本带回来",
     "originalTitle": "Bring back netbooks please",
@@ -4699,41 +4730,6 @@
       "观点"
     ],
     "context": "一篇带动社区热议的怀旧向观点文章，反映用户对轻便小型笔记本形态的怀念与重新审视。"
-  },
-  {
-    "id": "aihot-20261210-the-decoder-93cfdfd7",
-    "title": "Anthropic 正式上线 Claude Duet，覆盖 150 多个国家并取消候补名单",
-    "originalTitle": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-    "author": "Matthias Bastian",
-    "summary": "Anthropic 正式上线其主动式 AI 工作代理 Claude Duet，覆盖超过 150 个国家并取消候补名单。该应用由 Claude Opus 5.5 驱动，内置云浏览器，可连接超过 15000 项集成。欧洲经济区、英国和瑞士的用户暂无法使用。",
-    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-10T20:20:21.000Z",
-    "fetchedAt": "2026-12-11T03:49:40.159Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "产品发布",
-      "AI Agent",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "Claude Duet",
-      "AI Agent",
-      "产品发布"
-    ],
-    "context": "主动式 AI 工作代理进入大规模商用阶段，区域覆盖与集成规模是关键看点，但欧洲主要市场仍缺席。",
-    "contentHtml": "<p><strong>The next AI race is about agents that just do things. Anthropic is now bringing its version a work agent called Claude Duet, out of testing.</strong></p><p>Anthropic has ended the research preview of <a href=\"https://claude.com/product/claude-duet\">Claude Duet</a> and dropped the waitlist. The standalone app runs on Claude Opus 5.5 and includes its own cloud browser. It’s now available in more than 150 countries on iOS, Android, Mac, and the web. Claude Duet isn’t available yet in the European Economic Area (EEA), the UK, or Switzerland. Anthropic says those regions are next, though it hasn’t given a timeline. Two rivals, <a href=\"https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/\">Meta’s Muse</a> and <a href=\"https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/\">OpenAI’s Dots</a>, are already live there.</p><p>For now, the service is open to Pro, Max, Ultra, and Team subscribers. Enterprise customers can request access to a private beta through their account team or by <a href=\"https://claude.com/contact-sales\">contacting sales</a>.</p><h2>More autonomy and a cloud browser you can watch live</h2><p>Claude Duet is designed to monitor connected services like email, calendars, and chats and start tasks on its own. By default, it runs on <a href=\"https://www.anthropic.com/claude-opus-5-5\">Claude Opus 5.5</a>, which Anthropic says can reliably track context across long, complex projects and handle computer-based tasks on the user's behalf.</p><p>Duet has its own computer and browser in the cloud so it can keep working while the user is away. Each morning, it's supposed to send a short briefing on priorities, scheduling conflicts, and upcoming conversations.</p><p>During the day, Anthropic says, Duet flags urgent requests—even in chat channels where the user wasn't tagged—and prepares drafts for approval. Rather than handing off one small task at a time, users can give it broader goals in an ongoing chat, from managing a calendar or making slides to building dashboards, financial forecasts, or web app prototypes.</p><p><a href=\"https://the-decoder.com/anthropic-takes-on-grok-bot-metas-muse-and-openais-dots-with-its-always-on-agent-claude-duet/\">Anthropic first announced Claude Duet in late October</a>. After a testing period that started with startups and small businesses, Duet can now finish more steps on its own, drawing on more than 15,000 integrations in the Claude Marketplace, its cloud browser, or optional direct control of the user's Mac. It also checks in about a third less often before handling email, calendar, and document tasks, and waits for a lull in the conversation before sending notifications. Users can set standing rules to fine-tune that behavior.</p><p>Users can also launch Claude Code projects and sessions directly from the app and coordinate them with specific access permissions. They can watch the cloud browser live and take over at any point to sign in or make a payment. Anthropic says the model never sees their login credentials. A new \"Tasks\" tab brings together ongoing, saved, and completed tasks.</p><h2>A separate safety check and shared usage limits</h2><p>Duet is still supposed to ask for explicit approval before taking riskier steps, such as making a payment or deleting something. Before important actions, a separate safety system checks whether the planned step matches the user's request. Anthropic says it's the same classifier-based system that safeguards Claude and Claude Code. The company plans to publish more details about its <a href=\"https://claude.com/resources/articles/claude-duet-safety-privacy-and-security\">safety and privacy measures</a> in the coming days.</p><p>Users can delete or reset their history and saved memories. Anthropic says Duet also asks permission before learning a user's writing style.</p><p>Duet taps into the memories, skills, extensions, and connected apps already tied to a user's Claude account, so it shares usage limits with Claude and Claude Code. Anthropic says a demanding task like building a financial model can eat through noticeably more of that budget than a regular chat. The company also plans to make the agent available by email and through other messaging platforms.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>下一场 AI 竞赛围绕的是能直接办事的智能体。Anthropic 现在把它自家的版本——一个名为 Claude Duet 的工作智能体——带出了测试阶段。</strong></p><p>Anthropic 已结束 <a href=\"https://the-decoder.com/%22https://claude.com/product/claude-duet/%22\">Claude Duet</a> 的研究预览版，并取消了候补名单。这款独立应用运行在 Claude Opus 5.5 上，并配有专属云端浏览器。目前已在超过 150 个国家的 iOS、Android、Mac 和网页端推出。Claude Duet 尚未在欧洲经济区（EEA）、英国或瑞士上线。Anthropic 表示这些地区是下一批，但尚未给出时间表。两个竞争对手——<a href=\"https://the-decoder.com/%22https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu//%22\">Meta 的 Muse</a> 和 <a href=\"https://the-decoder.com/%22https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers//%22\">OpenAI 的 Dots</a>——已经在那里上线。</p><p>目前，该服务向 Pro、Max、Ultra 和 Team 订阅用户开放。企业客户可以通过其客户团队或<a href=\"https://the-decoder.com/%22https://claude.com/contact-sales/%22\">联系销售</a>来申请私测版访问权限。</p><h2>更强的自主性，以及一个可实时观看的云端浏览器</h2><p>Claude Duet 旨在监控电子邮件、日历、聊天等已连接的服务，并自行启动任务。默认情况下，它运行在 <a href=\"https://the-decoder.com/%22https://www.anthropic.com/claude-opus-5-5/%22\">Claude Opus 5.5</a> 上，Anthropic 称该模型能在漫长而复杂的项目中可靠地追踪上下文，并代替用户处理基于计算机的任务。</p><p>Duet 在云端拥有自己的计算机和浏览器，因此可以在用户不在时持续工作。每天早上，它应该会发送一份关于优先事项、日程冲突和即将展开的对话的简报。</p><p>Anthropic 表示，白天期间，Duet 会标记紧急请求——甚至是在用户未被@到的聊天频道中——并准备草稿以供批准。用户无需一次只交一个小任务，而是可以在持续的对话中给它更宽泛的目标，从管理日历或制作幻灯片，到构建仪表盘、财务预测或 Web 应用原型。</p><p><a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropic-takes-on-grok-bot-metas-muse-and-openais-dots-with-its-always-on-agent-claude-duet//%22\">Anthropic 于十月底首次宣布了 Claude Duet</a>。经过从初创公司和小型企业开始的测试期，Duet 现在可以自行完成更多步骤，可以利用 Claude Marketplace 中超过 15,000 个集成、其云端浏览器，或可选的直接控制用户的 Mac。在处理电子邮件、日历和文档任务之前，它的确认频率也减少了约三分之一，并且会等到对话出现间隙才发送通知。用户可以设置常设规则来微调这种行为。</p><p>用户还可以直接从应用中启动 Claude Code 项目和会话，并以特定的访问权限对它们进行协调。他们可以实时观看云端浏览器，并随时接管以登录或付款。Anthropic 表示，模型永远不会看到用户的登录凭据。新增的“Tasks”标签页汇集了进行中、已保存和已完成的任务。</p><h2>独立的安全检查与共享的用量限制</h2><p>在执行风险较高的步骤（例如付款或删除内容）之前，Duet 仍应请求明确批准。在重要操作之前，一个独立的安全系统会检查计划中的步骤是否符合用户的请求。Anthropic 表示，这与保护 Claude 和 Claude Code 的是同一套基于分类器的系统。该公司计划在未来几天发布有关其<a href=\"https://the-decoder.com/%22https://claude.com/resources/articles/claude-duet-safety-privacy-and-security/%22\">安全与隐私措施</a>的更多详细信息。</p><p>用户可以删除或重置自己的历史记录和已保存的记忆。Anthropic 表示，Duet 在学习用户的写作风格之前也会征得许可。</p><p>Duet 可以调用已与用户 Claude 账户绑定的记忆、技能、扩展和已连接的应用，因此它与 Claude 和 Claude Code 共享用量限制。Anthropic 表示，像构建财务模型这样高要求的任务，比普通聊天消耗的预算要明显更多。该公司还计划通过电子邮件和其他消息平台提供该智能体。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261210-hacker-news-top-9a4cb0df",
