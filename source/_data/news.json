@@ -196,6 +196,38 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Anthropic 不再依赖预测来得出自动化 AI 研究已达到其内部预警阈值的结论。</strong></p><p>在一份<a href=\"https://the-decoder.com/%22https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=3\\%22\">更新的风险报告</a>中，Anthropic 表示，其内部的 Model 7 已基于实际观察到的进展跨过了这一阈值。因此，该公司已将自动化 AI 研究的灾难性风险评级从\"低\"上调至\"不确定\"。</p><p><a href=\"https://the-decoder.com/%22https://www.anthropic.com/news/risk-report-updates#footnote-1\\%22\">Anthropic 的负责任扩展政策</a>将\"灾难性风险\"定义为先进 AI 造成严重危害的危险，包括生存威胁或全球体系的根本性失稳。</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_ai_rd_accleration.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_ai_rd_accleration.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;1223\\&quot;\" height=\"\\&quot;778\\&quot;\"></a><figcaption>2025 年年中的最初加速由非 AI 因素驱动，但 Anthropic 认为其自身的 AI 工具在维持这一加速方面发挥着越来越大的作用。该公司的假设是，如果没有 AI 辅助，这一速度本会再度趋于平稳。Anthropic 称这一估计仅为示意，且\"高度不确定\"。| 图片来源：Anthropic</figcaption></figure><p>Anthropic 此前仅基于预期进展触发了预警，不过 <a href=\"https://the-decoder.com/%22https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july//%22\">METR 早在 11 月就表示，该公司可能已经跨过了这一阈值</a>。Anthropic 还预计至少还有另一家实验室很快会达到这一节点——即便它尚未达到——但并未点名 OpenAI。</p><h2>更强大的模型让不对齐更难评估</h2><p>在其关于<a href=\"https://the-decoder.com/%22https://www.anthropic.com/dec-2026-aird-risk-update/%22\">自动化 AI 研究的更新</a>——即用 AI 模型训练它们的后继者——中，Anthropic 解释了\"不确定\"评级：它已无法自信地断言风险为低，但也认为\"中\"或\"高\"言过其实。</p><p>主要原因在于，Model 7 的能力远超 Anthropic 8 月评估的系统，这使得难以得出确定的安全结论。由于证据留出了产生大相径庭评估的空间，新评级在一定程度上依赖于主观判断。</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_model_7_chart.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_model_7_chart.png/%22\" alt=\"\\&quot;Liniendiagramm:\" width=\"\\&quot;1222\\&quot;\" height=\"\\&quot;780\\&quot;\"></a><figcaption>内部性能提升自 2025 年 10 月起急剧加速。2026 年末，Model 7 创下了 Anthropic 迄今最高的 ECI 分数。| <span>图片来源：Anthropic</span></figcaption></figure><p>AI 模型仍无法从零开始构建它们的后继者。尽管如此，Anthropic 表示，它已首次观察到模型独立地、从头到尾构建出一个可用于生产的改进。如果不采取刻意的步骤来放慢速度，AI 发展可能会大幅提速，并放大各种风险。</p><p>安全问题是此次评级上调的主要因素之一。Anthropic 表示，它已加强了防御，但没有任何领先 AI 模型的开发者拥有足够强大的保障措施，能够阻止最老练、装备最精良的攻击者窃取模型权重或其他关键资产。</p><p>在对齐——即让 AI 在不伤害人类的前提下做人们希望它做的事——方面，Anthropic 将其正式风险评级维持在\"低\"，不过它表示，自 8 月以来风险已有所上升。当时，该公司判断证据指向\"极低\"风险，但鉴于网络安全事件的数量，出于谨慎仍选择了\"低\"。</p><h2>没有研究冻结</h2><p>正如 CEO Dario Amodei <a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation//%22\">最近在一篇文章中所写</a>，Anthropic 已将其下一个旗舰模型的预训练推迟至 1 月，以便更好地保护模型权重并改进对齐。如果进展不及预期，该公司计划进一步推迟启动时间。</p><p>这并不等于研究冻结。规模较小的研究项目、实验性的预训练运行以及对现有基础模型的后训练将继续进行，Anthropic 预计这将挽回一部分——尽管不是全部——损失的时间。该公司还在试行一项 14 天的等待期规定，研究人员需等待 14 天才能将新的旗舰模型用于能力研究。这一规定并不适用于这些更新中涉及的模型，且 Anthropic 表示该规定可能会更改。</p><p>与此同时，Anthropic 表示，它正在投入更多资源用于更深入的风险评估、严格隔离的计算集群（以保护模型权重免遭窃取），以及修复有缺陷的训练环境。</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261211-gnews-usstock-328868a3",
+    "title": "从AI数据中心到整个美股：融资担忧蔓延，美元成避险赢家",
+    "originalTitle": "从AI数据中心到整个美股：融资担忧蔓延，美元成避险赢家 - Sohu",
+    "summary": "市场对AI数据中心融资的担忧正向整个美股蔓延，风险资产承压。避险情绪升温下，资金流向美元，美元成为本轮避险赢家。",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUQ1N3ZYN0gwWEl1cjJmWVVtUTRBUFBTeHBfdjVkckdXUlBWVUs1amJJeXltVzF0Wk5TdUlCdXlqOU5pZ1RaOUZPazVzUUdKWlo2clJ3SUgtM19FeVgwSjFNX1ZQZmQ5S0dXWnBCRHg4MmlyZDVscFlXTFVfVmdjNDREWE5rcDhxMS1Z?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-11T12:16:13.000Z",
+    "fetchedAt": "2026-12-11T13:43:53.192Z",
+    "score": 53,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "宏观经济",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "美元",
+      "AI数据中心",
+      "融资担忧"
+    ],
+    "context": "AI基础设施融资压力与美股整体风险偏好联动，是观察当前市场避险情绪演变的重要风向标。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUQ1N3ZYN0gwWEl1cjJmWVVtUTRBUFBTeHBfdjVkckdXUlBWVUs1amJJeXltVzF0Wk5TdUlCdXlqOU5pZ1RaOUZPazVzUUdKWlo2clJ3SUgtM19FeVgwSjFNX1ZQZmQ5S0dXWnBCRHg4MmlyZDVscFlXTFVfVmdjNDREWE5rcDhxMS1Z?oc=5\" target=\"_blank\">从AI数据中心到整个美股：融资担忧蔓延，美元成避险赢家</a>  <font color=\"#6f6f6f\">Sohu</font></p>"
+  },
+  {
     "id": "aihot-20261211-gnews-usstock-ddb14ef7",
     "title": "美股收盘：标普、纳指最后时刻暴拉翻红，美光科技涨超11%",
     "originalTitle": "美股收盘：标普、纳指最后时刻暴拉翻红 美光科技涨超11% - 财联社",
@@ -557,6 +589,38 @@
     ],
     "context": "栏目聚焦巴西利亚政治与财政动态，此期围绕财政调整议题展开讨论，但信息量有限。",
     "contentHtml": "<p>Martha Beck conta sobre o ajuste fiscal que sobrou para Trabuco. Edição de Rafaela Duarte.\n (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261211-gnews-usstock-759aaef5",
+    "title": "美股期货全线转涨 纳斯达克100指数期货涨0.22%",
+    "originalTitle": "美股期货全线转涨 纳斯达克100指数期货涨0.22% - 东方财富网",
+    "summary": "美股期货全线由跌转涨，纳斯达克100指数期货上涨0.22%。该条为东方财富网的盘面快讯，反映期货市场整体止跌回升，其余指数具体涨幅正文未披露。",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NTXkxNlRVYjNZRVJVTWt0WVlDVlRlUEcxaWNidGo4dkdEZ2FxMkZ5cDl5Vi1UWmkzNFZibklWeTdWZjI0ZV96ZG80ZnhRbVJneWYwS09sRnRkRHQxQnFpSU9TNA?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-11T10:57:50.000Z",
+    "fetchedAt": "2026-12-11T13:43:53.192Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场快讯",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "股指期货",
+      "纳斯达克100",
+      "盘面快讯"
+    ],
+    "context": "美股期货是观察开盘走势的常用风向标，全线转涨显示此前跌势暂缓，值得跟踪能否延续至现货市场。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NTXkxNlRVYjNZRVJVTWt0WVlDVlRlUEcxaWNidGo4dkdEZ2FxMkZ5cDl5Vi1UWmkzNFZibklWeTdWZjI0ZV96ZG80ZnhRbVJneWYwS09sRnRkRHQxQnFpSU9TNA?oc=5\" target=\"_blank\">美股期货全线转涨 纳斯达克100指数期货涨0.22%</a>  <font color=\"#6f6f6f\">东方财富网</font></p>"
   },
   {
     "id": "aihot-20261211-sina-finance-afffd3b7",
@@ -3212,70 +3276,6 @@
       "盘中异动"
     ],
     "context": "回购公告与股价盘中异动同步出现，是港股个股短线资金关注的常见催化事件。"
-  },
-  {
-    "id": "aihot-20261211-eastmoney-724-6f842509",
-    "title": "财政部拟于12月18日续发1100亿元3年期附息国债“260022”",
-    "summary": "财政部拟于12月18日第一次续发行2026年记账式附息（二十二期）国债，为3年期固定利率附息债，竞争性招标面值总额1100亿元。票面利率与之前发行的同期国债相同，为1.22%，并进行甲类成员追加投标。",
-    "url": "https://finance.eastmoney.com/a/202612113953289680.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T02:28:03.000Z",
-    "fetchedAt": "2026-12-11T02:34:06.518Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "债券市场",
-      "财政政策",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "国债",
-      "财政部",
-      "债券发行",
-      "债券市场"
-    ],
-    "context": "国债续发行是财政部常规筹资操作，发行规模与票面利率对债券市场供给和利率预期有参考意义。"
-  },
-  {
-    "id": "aihot-20261211-gnews-ashare-118b7c83",
-    "title": "创业板指跌3%报2269.129点，沪深京近4900股下跌",
-    "originalTitle": "创业板指跌3%报2269.129点沪深京近4900股下跌_公司新闻_财经 - 证券之星",
-    "summary": "创业板指当日下跌3%，收报2269.129点，沪深京三市近4900只个股下跌。A股市场当日整体走弱，呈现个股普跌格局。",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCalhhbk5KdjZ3Nm43cHJXS05aOVBTdHJGTU4xU2tPaUdVcmg1Y24wUUZLODJTTGlIdFJyR2x0NXM0RGthcGhnMldSZi1rVU1ibGxBUDlETjVwLVRuZVdNNQ?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-11T02:01:00.000Z",
-    "fetchedAt": "2026-12-11T08:51:34.956Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "市场动态",
-      "A股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "创业板指",
-      "市场行情"
-    ],
-    "context": "指数单日跌3%且近4900股下跌属于明显的普跌行情，短期市场情绪与资金动向值得投资者关注。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCalhhbk5KdjZ3Nm43cHJXS05aOVBTdHJGTU4xU2tPaUdVcmg1Y24wUUZLODJTTGlIdFJyR2x0NXM0RGthcGhnMldSZi1rVU1ibGxBUDlETjVwLVRuZVdNNQ?oc=5\" target=\"_blank\">创业板指跌3%报2269.129点沪深京近4900股下跌_公司新闻_财经</a>  <font color=\"#6f6f6f\">证券之星</font></p>"
   },
   {
     "id": "aihot-20261211-microsoft-research-11139fb7",
