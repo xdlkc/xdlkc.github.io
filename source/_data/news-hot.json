@@ -10,7 +10,7 @@
       "汽车产业链",
       "A股"
     ],
-    "heatScore": 118.5,
+    "heatScore": 117.2,
     "sourceCount": 2,
     "latestAt": "2026-12-11T13:56:22.000Z",
     "summary": "中国机电商会发布声明，对美国众议院本周审议通过的《2026年网联汽车安全法案》表示严正关切和坚决反对，希望美方尊重市场规律、停止推进相关立法进程。该法案旨在将此前行政层面的限制固化为法律，包含针对中国设计或制造机动车及软硬件的进口和销售禁令，并设有针对中资持股比例的限制条款。",
@@ -52,7 +52,7 @@
       "国际关系",
       "A股"
     ],
-    "heatScore": 96.5,
+    "heatScore": 95.4,
     "sourceCount": 2,
     "latestAt": "2026-12-11T07:03:40.000Z",
     "summary": "应美国总统特朗普邀请，国家主席习近平将于12月13日至16日赴美国迈阿密出席二十国集团领导人第二十一次峰会。",
@@ -86,7 +86,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 82.1,
+    "heatScore": 81.2,
     "sourceCount": 1,
     "latestAt": "2026-12-11T12:29:30.000Z",
     "summary": "Anthropic 表示，其内部 Model 7 的实测进展已确认 AI 自动化研究越过公司设定的警戒阈值，相关风险等级被上调至「不确定」（uncertain）。鉴于模型已能自主构建生产级改进，而防御手段仍难以应对装备精良的攻击者，Anthropic 决定推迟下一代旗舰模型的预训练。",
@@ -102,8 +102,34 @@
     ]
   },
   {
-    "id": "hot-522d5cf5",
+    "id": "hot-f78dfc04",
     "rank": 4,
+    "title": "谷歌 DeepMind 用 CANOS-PST 与 CANOS-Switch 毫秒级缓解电网阻塞",
+    "industry": "AI",
+    "topics": [
+      "AI应用",
+      "行业动态",
+      "模型发布",
+      "研究"
+    ],
+    "heatScore": 80.3,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T14:59:34.000Z",
+    "summary": "谷歌 DeepMind 的 CANOS-PST 与 CANOS-Switch 帮助电网运营方缓解电网阻塞。两者可在毫秒级时间内完成响应，为电网实时调度提供 AI 支持。",
+    "items": [
+      {
+        "id": "aihot-20261211-google-deepmind-1129ff28",
+        "title": "谷歌 DeepMind 用 CANOS-PST 与 CANOS-Switch 毫秒级缓解电网阻塞",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-11T14:59:34.000Z",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-522d5cf5",
+    "rank": 5,
     "title": "Anthropic CEO Dario Amodei 欲借 TRACE Act 法案摧毁开放大语言模型",
     "industry": "工程与开源",
     "topics": [
@@ -111,7 +137,7 @@
       "AI政策",
       "研发效能"
     ],
-    "heatScore": 81,
+    "heatScore": 80.1,
     "sourceCount": 1,
     "latestAt": "2026-12-11T12:28:05.000Z",
     "summary": "Anthropic CEO Dario Amodei 被指希望通过 TRACE Act 法案摧毁开放大语言模型（open LLMs）。该争议在 Hacker News 引发热议，获得 946 分和 393 条评论。",
@@ -128,7 +154,7 @@
   },
   {
     "id": "hot-6271ca15",
-    "rank": 5,
+    "rank": 6,
     "title": "IBM向投资者阐述量子计算商业方案：预计十年内年收入潜力至少300亿美元",
     "industry": "金融与政策",
     "topics": [
@@ -137,7 +163,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 80.2,
+    "heatScore": 79.3,
     "sourceCount": 1,
     "latestAt": "2026-12-11T15:03:30.000Z",
     "summary": "IBM 周四与投资者会面，讲解量子计算的落地商业逻辑，预计十年内年收入潜力至少 300 亿美元。公司自上世纪 70 年代起布局量子相关研发，该技术正逐步进入商业化阶段。",
@@ -154,7 +180,7 @@
   },
   {
     "id": "hot-cbaeda56",
-    "rank": 6,
+    "rank": 7,
     "title": "Cloudflare 开源 Rust 推理引擎 Infire",
     "industry": "工程与开源",
     "topics": [
@@ -163,7 +189,7 @@
       "云原生",
       "研发效能"
     ],
-    "heatScore": 80.1,
+    "heatScore": 79.2,
     "sourceCount": 1,
     "latestAt": "2026-12-11T14:00:00.000Z",
     "summary": "Cloudflare 开源了用 Rust 构建的推理引擎 Infire，作为参考实现并分享构建经验。该引擎采用基于 RDMA 的分离式 prefill（disaggregated prefill）架构提升 GPU 效率，在 Kimi K2.7 Code 上 prefill 速度最高比 SGLang 快 44%。",
@@ -180,7 +206,7 @@
   },
   {
     "id": "hot-672fa8dc",
-    "rank": 7,
+    "rank": 8,
     "title": "雷鸟创新举办iO系列技术发布会：0.15cm³全彩MicroLED光引擎正式亮相",
     "industry": "金融与政策",
     "topics": [
@@ -189,7 +215,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 79,
+    "heatScore": 78.1,
     "sourceCount": 1,
     "latestAt": "2026-12-11T15:03:14.000Z",
     "summary": "雷鸟创新12月11日举办iO系列技术发布会，正式发布第四代彩色光学系统，带来体积仅0.15cm³的萤火光引擎2.0，为量产全彩MicroLED光引擎。配套蓝湖光波导DUV技术将芯片级光刻、刻蚀工艺引入光波导制造，提升显示效果与镜片通透性。首发搭载该系统的雷鸟iO+整机重量约45克，将于2027年春季正式发布。",
@@ -206,7 +232,7 @@
   },
   {
     "id": "hot-8d7ec811",
-    "rank": 8,
+    "rank": 9,
     "title": "央行：综合运用降准降息等多种货币政策工具 保持流动性充裕",
     "industry": "金融与政策",
     "topics": [
@@ -215,7 +241,7 @@
       "国内快讯",
       "港股"
     ],
-    "heatScore": 78.9,
+    "heatScore": 78,
     "sourceCount": 1,
     "latestAt": "2026-12-11T11:33:25.000Z",
     "summary": "中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神，强调实施好适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同经济增长和价格总水平预期目标相匹配。会议同时要求保持社会综合融资成本低位运行，坚持市场在汇率形成中发挥决定性作用，防范汇率短期超调风险，保持人民币汇率基本稳定。",
@@ -232,7 +258,7 @@
   },
   {
     "id": "hot-30f33656",
-    "rank": 9,
+    "rank": 10,
     "title": "Anthropic下周迎华尔街大考：承销行开评，解禁潮随后来袭",
     "industry": "金融与政策",
     "topics": [
@@ -241,7 +267,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 77.5,
+    "heatScore": 76.7,
     "sourceCount": 1,
     "latestAt": "2026-12-11T13:52:48.000Z",
     "summary": "Anthropic下周迎来华尔街大考，IPO承销投行将陆续启动覆盖评级，股票解禁潮也将随后到来。承销行首次定调与解禁窗口叠加，被视为检验其上市后股价表现的关键节点。",
@@ -258,7 +284,7 @@
   },
   {
     "id": "hot-1c210cfd",
-    "rank": 10,
+    "rank": 11,
     "title": "CNBC调查：腐败担忧笼罩美国之际，禁止政府官员炒股成为选民最优先议题",
     "industry": "金融与政策",
     "topics": [
@@ -267,7 +293,7 @@
       "宏观动态",
       "美股"
     ],
-    "heatScore": 76.1,
+    "heatScore": 75.3,
     "sourceCount": 1,
     "latestAt": "2026-12-11T14:01:23.000Z",
     "summary": "CNBC调查显示，48%的美国登记选民认为，即将上任的新一届国会最关键的议题应当是禁止政府官员拥有股票。该民调在腐败担忧席卷美国的背景下发布，官员持股禁令成为选民心中的头等优先事项。",
@@ -284,7 +310,7 @@
   },
   {
     "id": "hot-dabb8dec",
-    "rank": 11,
+    "rank": 12,
     "title": "参议员沃伦将任参议院银行委员会主席，准备严管AI行业",
     "industry": "AI",
     "topics": [
@@ -292,7 +318,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 75.6,
+    "heatScore": 74.7,
     "sourceCount": 1,
     "latestAt": "2026-12-11T13:00:00.000Z",
     "summary": "美国参议员伊丽莎白·沃伦即将出任参议院银行委员会主席，准备动用该职权整顿AI行业，甚至以监禁威胁高管。她在演讲中表示，企业及其高管不应逃脱AI模型造成损害的民事与刑事责任问责。",
@@ -309,7 +335,7 @@
   },
   {
     "id": "hot-774c3312",
-    "rank": 12,
+    "rank": 13,
     "title": "高盛拟借助AI节省成本，将初级银行家招聘削减10%",
     "industry": "金融与政策",
     "topics": [
@@ -318,7 +344,7 @@
       "就业市场",
       "A股"
     ],
-    "heatScore": 74,
+    "heatScore": 73.2,
     "sourceCount": 1,
     "latestAt": "2026-12-11T12:46:38.000Z",
     "summary": "高盛计划借助AI节省成本，将初级银行家招聘削减10%。这是头部投行以AI降本并直接收缩初级岗位规模的招聘调整计划。",
@@ -335,7 +361,7 @@
   },
   {
     "id": "hot-744650d5",
-    "rank": 13,
+    "rank": 14,
     "title": "大众将在圣诞节前就奥迪美国新工厂作出最终裁定",
     "industry": "金融与政策",
     "topics": [
@@ -344,7 +370,7 @@
       "海外投资",
       "A股"
     ],
-    "heatScore": 72.6,
+    "heatScore": 71.8,
     "sourceCount": 1,
     "latestAt": "2026-12-11T15:05:58.000Z",
     "summary": "大众汽车集团监事会将在圣诞节前就奥迪美国建厂方案作出最终裁定，奥迪监事会本周早些时候已批准该建厂方案。奥迪10月公布投资40亿美元，在佐治亚州建设其首个美国生产基地。",
@@ -361,7 +387,7 @@
   },
   {
     "id": "hot-5566f617",
-    "rank": 14,
+    "rank": 15,
     "title": "国新证券降至C类投行背后：两涉欺诈发行案、IPO保荐撤否率100%、储备项目为0",
     "industry": "金融与政策",
     "topics": [
@@ -370,7 +396,7 @@
       "国内财经",
       "A股"
     ],
-    "heatScore": 71.6,
+    "heatScore": 70.8,
     "sourceCount": 1,
     "latestAt": "2026-12-11T10:37:33.000Z",
     "summary": "中国证券业协会公布2026年证券公司投行业务、债券业务、财务顾问业务三项执业质量评价结果，国新证券投行评级降至C类。该公司两度涉及欺诈发行案，IPO保荐撤否率达100%，储备项目为0。",
@@ -387,7 +413,7 @@
   },
   {
     "id": "hot-d482d551",
-    "rank": 15,
+    "rank": 16,
     "title": "央行：深化金融供给侧结构性改革 提升金融服务实体经济的适配性",
     "industry": "金融与政策",
     "topics": [
@@ -396,7 +422,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 71.4,
+    "heatScore": 70.6,
     "sourceCount": 1,
     "latestAt": "2026-12-11T11:32:50.000Z",
     "summary": "中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，研究部署贯彻落实举措。会议强调深化金融供给侧结构性改革，提升金融服务实体经济的适配性。会议同时要求落实国务院常务会议和全国金融系统工作会议要求。",
@@ -413,7 +439,7 @@
   },
   {
     "id": "hot-1e03ee15",
-    "rank": 16,
+    "rank": 17,
     "title": "Anthropic 称其内部模型已能自我改进",
     "industry": "工程与开源",
     "topics": [
@@ -422,7 +448,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 71.2,
+    "heatScore": 70.4,
     "sourceCount": 1,
     "latestAt": "2026-12-11T09:13:04.000Z",
     "summary": "Anthropic 在官方风险报告更新中声称，其一个内部模型已能实现自我改进。消息在 Hacker News 引发讨论（38 分、25 条评论），具体评估细节以其官方报告为准。",
@@ -439,7 +465,7 @@
   },
   {
     "id": "hot-a371fa9f",
-    "rank": 17,
+    "rank": 18,
     "title": "沪深北交易所：住宅房地产开发企业可发行公司债券偿还存量债券",
     "industry": "金融与政策",
     "topics": [
@@ -448,7 +474,7 @@
       "债券市场",
       "港股"
     ],
-    "heatScore": 71,
+    "heatScore": 70.2,
     "sourceCount": 1,
     "latestAt": "2026-12-11T09:20:27.000Z",
     "summary": "12月11日，上交所、深交所、北交所发布关于房地产企业发行公司债券有关事项的通知，明确住宅房地产开发企业可以发行公司债券募集资金用于偿还存量债券。拟新增发行的房企须披露最近一年末净资产、一二线城市业务占比、扣除合同负债后资产负债率、非标债务占比、归母净利润及现金短债比六项指标，交易所鼓励结合实际设置增信措施。",
@@ -465,7 +491,7 @@
   },
   {
     "id": "hot-e99d9f1d",
-    "rank": 18,
+    "rank": 19,
     "title": "Meta Muse Charm 评测：有点可爱过头了",
     "industry": "AI",
     "topics": [
@@ -474,7 +500,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 70,
+    "heatScore": 69.3,
     "sourceCount": 1,
     "latestAt": "2026-12-11T13:00:00.000Z",
     "summary": "The Verge 在试用一周后评测 Meta 的 Muse Charm，认为这款硬件如其名般讨喜，但作者很难说清它到底面向谁。作者称它真正服务的是扎克伯格想把一件硬件送进用户手中的目标。",
@@ -490,31 +516,6 @@
     ]
   },
   {
-    "id": "hot-690f2c50",
-    "rank": 19,
-    "title": "orjson 存在未修复的严重漏洞",
-    "industry": "AI",
-    "topics": [
-      "安全",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "heatScore": 69.3,
-    "sourceCount": 1,
-    "latestAt": "2026-12-11T08:30:19.000Z",
-    "summary": "Trail of Bits 在 Python JSON 解析库 orjson 中发现严重漏洞，且维护者未发布修复版本，用其处理不可信来源 JSON 的用户需立即行动。该库月下载量达 2.27 亿次，vLLM、AutoGPT、Streamlit、DSPy 等均依赖它，可移除该库或改用新分叉 meteorjson，并排查依赖链。",
-    "items": [
-      {
-        "id": "aihot-20261211-simon-willison-e80fd48b",
-        "title": "orjson 存在未修复的严重漏洞",
-        "source": "Simon Willison",
-        "publishedAt": "2026-12-11T08:30:19.000Z",
-        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-        "score": 84
-      }
-    ]
-  },
-  {
     "id": "hot-2fb16dac",
     "rank": 20,
     "title": "AI 股抛售潮拖累亚洲股市大跌",
@@ -525,7 +526,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 69.3,
+    "heatScore": 68.6,
     "sourceCount": 1,
     "latestAt": "2026-12-11T05:52:27.000Z",
     "summary": "亚洲股市大跌，市场对 AI 热潮可持续性的担忧叠加美联储或进一步收紧政策的前景，引发科技股集中抛售。彭博记者 Winnie Hsu 对此次行情进行了报道。",
