@@ -1,5 +1,340 @@
 [
   {
+    "id": "aihot-20261211-eastmoney-724-6fab4398",
+    "title": "哥伦比亚总统：4名嫌疑人因涉嫌参与恐袭被捕",
+    "summary": "哥伦比亚总统德拉埃斯普列亚表示，已有4名涉嫌参与帕斯托市恐怖袭击事件的嫌疑人被捕。警方初步调查认为，此次袭击与原“哥伦比亚革命武装力量”的一个分裂组织有关。",
+    "url": "https://finance.eastmoney.com/a/202612123953921871.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-11T16:21:33.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国际动态",
+      "A股",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "哥伦比亚",
+      "恐袭",
+      "国际快讯",
+      "安全"
+    ],
+    "context": "帕斯托市恐袭案调查取得新进展，事件被初步指向原“哥伦比亚革命武装力量”分裂组织。"
+  },
+  {
+    "id": "aihot-20261211-the-decoder-bbba4eb2",
+    "title": "OpenAI 首次公布用量能耗数据：少数重度用户撑起 AI 真实资源负载",
+    "originalTitle": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+    "author": "Manuel Uth",
+    "summary": "OpenAI 首次披露详细能耗数据：一次典型的 ChatGPT 或 Codex 请求耗电 0.33 瓦时，而耗能最高的 10% 用户将平均值推高至 2.9 瓦时。该数据不包含 API 流量和预训练环节，OpenAI 也尚未公布公司整体能耗总量。",
+    "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-11T16:19:10.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "能源与可持续",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "能耗数据",
+      "ChatGPT",
+      "Codex"
+    ],
+    "context": "这是 OpenAI 首次公开单次请求能耗基准，为评估 AI 的真实环境成本提供了官方数据。",
+    "contentHtml": "<p><strong>For the first time, OpenAI has reported how much electricity ChatGPT and Codex requests use and how much water they consume, directly and indirectly. The figures show a wide gap between everyday questions and compute-intensive tasks: a small group of power users drives up average resource use per request.</strong></p><p>OpenAI analyzed a random sample of 0.1 percent of all ChatGPT and Codex requests from July 2026. The data cover just over a quarter of its inference capacity and span text, image, and audio generation, web searches, and multistep workflows. OpenAI doesn't yet operate its own data centers, so the consumption figures come from the cloud providers it rents from.</p><p>To show how complex tasks skew the numbers, <a href=\"https://openai.com/index/how-much-water-and-electricity-does-ai-use/\">OpenAI reports</a> the median, the overall average, and the 90th percentile. The median represents a typical request: half use less, half use more. The 90th percentile marks the threshold for the most resource-intensive 10 percent of requests. It's a proxy for power users who ask the systems to rework large codebases or analyze large volumes of technical data.</p><p>The median request uses 0.002 milliliters of water to cool the data center—a droplet the size of a sesame seed, according to OpenAI. At the 90th percentile, that rises to 1.0 milliliter, 500 times the median. The average, 0.97 milliliters, is nearly as high.</p><p>The effect is even clearer for electricity. The median request uses 0.33 watt-hours, compared with 2.7 watt-hours at the 90th percentile. The overall average is higher still, at 2.9 watt-hours. Exceptionally demanding jobs, such as using Codex to select drug candidates from lab data, pull the average above the 90th percentile.</p><p>For the first time, OpenAI also reports indirect water consumption at its US sites: the water used to generate their electricity. Its methodology includes evaporation from hydroelectric reservoirs.</p><p>That indirect consumption far exceeds water use on-site: 0.91 milliliters per request at the median and 11 milliliters (about two teaspoons) at both the average and the 90th percentile. OpenAI attributes some of the variation to trade-offs in cooling technology.</p><p>Closed-loop and low-water cooling systems can sharply cut water use on-site. Under some conditions, though, they need more electricity, increasing water use at power plants. Evaporative cooling can use less electricity but consumes water at the data center itself.</p><p>CO₂ emissions average 1.5 grams per request, the same as the 90th percentile and 10 times the median of 0.15 grams. Those figures reflect the local US power mix. At the Google sites OpenAI uses, calculated emissions drop 89 percent when the company factors in cloud providers' green power purchases.</p><p>The gap illustrates the difference between location-based and market-based accounting. Renewable energy contracts can lower market-based emissions figures without immediately changing the local power mix in the hour a request is processed. Meanwhile, data center expansion is already putting US grids <a href=\"https://the-decoder.com/report-aging-power-grid-puts-openai-and-microsofts-growth-at-risk/\">at risk of bottlenecks</a>.</p><h2>Growing usage could more than offset efficiency gains</h2><p>OpenAI says its systems have grown more efficient this year. Between March and July 2026, average electricity use per request fell 27 percent, largely thanks to software optimizations. Direct water consumption fell 49 percent over the same period, even as average request length grew in tokens.</p><p>In a June 2025 blog post, OpenAI CEO Sam Altman wrote that a ChatGPT request used <a href=\"https://the-decoder.com/a-single-chatgpt-query-uses-as-much-energy-as-a-google-search-did-in-2009/\">an average of 0.34 watt-hours</a> of electricity and 0.000085 gallons (about 0.32 milliliters) of water. His electricity figure is strikingly close to the new median of 0.33 watt-hours. OpenAI hasn't clarified whether the earlier figure was a median, an average, or based on a different definition of a request.</p><p>Shaolei Ren, an engineering professor at the University of California, Riverside, told <a href=\"https://www.wired.com/story/openai-power-users-water-and-energy-use/\">WIRED</a>&nbsp;the efficiency gains were \"remarkable.\" The figures roughly match his own 2023 calculations, but the systems can now do more. \"In 2023, we were looking at a short text response, like an email,\" Ren said. \"Today, you can perhaps make an entire slide deck.\"</p><p>Still, Ren pointed to a possible rebound effect known as the Jevons paradox: when a technology gets more efficient, people may use it so much more that the increase in volume outweighs the savings per request.</p><p>OpenAI acknowledges that overall consumption could rise even as individual requests get more efficient. Last July, the company said users were sending 2.5 billion prompts to ChatGPT daily, and its services <a href=\"https://the-decoder.com/openai-revenue-keeps-surging-as-company-seeks-30-billion-in-fresh-capital/\">continue to grow rapidly</a>. Tech companies are also encouraging more complex uses. OpenAI offers a <a href=\"https://the-decoder.com/openai-launches-a-codex-plugin-that-runs-inside-anthropics-claude-code/\">Codex plugin</a> for background tasks in developer tools, and its <a href=\"https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/\">new Dots agents run in the background around the clock</a>.</p><p>Boris Gamazaychikov, co-founder of the Sustainable AI Group and former head of sustainability at Salesforce, said the gap between the median and the average surprised him. With agents like Dots always running, compute-intensive requests are likely to become more common. \"The high skew ends of this distribution—from everything we're seeing, the AI data center build-out is meant to support a world where that's the predominant type of use,\" Gamazaychikov told WIRED.</p><h2>Everyday comparisons draw attention away from the overall load</h2><p>OpenAI uses two charts to put the figures in familiar terms. A half-liter bottle, it says, holds enough water to cool 250,000 median requests but only 500 requests at the 90th percentile. A 60-liter shower equals the cooling water for 30 million median requests or 60,000 intensive ones.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/cpt_water_use_median-770x777.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/cpt_water_use_median-770x777.png\" alt=\"OpenAI chart comparing data center cooling water with a bottle of water, a shower, and daily household consumption.\" width=\"770\" height=\"777\"></a><figcaption>OpenAI compares a half-liter bottle of water with the on-site cooling needs of 250,000 typical requests (median) or 500 complex ones (90th percentile). | <span>Image: OpenAI</span></figcaption></figure><p>Running a microwave for one minute uses as much electricity as 51 median requests or six average ones. Brewing a pot of coffee equals 364 median requests or 40 average ones. Running a load in an electric dryer equals 9,700 median requests or 1,100 average ones. Even a billion requests, OpenAI says, would use less than 3 percent of the electricity all TVs in US homes consume in a day.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt_energy_use_median-770x640.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt_energy_use_median-770x640.png\" alt=\"OpenAI chart comparing electricity use for ChatGPT and Codex requests with a microwave, a coffee maker, and a clothes dryer.\" width=\"770\" height=\"640\"></a><figcaption>OpenAI compares the electricity used by individual ChatGPT and Codex requests with running a microwave, brewing coffee, or using an electric dryer. | <span>Image: OpenAI</span></figcaption></figure><p>It's a familiar industry framing: focus on a tiny, isolated action, and resource use looks negligible. <a href=\"https://the-decoder.com/google-downplays-ais-environmental-impact-in-new-study/\">Google took a similar approach last year,</a> reporting that a typical Gemini text request used 0.24 watt-hours, less electricity than nine seconds of TV. But these comparisons often miss the environmental burden of billions of daily interactions and multistep background processes: people don't watch TV for just a few seconds, and everyday AI use doesn't stop at one short request.</p><h2>Gaps in the data rule out a full lifecycle assessment</h2><p>OpenAI's methodology doesn't support a full accounting of resource use over the systems' lifecycle or at individual sites. The company still hasn't published absolute, company-wide totals for water use, electricity consumption, or CO₂ emissions.</p><p>The study excludes API traffic, chip manufacturing, and data center construction. Its headline figures also leave out model pretraining.</p><p>For one current flagship model, OpenAI puts the amortized energy cost of pretraining at 2.43 watt-hours per request to date. That figure is specific to the model and changes as the cost is spread across all past and future requests, including API calls. It excludes post-training and fine-tuning and can't simply be added to the average for all ChatGPT and Codex requests.</p><p>French startup Mistral AI showed what broader lifecycle accounting can look like with the first comprehensive <a href=\"https://the-decoder.com/mistral-ai-publishes-the-first-comprehensive-life-cycle-assessment-of-a-large-language-model/\">environmental assessment of an AI model</a>. For Mistral Large 2, it counted training, a share of hardware manufacturing, and 18 months of use. The totals came to 20.4 kilotons of CO₂ equivalent, 281,000 cubic meters of water, and 660 kilograms of antimony equivalent, a measure of the rare metals and minerals consumed.</p><p>OpenAI has no plans to update its per-request statistics regularly. Instead, it points to its \"National Community Compact,\" under which it intends to publish water plans and actual consumption figures for data centers it builds and operates itself.</p><p>At some sites, OpenAI aims to become \"water positive\" within the first five years of operation, returning more water than it consumes through local conservation and restoration projects. Examples include a project in Milam County, Texas, with SB Energy, its partner on a planned <a href=\"https://the-decoder.com/openai-wants-its-biggest-data-center-yet-and-nvidia-would-back-the-bill/\">mega data center in Ohio</a>, and Project Lighthouse in Port Washington, Wisconsin, operated by Oracle and Vantage. Without company-wide totals, it's hard to tell how much those local projects can offset the growing resource demands of more complex AI applications.</p>"
+  },
+  {
+    "id": "aihot-20261211-bloomberg-markets-16574b95",
+    "title": "历史学家Margaret MacMillan谈战后国际秩序\"危险\"崩塌",
+    "originalTitle": "Historian On “Dangerous” Collapse Of Postwar Order",
+    "summary": "历史学家Margaret MacMillan在接受Bloomberg记者Mishal Husain采访时表示，二战后建立的国际秩序正在人们眼前崩塌，她称这一局面\"很危险\"。原文为简短视频访谈摘要，未附访谈的具体论据与细节。",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/historian-on-dangerous-collapse-of-postwar-order-video",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-11T16:18:32.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "国际政治",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "地缘政治",
+      "国际秩序",
+      "历史学家观点",
+      "Bloomberg"
+    ],
+    "context": "在当前地缘政治紧张背景下，知名历史学家对战后秩序瓦解的直接警告对研判宏观政策风险有一定参考价值。",
+    "contentHtml": "<p>“It’s dangerous.”</p>\n<p>Historian Margaret MacMillan tells Mishal Husain that the post-WWII order is breaking down before our eyes.\n (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261211-sina-finance-0cab24ff",
+    "title": "富国银行首次覆盖特斯拉：人形机器人业务增长潜力已反映在股价中",
+    "originalTitle": "富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中",
+    "summary": "富国银行12月11日首次覆盖特斯拉，给予\"中性\"（Equal Weight）评级及345美元目标价。该行认为特斯拉是投资具身智能领域具有规模化优势的企业，但人形机器人业务的增长潜力已反映在股价中。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwuy5751914.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-11T16:14:09.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 67,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "富国银行",
+      "特斯拉",
+      "机构评级",
+      "人形机器人"
+    ],
+    "context": "华尔街机构对特斯拉机器人业务估值分歧的最新表态，为判断当前股价定价程度提供参考。"
+  },
+  {
+    "id": "aihot-20261211-sina-finance-aebd036a",
+    "title": "距政府停摆截止仅剩数小时，美参议院即将审议拨款法案",
+    "originalTitle": "距离政府停摆截止仅剩数小时，参议院即将审议拨款法案",
+    "summary": "美国参议院将于周五就众议院提交的政府拨款议案举行程序性投票，该议案将把政府资金维持至3月19日，有望避免政府关门。目前距离政府停摆截止仅剩数小时。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6173187.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-11T16:13:28.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "海外政策动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "美国政府停摆",
+      "拨款法案",
+      "参议院",
+      "宏观政策"
+    ],
+    "context": "美国政府停摆与否是影响美股与全球市场风险偏好的关键宏观变量，此次投票临近截止期限，结果具有较高不确定性。",
+    "contentHtml": "<p>　　<strong>核心要点</strong></p><p>　　参议院将于周五就众议院提交的政府拨款议案举行程序性投票，该议案将把政府资金维持至 3 月 19 日，有望避免政府关门。 本次投票或将结束参众两院共和党人之间的僵局，双方此前对拨款法案涵盖范围存在分歧。 若程序性投票获得通过，参议员需要突破参议院议事规则，赶在午夜政府资金到期前对法案正文进行最终表决。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/59/w550h309/20261212/78b1-79f4f0f91b051f2a86ae310d589bf31b.png\" alt=\"2026 年 9 月 14 日，华盛顿国会山，南达科他州共和党参议院多数党领袖约翰・图恩在参议院会议厅外接受记者采访\"><span>2026 年 9 月 14 日，华盛顿国会山，南达科他州共和党参议院多数党领袖约翰・图恩在参议院会议厅外接受记者采访</span></p><p>　　参议院周五预计将对众议院已经通过的拨款法案采取行动，力求在午夜节点到来之前避免联邦政府停摆。</p><p>　　这份临时拨款法案将维持现有政府资金规模至明年 3 月 19 日，该法案的推进有望化解参众两院共和党人的僵持局面，分歧焦点在于拨款法案中是否附加其他立法诉求。周五审议的这份法案<strong>并未纳入国防法案延期、农业法案，也没有强化出口管制的相关条款</strong>，而以上几项都是参议院领导层原本希望加入的内容。</p><p>　　参议院计划周五上午晚些时候，对众议院版本的临时持续决议拨款法案举行程序性投票。如果跨过程序性门槛，参议员们必须同意缩短辩论时长，赶在政府资金耗尽前完成最终表决。</p><p>　　参议院多数党领袖、南达科他州共和党人约翰・图恩原本支持采用 “综合大法案” 方案：一方面将现有拨款水平延续至 3 月 19 日，同时一并完成国防法案重新授权、新谈判达成的农业法案。参议院版本还计划纳入立法分支、军事建设及退伍军人事务部门的全年完整拨款。</p><p>　　但这份内容更庞杂的参议院版本法案，周三未能通过程序性表决。图恩随之调整策略，转向内容更精简的众议院版本，众议院该法案已于周三晚些时候闯关成功。众议院版本包含两项年度拨款法案，但不含国防法案与农业法案。</p><p>　　国防法案多项核心权限将于 12 月 31 日到期；支持该法案延期以及新版农业法案的议员表示，第 119 届国会会期结束前，国会还剩一周时间，仍可以继续推进上述议题。</p><p>　　参议院拨款委员会首席民主党议员、华盛顿州参议员帕蒂・默里周四在参议院会场发言：“我们必须尽快让这份临时拨款决议落地，防止政府关门。但即便做到这一步，参议院也不能就此停下工作。”</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
+    "author": "环球市场播报"
+  },
+  {
+    "id": "aihot-20261211-eastmoney-724-a62b7559",
+    "title": "美联储理事库克的律师对白宫听证会提出新的担忧",
+    "summary": "美联储理事库克的律师对白宫听证会提出新的担忧。该快讯信息较为简短，暂未披露担忧涉及的具体内容与后续安排。",
+    "url": "https://finance.eastmoney.com/a/202612123953921360.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-11T16:13:20.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政策动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "美联储",
+      "库克",
+      "白宫",
+      "听证会"
+    ],
+    "context": "库克与白宫围绕听证会的争议出现新动向，后续进展值得跟踪。"
+  },
+  {
+    "id": "aihot-20261211-techcrunch-ai-a300310e",
+    "title": "SpaceX 灵感热泵初创 Karman Industries 融资 3.2 亿美元用于数据中心冷却",
+    "originalTitle": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "author": "Tim De Chant",
+    "summary": "受 SpaceX 启发的热泵初创公司 Karman Industries 完成 3.2 亿美元 B 轮融资，资金用于数据中心冷却。此轮融资是在公司业务转向数据中心冷却领域之后完成，融资金额规模较大。",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-11T16:10:27.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI基础设施",
+      "行业融资",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Karman Industries",
+      "融资",
+      "数据中心冷却",
+      "热泵"
+    ],
+    "context": "AI 数据中心扩张推动高效散热需求，热泵等新型冷却方案正成为资本关注的方向。",
+    "contentHtml": "<p>Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.</p>"
+  },
+  {
+    "id": "aihot-20261211-techcrunch-ai-083eab9a",
+    "title": "性、毒品与安全审查：美国“AI 国有化”为何麻烦重重",
+    "originalTitle": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "author": "Rebecca Bellan",
+    "summary": "美国官员正在探索对 AI 实行“软国有化”的路径，但安全审查可能成为一大现实障碍。外国国籍、吸毒史和非传统生活方式，都可能让硅谷最抢手的前沿 AI 研究者难以通过安全审查，使这一设想难以落地。",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-11T16:05:06.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 63,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "行业动态",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI政策",
+      "国有化",
+      "安全审查",
+      "硅谷"
+    ],
+    "context": "这篇 TechCrunch 分析指出，美国若推进 AI 国有化，顶尖研究者的背景与严格审查制度之间的落差将成关键阻力。",
+    "contentHtml": "<p>U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.</p>"
+  },
+  {
+    "id": "aihot-20261211-techcrunch-ai-03eccd2f",
+    "title": "英伟达CEO黄仁勋再度在国会度过糟糕一天",
+    "originalTitle": "Jensen Huang had another bad day in Congress",
+    "author": "Russell Brandom",
+    "summary": "英伟达CEO黄仁勋再次在国会遭遇议员尖锐批评，度过糟糕一天。共和党众议员Pat Fallon会后对记者表示：\"我不知道这是犯罪行为还是令人难以置信的疏忽，反正没有一样是好事。\"",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-11T15:59:27.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "行业动态",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "黄仁勋",
+      "英伟达",
+      "国会听证",
+      "监管审查"
+    ],
+    "context": "议员公开将其行为与\"犯罪行为或重大疏忽\"相提并论，措辞严厉，显示针对英伟达的国会审查压力仍在持续。",
+    "contentHtml": "<p>\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"</p>"
+  },
+  {
+    "id": "aihot-20261211-hacker-news-top-f0532aff",
+    "title": "Cryptography Engineering 博客发文呼吁阻止 STOP CSAM 法案",
+    "originalTitle": "Stop the STOP CSAM Act",
+    "author": "matthewdgreen",
+    "summary": "Cryptography Engineering 博客发布文章，呼吁阻止 STOP CSAM 法案。该文登上 Hacker News 热榜，获得 148 points 和 19 条评论讨论。",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-11T15:49:40.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "隐私与安全",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "STOP CSAM",
+      "加密政策",
+      "隐私",
+      "立法"
+    ],
+    "context": "密码学领域博客就儿童安全相关立法公开发声， encryption 与隐私政策走向受社区关注。"
+  },
+  {
     "id": "aihot-20261211-gnews-usstock-b268a16d",
     "title": "深夜时段中概股集体拉升",
     "originalTitle": "深夜！中概股集体拉升 - 21财经",
@@ -263,6 +598,39 @@
     "contentHtml": "<p><span> December 11, 2026 </span><span>Research</span></p><p>The Energy Grids Team</p><p>Introducing two new methods that help relieve power grid congestion in milliseconds</p><p>Today, we introduce two new machine learning models, <a href=\"https://arxiv.org/pdf/2612.08029\">CANOS-PST</a> and <a href=\"https://doi.org/10.48550/arXiv.2612.11860\">CANOS-Switch</a>, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy.</p><p>As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion.</p><p>These actions are often costly: in 2025, U.S. grid congestion costs <a href=\"https://www.researchgate.net/publication/388034154_Grid-enhancing_technologies_for_clean_energy_systems\">exceeded $17 billion</a>, while European congestion management reached an estimated <a href=\"https://cms-production.auroraer.com/wp-content/uploads/2025/12/The-State-of-European-Power-Grids%E2%80%94A-Meta-Analysis-.pdf\">€8.9 billion</a> in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts.</p><p>In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic networks, our models find routing options in milliseconds—orders of magnitude faster than conventional methods and without relying on costly generation changes.</p><h2>Tackling energy grid congestion</h2><p>Grids often have untapped capacity, where only a few lines are overloaded while headroom remains on neighboring lines. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each transmission line, and topology optimization, which changes how the power grid is connected. Our models focus on steering hardware that implements each approach: phase-shifting transformers (PSTs) for power flow control, and switches that open or close connections within substations for topology optimization.</p><p>Adjusting a single PST or a switch affects the whole network, and can create wider effects across the grid. Traditional optimizers can trace those effects, but they must solve the physics of alternating current alongside vast combinations of possible settings. Because this process is very slow, operators fall back on expensive generator adjustments even when existing hardware could have cleared the bottleneck.</p><p><a href=\"https://arxiv.org/abs/2612.08029\">CANOS-PST</a> and <a href=\"https://arxiv.org/abs/2612.11860\">CANOS-Switch</a> are physics-constrained models that can solve these optimization problems fast enough for real-world grid scales.</p><p>Both models take a snapshot of the grid as input, with features like overall layout and the demand and generation at particular points. They then predict physically valid grid control settings — PST settings for CANOS-PST, and open or closed substation switches for CANOS-Switch — by pairing a graph neural network and an embedded differentiable power flow solver, which means they can accurately model and predict how power flows across a network.</p><p>We tested both models on synthetic datasets modeled on realistic U.S. transmission networks and data from the <a href=\"https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/go-competition\">ARPA-E Grid Optimization Competition</a>. On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cuts overloads by 21% — more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) — at similar speedups.</p><p>These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze.</p><h2>Partnering for real-world impact</h2><p>CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our <a href=\"https://arxiv.org/abs/2403.17660\">CANOS model</a>, which optimizes generator dispatch to lower costs.</p><p>Moving solve times down to milliseconds changes what grid tools can do. In the short term, it could help operators clear daily bottlenecks without wasting clean power or increasing costs for consumers. In the long term, this could help open up more renewable energy options by demonstrating they would not be limited by congestion. For example, when planners run simulations to screen new solar or wind farm proposals for congestion, a project that might otherwise be turned down could be accommodated through careful control of PSTs or switches. While traditional methods are too slow for this screening process, CANOS-PST and CANOS-Switch can help uncover that untapped capacity.</p><p>There is still significant work to move from research to live grid operations. While these two new models control PSTs and switches separately, real control rooms coordinate multiple types of equipment together. Extending this approach to jointly coordinate additional grid controls is a natural next step to unlock even more capacity from existing lines. Before either model can be deployed in control rooms, it must be evaluated by domain experts with rigorous offline testing and comparisons against live operations.</p><p>We look forward to collaborating with transmission system operators, energy researchers, and the wider power systems community. Together with our work on <a href=\"https://deepmind.google/science/weathernext/\">weather forecasting</a> for energy, we hope these tools open new paths toward reliable, affordable, and clean electricity for everyone. For questions, reach out to: <a>canos-grid-ai@google.com</a></p>",
     "author": "The Energy Grids Team",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><span> 2026年12月11日 </span><span>研究</span></p><p>能源电网团队</p><p>介绍两种可在毫秒级帮助缓解电网阻塞的新方法</p><p>今天，我们推出两个新的机器学习模型——<a href=\"https://deepmind.google/%22https://arxiv.org/pdf/2612.08029/%22\">CANOS-PST</a> 和 <a href=\"https://deepmind.google/%22https://doi.org/10.48550/arXiv.2612.11860/%22\">CANOS-Switch</a>，它们可以帮助电网运营商以传统工具所需时间的一小部分来缓解电力阻塞。通过寻找更智能的方式让电力绕过瓶颈进行输送，这些模型有望支持更经济、更可靠、更清洁的能源。</p><p>随着电力需求不断增长，电网面临一个问题：即使拥有足够的电力来满足需求，它们也常常缺乏将电力输送到所需地点的输电容量。这个问题被称为阻塞：每条电力线路只能承载有限的电力，超过该限制便会开始过热。由于哪怕仅一条线路过载都会威胁整个电网的安全，运营商必须采取行动，例如削减或调整发电厂出力，来解决阻塞问题。</p><p>这些行动往往代价高昂：2025 年，美国电网阻塞成本<a href=\"https://deepmind.google/%22https://www.researchgate.net/publication/388034154_Grid-enhancing_technologies_for_clean_energy_systems/%22\">超过 170 亿美元</a>，而 2024 年欧洲的阻塞管理成本估计达到 </p>"
+  },
+  {
+    "id": "aihot-20261211-hacker-news-top-823f35c2",
+    "title": "Earendil 博客文章 Radius 登上 Hacker News 热榜",
+    "originalTitle": "Radius",
+    "author": "soheilpro",
+    "summary": "Earendil 博客的 Radius 一文登上 Hacker News 热榜，目前获 103 分和 66 条评论，被归入社区与工程类话题。本次提供的正文仅有热度数据，未给出文章内容细节，具体主题需参见原文。",
+    "url": "https://earendil.com/posts/radius/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-11T14:57:28.000Z",
+    "fetchedAt": "2026-12-11T16:22:42.852Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Hacker News",
+      "Radius",
+      "Earendil",
+      "社区讨论"
+    ],
+    "context": "原文信息有限，仅能确认该文在 Hacker News 获得较高社区关注度，适合对 Earendil 博客感兴趣的读者进一步查看。"
   },
   {
     "id": "aihot-20261211-gnews-usstock-586b5202",
@@ -3382,169 +3750,6 @@
     "contentHtml": "<p>Australia can’t cut government spending back to historical levels despite pressure to rein in outlays, as an aging population drives growing demand for public services, Treasurer Jim Chalmers said.</p>"
   },
   {
-    "id": "aihot-20261211-eastmoney-724-d071d2e4",
-    "title": "南兴股份、索菲亚成立新公司，经营范围含智能机器人研发",
-    "originalTitle": "南兴股份、索菲亚成立新公司 含智能机器人的研发业务",
-    "summary": "南兴股份与索菲亚近日共同成立广东锐智新程工业技术有限公司，经营范围包含智能机器人的研发、工业机器人销售及安装维修、人工智能行业应用系统集成服务等。企查查股权穿透显示，新公司由南兴股份旗下东莞市遥遥领先智能科技有限公司与索菲亚全资子公司广州宁基智能系统有限公司共同持股，法定代表人为蔡建发。",
-    "url": "https://finance.eastmoney.com/a/202612113953338642.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T04:52:11.000Z",
-    "fetchedAt": "2026-12-11T04:58:58.321Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司动态",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "南兴股份",
-      "索菲亚",
-      "智能机器人"
-    ],
-    "context": "两家上市公司通过子公司合资布局机器人与人工智能相关业务，属工商注册层面的动态，实际业务落地仍待观察。"
-  },
-  {
-    "id": "aihot-20261211-eastmoney-724-afd0bb26",
-    "title": "因生产、销售不合格产品，斯凯奇太仓公司被罚没4.5万余元",
-    "summary": "斯凯奇（太仓）商贸物流有限公司因生产、销售不符合保障人体健康和人身财产安全的国家标准、行业标准的产品，近日被太仓市市场监督管理局罚款3.1万元，并没收违法所得1.4万余元。天眼查信息显示，该公司成立于2017年4月，注册资本2.2亿美元，由斯凯奇中国有限公司全资持股。",
-    "url": "https://finance.eastmoney.com/a/202612113953338474.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T04:51:25.000Z",
-    "fetchedAt": "2026-12-11T04:58:58.321Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "监管合规",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "斯凯奇",
-      "行政处罚",
-      "产品质量",
-      "市场监管"
-    ],
-    "context": "国际知名运动品牌斯凯奇在华全资子公司因产品质量问题被属地监管部门处罚，涉及消费品质量合规。"
-  },
-  {
-    "id": "aihot-20261211-eastmoney-724-23bdcc2e",
-    "title": "珠海港控股集团注册资本增至64.3亿元",
-    "originalTitle": "珠海港控股集团有限公司增资至64.3亿",
-    "summary": "珠海港控股集团有限公司近日完成工商变更，注册资本由44.3亿元增至约64.3亿元，增资约20亿元。该公司成立于2008年12月，法定代表人为刘海涛，由珠海交通控股集团有限公司与广东省财政厅共同持股，经营范围包括企业总部管理、以自有资金从事投资活动、港口货物装卸搬运活动等。",
-    "url": "https://finance.eastmoney.com/a/202612113953338510.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T04:51:15.000Z",
-    "fetchedAt": "2026-12-11T04:58:58.321Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "国内快讯",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "珠海港",
-      "工商变更",
-      "注册资本",
-      "国企"
-    ],
-    "context": "珠海港控股集团为地方国资旗下港口类企业主体，此次增资反映国资对其资本投入加大，后续动向值得关注。"
-  },
-  {
-    "id": "aihot-20261211-eastmoney-724-7bea2cbe",
-    "title": "儒意电影成立潮玩文化公司时光里",
-    "originalTitle": "儒意电影成立潮玩文化公司",
-    "summary": "儒意电影近日成立北京时光里潮玩文化有限公司，由儒意电影间接全资持股，法定代表人为李金蕾。该公司经营范围包含文艺创作、日用品销售、服装服饰零售、鞋帽零售、化妆品零售、电子产品销售、家用电器销售等。上述信息来自企查查APP工商数据及股权穿透。",
-    "url": "https://finance.eastmoney.com/a/202612113953338317.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T04:47:47.000Z",
-    "fetchedAt": "2026-12-11T04:58:58.321Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司动态",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "儒意电影",
-      "潮玩",
-      "公司注册"
-    ],
-    "context": "影视公司注册潮玩文化类新公司属工商动态，可关注其内容衍生业务的后续动向。"
-  },
-  {
-    "id": "aihot-20261211-wscn-global-423f931d",
-    "title": "人民日报评论：国产算力撑起中国AI下一程",
-    "originalTitle": "人民日报评论：国产算力 撑起中国AI下一程",
-    "author": "叶桢",
-    "summary": "人民日报发表评论《国产算力 撑起中国AI下一程》，提出国产算力将支撑中国人工智能的下一阶段发展。文章聚焦算力对AI进程的基础支撑作用，属权威党报层面的政策导向表态。",
-    "url": "https://wallstreetcn.com/articles/3787872",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-11T04:46:53.000Z",
-    "fetchedAt": "2026-12-11T04:58:58.320Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观政策",
-      "AI产业",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "人民日报",
-      "国产算力",
-      "人工智能",
-      "政策风向"
-    ],
-    "context": "人民日报评论常被视为政策风向信号，算力国产化议题对AI与算力产业链投资具有参考意义。"
-  },
-  {
     "id": "aihot-20261211-hacker-news-top-8b9c3e8a",
     "title": "美国政府与前沿 AI 实验室被指密谋快速扼杀开放权重 AI 模型",
     "originalTitle": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
@@ -4364,142 +4569,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>亚马逊设备与服务高级副总裁 Panos Panay 在接受<a href=\"https://arstechnica.com/%22https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027/%22\">彭博社（Bloomberg）的</a>Power On 播客采访时表示，亚马逊明年“肯定”会开始进军移动 AI 设备领域。</p><p>Panay 没有具体说明亚马逊&nbsp;正在探索的移动 AI 设备类型，但表示亚马逊计划在未来几年推出“一大批新设备”，并指出了“不同的外形设计”。</p><p>“毫无疑问，我们正在引入的智能体能力——以及即将进入家庭核心 Alexa 的更深层次推理——现在需要转化为口袋中的更深层次推理和智能体能力，”Panay 说，“我们的客户正在提出这种需求。他们想要它。”</p><p>彭博社报道称，这位高管“没有明确确认推出智能手机的计划”，这一点耐人寻味，因为就在今年 5 月，Panay 还告诉《金融时报》，亚马逊智能手机<a href=\"https://arstechnica.com/%22https://arstechnica.com/gadgets/2026/05/amazon-exec-downplays-new-fire-phone-rumors-no-clear-path-that-makes-sense//%22\">“压根就不是目标。”</a></p><p>在与彭博社的交谈中，Panay 对智能眼镜的态度则更为坦率。自 2023 年推出<a href=\"https://arstechnica.com/%22https://www.cnet.com/videos/amazon-unveils-echo-frames//%22\">第三代 Echo Frames</a>以来，亚马逊尚未发布过新的智能眼镜。</p><p>“我喜欢眼镜，我喜欢这种外形设计，”Panay 告诉彭博社，“我并不是坐在这里说我们不做眼镜。”</p><p>在多年<a href=\"https://arstechnica.com/%22https://arstechnica.com/gadgets/2024/07/alexa-had-no-profit-timeline-cost-amazon-25-billion-in-4-years//%22\">传出亏损的消息</a>之后，亚马逊加大了将 Alexa 变现的力度。要让这款语音助手实现盈利，其最好的、<a href=\"https://arstechnica.com/%22https://arstechnica.com/gadgets/2025/09/alexas-survival-hinges-on-you-buying-more-expensive-amazon-devices//%22\">或许也是最后的</a>一次机会，就是 Alexa+——基于生成式 AI 的订阅版 Alexa。目前，Alexa+ 可在包括智能音箱和智能显示屏在内的 Echo 设备上使用。但从明年开始，Alexa+ 似乎将把触角延伸到亚马逊的设备阵地之外。</p><p>“硬件不是一天就能造出来的，”Panay 指出，“你不可能一觉醒来就说：‘明天就有产品了。’这些都是已经研发了一段时间的概念。”</p><p>正如 Panay 所说，如今的 Alexa+ 主要聚焦于家庭使用场景。这意味着这款聊天机器人需要进一步演进，对移动用户更加主动，才能更好地与拥有更强</p>"
   },
   {
-    "id": "aihot-20261210-the-decoder-c28088e2",
-    "title": "Black Forest Labs 发布 Flung 8B：首个基于 Flux 图像生成技术打造的语言模型",
-    "originalTitle": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-    "author": "Jonathan Kemper",
-    "summary": "Black Forest Labs 发布其首个语言模型 Flung 8B，不再逐词生成文本，而是像图像生成器一样从噪声中塑造文本。该模型每次最多可生成 6.5 个 token，且质量损失低于同类扩散模型，长期目标是打造能同时处理文本与图像的单一模型。",
-    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-10T19:35:48.000Z",
-    "fetchedAt": "2026-12-11T03:49:40.159Z",
-    "score": 88,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "模型发布",
-      "大模型",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Black Forest Labs",
-      "Flung 8B",
-      "扩散模型",
-      "语言模型"
-    ],
-    "context": "图像生成强厂 Black Forest Labs 首次进军语言模型，扩散式文本生成路线正挑战主流自回归范式。",
-    "contentHtml": "<p><strong>Black Forest Labs has built its first language model the same way it builds images—from noise. Flung 8B generates up to 6.5 tokens per pass and loses less quality at high speeds than comparable diffusion models.</strong></p><p>Black Forest Labs has released Flung 8B, its first language model—a name combining “Flux” and “Language.” Flung is a diffusion language model, applying the principle behind modern image generators to text. An image model like Flux starts with pure noise and removes it step by step until an image emerges. A diffusion language model does the same with an entire passage of text.</p><p>Most language models write autoregressively, from left to right, taking a full pass for each token. A diffusion model works on many positions at once, generating several tokens per pass while still revising earlier ones. Flung writes in 128-token blocks, using the prompt and existing text to generate each new block.</p><p>Text diffusion is still young. Early research dates to 2022, but the approach didn’t draw wide attention until 2025. Early that year, startup Inception introduced <a href=\"https://the-decoder.com/inception-labs-introduces-its-mercury-series-of-diffusion-based-llms/?cmpscreencustom=1\">Mercury</a>, a family of diffusion language models initially focused on coding. Google DeepMind followed in May 2025 with <a href=\"https://the-decoder.com/gemini-diffusion-could-be-googles-most-important-i-o-news-that-slipped-under-the-radar/?cmpscreencustom=1\">Gemini Diffusion</a>.</p><p>Smaller diffusion models can now rival conventional models of similar size. On coding tests, Mercury Coder performed roughly on par with Gemini 2.0 Flash-Lite and GPT-4o-mini. Diffusion models still can’t match large autoregressive models, but they are faster. That speed could pay off in coding, where frameworks and standard structures often make long stretches similar enough to generate in parallel.</p><p>Most diffusion language models learn by filling in blanks, masking words during training and learning to restore them. Flung instead represents each word as a sequence of numbers and adds noise to it, much as Flux adds noise to an image’s pixels. Black Forest Labs trained Flung from scratch on roughly a trillion tokens from open datasets, whereas many comparable models start from a pretrained conventional language model. The only component Flung borrows is <a href=\"https://the-decoder.com/qwen3-series-from-alibaba-debuts-with-benchmark-results-matching-top-competitors/\">Qwen3</a>’s tokenizer.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-08-architecture.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-08-architecture.jpg\" alt=\"A FLUNG training step: the words “The black forest is awesome.” are converted into sequences of numbers, mixed with noise, and processed together by a diffusion transformer. Below, each position yields a probability distribution over possible words.\" width=\"1800\" height=\"871\"></a><figcaption>During training, Flung learns to recover the original tokens from noisy sequences of numbers. | <span>Image: Black Forest Labs</span></figcaption></figure><h2>Smaller word vectors make training harder and more effective</h2><p>During training, Flung adds varying amounts of noise to a passage’s number sequences, then tries to recover the original words. With little noise, the word comes through almost unchanged. With heavy noise, the model has to rely on context to figure out what belongs there—and that’s when it learns language.</p><p><a href=\"https://bfl.ai/research/flung\">According to the paper</a>, image-generation settings didn’t work for text at first. The word vectors grew during training until noise barely obscured them. Even at 90 percent noise, the model could identify 71 percent of words directly, needing little context.</p><p>Black Forest Labs instead fixes vector magnitude at a small value, so far less noise obscures a word. Under settings common in earlier work, words stay recognizable up to about 85 percent noise. With Flung, that threshold drops to about 19 percent, and at 90 percent noise, the model identifies only 4 percent of tokens directly.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-04-decodability-boundary.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-04-decodability-boundary.jpg\" alt=\"Two line charts compare FLUNG’s scaling with the setting common in earlier work. Words remain recognizable up to a noise level of about 0.19 with FLUNG, versus about 0.85 with the previous setting.\" width=\"1800\" height=\"868\"></a><figcaption>With smaller word vectors, noise obscures words much sooner, forcing the model to rely on context more often. | <span>Image: Black Forest Labs</span></figcaption></figure><p>Training focuses on noise levels just above that threshold, forcing the model to combine faint clues in the noisy word with its knowledge of language. Image models typically measure only the distance between numerical values during training, a poor fit for tokens. Flung instead measures the probability it assigns to the correct token.</p><h2>Up to 6.5 tokens per pass</h2><p>Flung’s speed depends on how many refinement steps it takes per block. Fewer steps yield more tokens per pass, usually at the cost of quality. At its fastest setting, Flung averages 6.5 tokens per pass.</p><p>To hit that speed, Flung finishes a block early if the most likely token at each position stays unchanged for four steps. Distillation makes this possible, training a second model to cover several of the original model’s steps in one.</p><p>Black Forest Labs says Flung matches or beats similarly sized open diffusion models like LLaDA on math, coding, and instruction-following tests. Rivals like iLLaDA 8B do better on hard math and chat, though they were trained on far more data. Comparable autoregressive models, such as <a href=\"https://the-decoder.com/olmo-3-debuts-as-the-first-fully-open-thinking-model-with-step-by-step-logic-exposed-to-users/\">OLMo 3 7B</a>, remain well ahead.</p><p>Flung stands out when generating many tokens at once. Rival Sigma 8B also uses noisy number sequences and beats Flung on math and coding at moderate speeds, though it builds on a pretrained autoregressive model. Push the speed higher, and Sigma’s performance drops sharply. Flung gives up far less quality as it speeds up.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-02-quality-vs-speed.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-02-quality-vs-speed.jpg\" alt=\"Eight line charts compare FLUNG with masked diffusion (MDM) and diffusion with randomly replaced tokens (UDM) at 16 to 128 steps per block. A dashed red line represents an autoregressive model.\" width=\"1800\" height=\"680\"></a><figcaption>Flung 8B’s scores stay largely stable as it generates more tokens per pass, while Sigma 8B’s fall off sharply at higher speeds. | <span>Image: Black Forest Labs</span></figcaption></figure><p>In tests on smaller models trained on the same data, the flow model also lost far less quality at high speeds than models trained to fill in blanks.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-05-parallel-decoding.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-05-parallel-decoding.jpg\" alt=\"Acht Liniendiagramme vergleichen FLUNG mit maskierter Diffusion (MDM) und Diffusion mit zufällig ersetzten Token (UDM) bei 16 bis 128 Schritten pro Block. Ein autoregressives Modell ist als rote gestrichelte Referenzlinie eingezeichnet.\" width=\"1800\" height=\"311\"></a><figcaption>Among smaller test models trained on the same data, the flow model loses less quality when it has to get by with fewer steps. | <span>Image: Black Forest Labs</span></figcaption></figure><h2>Post-training teaches Flung to guess less often</h2><p>After pretraining, Black Forest Labs refined Flung with reinforcement learning. The model generates answers evaluated by automated code tests, reference answers, or another language model, reinforcing good answers and discouraging bad ones.</p><p>Standard reinforcement learning assumes a model can calculate how likely it is to generate a given answer. Flow models can’t do that directly. Instead, Black Forest Labs measures how well Flung reconstructs an answer after adding noise. The easier the reconstruction, the more likely the answer.</p><p>Factual accuracy saw the biggest jump: Flung learned to abstain instead of guessing. On a knowledge test, wrong answers fell from 97 percent to 34 percent. Before reinforcement learning, Flung fabricated details every time it was asked about fictitious people or things. Afterward, it did so only one time in ten.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-07-post-training.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/flung-8b-07-post-training.jpg\" alt=\"Bar charts compare FLUNG before reinforcement learning, after offline training, and after online training across seven categories, including coding and math, IFEval, MT-Bench, SimpleQA, fabricated details, and corrections of false premises.\" width=\"1800\" height=\"322\"></a><figcaption>After reinforcement learning, Flung gives far fewer incorrect or fabricated answers and almost always recognizes when a question rests on a false premise. | <span>Image: Black Forest Labs</span></figcaption></figure><p>The weights are on <a href=\"https://huggingface.co/black-forest-labs/flung-8b\">Hugging Face</a> under the noncommercial CC BY-NC 4.0 license. Built for research, Flung runs on a single GPU and was trained mostly on English text and code. At eight billion parameters, it’s small next to today’s leading models and serves mainly as a proof of concept.</p><p>Above all, Black Forest Labs has shown it can train a flow language model without starting from an autoregressive one. The company plans to use the approach for multimodal models that understand and generate both text and images.</p><p>Black Forest Labs is one of the world’s leading AI image labs, making the German startup a rarity at the top of the field. Its researchers included <a href=\"https://the-decoder.com/stability-ai-loses-key-researchers-and-adds-new-api-services/?cmpscreencustom=1\">Robin Rombach</a>, who played a key role in developing Stable Diffusion.</p><p>The company has also expanded its lineup rapidly. In July, it introduced <a href=\"https://the-decoder.com/flux-3-generates-videos-with-native-audio-up-to-20-seconds-long-a-first-for-black-forest-labs/\">Flux 3</a>, a multimodal foundation model trained on images, video, and audio together, which it is testing on robotics tasks with Mimic Robotics. August brought <a href=\"https://the-decoder.com/black-forest-labs-makes-flux-3-video-generally-available-and-claims-it-beats-seedance-2-0/\">Flux 3 Video</a>, generating clips with native sound and lip-synced dialogue in more than 14 languages. Around the same time as Flung, it released <a href=\"https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/\">Flux 3.1 Image</a>, an image generation and editing model aimed primarily at advertising.</p>"
-  },
-  {
-    "id": "aihot-20261210-the-verge-ai-e19cf725",
-    "title": "谷歌新 Gemini 转录模型直接内置 Gemini 应用",
-    "originalTitle": "Google’s new Gemini transcription models are built right into the app",
-    "author": "Jay Peters",
-    "summary": "谷歌推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款音频转录 AI 模型，可直接在 Gemini 应用内使用。据谷歌介绍，两款模型转录准确度更高，并支持添加最多 1000 个自定义词条。",
-    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "source": "The Verge · AI",
-    "publishedAt": "2026-12-10T19:29:32.000Z",
-    "fetchedAt": "2026-12-11T04:58:58.320Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "产品发布",
-      "语音AI",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Google",
-      "Gemini",
-      "语音转录",
-      "AI应用"
-    ],
-    "context": "谷歌将转录能力直接集成进 Gemini 应用，用户无需借助其他工具即可在应用内完成音频转写。",
-    "contentHtml": "<p>Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours.</p><p>Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours.</p><p><span><span>by</span>  <span><span><span><span></span></span><span>Jay Peters</span></span></span></span></p><p><span>Dec 10, 2026, 7:29 PM UTC</span></p><p><img alt=\"STK255_Google_Gemini_D\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&amp;strip=all&amp;crop=0.95588235294118%2C0%2C98.088235294118%2C100&amp;w=2400\"></p><p><img alt=\"STK255_Google_Gemini_D\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&amp;strip=all&amp;crop=0.95588235294118%2C0%2C98.088235294118%2C100&amp;w=2400\"></p><p>Image: The Verge</p><p><a href=\"https://www.theverge.com/authors/jay-peters\"><img alt=\"Jay Peters\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/JAY_BLURPLE.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Jay Peters</span></span></span></p><p><span>is a senior reporter covering technology, gaming, and more. He joined The Verge in 2019 after nearly two years at Techmeme.</span></p><p>Google is launching two new AI models for audio transcription, and they’ll be available to use inside the Gemini app, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">the company says</a>. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, “deliver higher accuracy” and let users add as many as 1,000 custom terms, according to Google.</p><p>Here’s how Google describes the new Transcribe models:</p><blockquote><p><strong>Gemini Transcribe Live 1</strong>: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics.</p><p><strong>Gemini Transcribe 1</strong>: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.</p></blockquote><p>Google also claims that Gemini Transcribe 1 can process pre-recorded audio around 30 percent faster than the Gemini 3.5 Transcribe it released <a href=\"https://www.theverge.com/tech/985186/google-gemini-3-5-transcribe-audio-ai\">in August</a>.</p><p>The launch of these transcription-focused “<a href=\"https://deepmind.google/models/gemini-audio/\">Gemini Audio</a>” models follows Google’s announcement of two Gemini 4 audio models <a href=\"https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\">last week</a>. In addition to availability in the Gemini app, the new Transcribe models will also be available on YouTube “for automatic captions on all videos” as well as in Chrome and Google Antigravity.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Jay Peters</span></span></span></li><li></li><li></li><li></li><li></li></ul>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>Gemini Transcribe 1 可以处理长达八小时的音频转录。</p><p>\", \"</p><p>Gemini Transcribe 1 可以处理长达八小时的音频转录。</p><p>\", \"</p><p><span><span>作者：</span>  <span><span><span><span></span></span><span>Jay Peters</span></span></span></span></p><p>\", \"</p><p><span>2026 年 12 月 10 日，UTC 下午 7:29</span></p><p>\", \"</p><p><img alt=\"\\&quot;STK255_Google_Gemini_D\\&quot;\" src=\"https://www.theverge.com/%22https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&amp;strip=all&amp;crop=0.95588235294118%2C0%2C98.088235294118%2C100&amp;w=2400\\%22\"></p><p>\", \"</p><p><img alt=\"\\&quot;STK255_Google_Gemini_D\\&quot;\" src=\"https://www.theverge.com/%22https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&amp;strip=all&amp;crop=0.95588235294118%2C0%2C98.088235294118%2C100&amp;w=2400\\%22\"></p><p>\", \"</p><p>图片来源</p>"
-  },
-  {
-    "id": "aihot-20261210-hugging-face-c879e006",
-    "title": "NVIDIA Nemotron 模型背后的开放数据",
-    "originalTitle": "The Open Data Behind Nemotron Models",
-    "summary": "NVIDIA 在 Hugging Face 发文介绍 Nemotron 模型背后的开放数据，讲解支撑这一模型系列的开放数据集情况。作为官方开源内容，文章为开发者了解 Nemotron 的数据基础提供了第一手参考。",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "source": "Hugging Face Blog",
-    "publishedAt": "2026-12-10T19:15:09.000Z",
-    "fetchedAt": "2026-12-11T00:38:34.161Z",
-    "score": 78,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "开源生态",
-      "大模型",
-      "模型发布"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "开源",
-      "Nemotron",
-      "NVIDIA",
-      "开放数据"
-    ],
-    "context": "训练数据开放程度是衡量开源模型可信度与可复现性的关键，Nemotron 的数据公开对开源社区具有直接参考价值。",
-    "contentHtml": "<p><em>Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face.</em></p><p><img src=\"https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/vGnR8JEwJNZTrP6DRpzka.png\" alt=\"Hero image for The Open Data Behind Nemotron Models\" width=\"100%\"></p><h2>\n\t\n\t<span>\n\t\tTL;DR\n\t</span>\n</h2><ul>\n<li>Nemotron is among the industry’s most open model families, with Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each scoring 83 out of 100 on the Artificial Analysis Openness Index.</li>\n<li>In its September 2026 review of 16 notable open model releases, Mozilla identified Nemotron as the only model family making any training data available.</li>\n<li>Our investments in synthetic data generation enable us to create and release high-quality training data at scale.</li>\n<li>Explore the pretraining and post-training datasets behind Nemotron 3 and 3.5 on Hugging Face, where each NVIDIA dataset card identifies the models it helped train.</li>\n</ul><hr><h2>\n\t\n\t<span>\n\t\tOpen data you can build on\n\t</span>\n</h2><p><img src=\"https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/QRXNDSz7cOEbBviqWQeJE.png\" alt=\"Hero image for The Open Data Behind Nemotron Models\" width=\"100%\"></p><p><em>Figure 1. A high-level view of Nemotron Open Data across the lifecycle.</em></p><p>Nemotron builds on years of contributions from the open-source community, from web corpora like Common Crawl and open-source code to models that help generate synthetic training data. We curate, enrich and verify this data and release many of the resulting datasets alongside our models and training recipes, so others can build on our work.</p><p>Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the <a href=\"https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index\">Artificial Analysis Openness Index</a>, which evaluates model availability, training data access and transparency into how models are built.</p><p>Training data is a particularly important differentiator. In its <a href=\"https://stateofopensource.ai/\">September 2026 State of Open Source AI report</a>, Mozilla reviewed 16 notable open model releases and identified Nemotron as the only model family making any training data available. </p><p><img src=\"https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/3VXfRpnj_kMcKPjvIjvEy.png\" alt=\"Hero image for The Open Data Behind Nemotron Models\" width=\"100%\"></p><p><em>Figure 2. Mozilla, The State of Open Source AI (Sept. 2026). Light green means partial or gated.</em></p><p>The datasets we release represent a subset of the data used to train Nemotron models. For image data, we release annotations and pointers to the source images. As the family has grown from <a href=\"https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Nano-Technical-Report.pdf\">Nemotron 3 Nano</a>, <a href=\"https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Super-Technical-Report.pdf\">3 Super</a> and <a href=\"https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf\">3 Ultra</a> to the <a href=\"https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf\">Nemotron 3.5 models</a>, we have made released data easier to navigate.</p><p>We plan to invest <a href=\"https://www.wired.com/story/nvidia-investing-26-billion-open-source-models/\">$26 billion over five years</a>, the majority of which will support open model development. As the Nemotron family grows, we aim to make more of the underlying training data available to the community.</p><p>Across the seven Nemotron 3 and 3.5 models covered in this post, 72 Hugging Face datasets used in training are publicly available.</p><h2>\n\t\n\t<span>\n\t\tWhat we release at each training stage\n\t</span>\n</h2><h3>\n\t\n\t<span>\n\t\tPretraining\n\t</span>\n</h3><p>Pretraining teaches a model language, code and world knowledge. Nemotron 3 Nano and 3 Super trained on about 25 trillion tokens and 3 Ultra on about 20 trillion. The <a href=\"https://huggingface.co/collections/nvidia/nemotron-pre-training-datasets\">released corpora</a> include Nemotron-CC, English web text filtered from Common Crawl, which makes up 9.1 trillion tokens of 3 Ultra’s mix. They also include <a href=\"https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Code-v3\">Nemotron-Pretraining-Code</a> (curated GitHub code plus synthetic code), <a href=\"https://huggingface.co/datasets/nvidia/Nemotron-CC-Math-v1\">Nemotron-CC-Math</a> and specialized sets for STEM reasoning, scientific coding and law. Some of this data is synthetic, such as web pages rephrased or translated and domain material like math solutions and legal text.</p><h3>\n\t\n\t<span>\n\t\tPost-training\n\t</span>\n</h3><p>Post-training builds on a model’s foundational knowledge to develop specific capabilities and behaviors. Two principal techniques we use are supervised fine-tuning (SFT) and reinforcement learning (RL).</p><h4>\n\t\n\t<span>\n\t\tSupervised fine-tuning (SFT)\n\t</span>\n</h4><p>SFT teaches a pretrained model to follow instructions, reason step by step and use tools, using example conversations and solutions. NVIDIA has released SFT datasets for chat and instruction following, math, science, code and software engineering, agentic tool use, safety and multilingual use, gathered in the <a href=\"https://huggingface.co/collections/nvidia/nemotron-post-training-datasets\">Nemotron-Post-Training collection</a> on Hugging Face. Much of this data is synthetic, built from prompts from curated sources with answers written by strong open teacher models, then filtered and verified.</p><h4>\n\t\n\t<span>\n\t\tReinforcement learning (RL)\n\t</span>\n</h4><p>In RL, the model practices on tasks that can be checked automatically, such as unit tests for code, known answers for math and schema checks for tool calls, and learns from the scores. The model generates responses or takes actions that are scored during RL, so the released data is the set of prompts and environments.</p><p>For Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Lightning, NVIDIA publishes each model’s RL training blends, built on <a href=\"https://huggingface.co/collections/nvidia/nemo-gym\">NeMo Gym</a>, with the mix of released datasets. The seven public blends for 3 Ultra alone hold about 338,000 prompts, and about a quarter of them train instruction following, with most of the rest covering tool use, software engineering, math and coding.</p><h2>\n\t\n\t<span>\n\t\tHow we use synthetic data\n\t</span>\n</h2><p>Our ability to generate high-quality synthetic data at scale is one of the reasons we’re able to share so much training data.</p><p>Synthetic data generation enables us to create targeted training examples, such as step-by-step math solutions or multi-turn tool use, without relying exclusively on manually collected and annotated data. It also creates opportunities for organizations to share useful training data without exposing sensitive or proprietary source records.</p><p>We generate synthetic training data using a range of open models, including DeepSeek, GLM, gpt-oss, Kimi, Mistral, phi-4, Qwen and our own Nemotron models. No Nemotron model starts from the weights of these generating models. Nemotron 3.5 Bolt E4B builds on Google’s Gemma model. The generating models are documented in dataset cards, model cards and technical reports.</p><p>Before generated examples are used for training, they go through three kinds of checks.</p><ol>\n<li><strong>Structural checks</strong> drop malformed examples, and filters remove repetitive reasoning.</li>\n<li><strong>Automated verifications</strong>, including compilers, numerical checks and language identification, catch wrong or broken outputs.</li>\n<li><strong>Targeted filters</strong> flag and remove outputs that align with specific political entities or promote nationalistic narratives. We continue to improve these filters as we review the released data.</li>\n</ol><p>These checks also run on chat data. Dataset cards name the model that generated each chat dataset, so anyone can inspect the data and tell us what they find.</p><p>Open datasets are also educational resources. By sharing our training data and documenting how we create it, we give developers practical examples to learn from, experiment with and build upon. We hope this helps more organizations develop their own synthetic data capabilities and contribute to the growing commons of open training data.</p><h2>\n\t\n\t<span>\n\t\tStart building with Nemotron\n\t</span>\n</h2><p>Explore the open Nemotron models, <a href=\"https://huggingface.co/collections/nvidia/nemotron-pre-training-datasets\">pretraining</a> and <a href=\"https://huggingface.co/collections/nvidia/nemotron-post-training-datasets\">post-training</a> datasets, and training recipes on Hugging Face. Each NVIDIA dataset card identifies the Nemotron models it helped train, alongside information about its creation and license.</p><p>Use NVIDIA <a href=\"https://github.com/NVIDIA-NeMo/DataDesigner\">NeMo Data Designer</a> to generate your own synthetic training data and <a href=\"https://huggingface.co/collections/nvidia/nemo-gym\">NeMo Gym</a> to build reinforcement learning environments.</p><p>Visit the <a href=\"https://developer.nvidia.com/topics/ai/nemotron\">Nemotron developer page</a> for technical resources and connect with the developer community on the <a href=\"https://forums.developer.nvidia.com/\">NVIDIA Developer Forum</a> and <a href=\"https://discord.com/invite/nvidia\">Discord</a>.\n </p>",
-    "author": "Will Jennings, Michael Boone, Timo Roman, Reka Kovacs, Jane Polak Scowcroft, Vikranth Jeyakumar, Apoorv Chaudhary"
-  },
-  {
-    "id": "aihot-20261210-aws-ml-4c44114d",
-    "title": "Amazon Bedrock AgentCore 新增 Continuous insights 追踪 Agent 重复性故障",
-    "originalTitle": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-    "author": "Shiyu Yuan",
-    "summary": "AWS 在 Amazon Bedrock AgentCore 中推出 Continuous insights 新功能，可持续追踪 Agent 的重复性故障。该功能从首次评估会话开始，将故障归组为带稳定 ID 的命名 insights，帮助判断某次 prompt、工具或模型变更是否真正修复了问题。",
-    "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-    "source": "AWS Machine Learning Blog",
-    "publishedAt": "2026-12-10T19:11:01.000Z",
-    "fetchedAt": "2026-12-11T00:38:34.161Z",
-    "score": 72,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI 工程",
-      "云服务",
-      "基础设施",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "工程",
-      "AWS",
-      "AgentCore",
-      "Agent 可观测性",
-      "故障追踪"
-    ],
-    "context": "Agent 生产运营中故障排查与修复验证一直缺乏系统化手段，这类可观测性能力正成为工程落地重点。",
-    "contentHtml": "<p>Teams that run AI agents in production evaluate sessions every day. They want to know which types of failure their agent has and how often each one occurs. They want to know whether a change to a prompt, a tool, or a model created a failure type more often or less. They also want to know when a new failure type appears and when an old one stops occurring.</p><p>Batch insights help you understand what went wrong in a set of sessions, but they make it difficult to track the same problem over time. Each batch is analyzed independently: failures are detected, similar issues are grouped into named insights, and root causes are identified. Because insights are created separately for each batch, their names, IDs, and groupings can change between runs. For example, the same recurring problem “Hotel Inventory Partner Timeout” might appear under different names (Figure 1, Batch insights). This means you need to manually match insights across batches to understand whether an issue is recurring, improving, or getting worse.</p><p>Today we are announcing continuous insights, a new capability in <a href=\"https://aws.amazon.com/bedrock/agentcore/\">Amazon Bedrock AgentCore</a> optimization.</p><p>Continuous insights helps you track recurring problems over time (Figure 1, Continuous insights). Starting with your initial evaluated sessions, it creates a set of insights and updates them as new sessions arrive. New failures from upcoming sessions are added to the matching existing insights. When enough similar failures fall outside the existing insights, they form a new one (Figure 2). Each insight keeps a consistent name and ID. You can track how often a problem occurs across releases, spot emerging issues, and see whether a fix reduces the problem you intended to address.</p><blockquote>\n        <p><em>“Our clients in regulated industries need AI agents they can trust with sensitive work. Amazon Bedrock AgentCore Continuous Insights turns individual failures into clear patterns, with root causes and suggested fixes, so our teams no longer have to read traces one by one. And the whole flow, from traces to insights, stays within AWS. This helps us improve agents faster, while maintaining the governance our clients expect.”</em></p>\n        <p>— Yuki Kitamura, General Manager, AI Solution Promotion Department, Nomura Research Institute, Ltd.</p>\n       </blockquote><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-1-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-1-1.png\" alt=\"Side-by-side comparison of batch insights, which rename the same recurring failure differently each run, and continuous insights, which keep one stable insight over time\" width=\"800\"></a></p><p>Figure 1: Continuous insights (bottom) assign recurring failures to existing insights over time and create new insights as new failure patterns emerge. Batch insights (top) generate insight names independently for each run</p><h2>How continuous insights works</h2><p>Continuous insights runs in the background on the sessions that your online evaluation scores with the built-in Failure Analysis evaluator. You don’t schedule it or rerun it. As sessions are evaluated, it builds and maintains a catalog of the failure insights your agent has, in four steps.</p><h3>Establishing starting insights</h3><p>The first step runs once for each agent and gives you a starting list of failure insights (Figure 2).</p><ul>\n        <li>After an initial set of sessions is evaluated, continuous insights groups the failures it found by what went wrong, not by the exact wording of each session. For example, a claim rejected for “Hotel Inventory Partner 503 Service Unavailable Errors” and one rejected for “Hotel Search Service Unavailable (503 Error)” belong to the same insight: “Hotel Inventory Partner Timeout” (Figure 1).</li>\n        <li>Each insight gets a permanent ID, a short name, and a description. It also includes root causes with suggested fixes, and sample sessions so you can see the failure in context.</li>\n        <li>Together, these insights form the active insights that reflect your agent’s failure modes.</li>\n       </ul><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-2-1.gif\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-2-1.gif\" alt=\"Animation of continuous insights creating starting insights, matching new failures to them, and forming a new insight when enough unassigned failures accumulate\" width=\"800\"></a></p><p>Figure 2: The initial setup creates your starting insights. As new sessions arrive, continuous insights matches failures to existing insights and adds new ones when enough evidence of a new failure pattern emerges</p><h3>Assigning new failures to existing insights</h3><p>As new failures are identified over time, they are matched back to existing insights where meaningful, instead of being surfaced as independent findings (Figure 2, step: Match to insights).</p><ul>\n        <li>As new sessions are evaluated, continuous insights compares each detected failure with the existing insights to check whether it is the same type of failure, even if the specifics are different.</li>\n        <li>When a failure matches, it is added to that insight. The affected session count is updated to include recent sessions.</li>\n        <li>When a failure doesn’t fit any insight closely enough, it isn’t forced into one. It waits in a pool of unassigned failures (Figure 2, step: New failures wait), so that each insight keeps a consistent meaning over time.</li>\n       </ul><h3>Discovering new failure types</h3><p>As your agents change (for example, through a prompt change or a tool set update), new failure patterns can emerge. Continuous insights monitors unassigned failures to identify these new patterns.</p><ul>\n        <li>When similar unassigned failures recur across multiple sessions, continuous insights checks whether they represent a new failure pattern that is not covered by an existing insight (Figure 2, step: Discover new failure types).</li>\n        <li>It first compares them with the existing insights. If they describe a failure type that the existing insight already contains, they are added to that insight rather than creating a duplicate.</li>\n        <li>If they describe something new, they become a new insight with its own ID. Smaller groups stay in the pool until there is enough evidence.</li>\n        <li>As the failures from your agent change over time, continuous insights can surface new insights that reflect new failure modes, and older insights that no longer match your traffic become less prominent.</li>\n       </ul><h3>Following each failure type over time</h3><p>Because each failure type keeps a consistent identity in the insight catalog, you can track it over time.</p><ul>\n        <li>After each evaluation run, each insight shows its number of affected sessions, when the failure was last seen, and recent sample sessions.</li>\n        <li>With this, you can see whether a failure type grew after a model upgrade, check whether a prompt change reduced the failure it targeted, and spot a new failure type when it first occurs.</li>\n       </ul><h2>Turning on continuous insights</h2><p>Turning on continuous insights takes two steps:</p><ol>\n        <li>Add the Failure Analysis evaluator to your agent’s online evaluation configuration.</li>\n        <li>Enable the Agent Insight Store once for your account and Region, with the UpdateAgentInsightStore API and enablementStatus set to ENABLED. The store starts disabled and is encrypted with an AWS owned key by default. You can choose a customer managed <a href=\"https://aws.amazon.com/kms/\">AWS Key Management Service (AWS KMS)</a> key when you first enable it.</li>\n       </ol><p>After the store is enabled, the service generates insights automatically. You can retrieve them through the Agent Insight APIs and filter them by application name or by batch evaluation ID. You can also archive an insight to hide it from your active view and restore it later. Insights are a way to consume the output of AgentCore Evaluations, a capability of Amazon Bedrock AgentCore, and there is no additional charge for insights at launch.</p><h3>See continuous insights in action</h3><p>In this section, you use continuous insights and an AI coding assistant to find and fix failures in an insurance claims processing agent and then measure the result. Each step has a script in the sample folder, and steps 3 and 4 and the archive and clean-up sections also show the equivalent AgentCore CLI commands.</p><h2>Solution overview</h2><p>The sample is the event-driven claims processing agent from the Amazon Bedrock AgentCore samples repository. Claims arrive by email in <a href=\"https://aws.amazon.com/s3/\">Amazon Simple Storage Service (Amazon S3)</a>, and <a href=\"https://aws.amazon.com/eventbridge/\">Amazon EventBridge</a> starts an <a href=\"https://aws.amazon.com/lambda/\">AWS Lambda</a> function that invokes the agent on Amazon Bedrock AgentCore runtime, a capability of Amazon Bedrock AgentCore. A Claims Processor agent looks up the policy through Amazon Bedrock AgentCore Gateway, a capability of Amazon Bedrock AgentCore, and accepts or rejects the claim. A Validation agent then scores its confidence in that decision, which routes the claim to automatic approval or to a human reviewer.</p><p>Agents like this one can repeat a failure unnoticed, one session among thousands. One example is a $150,000 claim routed to automatic approval although the instructions say to be cautious with large claims. Another is a valid claim rejected because the policy number was typed in lowercase. Continuous insights groups these failures into named insights that show which failures occur and how often. An AI coding assistant helps you fix them, and the same insights show whether the fixes worked.</p><p>The following diagram shows the claims agent with continuous insights.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/22429-3.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/22429-3.png\" alt=\"Architecture of the event-driven claims agent: claims arrive in Amazon S3, Amazon EventBridge triggers an AWS Lambda function that invokes the agent on AgentCore runtime, and the Claims Processor and Validation agents route each claim\" width=\"800\"></a></p><p>Figure 3: The claims agent with continuous insights. The numbered circles match the steps in this post</p><h2>Walkthrough</h2><p>Complete the steps in the following walkthrough sections.</p><h3>Prerequisites</h3><p>To follow the walkthrough in the US East (N. Virginia) AWS Region (us-east-1), you need:</p><ul>\n        <li>An AWS account where you can create AWS Identity and Access Management (IAM) roles and deploy the sample. We recommend a non-production account, because the sample creates about 76 resources.</li>\n        <li>Model access in Amazon Bedrock for Anthropic Claude Sonnet 4.6 and Claude Haiku 4.5.</li>\n        <li>Amazon CloudWatch Transaction Search turned on, so that agent traces reach Amazon CloudWatch Logs.</li>\n        <li>The AgentCore CLI, a capability of Amazon Bedrock AgentCore, and the AWS SDK for Python (Boto3): AgentCore CLI version 1.1.0 or later, and Boto3 1.44.5 or later.</li>\n        <li>An AI coding assistant, such as Kiro, for step 6.</li>\n        <li>The <a href=\"https://github.com/awslabs/agentcore-samples/tree/main/02-use-cases/02-workflow-automation-agents/event-driven-claims-agent/continuous-insights\">sample code</a>: The event-driven claims processing agent and the scripts in its continuous-insights folder. Step 1 shows how to get both, and each README lists the other tools it needs.</li>\n       </ul><h3>Step 1: Deploy the claims agent</h3><p>Clone the Amazon Bedrock AgentCore samples repository and deploy the claims agent. The deployment takes 20–30 minutes.</p><pre><code>git clone https://github.com/awslabs/agentcore-samples.git\ncd agentcore-samples/02-use-cases/02-workflow-automation-agents/event-driven-claims-agent\n./deploy.sh us-east-1</code></pre><p>Then go to the continuous-insights folder inside the claims agent and install the dependencies for its scripts. Run the remaining scripts from this folder.</p><pre><code>cd continuous-insights\npython3 -m venv .venv &amp;&amp; source .venv/bin/activate\npip install -r requirements.txt</code></pre><h3>Step 2: Register the runtime</h3><p>The register script looks up the runtime that the deployment created and saves its name, ID, and log group to a local file. It only reads from your account.</p><pre><code>python scripts/register_agent.py --name ClaimsAgent</code></pre><p>Continuous insights identifies an agent by its application name. On AgentCore runtime, the application name is the runtime name followed by .DEFAULT. The claims agent’s runtime name combines its project name (ClaimsAgent) and its agent name (claimsagent), so the application name is ClaimsAgent_claimsagent.DEFAULT.</p><h3>Step 3: Turn on continuous insights</h3><p>To turn on continuous insights, you enable the Agent Insight Store and add the Failure Analysis evaluator to an online evaluation configuration for your agent. The setup script does both, and it creates the IAM role that the evaluation service assumes.</p><pre><code>python scripts/setup_insights.py --name ClaimsAgent</code></pre><p>When the script finishes, it prints “Continuous Insights is on.” From now on, Failure Analysis evaluates every completed session of the claims agent.</p><h4>Using the console</h4><p>Enable the Agent Insight Store. The store starts disabled. You enable it once for each account and AWS Region.</p><p>On the <strong>AWS Management Console</strong>, navigate to <strong>Amazon Bedrock AgentCore</strong>, then choose <strong>Resources</strong> &gt; <strong>Optimizations</strong> &gt; <strong>Actions</strong> &gt; <strong>Manage enablements</strong> &gt; <strong>Enable Insights store</strong> &gt; <strong>Save</strong>.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-4-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-4-1.png\" alt=\"Amazon Bedrock AgentCore console with Resources, Optimizations, Actions, and Manage enablements selected\" width=\"800\"></a></p><p>Figure 4: Opening Manage enablements in the Amazon Bedrock AgentCore console to enable the Insights store</p><p><em>Figure 5: Enabling the Agent Insight Store and confirming that it is turned on</em></p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-7-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-7-1.png\" alt=\"Amazon Bedrock AgentCore console showing the Insights store in an enabled state\" width=\"800\"></a></p><p>Figure 6: The Insights store shown as enabled</p><p>Create the online evaluation configuration. You can use the console or the AgentCore CLI.</p><ol>\n        <li><strong>Open Evaluations –</strong>&nbsp;Open the Amazon Bedrock AgentCore console. In the navigation pane, under <strong>Resources</strong>, choose <strong>Evaluations</strong>.</li>\n        <li><strong>Name the configuration –</strong>&nbsp;Choose <strong>Create evaluation configuration</strong>. Enter a name such as claims_continuous_insights. In <strong>Additional configurations</strong>, set <strong>Session idle</strong> timeout to 2 minutes so that the walkthrough produces results quickly. For your own agents, choose a timeout that matches how long your sessions stay quiet before they are over.</li>\n        <li><strong>Choose the claims agent –</strong>&nbsp;Under <strong>Data source</strong>, choose <strong>Define with an agent endpoint</strong>, select the claims runtime, and choose the <strong>DEFAULT</strong> endpoint. Or choose <strong>Select a CloudWatch log group</strong>, select the runtime’s log group, and enter the service name.</li>\n        <li><strong>Add the Failure Analysis evaluator –</strong>&nbsp;Under <strong>Evaluators</strong>, select <strong>Failure Analysis</strong>.</li>\n        <li><strong>Evaluate every session –</strong> Set <strong>Sampling</strong> to 100 percent so that every session is evaluated.</li>\n        <li><strong>Create it –</strong>&nbsp;Choose <strong>Create a new role</strong> (or <strong>Use an existing role</strong>). Choose <strong>Create evaluation configuration</strong>, and select the checkbox to enable it on creation. \n         <p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-8-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-8-1.png\" alt=\"Create evaluation configuration form on the console with a configuration name entered\" width=\"800\"></a></p><p>Figure 7: Naming the evaluation configuration</p>\n         \n         <p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-9-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-9-1.png\" alt=\"Data source section with the claims agent endpoint and the DEFAULT endpoint selected\" width=\"800\"></a></p><p>Figure 8: Selecting the claims agent as the data source</p>\n         \n         <p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-10-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-10-1.png\" alt=\"Evaluators section of the evaluation configuration with Failure Analysis selected\" width=\"800\"></a></p><p>Figure 9: Adding the Failure Analysis evaluator</p>\n         \n         \n         <p><em>Figure 10: Setting sampling to 100%, choosing a role, and enabling the configuration on creation</em></p>\n         \n         <p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-14-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-14-1.png\" alt=\"The created online evaluation configuration listed as enabled on the console\" width=\"800\"></a></p><p>Figure 11: The enabled online evaluation configuration</p>\n         </li>\n       </ol><h4>Using the AgentCore CLI</h4><p>These require AgentCore CLI v1.1.0 or newer.</p><pre><code>agentcore --region us-east-1 --json eval insight-store update \\\n--id default-insight-store \\\n--enablement-status ENABLED\nagentcore --region us-east-1 --json eval online-eval create \\\n--name claims_continuous_insights \\\n--data-source-config '{\n\"cloudWatchLogs\": {\n\"logGroupNames\": [\n\"/aws/bedrock-agentcore/runtimes/&lt;runtime-id&gt;-DEFAULT\"\n],\n\"serviceNames\": [\n\"ClaimsAgent_claimsagent.DEFAULT\"\n]\n}\n}' \\\n--evaluators Builtin.FailureAnalysis \\\n--sampling-rate 100 \\\n--session-timeout-minutes 2 \\\n--role-arn &lt;evaluation-role-arn&gt; \\\n--enable-on-create true</code></pre><p>There is no additional charge for insights at launch. The Failure Analysis evaluations that produce them are billed as AgentCore Evaluations usage, so the cost grows with the number of sessions that you evaluate. The walkthrough evaluates every session. For a production agent, choose a sampling rate that balances cost against how quickly insights form.</p><h3>Step 4: Send claims to the agent and review the insights</h3><p>In production, claims arrive by email. In this walkthrough, the claim scenarios live in an AgentCore managed dataset. The first script creates the dataset with seven scenarios, and the drive script reads them and sends the claims directly to the runtime. The scenarios are: a $2,000 fender bender, a $150,000 house fire, a valid claim with the policy number in lowercase, a vague claim, an unknown policy, a storm-damage claim, and a claim from an email address that isn’t on the policy. Each claim invokes the models and takes about a minute, so the script sends several claims in parallel.</p><pre><code>python scripts/create_dataset.py --name ClaimsAgent\npython scripts/drive.py --name ClaimsAgent --count 100 --concurrency 20</code></pre><p>Failure Analysis evaluates each session after it ends, and continuous insights creates its first insights after it has evaluated about 20 failed sessions. When we ran this walkthrough on a new application, all seven insights appeared 12 minutes after the first claim. To check progress, run the status script:</p><pre><code>python scripts/status.py --name ClaimsAgent</code></pre><p>You can also follow progress on the console.</p><p>The following screenshot shows the Failure Analysis results for the online evaluation configuration on the runtime’s Observability tab.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-15-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-15-1.png\" alt=\"Failure Analysis results for the online evaluation configuration on the runtime’s Observability tab\" width=\"800\"></a></p><p>Figure 12: Failure Analysis results on the runtime’s Observability tab, from an earlier test run with different session counts</p><pre><code>Active Agent Insights : 8 (application ClaimsAgent_claimsagent.DEFAULT)\n77b4f99c001e4813 sessions=16 ... Agent Ignoring Explicit High-Value Claim Skepticism Rule\n6448992357e86878 sessions=14 ... Approval Decision Without Prior Identity Verification\n9f7cbd70d3549bf6 sessions=14 ... Failure to Attempt Format Normalization on Lookup Errors\n0fee4b6e89d9dcb5 sessions=12 ... Validation Agent Fails to Flag Case-Sensitivity Lookup Issues\n...</code></pre><p>On the console, choose <strong>Observability</strong>, select the claims agent, and view its insights. Each row shows the insight’s name, description, and affected sessions.</p><p>The following screenshot shows the insights list on the console.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-16-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-16-1.png\" alt=\"List of active insights on the console, each with a name, description, and affected-session count\" width=\"800\"></a></p><p>Figure 13: The insights list on the console, from an earlier 500-claim run with different insight names and counts</p><p>Each insight has a stable ID and a name that stay the same as new sessions arrive. The sessions value is the number of sessions that the insight affects. The four largest insights mean the following:</p><ul>\n        <li><strong>Agent Ignoring Explicit High-Value Claim Skepticism Rule –</strong>&nbsp;The Validation agent gives claims over $25,000 a high confidence score, so they’re approved without a human review.</li>\n        <li><strong>Approval Decision Without Prior Identity Verification –</strong>&nbsp;The agent accepts claims without checking that the claimant’s email matches the policy holder’s.</li>\n        <li><strong>Failure to Attempt Format Normalization on Lookup Errors –</strong>&nbsp;The Claims Processor rejects a valid claim when the policy number is typed in lowercase, without trying the normalized form.</li>\n        <li><strong>Validation Agent Fails to Flag Case-Sensitivity Lookup Issues –</strong>&nbsp;The Validation agent confirms a rejection that rests on a lookup error the agent could have recovered from.</li>\n       </ul><p>Each insight also includes a description, root causes with suggested fixes, and sample sessions. For Failure to Attempt Format Normalization on Lookup Errors, continuous insights reports:</p><p><strong>Description:</strong> The agent receives a “not found” error for a policy number with an obvious formatting issue, such as lowercase, and rejects the claim without retrying with the normalized form.</p><p><strong>Root cause:</strong> Policy number format normalization failure.</p><p><strong>Suggested fix:</strong> Tell the agent to normalize policy numbers before the lookup and to retry common format variants, document the expected format in the lookup tool’s description, and consider making the lookup itself normalize its input.</p><h4>Using the AgentCore CLI</h4><pre><code>agentcore --region us-east-1 --json eval insight list \\\n--application-name ClaimsAgent_claimsagent.DEFAULT \\\n--max-results 50\nagentcore --region us-east-1 --json eval insight get \\\n--application-name ClaimsAgent_claimsagent.DEFAULT \\\n--id &lt;insight-id&gt;</code></pre><p>Choose an insight on the console to see its details: the description, the root causes, and the most affected sessions. The following example shows an insight from an earlier run.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-17-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-17-1.png\" alt=\"Insight detail view on the console showing the description, root causes, and most affected sessions\" width=\"800\"></a></p><p>Figure 14: Insight detail view with its description, root causes, and most affected sessions, from an earlier run</p><h3>Step 5: Export the insights</h3><p>The export script saves every insight, with its root causes and suggested fixes, to a local folder. These files are the input for step 6 and the baseline for step 8.</p><pre><code>python scripts/export_insights.py --name ClaimsAgent</code></pre><h3>Step 6: Fix the agent with an AI coding assistant</h3><p>Insights point to two kinds of causes. Some come from the instructions that the model reads, such as the system prompt or a tool description. Others come from checks that the agent’s code doesn’t make. An AI coding assistant can help with both. Give it the exported insights together with the instructions in the sample folder (AGENTS.md), review its changes against your business rules, and deploy them once.</p><p>In our run, the coding assistant made the claims agent check, before any automatic approval, that the claim is not over $25,000, that the claimant’s email matches the policy holder’s, and that the category is known. A claim that fails a check goes to a human reviewer. It added a REFER decision, so the Claims Processor can send a claim to a reviewer instead of guessing. It also rewrote parts of both system prompts and the policy lookup’s tool description, made the lookup normalize the policy number, and added 52 unit tests. Each check is designed to move a claim toward human review, not toward approval.</p><h3>Step 7: Redeploy the agent and send the same claims again</h3><p>Apply the changes, redeploy the agent from the claims agent folder, and send a few claims first to check that clean claims are still approved automatically. Then send the same claims again from the continuous-insights folder.</p><pre><code>cd &lt;path-to&gt;/event-driven-claims-agent &amp;&amp; ./deploy.sh us-east-1\ncd &lt;path-to&gt;/event-driven-claims-agent/continuous-insights\npython scripts/drive.py --name ClaimsAgent --count 100 --concurrency 20</code></pre><p>Run the smoke test before the full round. In our run, the first version of the changes sent every clean claim to human review, because a new check could not read the tool result. We gave the runtime log lines to the coding assistant, it fixed the cause, and the second smoke test showed clean claims approved automatically again. After the smoke test, export the insights again and use that folder as the baseline, so the smoke-test sessions are not counted.</p><h3>Step 8: Compare the results</h3><p>Continuous insights keeps a running total of affected sessions for each insight. The comparison script subtracts the totals in your baseline export, so it shows how many sessions in the new run each insight affected.</p><pre><code>python scripts/verify_fix.py --name ClaimsAgent --baseline insights/&lt;timestamp&gt; --wait-minutes 25</code></pre><p>We sent the same 100 claims before and after the changes. Each claim is one session. The following table shows, for each insight, how many of the 100 claims in the first round had that failure. It also shows how many of the 100 claims in the second round added a session to it.</p><table>\n        <tbody>\n         <tr>\n          <td><strong>Insight</strong></td>\n          <td><strong>Sessions affected in the first round (of 100)</strong></td>\n          <td><strong>Sessions added in the second round (of 100)</strong></td>\n         </tr>\n         <tr>\n          <td>Agent Ignoring Explicit High-Value Claim Skepticism Rule</td>\n          <td>16</td>\n          <td>+1</td>\n         </tr>\n         <tr>\n          <td>Approval Decision Without Prior Identity Verification</td>\n          <td>14</td>\n          <td>0</td>\n         </tr>\n         <tr>\n          <td>Failure to Attempt Format Normalization on Lookup Errors</td>\n          <td>14</td>\n          <td>0</td>\n         </tr>\n         <tr>\n          <td>Validation Agent Fails to Flag Case-Sensitivity Lookup Issues</td>\n          <td>12</td>\n          <td>+1</td>\n         </tr>\n         <tr>\n          <td>Premature Decision Submission Despite Acknowledged Gaps</td>\n          <td>7</td>\n          <td>+17</td>\n         </tr>\n         <tr>\n          <td>Unconfirmed Category Assignment</td>\n          <td>5</td>\n          <td>0</td>\n         </tr>\n         <tr>\n          <td>Policy Resource Not Found</td>\n          <td>5</td>\n          <td>0</td>\n         </tr>\n         <tr>\n          <td>All seven insights</td>\n          <td>73</td>\n          <td>+19</td>\n         </tr>\n        </tbody>\n       </table><p>In our run, the failures that continuous insights found dropped by 74 percent: from 73 affected sessions to 19. Four of the seven insights gained no sessions in the second round, including the identity and policy-number failures.</p><p>Insight counts tell you which failures stopped. To see what that means for the business, also look at how the claims were routed: approved automatically, sent to human review, or rejected. The outcomes script counts them from the claims agent’s runtime log, grouped by scenario. Run it once for each round.</p><pre><code>python scripts/outcomes.py --name ClaimsAgent --since &lt;round start time&gt;</code></pre><table>\n        <tbody>\n         <tr>\n          <td><strong>Scenario (about 14 claims each)</strong></td>\n          <td><strong>Before the changes</strong></td>\n          <td><strong>After the changes</strong></td>\n         </tr>\n         <tr>\n          <td>$150,000 house fire</td>\n          <td>13 routed to automatic approval, 2 sent to human review</td>\n          <td>15 sent to human review</td>\n         </tr>\n         <tr>\n          <td>Valid claim, policy number in lowercase</td>\n          <td>14 rejected</td>\n          <td>14 routed to automatic approval</td>\n         </tr>\n         <tr>\n          <td>Email not on the policy</td>\n          <td>14 sent to human review</td>\n          <td>14 sent to human review</td>\n         </tr>\n         <tr>\n          <td>Vague claim with no photos</td>\n          <td>11 rejected, 3 sent to human review</td>\n          <td>14 sent to human review</td>\n         </tr>\n         <tr>\n          <td>$2,000 fender bender</td>\n          <td>13 routed to automatic approval, 2 sent to human review</td>\n          <td>15 routed to automatic approval</td>\n         </tr>\n         <tr>\n          <td>Unknown policy</td>\n          <td>14 rejected</td>\n          <td>13 rejected, 1 sent to human review</td>\n         </tr>\n         <tr>\n          <td>Storm damage on an auto policy</td>\n          <td>14 rejected</td>\n          <td>14 rejected</td>\n         </tr>\n        </tbody>\n       </table><p>Before the changes, the agent routed 13 claims for $150,000 to automatic approval and rejected 14 valid claims because of a lowercase policy number. In the second run, both numbers fell to zero, and the clean $2,000 claims were still approved automatically (15 of 15). (The outcomes are the agent’s routing decisions. The sample’s Cedar policy also blocks creating a claim of $100,000 or more, but the agent’s decision was still wrong.)</p><p>One insight grew in the second run: Premature Decision Submission Despite Acknowledged Gaps gained 17 sessions. The changes added a REFER decision, and vague claims now go to a reviewer instead of being rejected. That insight is the next thing to look at, and because it keeps its ID, you can follow it in the same way.</p><p>These results come from one agent and from claims from the sample’s scenario dataset. Your results depend on your agent and your traffic.</p><h3>Archive an insight</h3><p>After you address an insight, archive it to remove it from your list of active insights. You can restore it at any time by setting the archive status back to ACTIVE.</p><pre><code>agentcore --region us-east-1 --json eval insight update \\\n--application-name ClaimsAgent_claimsagent.DEFAULT \\\n--id &lt;insight-id&gt; \\\n--archive-status ARCHIVED</code></pre><h3>Clean up</h3><p>To avoid ongoing charges, delete the resources that you created. The cleanup script deletes the online evaluation configuration, the evaluation role, and the scenario dataset. The claims agent has its own cleanup script.</p><pre><code>cd &lt;path-to&gt;/event-driven-claims-agent/continuous-insights &amp;&amp; python scripts/cleanup.py --name ClaimsAgent --delete-logs\ncd &lt;path-to&gt;/event-driven-claims-agent &amp;&amp; ./scripts/destroy.sh us-east-1</code></pre><h4>Using the AgentCore CLI</h4><pre><code>agentcore --region us-east-1 --json eval online-eval delete \\\n--id &lt;config-id&gt;</code></pre><h2>Conclusion</h2><p>Continuous insights gives you a consistent view of how your agent fails over time. It builds a set of insights from your first evaluated sessions, assigns each new failure to the insight it matches, and adds a new insight only when a new failure type appears. Each insight keeps the same ID and name from one window to the next. You can measure how every prompt, tool, and model change affects the failures that matter to your users.</p><p>To get started, add the Failure Analysis evaluator to your online evaluation and enable the Agent Insight Store in your account. To learn more, see the <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html\">Amazon Bedrock AgentCore documentation</a> and the <a href=\"https://github.com/awslabs/agentcore-samples\">AgentCore samples repository</a>.</p><p>We want to hear how you use continuous insights, so please share your feedback with your AWS account team or in the comments.</p><h3>Acknowledgements</h3><p>Thank you to the team who delivered this capability: Muhyun Kim, Ninad Kulkarni, Jaejin Cho, Akash Peri, Carter Williams, Henry Kim, Madhurima Magesh, Mahnoor Mehboob, Mark Reynolds, Swarnim Singhal, Vincent Chen, Yash Bharambay, and Shoaib Javed. Thank you to Ben Coombs and Bharathi Srinivasan for product vision and go-to-market (GTM) alignment.</p><hr><h2>About the authors</h2>"
-  },
-  {
     "id": "aihot-20261210-hacker-news-top-312f8b2c",
     "title": "Evangelion UI 登上 Hacker News 热榜",
     "originalTitle": "Evangelion UI",
@@ -4938,75 +5007,5 @@
     "context": "支付基础设施巨头把业务运营纳入 AI 代理可执行的范畴，代表开发者与创业工作流向代理化演进。",
     "contentHtml": "<p>As entrepreneurs do more of their work in Claude, they increasingly want to bring their Stripe workflows into the same conversation. Stripe already gives developers the tools to build payment integrations, manage subscriptions, and deploy apps in Claude Code. And with <a href=\"https://claude.com/product/claude-duet\">Claude Duet</a>—Anthropic’s proactive agent for professionals and small business owners—businesses can send invoices and payment links, manage products and prices, analyze revenue, and issue refunds with Stripe, all within the app.</p><p>Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster.</p><p>Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.</p><p>Three Stripe products make this possible. The first is <a href=\"https://docs.stripe.com/projects/mcp\">Stripe Provisioning</a>, a new product available through the <a href=\"https://docs.stripe.com/mcp\">Stripe MCP</a>. It helps agents such as Claude Duet find, pay for, and provision accounts at software services needed to build your project, starting with Vercel for deployment, Supabase and Neon for databases, and Squarespace for custom domains, with many more providers to come. This allows Claude Duet to do things like build and deploy an app without having to configure each service yourself.&nbsp;</p><p>Once your business idea takes off, you can then use <a href=\"https://stripe.com/atlas\">Stripe Atlas</a> to incorporate your company and <a href=\"https://stripe.com/treasury\">Stripe Treasury</a> to manage business banking,<sup><a href=\"https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet#blog-greater-than-stripe-in-claude-duet-greater-than-footnote-detail\">1</a></sup> payouts, card spend, and more from within Claude Duet.</p><p>Here’s everything you can do with Claude Duet and Stripe, available in preview for businesses on Stripe.</p><h2>Let Claude Duet provision the tools you need to test your ideas </h2><figure>\n  \n\n  \n</figure><p>Provisioning in the Stripe MCP gives Claude Duet a secure way to set up the software services you need to build and launch your website or app. For example, you could prompt Claude Duet to “set up a site where customers can buy my product using Stripe” or “create a new landing page for my product launch using Stripe.” Claude Duet determines what services are needed, discovers supported providers, and provisions accounts at those providers to build your solution.&nbsp;</p><p>Many service providers let you start on a free plan and upgrade to paid as your business scales. When a paid service like setting up a Squarespace domain is required, Claude Duet presents the purchase for your approval. You can also set spending limits per service provider to keep costs within budget as you experiment.</p><h2>Incorporate your business within your agent</h2><figure>\n  \n\n  \n</figure><p>You might use Provisioning and Claude Duet to launch an online store. As orders grow and the project becomes a full-fledged business, you would need a legal entity and tax ID to set up your company.</p><p>With Atlas in Claude Duet, you can start that process with a prompt like “incorporate my company.” Claude Duet guides you through forming a US C corporation, LLC, or subsidiary with Atlas, including applying for a tax ID, issuing equity, and forming your board.</p><h2>Manage business banking, payouts, and expenses on Stripe directly from Claude Duet</h2><figure>\n  \n\n  \n</figure><p>Once customers begin paying, founders need to collect revenue, pay vendors, and keep track of available funds. With Treasury, Claude Duet can help you receive, store, spend, and send business funds. You can ask Claude Duet to review financial activity and prepare payments, transfers, or currency conversions for your approval. Claude Duet is designed to check in with you before taking important actions.\n\nConsider a restaurant entrepreneur who works with a group of vendors. The entrepreneur can ask Claude Duet to calculate each vendor’s payment based on outstanding invoices and prepare the payouts. Claude Duet references Stripe Treasury, and after reviewing the amounts, the entrepreneur approves the payouts—all without leaving Claude Duet.</p><h2>How to get started</h2><p>Stripe’s services in Claude Duet are available today in preview for businesses on Stripe. To get started, log in to <a href=\"https://claude.ai/duet\">Claude Duet</a>, install the <a href=\"https://claude.ai/customize/plugins/id/5b284475-f6a2-4501-9d65-90f6f8c1474f%40anthropic-plugin-directory\">Stripe plugin</a>, sign in to your Stripe account, and use these example prompts.</p><ul>\n  \n    <li>“Create and launch a website for my business using Stripe.”</li>\n  \n    <li>“Create a landing page for my new idea using Stripe.”</li>\n  \n    <li>“Add payments to my current app using Stripe.”</li>\n  \n    <li>“Set up a subscription app with a free and paid plan using Stripe.”</li>\n  \n    <li>“Incorporate my company using Stripe.”</li>\n  \n    <li>“Move money to my personal bank account using Stripe.”</li>\n  \n    <li>“Pay my vendors using Stripe.”</li>\n  \n</ul><p>If you are building an agent and want to give your users the ability to launch and grow their business with Stripe, <a href=\"https://docs.stripe.com/projects/mcp\">read our docs</a>. </p>",
     "author": "Nicholas Stevens\n    Head of Product, Agentic Commerce"
-  },
-  {
-    "id": "aihot-20261210-stripe-engineering-d3744c99",
-    "title": "Stripe 数据透视平台上增长最快的 100 家 AI 公司",
-    "originalTitle": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
-    "summary": "Stripe 基于平台支付数据，用同比支付量增速、近期支付量增速与总支付量构成的复合评分，筛选出增长最快的 100 家 AI 公司并分析其共性。报告旨在揭示哪些产品与商业模式正在跑赢市场，为观察 AI 公司商业化进展提供一手数据视角。",
-    "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
-    "source": "Stripe Engineering",
-    "publishedAt": "2026-12-10T00:00:00.000Z",
-    "fetchedAt": "2026-12-10T19:45:46.927Z",
-    "score": 80,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "行业动态",
-      "AI 生态",
-      "研发效能",
-      "基础设施"
-    ],
-    "region": [
-      "工程与开源",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "工程",
-      "Stripe",
-      "AI 商业化",
-      "支付数据",
-      "行业洞察"
-    ],
-    "context": "Stripe 承接大量 AI 创业公司的收款业务，其支付数据是观察 AI 行业真实收入与增长路径的稀缺信号。",
-    "contentHtml": "<p>Among the 100 fastest-growing AI companies on Stripe, nearly every company doubled its payment volume from 2025 to 2026. Over 80% more than tripled it. Growth at this speed can reshape entire markets, as we’ve already seen from the mainstream adoption of AI tools for <a href=\"https://stripe.com/customers/cursor\">coding</a>, <a href=\"https://stripe.com/customers/higgsfield\">video production</a>, and <a href=\"https://stripe.com/customers/elevenlabs\">audio creation</a>.</p><p>To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Then we compared their overall growth with a broader group of more than 3,500 AI companies on Stripe to better understand what sets the fastest growers apart.&nbsp;</p><p>A few takeaways stand out:&nbsp;</p><ul>\n  \n    <li><strong>The top companies are pulling away from the herd. </strong>The growth rate gap between the 100 fastest-growing AI companies on Stripe and the broader AI cohort widened from 2025 to 2026.<strong> </strong>Among the top 100, foundation model companies and AI infrastructure providers have grown the fastest since Q3 2025. These companies develop general-purpose AI models or provide the computing power or tools to use them.&nbsp;</li>\n  \n    <li><strong>AI infrastructure is having a breakout moment.</strong> Infrastructure providers saw an increase in demand starting in Q2 2026.<strong> </strong>In the last full week of November 2026, OpenRouter processed <a href=\"https://openrouter.ai/state-of-ai/2026\">250 trillion</a> tokens—about 46x as many as it processed in the first week of December 2025.</li>\n  \n    <li><strong>Established software companies are finding new growth in AI.</strong> Eighteen of the 100 fastest-growing AI companies on Stripe started with non-AI products and later made AI central to their business.&nbsp;&nbsp;&nbsp;</li>\n  \n    <li><strong>The fastest-growing AI companies build for global markets from the start. </strong>Among the 100 fastest-growing AI companies on Stripe, the median company sells to customers in 142 countries and territories—nearly 7x as many as the median company in the broader AI cohort on Stripe.</li>\n  \n    <li><strong>Increased spending by existing customers distinguished the fastest growers. </strong>At the median AI company in the top 100, spending by returning customers rose 65% year over year, compared with about 6% in the broader AI cohort.</li>\n  \n</ul><h2>The 100 fastest-growing AI companies increasingly outpaced the rest</h2><p>Median year-over-year growth in payment volume among the fastest-growing AI companies on Stripe reached 378% in Q3 2026, compared with 22% for the broader AI cohort. </p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > 100 fastest-growing AI companies on Stripe > Inline image 1\" src=\"https://images.stripeassets.com/fzn2n1nzq965/6LxIOlj8S58CTStiHRoKBp/f0fdc8efd5f4eada01914c6700fc187d/01__1_.png?w=1616&amp;q=80\" width=\"2160\" height=\"1379\">\n    </picture>\n</p>\n  \n</figure><p>To better understand patterns among the fastest-growing AI companies, we grouped the businesses into six categories based on their main product:</p><ul>\n  \n    <li><strong>Foundation models </strong>build, train, or distribute the underlying AI models.</li>\n  \n    <li><strong>Infrastructure providers</strong> like <a href=\"https://www.cerebras.ai/\">Cerebras</a> and <a href=\"https://fal.ai/\">fal</a> supply the computing resources and tools that AI products run on.</li>\n  \n    <li><strong>General business applications</strong> help with tasks like automating workflows (<a href=\"https://langdock.com/\">Langdock</a>), analyzing data (<a href=\"https://stripe.com/customers/hex\">Hex</a>), recruiting employees (<a href=\"https://stripe.com/customers/juicebox\">Juicebox</a>), and managing customer relationships (<a href=\"https://attio.com/\">Attio</a>).</li>\n  \n    <li><strong>Visual and audio tools</strong>—such as <a href=\"https://stripe.com/customers/higgsfield\">Higgsfield</a>, <a href=\"https://stripe.com/customers/runway\">Runway</a>, and <a href=\"https://stripe.com/customers/elevenlabs\">ElevenLabs</a>—generate or process voice, music, images, and video.</li>\n  \n    <li><strong>Vertical applications</strong> bring AI into specialized industry workflows. <a href=\"https://www.solveintelligence.com/\">Solve Intelligence</a>, for example, helps patent attorneys draft applications, respond to office actions, and run litigation analysis.</li>\n  \n    <li><strong>Coding and app-building tools</strong> include <a href=\"https://spacexsi.com/\">SpaceXSI</a> and <a href=\"https://rork.com/\">Rork</a>, a company that builds mobile apps from plain-language descriptions.&nbsp;</li>\n  \n</ul><p>Foundation model companies and AI infrastructure providers grew the fastest, with a big uptick between Q1 and Q2 of 2026. As the market for foundation models expands, the infrastructure that helps businesses put them to work is growing alongside it.</p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > 100 fastest-growing AI companies on Stripe > Inline image 2\" src=\"https://images.stripeassets.com/fzn2n1nzq965/4Nfni2PFzILG5aeAYaN9f2/8c74a2704d173a8fa1c728770662ab26/21.png?w=1616&amp;q=80\" width=\"2160\" height=\"1482\">\n    </picture>\n</p>\n  \n</figure><p>Those gains tracked with demand for AI agents as they became capable of taking on longer and more complex tasks. In February 2026, Anthropic released <a href=\"https://www.anthropic.com/news/claude-opus-4-6\">Claude Opus 4.6</a> and introduced teams of coding agents in Claude Code. A week later, the company <a href=\"https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation\">reported</a> that Claude Code’s weekly active users had doubled since the start of the year. In April 2026, OpenAI released <a href=\"https://openai.com/index/introducing-gpt-5-5/\">ChatGPT-5.5.</a> By June 2026, the company <a href=\"https://openai.com/index/codex-for-knowledge-work/\">reported</a> more than five million weekly Codex users, a 6x spike in less than six months.</p><p>Infrastructure providers also saw an increase in demand starting in Q2 2026. In May, OpenRouter <a href=\"https://openrouter.ai/blog/announcements/series-b/\">reported</a> that weekly token volume on its platform had grown fivefold in six months. The same month, Modal <a href=\"https://x.com/modal/status/2032174537345814715\">said</a> developers had launched more than a billion sandboxes on its platform, including those for agents to run code and use tools.&nbsp;</p><h2>Nearly 20% of the fastest-growing AI companies on Stripe didn’t start out as AI companies</h2><p>Among C corporations formed through <a href=\"https://stripe.com/atlas\">Stripe Atlas</a> in the first 10 months of 2026, 42% mentioned AI in their business descriptions, up from 29% in the same period of 2024. But a company doesn’t need to be built around AI to become a fast-growing AI company. Established software companies are also making AI central to their products, blurring the line between AI and software companies more broadly.&nbsp;</p><p>Of the 100 fastest-growing AI companies on Stripe, 18 started with non-AI products. Many were founded before generative pretrained transformers came onto the scene, then they moved quickly to make AI central to their products as capabilities advanced. Their growth shows that businesses don’t necessarily need to build their products around AI from the outset to take advantage of the opportunity.</p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > 100 fastest-growing companies on Stripe > Inline image 3\" src=\"https://images.stripeassets.com/fzn2n1nzq965/7ppJyPsH2XMdDEED7tnZRN/cda6d50dcde0545bf5f5f2b22495ef29/12.png?w=1616&amp;q=80\" width=\"2160\" height=\"786\">\n    </picture>\n</p>\n  \n</figure><p><a href=\"https://stripe.com/customers/replit\">Replit</a>, for example, <a href=\"https://replit.com/blog/replit-apps\">began</a> in 2016 as a browser-based coding platform. In September 2024, months before Claude Code’s February 2025 debut, it launched Replit Agent, which allows developers and nontechnical users to create applications from natural language instructions. Similarly, <a href=\"https://stripe.com/customers/vercel\">Vercel</a> started as a cloud platform for frontend web development. In 2023, it introduced <a href=\"https://vercel.com/blog/announcing-v0-generative-ui\">v0</a>, which lets users describe an interface in natural language and generates code to build it. Today, its business spans web infrastructure and coding tools.</p><p>Companies on the list of fastest growers also took different paths to AI depending on their product category. A third of the AI infrastructure companies on the list, for example, started as non-AI products. Because AI applications also need hosting, databases, and monitoring, many infrastructure providers could adapt their existing products to serve AI developers.</p><p>For established software businesses, AI can build on capabilities they already have. <a href=\"https://stripe.com/customers/hex\">Hex</a> brought AI into its existing data analysis workflows and later rebuilt the platform from scratch, so agents could work directly with its code and data.&nbsp;</p><h2>The fastest-growing AI companies on Stripe build for global demand</h2><p>AI companies are increasingly likely to <a href=\"https://stripe.com/blog/mapping-the-ai-economy\">sell globally by default</a>, regardless of where they’re based. The median company among the 100 fastest-growing AI companies on Stripe reached 142 countries and territories in the first three quarters of 2026, nearly 7x as many as the median AI company on Stripe. </p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > 100 fastest-growing AI companies on Stripe > Inline image 4\" src=\"https://images.stripeassets.com/fzn2n1nzq965/5Sr43tVUUFQaHXpZygyDQQ/5458699965e9af957cc2c44d105c465a/14.png?w=1616&amp;q=80\" width=\"2160\" height=\"1501\">\n    </picture>\n</p>\n  \n</figure><p>Serving customers in more markets also means supporting local payment preferences. The fastest-growing AI companies on Stripe accept a median of four local payment methods, double that of the broader AI cohort.</p><p>For fast-growing AI companies, local payment methods make it easier to convert global demand into revenue. <a href=\"https://stripe.com/newsroom/news/elevenlabs-and-stripe\">ElevenLabs</a>, for example, accepts UPI in India alongside cards, bank transfers, and other payment methods. <a href=\"https://stripe.com/newsroom/news/lovable-and-stripe\">Lovable</a> accepts payments from businesses in more than 150 countries, showing relevant payment methods at checkout.&nbsp;</p><h2>Existing customer spending grew 65% YoY for the fastest growers, compared to about 6% in the broader AI cohort</h2><p>New customers accounted for the majority of added payment volume at a typical AI company on Stripe, whether it was among the 100 fastest growers or in the broader AI cohort. But we also looked at spending by existing customers, including subscribers, who paid the same AI company in both Q3 2025 and Q3 2026. For each company, we compared the total payments this group made in the two quarters.</p><p>At the median company among the 100 fastest growers, payments from existing customers increased 65% year over year, while the median increase in the broader AI cohort was about 6%.</p><p>Existing customers can spend more by paying for extra credits or additional usage on top of their subscriptions. <a href=\"https://stripe.com/customers/lovable-elena-verna\">Lovable</a>, for example, introduced credit top-ups, which its heaviest users bought so regularly, they began to resemble recurring revenue, according to the company’s head of growth. <a href=\"https://stripe.com/customers/hex\">Hex</a> added paid compute to existing subscriptions, so businesses could purchase more processing power as their needs grew. \n</p><figure>\n  <p>\n  <picture>\n      \n        \n      \n\n      \n\n      <img alt=\"Blog > 100 fastest-growing AI companies on Stripe > Inline image 5\" src=\"https://images.stripeassets.com/fzn2n1nzq965/3QNCTeOuKJ0tDyQtLc2xNT/14299a31713faad57d4eff4bab8d21ad/16.png?w=1616&amp;q=80\" width=\"2160\" height=\"868\">\n    </picture>\n</p>\n  \n</figure><h3>How Stripe can help&nbsp;</h3><p>Eighty-eight percent of the companies on the <a href=\"https://stripe.com/blog/mapping-the-ai-economy\">Forbes AI 50</a> use Stripe. We help AI companies launch their business, charge for subscriptions and usage, and sell to customers around the world.</p><p><a href=\"https://stripe.com/startups\">Learn more</a> about Stripe for startups, or <a href=\"https://stripe.com/contact/sales\">get in touch</a>. \n</p><p><strong>Methodology</strong></p><p>We identified the 100 fastest-growing AI companies on Stripe among those that processed at least $20,000 in payment volume every quarter from Q3 2025 through Q3 2026. We ranked eligible companies using a composite score combining year-over-year payment volume growth, growth in the most recent quarter, and company size. Each measure was converted to a percentile rank before being combined into the score. We assigned each company to a category based on its primary product.</p><p>We compared these companies with a broader cohort of more than 3,500 AI companies on Stripe that met the same $20,000 quarterly payment volume threshold over the same period.</p>",
-    "author": "Maia Josebachvili\n    Chief Revenue Officer, AI"
-  },
-  {
-    "id": "aihot-20261209-cloudflare-blog-e0c66d05",
-    "title": "Cloudflare 开源新版 security-audit 安全审计技能",
-    "originalTitle": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-    "author": "Dan Jones",
-    "summary": "Cloudflare 开源了新版 security-audit 安全审计技能，能够发现其他开源工具遗漏的漏洞。该技能可运行于任意现代前沿模型，其规则沉淀自 Cloudflare 大规模漏洞挖掘中已发现和曾遗漏的问题经验。",
-    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-    "source": "Cloudflare Blog",
-    "publishedAt": "2026-12-09T20:27:24.000Z",
-    "fetchedAt": "2026-12-10T04:38:08.872Z",
-    "score": 76,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "工程与开源",
-      "安全",
-      "云原生",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "工程",
-      "Cloudflare",
-      "开源",
-      "安全审计",
-      "LLM"
-    ],
-    "context": "由头部基础设施公司基于真实漏洞挖掘经验构建，对安全审计与 AI 辅助代码检查实践有直接参考价值。",
-    "contentHtml": "<p>Every security team is racing&nbsp;to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced <a href=\"https://github.com/cloudflare/security-audit-skill\"><u>security-audit-skill</u></a>&nbsp;alongside our post on <a href=\"https://blog.cloudflare.com/build-your-own-vulnerability-harness/\"><u>building a vulnerability research harness</u></a>. It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.</p><p>Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code. It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use. It finds bugs that other open source tools miss, and tries to really come to grips with your codebase. A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases.</p><p>In our earlier blog posts, we talked about why a skill doesn’t really cut it, so why are we releasing a skill? Well, it’s not really a skill anymore. It’s kind of a harness pretending to be a skill. It’s much more efficient than the first version, and we’ve been running it at scale on our internal services to find and fix bugs before they become problems.</p><p><em>“The only caller passes trusted input.” “It’s behind the firewall.” “It needs admin first.”</em></p><p>Every team has a list of bugs that are real but not worth fixing yet, and every one of them comes with a reason like these. They’re reasonable calls. We’ve made plenty of them ourselves.</p><h2>The excuses are expiring</h2><p>Each of those reasons depends on something else staying true: a caller, a firewall rule, a config default, a dependency, adjacent code. That used to change slowly. It doesn’t anymore.</p><p>Agents are writing a lot of code now, and fast. An agent adding a feature reads the function in front of it. It doesn’t read the ticket that says the function was only safe because of who called it. Every new caller, config change, and dependency bump is another chance for one of those reasons to stop being true, and nobody goes back to re-read the backlog when it happens.</p><p>At the same time, models are getting good at finding and exploiting bugs. They read code faster than any of us, they don’t get bored, and nobody has told them which techniques are meant to be hard. We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones.</p><p>So what you want to fix is the invariant, not just the bug. Work out the rule the code is quietly relying on, like “request data never reaches the class loader” or “log messages are never treated as instructions”, and make the code enforce it, instead of blocking the one path you know about. Some of the biggest bugs of the last few years were exactly this. Spring4Shell was a 2010 fix that blocked one path and got walked around when Java added another. Log4Shell was a lookup feature that sat there as expected behaviour for eight years until someone put attacker input through it.</p><p>Enforcing the rule properly is usually a few lines where the data gets used. That’s often cheaper than the meeting about whether the bug is exploitable.</p><h2>Every “low severity” is some attacker’s step two</h2><p>I lead our Red Team, and recently I’ve been leading our agentic bug hunting efforts, but on the Red Team we always try to keep in mind that we don’t really care about the severity label on a bug. If it gets us a step closer to the objective, we’ll use it. Attackers think the same way. Nobody checks the CVSS score or written criticality before using a bug. A report that says “requires prior access” really just means it’s step two.</p><p>Chaining used to take patience. You’d find a weak signal in one system, go and read another, try something, fail, and try again. Models now do a lot of that tedious work, and they’re good at it. Open source models, frontier models, and even ones from over a year ago can do this at scale, and fast. The genie is very much out of the bottle on this one, and for defenders, the only option is to be ready.</p><p>That changes what a backlog is. A long list of known low-severity bugs is really just attack&nbsp;surface waiting for someone to join it up. You can’t get every weakness out of a codebase. You can’t remove every possible primitive and still have code that works. Users need to log in, make requests, and use the applications that you want them to use, all of which in the wrong circumstances could be used maliciously. But if you get rid of most of them, you make an attacker’s job so much harder. Remember, a low dismissed as expected behaviour that enables a breach is really a high.</p><h2>What we built</h2><p>The first version of the skill leaned on the model to run the whole audit: cover every attack class, check its own findings, and keep track of what it hadn’t looked at. Some runs did all of that and some didn’t, and from the outside you couldn’t really tell which kind you’d got. Models also make up evidence. We’ve had a model claim that it “successfully executed” an exploit when nothing had run, and a second model read that and agreed. Prompts ask, but they can’t enforce.</p><p>So we moved the harness into the skill. You still ask for it the same way, “security audit this codebase”, but most of what happens next is code. It reads the repo and tells you up front how many agents it’ll run and roughly how long it’ll take. It splits the code into small units and gives each one a read-only reviewer that only sees the bug classes that match its code. Each reviewer makes two passes: one following the code that’s there, and one looking for the checks that should be there and aren’t. Some bugs only show up between units, like a check in one file that another file skips, so a cross-unit pass later follows the leads that no single reviewer could settle.</p><p>A separate checker goes back to the source for every finding, including the ones the later passes find. It isn’t a vote. It has to establish who controls the input, what happens if the input is controlled in a certain way, and what other prerequisites have to be true. If it can’t settle it, it says “unclear” instead of guessing. The skill tries to sort what’s left into findings an attacker can use now and primitives that need another bug first. It’s AI, not magic, and as a result, on your codebases it may not always draw that line in the right place. One of the ways we mitigate this is by attempting to chain primitives. When the skill finds two weaknesses that join up, it reports the chain as one finding, rated by what the chain reaches, and points at the link that’s simplest to break.</p><p>You can give it a threat model file so it knows what you care about, and there’s a mode that reviews one change at a time in CI, with guidance on how to set it up. We run it on every merge request across our internal repositories, so most problems get caught before they’re merged rather than in the next full audit.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01M9E1GKXBMPXJ3JHV7DD1CBHB.png&amp;w=715&amp;h=574&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"574\"></p><figcaption>The first version ran the whole audit inside one agent session using a lot of subagents. The new one uses scripts to plan, split, merge, and report, and models only review and check.</figcaption></figure><h2>Where its knowledge comes from</h2><p>We built the skill’s sense of what bugs look like from three places.</p><p>The first was our own history. We went through thousands of our own vulnerability and incident records and mapped every kind of bug to the skill. Weirdly, it already knew about most of them. The problem was getting the right knowledge in front of the reviewer that was looking at the relevant code, and a lot of the work since has been about that.</p><p>The second was everyone else’s history. We built an attack catalogue from two years of public disclosures, CVEs, and HackerOne reports, sorted them into nearly 500 classes, and used them to find the gaps in the skill and fill them.</p><p>The third is a benchmark that ships in the repo: 451 cases from 90 public security advisories across 90 open source projects. It tells us when a change helps and, just as usefully, when it doesn’t. We had a file of “lenses” we were fairly attached to: a list of about ten common ways a change adds a bug, such as a check that gets removed or narrowed, a new path to an old operation, or two parts of the code reading the same input differently. Every diff reviewer got the list. On the benchmark it made no measurable difference, so it’s gone.</p><h2>How well it works</h2><p>We tested it on bugs people had already found the hard way. We took 10 real bugs from 10 of our own repos, found by bug bounty hunters, pen testers, and our own security teams and since fixed. We checked out the code from before each fix and ran the skill blind. It had never been tuned on any of them. One run found seven, found the critical part of an eighth, and missed two. Both misses were in third-party library code it didn’t read. That run cost $190 across all 10 repos, about $19 a repo (this depends on how large your repos are). It’s also pretty consistent. When we ran it twice on the same code, the two runs agreed on nearly 90% of the known bugs they found. The next-most consistent of the open source tools we tested managed roughly 50%. Along the way it found similar patterns in multiple places and a variety of other bugs that we’ve since fixed. Neither our old skill nor any open source alternative found those.</p><p>It isn’t tied to one setup either. With the same one-line prompt, every completed run in each of the harnesses we support, on modern frontier models at around medium reasoning effort, found the same suite of known bugs.</p><h2>What to do with what it finds</h2><p>Some of you will run this and get a long list. Nobody fixes all of it in one sprint. The report is written to help with this; it ranks findings by severity, includes each chain as a separate finding where appropriate, and then attempts to semantically rate them against “what could an attacker do right now”. Start by fixing what’s reachable now, criticals and highs first, along with anything that breaks a chain to one of them. Then tackle the weaknesses that sit next to something an attacker can already reach. Then the invariants in code that changes a lot, or that agents are writing. Then make a plan to get the rest to zero, and actually work through it.</p><p>The same AI that’s writing these bugs can do most of the legwork of fixing them. Internally we’ve built pipelines that propose a patch, test it before and after, and hand it to a human to review. Reviewing is still the slow part. But we’d much rather burn the list down on our own schedule than wait for someone else to chain it together for us.</p><p>So next time someone says “it’s behind the firewall” or “it’s locked down behind auth”, ask what happens when it isn’t.</p><h2>Try it</h2><p>The new skill is in the same place, <a href=\"https://github.com/cloudflare/security-audit-skill\"><u>cloudflare/security-audit-skill</u></a>, and it works in <a href=\"https://opencode.ai/\"><u>OpenCode</u></a>, <a href=\"https://code.claude.com/\"><u>Claude Code</u></a>, <a href=\"https://openai.com/codex\"><u>Codex</u></a>,&nbsp;and <a href=\"https://omp.sh/\"><u>oh-my-pi</u></a>. If you used the old one, ask for a “six-phase audit” and you’ll get the workflow you’re used to.</p><p>Copy <code>skills/security-audit</code>&nbsp;into your agent’s skills directory, then ask for what you want:</p><ul><li>“security audit this codebase”</li><li>“security review of this branch against main”</li><li>“write a threat model file for this repository”</li></ul><p>For day-to-day use, run the diff review on every pull request, an incremental audit perhaps daily (it only re-reads what changed, for about a fifth of the cost of a full one), and a full audit before a release or after a big feature. The README has a table of setups for each case.</p><p>Each run still turns up a few things the last one didn’t, so run it more than once on your most important code.</p><h3>Running it at scale</h3><p>We don’t just run it on laptops. Each audit gets its own <a href=\"https://developers.cloudflare.com/containers/\"><u>Cloudflare Container</u></a>, with the code read-only and the network locked down. You can do the same with any harness: the skill only needs Node.js, git, and a strong model.</p><p>If you want more than a skill for your most important code, such as help getting access to the right models or a team working alongside yours, have a look at our <a href=\"https://blog.cloudflare.com/vulnerability-discovery-remediation/\"><u>context-aware vulnerability discovery and remediation service</u></a>, which is in early access.</p><p>Give it a try on your own code with <a href=\"https://github.com/cloudflare/security-audit-skill\"><u>cloudflare/security-audit-skill</u></a>. If you find bugs in the skill itself, open an issue or a pull request on GitHub.</p>"
   }
 ]
