@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 114.5,
+    "heatScore": 98.7,
     "sourceCount": 2,
     "latestAt": "2026-12-10T17:22:59.000Z",
     "summary": "Meta首席人工智能官汪滔宣布，Meta超级智能实验室旗下大脑与人工智能研究团队推出大脑感知解码器，仅凭人们观看画面时的MRI扫描数据即可精准重建其所看到的内容。汪滔称这是一项真正的技术突破，人类正进入由AI驱动的神经科学黄金时代。",
@@ -34,8 +34,60 @@
     ]
   },
   {
-    "id": "hot-55d0c817",
+    "id": "hot-62cc2578",
     "rank": 2,
+    "title": "Jamf 如何基于 Amazon Bedrock AgentCore 构建智能体 AI 助手",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "企业应用",
+      "智能体",
+      "基础设施"
+    ],
+    "heatScore": 76.8,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T22:29:27.000Z",
+    "summary": "Jamf 在 AWS 上构建了生产级智能体 AI 助手，让 IT 管理员能用自然语言查询其 Apple 设备群。AWS Machine Learning Blog 详解其基于 Amazon Bedrock、Strands Agents SDK 与 Amazon Bedrock AgentCore 的构建、迁移与扩展过程，并拆解了背后的多租户安全与可观测性设计。",
+    "items": [
+      {
+        "id": "aihot-20261210-aws-ml-b88ab5d6",
+        "title": "Jamf 如何基于 Amazon Bedrock AgentCore 构建智能体 AI 助手",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-10T22:29:27.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+        "score": 79
+      }
+    ]
+  },
+  {
+    "id": "hot-c603e184",
+    "rank": 3,
+    "title": "GitHub 公布 2026 年 5 月安全事件根因、影响与整改措施",
+    "industry": "AI",
+    "topics": [
+      "安全",
+      "平台动态",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "heatScore": 75.2,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T22:01:44.000Z",
+    "summary": "GitHub 宣布完成对 2026 年 5 月安全事件的审查，并在官方博客公开事件的根本原因、影响范围及后续整改计划。这是该事件官方给出的完整复盘说明，相关细节直接关系到平台用户的安全评估。",
+    "items": [
+      {
+        "id": "aihot-20261210-github-ai-b23c3f61",
+        "title": "GitHub 公布 2026 年 5 月安全事件根因、影响与整改措施",
+        "source": "GitHub Blog · AI & ML",
+        "publishedAt": "2026-12-10T22:01:44.000Z",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "score": 78
+      }
+    ]
+  },
+  {
+    "id": "hot-55d0c817",
+    "rank": 4,
     "title": "SEC 将全面改革华尔街 WhatsApp 消息留存规则",
     "industry": "金融与政策",
     "topics": [
@@ -44,7 +96,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 86.9,
+    "heatScore": 74.9,
     "sourceCount": 1,
     "latestAt": "2026-12-10T18:57:48.000Z",
     "summary": "美国证券交易委员会（SEC）正采取重大行动，大幅减少金融机构追踪和保存经纪人与顾问在 WhatsApp 等平台发送消息的要求。这项针对华尔街消息留存规则的改革，将调整金融行业的通讯合规义务。",
@@ -61,7 +113,7 @@
   },
   {
     "id": "hot-cfdbb6d4",
-    "rank": 3,
+    "rank": 5,
     "title": "英国上诉法院裁定 Stability AI 模型权重不构成侵权复制件，Getty Images 败诉",
     "industry": "AI",
     "topics": [
@@ -70,7 +122,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 85.9,
+    "heatScore": 74,
     "sourceCount": 1,
     "latestAt": "2026-12-10T19:01:31.000Z",
     "summary": "英国上诉法院一致裁定 Getty Images 在针对 Stability AI 的版权上诉中败诉，认定模型权重不含训练素材副本，没有副本即不存在侵权复制件。但这一裁定远非 AI 与版权争议的最终定论。",
@@ -86,8 +138,59 @@
     ]
   },
   {
+    "id": "hot-63fb7110",
+    "rank": 6,
+    "title": "GitLab 向每个实例推送提示注入",
+    "industry": "工程与开源",
+    "topics": [
+      "安全",
+      "开源生态",
+      "研发效能"
+    ],
+    "heatScore": 73.5,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T20:13:06.000Z",
+    "summary": "GitLab 向每个实例推送了一条提示注入（prompt injection），dera.page 博客撰文对此进行分析。该文登上 Hacker News 热榜，获得 354 分和 213 条评论，引发社区广泛讨论。",
+    "items": [
+      {
+        "id": "aihot-20261210-hacker-news-top-9a4cb0df",
+        "title": "GitLab 向每个实例推送提示注入",
+        "source": "Hacker News Top",
+        "publishedAt": "2026-12-10T20:13:06.000Z",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "score": 82
+      }
+    ]
+  },
+  {
+    "id": "hot-5e3a97a8",
+    "rank": 7,
+    "title": "如何基于 Amazon IVS 与 WebRTC 构建对话式语音智能体",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "语音 AI",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 73,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T21:29:28.000Z",
+    "summary": "AWS 官方教程演示如何用 Amazon IVS Real-Time Streaming 和 Amazon Nova 2.5 Sonic 在 WebRTC 上搭建对话式语音智能体。方案由一个 headless Linux Go 服务加入 Amazon IVS stage，通过 WebRTC 接收浏览器音频，并经 Amazon Bedrock 连接 Nova 2.5 Sonic，实现低延迟实时对话。",
+    "items": [
+      {
+        "id": "aihot-20261210-aws-ml-32ea85db",
+        "title": "如何基于 Amazon IVS 与 WebRTC 构建对话式语音智能体",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-10T21:29:28.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+        "score": 76
+      }
+    ]
+  },
+  {
     "id": "hot-15b70e9b",
-    "rank": 4,
+    "rank": 8,
     "title": "美联储等监管机构发布最终规则 现代化银行监管资本框架",
     "industry": "金融与政策",
     "topics": [
@@ -96,7 +199,7 @@
       "银行监管",
       "市场政策"
     ],
-    "heatScore": 82.6,
+    "heatScore": 71.2,
     "sourceCount": 1,
     "latestAt": "2026-12-10T16:45:00.000Z",
     "summary": "美联储等多家监管机构联合发布最终规则，对银行监管资本框架进行现代化改造。该规则旨在维持美国银行体系的实力与稳健，属于影响银行业资本要求的重大监管政策落地。",
@@ -113,7 +216,7 @@
   },
   {
     "id": "hot-f61c94c7",
-    "rank": 5,
+    "rank": 9,
     "title": "纳斯达克100指数重挫3%，AI担忧与加息预期双重夹击美股",
     "industry": "金融与政策",
     "topics": [
@@ -122,7 +225,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 81.3,
+    "heatScore": 70.1,
     "sourceCount": 1,
     "latestAt": "2026-12-10T19:04:06.000Z",
     "summary": "美股周四跌势扩大，纳斯达克100指数重挫3%，市场对人工智能（AI）的担忧再度浮现。CPI报告强化了市场对美联储将继续加息的预期，股市面临AI担忧与加息预期的双重压力。",
@@ -138,8 +241,33 @@
     ]
   },
   {
+    "id": "hot-f73c6bd0",
+    "rank": 10,
+    "title": "NVIDIA Nemotron 模型背后的开放数据",
+    "industry": "AI",
+    "topics": [
+      "开源生态",
+      "大模型",
+      "模型发布"
+    ],
+    "heatScore": 69.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T19:15:09.000Z",
+    "summary": "NVIDIA 在 Hugging Face 发文介绍 Nemotron 模型背后的开放数据，讲解支撑这一模型系列的开放数据集情况。作为官方开源内容，文章为开发者了解 Nemotron 的数据基础提供了第一手参考。",
+    "items": [
+      {
+        "id": "aihot-20261210-hugging-face-c879e006",
+        "title": "NVIDIA Nemotron 模型背后的开放数据",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T19:15:09.000Z",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "score": 78
+      }
+    ]
+  },
+  {
     "id": "hot-94d80574",
-    "rank": 6,
+    "rank": 11,
     "title": "SEC 提议修订投资顾问记录保存规则，并规范投顾、经纪自营商场外通讯",
     "industry": "金融与政策",
     "topics": [
@@ -148,7 +276,7 @@
       "美股",
       "市场政策"
     ],
-    "heatScore": 77.4,
+    "heatScore": 66.7,
     "sourceCount": 1,
     "latestAt": "2026-12-10T14:57:00.000Z",
     "summary": "美国证监会（SEC）提议修订 1940 年《投资顾问法》下的记录保存规则，使其更好反映当前业务实践与技术能力。委员会同时提出相关修订，以处理投资顾问、经纪自营商及其他注册机构的场外通讯问题。",
@@ -164,8 +292,60 @@
     ]
   },
   {
+    "id": "hot-b1819fcb",
+    "rank": 12,
+    "title": "Amazon Bedrock AgentCore 新增 Continuous insights 追踪 Agent 重复性故障",
+    "industry": "AI",
+    "topics": [
+      "AI 工程",
+      "云服务",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 66.2,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T19:11:01.000Z",
+    "summary": "AWS 在 Amazon Bedrock AgentCore 中推出 Continuous insights 新功能，可持续追踪 Agent 的重复性故障。该功能从首次评估会话开始，将故障归组为带稳定 ID 的命名 insights，帮助判断某次 prompt、工具或模型变更是否真正修复了问题。",
+    "items": [
+      {
+        "id": "aihot-20261210-aws-ml-4c44114d",
+        "title": "Amazon Bedrock AgentCore 新增 Continuous insights 追踪 Agent 重复性故障",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-10T19:11:01.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+        "score": 72
+      }
+    ]
+  },
+  {
+    "id": "hot-286ac427",
+    "rank": 13,
+    "title": "Databox 如何用 Amazon Bedrock AgentCore Memory 为 Genie 打造个性化长期记忆",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "Agent",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 66.1,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T20:12:17.000Z",
+    "summary": "Databox 借助 Amazon Bedrock AgentCore Memory 为其 AI 分析师 Genie 加入长期记忆能力，使 Genie 能在对话之间延续每位用户的上下文。文中介绍了小团队为何选择托管记忆服务、Genie 如何在每轮对话前加载记忆，以及面向全部用户上线后的实际效果。",
+    "items": [
+      {
+        "id": "aihot-20261210-aws-ml-b74a3f0b",
+        "title": "Databox 如何用 Amazon Bedrock AgentCore Memory 为 Genie 打造个性化长期记忆",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-10T20:12:17.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+        "score": 68
+      }
+    ]
+  },
+  {
     "id": "hot-92146753",
-    "rank": 7,
+    "rank": 14,
     "title": "谷歌 Gemini Transcribe 1 模型发布",
     "industry": "工程与开源",
     "topics": [
@@ -174,7 +354,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 76.1,
+    "heatScore": 65.6,
     "sourceCount": 1,
     "latestAt": "2026-12-10T17:17:34.000Z",
     "summary": "谷歌通过官方博客发布 Gemini Transcribe 1，该模型归属于其 Gemini models 研究方向。发布当日即登上 Hacker News 热榜，获得 191 分和 80 条评论。",
@@ -191,7 +371,7 @@
   },
   {
     "id": "hot-39ee1a8f",
-    "rank": 8,
+    "rank": 15,
     "title": "Hyland 与 AWS 如何用 Amazon Bedrock AgentCore 构建 AI Agent 治理",
     "industry": "AI",
     "topics": [
@@ -200,7 +380,7 @@
       "基础设施",
       "Agent 智能体"
     ],
-    "heatScore": 75.5,
+    "heatScore": 65.1,
     "sourceCount": 1,
     "latestAt": "2026-12-10T17:02:23.000Z",
     "summary": "Hyland 与 AWS 在 Amazon Bedrock AgentCore 上构建并测试了一套 AI Agent 治理原型，为每个 Agent 版本签发经委员会审批的签名通行证（passport），并在每次调用时校验。调用需通过两个治理检查点，且可单独暂停或撤销某个 Agent 版本而不影响其他版本。",
@@ -217,7 +397,7 @@
   },
   {
     "id": "hot-ebf92a92",
-    "rank": 9,
+    "rank": 16,
     "title": "谷歌 DeepMind 推出 AlphaFold Kinome：绘制细胞内部信号线路",
     "industry": "AI",
     "topics": [
@@ -226,7 +406,7 @@
       "模型发布",
       "研究"
     ],
-    "heatScore": 75.3,
+    "heatScore": 64.9,
     "sourceCount": 1,
     "latestAt": "2026-12-10T13:59:25.000Z",
     "summary": "谷歌 DeepMind 推出 AlphaFold Kinome，利用蛋白质 3D 结构绘制细胞内部信号传导的线路。该系统跨六个物种绘制细胞如何传递信号，为在结构层面理解细胞通讯提供了新工具。",
@@ -243,7 +423,7 @@
   },
   {
     "id": "hot-068747f5",
-    "rank": 10,
+    "rank": 17,
     "title": "国泰君安国际前高层及妻子等四人涉洗黑钱逾2100万港元，遭香港廉政公署起诉，公司回应",
     "industry": "金融与政策",
     "topics": [
@@ -252,7 +432,7 @@
       "公司公告",
       "A股"
     ],
-    "heatScore": 74.6,
+    "heatScore": 64.3,
     "sourceCount": 1,
     "latestAt": "2026-12-10T17:38:56.000Z",
     "summary": "12月10日，香港廉政公署落案起诉国泰君安国际一名前高层人员、其妻子及另外两名同党，四人涉嫌清洗犯罪得益共逾2100万港元。同日国泰君安国际（01788.HK，股价2.970港元）发布自愿公告紧急回应，强调涉案事项纯属员工个人行为，与集团业务及财务状况概无关联。",
@@ -269,7 +449,7 @@
   },
   {
     "id": "hot-b8542dd9",
-    "rank": 11,
+    "rank": 18,
     "title": "Hugging Face 解析为什么开源模型重要、团队何时需要定制微调",
     "industry": "AI",
     "topics": [
@@ -277,7 +457,7 @@
       "模型训练",
       "模型发布"
     ],
-    "heatScore": 73.3,
+    "heatScore": 63.2,
     "sourceCount": 1,
     "latestAt": "2026-12-10T18:37:56.000Z",
     "summary": "Hugging Face 发布博文，阐述开源模型的价值，并探讨团队在什么情况下应对开源模型进行定制微调。文章面向工程团队，为其开源模型选型与微调实践提供官方视角的指导。",
@@ -294,7 +474,7 @@
   },
   {
     "id": "hot-ef267519",
-    "rank": 12,
+    "rank": 19,
     "title": "Instinct 将其 AI 智能体接入 Google Messages，支持 RCS",
     "industry": "AI",
     "topics": [
@@ -302,7 +482,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 73.1,
+    "heatScore": 63,
     "sourceCount": 1,
     "latestAt": "2026-12-10T16:39:55.000Z",
     "summary": "Instinct 通过与 Google 的合作，将其 AI 智能体接入 Google Messages，用户可通过 RCS 直接与之交互，无需下载新应用。此举是 Instinct AI 助手扩大用户触达范围的最新进展。",
@@ -319,7 +499,7 @@
   },
   {
     "id": "hot-27f2808f",
-    "rank": 13,
+    "rank": 20,
     "title": "小米18标准版正式发布：名为标准版实为“升级版”，5499元起",
     "industry": "金融与政策",
     "topics": [
@@ -328,7 +508,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 72.6,
+    "heatScore": 62.6,
     "sourceCount": 1,
     "latestAt": "2026-12-10T17:45:24.000Z",
     "summary": "小米12月10日举办2026年度旗舰新品发布会，正式发布小米18标准版，售价5499元起。作为年度收官旗舰，该机在性能、屏幕、影像、续航等方面全面升级，达到行业Pro级水准，被称为“标准版Pro”。",
@@ -340,186 +520,6 @@
         "publishedAt": "2026-12-10T17:45:24.000Z",
         "url": "https://finance.eastmoney.com/a/202612113952752983.html",
         "score": 70
-      }
-    ]
-  },
-  {
-    "id": "hot-26d6ea4e",
-    "rank": 14,
-    "title": "Cloudflare Artifacts 正式 GA 并开放免费套餐：3 个月扩容至 4000 万 Git 仓库的经验",
-    "industry": "工程与开源",
-    "topics": [
-      "工程与开源",
-      "研发效能",
-      "云原生"
-    ],
-    "heatScore": 72.3,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T14:02:57.000Z",
-    "summary": "Cloudflare Artifacts 正式宣布 GA 并进入免费套餐，目前已支撑超过 4000 万个 Git 仓库。团队分享了在 3 个月内将其扩容到这一规模过程中学到的实践经验。",
-    "items": [
-      {
-        "id": "aihot-20261210-cloudflare-blog-5cb538c7",
-        "title": "Cloudflare Artifacts 正式 GA 并开放免费套餐：3 个月扩容至 4000 万 Git 仓库的经验",
-        "source": "Cloudflare Blog",
-        "publishedAt": "2026-12-10T14:02:57.000Z",
-        "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-        "score": 84
-      }
-    ]
-  },
-  {
-    "id": "hot-702aad56",
-    "rank": 15,
-    "title": "英伟达紧缩冲击下，Nscale 为 Anthropic 建设的数据中心暂停施工",
-    "industry": "AI",
-    "topics": [
-      "AI基础设施",
-      "行业动态",
-      "模型发布",
-      "基础设施"
-    ],
-    "heatScore": 72.2,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T14:58:02.000Z",
-    "summary": "Nscale 宣布暂停一座为 Anthropic 建设的数据中心的施工，英伟达的紧缩时代正对其造成冲击。此次停工表明英伟达的收紧已开始影响 AI 算力基础设施建设项目。",
-    "items": [
-      {
-        "id": "aihot-20261210-techcrunch-ai-40f307a8",
-        "title": "英伟达紧缩冲击下，Nscale 为 Anthropic 建设的数据中心暂停施工",
-        "source": "TechCrunch · AI",
-        "publishedAt": "2026-12-10T14:58:02.000Z",
-        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-        "score": 80
-      }
-    ]
-  },
-  {
-    "id": "hot-d6aabf79",
-    "rank": 16,
-    "title": "Cloudflare 推出 Cloud Workload Security：云变更生效前的策略检查",
-    "industry": "工程与开源",
-    "topics": [
-      "云原生",
-      "安全",
-      "研发效能"
-    ],
-    "heatScore": 71.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T14:00:00.000Z",
-    "summary": "Cloudflare 推出 Cloud Workload Security，可在有风险的 AWS、Google Cloud 和 Cloudflare API 调用生效前执行策略检查并拦截。多数工具只能在错误配置上线后才发现问题，该产品将防线前移，在变更生效前阻止风险操作。",
-    "items": [
-      {
-        "id": "aihot-20261210-cloudflare-blog-595ac2f5",
-        "title": "Cloudflare 推出 Cloud Workload Security：云变更生效前的策略检查",
-        "source": "Cloudflare Blog",
-        "publishedAt": "2026-12-10T14:00:00.000Z",
-        "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-        "score": 83
-      }
-    ]
-  },
-  {
-    "id": "hot-53224ad4",
-    "rank": 17,
-    "title": "Chrome 中的 Gemini 现可自动应用已保存的 AI 技能",
-    "industry": "AI",
-    "topics": [
-      "产品更新",
-      "AI助手",
-      "模型发布",
-      "基础设施"
-    ],
-    "heatScore": 70.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T18:49:39.000Z",
-    "summary": "Chrome 中的 Gemini 现在支持自动应用用户已保存的 AI 技能。用户还可以通过与 Gemini 对话来创建新技能，并能在指令旁添加参考文件。",
-    "items": [
-      {
-        "id": "aihot-20261210-techcrunch-ai-70a3a956",
-        "title": "Chrome 中的 Gemini 现可自动应用已保存的 AI 技能",
-        "source": "TechCrunch · AI",
-        "publishedAt": "2026-12-10T18:49:39.000Z",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "score": 63
-      }
-    ]
-  },
-  {
-    "id": "hot-3fc4d101",
-    "rank": 18,
-    "title": "德意志银行称 AI 热潮若失速，美元跌势或快于互联网泡沫破裂后",
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "外汇市场",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 70.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T18:47:45.000Z",
-    "summary": "德意志银行警告，若人工智能热潮降温，美元转跌的速度可能比互联网泡沫破裂后更快。该行将美元面临的调整风险与 AI 行情能否延续直接挂钩。",
-    "items": [
-      {
-        "id": "aihot-20261210-bloomberg-markets-86c2fb30",
-        "title": "德意志银行称 AI 热潮若失速，美元跌势或快于互联网泡沫破裂后",
-        "source": "Bloomberg Markets",
-        "publishedAt": "2026-12-10T18:47:45.000Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
-        "score": 63
-      }
-    ]
-  },
-  {
-    "id": "hot-439e318d",
-    "rank": 19,
-    "title": "如何用 Amazon SageMaker AI optimizer 加速数据准备",
-    "industry": "AI",
-    "topics": [
-      "AI工程",
-      "云与工具",
-      "基础设施",
-      "Agent 智能体"
-    ],
-    "heatScore": 70.2,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T17:09:29.000Z",
-    "summary": "AWS Machine Learning Blog 演示如何用 Amazon SageMaker AI optimizer 从任务描述生成可直接用于训练的数据。其 agent 引导流程依次完成合成标注数据生成、质量打分、置信度标注、去重与格式化，最后微调一个小模型来验证数据集质量。",
-    "items": [
-      {
-        "id": "aihot-20261210-aws-ml-b2418687",
-        "title": "如何用 Amazon SageMaker AI optimizer 加速数据准备",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-10T17:09:29.000Z",
-        "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-        "score": 68
-      }
-    ]
-  },
-  {
-    "id": "hot-3855840f",
-    "rank": 20,
-    "title": "Gemini Notebook 升级宣称幻觉减少 93%",
-    "industry": "AI",
-    "topics": [
-      "AI 产品动态",
-      "大模型",
-      "研究",
-      "基础设施"
-    ],
-    "heatScore": 69.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T17:25:57.000Z",
-    "summary": "Google 对 Gemini Notebook 进行模型升级，宣称升级后幻觉减少 93%，回答速度更快、质量更好。该数据由 Google 官方给出，尚属其单方宣称的效果改进。",
-    "items": [
-      {
-        "id": "aihot-20261210-ars-technica-ai-c04fe884",
-        "title": "Gemini Notebook 升级宣称幻觉减少 93%",
-        "source": "Ars Technica · AI",
-        "publishedAt": "2026-12-10T17:25:57.000Z",
-        "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-        "score": 66
       }
     ]
   }
