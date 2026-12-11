@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 97,
+    "heatScore": 93.8,
     "sourceCount": 2,
     "latestAt": "2026-12-10T17:22:59.000Z",
     "summary": "Meta首席人工智能官汪滔宣布，Meta超级智能实验室旗下大脑与人工智能研究团队推出大脑感知解码器，仅凭人们观看画面时的MRI扫描数据即可精准重建其所看到的内容。汪滔称这是一项真正的技术突破，人类正进入由AI驱动的神经科学黄金时代。",
@@ -34,8 +34,34 @@
     ]
   },
   {
-    "id": "hot-13964335",
+    "id": "hot-50b41db1",
     "rank": 2,
+    "title": "香港明年将推出AI技能提升计划",
+    "industry": "金融与政策",
+    "topics": [
+      "政策动态",
+      "政府动态",
+      "宏观经济",
+      "A股"
+    ],
+    "heatScore": 80.1,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T02:30:01.000Z",
+    "summary": "香港特区政府11日在宪报刊登《2026年雇员再培训（修订）条例》，雇员再培训局将于2027年4月1日更名为技能提升局，并在同月推出为期18个月的AI技能提升计划。计划包括针对职场应用的免费全民网上课程，修毕人士可免费选修进阶课程，详情稍后公布。劳工及福利局局长孙玉菡表示，技能提升局将担当中央平台领导角色，识别香港现时及未来发展所需的技能与课程缺口。",
+    "items": [
+      {
+        "id": "aihot-20261211-eastmoney-724-834cd138",
+        "title": "香港明年将推出AI技能提升计划",
+        "source": "东方财富 · 7x24快讯",
+        "publishedAt": "2026-12-11T02:30:01.000Z",
+        "url": "https://finance.eastmoney.com/a/202612113953289962.html",
+        "score": 76
+      }
+    ]
+  },
+  {
+    "id": "hot-13964335",
+    "rank": 3,
     "title": "美国德州电力可靠性委员会（ERCOT）取消18个数据中心项目入网资格",
     "industry": "金融与政策",
     "topics": [
@@ -44,7 +70,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 81,
+    "heatScore": 78.3,
     "sourceCount": 1,
     "latestAt": "2026-12-11T01:13:18.000Z",
     "summary": "美国德克萨斯州电力可靠性委员会（ERCOT）周四表示，经评估已取消18个寻求接入该州电网的数据中心项目的入网资格。被取消资格的项目总容量达11237兆瓦。",
@@ -60,8 +86,34 @@
     ]
   },
   {
+    "id": "hot-acb86ba3",
+    "rank": 4,
+    "title": "理想汽车-W早盘涨超4%，据报正考虑独立拆分AI眼镜业务",
+    "industry": "金融与政策",
+    "topics": [
+      "港股市场",
+      "公司动态",
+      "新能源汽车",
+      "A股"
+    ],
+    "heatScore": 77.8,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T02:32:07.000Z",
+    "summary": "理想汽车-W（02015）早盘股价涨超4%，据雷峰网报道，公司正考虑将AI眼镜业务独立拆分。截至发稿，股价上涨4.14%，报43.32港元，成交额1.76亿港元。",
+    "items": [
+      {
+        "id": "aihot-20261211-sina-finance-a6c468f4",
+        "title": "理想汽车-W早盘涨超4%，据报正考虑独立拆分AI眼镜业务",
+        "source": "新浪财经 · 实时滚动",
+        "publishedAt": "2026-12-11T02:32:07.000Z",
+        "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-11/doc-inkctqzt4951369.shtml",
+        "score": 72
+      }
+    ]
+  },
+  {
     "id": "hot-74925a72",
-    "rank": 3,
+    "rank": 5,
     "title": "日本财务大臣片山皋月：必要时将毫不犹豫在汇市采取大胆行动",
     "industry": "金融与政策",
     "topics": [
@@ -70,7 +122,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 79.2,
+    "heatScore": 76.6,
     "sourceCount": 1,
     "latestAt": "2026-12-11T01:12:05.000Z",
     "summary": "日本财务大臣片山皋月表示，如有必要，政府将毫不犹豫地在外汇市场采取果断行动。此前日元已跌至今年夏季以来的最低水准。",
@@ -86,8 +138,94 @@
     ]
   },
   {
+    "id": "hot-96ac31f5",
+    "rank": 6,
+    "title": "sqlite-utils 4.3 发布：CLI 支持创建和应用数据库迁移",
+    "industry": "AI",
+    "topics": [
+      "开发者工具",
+      "开源项目",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "heatScore": 74.7,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T23:29:13.000Z",
+    "summary": "sqlite-utils 4.3 发布，新增通过 CLI 创建和更新迁移文件的功能。使用 --record（-R）参数时，create-table、add-column 等变更不再直接作用于数据库，而是写入 migrations.py 文件。构建好该文件后，可用 sqlite-utils migrate 命令将迁移应用到数据库。",
+    "items": [
+      {
+        "id": "aihot-20261210-simon-willison-c2b7b6be",
+        "title": "sqlite-utils 4.3 发布：CLI 支持创建和应用数据库迁移",
+        "source": "Simon Willison",
+        "publishedAt": "2026-12-10T23:17:18.000Z",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "score": 65
+      },
+      {
+        "id": "aihot-20261210-simon-willison-9ea9fb9a",
+        "title": "sqlite-utils 4.3 新增迁移 CLI 命令，可重复地对 SQLite 数据库应用 schema 变更",
+        "source": "Simon Willison",
+        "publishedAt": "2026-12-10T23:29:13.000Z",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+        "score": 63
+      }
+    ]
+  },
+  {
+    "id": "hot-4a8958f4",
+    "rank": 7,
+    "title": "印度共同基金投资者在11月股市上涨之际转向黄金",
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "基金流向",
+      "美股",
+      "宏观"
+    ],
+    "heatScore": 73.6,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T02:30:52.000Z",
+    "summary": "印度共同基金投资者在11月股市上涨之际转向黄金，黄金ETF当月净流入907.6亿卢比，为10个月来最高。资金流入黄金与股市上涨同期出现，是观察印度基金资金流向的一个值得注意的信号。",
+    "items": [
+      {
+        "id": "aihot-20261211-bloomberg-markets-e94a0215",
+        "title": "印度共同基金投资者在11月股市上涨之际转向黄金",
+        "source": "Bloomberg Markets",
+        "publishedAt": "2026-12-11T02:30:52.000Z",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
+        "score": 65
+      }
+    ]
+  },
+  {
+    "id": "hot-c9b5fa6f",
+    "rank": 8,
+    "title": "黄仁勋称英伟达将\"保留所有权\"AI 云系统，以打击芯片走私",
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "芯片半导体",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 73.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T21:28:16.000Z",
+    "summary": "英伟达 CEO 黄仁勋表示，为应对芯片走私担忧，公司将采取新的合规政策，对其供应给区域云提供商的计算机系统\"保留所有权\"。这番表态出自他为美国众议院情报委员会闭门听证会准备的发言，此前彭博社已率先报道。",
+    "items": [
+      {
+        "id": "aihot-20261210-the-verge-ai-b80f30d9",
+        "title": "黄仁勋称英伟达将\"保留所有权\"AI 云系统，以打击芯片走私",
+        "source": "The Verge · AI",
+        "publishedAt": "2026-12-10T21:28:16.000Z",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "score": 84
+      }
+    ]
+  },
+  {
     "id": "hot-62cc2578",
-    "rank": 4,
+    "rank": 9,
     "title": "Jamf 如何基于 Amazon Bedrock AgentCore 构建智能体 AI 助手",
     "industry": "AI",
     "topics": [
@@ -96,7 +234,7 @@
       "智能体",
       "基础设施"
     ],
-    "heatScore": 75.4,
+    "heatScore": 72.9,
     "sourceCount": 1,
     "latestAt": "2026-12-10T22:29:27.000Z",
     "summary": "Jamf 在 AWS 上构建了生产级智能体 AI 助手，让 IT 管理员能用自然语言查询其 Apple 设备群。AWS Machine Learning Blog 详解其基于 Amazon Bedrock、Strands Agents SDK 与 Amazon Bedrock AgentCore 的构建、迁移与扩展过程，并拆解了背后的多租户安全与可观测性设计。",
@@ -112,8 +250,60 @@
     ]
   },
   {
+    "id": "hot-92e58f04",
+    "rank": 10,
+    "title": "华泰期货：美国11月CPI基本符合预期 市场风险偏好收紧",
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "heatScore": 72.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T02:31:00.000Z",
+    "summary": "华泰期货发布市场分析指出，美国11月CPI环比下降0.1%，为今年6月以来首次转负，数据基本符合预期。此次CPI回落主要受汽油价格下跌推动，同比仍上升3%以上。华泰期货认为，数据落地后市场风险偏好有所收紧。",
+    "items": [
+      {
+        "id": "aihot-20261211-sina-finance-e4888e12",
+        "title": "华泰期货：美国11月CPI基本符合预期 市场风险偏好收紧",
+        "source": "新浪财经 · 实时滚动",
+        "publishedAt": "2026-12-11T02:31:00.000Z",
+        "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-11/doc-inkctqzm3337695.shtml",
+        "score": 63
+      }
+    ]
+  },
+  {
+    "id": "hot-e6a793db",
+    "rank": 11,
+    "title": "财政部拟于12月18日续发1100亿元3年期附息国债“260022”",
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "债券市场",
+      "财政政策",
+      "A股"
+    ],
+    "heatScore": 71.7,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T02:28:03.000Z",
+    "summary": "财政部拟于12月18日第一次续发行2026年记账式附息（二十二期）国债，为3年期固定利率附息债，竞争性招标面值总额1100亿元。票面利率与之前发行的同期国债相同，为1.22%，并进行甲类成员追加投标。",
+    "items": [
+      {
+        "id": "aihot-20261211-eastmoney-724-6f842509",
+        "title": "财政部拟于12月18日续发1100亿元3年期附息国债“260022”",
+        "source": "东方财富 · 7x24快讯",
+        "publishedAt": "2026-12-11T02:28:03.000Z",
+        "url": "https://finance.eastmoney.com/a/202612113953289680.html",
+        "score": 62
+      }
+    ]
+  },
+  {
     "id": "hot-c603e184",
-    "rank": 5,
+    "rank": 12,
     "title": "GitHub 公布 2026 年 5 月安全事件根因、影响与整改措施",
     "industry": "AI",
     "topics": [
@@ -122,7 +312,7 @@
       "Agent 智能体",
       "开源生态"
     ],
-    "heatScore": 73.9,
+    "heatScore": 71.4,
     "sourceCount": 1,
     "latestAt": "2026-12-10T22:01:44.000Z",
     "summary": "GitHub 宣布完成对 2026 年 5 月安全事件的审查，并在官方博客公开事件的根本原因、影响范围及后续整改计划。这是该事件官方给出的完整复盘说明，相关细节直接关系到平台用户的安全评估。",
@@ -138,8 +328,34 @@
     ]
   },
   {
+    "id": "hot-a230ac69",
+    "rank": 13,
+    "title": "HomeView 首个重大更新支持与 ChatGPT、Claude 等 AI 助手对话",
+    "industry": "AI",
+    "topics": [
+      "AI产品",
+      "智能家居",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "heatScore": 71.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T21:59:56.000Z",
+    "summary": "Apple 发布 HomeView Software Version 27.3 更新，用户可在其智能显示屏上与 ChatGPT、Gemini、Claude 等第三方 AI 聊天机器人对话。这是这款智能显示屏发布以来的首个重大软件更新，受支持的第三方语音对话应用在连接后会自动出现在 HomeView 上。",
+    "items": [
+      {
+        "id": "aihot-20261210-the-verge-ai-4d22d4b3",
+        "title": "HomeView 首个重大更新支持与 ChatGPT、Claude 等 AI 助手对话",
+        "source": "The Verge · AI",
+        "publishedAt": "2026-12-10T21:59:56.000Z",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "score": 78
+      }
+    ]
+  },
+  {
     "id": "hot-55d0c817",
-    "rank": 6,
+    "rank": 14,
     "title": "SEC 将全面改革华尔街 WhatsApp 消息留存规则",
     "industry": "金融与政策",
     "topics": [
@@ -148,7 +364,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 73.6,
+    "heatScore": 71.1,
     "sourceCount": 1,
     "latestAt": "2026-12-10T18:57:48.000Z",
     "summary": "美国证券交易委员会（SEC）正采取重大行动，大幅减少金融机构追踪和保存经纪人与顾问在 WhatsApp 等平台发送消息的要求。这项针对华尔街消息留存规则的改革，将调整金融行业的通讯合规义务。",
@@ -164,8 +380,60 @@
     ]
   },
   {
+    "id": "hot-fd9d6fe5",
+    "rank": 15,
+    "title": "黄仁勋本月第三次出席国会听证，阐述阻止英伟达芯片被转用的方案",
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "AI芯片",
+      "模型发布",
+      "基础设施"
+    ],
+    "heatScore": 71,
+    "sourceCount": 1,
+    "latestAt": "2026-12-10T21:20:03.000Z",
+    "summary": "英伟达CEO黄仁勋本月第三次出席国会听证，公开阐述其阻止英伟达芯片被转用的方案。这位深陷争议的CEO正因芯片转用问题在国会接受质询，其应对方案成为本次作证的核心内容。",
+    "items": [
+      {
+        "id": "aihot-20261210-techcrunch-ai-7da25d17",
+        "title": "黄仁勋本月第三次出席国会听证，阐述阻止英伟达芯片被转用的方案",
+        "source": "TechCrunch · AI",
+        "publishedAt": "2026-12-10T21:20:03.000Z",
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-2a6061b9",
+    "rank": 16,
+    "title": "英伟达股价完全回吐“黄氏行情”涨幅",
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "市场观察",
+      "模型发布",
+      "基础设施"
+    ],
+    "heatScore": 70.3,
+    "sourceCount": 1,
+    "latestAt": "2026-12-11T00:55:42.000Z",
+    "summary": "英伟达股价已完全回吐黄仁勋11月23日受到热情欢迎后带来的涨幅。不到三周时间，此前的“黄氏行情”（Huang bump）涨幅已几乎全部回吐。",
+    "items": [
+      {
+        "id": "aihot-20261211-techcrunch-ai-dea98023",
+        "title": "英伟达股价完全回吐“黄氏行情”涨幅",
+        "source": "TechCrunch · AI",
+        "publishedAt": "2026-12-11T00:55:42.000Z",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+        "score": 65
+      }
+    ]
+  },
+  {
     "id": "hot-cfdbb6d4",
-    "rank": 7,
+    "rank": 17,
     "title": "英国上诉法院裁定 Stability AI 模型权重不构成侵权复制件，Getty Images 败诉",
     "industry": "AI",
     "topics": [
@@ -174,7 +442,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 72.7,
+    "heatScore": 70.3,
     "sourceCount": 1,
     "latestAt": "2026-12-10T19:01:31.000Z",
     "summary": "英国上诉法院一致裁定 Getty Images 在针对 Stability AI 的版权上诉中败诉，认定模型权重不含训练素材副本，没有副本即不存在侵权复制件。但这一裁定远非 AI 与版权争议的最终定论。",
@@ -191,7 +459,7 @@
   },
   {
     "id": "hot-63fb7110",
-    "rank": 8,
+    "rank": 18,
     "title": "GitLab 向每个实例推送提示注入",
     "industry": "工程与开源",
     "topics": [
@@ -199,7 +467,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 72.2,
+    "heatScore": 69.8,
     "sourceCount": 1,
     "latestAt": "2026-12-10T20:13:06.000Z",
     "summary": "GitLab 向每个实例推送了一条提示注入（prompt injection），dera.page 博客撰文对此进行分析。该文登上 Hacker News 热榜，获得 354 分和 213 条评论，引发社区广泛讨论。",
@@ -216,7 +484,7 @@
   },
   {
     "id": "hot-5e3a97a8",
-    "rank": 9,
+    "rank": 19,
     "title": "如何基于 Amazon IVS 与 WebRTC 构建对话式语音智能体",
     "industry": "AI",
     "topics": [
@@ -225,7 +493,7 @@
       "基础设施",
       "Agent 智能体"
     ],
-    "heatScore": 71.7,
+    "heatScore": 69.3,
     "sourceCount": 1,
     "latestAt": "2026-12-10T21:29:28.000Z",
     "summary": "AWS 官方教程演示如何用 Amazon IVS Real-Time Streaming 和 Amazon Nova 2.5 Sonic 在 WebRTC 上搭建对话式语音智能体。方案由一个 headless Linux Go 服务加入 Amazon IVS stage，通过 WebRTC 接收浏览器音频，并经 Amazon Bedrock 连接 Nova 2.5 Sonic，实现低延迟实时对话。",
@@ -242,7 +510,7 @@
   },
   {
     "id": "hot-15b70e9b",
-    "rank": 10,
+    "rank": 20,
     "title": "美联储等监管机构发布最终规则 现代化银行监管资本框架",
     "industry": "金融与政策",
     "topics": [
@@ -251,7 +519,7 @@
       "银行监管",
       "市场政策"
     ],
-    "heatScore": 69.9,
+    "heatScore": 67.6,
     "sourceCount": 1,
     "latestAt": "2026-12-10T16:45:00.000Z",
     "summary": "美联储等多家监管机构联合发布最终规则，对银行监管资本框架进行现代化改造。该规则旨在维持美国银行体系的实力与稳健，属于影响银行业资本要求的重大监管政策落地。",
@@ -263,265 +531,6 @@
         "publishedAt": "2026-12-10T16:45:00.000Z",
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
         "score": 92
-      }
-    ]
-  },
-  {
-    "id": "hot-f61c94c7",
-    "rank": 11,
-    "title": "纳斯达克100指数重挫3%，AI担忧与加息预期双重夹击美股",
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 68.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T19:04:06.000Z",
-    "summary": "美股周四跌势扩大，纳斯达克100指数重挫3%，市场对人工智能（AI）的担忧再度浮现。CPI报告强化了市场对美联储将继续加息的预期，股市面临AI担忧与加息预期的双重压力。",
-    "items": [
-      {
-        "id": "aihot-20261210-sina-finance-70b398e1",
-        "title": "纳斯达克100指数重挫3%，AI担忧与加息预期双重夹击美股",
-        "source": "新浪财经 · 实时滚动",
-        "publishedAt": "2026-12-10T19:04:06.000Z",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcstvy6207628.shtml",
-        "score": 80
-      }
-    ]
-  },
-  {
-    "id": "hot-f73c6bd0",
-    "rank": 12,
-    "title": "NVIDIA Nemotron 模型背后的开放数据",
-    "industry": "AI",
-    "topics": [
-      "开源生态",
-      "大模型",
-      "模型发布"
-    ],
-    "heatScore": 68.2,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T19:15:09.000Z",
-    "summary": "NVIDIA 在 Hugging Face 发文介绍 Nemotron 模型背后的开放数据，讲解支撑这一模型系列的开放数据集情况。作为官方开源内容，文章为开发者了解 Nemotron 的数据基础提供了第一手参考。",
-    "items": [
-      {
-        "id": "aihot-20261210-hugging-face-c879e006",
-        "title": "NVIDIA Nemotron 模型背后的开放数据",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-10T19:15:09.000Z",
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-f1dbfe3d",
-    "rank": 13,
-    "title": "12月10日股票型ETF份额增加前三：华夏上证科创板半导体材料设备主题ETF增55.80亿份居首",
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场数据",
-      "港股",
-      "宏观"
-    ],
-    "heatScore": 67.4,
-    "sourceCount": 1,
-    "latestAt": "2026-12-11T01:14:16.000Z",
-    "summary": "2026年12月10日，股票型ETF份额增加前三为：华夏上证科创板半导体材料设备主题ETF增55.80亿份、华泰柏瑞上证科创板半导体材料设备主题ETF增13.86亿份、华夏上证科创板50成份ETF增9.78亿份。三只ETF均属科创板半导体及科创50相关主题。",
-    "items": [
-      {
-        "id": "aihot-20261211-eastmoney-724-32480926",
-        "title": "12月10日股票型ETF份额增加前三：华夏上证科创板半导体材料设备主题ETF增55.80亿份居首",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-11T01:14:16.000Z",
-        "url": "https://finance.eastmoney.com/a/202612113953223838.html",
-        "score": 55
-      }
-    ]
-  },
-  {
-    "id": "hot-766e6760",
-    "rank": 14,
-    "title": "Anthropic首席执行官称黄仁勋和扎克伯格等传统科技领袖并不真正理解AI风险",
-    "industry": "金融与政策",
-    "topics": [
-      "AI行业",
-      "科技人物",
-      "海外科技",
-      "A股"
-    ],
-    "heatScore": 66.3,
-    "sourceCount": 1,
-    "latestAt": "2026-12-11T01:18:22.000Z",
-    "summary": "Anthropic首席执行官达里奥·阿莫代（Dario Amodei）在《60分钟》节目采访中表示，黄仁勋、扎克伯格等出身传统软件和芯片行业的科技领袖并不真正理解AI风险。相关言论出自周四发布的采访摘录。",
-    "items": [
-      {
-        "id": "aihot-20261211-sina-finance-5d30e738",
-        "title": "Anthropic首席执行官称黄仁勋和扎克伯格等传统科技领袖并不真正理解AI风险",
-        "source": "新浪财经 · 实时滚动",
-        "publishedAt": "2026-12-11T01:18:22.000Z",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctktv5012031.shtml",
-        "score": 53
-      }
-    ]
-  },
-  {
-    "id": "hot-9c1a5537",
-    "rank": 15,
-    "title": "人民币兑美元中间价报6.7088 下调35点",
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "外汇市场",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 65.6,
-    "sourceCount": 1,
-    "latestAt": "2026-12-11T01:15:42.000Z",
-    "summary": "人民币兑美元中间价报6.7088，较上一交易日下调35点。本条为当日中间价定价的常规快讯，暂无其他附加信息。",
-    "items": [
-      {
-        "id": "aihot-20261211-eastmoney-724-f3789cfe",
-        "title": "人民币兑美元中间价报6.7088 下调35点",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-11T01:15:42.000Z",
-        "url": "https://finance.eastmoney.com/a/202612113953222397.html",
-        "score": 52
-      }
-    ]
-  },
-  {
-    "id": "hot-94d80574",
-    "rank": 16,
-    "title": "SEC 提议修订投资顾问记录保存规则，并规范投顾、经纪自营商场外通讯",
-    "industry": "金融与政策",
-    "topics": [
-      "监管政策",
-      "美国市场",
-      "美股",
-      "市场政策"
-    ],
-    "heatScore": 65.5,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T14:57:00.000Z",
-    "summary": "美国证监会（SEC）提议修订 1940 年《投资顾问法》下的记录保存规则，使其更好反映当前业务实践与技术能力。委员会同时提出相关修订，以处理投资顾问、经纪自营商及其他注册机构的场外通讯问题。",
-    "items": [
-      {
-        "id": "aihot-20261210-sec-press-ea88c65c",
-        "title": "SEC 提议修订投资顾问记录保存规则，并规范投顾、经纪自营商场外通讯",
-        "source": "美国证监会 (SEC)",
-        "publishedAt": "2026-12-10T14:57:00.000Z",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-        "score": 90
-      }
-    ]
-  },
-  {
-    "id": "hot-b1819fcb",
-    "rank": 17,
-    "title": "Amazon Bedrock AgentCore 新增 Continuous insights 追踪 Agent 重复性故障",
-    "industry": "AI",
-    "topics": [
-      "AI 工程",
-      "云服务",
-      "基础设施",
-      "Agent 智能体"
-    ],
-    "heatScore": 65,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T19:11:01.000Z",
-    "summary": "AWS 在 Amazon Bedrock AgentCore 中推出 Continuous insights 新功能，可持续追踪 Agent 的重复性故障。该功能从首次评估会话开始，将故障归组为带稳定 ID 的命名 insights，帮助判断某次 prompt、工具或模型变更是否真正修复了问题。",
-    "items": [
-      {
-        "id": "aihot-20261210-aws-ml-4c44114d",
-        "title": "Amazon Bedrock AgentCore 新增 Continuous insights 追踪 Agent 重复性故障",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-10T19:11:01.000Z",
-        "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-        "score": 72
-      }
-    ]
-  },
-  {
-    "id": "hot-286ac427",
-    "rank": 18,
-    "title": "Databox 如何用 Amazon Bedrock AgentCore Memory 为 Genie 打造个性化长期记忆",
-    "industry": "AI",
-    "topics": [
-      "工程实践",
-      "Agent",
-      "基础设施",
-      "Agent 智能体"
-    ],
-    "heatScore": 64.9,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T20:12:17.000Z",
-    "summary": "Databox 借助 Amazon Bedrock AgentCore Memory 为其 AI 分析师 Genie 加入长期记忆能力，使 Genie 能在对话之间延续每位用户的上下文。文中介绍了小团队为何选择托管记忆服务、Genie 如何在每轮对话前加载记忆，以及面向全部用户上线后的实际效果。",
-    "items": [
-      {
-        "id": "aihot-20261210-aws-ml-b74a3f0b",
-        "title": "Databox 如何用 Amazon Bedrock AgentCore Memory 为 Genie 打造个性化长期记忆",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-10T20:12:17.000Z",
-        "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-        "score": 68
-      }
-    ]
-  },
-  {
-    "id": "hot-0ef33776",
-    "rank": 19,
-    "title": "沪锡主力合约下跌4%，现报307500元/吨",
-    "industry": "金融与政策",
-    "topics": [
-      "商品期货",
-      "国内快讯",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 64.5,
-    "sourceCount": 1,
-    "latestAt": "2026-12-11T01:16:17.000Z",
-    "summary": "沪锡主力合约日内下跌4%，现报307500元/吨。短线跌幅较大，有色金属盘面波动明显。",
-    "items": [
-      {
-        "id": "aihot-20261211-eastmoney-724-a42d7333",
-        "title": "沪锡主力合约下跌4%，现报307500元/吨",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-11T01:16:17.000Z",
-        "url": "https://finance.eastmoney.com/a/202612113953226722.html",
-        "score": 50
-      }
-    ]
-  },
-  {
-    "id": "hot-92146753",
-    "rank": 20,
-    "title": "谷歌 Gemini Transcribe 1 模型发布",
-    "industry": "工程与开源",
-    "topics": [
-      "人工智能",
-      "大模型",
-      "开源生态",
-      "研发效能"
-    ],
-    "heatScore": 64.4,
-    "sourceCount": 1,
-    "latestAt": "2026-12-10T17:17:34.000Z",
-    "summary": "谷歌通过官方博客发布 Gemini Transcribe 1，该模型归属于其 Gemini models 研究方向。发布当日即登上 Hacker News 热榜，获得 191 分和 80 条评论。",
-    "items": [
-      {
-        "id": "aihot-20261210-hacker-news-top-a9d8a451",
-        "title": "谷歌 Gemini Transcribe 1 模型发布",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-10T17:17:34.000Z",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "score": 78
       }
     ]
   }
