@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261212-bloomberg-markets-65229849",
+    "title": "美国大型律所为何接连崩塌？从 Weil 解体看合伙制结构性缺陷",
+    "originalTitle": "Why America's Biggest Law Firms Keep Collapsing",
+    "summary": "拥有1200名律师的知名律所 Weil Gotshal & Manges 因核心合伙人携客户出走，于10月下旬投票决定解散，成为近年来又一倒闭的大型律所。耶鲁法学院教授 John Morley 与前 Dewey LeBoeuf 合伙人 Martin Bienenstock 解读合伙制模式的结构性缺陷，指出其使每一家大型律所都存在脆弱性。值得注意的是，知名所接连崩塌之际，大型律所行业收入与利润却创出纪录。",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/why-america-s-biggest-law-firms-keep-collapsing-video",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-12T13:03:21.000Z",
+    "fetchedAt": "2026-12-12T13:18:03.365Z",
+    "score": 67,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "行业观察",
+      "美国市场",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "Big Law",
+      "律所解散",
+      "合伙制",
+      "行业分析"
+    ],
+    "context": "律所解体潮与行业创纪录营收并存，合伙制治理风险对关注美国市场与专业服务行业的读者具有参考价值。",
+    "contentHtml": "<p>Weil Gotshal & Manges, a storied law firm with 1,200 lawyers, voted to dissolve in late October after key partners walked out and took their clients with them. It's the latest in a growing string of prestigious firms that have collapsed in recent years, even as Big Law posts record revenue and profits. Yale Law School professor John Morley and former Dewey LeBoeuf partner Martin Bienenstock explain the structural flaws in the partnership model that make every major firm vulnerable. (Source: Bloomberg)</p>"
+  },
+  {
     "id": "aihot-20261212-the-decoder-3ae62a6e",
     "title": "AI2 开源 Molmo 3：紧凑视觉模型具备 3D 空间理解能力",
     "originalTitle": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
@@ -394,6 +428,41 @@
       "欧洲"
     ],
     "context": "泄露源头在第三方支付环节而非航司自身，凸显航空业对供应链网络安全的暴露风险。"
+  },
+  {
+    "id": "aihot-20261212-bloomberg-markets-650bb5a3",
+    "title": "阿布扎比希望华尔街带来的不只是资金",
+    "originalTitle": "Abu Dhabi Wants Wall Street to Bring More Than Just Money",
+    "author": "Swetha Gopinath, Alex Dooler and Zainab Fattah",
+    "summary": "阿布扎比希望华尔街带来的不只是资金。在一级方程式赛季收官战、阿布扎比金融周周边私人聚会及新古根海姆博物馆预览等场合，全球金融高管与该酋长国最有权势的领导人罕见地近距离接触。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/abu-dhabi-wants-wall-street-to-bring-more-than-just-money",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-12T11:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:18:03.365Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国际市场",
+      "宏观与政策",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "阿布扎比",
+      "华尔街",
+      "中东金融",
+      "市场动态"
+    ],
+    "context": "海湾金融中心正以高规格社交场合争取华尔街资源，其动向关系中东资本市场的资金与机构布局。",
+    "contentHtml": "<p>At the Formula 1 season finale, in private gatherings on the sidelines of Abu Dhabi Finance Week and at an exclusive preview of the city’s new Guggenheim museum, global finance executives found themselves in unusually close proximity to the emirate’s most powerful leaders.</p>"
   },
   {
     "id": "aihot-20261212-eastmoney-724-16d9611c",
@@ -4616,72 +4685,6 @@
     ],
     "context": "AI Agent 多阶段流程调试复杂，CNCF 官方博客示范了用 OpenTelemetry 提升其可观测性的做法。",
     "contentHtml": "<p>CNCF projects highlighted in this post</p><p><a title=\"Go to OpenTelemetry\" href=\"https://www.cncf.io/projects/opentelemetry\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/094e8c03a5a40fe76a1488381fe05216b6964d4927f24328974fae292324f973.svg\" alt=\"OpenTelemetry logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><p>A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result says “complete.” It tells you little about the extra work.</p><p>A trace should let you reconstruct that run: which stage repeated, which tools it called, and where it spent time. Each span represents one operation with a start and end time; a trace groups related spans under a common trace ID. Instrument the orchestrator as well as model calls so the trace shows when review sent the workflow back to implementation.</p><p>This tutorial traces a plan–execute–review workflow using OpenTelemetry, the OpenTelemetry Collector, and Jaeger. Its demo handlers use timed waits and canned results to stand in for model calls, repository operations, and test execution. The retry and failure paths are repeatable without external services. The same wrappers can surround real tools.</p><h2><strong>Start with a review retry</strong></h2><p>The commands below were tested with Node.js 24. You need npm and Git. The tests and console demo run without Docker; Docker with Compose is needed for the Jaeger section.</p><pre><code>git clone https://github.com/atlassian-labs/agentic-development-starter-kit.git\ncd agentic-development-starter-kit/examples/otel-agent-workflows\nnpm ci\nnpm test\nnpm run demo:bounce\n</code></pre><p>The console exporter prints spans followed by a workflow summary. In this scenario, review rejects the first implementation and approves the second:</p><pre><code>plan:1 → execute:1 → review:1 (bounce)\n       → execute:2 → review:2 (approve) → done:1\n</code></pre><p>The summary reports <code>outcome: complete</code> and <code>bounceCount: 1</code>. In the trace, each stage span carries an <code>agentic.stage.attempt</code> attribute. The execution spans have different span IDs and attempt numbers, so you can compare them even though both are named <code>agentic.stage.execute.</code></p><h2><strong>Inspect the run in Jaeger</strong></h2><p>Start the included local stack and send a trace using the OpenTelemetry Protocol (OTLP):</p><pre><code>docker compose up -d\ndocker compose ps\nnode bin/run-workflow.js --mode bounce --exporter otlp\n</code></pre><p>The application sends OTLP over HTTP to the Collector on port 4318. The Collector batches spans and exports them over OTLP/gRPC to Jaeger.</p><pre><code>Workflow runner + OpenTelemetry SDK\n                 │ OTLP/HTTP\n                 ▼\n       OpenTelemetry Collector\n                 │ OTLP/gRPC\n                 ▼\n               Jaeger\n</code></pre><p>Open <code>http://localhost:16686</code> and inspect the run:</p><ol>\n<li>Select <code>agentic-workflow-example</code> and search the recent time window. Allow a few seconds for export and indexing.</li>\n\n\n\n<li>Open the trace with <code>agentic.workflow.run </code>as its root. Expand the stage spans.</li>\n\n\n\n<li>Find both <code>agentic.stage.execute</code> spans. Check that agentic.stage.attempt is 1 on the first and 2 on the second.</li>\n\n\n\n<li>On the first review span, check <code>agentic.review.verdict=bounce</code>. On the root, expand the events/logs and find agentic.workflow.bounce. It records review as the source and execute as the target.</li>\n</ol><p>If no trace appears, check that both containers are running. The Compose file has no readiness check, so the first export can race startup. Wait a few seconds and rerun the workflow. If it still fails, inspect the service logs:</p><pre><code>docker compose logs --tail=50 otel-collector jaeger</code></pre><p>The Collector lets you change the backend without changing the workflow’s instrumentation. This setup uses Jaeger with in-memory storage: traces disappear when its container is recreated. The published ports are not restricted to loopback, and the configuration has no authentication or encrypted transport. Use it on a trusted development machine. Restrict those ports and configure access controls and retention before using it on a shared host.</p><h2><strong>Give every attempt its own span</strong></h2><p>The trace has three levels: workflow, stage attempt, and tool call. Stages are siblings under the workflow root. Tools are children of the stage that invoked them.</p><pre><code>agentic.workflow.run\n├── agentic.stage.plan [attempt=1]\n│   └── agentic.tool [repository.read]\n├── agentic.stage.execute [attempt=1]\n│   ├── agentic.tool [source.edit]\n│   └── agentic.tool [tests.run]\n├── agentic.stage.review [attempt=1, verdict=bounce]\n│   └── agentic.tool [review.inspect]\n├── agentic.stage.execute [attempt=2]\n│   ├── agentic.tool [source.edit]\n│   └── agentic.tool [tests.run]\n├── agentic.stage.review [attempt=2, verdict=approve]\n│   └── agentic.tool [review.inspect]\n└── agentic.stage.done [attempt=1]\n</code></pre><p>This structure preserves the work already done. Review adds a bounce event and sends execution back to the configured stage. The runner creates new spans for the next attempt rather than updating or reopening the first ones. You can compare the attempts’ durations and inspect their tool calls independently.</p><p>In <code>src/demoHandlers.js</code>, the runner supplies a <code>traceTool</code> function to each handler. The planner uses it to wrap the simulated repository read:</p><pre><code>planner: async ({ traceTool }) =&gt; {\n  await traceTool('repository.read', async () =&gt; {\n    await wait(8);\n  });\n  return { artifact: '# Plan\\n\\nImplement the smallest tested change.' };\n},\n</code></pre><p>The wrapper starts a tool span, awaits the operation, records success or failure, and ends the span. To connect a real tool, replace <code>wait(8)</code> with the repository operation and await its result. Keep the name <code>repository.read</code> fixed rather than using a file path as the name. The callback can receive the tool span, but only add attributes you have checked for sensitive content.</p><p>The helper passes the parent context explicitly when starting a child:</p><pre><code>const parentContext = parentSpan\n  ? trace.setSpan(context.active(), parentSpan)\n  : context.active();\n\nreturn tracer.startSpan(name, { attributes }, parentContext);\n</code></pre><p>The context passed to <code>startSpan </code>establishes the parent-child relationship. It does not become the active context for downstream calls. Automatic HTTP or database instrumentation needs a context manager and code that activates the context around those calls. Across a queue or service boundary, inject and extract trace context instead of passing an in-process span object.</p><h2><strong>Separate review decisions from execution failures</strong></h2><p>A rejected review is an expected branch in this workflow. It records a verdict, adds a bounce event, and starts another attempt. With<code> bounce_limit: 3</code>, the runner permits three returns to execution. A fourth bounce verdict produces an <code>escalated</code> outcome and stops the run. That outcome is recorded on the root span; the runner does not send a notification or contact a person.</p><p>A failed tool call needs different handling. Run the error scenario:</p><pre><code>node bin/run-workflow.js --mode error --exporter otlp</code></pre><p>The command intentionally exits with a nonzero status. Search again in Jaeger and open the failed trace. Under the execution stage, find the child with <code>agentic.tool.name=tests.run</code> and <code>error.type=TestCommandError</code>.</p><p>The code marks the tool, stage, and workflow as errors explicitly. Follow the hierarchy down to the failing tool to find the origin. The helper records the error type and rethrows the exception for application error handling:</p><pre><code>span.setAttribute('error.type', error &amp;&amp; error.name ? error.name : 'Error');\nspan.setStatus({ code: SpanStatusCode.ERROR });\n</code></pre><p>It omits the exception message because messages can contain paths, source fragments, or request values.</p><h2><strong>Keep workflow content out of telemetry</strong></h2><p>The example records stage keys, attempts, tool categories, review verdicts, and output length. It leaves prompts, generated code, artifact bodies, paths, and exception messages out of span attributes.</p><p>The <code>agentic.*</code> attribute names are project conventions. Document them and check current OpenTelemetry conventions before adopting them. Keep stage and tool names in a controlled vocabulary. Use opaque run IDs for correlation, and keep those high-cardinality IDs out of metric labels.</p><p>The shipped handlers use known tool categories and error types. Real integrations need to validate those fields too: arbitrary tool names or dynamically constructed error names can carry sensitive data.</p><p>The default workflow has no human-approval stage. The runner can await a humanCheckpoint handler, but it supplies no persistence, approval timeout, or resume mechanism. A long wait would leave the stage and workflow spans open. Durable approval handling is separate work: store the approval state, resume in a new trace linked to the original, and report waiting time separately from tool execution.</p><h2><strong>Test the trace, then check it arrived</strong></h2><p>The workflow tests use OpenTelemetry’s in-memory exporter to check root-to-stage parentage, review attempts, selected content exclusions, and the failed workflow’s error type. Another test rejects an export and checks that the workflow can still complete. Add assertions for the span relationships whenever you introduce a stage or tool.</p><p>Export failures need their own signal. The shutdown helper returns a sanitized status, and callers can register an <code>onExportError</code> callback. The sample CLI ignores the returned status, so a successful exit does not prove Jaeger received anything. Check the backend, as we did above. In a real runtime, connect exporter diagnostics to monitoring rather than relying on someone to notice missing traces.</p><p>Stop the local stack when you finish:</p><pre><code>docker compose down</code></pre><p>Before adapting the example to a real agent, inspect one review retry and one failed tool call in your backend. Expand both execution spans in Jaeger and compare their attempt numbers. The tools from each attempt should be nested beneath that attempt’s stage span.</p><p>The <a href=\"https://github.com/atlassian-labs/agentic-development-starter-kit/tree/main/examples/otel-agent-workflows\">runnable example</a> contains the source, tests, Collector configuration, and local Jaeger setup.</p>"
-  },
-  {
-    "id": "aihot-20261211-eastmoney-724-15d2ab62",
-    "title": "光明地产拟4.4亿元转让三家全资子公司100%股权",
-    "originalTitle": "光明地产：拟4.4亿元转让三家全资子公司100%股权",
-    "summary": "光明地产（600708）12月11日公告，拟将上海申宏冷藏储运、上海汇琪置业、上海农工商房地产置业三家全资子公司100%股权协议转让至上海良友（集团）有限公司，交易金额合计4.4亿元。如交易完成，预计实现归属母公司净利润约4.5亿元。",
-    "url": "https://finance.eastmoney.com/a/202612113953683790.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T11:39:54.000Z",
-    "fetchedAt": "2026-12-11T11:45:49.729Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司公告",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "光明地产",
-      "资产转让",
-      "公司公告"
-    ],
-    "context": "上市公司资产处置公告，交易完成后预计明显增厚公司当期利润，可关注其对业绩的影响。"
-  },
-  {
-    "id": "aihot-20261211-eastmoney-724-1ec72c88",
-    "title": "中国国际商会汽车行业商会呼吁美方停止推进《2026年网联汽车安全法案》立法进程",
-    "originalTitle": "中国国际商会汽车行业商会：希望美方尊重市场规律 停止推进《2026年网联汽车安全法案》立法进程",
-    "summary": "中国国际商会汽车行业商会发声，希望美方尊重市场规律，停止推进《2026年网联汽车安全法案》立法进程，通过对话和技术磋商处理具体安全问题。商会主张以联合国WP.29网络安全与软件升级法规、ISO/SAE 21434等国际标准为基础，推动检测认证结果互认，不以长期、全面的禁令代替针对性的风险管理。商会同时呼吁建立定期评估、公开透明、可申诉的管理机制，维护公平、透明、非歧视的贸易环境。",
-    "url": "https://finance.eastmoney.com/a/202612113953684778.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-11T11:38:34.000Z",
-    "fetchedAt": "2026-12-11T11:45:49.729Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "汽车产业",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "中美贸易",
-      "汽车行业",
-      "网联汽车",
-      "政策快讯"
-    ],
-    "context": "该表态直指中美汽车产业贸易摩擦新动向，网联汽车相关立法或影响中国车企出海预期与A股汽车板块情绪。",
-    "contentHtml": "<p>　　12月11日，中国国际商会<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1211\">汽车</a></span><span></span>行业商会网站发布声明，全文如下：</p><p>　　12月9日，美国众议院审议通过《2026年网联<span>汽车</span>安全法案》。中国国际商会<span>汽车</span>行业商会表示<strong>严正关切和坚决反对</strong>。</p><p>　　网联汽车是汽车产业发展的重要方向，推动汽车由传统机械产品向移动智能终端升级，带动芯片、软件、<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1215\">通信</a></span><span></span>、感知等产业链协同创新，依托车路云协同技术有效提升道路通行安全与通行效率，并助力绿色低碳转型，为世界各国人民带来福祉。《法案》逆全球汽车产业发展大势而动，限制网联汽车发展和相关技术应用，将严重影响全球汽车产业发展进步。</p><p>　　中国为全球消费者提供了高质量、高性价比汽车产品，中国<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0481\">汽车零部件</a></span><span></span>和软件进入全球车企的研发、采购和制造体系，助力其缩短开发周期、降低成本，实现互利共赢。中国汽车产业既是全球分工和产业链协同的受益者，更是全球汽车产业发展进步的贡献者。</p><p>　　网联汽车的安全问题，应当按产品的技术风险和实际采取的安全措施来评估，而不应按企业的国籍、股权或控制关系一刀切。《法案》以国籍、股权和控制关系作为禁止标准，实施长期、广泛、可外溢至第三国的禁令，是<strong>假国家安全之名，行保护主义之实</strong>，不仅破坏中美经贸合作大局，也直接损害美国企业和消费者的利益。</p><p>　　中国国际商会汽车行业商会希望美方尊重市场规律，<strong>停止推进《法案》立法进程</strong>，用理性、专业、合作、法制的方法解决问题，以联合国 WP.29 <span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0655\">网络安全</a></span><span></span>与软件升级法规、ISO/SAE 21434 等国际标准为基础，推动检测认证结果互认，避免各自设立排他性规则，通过对话和技术磋商处理具体的安全问题，建立定期评估、公开透明、可申诉的管理机制，不以长期、全面的禁令代替针对性的风险管理，维护公平、透明、非歧视的贸易环境。</p><p>　　中国国际商会汽车行业商会将密切跟踪立法进展，坚决维护企业合法权益和全球汽车产业合作大局。</p><p>（文章来源：界面新闻）</p><p><span>文章来源：界面新闻</span>\n                                        <span>责任编辑：98</span>\n                            </p><p>原标题：中国国际商会汽车行业商会：希望美方尊重市场规律，停止推进《2026年网联汽车安全法案》立法进程</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e4%b8%ad%e5%9b%bd%e5%9b%bd%e9%99%85%e5%95%86%e4%bc%9a%e6%b1%bd%e8%bd%a6%e8%a1%8c%e4%b8%9a%e5%95%86%e4%bc%9a%ef%bc%9a%e5%b8%8c%e6%9c%9b%e7%be%8e%e6%96%b9%e5%b0%8a%e9%87%8d%e5%b8%82%e5%9c%ba%e8%a7%84%e5%be%8b+%e5%81%9c%e6%ad%a2%e6%8e%a8%e8%bf%9b%e3%80%8a2026%e5%b9%b4%e7%bd%91%e8%81%94%e6%b1%bd%e8%bd%a6%e5%ae%89%e5%85%a8%e6%b3%95%e6%a1%88%e3%80%8b%e7%ab%8b%e6%b3%95%e8%bf%9b%e7%a8%8b&amp;systype=3&amp;id=202612113953684778\">举报</a>\n                                    </p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
   },
   {
     "id": "aihot-20261211-hacker-news-top-17c0c14c",
