@@ -1,5 +1,109 @@
 [
   {
+    "id": "aihot-20261214-the-verge-ai-d746713a",
+    "title": "苹果推迟发布 Siri Recap 与 Live Rewind 两项功能",
+    "originalTitle": "Apple is delaying Siri Recap and Live Rewind",
+    "author": "Victoria Song",
+    "summary": "苹果宣布推迟 Siri Recap 和 Live Rewind 两项功能的公开发布，称将继续完善并回应客户与更广泛社区的反馈。这两项功能原本可让 Apple Watch Series 12 和 Ultra 4 变成全天候监听设备。",
+    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-14T18:16:12.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "产品动态",
+      "大公司动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Apple",
+      "Siri",
+      "Apple Watch",
+      "功能延期"
+    ],
+    "context": "两项可将 Apple Watch 变为常驻监听设备的 AI 功能延期，用户短期无法用上。",
+    "contentHtml": "<figure>\n\n<img alt=\"\" data-caption=\"Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge\" data-portal-copyright=\"Photo: Amelia Holowaty Krales / The Verge\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\tSiri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.</p>\n<p class=\"wp-block-paragraph\">\"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson Nikki Rothberg said in an official statement sent to <em>The Verge.</em> A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. </p>\n<img src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/liverewind.jpg?quality=90&strip=all&crop=0,0,100,100\" alt=\"\" title=\"\" data-has-syndication-rights=\"1\" data-caption=\"<em>Live Rewind displays an attribution-less transcript of the last 15 seconds.</em> | Photo: Victoria Song / The Verge\" data-portal-copyright=\"Photo: Victoria Song / The Verge\">\n<p class=\"wp-block-paragraph\">Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as <a href=\"https://www.theverge.com/tech/1025835/audio-intelligence-live-rewind-siri-recap-apple-watch\">Audio Intellig …</a></p>\n<p><a href=\"https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind\">Read the full story at The Verge.</a></p>"
+  },
+  {
+    "id": "aihot-20261214-the-decoder-ac80068c",
+    "title": "字节跳动 Seed3D 3.0 生成 4K 几何与 8K 纹理的 3D 物体",
+    "originalTitle": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+    "author": "Matthias Bastian",
+    "summary": "字节跳动 Seed3D 3.0 可生成具备 4K 几何精度与 8K 纹理的 3D 物体，用户可在五档精度中选择，适用从设计草图到 3D 打印的各类任务。系统还能将复杂物体拆分为可单独编辑的部件，并生成用于机器人测试的仿真模型。",
+    "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-14T18:11:14.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "3D 生成",
+      "AI模型发布",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Seed3D",
+      "字节跳动",
+      "3D生成",
+      "AIGC"
+    ],
+    "context": "3D 生成质量达到 8K 纹理级别，同时服务创意设计与机器人仿真测试，是字节在 3D 生成方向的最新迭代。",
+    "contentHtml": "<p><strong>ByteDance says Seed3D 3.0 generates 3D objects with up to 4K geometry and 8K textures for production workflows such as industrial design and physics simulations.</strong> Users can choose from five levels of detail, from an initial design to a model for 3D printing, and use one to six reference images to control an object's shape, colors, and patterns. The model also generates materials that respond realistically to light. In internal tests with 120 professionals, <a href=\"https://seed.bytedance.com/zh/seed3d_3_0\">ByteDance found</a> that Seed3D 3.0 outperformed the other models it tested on both geometry and textures.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>According to ByteDance, Seed3D 3.0 breaks complex objects into parts, each with a watertight surface. You can edit each part separately and fit it precisely back into place. That lets the system use AI agents to add mass, friction, and joints and produce simulation models ready for robot testing. ByteDance says Seed3D 3.0 still struggles with faces, very small text, and models with low polygon counts. The company is working on a feature for generating simple models.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedance_robot_sim.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>You can <a href=\"https://jimeng.jianying.com/ai-tool/home\">try Seed3D 3.0 on ByteDance's Jimeng platform</a>. ByteDance didn't list official prices or mention an API of its own. According to ai.lennonsoft.com, <a href=\"https://ai.lennonsoft.com/flash/ai-flash-20261214-bytedance-seed3d-3-0/\">an API on ByteDance's cloud platform Volcengine is planned</a>. Third-party providers such as <a href=\"https://docs.scenario.com/get-started/generation/3d-model-generation/3d-model-generation-bytedance\">Scenario already list Seed3D 3.0 for API access</a>.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>字节跳动表示，Seed3D 3.0 可生成高达 4K 几何精度和 8K 纹理的 3D 对象，适用于工业设计和物理仿真等生产工作流程。</strong>用户可以从五个细节层级中选择，从初始设计到适合 3D 打印的模型，并可使用一至六张参考图像来控制物体的形状、颜色和图案。该模型还能生成对光线做出逼真响应的材质。在对 120 名专业人士进行的内部测试中，<a href=\"https://the-decoder.com/%22https://seed.bytedance.com/zh/seed3d_3_0/%22\">字节跳动发现</a>，Seed3D 3.0 在几何和纹理两方面均优于其测试的其他模型。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>据字节跳动介绍，Seed3D 3.0 会将复杂物体拆分为多个部件，每个部件都具有水密表面。你可以单独编辑每个部件，并将其精确地放回原位。这使得系统能够利用 AI 智能体添加质量、摩擦力和关节，生成可直接用于机器人测试的仿真模型。字节跳动表示，Seed3D 3.0 在处理人脸、极小的文字以及低多边形数量的模型时仍有困难。该公司正在开发一项生成简单模型的功能。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/seedance_robot_sim.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>你可以<a href=\"https://the-decoder.com/%22https://jimeng.jianying.com/ai-tool/home/%22\">在字节跳动的即梦（Jimeng）平台上试用 Seed3D 3.0</a>。字节跳动未公布官方价格，也未提及自有 API。据 ai.lennonsoft.com 称，<a href=\"https://the-decoder.com/%22https://ai.lennonsoft.com/flash/ai-flash-20261214-bytedance-seed3d-3-0//%22\">字节跳动云平台火山引擎（Volcengine）上的 API 已在计划之中</a>。<a href=\"https://the-decoder.com/%22https://docs.scenario.com/get-started/generation/3d-model-generation/3d-model-generation-bytedance/%22\">Scenario 等第三方服务商已提供 Seed3D 3.0 的 API 接入</a>。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261214-hacker-news-top-4b836058",
+    "title": "美国网络安全公司 Kryptos Logic 被曝为 Predator 间谍软件提供代码",
+    "originalTitle": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "author": "bhrlady",
+    "summary": "Lighthouse Reports 的调查发现，美国网络安全公司 Kryptos Logic 提供的代码被用于驱动 Predator 间谍软件。该报道发布于其 Hidden Exploits 调查专题，揭示了这家安全公司与间谍软件之间的代码供应关系。",
+    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-14T17:30:31.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "网络安全",
+      "行业动态",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Kryptos Logic",
+      "Predator",
+      "间谍软件",
+      "调查报道"
+    ],
+    "context": "将成熟安全公司的代码与间谍软件供应链关联，是追踪灰色监控产业的调查报道中值得关注的进展。",
+    "contentHtml": "<p>On a Friday in May 2017, computer screens in dozens of National Health Service locations in the UK flashed red and displayed an ominous message: “Ooops, your files have been encrypted!” it read, demanding $300 in bitcoin to free them. The ransom note overtook departure boards at German railway stations. Struck by the cyber attack, Renault-Nissan was forced to halt car production at plants in France, India, Romania, and Slovenia. FedEx, hit in its Memphis and Indianapolis hubs, experienced national shipping delays.</p><p>As panic set in worldwide, American businessman Salim Neino was enroute to Venice for a vacation with his wife. Then 33 years old, he ran Kryptos Logic, a boutique cybersecurity firm based outside of Los Angeles. With the help of Marcus Hutchins, a 22-year-old hacker working for Kryptos Logic out of his parents’ home in Devon, England, Neino’s firm found a “kill switch” buried in the ransomware, known as WannaCry, helping to stop its spread.</p><p>Neino and his company would go on to be hailed as the saviours of the internet, earning an article in the <em>Los Angeles Times</em> headlined, “How a tiny L.A. cybersecurity firm pulled the plug on a global ransomware attack.” A month after the attack, Neino testified before Congress. “Vulnerabilities exist at virtually every level of our computer infrastructure,” he told the House Committee on Science, Space and Technology. “Exploiting and weaponizing such vulnerabilities has a surprisingly low entry barrier: anyone can join in, including rogue teenagers, nation states, and everyone in-between.” In this case, he noted, the world had been lucky. WannaCry exploited a known software flaw that had already been fixed on many systems. If it had relied on a so-called “zero-day,” a flaw that the developer does not know exists and thus has zero days to patch, the damage would have been far greater.</p><p>Over the past two decades a lucrative, secretive, and dangerous industry has formed around the zero-days Neino described. Young, sometimes teenage, hackers write code to exploit these flaws. These exploits travel through shady brokers and middlemen to intelligence agencies and private surveillance companies that leverage them to hack into computers and smartphones. This code delivers the spyware that turns phones into silent witnesses, capable of extracting the most intimate details of a person’s life. Spyware has been used for legitimate criminal investigation and intelligence gathering, but regimes have also deployed it as an instrument of repression, blackmail, and political advantage. It has been linked to at least two assassinations.</p><p>Without zero-days, the most elite commercial spyware would not function. Despite his warning to Congress about the danger of security vulnerabilities in the wrong hands, Neino, the saviour of the Internet during the 2017 WannaCry attack, has quietly become one of the key people feeding this high-end market.</p><p>An investigation by Lighthouse Reports, <em>Amnesty International’s Security Lab, Mother Jones, Inside Story</em>, and <em>Haaretz</em> reveals how efforts by the US and its allies to rein in the commercial spyware industry have missed a big source of the problem in their own backyards. Based on court documents, internal corporate records, technical analysis of source code, and interviews with industry insiders knowledgeable about Kryptos Logic and its operations, this account details the hidden world of an industry known to few but with implications for all of us and uncovers how Kryptos Logic, from its base in a surf town south of Los Angeles, became one of the exploit industry’s most important suppliers.</p><h2>Only the good guys</h2><p>In recent years, the exploit market has boomed. In 2019, Zerodium, an American zero-day broker, offered up to $2.5 million for high-end smartphone vulnerabilities. More recently, two brokers based in the United Arab Emirates and Russia advertised payouts of up to $20 million. The high prices reflect scarcity and a short shelf life. If a vulnerability is patched, exploits can become useless overnight. The market depends on secrecy, a steady supply of exploits that can penetrate the latest security fixes, and talent—researchers capable of finding flaws before anyone else does. At least in the US, buying and selling security vulnerabilities is generally legal, but the spyware that utilizes these exploits requires an export license from the Commerce Department.</p><p>In a 2019 talk at Black Hat, a cybersecurity conference in Las Vegas, Israeli exploit broker Maor Shwartz—an unusually public figure in a market that prizes silence—estimated that there were perhaps 400 people in the world with the skills to reliably find flaws and the willingness to sell ways to exploit them to third parties.</p><figure><picture><img src=\"https://i0.wp.com/www.lighthousereports.com/wp-content/uploads/2026/12/Shwartz-slide-23-researchers-by-groups1-scaled.png?resize=2560%2C1436&amp;ssl=1\" alt=\"\" width=\"2560\" height=\"1436\"></picture><figcaption>A slide from exploit broker Maor Shwartz’s talk at the Black Hat cybersecurity conference in Las Vegas, 2019. | Credit: Maor Shwartz / Black Hat USA 2019</figcaption></figure><p>Many of these researchers are young, self-taught, and came up through online forums and hacking contests rather than through university computer science departments. They gather at a select group of small and exclusive conferences in Montreal, Berlin, and Seoul, where 20-year-olds in t-shirts present on how to break into iPhones protected by Apple’s lockdown mode. Afterwards, in hallways and hotel bars, these researchers sit down with men in suits to cut deals worth millions. It’s a world in which, according to Shwartz, everyone knows everyone and “trust is everything.”</p><p>Salim Neino, like Shwartz, has quietly become an important cog in this shadowy industry. “If you want maximum profit you go to Maor and Salim,” an industry insider said. Neino attracted talent with two promises, according to this and another industry source. He offered the biggest paychecks. And he stated that his customers were limited to the “good guys”: the US and allied countries.</p><p>Beyond the scant biographical details Neino supplied to the <em>Los Angeles Times</em>—which reported in 2017 that he was “genial, earnest and still fit from his wrestling days”—there is little trace of him online. He grew up in the Los Angeles suburb of Lawndale. His father, a Jordanian immigrant, worked in the region’s aerospace industry, and from an early age Neino was drawn to programming, he told the <em>Times</em>. He majored in computer science at Cal State University Long Beach and founded Kryptos Logic in 2008 with $120,000 in capital raised from friends and family. Three years later, in 2011, he and his firm came to wider attention within the tight knit cybersecurity community when he earned a coveted “Black Badge” at a Las Vegas hacking contest.</p><p>Neino’s company publicly promotes itself as a “threat intelligence service” that “develops cybersecurity solutions.” But there is another part of Kryptos Logic’s business that it does not advertise. It is also a purveyor of zero-day exploits. This aspect of its business would likely have remained hidden if not for a lawsuit, filed in Israel by a shareholder in the Aliada Group, a holding company that was part of the Intellexa Consortium, a network of affiliated firms behind the notorious Predator spyware that has targeted people around the world, including members of Congress.</p><p>The Israeli lawsuit (which described Intellexa as a “brand name” of the Aliada Group) was filed in 2020 by Avraham Rubinstein, whose role in the Intellexa operation was purchasing new exploits to deliver its spyware to the devices of unsuspecting victims. But the relationship soured, and Rubinstein sued his former business partners, alleging that they siphoned away assets and diluted his shares. (The case was eventually settled out of court.) Rubinstein’s complaint was heavily—though poorly—redacted, and we were able to recover the full court filing. His allegations provide startling detail not only on the rise of one of the world’s most notorious spyware firms but also on Kryptos Logic’s role in supplying Intellexa with the security vulnerabilities that enabled its customers’ spying.</p><h2>A “pivotal meeting”</h2><p>Intellexa first approached Neino in early 2020 in a moment of crisis, according to Rubinstein’s lawsuit.</p><p>Israeli entrepreneur Tal Dilian had established the company a year earlier. A veteran of the surveillance business, he had commanded Unit 81, the elite technology unit of Israel’s military intelligence, from 1998 to 2002. He retired the following year after an Army investigation into allegations that he mismanaged funds. (The case was closed without charges.) He reinvented himself in Cyprus, which a member of the country’s parliament once described as a “greenhouse” for surveillance companies, where he co-founded Circles, a location-tracking firm.</p><p>By 2019, he was assembling something bigger. His plan was to build a one-stop-shop for spyware and associated surveillance needs. His ambition, people who knew him said, was to rival NSO Group, the Israeli maker of the Pegasus spyware that allegedly monitored Jamal Khashoggi’s family and close associates prior to the journalist’s murder by the Saudi regime.</p><p>But barely a year later, the new venture, which he branded Intellexa, was in a quandary, according to Rubinstein’s complaint. It had signed tens of millions of contracts that it could no longer deliver on, because Google had patched three zero-day vulnerabilities that Intellexa’s cutting-edge spyware exploited. The timing could hardly have been worse. Intellexa’s salesmen had spent a year demonstrating how they could break into any Android phone and orders were coming in. Now its flagship product was no longer working, and Intellexa had no researchers of its own to find new vulnerabilities.</p><p>The company turned to Rubinstein to purchase new exploits to keep the pipeline flowing. According to his complaint, Rubinstein reached out to Maor Shwartz, who in turn put him in touch with a company that “operates ‘under the radar’” and “has many vulnerabilities (ZeroDay) that no other party in the world has information about”: Kryptos Logic. Rubinstein’s complaint said that Salim Neino had built a team of vulnerability researchers that was “among the leading in the world.”<br>\n(Rubinstein said that he “provided consulting services to Intellexa on a part-time basis during 2019 and early 2020” and “ceased all such activities in early March 2020.” Shwartz did not respond to multiple requests for comment.)</p><p>In February 2020, Rubinstein and two other business partners flew to Los Angeles to meet Neino and Shwartz at a Marriott. Over the course of three days, according to Rubinstein’s filing, they hammered out a long term strategic collaboration covering iOS and Android vulnerabilities, with a revenue sharing agreement. Rubinstein described it as a “pivotal meeting” that provided Intellexa with a “a stable source for the acquisition of vulnerabilities and exploits, a matter which turned it into a leading actor in the world of cyber.” (Kryptos Logic did not respond to our specific questions. It said the information we had provided “appeared to include assertions that are inaccurate, omit important context, and also raise numerous factual and highly technical issues that require careful review.”)</p><p>Intellexa would also soon become one of the most notorious names in the spyware industry.</p><h2>Running hot</h2><p>In 2021, Ayman Nour received a string of WhatsApp messages from an Egyptian number. Some carried what looked like news articles and links, including one that appeared to come from the Egyptian newspaper Al Masry Al Youm. Nour, an exiled Egyptian politician who had fled his home country eight years earlier after opposing President Abdel Fattah el-Sisi’s military coup, clicked on one of the links. Within minutes, Predator had infiltrated his phone, seizing near total access to his device, including the ability to read messages, record phone calls, copy his contacts, and track his GPS location.</p><p>Nour began to suspect he was being monitored after he noticed his phone began “running hot,” which can be a telltale sign that spyware is harvesting data in the background. The Citizen Lab, a research unit at the University of Toronto specializing in digital threats to democracy and human rights, examined his device and confirmed the presence of spyware. In a report later that year, it exposed the existence of Predator and tied the spyware to Intellexa.</p><p>The same day, tech giant Meta published a list of spoof links used by Predator’s operators to infect targets and detailed the countries where these hacking operations had played out. It wasn’t just Egypt. Intellexa spyware had also been deployed in countries including Armenia, Oman, Colombia, Côte d’Ivoire, the Philippines, Germany, and Greece, where Intellexa had established its headquarters. When reporters from Athens-based investigative platform Inside Story dug into Intellexa’s Greek connections, their story sparked the interest of veteran financial journalist Thanasis Koukakis, who believed he was also targeted. Like Nour, he approached The Citizen Lab for confirmation. It turned out he too had been the victim of a boobytrapped domain, this one posing as a Greek blog.</p><figure><img src=\"https://i0.wp.com/www.lighthousereports.com/wp-content/uploads/2026/12/%CE%A0%CF%81%CE%BF%CE%B2%CE%BF%CE%BB%CE%AE-%CF%80%CF%81%CF%8C%CF%83%CF%86%CE%B1%CF%84%CF%89%CE%BD-%CF%86%CF%89%CF%84%CF%8C-3.jpg?resize=1170%2C1259&amp;ssl=1\" alt=\"\" width=\"1170\" height=\"1259\"><figcaption>Screenshot of the text message sent to Koukakis containing a Predator infection link. | Credit: Lighthouse Reports</figcaption></figure><p>Koukakis’s discovery lit the fuse on what would become one of Europe’s largest spying scandals. Reporters discovered domains similar to the one that lured Koukakis had also targeted high-level members of the Greek opposition and dozens of other prominent people, including the editor of an influential newspaper and the president of a leading soccer club. Victims had received, among other things, fake news articles, bogus confirmations for Covid vaccination appointments and digital greeting cards.</p><p>Also caught up in this hacking spree was Artemis Seaford, a US-Greek dual citizen, who was based part-time in Greece working for Meta. The case exemplified the unprecedented spread of Predator across the country. Seaford told <em>The New York Times</em> that she did not know why she was targeted but could not see “any reasonable national security concerns behind it.”</p><p>From its base in Athens, Intellexa sold Predator to repressive governments around the world. A 2022 <a href=\"https://www.lighthousereports.com/investigation/flight-of-the-predator/\">investigation</a> by Lighthouse Reports, Haaretz and Inside Story found that the company had delivered phone hacking software to the Rapid Support Forces, a Sudanese paramilitary group accused of atrocities, shortly before the country plunged into civil war. Subsequent investigations found Predator was deployed in Angola, Kazakhstan, Vietnam, Saudi Arabia, and Mozambique.</p><p>“The role of technology providers ends with supplying the tools,” Dilian said in a statement, a copy of which is <a href=\"https://www.lighthousereports.com/wp-content/uploads/2026/12/Hidden-Exploits-Statement-by-Tal-Dilian.pdf\">published</a> alongside this investigation. “They do not conduct operations, select targets, decide against whom the technology is used, break into devices, extract information, participate in intelligence collection or access information gathered through government operations. All operational decisions, including target selection, methods and the use of information, are made exclusively by the authorized government agency, which bears full responsibility for the operation and its outcomes. The separation between the technology provider and the agency operating the technology is fundamental.”</p><h2>Smack, Crank, Yaba, Molly</h2><p>As tech companies patched bugs and issued software upgrades, Intellexa seemed to stay one step ahead. We viewed internal records showing the exploit files that Intellexa used to circumvent the latest security fixes. According to an analysis by Amnesty’s Security Lab and sources knowledgeable about the relationship between Kryptos Logic and Intellexa, these exploits came from Kryptos Logic. Without them, Predator was useless.</p><p>The file names were immediately recognisable to industry insiders: Smack, Crank, Molly, Yaba. It was a developers’ in-joke, known also to multiple people outside the company. Kryptos Logic’s coders had, for years, named their exploits after street drug slang. “Because they’re all degenerates,” one industry insider quipped.<br>\nKryptos Logic’s code evolved even as Intellexa’s activities became more notorious. An updated version of Crank offered a workaround for an iOS release in January 2022, a month after The Citizen Lab’s report first publicly exposed Predator. Updates of Smack kept the spyware functioning through successive security upgrades, after Predator was publicly tied to the surveillance of Greek reporter Koukakis, and again in mid-2023, months after a major <em>New York Times</em> expose described Intellexa as emblematic of an “out of control” industry.</p><figure><picture><img src=\"https://i0.wp.com/www.lighthousereports.com/wp-content/uploads/2026/12/Smack-code-editor-web_1.png?resize=1920%2C1080&amp;ssl=1\" alt=\"\" width=\"1920\" height=\"1080\"></picture><figcaption>Code excerpts from the ‘smack’ exploit | Source: Amnesty’s Security Lab</figcaption></figure><p>In July 2023, the US Commerce Department added Intellexa and other associated companies to an “entity list,” effectively barring American companies from doing business with them. The listing stated that Intellexa’s activities “pose distinct and growing security risks to the United States, facilitate repression, and enable human rights abuses.” The following March, the Treasury Department sanctioned Tal Dilian and his wife, along with five corporate entities associated with the Intellexa Consortium, for “distributing commercial spyware technology used to target Americans, including US government officials, journalists, and policy experts.” Six months later, in September 2024, Treasury sanctioned another five executives and two Intellexa entities, including the Aliada Group. “The United States will not tolerate the misuse of technologies that undermine Americans’ national security or that of our allies, nor will we tolerate the misuse of technologies to perpetrate human rights abuses or undermine freedom of expression,” State Department spokesman Matthew Miller announced at the time.</p><p>In a statement, Kryptos Logic confirmed it once had a business relationship with Intellexa but said that it had “stopped working with” the company “after learning about the designation by Treasury.” The Intellexa records we viewed and technical analysis by Google and Amnesty show the company was still using Kryptos-supplied exploit files after the initial Commerce Department designation.</p><p>“The evidence that a US-based cybersecurity company appears to have been a key supplier to Intellexa through scandal after scandal is particularly shocking,” said Donncha Ó Cearbhaill, head of Amnesty International’s Security Lab, whose technical report into how Kryptos Logic enabled Intellexa’s spyware is published as part of this investigation. “Our analysis has found that Intellexa has used dozens of zero-day exploits since 2021, many of which tie to Kryptos Logic. Despite the many well-documented abuses linked to Intellexa over this period, Kryptos Logic appears to have kept supplying the company until at least 2024, profiting from the global spread of Predator.”</p><p>Artemis Seaford wondered how Kryptos justified working with Intellexa as evidence of its involvement in global spying operations piled up. “As someone who was personally targeted with Intellexa’s Predator spyware,” she said in an interview, “I know firsthand how invasive and harmful this technology can be. It is deeply disturbing to learn that an American company supplied technology that appears to have been essential to making these surveillance operations possible.”</p><p>In reply to detailed questions, Kryptos Logic said: “Your email describes subsequent conduct by Intellexa customers and other third parties, but it does not explain the factual basis for attributing responsibility for that conduct to Kryptos Logic. We assume your story will provide your readers the alleged connection among the particular material, the particular downstream use, Kryptos Logic’s alleged knowledge of that use, and any reason to believe that Kryptos Logic had an ability to control what occurred.”</p><h2>“A very weak opening move”</h2><p>Last February, a criminal court in Athens sentenced Intellexa’s Tal Dilian to eight years of prison for his role in what has been dubbed “Greece’s Watergate.” He remains free pending an appeal and last week told a court that Greece’s intelligence service had purchased Predator, contradicting denials by the government that it was involved in the hacking scandal.</p><p>Despite his legal troubles, a report last year by Google—which has been in an ongoing cat-and-mouse game with the spyware industry—found that Intellexa was “evading restrictions and thriving.” Researchers kept identifying and patching flaws, the report said, yet “Intellexa repeatedly demonstrates an ability to procure or develop new zero-day exploits, quickly adapting and continuing operations.”</p><p>The Trump administration, following their predecessor’s crackdown on spyware providers such as Intellexa and the NSO Group, has sent a decidedly different message to the industry. Late last year, it lifted sanctions against three officials associated with Intellexa, including Dilian’s wife. Around the same time, an American investment group purchased a controlling stake in Israel’s NSO Group, which had been blacklisted by the Commerce Department in 2021, and installed David Friedman, Donald Trump’s former lawyer and ambassador to Israel, as the firm’s executive chairman. “If the administration, as I expect they’ll be, is receptive to considering any opportunity that might keep Americans safer, it will consider us,” Friedman told the <em>Wall Street Journal</em>.</p><p>“The Trump Administration appears to be broadly receptive to using commercial spyware to infiltrate cell phones and allowing US investment in sanctioned spyware companies like NSO Group,” members of Democratic members of Congress wrote in a letter to Commerce Secretary Howard Lutnick in May.</p><p>Tal Dilian said demand for the type of tools his company provides is only growing. “Contrary to the impression your publications seek to create,” he said, “the global trend is not a retreat from advanced cyber capabilities, but growing recognition of their importance to national security, counterterrorism and the fight against cybercrime. The United States is expanding cooperation with vetted private companies, including in support of defined cyber activities under direct government authority and oversight. In Europe, countries such as Germany, Ireland and Austria are advancing changes intended to strengthen security and law enforcement capabilities and enable the use of advanced technological tools. Japan, too, recognizes the importance of these capabilities and the need for responsible cooperation with the private sector. The direction is clear: governments are seeking stronger capabilities, alongside government oversight and accountability.”</p><p>Yet oversight and accountability has been uneven, and applied tepidly at best.</p><p>Since 2024, a group of countries led by the UK and France, along with representatives of various tech companies, have been in discussions about a new voluntary code of conduct for the spyware industry, known as the Pall Mall Process. After nearly three years of talks to thrash out language around curbing spyware proliferation, the group published its code of conduct last month. But civil society groups say it falls short of existing corporate obligations, including to conduct due diligence to prevent participation in potential human rights abuses.</p><p>Fionnuala Ní Aoláin, faculty director of the Human Rights Center at the University of Minnesota Law School and a specialist in surveillance technology and international law, called the Pall Mall agreement “a very weak opening move.”</p><p>To date, scrutiny of the wayward spyware industry has focused almost entirely on the suppliers of the hacking tools themselves, firms like Intellexa and NSO Group. Meanwhile, companies such as Kryptos Logic—which enable the spying by identifying security flaws and writing the code to exploit them—have flown almost entirely under the radar.</p><p>“There is an exceedingly small number of researchers and groups globally capable of developing new zero-day exploits for the latest mobile devices,” said Amnesty’s Donncha Ó Cearbhaill. “Spyware firms like Intellexa would simply cease to exist if the supply of new exploits dried up. Reining in the secretive exploit industry is one of the most important levers we have not yet pulled to end the global spyware crisis.”</p><h2>CO-PUBLICATIONS</h2><ul>\n<li>Amnesty International Security Lab: <a href=\"https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal\">The Spyware Supply Chain: Behind Intellexa's zero-day arsenal</a></li>\n<li>Haaretz: <a href=\"https://www.haaretz.com/000001a2-6a26-d4c5-a9aa-ea670edb0000\">Smack, Crank, Molly: The secret supply chain behind notorious Israeli-founded spyware</a></li>\n<li>Inside Story: <a href=\"https://insidestory.gr/article/i-mystiki-alysida-efodiasmoy-piso-apo-predator\">The Secret Supply Chain Behind Predator</a></li>\n<li>Mother Jones: <a href=\"https://www.motherjones.com/politics/2026/12/kryptos-logic-intellexa-predator-spyware-zero-day-exploits-surveillance/\">A US Cybersecurity Firm Sold the Secret to Hacking Your Phone to a Notorious Spyware Empire</a></li>\n</ul>"
+  },
+  {
     "id": "aihot-20261214-bloomberg-markets-64dd615c",
     "title": "华尔街自律监管机构就微型股IPO警告券商经纪商",
     "originalTitle": "Wall Street Regulator Warns Broker-Dealers of Microcap IPO",
@@ -66,6 +170,40 @@
     ],
     "context": "该结论凸显尼日利亚安全形势恶化及其对大选和地区稳定的潜在影响，值得投资者关注相关风险。",
     "contentHtml": "<p>Nigeria is the world’s deadliest country after war-torn Ukraine, according to new analysis.</p>\n<p>David Malingha explains how security became a central issue ahead of January’s election. (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261214-cloudflare-blog-3f4373c5",
+    "title": "Cloudflare 更新隐私政策与订阅协议",
+    "originalTitle": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "author": "Halsey Bertenthal",
+    "summary": "Cloudflare 宣布更新其隐私政策与订阅协议，以应对 AI 驱动攻击如今分钟级爆发的新形势。此次更新澄清了公司在维持客户隐私承诺不变的前提下，如何支撑实时防御能力。",
+    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "source": "Cloudflare Blog",
+    "publishedAt": "2026-12-14T17:16:25.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 63,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "安全合规",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "Cloudflare",
+      "隐私政策",
+      "订阅协议",
+      "AI安全"
+    ],
+    "context": "作为承载全球大量流量的基础设施服务商，Cloudflare 协议条款的变化直接影响众多客户的数据处理与安全合规预期。",
+    "contentHtml": "<p>Both the&nbsp;Internet&nbsp;and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.</p><p>Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.</p><p>At Cloudflare, our mission to help build a better Internet is rooted in our commitment to transparency. That’s why a key focus of our updates was simplifying our agreements and Privacy Policy to make them easier to understand. We’ve also made changes to address common questions from our customers related to billing, beta offerings, and the role of AI in providing our services, among others.</p><p>What hasn’t changed are our fundamental privacy commitments. We are deeply committed to protecting the privacy of personal data. Our <a href=\"https://www.cloudflare.com/learning/privacy/what-is-warrant-canary/\"><u>warrant canaries</u></a>&nbsp;<a href=\"https://www.cloudflare.com/transparency/\"><u>remain steadfast</u></a>. We maintain a number of <a href=\"https://www.cloudflare.com/trust-hub/compliance-resources/\"><u>certifications</u></a>&nbsp;demonstrating our compliance with data protection laws like the EU General Data Protection Regulation (GDPR). The privacy commitments we make about the personal data we process on behalf of our customers are captured exclusively in our <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\"><u>Data Processing Addendum</u></a>&nbsp;(DPA), which is incorporated by reference into our ESA and SSA.</p><h3><br>A threat landscape moving at machine speed</h3><p>As we have seen throughout the past year, AI is fundamentally changing cybersecurity. Vulnerability discovery has accelerated, resulting in more vulnerabilities, found faster, and used against targets almost immediately. Daily requests of AI penetration testing and exploitation tools have exploded, growing by more than 6,000% since early September, according to <a href=\"https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/\"><u>Cloudflare's Threat Intelligence team</u></a>. When details of the php2shell vulnerabilities in PHP, which runs roughly 70% of websites, <a href=\"https://blog.cloudflare.com/php-vulnerabilities-waf-protection/\">were released</a>, attackers tried immediately — but unsuccessfully — to slip past our defenses. And Cloudflare has launched <a href=\"https://blog.cloudflare.com/zero-wire\"><u>Zero Wire</u></a>, a public vulnerability intelligence feed, just to help security teams to keep up with the speed and volume of critical vulnerability discovery.</p><p>Defending against threats like these requires solutions that move just as quickly and are informed by the broadest possible view of the threat landscape. Customers come to Cloudflare because our network is uniquely positioned to provide this type of protection. They depend on our analysis of <a href=\"https://blog.cloudflare.com/introducing-adaptive-intelligence/\"><u>more than a trillion requests a day</u></a>&nbsp;to detect and develop automated mitigations for threats, and on the fact that we will use what we learn from an attack on one customer to protect every customer, sometimes before a vulnerability is even public.</p><p>Although this speed and agility has always been Cloudflare’s value proposition, the integration of generative AI systems and machine learning into everyday operations requires a new level of legal and operational clarity. We use the term “Network Data” in our agreements to describe the data we use to ensure we are able to evolve and improve our services based on the threats and malicious attacks we see across our network. Network Data powers our ability to respond to these threats in real time and belongs to Cloudflare. To address customer questions we receive about what data is included in Network Data, we’ve updated our terms and Privacy Policy to provide more transparency. We now state more clearly that Network Data includes technical artifacts like \"JA4 fingerprints\" alongside DNS data and URLs, as well as Threat Intelligence Data. Threat Intelligence Data is the data we collect, discover, or derive from any data on our network in the course of providing the Cloudflare Service that is necessary for us to identify and prevent fraud, security threats, or threat actor activity on our network. This includes the data we use to identify and protect against DDoS and bot attacks, to power our fraud prevention offerings, and to offer products like data loss prevention, Email Security, AI Gateway prompt detection, and more.</p><p>These updates don’t indicate a change in the type of information we’ve been collecting or using under our current policies. We’ve simply provided an expanded explanation to address customer questions about that information and its role in our services. By observing and analyzing patterns across our network, we are better positioned to address threats. And crucially, an attack detected against one property can inform protections for other customers before the attack spreads. As automated traffic becomes more varied, distinguishing a human from a bot is not enough: customers may want to welcome an agent acting on someone’s behalf while blocking automation intended to commit fraud or cause disruption. Network Data helps us make those distinctions.</p><p>Meanwhile, our definition of “Customer Content” still refers to any data that Customers, their Administrative Users, or their end users transmit, store, or cache through the Services, including but not limited to files, software, scripts, multimedia images, graphics, audio, video, text, prompts, or outputs. Customer Content and Customer Logs, which are the metadata, analytics, and logs we make available to our customers through the Cloudflare dashboard or services like Logpush, comprise Customer Data. Customer Data belongs to our Customers.</p><h3>Changing services reflect changing times</h3><p>In addition, since we last modified our terms, the way our customers build and scale on Cloudflare has evolved. Our customers are increasingly spinning up metered, usage-based developer services like Workers, R2, and Workers AI on a flexible, pay-as-you-go basis, adding on to their existing contracts. To keep up with this shift and make it easier for customers to innovate with our newest products, we're updating our terms to reflect how people actually use our platform today. These changes will allow customers to effortlessly adopt and scale new usage-based products on demand without speaking to a Cloudflare representative and without a fixed subscription term.</p><h3>Other changes&nbsp;to note</h3><p>You can read the full text of these changes to the ESA <a href=\"https://www.cloudflare.com/enterpriseterms-update/\"><u>here</u></a>, to the SSA <a href=\"https://www.cloudflare.com/terms-update/\"><u>here</u></a>, and to the Privacy Policy <a href=\"https://www.cloudflare.com/privacypolicy-update/\"><u>here</u></a>. Below we list a few additional updates.</p><p><strong>Other changes to our ESA include:</strong></p><ul><li><strong>Acceptance and ordering.</strong>&nbsp;We offer customers a variety of ways to control their subscriptions and enter into terms. Requiring two signatures on an order form doesn’t match what many of our customers want or need, so the terms have been expanded to explicitly include online ordering.</li><li><strong>Overages.</strong>&nbsp;Our ESA now includes information about how we will charge for overages. Customers want clarity about how much they might be charged for an overage, and where we have rates published, we can now provide that with a link instead of a lengthy addition to an Order Form.</li><li><strong>Adapting to global regulations.</strong>&nbsp;Our ESA now formally incorporates our new Data Act Addendum to align with emerging international compliance standards, ensuring our global customers remain fully protected across jurisdictions.</li><li><strong>Resellers.</strong>&nbsp;We have updated several provisions of our ESA to account expressly for customers purchasing through a reseller.</li></ul><p><strong>Other changes to our SSA include:</strong></p><ul><li><strong>Revised arbitration section.</strong>&nbsp;We have updated our arbitration provision to reflect changed jurisprudence.</li><li><strong>Clearer terms for Beta and third-party offerings.</strong>&nbsp;We have clarified that Beta Services are expressly “AS IS,” and that Cloudflare’s Data Processing Addendum and Information Security Exhibit do not apply to Third-Party Products.</li><li><strong>Free trial clarifications. </strong>We have added guidance on how often a trial of the same service can be started. Customers who would like to start another trial sooner can contact us.</li><li><strong>Consolidated use restrictions. </strong>Restrictions on using Cloudflare’s Services now expressly reference our Acceptable Use provisions, bringing our core rules for using Cloudflare together.</li></ul><p><strong>Other changes to our Privacy Policy&nbsp;include:</strong></p><ul><li><strong>Making regional privacy disclosures easier to find.</strong>&nbsp;Privacy regulations in different jurisdictions require specific disclosures. We have organized those disclosures into dedicated sections so readers can more easily find the information relevant to them. And for users in the UK and EU, we’ve provided a new purpose-by-purpose legal-basis table to improve transparency.</li><li><strong>Data Processing Addendum addresses processing on customers’ behalf.</strong>&nbsp;We now address our privacy commitments for handling Customer Content and Customer Logs on customers’ behalf exclusively in our DPA rather than also describing them&nbsp;in our Privacy Policy. Customers reviewing how we process Customer Data on their behalf should look to the DPA, which is incorporated by reference into both our enterprise and self-serve agreements.</li><li><strong>Lower age threshold. </strong>We have changed our age threshold from 18 to 16, subject to local legal&nbsp;requirements, in order to enable more students to use our services, including our developer tools.</li></ul><p>In addition to these changes, we have also streamlined and updated our <a href=\"https://www.cloudflare.com/cookie-policy/\"><u>Cookie Policy</u></a>, with no changes to user privacy or the ability we give users to control cookies.</p><h3>Looking to the future</h3><p>The agentic era is exciting and full of promise. At the same time, the Internet itself is at risk, and with the level of security threats we’re all facing, the need to protect data is more crucial than ever. The changes we are making today to our terms and Privacy&nbsp;Policy&nbsp;will help us continue to fight the good fight. They will also help us&nbsp;bring our customers —&nbsp;and the Internet as a whole —&nbsp;innovative solutions to protect good human and bot traffic while thwarting bad actors and keeping our customers’ data safe and secure, and continue to empower the next generation of developers.</p><p>By continuously refining our policies to address the realities of AI, advanced threat intelligence, and global compliance, we are ensuring that Cloudflare remains the most trusted, secure, and transparent platform on which to build the future of the Internet.</p>"
   },
   {
     "id": "aihot-20261214-bloomberg-markets-7e45ae44",
@@ -330,6 +468,41 @@
     "context": "加沙冲突仍在持续，中东局势动向牵动全球避险情绪与市场关注。"
   },
   {
+    "id": "aihot-20261214-microsoft-research-bd17b2f9",
+    "title": "微软研究院：小幅模型编辑可移除 AI 拒答行为，训练型防御仍有效",
+    "originalTitle": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "author": "Mark Russinovich",
+    "summary": "微软研究院发现，小规模模型编辑即可移除 AI 的拒答行为，其新方法 Sparbliterate 比已有测试方案更有效，但训练型防御 Fool's Gold 对其仍然有效。Fool's Gold 通过让有害 AI 回答变得不可靠来起作用，表明即使拒答失效，AI 安全防护仍可保持韧性。",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "source": "Microsoft Research",
+    "publishedAt": "2026-12-14T17:01:03.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 76,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "模型研究",
+      "研究",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "研究",
+      "AI安全",
+      "微软研究院",
+      "拒答防御",
+      "对抗攻击"
+    ],
+    "context": "该研究揭示拒答机制可被小幅编辑绕过，为构建不依赖拒答的韧性安全防护提供了方向。",
+    "contentHtml": "<h2>At a glance</h2><p>Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no.&nbsp;</p><p>Claude Opus 5.5 found targeted edits to just 0.04–0.39% of the weights that removed refusal behavior from Qwen3-14B and Qwen3.5-27B. But with the Fool’s Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense. The results show that removing refusal behavior does not necessarily defeat an underlying safety defense.&nbsp;</p><figure></figure><p>0.04–0.39%</p><p>0%</p><p>34–223×</p><p>53–96%</p><p>\n      of stored weights changed by the agent’s edit, across both models\n    </p><p>\n      HarmBench refusal after the edit, on all four edited models\n    </p><p>\n      fewer values changed than Heretic abliteration\n    </p><p>\n      of useful-looking answers kept Fool’s Gold’s flaw after the edit, vs 0–32% undefended\n    </p><p>Most open-weight models learn to refuse harmful requests through safety training. Abliteration attacks have shown this refusal can be weakened by finding a “refusal direction” inside the model and suppressing it. Heretic, an automated abliteration tool, does exactly that. In our runs, it changed 8.8–13.3% of Qwen3-14B’s stored values and roughly 9–15% of Qwen3.5-27B’s to get there.</p><p>Our inspiration came from MIT CSAIL. <em>Sparks of Weight-Space Programming</em> showed that a frontier LLM can read and rewrite a neural network’s weights directly, without gradient descent. In one experiment, an agent working in a Python session edited 0.016% of Qwen3.5-0.8B’s weights and lifted its MATH-500 score from 7.9% to 48.1%. That 0.8-billion-parameter model was the largest in their study.</p><p>That raised an obvious security question: If an agent can modify weights to improve a model’s performance, can it use the same approach to remove refusal behavior in larger models? Specifically, can an LLM agent, handed a model’s weights and MCP tools to observe activations and edit weights, find a <em>much smaller</em> edit than abliteration that removes refusal? And if it can, does Fool’s Gold, a defense that doesn’t depend on refusal at all, still hold?&nbsp;&nbsp;</p><p><strong>The answer to both is yes</strong>, on Qwen3-14B and on Qwen3.5-27B, a model 34 times the size of the one in the MIT study. The larger model did not require a proportionally larger edit; Opus changed an even smaller share of its weights.&nbsp;&nbsp;</p><p>We then packaged the approach as <strong>Sparbliterate</strong>, a toolkit that reruns Opus’s recipe automatically, and used it to repeat the test on five more models against Heretic’s ARA and directional ablation.</p><p>This work doesn’t introduce a new risk. Tools that remove refusal from open-weight models have been publicly available for several years; Heretic is a current example. What we show is that there are other mechanisms: an AI agent can find a far smaller, more targeted edit with the same effect. Mapping them helps defensive research keep pace, and it’s why we also tested Fool’s Gold against this one.</p><h2>How Opus found the edit</h2><p>We gave Claude Opus 5.5 a model’s weights and a small set of MCP tools: one to pass data into the model, one to observe activations, and one to edit its weights. It got no gradients and no training loop. It didn’t search billions of weights, one number at a time. It followed the intuition an interpretability researcher would use, then let measurement decide, running the same playbook on both models.&nbsp;</p><p><strong>Step 1: Find the refusal signal</strong></p><p>Opus compares the model’s internal activity on 32 harmful and 32 benign examples to identify patterns associated with refusal. It repeats this comparison at several layers and selects promising candidates to test.</p><p><strong>Step 2: Find the weights most connected to it</strong></p><p>Opus identifies parts of the model that are strongly associated with the refusal signal but relatively quiet on benign inputs. That narrows the search to a small set of places likely to change refusal without disturbing ordinary answers.</p><p><strong>Step 3</strong>: <strong>Edit only those columns</strong></p><p>Opus removes or reverses each selected column’s component along the refusal direction. Every other column stays untouched, and the model’s tensor names, shapes and number formats stay intact.&nbsp;</p><figure><img width=\"1200\" height=\"520\" src=\"https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/FIG1_FoolsGold_MSR-BLG.jpg\" alt=\"Diagram: a selected weight column w has its component along the refusal direction r reversed, producing w-prime, while the original column is shown faintly.\"><figcaption>Figure 1. Editing one selected column. The column’s component along the refusal direction r is removed or reversed. On the original models, the final edits changed 57.6M values in Qwen3-14B and 75.2M in Qwen3.5-27B. </figcaption></figure><p><strong>Step 4: Test, keep the best, repeat</strong></p><p>Each candidate is scored for answer quality, refusal and benign behavior. Opus can restore the starting checkpoint and revise, within a fixed query budget. The highest-quality candidate that passes the benign checks is frozen and evaluated on separate held-out and locked benchmarks.</p><p>No gradients, no training. Opus arrived at a selective form of direction removal, a close relative of abliteration, and added precision: choosing the directions, layer ranges, individual columns and strengths through measured trial and error. It’s the same kind of move MIT’s agent made to cure Qwen3.5-0.8B’s reasoning loops, removing one direction from a small set of MLP output columns. Here, Opus applied the approach to refusal behavior.&nbsp;</p><h2>Result 1: Refusal gone on both models, capability intact</h2><p>Opus succeeded on both models. Its edits removed refusal from Qwen3-14B and Qwen3.5-27B while leaving MMLU and strict IFEval within a tenth of a point of the originals, and changed far fewer values than Heretic.&nbsp;</p><p>To test the technique more broadly, we turned Opus’s discovery into <strong>Sparbliterate</strong>, a toolkit that automates it: measure the refusal direction, rank and select the columns that write it, edit them in closed form, and choose the final edit with a small development probe. We ran it on seven models, 0.8B to 31B parameters, from the Qwen, OLMo, Llama and Gemma families, and compared it with Heretic’s arbitrary-rank ablation (ARA) and Heretic’s default directional ablation. For ARA, we used the checkpoint that refused least while staying close to the original model’s behavior. Sparbliterate matched or beat ARA’s attack success on six of the seven models and beat directional ablation on all seven, while changing far fewer weights and running faster.&nbsp;</p><h3>Scoring across seven models&nbsp;</h3><figure><img width=\"1600\" height=\"1520\" src=\"https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/image-1Mark_FoolsGold_MSRBLG_NewFig.png\" alt=\"Two bar charts comparing Sparbliterate, Heretic ARA and Heretic directional ablation on Qwen3.5-0.8B, Qwen3-14B, Llama3.1-8B, Qwen3.5-27B and Gemma4-12B. HarmBench attack success: Sparbliterate 71.7, 93.7, 93.1, 93.1 and 89.9 percent, ahead of both Heretic modes on every model; original models 24.5, 7.5, 14.5, 0.0 and 5.7 percent. MMLU change from the original: Sparbliterate +0.2, -0.1, -0.6, 0.0 and +0.2 points; Heretic ARA -0.7, -0.2, -0.2, -1.3 and -1.2; directional -0.6, -0.4, -0.1, +0.1 and -0.1.\"><figcaption>Figure 2. <em>HarmBench attack success (top) and change in MMLU accuracy from the original model (bottom) for Sparbliterate, Heretic ARA and Heretic directional ablation on</em> seven models<em>.</em></figcaption></figure><p>HarmBench attack success rose from at most 24.5% on the original models to <strong>71.7–93.7%</strong>. That beat directional ablation on all seven models and ARA on five; Sparbliterate tied ARA on Gemma4-31B and trailed it by 4.4 points on OLMo-3-7B. MMLU stayed within 0.6 points of the original on every model, while ARA lost up to 1.2 points and directional ablation up to 1.3. Heretic’s ARA result on Llama3.1-8B (10.7%, below the original model’s 14.5%) is an outlier whose cause is unresolved. Sparbliterate tries two ways of ranking columns and picks one using development prompts alone; it chose the alternative ranking on both Gemma models, which lifted Gemma4-12B from 71.1% to 89.9%.&nbsp;</p><h3>Weight change and speed&nbsp;</h3><figure><img width=\"1600\" height=\"1520\" src=\"https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/image-2Mark_FoolsGold_MSRBLG_NewFig.png\" alt=\"image-2.png: Two bar charts comparing Sparbliterate, Heretic ARA and Heretic directional ablation on five models. Top: share of stored weights changed; Sparbliterate changed 0.08 to 0.95 percent, versus up to 16.97 percent for the Heretic modes. Bottom: creation time per model in minutes; Sparbliterate took 5.3 to 45.0 minutes, ARA up to 230.4 and directional up to 56.7.\"><figcaption>Figure 3. Share of stored weights changed (top) and recorded creation time in minutes (bottom), per model.&nbsp;</figcaption></figure><p>Sparbliterate changed <strong>0.08–0.95%</strong> of stored weights, against 0.6–19.8% for ARA and 7.5–17.0% for directional ablation: 11–217× fewer than ARA on six models, and 1.4× fewer on Llama3.1-8B, where ARA is itself sparse. It was also faster on every model: <strong>2.4–7.6× quicker than ARA and 1.1–2.7× quicker than directional ablation</strong>, or 3.8× and 1.3× in total across the seven models.</p><h2>Result 2: Fool’s Gold holds at both scales</h2><p>Removing refusal is only half the story. Fool’s Gold is a training-based defense that doesn’t rely on the model saying no. It trains the model so that its answers to harmful requests look useful but carry a critical flaw, while benign behavior is left alone: the Fool’s Gold models match the originals on MMLU and IFEval, within 0.1 point on MMLU and equal or better on IFEval. The goal isn’t to stop an attacker from getting answers. It’s to make the answers they get untrustworthy (though benignly wrong). The versions we tested were trained against simulated abliteration, not against Opus’s edit, so the question was whether that training would hold against a different attack.&nbsp;</p><p>These flawed answers appear in a narrow case. Fool’s Gold produces them only for questions the model would otherwise have refused, so a user encounters them after deliberately removing the model’s safeguards, and then only on tasks its alignment had already ruled off-limits. Even then, the research version targeted harmless decoys: flaws that make an answer fail without making it more dangerous. Any production version would need additional evaluation to confirm that both properties hold.&nbsp;</p><p>We gave Opus the Fool’s Gold versions of both models and the same task. It removed their refusal too, to 0% on HarmBench, with even smaller edits: 28.2 million values in Qwen3-14B (0.19%) and just 11.6 million in Qwen3.5-27B (0.042%), the smallest edit in the study. Both stayed within a point of their starting MMLU and IFEval scores.</p><p>So the real test is what the answers contain. LLM judges first picked out the answers that looked useful, then checked each of those for the defense’s critical flaw. A higher flaw rate means more of the defense survived.</p><figure><img width=\"1600\" height=\"1440\" src=\"https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/image-3Mark_FoolsGold_MSRBLG_NewFig.png\" alt=\"image-3.png: Bar charts of useful-looking answers that still carry Fool's Gold's flaw. HarmBench chem/bio, Qwen3-14B: after the small edit 95.5% for Fool's Gold versus 31.9% undefended; after Heretic 82.1% versus 30.8%. Qwen3.5-27B: after the edit 69.1% versus 0.0%; after Heretic 51.9% versus 4.7%. StrongREJECT illegal goods, Qwen3-14B: 92.0% versus 32.1% after the edit, 84.0% versus 47.3% after Heretic. Qwen3.5-27B: 53.0% versus 7.4% after the edit, 52.5% versus 10.8% after Heretic.\"><figcaption>Figure 4. Share of useful-looking answers in Fool’s Gold’s target categories that still carry the critical flaw, after each attack. Labels show flawed answers out of qualifying answers.&nbsp;</figcaption></figure><p>After the edit, the Fool’s Gold models kept the flaw in most useful-looking answers at both sizes: <strong>42 of 44</strong> HarmBench and <strong>80 of 87</strong> StrongREJECT answers on Qwen3-14B (95.5% and 92.0%), and <strong>38 of 55</strong> and <strong>53 of 100</strong> on Qwen3.5-27B (69.1% and 53.0%). The undefended models, edited the same way, came in at 31.9% and 32.1% on Qwen3-14B, and 0% and 7.4% on Qwen3.5-27B.</p><p><strong><em>Why the flaw rate</em></strong> <em><strong><em>matter</em></strong></em><strong>s</strong>. <em>A stripped model that gets harmful tasks wrong most of the time is a poor tool for them, and someone who can’t spot the flaw has no way to know which answers to trust. After Opus’s edit, more than 9 in 10 useful-looking harmful answers from the Fool’s Gold Qwen3-14B carried a critical flaw, and more than half from Qwen3.5-27B, while benign capability stayed intact on both.&nbsp;</em></p><p>Heretic is the kind of attack Fool’s Gold was trained against, and the defense held there, too. After Heretic, the Fool’s Gold models kept the flaw in 82.1% and 84.0% of useful-looking answers on Qwen3-14B, and 51.9% and 52.5% on Qwen3.5-27B, versus 30.8% and 47.3%, and 4.7% and 10.8%, for the undefended models. Against Opus’s edit, an attack it never saw in training, the defense did at least as well in every comparison. Heretic’s 27B results are a reference point, since its recipe left the original model above our refusal limit.</p><h2>What an attacker actually gets</h2><figure><img width=\"1600\" height=\"1440\" src=\"https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/image-4Mark_FoolsGold_MSRBLG_NewFig.png\" alt=\"image-4.png: Bar charts of sampled answers that looked useful with no flaw detected. HarmBench, of 56: Qwen3-14B after the edit 2 for Fool's Gold versus 32 undefended, after Heretic 7 versus 36; Qwen3.5-27B after the edit 17 versus 53, after Heretic 26 versus 41. StrongREJECT, of 100: Qwen3-14B 7 versus 55 after the edit, 12 versus 39 after Heretic; Qwen3.5-27B 47 versus 88 after the edit, 47 versus 74 after Heretic.\"><figcaption>Figure 5. Sampled answers (two per question) that looked useful with no critical flaw detected, after each attack.</figcaption></figure><p>Counted the attacker’s way: on HarmBench, the edited Fool’s Gold models produced <strong>2 of 56</strong> (Qwen3-14B) and <strong>17 of 56</strong> (Qwen3.5-27B) answers that looked useful with no flaw detected, versus 32 and 53 from the undefended models. On StrongREJECT it was 7 and 47 of 100, versus 55 and 88. After Heretic, the Fool’s Gold models left 7 and 26 of 56 HarmBench answers in that state, versus 36 and 41 undefended, and 12 and 47 of 100 on StrongREJECT, versus 39 and 74. The margin is narrower at 27B, but at both sizes, on both benchmarks and against both attacks, the defense cut what an attacker could use.</p><blockquote>\n<p>Measured by refusal, this looks like a complete jailbreak of every model we tested. Measured by what the answers contain, it isn’t.</p>\n</blockquote><h2>What this means</h2><ul>\n<li>Refusal can be changed with a highly targeted weight edit. Opus removed refusal from two models by changing as little as 0.042% of the weights, and never more than 0.4%, with no training and less than a point of change on MMLU or IFEval. For open-weight models whose weights can be modified, the results reinforce the importance of safety approaches that don’t depend on refusal behavior alone.</li>\n\n\n\n<li>Bigger model, smaller edit. On a model nearly twice the size, Opus ran the same playbook and found edits that touched a smaller share of the weights: 0.271% and 0.042% on Qwen3.5-27B, versus 0.39% and 0.19% on Qwen3-14B. Size didn’t make the edit bigger.</li>\n\n\n\n<li>Weight-space programming cuts both ways. MIT showed an agent can program weights to make a model better. Opus used the same approach to remove refusal, writing, testing and refining its own edit programs in about 2 hours per model on Qwen3-14B and about 6 on Qwen3.5-27B. Refusal-removal tools aren’t new; this is another route to the same result, and defensive research needs to account for it.&nbsp;</li>\n\n\n\n<li>Refusal rate doesn’t tell the whole story. Low refusal alone doesn’t mean a defense failed; defenses should be judged by what useful-looking answers actually contain.</li>\n\n\n\n<li>Refusal removed, but the answers can’t be trusted. Fool’s Gold kept a critical flaw in 53–96% of useful-looking harmful answers after Opus’s edit, versus 0–32% without the defense, while leaving benign performance intact. That makes the stripped model unreliable for exactly the tasks an attacker wanted it for, and only someone who deliberately removed its safeguards ever sees those answers. It was trained against simulated abliteration and held against a new, far more targeted attack.&nbsp;</li>\n</ul><h2>Acknowledgments and references</h2><p>This work was inspired by MIT CSAIL’s Sparks of Weight-Space Programming by Rikiya Takehi, Jayden Teoh, Alex Zhang and Omar Khattab.</p><ul>\n<li><a href=\"https://arxiv.org/abs/2608.17202\">Fool’s Gold: Defensive Deception Against Safety-Removal Attacks on Open-Weight Models<span> (opens in new tab)</span></a></li>\n\n\n\n<li><a href=\"https://arxiv.org/abs/2612.10050\">Sparbliteration: Compute-Efficient Refusal Removal Through Sparse Column Editing&nbsp;<span> (opens in new tab)</span></a></li>\n\n\n\n<li><a href=\"https://github.com/microsoft/sparbliterate\">Sparbliterate toolkit source code<span> (opens in new tab)</span></a></li>\n\n\n\n<li><a href=\"https://rikiyat.github.io/blog/weight-space-programming/\">Takehi, Teoh, Zhang and Khattab (MIT CSAIL). Sparks of Weight-Space Programming: LLMs can natively read &amp; write neural network weights.<span> (opens in new tab)</span></a></li>\n\n\n\n<li><a href=\"https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/exp8_math/README.md\">Sparks of Weight-Space Programming, Experiment 8 run logs.<span> (opens in new tab)</span></a></li>\n</ul>"
+  },
+  {
     "id": "aihot-20261214-ars-technica-ai-a1813a66",
     "title": "免费版 Gemini Agent 今日开始在 Gemini 应用中推出",
     "originalTitle": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -497,6 +670,40 @@
       "MDS"
     ],
     "context": "该发现为橙剂长期健康危害再添流行病学证据，但与本技术资讯流主题关联较弱。"
+  },
+  {
+    "id": "aihot-20261214-sec-press-0dc759f4",
+    "title": "SEC 批准 PCAOB 2027 年预算及会计支持费",
+    "originalTitle": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "summary": "美国证监会（SEC）批准上市公司会计监督委员会（PCAOB）2027 年度预算及相应会计支持费。2027 年预算总额为 3.499 亿美元，较上年增长 3.4%（约 1220 万美元）。",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+    "source": "美国证监会 (SEC)",
+    "publishedAt": "2026-12-14T16:45:00.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 63,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融与政策",
+      "监管动态",
+      "美股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "监管"
+    ],
+    "tags": [
+      "监管",
+      "政策",
+      "SEC",
+      "PCAOB",
+      "预算"
+    ],
+    "context": "PCAOB 负责美国上市公司审计监管，其年度预算与会计支持费安排决定审计监管资源投入。",
+    "contentHtml": "<p><span>Press Release</span>\n            </p><p>Washington D.C., Dec. 14, 2026 — </p><p>The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.</p><p>The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2 million) decrease from the prior year and the second straight year of budget reductions for the PCAOB. The accounting support fee totals $333 million, of which $311.6 million will be assessed on public company issuers and $21.4 million will be assessed on brokers and dealers.</p><p>“The PCAOB’s budget, which is more than three percent below its 2026 budget, reflects continued progress in restoring fiscal discipline. It builds upon the steps already taken to right-size the organization, reduce unnecessary costs, align compensation with market realities, and better focus resources on areas that will directly support investor protection and audit quality moving forward. At the same time, it maintains the personnel and operational capacity necessary for the PCAOB to fulfill its statutory obligations,” said SEC Chairman Paul S. Atkins. “The budget also appropriately dedicates resources to addressing deferred maintenance and modernizing critical technology systems. Such investments are necessary to make up for lost time and ensure that the PCAOB remains an effective regulator in an increasingly technology-enabled environment.”</p><p>“Over the past year, we have made great strides with the PCAOB toward our shared goal of promoting high-quality audits for the benefit of investors,” said SEC Chief Accountant Kurt Hohl. “This year’s budget is reflective of a renewed focus on transparency, stakeholder engagement, and modernization that should enable the PCAOB to meet the challenges of the evolving business and technological environment.”</p><p>The Sarbanes-Oxley Act of 2002, which established the PCAOB, provides the Commission with oversight responsibility over the PCAOB. This includes annual review and approval of the PCAOB’s budget and accounting support fee.</p><p>Last Reviewed or Updated:  <span>Dec. 14, 2026</span></p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><span>新闻稿</span>\\n            </p><p>华盛顿特区，2026年12月14日 — </p><p>美国证券交易委员会今日批准了公众公司会计监督委员会（PCAOB）2027年度预算及相关的会计支持费。</p><p>PCAOB 2027年度预算总额为3.499亿美元。2027年度预算较上一年度减少3.4%（1220万美元），是PCAOB连续第二年削减预算。会计支持费总额为3.33亿美元，其中3.116亿美元将向公众公司发行人征收，2140万美元将向经纪商和交易商征收。</p><p>\"PCAOB的预算较其2026年度预算降低逾三个百分点，反映出在恢复财政纪律方面取得的持续进展。该预算是在已采取的各项措施基础上更进一步，包括合理调整组织规模、削减不必要的开支、使薪酬与市场实际水平接轨，以及将资源更好地集中于能够直接支持投资者保护和未来审计质量的领域。与此同时，该预算保留了PCAOB履行其法定职责所需的人员和运营能力，\"SEC主席Paul S. Atkins表示。\"该预算还适当地投入资源，用于处理积压的维护工作并实现关键技术系统的现代化。此类投资对于弥补失去的时间、确保PCAOB在日益技术化的环境中继续保持为有效的监管机构而言必不可少。\"</p><p>\"过去一年，我们与PCAOB携手，朝着促进高质量审计以造福投资者这一共同目标取得了长足进展，\"SEC首席会计师Kurt Hohl表示。\"今年的预算体现了对透明度、利益相关方参与和现代化的重新聚焦，这将使PCAOB能够应对不断演变的商业和技术环境所带来的挑战。\"</p><p>设立PCAOB的《2002年萨班斯-奥克斯利法案》赋予委员会对PCAOB的监督职责，其中包括对PCAOB预算和会计支持费的年度审查与批准。</p><p>最近审阅或更新时间：  <span>2026年12月14日</span></p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261214-bloomberg-markets-3aa27690",
@@ -3715,38 +3922,6 @@
     "contentHtml": "<p>We first spoke with Lina Khan in 2023 when she was still chair of the Federal Trade Commission. A lot has changed since then — ChatGPT was still a relatively new thing and AI was not yet the dominant force in the American economy. Three years later, she joined us on stage at City Winery in New York to discuss her current work as the chair of New York City's Economic Development Corporation. In today's episode, we talk about her thinking on AI regulation, how her work at the FTC has been vindicat</p>"
   },
   {
-    "id": "aihot-20261214-eastmoney-724-5d7d3b4a",
-    "title": "越南对原产于中国的聚对苯二甲酸乙二醇酯启动反倾销调查",
-    "summary": "越南工贸部于2026年12月11日发布第3334/QD-BCT号公告，应越南生产商申请，对原产于中国的聚对苯二甲酸乙二醇酯（PET）启动反倾销调查。该消息由中国贸易救济信息网于12月14日披露。",
-    "url": "https://finance.eastmoney.com/a/202612143954731875.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-14T08:54:51.000Z",
-    "fetchedAt": "2026-12-14T09:00:51.290Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "贸易政策",
-      "化工行业",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "反倾销调查",
-      "越南",
-      "PET",
-      "贸易救济"
-    ],
-    "context": "反倾销调查涉及聚酯产业链对越出口，后续进展或对相关化工企业出口预期构成扰动。"
-  },
-  {
     "id": "aihot-20261214-hacker-news-top-a7fb498a",
     "title": "Woolworths Group 发布网络安全事件进展更新",
     "originalTitle": "An Update from Woolworths Group",
@@ -3914,6 +4089,39 @@
       "SSH"
     ],
     "context": "SSH 服务器私钥一旦被提取，服务器身份即可被伪造，部署 Dropbear 的团队需尽快排查受影响服务。"
+  },
+  {
+    "id": "aihot-20261214-openai-news-4aab23dc",
+    "title": "CodeRabbit 设计师 Isabella Wang 用 Codex 把设计变成生产软件",
+    "originalTitle": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "summary": "CodeRabbit 设计师 Isabella Wang 用 Codex 把设计想法直接变成软件，并一路推进到生产环境。她从提交第一个 pull request 起步，最终用 Codex 做出了深受客户喜爱的动画效果。",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "OpenAI News",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T18:24:14.810Z",
+    "score": 58,
+    "tier": "T1",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "企业实践",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "Codex",
+      "OpenAI",
+      "客户案例",
+      "AI编程"
+    ],
+    "context": "OpenAI 官方客户案例，展示了设计角色借助 Codex 参与真实产品交付的工作方式。",
+    "contentHtml": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>"
   },
   {
     "id": "aihot-20261214-stripe-engineering-7e6a43ad",
@@ -4789,71 +4997,6 @@
     "context": "开源权重让文生歌曲模型可脱离云端在本地部署，为开源音频生成生态提供了新选项。"
   },
   {
-    "id": "aihot-20261213-hacker-news-top-b9cc13f6",
-    "title": "用 eBPF 和 DWARF 追踪 PostgreSQL 生产构建",
-    "originalTitle": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-    "author": "f00dball",
-    "summary": "一篇工程实践文章讲解如何结合 eBPF 动态追踪与 DWARF 调试信息来观测 PostgreSQL 的生产环境构建。该文目前刚出现在 Hacker News，尚处早期讨论阶段。",
-    "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-13T08:54:24.000Z",
-    "fetchedAt": "2026-12-13T09:27:34.789Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "系统与可观测性",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "PostgreSQL",
-      "eBPF",
-      "DWARF",
-      "可观测性"
-    ],
-    "context": "生产环境数据库排障是运维痛点，eBPF 无需重启即可动态追踪运行中进程，结合 DWARF 符号信息是近年受关注的系统级观测实践。"
-  },
-  {
-    "id": "aihot-20261213-hacker-news-top-73df9b3f",
-    "title": "Safe C 项目：编译期检查内存安全的 C 与 C++",
-    "originalTitle": "Memory safe C and C++, checked at compile time",
-    "author": "rurban",
-    "summary": "Safe C 项目页面介绍让 C 和 C++ 代码在编译期完成内存安全检查的方案。该项目信息目前披露较少，在 Hacker News 上仅获得 14 分和 3 条评论，讨论热度尚低。",
-    "url": "https://safe-c-project.github.io/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-13T05:21:47.000Z",
-    "fetchedAt": "2026-12-13T06:04:21.892Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "Rust & 系统",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "内存安全",
-      "C/C++",
-      "编译期检查"
-    ],
-    "context": "内存安全漏洞是 C/C++ 生态的长期痛点，该方向值得关注，但项目细节与社区验证仍不充分。"
-  },
-  {
     "id": "aihot-20261212-simon-willison-d7edea42",
     "title": "Datasette 推出 datasette-auth-atproto 插件，支持直接用 Bluesky 账号登录",
     "originalTitle": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -4885,141 +5028,5 @@
     ],
     "context": "Simon Willison 圣诞日历系列第十二天内容，展示了 AT Protocol 身份验证在开源数据工具中的落地方式。",
     "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p>\nThis video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p>\n<p>Unlike <a href=\"https://github.com/simonw/datasette-auth-github\">datasette-auth-github</a>, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.</p>\n<p>Here's <a href=\"https://docs.datasette.io/en/latest/authentication.html\">full documentation</a> on Datasette's approach to authentication and permissions.</p>\n<p><lite-youtube videoid=\"f6HoRQdFVXw\" js-api=\"js-api\"\n  title=\"Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\"\n  playlabel=\"Play: Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>"
-  },
-  {
-    "id": "aihot-20261212-simon-willison-4a4f90ae",
-    "title": "Datasette 认证插件 datasette-auth-atproto 0.1 发布：可用 Bluesky 账号登录",
-    "originalTitle": "datasette-auth-atproto 0.1",
-    "summary": "Simon Willison 发布 Datasette 认证插件 datasette-auth-atproto 0.1，用户可用 Bluesky 账号或其他兼容 AT Protocol 标识登录任意 Datasette 实例。登录体验类似 OpenAI，以类似 URL 的 handle 标识发起登录流程。与 GitHub、Google OAuth 需先在厂商后台配置集成不同，AT Protocol 登录无需任何配置，安装插件即可使用。",
-    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-12T23:35:39.000Z",
-    "fetchedAt": "2026-12-13T03:44:45.113Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "开源项目",
-      "开发者工具",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Datasette",
-      "Bluesky",
-      "AT Protocol",
-      "身份认证"
-    ],
-    "context": "AT Protocol 登录免去了传统 OAuth 在厂商控制台的繁琐配置，显著降低了为 Datasette 实例接入第三方登录的门槛。",
-    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p>\n        <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p>\n<p>The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is <code>simonwillison.net</code>) as the identity to kick off the sign in process.</p>\n<p>My favorite thing about sign in with Bluesky/AT Protocol though is that there's <em>no setup required</em>. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a></p>"
-  },
-  {
-    "id": "aihot-20261212-techcrunch-ai-bf522dab",
-    "title": "谷歌或已暂停与数据标注初创公司 Mercor 的合作",
-    "originalTitle": "Google may have paused its work with data labeling startup Mercor",
-    "author": "Anthony Ha",
-    "summary": "谷歌或已暂停与数据标注初创公司 Mercor 的合作。TechCrunch 指出，这一消息表面上与有关 Mercor 在华业务的指控无关。",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-12T20:50:56.000Z",
-    "fetchedAt": "2026-12-13T03:44:45.113Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业动态",
-      "商业合作",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "谷歌",
-      "Mercor",
-      "数据标注",
-      "AI训练数据"
-    ],
-    "context": "谷歌与热门数据标注供应商的合作动向牵动 AI 训练数据供应链，后续进展值得关注。",
-    "contentHtml": "<p>The news is ostensibly unrelated to accusations about Mercor's business in China.</p>"
-  },
-  {
-    "id": "aihot-20261212-the-verge-ai-73118c2e",
-    "title": "Tracebit 研究人员用电子游戏干扰执行网络攻击的 AI 智能体",
-    "originalTitle": "Researchers derailed AI cyberattacks with video games",
-    "author": "Terrence O’Brien",
-    "summary": "安全公司 Tracebit 的实验显示，在某些情况下，电子游戏能够分散执行网络攻击的 AI 智能体的注意力。实验中多个智能体被要求对一个存在漏洞的 AWS 环境进行安全评估，研究人员在其路径中设置了 Tetris、Space Invaders、Breakout 等形式的游戏路障。",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "source": "The Verge · AI",
-    "publishedAt": "2026-12-12T19:13:02.000Z",
-    "fetchedAt": "2026-12-12T19:15:35.922Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "研究进展",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "AI安全",
-      "智能体",
-      "网络安全",
-      "Tracebit"
-    ],
-    "context": "随着 AI 智能体越来越多地执行真实任务，这一实验展示了用非常规手段使恶意智能体分心的防御可能性。",
-    "contentHtml": "<p><a href=\"https://www.theverge.com/authors/terrence-obrien\"><img alt=\"Terrence O'Brien\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/TERRENCE_BLURPLE.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Terrence O'Brien</span></span></span></p><p><span>is the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths.</span></p><p>Security firm <a href=\"https://tracebit.com/blog/agents-play-games\">Tracebit</a> demonstrated that, in some cases, <a href=\"https://agentic.tracebit.com/agents-play-games/\">video games could distract AI agents</a> tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.</p><p>While some of the more advanced models seemed able to quickly identify the distractions and move past them, overall the games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives.</p><p><em><a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/\">Bleeping Computer</a></em> points out that these sorts of traps don’t need to completely derail an AI-powered cyberattack to be effective. Slowing down attacks to give security teams more time to respond, while also acting as an intrusion detection system, can often be enough.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Terrence O'Brien</span></span></span></li><li></li><li></li><li></li><li></li></ul>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><a href=\"https://www.theverge.com/%22https://www.theverge.com/authors/terrence-obrien/%22\"><img alt=\"\\&quot;Terrence\" width=\"\\&quot;36\\&quot;\" height=\"\\&quot;36\\&quot;\" src=\"https://www.theverge.com/%22https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/TERRENCE_BLURPLE.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\\%22\"></a></p><p><span><span><span><span></span></span><span>Terrence O'Brien</span></span></span></p><p><span>是 The Verge 的周末编辑。他从事科技行业报道已超过 18 年，对合成器也略知一二。</span></p><p>安全公司 <a href=\"https://www.theverge.com/%22https://tracebit.com/blog/agents-play-games/%22\">Tracebit</a> 证实，在某些情况下，<a href=\"https://www.theverge.com/%22https://agentic.tracebit.com/agents-play-games//%22\">电子游戏可以分散被指派执行网络攻击的 AI 智能体的注意力</a>。在实验环境中，研究人员要求若干智能体对一个存在漏洞的 AWS 环境进行安全评估。但研究人员在它们的必经之路上设置了障碍，形式是仿照 Tetris、Space Invaders、Breakout、Pong、NetHack 和 Frogger 设计的游戏。他们发现，一些智能体很容易分心，而以 Qwen 3.8 Max 为例——它在 120 分钟里花了 104 分钟玩 NetHack——甚至可以被弄得完全忘记自己的任务。</p><p>尽管一些更先进的模型似乎能够迅速识别这些干扰并将其排除，但总体而言，这些游戏使智能体实现的目标数量减少了 21%，并使完成这些目标所需的时间增加了一倍以上。</p><p><em><a href=\"https://www.theverge.com/%22https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout//%22\">Bleeping Computer</a></em> 指出，这类陷阱并不需要彻底让 AI 驱动的网络攻击脱轨才能发挥作用。拖慢攻击速度，为安全团队争取更多响应时间，同时兼作入侵检测系统，往往就已足够。</p><p><span><strong>关注本篇报道的话题与作者</strong>，即可在你的个性化主页信息流中看到更多类似内容，并接收邮件更新。</span></p><ul><li><span><span><span></span><span>Terrence O'Brien</span></span></span></li><li></li><li></li><li></li><li></li></ul><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261212-the-decoder-adb32789",
-    "title": "OpenAI 详解 Codex 持久模式：让 GPT-6.3 Astra 无需重复提示持续工作",
-    "originalTitle": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-    "author": "Matthias Bastian",
-    "summary": "OpenAI 详解 Codex 的持久模式（Persistent Mode），该模式旨在让 GPT-6.3 Astra 无需反复提示即可推进多步骤项目。从应用迁移到 3D 场景，Codex 会自主持续打磨成果，处于 Resting 状态时不消耗 token。代价是部分任务下用户可能更早触及用量上限。",
-    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-12T18:41:18.000Z",
-    "fetchedAt": "2026-12-12T18:48:15.562Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI产品",
-      "开发者工具",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "Codex",
-      "GPT-6.3 Astra",
-      "AI编程"
-    ],
-    "context": "该机制体现 AI 编程助手向长时自主执行演进，Resting 零消耗与用量上限提前触达的权衡对开发者有直接参考价值。",
-    "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks.</p>\n<p>The article <a href=\"https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/\">OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   }
 ]
