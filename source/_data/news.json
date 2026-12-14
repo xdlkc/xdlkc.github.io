@@ -575,6 +575,40 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>字节跳动表示，Seed3D 3.0 可生成高达 4K 几何精度和 8K 纹理的 3D 对象，适用于工业设计和物理仿真等生产工作流程。</strong>用户可以从五个细节层级中选择，从初始设计到适合 3D 打印的模型，并可使用一至六张参考图像来控制物体的形状、颜色和图案。该模型还能生成对光线做出逼真响应的材质。在对 120 名专业人士进行的内部测试中，<a href=\"https://the-decoder.com/%22https://seed.bytedance.com/zh/seed3d_3_0/%22\">字节跳动发现</a>，Seed3D 3.0 在几何和纹理两方面均优于其测试的其他模型。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>据字节跳动介绍，Seed3D 3.0 会将复杂物体拆分为多个部件，每个部件都具有水密表面。你可以单独编辑每个部件，并将其精确地放回原位。这使得系统能够利用 AI 智能体添加质量、摩擦力和关节，生成可直接用于机器人测试的仿真模型。字节跳动表示，Seed3D 3.0 在处理人脸、极小的文字以及低多边形数量的模型时仍有困难。该公司正在开发一项生成简单模型的功能。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/seedance_robot_sim.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>你可以<a href=\"https://the-decoder.com/%22https://jimeng.jianying.com/ai-tool/home/%22\">在字节跳动的即梦（Jimeng）平台上试用 Seed3D 3.0</a>。字节跳动未公布官方价格，也未提及自有 API。据 ai.lennonsoft.com 称，<a href=\"https://the-decoder.com/%22https://ai.lennonsoft.com/flash/ai-flash-20261214-bytedance-seed3d-3-0//%22\">字节跳动云平台火山引擎（Volcengine）上的 API 已在计划之中</a>。<a href=\"https://the-decoder.com/%22https://docs.scenario.com/get-started/generation/3d-model-generation/3d-model-generation-bytedance/%22\">Scenario 等第三方服务商已提供 Seed3D 3.0 的 API 接入</a>。</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261214-mit-tech-review-ai-227ddda6",
+    "title": "MIT Technology Review 特稿解析 AI 克隆经济",
+    "originalTitle": "The AI clone economy",
+    "author": "James O'Donnell",
+    "summary": "MIT Technology Review 刊出特稿《The AI clone economy》，探讨 AI 克隆经济现象。文章以作者十月与新泽西州半退休肾科医生 Brian Michel 的一次通话为案例切入，原载于其 AI 周报 The Algorithm。",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "source": "MIT Technology Review · AI",
+    "publishedAt": "2026-12-14T18:07:49.000Z",
+    "fetchedAt": "2026-12-14T20:13:02.260Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI伦理与社会",
+      "行业观察",
+      "研究",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI克隆经济",
+      "MIT Technology Review",
+      "深度特稿",
+      "The Algorithm"
+    ],
+    "context": "该文出自 MIT Technology Review 的 AI 周报 The Algorithm，从普通人案例切入观察 AI 克隆现象。",
+    "contentHtml": "<p class=\"wp-block-paragraph\"><em>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, </em><a href=\"https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/\"><em>sign up here</em></a><em>.</em></p>\n\n\n\n<p class=\"wp-block-paragraph\">In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The company paying Michel to do so is a startup called Brox, which has brought on more than a thousand doctors like him. The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000). It uses their answers to create an AI “clone” of each physician. Then the startup charges pharmaceutical companies to interview these clones for market research; they are less expensive and more accessible to interview than the physicians themselves.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In my <a href=\"https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/\">story</a>, published today, I wrote that this is more than just a side hustle for doctors. It’s part of a burgeoning wave of startups trying to simulate the preferences and behavior of real people with AI and then charging companies to ask those clones about everything from who you’ll vote for to what whiskey you’ll buy. </p>\n\n\n\n<p class=\"wp-block-paragraph\">If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture. But my call with the kidney doctor left me wondering: What if we are more predictable than we think?</p>\n\n\n\n<p class=\"wp-block-paragraph\">As I point out in the piece, these clones are only useful if they actually answer like the doctors they’re based on. If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research. </p>\n\n\n\n<p class=\"wp-block-paragraph\">So how much can a few hours of AI-led interviews really capture about us? When I asked Michel and other doctors training clones through Brox, I expected them to say their clones were dumbed-down facsimiles that got many of their views wrong. This was not the case. One doctor told me the summary the clone generated of her views was so accurate that she has included it in job applications when asked to describe her outlook on medicine. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Measuring how faithfully the clones reflect their human counterparts is tricky. Brox says its clone answers are 87% accurate in matching how the real people respond to the same questions. It’s an internal study, but the results resemble what’s been found elsewhere. In 2024—when AI was considerably less sophisticated—I wrote about researchers from Stanford and Google DeepMind who <a href=\"https://www.technologyreview.com/2024/11/20/1107100/ai-can-now-create-a-replica-of-your-personality/\">found that</a> a couple of hours of interviews could accurately replicate someone’s personality in an AI model (some of those researchers went on to spin the work into the startup Simile, recently <a href=\"https://techcrunch.com/2026/07/30/synthetic-user-startup-simile-raises-200m-at-2b-valuation-5-months-after-100m-series-a/\">valued</a> at $2 billion).</p>\n\n\n\n<p class=\"wp-block-paragraph\">I think most of us would be deflated if we learned that our judgment and values could be surmised by AI with such little information. But there’s another way of looking at it that might make you feel even less special.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some studies have found that these clones are often little more accurate than an AI model that has never interviewed you but knows a few basic things about you: your gender, your occupation, where you live. Your views may stray from those of the groups you belong to less often than you think.</p>\n\n\n\n<p class=\"wp-block-paragraph\">To be clear, the questions used to test these clones can be fairly basic (the Stanford research tested things like personality traits and happiness levels, not our deepest moral convictions). But if digital twins really are good at predicting our views, there are two possibilities: Either it takes only a couple of hours to learn what makes us distinct, or there’s remarkably little about us that’s distinct to begin with. Which one’s worse?</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are reasons to be skeptical this effect is as powerful as the startups hope, though. For one, if it were so easy for AI to learn how we think, we might see progress toward AI that can judge as effectively as humans. Instead, agentic AI still <a href=\"https://metr.org/blog/2026-11-20-q4-2026-capability-update\">lags behind</a> human experts on things where human judgment is important, like designing a scientific experiment or spotting flaws in an argument.</p>\n\n\n\n<p class=\"wp-block-paragraph\">So what’s ahead? AI clones for market research represent the moneymaking opportunity startups are pursuing now. But when I talk to the people building this technology, their loftier goal is a system where all of us train a clone that “thinks” like us and can go off and do things like negotiate on our behalf or make decisions in our work, maintaining our particular values and judgment. </p>\n\n\n\n<p class=\"wp-block-paragraph\">That would be one way to chip away at the so-called alignment problem, which is about both <em>how</em> you get an AI model to behave in particular ways and <em>which</em> values you want it to reflect. The appeal of clones, in the eyes of their boosters, is that rather than settling on one set of values for AI, you could accommodate many.</p>\n\n\n\n<p class=\"wp-block-paragraph\">But there are some things we can broadly agree on: We’d rather AI didn’t hack websites or break our <a href=\"https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away\">cryptography</a>, for example. Until we get better at aligning AI with the values we share across society, aligning it with our individual ones might have to wait.</p>"
+  },
+  {
     "id": "aihot-20261214-bloomberg-markets-74963f26",
     "title": "IMF称津巴布韦在工作人员监测计划下表现强劲",
     "originalTitle": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong",
@@ -4864,41 +4898,6 @@
     ],
     "context": "在 AI slop 垃圾内容泛滥之际，这类视频背后潜藏的政治符号与意识形态信号值得关注。",
     "contentHtml": "<p>These videos echo Viking-inspired imagery that lingers around far-right political movements.</p>"
-  },
-  {
-    "id": "aihot-20261213-the-decoder-63ea1ef4",
-    "title": "英伟达 Nanolize 用 AI 智能体从零重构臃肿代码库",
-    "originalTitle": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-    "author": "Jonathan Kemper",
-    "summary": "Nvidia Research 推出 Nanolize 方法，利用 AI 智能体从零重构开源项目，平均减少 45% 到 59% 的代码量且保留完整功能。该方法通过防火墙将写代码与设计测试的智能体隔离，防止 AI 钻测试空子，代码已在 GitHub 开源。",
-    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-13T15:08:42.000Z",
-    "fetchedAt": "2026-12-13T15:10:21.984Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI研究",
-      "AI Agent",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "英伟达",
-      "Nanolize",
-      "AI智能体",
-      "代码重构"
-    ],
-    "context": "大幅削减代码量且功能完整的重构结果，为 AI 智能体自动化软件开发提供了新思路。",
-    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png\" alt=\"Image description\"></p><p><span>Nano Banana Pro prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>Nvidia wants coding agents to rewrite bloated software from scratch and cut the amount of code by an average of 45 to 59 percent. To do that, it keeps the agent that writes the code strictly separate from the one that designs the tests.</strong></p><p>Many software projects have grown over the years, accumulating optional features, compatibility layers, and helper functions scattered across the codebase. AI-generated code is speeding up that growth, a team at Nvidia Research writes.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png/%22\" alt=\"\\&quot;Image\"></p><p><span>Nano Banana Pro，提示词来自 THE DECODER</span></p><p><strong>Nvidia 希望编程智能体从头重写臃肿的软件，将代码量平均削减 45% 至 59%。为此，它让编写代码的智能体与设计测试的智能体严格分离。</strong></p><p>许多软件项目历经多年不断膨胀，积累了散布在代码库各处的可选功能、兼容层和辅助函数。Nvidia Research 团队写道，AI 生成的代码正在加速这种膨胀。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261213-hacker-news-top-a503e6f4",
