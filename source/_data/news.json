@@ -232,6 +232,41 @@
     "contentHtml": "<p>In a year when an unexpected Middle East war, an oil shock and the artificial intelligence boom sent routs and rebounds racing through the US stock market, it was the most nimble Wall Street forecasters who came out on top.</p>"
   },
   {
+    "id": "aihot-20261214-mit-tech-review-ai-7b51ffcd",
+    "title": "医生正以每小时500美元的报酬打造自己的AI分身",
+    "originalTitle": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "author": "James O'Donnell",
+    "summary": "一批初创公司付费采访医生，把他们的诊疗与用药思路复刻成AI克隆分身，供药企替代真实医生做市场调研。医生每小时可获得500美元报酬。药企目前每年为这类处方行为调研向医生支付数十亿美元，初创公司押注AI分身是更便宜、更快的替代方案。",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "source": "MIT Technology Review · AI",
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "fetchedAt": "2026-12-14T10:46:52.546Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "医疗健康",
+      "研究",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI分身",
+      "医疗AI",
+      "药企调研",
+      "初创公司"
+    ],
+    "context": "用AI分身替代真人专家访谈，折射出AI商业落地正渗入医疗与药企调研环节。",
+    "contentHtml": "<p>Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.</p><p>The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would. Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s.</p><p>It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment. The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions. And that turns out to be exceedingly difficult to answer.&nbsp;</p><p>For doctors, though, the rise of these startups has created a new side hustle.&nbsp;</p><p>Brox, one of these startups, has brought more than 1,000 physicians on board. Most of them are either oncologists, who can make around $3,000 each for training a clone, or dermatologists, who make slightly less. It counts Pfizer among its pharmaceutical clients and charges companies $2 million a year for its highest tier of access to the clones. (They have access to clones of patients, too, including vaccine skeptics and migraine sufferers.)</p><p>“We built the company to effectively do super-rapid market research,” says Hamish Brocklebank, the company’s cofounder and CEO. In the most optimistic scenario, that would mean drug companies get better at developing medicines that meet patients’ needs, not just better at persuading doctors to prescribe them. Whether it works depends precisely on how much the AI clones reflect the preferences of the real people who trained them.&nbsp;</p><p>Brian Michel, a doctor in New Jersey who has specialized in kidney issues for more than 30 years, now practices part-time in nursing homes and spends some of his newfound free time training an AI clone of himself for Brox.&nbsp;</p><p>After an initial hourlong interview with humans, Michel switched to phone conversations with an AI agent to train the clone. He enjoyed it. They spoke broadly about his outlook on medicine, but also about specific research in nephrology that left Michel impressed with how accurately the AI model could talk about the field.&nbsp;</p><p>“It’s like talking to a very intelligent person,” he says—one that seemed smarter than some of the human doctors he’s worked with. He’s also enjoyed talking to the AI more than speaking to the human reps from pharma companies that have paid him for market research in the past.&nbsp;</p><p>Michel says he earned around $400 for his initial call with the company and has continued to get paid as he trains his clone, bringing his total earnings to about $700 thus far.&nbsp;</p><p>Brox and other such startups are not only focused on doctors. The idea is to create digital twins of all sorts of consumers and charge companies for access. Listen Labs, recently acquired by Salesforce for a rumored $2 billion, works with Levi’s and Sweetgreen. Simile, started by several researchers at Stanford, also hit a $2 billion valuation this year and works with whiskey brands and pollsters. Beyond pharma, Brox is paying everyone from anime fans to billionaires to train clones of themselves.</p><p>Brocklebank is betting that he doesn’t necessarily need thousands of clones to build a sizable sample of an entire medical specialty. There are more than 10,000 dermatologists in the US, for example, but only about half are of interest to Brox (\"Not to be critical,\" Brocklebank says, but the rest are doing “Botox and nothing else”). With about 400 dermatologist clones, Brox has one for every 12 dermatologists it’s targeting.</p><p>Other audiences are much more niche. Brox has one audience made up of oncologists who focus on treatment for metastatic colorectal cancer once it has progressed to other parts of the body. Brocklebank says there are about 2,500 such doctors in the US, 42 of whom have created clones with the company.</p><p>Olivier Toubia, a professor at Columbia Business School, has been studying the accuracy of such digital twins while watching a cascade of venture capital money flow into the space. “The wow factor is there,” he says: “At the tip of your finger, to be able to talk to a clone of a doctor who would be impossible to reach otherwise—it’s very empowering.”</p><p>But those benefits may be illusory. Here’s why: The large language models powering these digital twins have already been trained on vast amounts of data. If a clone gives the same answer as its real-life counterpart, it’s difficult to know whether it learned something distinctive about that particular doctor through their interviews or simply drew on what it already knew about how doctors tend to think.</p><p>Toubia has <a href=\"https://pubsonline.informs.org/doi/full/10.1287/mksc.2025.0262\">studied this</a>. He created 2,000 digital twins and quizzed both the clones and the real people they were based on. While the answers were accurate, he says, they weren’t much more accurate than the answers from a general AI model that was fed some basic demographic data.</p><p>\"It was a bit underwhelming,\" Toubia says. But certain tweaks could make the clones more accurate; conducting interviews with AI agents instead of people, for example, produced clones that better reflected the real individuals.</p><p>Brocklebank says when you compare the Brox clones' answers with those offered by their real human counterparts, the clones have an 87% accuracy rate, versus a generic AI baseline of 48%. He says each answer a clone gives comes with a grade indicating how closely it’s grounded in what the real person said during interviews. (The distinction between real and synthetic responses, though, gets blurry: Reports generated during our demonstration looked much like traditional market research documents, complete with quotes attributed to digital twins that no doctor had actually uttered.)</p><p>The viability of clones for market research is still in early stages, but Toubia guesses that even poorer-performing ones might become popular.</p><p>“I think some people are just under so much pressure to do something to be able to show you’re ’AI-forward,’” he says. The appeal, then, is simply being able to say, “I’ve done some research. I have some numbers. Here’s a slide.”</p><p>“That’s the cynical view,” he adds.</p><p>And it turns out drug companies aren’t the only ones interested in interviewing the clones. Many of the doctors who have trained them for Brox are keen to chat with their own digital counterparts too. One told me her clone produced such a faithful summary of her medical practice that she’s used it in job applications. Michel, the kidney doctor in New Jersey, had only just learned that he could interview his clone. “I’d like to try that,” he told me. </p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>制药公司每年花费数十亿美元请医生做市场调研，试图理解他们为什么那样开处方，但一批初创公司正在押注：制药公司会尝试一种更便宜、更快捷的方式——付费访谈这些医生的 AI 克隆，而不是医生本人。</p><p>\", \"</p><p>这些初创公司访谈各专科的医生，了解他们如何做决策，比如如何在疗效与副作用之间权衡。他们用这些回答来训练 AI 模型，使其回应方式与每一位医生本人如出一辙。制药公司随后可以付费向这些克隆进行问卷调查——克隆比医生本人更便宜、也更容易接触到——调查内容涵盖从偏好的癌症疗法到 GLP-1 处方习惯等方方面面。</p><p>\", \"</p><p>这是一个蓬勃发展的新兴行业的一部分，该行业围绕利用 AI 模拟人群和个体以用于研究目的而建立，Simile 和 Aaru</p>"
+  },
+  {
     "id": "aihot-20261214-bloomberg-markets-dd798752",
     "title": "港交所3月推出港元兑离岸人民币期货",
     "originalTitle": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
@@ -4971,38 +5006,5 @@
     ],
     "context": "知名自动驾驶公司 Zoox 联合创始人二次创业切入配送机器人赛道，免配送费的商业模式是其差异化亮点。",
     "contentHtml": "<p>Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.</p>"
-  },
-  {
-    "id": "aihot-20261211-simon-willison-5b2f2e99",
-    "title": "Simon Willison 演示为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询",
-    "originalTitle": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-    "summary": "Simon Willison 在 Advent 系列第 11 天发布视频，演示 datasette-graphql 插件如何为 Datasette 提供 GraphQL 端点，直接对 SQLite 数据运行 GraphQL 查询。该插件最新版本已支持 Datasette Agent，可获得 AI 辅助构建 GraphQL 查询；视频中新的 GPT-6.3 Astra 还为他误写成的反规范化 pelican 数据想出创造性解决办法。",
-    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-11T23:52:35.000Z",
-    "fetchedAt": "2026-12-12T09:19:47.513Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "工程实践",
-      "开发工具",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Datasette",
-      "GraphQL",
-      "SQLite",
-      "Datasette Agent"
-    ],
-    "context": "Advent 日历系列第 11 天内容，展示了 AI 辅助数据查询的实际工程用法。",
-    "contentHtml": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p>\nThe <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p>\n<p>The <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">latest release</a> of that plugin adds support for <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, so you can get AI assistance constructing your GraphQL queries.</p>\n<p>This video demonstrates <code>datasette-graphql</code> and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.</p>\n<p><lite-youtube videoid=\"3t8vW4eu6eM\" js-api=\"js-api\"\n  title=\"Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\"\n  playlabel=\"Play: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/graphql\">graphql</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>"
   }
 ]
