@@ -10,7 +10,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 119.3,
+    "heatScore": 118.1,
     "sourceCount": 2,
     "latestAt": "2026-12-14T18:52:49.000Z",
     "summary": "Google 将 Gemini 打造为可自主行动的日常助手，新 Gemini 智能体把提问、计划和后台任务整合进一段持续对话，能连接 Google 应用并每天早上主动报到。该智能体首批在四个国家推出，Gemini 4 Live 则以 70 多种语言面向全球上线。",
@@ -44,7 +44,7 @@
       "大宗商品",
       "美股"
     ],
-    "heatScore": 105.6,
+    "heatScore": 104.6,
     "sourceCount": 2,
     "latestAt": "2026-12-14T17:05:36.000Z",
     "summary": "欧洲天然气价格跌破每兆瓦时70欧元，为本供暖季以来首次。此前市场持续笼罩在新一轮能源危机的担忧之中，此次回落构成明显反转。",
@@ -78,7 +78,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 87.1,
+    "heatScore": 86.2,
     "sourceCount": 1,
     "latestAt": "2026-12-14T19:00:00.000Z",
     "summary": "OpenAI 正在为 ChatGPT 的 macOS 桌面应用推出重大升级，名为 Skydive 的更快操控界面可自动操控电脑完成任务，官方称其用时仅为人类所需时间的一小部分。Skydive 由 OpenAI 新的 GPT-6.1 Terra 模型驱动，能够点击操作各类应用程序。",
@@ -104,7 +104,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 86.3,
+    "heatScore": 85.5,
     "sourceCount": 1,
     "latestAt": "2026-12-14T18:23:56.000Z",
     "summary": "美国总统特朗普周一在其佛罗里达度假村为G20峰会揭幕，现场欢迎习近平、高市早苗、莫迪等多国领导人到场。开幕即汇聚中美日印等主要经济体领导人。",
@@ -138,7 +138,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 81.4,
+    "heatScore": 80.6,
     "sourceCount": 1,
     "latestAt": "2026-12-14T19:02:44.000Z",
     "summary": "OpenAI 发布了名为 Skydive 的新项目，通过官网 Meet Skydive 页面进行介绍。该消息登上 Hacker News 首页，获 157 分与 105 条评论，引发社区讨论。",
@@ -164,7 +164,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 80.5,
+    "heatScore": 79.7,
     "sourceCount": 1,
     "latestAt": "2026-12-14T18:11:14.000Z",
     "summary": "字节跳动 Seed3D 3.0 可生成具备 4K 几何精度与 8K 纹理的 3D 物体，用户可在五档精度中选择，适用从设计草图到 3D 打印的各类任务。系统还能将复杂物体拆分为可单独编辑的部件，并生成用于机器人测试的仿真模型。",
@@ -180,8 +180,34 @@
     ]
   },
   {
-    "id": "hot-7dff9da7",
+    "id": "hot-aa582b06",
     "rank": 7,
+    "title": "AWS Quick 从试点到生产：企业级规模化部署需要做什么",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "企业AI落地",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 78.2,
+    "sourceCount": 1,
+    "latestAt": "2026-12-14T20:02:11.000Z",
+    "summary": "AWS 官方博客总结将 AWS Quick 从试点推进到企业级规模生产的部署经验，提炼为 Govern、Integrate、Enable、Measure 四个维度。文章指出试点成功后进入生产阶段将面对更多用户、更多数据以及对安全与实际效果更高期望的挑战，这套框架可在每个新团队或新用例落地时复用。",
+    "items": [
+      {
+        "id": "aihot-20261214-aws-ml-e57884e5",
+        "title": "AWS Quick 从试点到生产：企业级规模化部署需要做什么",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-14T20:02:11.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+        "score": 74
+      }
+    ]
+  },
+  {
+    "id": "hot-7dff9da7",
+    "rank": 8,
     "title": "苹果表示 Siri Recap 和 Live Rewind 不会随最新软件更新发布",
     "industry": "AI",
     "topics": [
@@ -190,7 +216,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 78.4,
+    "heatScore": 77.7,
     "sourceCount": 1,
     "latestAt": "2026-12-14T19:32:28.000Z",
     "summary": "苹果宣布 Siri Recap 和 Live Rewind 两项功能将不会随其最新软件更新一同推出。苹果称仍在持续打磨 Audio Intelligence 功能，同时在各类应用和设备中推出新的 Siri AI 工具。",
@@ -206,8 +232,34 @@
     ]
   },
   {
+    "id": "hot-6a295ea3",
+    "rank": 9,
+    "title": "AWS re:Invent 2026 回顾：用 Amazon Bedrock、AgentCore 与 Strands 控制 AI 成本并治理智能体集群",
+    "industry": "AI",
+    "topics": [
+      "AI 基础设施",
+      "智能体",
+      "工程实践",
+      "基础设施"
+    ],
+    "heatScore": 77.6,
+    "sourceCount": 1,
+    "latestAt": "2026-12-14T18:44:07.000Z",
+    "summary": "AWS 发布 re:Invent 2026 回顾，梳理 Amazon Bedrock、Amazon Bedrock AgentCore 与 Strands Agents 上围绕智能体的多项新发布，核心聚焦 AI 成本控制与智能体集群治理。这些能力支持让智能体在企业业务系统中执行操作，并可灵活选择构建与运行智能体的位置。",
+    "items": [
+      {
+        "id": "aihot-20261214-aws-ml-de4d1791",
+        "title": "AWS re:Invent 2026 回顾：用 Amazon Bedrock、AgentCore 与 Strands 控制 AI 成本并治理智能体集群",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-14T18:44:07.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+        "score": 78
+      }
+    ]
+  },
+  {
     "id": "hot-67374d91",
-    "rank": 8,
+    "rank": 10,
     "title": "免费版 Gemini Agent 今日开始在 Gemini 应用中推出",
     "industry": "AI",
     "topics": [
@@ -216,7 +268,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 78.4,
+    "heatScore": 77.6,
     "sourceCount": 1,
     "latestAt": "2026-12-14T17:00:04.000Z",
     "summary": "免费版 Gemini Agent 今日开始在 Gemini 应用中推出，用户无需付费即可使用该智能体功能。该 Agent 跨手机、网页、macOS 和 Windows 端运行在同一个连续对话中，多设备切换时体验保持连贯。",
@@ -233,7 +285,7 @@
   },
   {
     "id": "hot-46503aee",
-    "rank": 9,
+    "rank": 11,
     "title": "Google 新 Gemini agent 上线，对标 Muse 与 Instinct",
     "industry": "AI",
     "topics": [
@@ -242,7 +294,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 78.4,
+    "heatScore": 77.6,
     "sourceCount": 1,
     "latestAt": "2026-12-14T17:00:00.000Z",
     "summary": "Google 将新 Gemini agent 开放给美国、加拿大、澳大利亚和韩国的用户。该 agent 直接对标 Muse 与 Instinct，是 Google 在智能体赛道的新产品动作。",
@@ -259,7 +311,7 @@
   },
   {
     "id": "hot-c5689b30",
-    "rank": 10,
+    "rank": 12,
     "title": "美国网络安全公司 Kryptos Logic 被曝为 Predator 间谍软件提供代码",
     "industry": "工程与开源",
     "topics": [
@@ -268,7 +320,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 77.9,
+    "heatScore": 77.1,
     "sourceCount": 1,
     "latestAt": "2026-12-14T17:30:31.000Z",
     "summary": "Lighthouse Reports 的调查发现，美国网络安全公司 Kryptos Logic 提供的代码被用于驱动 Predator 间谍软件。该报道发布于其 Hidden Exploits 调查专题，揭示了这家安全公司与间谍软件之间的代码供应关系。",
@@ -285,7 +337,7 @@
   },
   {
     "id": "hot-bcfd2944",
-    "rank": 11,
+    "rank": 13,
     "title": "苹果发布 iOS 27.3，扩展 Siri AI 能力",
     "industry": "AI",
     "topics": [
@@ -294,7 +346,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 76.8,
+    "heatScore": 76,
     "sourceCount": 1,
     "latestAt": "2026-12-14T18:32:19.000Z",
     "summary": "苹果正式发布 iOS 27.3，为 Siri AI 带来扩展功能，同时更新了 iPhone 上的 Safari、健康和 Apple TV 应用。这是苹果 9 月随 iOS 27 推出 Siri AI 大改版后的又一次重大软件更新，据彭博社报道，后续 iOS 还将迎来更侧重多任务的更大更新。",
@@ -311,7 +363,7 @@
   },
   {
     "id": "hot-6f14434c",
-    "rank": 12,
+    "rank": 14,
     "title": "沙特就采购至多48架F-35与美国达成一致，将与洛克希德·马丁洽谈签署合同",
     "industry": "金融与政策",
     "topics": [
@@ -320,7 +372,7 @@
       "地缘政治",
       "宏观"
     ],
-    "heatScore": 75.9,
+    "heatScore": 75.1,
     "sourceCount": 1,
     "latestAt": "2026-12-14T15:53:29.000Z",
     "summary": "沙特与美国已就沙特采购至多48架F-35战斗机达成一致，下一步将与洛克希德·马丁开始谈判以签署正式合同。据三位知情人士透露，这笔F-35首次出售给沙特的合同金额最高可达243亿美元。",
@@ -337,7 +389,7 @@
   },
   {
     "id": "hot-b3a4aa59",
-    "rank": 13,
+    "rank": 15,
     "title": "谷歌 Gemini AI 迎来类 Muse 的智能体化改版",
     "industry": "AI",
     "topics": [
@@ -346,7 +398,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 75.6,
+    "heatScore": 74.9,
     "sourceCount": 1,
     "latestAt": "2026-12-14T17:00:00.000Z",
     "summary": "谷歌正在对 Gemini 进行大幅改版，使其外观与工作方式更接近 Meta Muse 这类热门 AI 智能体。今年早些时候谷歌曾凭 Gemini Spark 在智能体领域领先 Meta，但该功能最初仅面向 AI Ultra 套餐开放，此番升级带有追赶意味。",
@@ -363,7 +415,7 @@
   },
   {
     "id": "hot-2093d913",
-    "rank": 14,
+    "rank": 16,
     "title": "习近平将出席二十国集团领导人第二十一次峰会",
     "industry": "金融与政策",
     "topics": [
@@ -372,7 +424,7 @@
       "A股",
       "市场政策"
     ],
-    "heatScore": 75.1,
+    "heatScore": 74.3,
     "sourceCount": 1,
     "latestAt": "2026-12-14T14:48:21.000Z",
     "summary": "国家主席习近平将于当地时间12月14日上午在美国迈阿密出席二十国集团领导人第二十一次峰会。该消息由央视发布。二十国集团峰会是全球主要经济体协调宏观经济政策的重要场合，中方最高层出席动向备受市场关注。",
@@ -389,7 +441,7 @@
   },
   {
     "id": "hot-3acb537a",
-    "rank": 15,
+    "rank": 17,
     "title": "谷歌推出AI代理Gemini Agent",
     "industry": "金融与政策",
     "topics": [
@@ -398,7 +450,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 74.8,
+    "heatScore": 74.1,
     "sourceCount": 1,
     "latestAt": "2026-12-14T17:08:44.000Z",
     "summary": "谷歌推出新AI代理Gemini Agent，为其面向消费者和企业的代理型产品阵容再添一员。该产品旨在挑战Instinct和Muse。",
@@ -415,7 +467,7 @@
   },
   {
     "id": "hot-f136408c",
-    "rank": 16,
+    "rank": 18,
     "title": "出版商称 Meta 策划 \"Project Vellum\" 行动扫描数百万册图书训练 AI",
     "industry": "AI",
     "topics": [
@@ -424,7 +476,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 74.4,
+    "heatScore": 73.7,
     "sourceCount": 1,
     "latestAt": "2026-12-14T15:27:04.000Z",
     "summary": "出版商在针对 Meta 的版权诉讼中披露的内部文件显示，Meta 曾策划名为 \"Project Vellum\" 的行动，购买数百万册实体书并用工业扫描仪扫描，用于训练 AI 模型。据 Politico 报道，此举意在规避图书盗版争议，扫描过程可能导致这些图书损毁。",
@@ -441,7 +493,7 @@
   },
   {
     "id": "hot-78a48349",
-    "rank": 17,
+    "rank": 19,
     "title": "苹果推迟发布 Siri Recap 与 Live Rewind 两项功能",
     "industry": "AI",
     "topics": [
@@ -450,7 +502,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 73.9,
+    "heatScore": 73.2,
     "sourceCount": 1,
     "latestAt": "2026-12-14T18:16:12.000Z",
     "summary": "苹果宣布推迟 Siri Recap 和 Live Rewind 两项功能的公开发布，称将继续完善并回应客户与更广泛社区的反馈。这两项功能原本可让 Apple Watch Series 12 和 Ultra 4 变成全天候监听设备。",
@@ -467,7 +519,7 @@
   },
   {
     "id": "hot-02d95046",
-    "rank": 18,
+    "rank": 20,
     "title": "华尔街自律监管机构就微型股IPO警告券商经纪商",
     "industry": "金融与政策",
     "topics": [
@@ -475,7 +527,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 73.7,
+    "heatScore": 73,
     "sourceCount": 1,
     "latestAt": "2026-12-14T17:24:15.000Z",
     "summary": "华尔街行业自律监管机构发布报告，警告协助小型外国公司在美股上市的券商经纪商需确保适当监督、加强尽职调查并收紧反洗钱控制。该警告聚焦微型股IPO业务，要求相关中介机构强化合规把关。",
@@ -487,58 +539,6 @@
         "publishedAt": "2026-12-14T17:24:15.000Z",
         "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo",
         "score": 75
-      }
-    ]
-  },
-  {
-    "id": "hot-e64372b7",
-    "rank": 19,
-    "title": "微软研究院：小幅模型编辑可移除 AI 拒答行为，训练型防御仍有效",
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "模型研究",
-      "研究",
-      "Agent 智能体"
-    ],
-    "heatScore": 73.5,
-    "sourceCount": 1,
-    "latestAt": "2026-12-14T17:01:03.000Z",
-    "summary": "微软研究院发现，小规模模型编辑即可移除 AI 的拒答行为，其新方法 Sparbliterate 比已有测试方案更有效，但训练型防御 Fool's Gold 对其仍然有效。Fool's Gold 通过让有害 AI 回答变得不可靠来起作用，表明即使拒答失效，AI 安全防护仍可保持韧性。",
-    "items": [
-      {
-        "id": "aihot-20261214-microsoft-research-bd17b2f9",
-        "title": "微软研究院：小幅模型编辑可移除 AI 拒答行为，训练型防御仍有效",
-        "source": "Microsoft Research",
-        "publishedAt": "2026-12-14T17:01:03.000Z",
-        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-        "score": 76
-      }
-    ]
-  },
-  {
-    "id": "hot-ca059e0a",
-    "rank": 20,
-    "title": "DeepSeek V4.1-Flash-1214 更新：并行工具调用加速智能体，扩展计算机控制",
-    "industry": "AI",
-    "topics": [
-      "模型更新",
-      "智能体",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "heatScore": 72.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-14T16:07:19.000Z",
-    "summary": "DeepSeek 更新 V4.1-Flash-1214，新增并行工具调用并扩展计算机控制能力，称可显著加快智能体完成任务的速度。该版本基准分数大幅提升，但仍明显落后于领先的专有模型，差距甚至可能略微扩大；其价格在部分场景下仍远低于西方竞争对手。",
-    "items": [
-      {
-        "id": "aihot-20261214-the-decoder-8fa5142c",
-        "title": "DeepSeek V4.1-Flash-1214 更新：并行工具调用加速智能体，扩展计算机控制",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-14T16:07:19.000Z",
-        "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-        "score": 78
       }
     ]
   }
