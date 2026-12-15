@@ -363,6 +363,39 @@
     "contentHtml": "<p>Anna Edwards, Guy Johnson, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)</p>"
   },
   {
+    "id": "aihot-20261215-mit-tech-review-ai-c109184b",
+    "title": "AI 教会了机器人思考，现在它们需要学会运动",
+    "originalTitle": "AI taught robots to think. Now they need to learn to move.",
+    "author": "Pulkit Agrawal",
+    "summary": "MIT《麻省理工科技评论》分析认为，如今机器人擅长规划，却难以可靠、快速地执行动作，再多的语义理解、互联网数据或人类操作视频都无法解决这一问题。文章指出，每项任务都必须在机器人自己的身体上反复练习才能掌握。",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "source": "MIT Technology Review · AI",
+    "publishedAt": "2026-12-15T08:24:23.000Z",
+    "fetchedAt": "2026-12-15T09:18:23.726Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "具身智能",
+      "机器人",
+      "研究",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "机器人",
+      "具身智能",
+      "深度分析"
+    ],
+    "context": "具身智能是 AI 走向物理世界的关键瓶颈，这篇分析解释了为何机器人必须靠自身身体练习来学会动作。",
+    "contentHtml": "<p>Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.</p><p>To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book <em>Thinking Fast and Slow</em>. System 2 is slow and thoughtful, while System 1 is fast and reactive. Consider the task of setting a dinner table. System 2 helps us plan out where all the plates and cutlery need to go. But System 1 would catch a glass that’s about to fall over.</p><p>This means learning from a person, often in a teleoperation rig, who <a href=\"https://arxiv.org/abs/2410.24164\">steer</a>s the robot through a task for hundreds or thousands of hours, so that the robot can imitate the movements. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. And while this sort of teleoperated data is the <a href=\"https://www.technologyreview.com/2026/04/21/1135656/humanoid-data-robot-training-ai-artificial-intelligence/\">main bet in robotics</a> today, I don’t think it gets us there. The company I cofounded, Eka Robotics, is betting that imitation teaches neither the speed nor the ability to recover from failure that real work requires.</p><p>Vision can tell the robot roughly where an object is, but then it needs to operate by feel. A video cannot convey touch, and even a glove fitted with force sensors records those from just one human hand. The robot’s hand is heavier, stiffer, and shaped differently, so the force that can be measured from a person’s hand will be wrong for a robot’s, just as the same press on a brake won’t stop a bicycle and a loaded truck the same way. Measuring the right force also depends on how fast the hand is moving. Even if teleoperation were free and endless, it would still provide the wrong kind of data.&nbsp;</p><p>The right data comes from practice, which means reinforcement learning in simulation. Reinforcement learning comes from trial and error repeated until the robot improves. In a real robot, such learning is slow and expensive, and every failed attempt risks damage to the machine, the object, and its working environment. In a simulator, thousands of copies of the robot can practice simultaneously, much faster than they could in real time, and simulated failure risks nothing in the physical world.&nbsp;</p><p>Robots learned to walk through simulation. Learning to walk means falling and trying again. The safest place to do that is a simulator, and it turns out to be the best place, too. A robot can fall thousands of times in a physics engine and safely enter the world already knowing its own mass, dimensions, and strength. For years, simulation <a href=\"https://arxiv.org/abs/2205.02824\">taught</a> legged and humanoid robots to walk and run. In our work with these sorts of robots, three hours of simulation gave us about a hundred days’ worth of experience. The same method lets an arm attempt a task millions of times with different objects, weights, frictions, and degrees of softness. And we can add disturbances and failures on purpose, so the controller learns to recover.</p><p>Successes tell you what worked on one occasion, but simulation shows you why failures happen and how to prevent them. Nobody inserts a USB cable perfectly every time. The plug can be tilted, or catch the rim, or jam halfway. A person feels those differences and adjusts for them automatically, without having to think about it. Unless a machine can imitate those reactions, it cannot be reliable, and you cannot learn that from a successful demonstration or even thousands of them. To build a robust robot from demonstrations alone, you would need people to stage misalignments, slips, and jams by the million, and then show the fix for each one.</p><p>We are past the point where imitation alone can bring improvement. In our lab we <a href=\"https://arxiv.org/abs/2407.16677\">trained an assembly task by imitation</a>—in simulation, where demonstrations are flawless and cost almost nothing, which is the best case imitation will ever get. Improvement stopped at about 80% success, after a hundred thousand demonstrations. Letting the robot act and correct itself, however, resulted in a success rate of about 90%. And when a reinforcement learning controller practiced the contact itself, it reached 98% starting from 50 demonstrations.</p><p>The usual objection is that because a simulator is just a model, the robot learns the simulator’s quirks, and these don’t hold in the real world. No simulator gets contact exactly right, but it doesn’t have to. We vary friction, stiffness, and weight across millions of attempts, and a controller that senses force reacts to what it feels. That is how walking robots crossed over into the real world, and it also makes the controller tolerant of cheaper hardware with sloppier calibration.&nbsp;</p><p>Google says its Gemini 4 Argon model can <a href=\"https://developers.googleblog.com/gemini-4-argon-for-robotics/\">build a physics-based simulation</a> of a tabletop from a single photograph and generate more than 4,500 training episodes inside it. The company claims that a robot trained this way went from 56% success to 75% in real-world tasks. This shows that simulated experience yields real-world improvement. Building the simulator is the right job for a frontier model, but a simulator is just a place to practice. The real work that remains for my lab, and for the company I cofounded, is to train controllers that feel their way through contact and are able to recover from failure. The real test comes from proving this on actual robots working at full speed.</p><p>We need to first train robots to quickly and reliably do manual skills like grasping and inserting, and then use frontier models as planners to do the slow part of deciding what comes next. Advances from OpenAI and Anthropic have moved the frontier of robotics from planning to control (i.e., from System 2 to System 1). Moving this frontier forward is my mission. A robot built this way can do things it would never learn from watching humans do tasks. If a robot inserting a plug catches the rim of the socket, it eases off, tilts, and tries again before anyone watching has noticed a problem.</p><p><em>Pulkit Agrawal is an associate professor of electrical engineering and computer science at MIT, where he directs the Improbable AI Lab at CSAIL, and is a cofounder of Eka Robotics.</em></p>"
+  },
+  {
     "id": "aihot-20261215-wscn-ashare-f0bd32b7",
     "title": "宁德时代回应股价腰斩：对未来保持盈利稳定有信心",
     "originalTitle": "宁德时代回应股价腰斩：对未来保持盈利稳定是有信心的",
@@ -461,6 +494,40 @@
       "产业分析"
     ],
     "context": "科技巨头跨界机器人叠加在华供应链映射，是当前市场热议的产业主线之一。"
+  },
+  {
+    "id": "aihot-20261215-ft-markets-e67239b5",
+    "title": "英国金融行为监管局放弃91亿英镑汽车金融赔偿计划",
+    "originalTitle": "UK regulator ditches £9.1bn car finance compensation scheme",
+    "summary": "英国金融行为监管局（FCA）宣布放弃规模达91亿英镑的汽车金融赔偿计划。该监管机构将不再为这一饱受争议的计划应对法律挑战进行辩护。",
+    "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-15T08:03:27.000Z",
+    "fetchedAt": "2026-12-15T09:18:23.726Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "金融监管",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "FCA",
+      "汽车金融",
+      "英国监管",
+      "消费者赔偿"
+    ],
+    "context": "监管方主动弃守巨额消费者赔偿计划并停止为其辩护，属英国金融监管领域的重大政策逆转。",
+    "contentHtml": "<p>Financial Conduct Authority will no longer defend legal challenges to under-fire scheme</p>"
   },
   {
     "id": "aihot-20261215-gnews-usstock-8922fa8c",
@@ -1358,6 +1425,40 @@
     ],
     "context": "FT 市场版深度分析，聚焦软银 AI 押注承压、掌门人姿态由攻转守的最新动态。",
     "contentHtml": "<p>The SoftBank boss has been forced on to the defensive</p>"
+  },
+  {
+    "id": "aihot-20261215-ft-markets-c0a7c991",
+    "title": "Telefónica掌门人批英国否决20亿英镑合并：在监管一个已不存在的世界",
+    "originalTitle": "UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger",
+    "summary": "Telefónica掌门人批评英国否决一笔20亿英镑合并交易，称其是在监管一个已不存在的世界。他还表示，在应对对美国科技的依赖方面，英国落后于欧盟。",
+    "url": "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-15T05:00:18.000Z",
+    "fetchedAt": "2026-12-15T09:18:23.726Z",
+    "score": 75,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "监管政策",
+      "宏观",
+      "电信行业",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "英国监管",
+      "Telefónica",
+      "电信并购",
+      "美国科技依赖"
+    ],
+    "context": "该言论将英国并购监管与对美科技依赖议题挂钩，凸显伦敦与欧盟政策取向的分歧。",
+    "contentHtml": "<p>Telefónica boss says Britain is behind EU in addressing its dependence on US tech</p>"
   },
   {
     "id": "aihot-20261215-ft-markets-82dfbbba",
@@ -3044,75 +3145,6 @@
     "context": "该材料与硅晶圆兼容且无需全新产线即可制造，是量子效应材料走向实际芯片应用的一项进展。"
   },
   {
-    "id": "aihot-20261214-bloomberg-markets-b90b7916",
-    "title": "24州联合起诉CFTC 争夺体育博彩监管控制权",
-    "originalTitle": "CFTC Sued by 24 States in Fight for Control of Sports Betting",
-    "author": "Bobby Allyn and Lydia Beyoud",
-    "summary": "由24个州组成的两党联盟周一起诉美国商品期货交易委员会（CFTC），试图阻止赋予该联邦监管机构更大体育博彩监管权的新规。这场诉讼标志着州与联邦围绕体育博彩监管控制权的直接对抗。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-14T23:03:55.000Z",
-    "fetchedAt": "2026-12-14T23:30:03.924Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "政府动态",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "CFTC",
-      "体育博彩",
-      "监管诉讼",
-      "美国政治"
-    ],
-    "context": "体育博彩监管权之争升级为州与联邦之间的法律对抗，诉讼结果将直接影响新规能否落地。",
-    "contentHtml": "<p>A bipartisan coalition of 24 states sued the Commodity Futures Trading Commission on Monday in an effort to block new rules that would give the powerful federal regulator more authority over sports betting.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>周一，一个由24个州组成的两党联盟对美国商品期货交易委员会提起诉讼，试图阻止新规赋予这一强大的联邦监管机构对体育博彩的更多管辖权。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261214-wscn-global-1d3c74b5",
-    "title": "MiniMax推出M4高速版：智能水平不变，输出速度达原版2至3倍，API价格翻倍",
-    "author": "杨宸",
-    "summary": "MiniMax推出M4高速版，智能水平与原版保持不变，输出速度达到原版的2至3倍。新版本API价格相比原版翻倍，开发者需要在响应速度与调用成本之间做出权衡。",
-    "url": "https://wallstreetcn.com/articles/3788089",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-14T23:03:11.000Z",
-    "fetchedAt": "2026-12-14T23:10:57.736Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "产品发布",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "MiniMax",
-      "M4高速版",
-      "AI模型",
-      "API定价"
-    ],
-    "context": "速度大幅提升的同时定价翻倍，直接影响API用户的调用成本与使用体验。"
-  },
-  {
     "id": "aihot-20261214-simon-willison-f4351edc",
     "title": "Sarah Drasner 谈 WebAssembly：AI 改变了它的价值，值得重新审视",
     "originalTitle": "Quoting Sarah Drasner",
@@ -4401,40 +4433,6 @@
       "故障通告"
     ],
     "context": "Microsoft 365 承载大量企业的邮件、协作与办公流程，服务降级会直接波及依赖它的组织日常运转。"
-  },
-  {
-    "id": "aihot-20261214-the-decoder-95fc4485",
-    "title": "密码学家 Paul Grubbs 警告：OpenAI 和 Anthropic 封锁密码学功能可能反噬网络安全",
-    "originalTitle": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-    "author": "Alan Truly",
-    "summary": "在针对广泛使用的加密算法的 AI 攻击曝光后，OpenAI 和 Anthropic 在 NSA 压力下封锁了模型中的密码学相关功能。密码学家 Paul Grubbs 警告，这些过滤措施也会波及合法研究，并让政府机构获得危险的知识优势，他称这标志着新一轮“加密战争”的开始。",
-    "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-14T15:19:57.000Z",
-    "fetchedAt": "2026-12-14T16:01:18.174Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "政策与监管",
-      "AI安全",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "密码学",
-      "网络安全",
-      "OpenAI",
-      "Anthropic"
-    ],
-    "context": "政府机构介入 AI 能力边界，密码学研究自由与国家安全之间的张力正成为行业新焦点。",
-    "contentHtml": "<p><strong>Under pressure from US authorities, AI companies are blocking features used in cryptography research after AI models uncovered serious flaws in widely used encryption systems. Cryptographer Paul Grubbs warns that, over time, these rules could sideline independent researchers and give government agencies an information advantage.</strong></p><p>After rumors surfaced of possible cryptography breakthroughs at major AI labs, the NSA called for an immediate switch to <a href=\"https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/\">post-quantum cryptography</a> on December 2, citing unpublished AI findings. A report in The New York Times identified <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">elliptic curves</a> as a possible area of concern, but the NSA itself released no technical details. Shortly afterward, OpenAI and Anthropic <a href=\"https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/\">confirmed the vulnerabilities</a> but kept their methods under wraps and introduced new safety filters.</p><p>The NSA reportedly pressed the AI labs to limit <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">their research</a> to small teams working with the agency and to impose <a href=\"https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/\">government requirements</a> such as security clearances. In line with that push, Anthropic has <a href=\"https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/\">tightened its terms of use</a>: users may no longer use its Claude language model to develop new or improved ways to break widely used encryption or to solve the underlying mathematical problems. The restriction applies even to vetted security researchers in Anthropic's Cyber Verification Program.</p><p>Anthropic itself warned that the new safeguards could also affect legitimate research in number theory or complexity theory and, in some cases, could extend to work on designing secure communications protocols. Cryptographer Paul Grubbs shares those concerns. In an <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">essay</a>, he criticizes the restrictions and warns of their consequences for research.</p><h2>Why it's hard to separate attack from defense</h2><p>Grubbs says leading models are already refusing to help his colleagues with routine academic work, something he sees as a threat to cybersecurity. Right now, he argues, engineers need powerful language models to protect systems against the newly discovered vulnerabilities and develop secure replacements.</p><p>In cryptography research, he argues, it's also hard to separate breaking encryption (cryptanalysis) from designing secure systems. Security proofs in modern cryptography often rely on modeling possible attacks or showing how an attack on a particular construction could be reduced to an underlying mathematical problem. Grubbs argues that filters like these could hamper or block research into side-channel or padding oracle attacks, for example, because AI models can't reliably distinguish a security proof from an actual attack.</p><h2>Government agencies could pull ahead</h2><p>In the long run, Grubbs sees a threat to the very existence of academic cryptography in the US. He argues that language models boost research productivity so dramatically that cryptographers without access to them would fall behind their peers in other areas of computer science in publishing papers, securing funding, and attracting students. In his view, open-weight models or alternatives from abroad are no substitute: they lag behind technically, lack the infrastructure for AI agents, and face the threat of government bans.</p><p>For Grubbs, this marks the start of a new \"crypto war.\" The conflicts of the 1970s through the 1990s were about how knowledge spread. Now, he argues, governments and corporations could control the tools researchers use to produce new knowledge in the first place. In the name of AI safety, he warns, the NSA could sideline independent research that has so far kept pace with the government's own capabilities. Instead of backroom deals between AI companies and the government, Grubbs wants independent researchers to have access to models without the red tape. He also wants the research community to help shape the safety rules.</p><p>Potentially unfamiliar terms and programs: post-quantum cryptography, elliptic curves, Anthropic's Cyber Verification Program, complexity theory, cryptanalysis, security proofs, side-channel attacks, padding oracle attacks, open-weight models.</p>"
   },
   {
     "id": "aihot-20261214-cloudflare-blog-7202e52e",
