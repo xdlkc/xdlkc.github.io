@@ -10,7 +10,7 @@
       "模型发布",
       "研究"
     ],
-    "heatScore": 120.3,
+    "heatScore": 118.2,
     "sourceCount": 2,
     "latestAt": "2026-12-16T16:03:24.000Z",
     "summary": "Google DeepMind 发布官方博文，介绍以 Gemini Titanium 推进前沿网络防御的最新进展。该内容聚焦前沿 AI 模型在网络安全防御方向的应用与能力。",
@@ -44,7 +44,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 113.6,
+    "heatScore": 111.6,
     "sourceCount": 2,
     "latestAt": "2026-12-16T15:45:27.000Z",
     "summary": "Adobe 推出新设置，允许从 Photoshop 和 Lightroom 开始关闭 Creative Cloud 中的全部生成式 AI 功能。此举是对创意工作者要求更多控制与透明度的回应，此前 Adobe 曾不断在 Creative Cloud 应用中嵌入生成式 AI。",
@@ -78,7 +78,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 86.2,
+    "heatScore": 84.7,
     "sourceCount": 2,
     "latestAt": "2026-12-16T06:33:46.000Z",
     "summary": "12月16日首尔经济日报报道，三星电子宣布因DX部门遭遇史上首次亏损，冻结该部门600余名高管2027年薪酬。此次冻薪无视个人绩效评级，海外引进高管亦不例外，旨在让管理层共担业绩恶化责任。上月常规高管调整中，该部门晋升人数同比降34%至61人。",
@@ -112,7 +112,7 @@
       "海外市场",
       "A股"
     ],
-    "heatScore": 85.6,
+    "heatScore": 84.1,
     "sourceCount": 2,
     "latestAt": "2026-12-16T06:40:43.000Z",
     "summary": "Meta已在印度推出其AI智能体Muse，印度是WhatsApp最大的市场，用户数量超过5亿。此次推出距Muse在美国首次亮相已过去三个多月，此前Meta曾迫使Instinct退出WhatsApp。",
@@ -146,7 +146,7 @@
       "半导体",
       "A股"
     ],
-    "heatScore": 85.4,
+    "heatScore": 84,
     "sourceCount": 2,
     "latestAt": "2026-12-16T04:12:28.000Z",
     "summary": "当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。特朗普在会晤中表示，美国愿向中国出口更多芯片。",
@@ -180,7 +180,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 84.4,
+    "heatScore": 82.9,
     "sourceCount": 1,
     "latestAt": "2026-12-16T16:03:09.000Z",
     "summary": "谷歌推出Gemini Titanium，称其为具备最先进网络防御性能的前沿网络安全模型。通过新的Fairwind Beacon层级，已获批合作伙伴可使用Titanium。",
@@ -206,7 +206,7 @@
       "美股",
       "宏观"
     ],
-    "heatScore": 82.3,
+    "heatScore": 80.9,
     "sourceCount": 1,
     "latestAt": "2026-12-16T17:08:23.000Z",
     "summary": "卡塔尔正寻求租用老旧液化天然气（LNG）运输船，以维持其经霍尔木兹海峡的出口运输。目前波斯湾出港船只遇袭事件仍在持续，卡塔尔此举意在确保LNG出口流量不中断。",
@@ -232,7 +232,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 82.3,
+    "heatScore": 80.9,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:54:59.000Z",
     "summary": "Google 将支付 10 亿美元与 FTC 达成和解，和解条款包括让学校可以选择退出 AI 模式。这意味着教育机构将对是否启用 AI 模式拥有自主控制权。",
@@ -258,7 +258,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 81.5,
+    "heatScore": 80.1,
     "sourceCount": 1,
     "latestAt": "2026-12-16T17:18:58.000Z",
     "summary": "Anthropic 发布新经济分析称，AI 尚未对美国就业造成冲击，失业率与工资几乎没有变化。分析显示 AI 敞口高的行业生产率增长更快，但职位角色、招聘模式和学生专业选择已在悄然变化。",
@@ -274,8 +274,34 @@
     ]
   },
   {
-    "id": "hot-649d6ce9",
+    "id": "hot-32e11b63",
     "rank": 10,
+    "title": "AWS 详解 Trust in Depth：让 AI Agent 在可控授权下承担更多工作",
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "AI Agent",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "heatScore": 79.9,
+    "sourceCount": 1,
+    "latestAt": "2026-12-16T16:43:51.000Z",
+    "summary": "AWS 介绍 Trust in Depth 方法，帮助企业按自身条件向 AI Agent 授权，使其能安全地代替公司执行难以撤销的工作。文章以一条机票改签规则为例走完 Trust in Depth 的四个问题，展示如何借助 AWS Greenlight、面向 Agent 的 AWS IAM 以及 Agent 外部的控制措施落实执行。",
+    "items": [
+      {
+        "id": "aihot-20261216-aws-ml-c56921db",
+        "title": "AWS 详解 Trust in Depth：让 AI Agent 在可控授权下承担更多工作",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-16T16:43:51.000Z",
+        "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+        "score": 80
+      }
+    ]
+  },
+  {
+    "id": "hot-649d6ce9",
+    "rank": 11,
     "title": "Ramp 以 780 亿美元估值融资 30 亿美元，估值半年内近乎翻倍",
     "industry": "AI",
     "topics": [
@@ -284,7 +310,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 80.6,
+    "heatScore": 79.2,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:54:58.000Z",
     "summary": "金融科技公司 Ramp 宣布以 780 亿美元估值融资 30 亿美元，估值在六个月内近乎翻倍。这是 Ramp 今年的第三次融资，资金将用于扩展其财务运营平台及不断增长的 AI 工具套件。",
@@ -301,7 +327,7 @@
   },
   {
     "id": "hot-6883b75b",
-    "rank": 11,
+    "rank": 12,
     "title": "OpenAI 发政策文件警告 AI 可能侵蚀人类自主性，呼吁必要时放慢发展",
     "industry": "AI",
     "topics": [
@@ -309,7 +335,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 79.2,
+    "heatScore": 77.9,
     "sourceCount": 1,
     "latestAt": "2026-12-16T16:19:42.000Z",
     "summary": "OpenAI 在一份政策文件中警告，人类可能因依赖 AI 而逐渐丧失独立思考与行动的能力，开发者应在必要时放慢进度以保留人类的理解力。文中还提到 OpenAI 内部正受冗长低质 AI 文本困扰，其将 RSI 团队更名为 Research Intelligence 的做法被外界批评为更像幌子而非真正的方向转变。",
@@ -326,7 +352,7 @@
   },
   {
     "id": "hot-28eb399c",
-    "rank": 12,
+    "rank": 13,
     "title": "美国四州起诉 OpenAI、谷歌等 AI 巨头，要求叫停“超危险”AI 开发",
     "industry": "AI",
     "topics": [
@@ -335,7 +361,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 78.8,
+    "heatScore": 77.4,
     "sourceCount": 1,
     "latestAt": "2026-12-16T13:13:06.000Z",
     "summary": "美国四个州起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX 等 AI 巨头，试图阻止其继续开发日益强大的 AI 模型。诉讼称这些模型对公共安全构成威胁，该诉讼由《纽约时报》率先报道，正值外界对 AI 公司的担忧不断升温之际。",
@@ -352,7 +378,7 @@
   },
   {
     "id": "hot-22d2dd38",
-    "rank": 13,
+    "rank": 14,
     "title": "Allstate 几乎持续遭到 AI 工具攻击",
     "industry": "工程与开源",
     "topics": [
@@ -361,7 +387,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 77.6,
+    "heatScore": 76.2,
     "sourceCount": 1,
     "latestAt": "2026-12-16T16:22:03.000Z",
     "summary": "保险巨头 Allstate 在其官网服务更新页面披露，公司几乎持续遭到 AI 工具的攻击。该消息已在 Hacker News 首页引发讨论（72 分、32 条评论），更多细节以其官方服务更新页说明为准。",
@@ -378,7 +404,7 @@
   },
   {
     "id": "hot-e5ab38ae",
-    "rank": 14,
+    "rank": 15,
     "title": "180亿美元和解后 Meta 新增青少年安全功能，包括 15 分钟休息提醒",
     "industry": "AI",
     "topics": [
@@ -387,7 +413,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 77.5,
+    "heatScore": 76.2,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:34:04.000Z",
     "summary": "Meta 在达成 180 亿美元和解后新增青少年安全功能，其中包括 15 分钟休息提醒。Meta 还将从明年起把青少年在 Instagram 和 Facebook 上的使用时长限制为两小时。",
@@ -404,7 +430,7 @@
   },
   {
     "id": "hot-55b96c22",
-    "rank": 15,
+    "rank": 16,
     "title": "Blacklight Science 用 AI 揪出 500 多篇以随机数数据冒充实测结果的研究论文",
     "industry": "AI",
     "topics": [
@@ -413,7 +439,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 77.5,
+    "heatScore": 76.2,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:03:16.000Z",
     "summary": "初创公司 Blacklight Science 利用 AI 识别出 500 多篇将随机数生成器生成的数据冒充实测结果的研究论文。被标记论文中包括诺贝尔奖得主 David Baker 的一篇 Nature 研究。该公司估计，超过 1% 的实证研究受此影响，且这一比例还在上升。",
@@ -430,7 +456,7 @@
   },
   {
     "id": "hot-2b0523db",
-    "rank": 16,
+    "rank": 17,
     "title": "英国11月通胀3.6%令加息幅度存疑，英镑下挫",
     "industry": "金融与政策",
     "topics": [
@@ -439,7 +465,7 @@
       "宏观",
       "美股"
     ],
-    "heatScore": 77.4,
+    "heatScore": 76.1,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:01:45.000Z",
     "summary": "英国11月通胀率为3.6%，该数据令市场对英国央行加息幅度产生疑虑，英镑随之下挫。数据公布恰逢英国央行本周利率决议之前。",
@@ -456,7 +482,7 @@
   },
   {
     "id": "hot-17501742",
-    "rank": 17,
+    "rank": 18,
     "title": "报道：OpenAI 寻求额外信贷遭遇银行阻力",
     "industry": "金融与政策",
     "topics": [
@@ -465,7 +491,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 76.6,
+    "heatScore": 75.2,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:08:39.000Z",
     "summary": "据媒体报道，OpenAI 正寻求获得额外信贷，但遭遇银行方面的阻力。银行对其新增信贷诉求态度谨慎，相关条款与金额细节暂未披露。",
@@ -482,7 +508,7 @@
   },
   {
     "id": "hot-1759e357",
-    "rank": 18,
+    "rank": 19,
     "title": "OpenAI寻求扩大银行信贷额度 部分银行对增加AI风险敞口持谨慎态度",
     "industry": "金融与政策",
     "topics": [
@@ -491,7 +517,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 76.5,
+    "heatScore": 75.2,
     "sourceCount": 1,
     "latestAt": "2026-12-16T15:06:24.000Z",
     "summary": "OpenAI近几周已接洽多家银行，希望扩大其信贷额度，但遭到部分银行抵制。一些银行对增加对人工智能企业的风险敞口持谨慎态度，原因是相关企业实现盈利仍需较长时间。",
@@ -508,7 +534,7 @@
   },
   {
     "id": "hot-d8226305",
-    "rank": 19,
+    "rank": 20,
     "title": "Cloudflare 为 Workers 推出 OIDC 绑定：Worker 看不到的令牌就无法泄露",
     "industry": "工程与开源",
     "topics": [
@@ -516,7 +542,7 @@
       "工程与开源",
       "研发效能"
     ],
-    "heatScore": 76.2,
+    "heatScore": 74.9,
     "sourceCount": 1,
     "latestAt": "2026-12-16T14:00:00.000Z",
     "summary": "Cloudflare 为 Workers 推出 OIDC 绑定，无需任何静态密钥即可完成对 AWS、Google Cloud、Anthropic 和 OpenAI 的身份认证。OIDC JWT 与短期访问令牌不会暴露给用户代码、日志或第三方依赖，从源头阻断令牌泄露风险。",
@@ -527,32 +553,6 @@
         "source": "Cloudflare Blog",
         "publishedAt": "2026-12-16T14:00:00.000Z",
         "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-        "score": 82
-      }
-    ]
-  },
-  {
-    "id": "hot-d21241ae",
-    "rank": 20,
-    "title": "地平线发布具身智能体框架HoloAgent-1",
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "heatScore": 75.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-16T13:44:09.000Z",
-    "summary": "地平线机器人实验室12月16日发布具身智能体框架HoloAgent-1，将大模型的决策能力贯穿任务执行全过程，并依据执行反馈动态调整计划与分工。据介绍，该框架首次在统一的机器人智能体（RUA）框架下，贯通导航与操作、单机执行与异构多机协作、仿真验证与真机部署。",
-    "items": [
-      {
-        "id": "aihot-20261216-eastmoney-724-c3b19ae8",
-        "title": "地平线发布具身智能体框架HoloAgent-1",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-16T13:44:09.000Z",
-        "url": "https://finance.eastmoney.com/a/202612163957129972.html",
         "score": 82
       }
     ]
