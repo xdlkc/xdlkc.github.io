@@ -2220,6 +2220,39 @@
     "contentHtml": "<p>\n\n\n\n\n\n\n\n<a href=\"https://seclists.org/oss-sec/\"><img src=\"https://seclists.org/images/oss-sec-logo.png\" width=\"80\" alt=\"oss-sec logo\"></a>\n</p><h2><a href=\"https://seclists.org/oss-sec/\">oss-sec</a>\nmailing list archives</h2><h2>CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</h2><hr><p><em>From</em>: Juan Agustin Niccolini &lt;juanagusnicco () gmail com&gt;<br>\n\n<em>Date</em>: Wed, 16 Dec 2026 12:22:28 -0500<br></p><hr><pre>Hello everyone,\n\nI am writing to inform you about CVE-2026-145930, \"Dirty Wrap\", a\nvulnerability in kTLS (the Linux TLS module) that allows any\nunprivileged user to escalate privileges to root by overwriting the page\ncache of any file they can only read. The exploit linked below was\nconfirmed effective in the 6 major distros with their default\nconfiguration unmodified. All supported stable branches are affected and\na fix was shipped for each of them on 2026-12-14.\n\nImpact\n------\nUnprivileged user -&gt; host root (6 confirmed distros, list linked below)\nContainer -&gt; host root at most, lateral movement between containers at\nleast (Ubuntu 22.04, 24.04, and SLES 16.1)\n\nAt least Ubuntu 22.04, 24.04 and SLES 16.1 on AWS load the module at\nboot or at login, making it reachable inside containers.\n\nAffected versions\n-----------------\nIntroduced in v4.20 (2018-12-23) with commit d829e9c4112b52f4f00195900fd4c685f61365ab\nFixed in v7.4-rc6 (2026-12-06) with commit 80a141905909ae1f46938180e7fb8c7291363c9a\n\nThe fix is available in stable releases 6.1.195, 6.6.165, 6.12.122,\n6.18.68, and 7.3.9.\n\nSource: kernel.org CNA - <a href=\"https://lore.kernel.org/linux-cve-announce/2026121619-CVE-2026-145930-41d3@gregkh/T/#u\">https://lore.kernel.org/linux-cve-announce/2026121619-CVE-2026-145930-41d3@gregkh/T/#u</a>\n\nNote that distribution kernels can be affected outside this range. RHEL\n8.10, for example, ships a 4.18 kernel that has the vulnerable code\nbackported, and the exploit works on it.\n\nFor the list of cases the exploit was tested on, see\n<a href=\"https://agus.red/DirtyWrap#who\">https://agus.red/DirtyWrap#who</a>\n\nMitigation\n----------\nUntil a fixed kernel is installed, prevent the vulnerable module from\nloading:\n\n    echo \"install tls /bin/false\" | sudo tee /etc/modprobe.d/dirtywrap.conf\n    sudo modprobe -r bonding tls\n\nThen check that lsmod | grep -w tls prints nothing.\n\nBlacklisting tls is not enough. Restricting unprivileged user namespaces\nonly works if nothing else loads tls, which is not the case on Ubuntu\n22.04, 24.04 and SLES 16.1 on AWS: they load tls on their own.\n\nBug summary\n-----------\nkTLS builds each record as a ring of memory pieces: buffers that send()\ncopies into, and pages that splice() adds without a copy, which can be\nthe page cache of a file the caller can only read. The only thing that\nkeeps send() from writing into the spliced pages is a cursor left behind\nby the previous call. It was designed for bookkeeping, and nothing\nchecks it.\n\nAfter a splice the cursor points at the first free slot, which is right\nonly if the next send() adds an entry there. If the caller makes\nsend()'s memory start exactly where the last entry ends, the kernel\nextends that entry instead. The cursor is left on an empty slot, and the\ncopy wraps around the ring and writes the caller's bytes into the\nrecord's first entry: the spliced file's page cache.\n\nSummarized from: <a href=\"https://agus.red/DirtyWrap#bug\">https://agus.red/DirtyWrap#bug</a>\n\nExploitation\n------------\nAn unprivileged user or process abuses this bug to overwrite the page\ncache of /bin/su, a program that runs as root, to make it give root\nprivileges to anything that runs it next. The exploit is deterministic\non mainline v6.5 and later and a race condition winnable in a second\nbefore v6.5.\n\nThe exploit is available here: <a href=\"https://agus.red/DirtyWrap#exploit\">https://agus.red/DirtyWrap#exploit</a>\nAnd here: <a href=\"https://github.com/agusnicco/DirtyWrap\">https://github.com/agusnicco/DirtyWrap</a>\n\nCredits\n-------\nDiscovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini\nFixed by: Juan Agustin Niccolini\nExploit developed by: Juan Agustin Niccolini\n\nKyle Zeng was the first to send a public patch for the bug.\n\nThanks to Willem de Bruijn for reviewing and merging the fix.\n\nFurther references\n------------------\nThe technical writeup is available here: <a href=\"https://agus.red/DirtyWrap\">https://agus.red/DirtyWrap</a>\n\nThe fix is available here:\n<a href=\"https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=80a141905909ae1f46938180e7fb8c7291363c9a\">https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=80a141905909ae1f46938180e7fb8c7291363c9a</a>\n\ncve.org entry for the CVE:\n<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">https://www.cve.org/CVERecord?id=CVE-2026-145930</a>\n\nI am happy to answer any questions. You may reply to this email or\nemail in private if preferred.\n\nBest,\nJuan Agustin Niccolini\njuanagusnicco () gmail com\n<a href=\"https://agus.red/\">https://agus.red</a>\n\n</pre><hr><h3>Current thread:</h3><ul>\n<li><strong>CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</strong> <em>Juan Agustin Niccolini (Dec 16)</em>\n<ul>\n<li><a href=\"https://seclists.org/oss-sec/2026/q4/1218\">Re: CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</a> <em>Eddie Chapman (Dec 16)</em>\n<ul>\n<li><a href=\"https://seclists.org/oss-sec/2026/q4/1228\">RE: CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</a> <em>Philip Cass (Dec 16)</em>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>"
   },
   {
+    "id": "aihot-20261217-openai-news-0c5f9de0",
+    "title": "抹茶品牌 PerfectTed 借助 ChatGPT、Codex 与 OpenAI API 扩张全球业务",
+    "originalTitle": "PerfectTed is making AI everyone’s advantage",
+    "summary": "抹茶品牌 PerfectTed 使用 ChatGPT、Codex 和 OpenAI API 激发创意、自动化工作流程，并赋能团队扩张其全球化抹茶品牌。这是 OpenAI 官方发布的一则企业客户案例，展示其 AI 工具在实际品牌运营中的使用方式。",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI News",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T10:46:23.090Z",
+    "score": 52,
+    "tier": "T1",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "产业应用",
+      "模型发布",
+      "Agent 智能体",
+      "研究"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "PerfectTed",
+      "OpenAI",
+      "ChatGPT",
+      "客户案例"
+    ],
+    "context": "OpenAI 官方客户故事，呈现消费品品牌团队使用其 AI 产品线的真实落地场景。",
+    "contentHtml": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
+  },
+  {
     "id": "aihot-20261216-simon-willison-d928e5e3",
     "title": "Datasette Enrichments 新版本支持 Datasette Agent 配置数据富化",
     "originalTitle": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -4566,40 +4599,6 @@
       "教育行业"
     ],
     "context": "该话题在 Hacker News 获 188 个赞和 51 条评论，社区对监管介入教育场景 AI 功能部署关注度较高。"
-  },
-  {
-    "id": "aihot-20261216-techcrunch-ai-6c3c7760",
-    "title": "Ramp 以 780 亿美元估值融资 30 亿美元，估值半年内近乎翻倍",
-    "originalTitle": "Ramp’s valuation nearly doubles in six months with $3B raise",
-    "author": "Rebecca Bellan",
-    "summary": "金融科技公司 Ramp 宣布以 780 亿美元估值融资 30 亿美元，估值在六个月内近乎翻倍。这是 Ramp 今年的第三次融资，资金将用于扩展其财务运营平台及不断增长的 AI 工具套件。",
-    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-16T15:54:58.000Z",
-    "fetchedAt": "2026-12-16T16:09:41.679Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "市场动态",
-      "AI 应用",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Ramp",
-      "融资",
-      "估值",
-      "金融科技"
-    ],
-    "context": "半年内估值接近翻倍且一年三次融资，凸显资本对 AI 驱动的财务运营平台的高热度。",
-    "contentHtml": "<p>Expense management company Ramp is raising a $3 billion primary financing round at a $78 billion valuation, money that the company says will go towards improving its own financial platform and bevy of side AI products.&nbsp;</p><p>This is Ramp’s third fundraise this year. The fintech last raised <a href=\"https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/\">$1.85 billion at a $60 billion valuation</a> two months ago, following a raise of <a href=\"https://techcrunch.com/2026/06/04/ramp-raises-750m-at-44b-valuation-as-investors-hunger-for-fintechs-with-an-ai-story/\">$750 million at a $44 billion </a>valuation in June.&nbsp;</p><p>Coatue Management led Ramp’s most recent round, alongside Thrive Capital, Founders Fund, and TPG.</p><p>The funding comes as the New York-based startup’s revenue continues to ramp up, with the company expecting to reach $2.5 billion in annualized revenue by the end of 2026, with positive cash flow. According to Ramp, the company handles more than $350 billion in annualized total payment volume, which is up 170% year over year, for 100,000 businesses, including Visa, Uber, Shopify, Robinhood, and Notion.&nbsp;</p><p>Ramp began as a corporate credit card provider in 2019 and has evolved into a financial operations platform that helps businesses manage and automate corporate spending. As such, it has a unique view into how enterprises and smaller businesses are spending on AI tokens. It regularly publishes data that <a href=\"https://techcrunch.com/2026/09/09/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign/\">challenge the assumptions</a> of the AI boom. Earlier this month, <a href=\"https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/\">Ramp data showed</a> that while AI spending is trending upwards, <a href=\"https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/\">overall token spending</a> is flatlining, due in part to price discounts.&nbsp;&nbsp;</p><p>Over the years, Ramp has evolved from moving money for businesses to providing AI tools that “put the money to work, from paying a vendor to closing the books to shipping a product,” according to Eric Glyman, co-founder and co-CEO of Ramp.&nbsp;</p><p>Ramp will focus its funds on growing those AI tools, including <a href=\"https://techcrunch.com/2026/08/20/ramp-launches-its-own-ai-model-router-called-router/\">Router</a>, which matches each task to the right AI model based on performance and cost; Glass, a collaborative AI workspace for prototype-building; and Inspect, a coding agent that Ramp says internally wrote 74% of the company’s internal pull requests last month.</p><p>With these tools, Ramp claims to have saved its median customer 7.5%, while helping grow their revenue 16% in their first year.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>Rebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications. </p><p>You can contact or verify outreach from Rebecca by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection#ee9c8b8c8b8d8d8fc08c8b82828f80ae9a8b8d868d9c9b808d86c08d8183\"><span>[email&nbsp;protected]</span></a> or via encrypted message at rebeccabellan.491 on Signal.</p><p>\n\t<a href=\"https://techcrunch.com/author/rebecca-bellan/\">View Bio </a>\n</p>"
   },
   {
     "id": "aihot-20261216-hacker-news-top-e5d5ebf5",
