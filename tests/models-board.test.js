@@ -104,6 +104,55 @@ test('A search from the composite view reveals matching unranked models and the 
   assert.equal(ModelsBoard.formatPrice(null, 'usd', 7.25), '—');
 });
 
+test('Catalog-only releases are searchable without changing scoring or borrowing older results', () => {
+  const payload = ModelsGenerator.buildModelsPayload();
+  const newSlugs = [
+    'gpt-6-3-astra', 'deepseek-v4-1-flash-1214', 'qwen4-35b-a3b',
+    'amazon-ergo-1-0', 'ling-3-2-flash', 'minicpm5-15b-a2-5b'
+  ];
+  for (const slug of newSlugs) {
+    const row = payload.unranked.find(item => item.slug === slug);
+    assert.ok(row, slug);
+    assert.equal(row.rank, null);
+    assert.equal(row.compositeScore, null);
+    assert.deepEqual(row.scores, {});
+    assert.match(row.unrankedReason, /待评测/);
+  }
+  const catalog = ModelsGenerator.loadCatalog();
+  const withoutNew = { ...catalog, models: catalog.models.filter(row => !newSlugs.includes(row.slug)) };
+  const originalRanked = ModelsGenerator.buildOverviewMatrix(payload.benchmarks, withoutNew).filter(row => row.ranked);
+  const ranking = rows => rows.map(({ slug, rank, compositeScore, scores }) => ({ slug, rank, compositeScore, scores }));
+  assert.deepEqual(ranking(payload.ranked), ranking(originalRanked));
+  const oldDeepSeek = payload.overview.find(row => row.slug === 'deepseek-v4-1-flash');
+  assert.ok(Object.keys(oldDeepSeek.scores).length);
+  const dom = buildBoardDom(payload);
+  const doc = dom.window.document;
+  ModelsBoard.initModelsBoard({ root: doc });
+  const search = doc.querySelector('[data-models-search]');
+  search.value = 'gpt 6.3 astra';
+  search.dispatchEvent(new dom.window.Event('input'));
+  const link = doc.querySelector('[data-models-unranked-tbody] a[href="/models/gpt-6-3-astra/"]');
+  assert.ok(link);
+  assert.match(link.closest('tr').textContent, /待评测/);
+});
+
+test('Missing scores are not zeros; measured zero remains valid', () => {
+  for (const score of [null, '', '  ', false, true, [], undefined, NaN, Infinity]) {
+    assert.equal(ModelsGenerator.normalizeEntry({ model: 'Fixture', score }), null);
+  }
+  for (const score of [0, '0']) {
+    assert.equal(ModelsGenerator.normalizeEntry({ model: 'Fixture', score }).score, 0);
+  }
+});
+
+test('Catalog aliases cannot assign a historical score to two versions', () => {
+  const models = [
+    { name: 'Flash 1017', slug: 'flash-1017', aliases: ['Flash'] },
+    { name: 'Flash 1214', slug: 'flash-1214', aliases: [' FLASH '] }
+  ];
+  assert.throws(() => ModelsGenerator.buildOverviewMatrix([], { models }), /Catalog key "flash" is shared/);
+});
+
 test('Dynamic discovery: dropping a new benchmark JSON file is automatically picked up', () => {
   const tmpDir = makeTempDir('models-bench-dynamic-');
   try {

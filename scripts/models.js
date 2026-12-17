@@ -126,7 +126,12 @@ function buildCatalogLookup(catalog) {
     ];
     for (const k of keys) {
       const norm = String(k || '').trim().toLowerCase();
-      if (norm) byKey.set(norm, item);
+      if (!norm) continue;
+      const previous = byKey.get(norm);
+      if (previous && previous !== item) {
+        throw new Error(`[models] Catalog key "${norm}" is shared by "${previous.slug}" and "${item.slug}"`);
+      }
+      byKey.set(norm, item);
     }
   }
   return byKey;
@@ -160,7 +165,9 @@ function computeBlendedUsd(pricingUsd) {
 function normalizeEntry(raw, catalogLookup) {
   if (!raw || typeof raw !== 'object') return null;
   const rawModel = String(raw.model || '').trim();
-  const score = Number(raw.score);
+  const value = raw.score;
+  if (typeof value !== 'number' && !(typeof value === 'string' && value.trim())) return null;
+  const score = Number(value);
   if (!rawModel || !Number.isFinite(score)) return null;
 
   const cat = catalogLookup ? resolveCanonicalModel(rawModel, catalogLookup) : null;
@@ -412,6 +419,52 @@ function buildOverviewMatrix(benchmarks, catalog = { models: [] }, newsIndex = [
 
   const modelMap = new Map();
 
+  function createRecord(key, cat, entry = {}) {
+    const pricingUsd = cat && cat.pricingUsd ? {
+      input: Number(cat.pricingUsd.input),
+      output: Number(cat.pricingUsd.output),
+      cacheRead: cat.pricingUsd.cacheRead !== null && cat.pricingUsd.cacheRead !== undefined
+        ? Number(cat.pricingUsd.cacheRead)
+        : null
+    } : null;
+
+    return {
+      slug: key,
+      model: cat ? cat.name : entry.model,
+      provider: cat ? cat.provider : entry.provider,
+      providerBadge: getProviderBadge(cat ? cat.provider : entry.provider),
+      domestic: cat ? Boolean(cat.domestic) : entry.domestic,
+      openWeights: cat ? Boolean(cat.openWeights) : entry.openWeights,
+      weightsUrl: (cat && cat.weightsUrl) || '',
+      officialUrl: cat?.officialUrl || '',
+      pricingUrl: cat?.pricingUrl || '',
+      pricingNote: cat?.pricingNote || null,
+      subscriptionOnly: Boolean(cat?.subscriptionOnly),
+      reasoning: cat ? Boolean(cat.reasoning) : entry.reasoning,
+      releaseDate: (cat && cat.releaseDate) || entry.releaseDate || '',
+      contextLength: (cat && Number(cat.contextLength)) || null,
+      pricingUsd,
+      blendedUsd: computeBlendedUsd(pricingUsd),
+      scores: {},
+      normalizedScores: {},
+      benchNotes: {},
+      domainScores: {},
+      domainBenchCounts: {},
+      benchCount: 0,
+      coveragePct: 0,
+      compositeScore: 0,
+      avgNormalized: 0,
+      ranked: false,
+      rank: null,
+      unrankedReason: '',
+      relatedNews: []
+    };
+  }
+
+  for (const cat of catalogBySlug.values()) {
+    if (cat.slug && cat.name) modelMap.set(cat.slug, createRecord(cat.slug, cat));
+  }
+
   for (const bench of benchmarks) {
     for (const entry of bench.entries) {
       const key = entry.slug;
@@ -419,45 +472,7 @@ function buildOverviewMatrix(benchmarks, catalog = { models: [] }, newsIndex = [
       const cat = catalogBySlug.get(key) || resolveCanonicalModel(entry.model, catalogLookup);
 
       if (!record) {
-        const pricingUsd = cat && cat.pricingUsd ? {
-          input: Number(cat.pricingUsd.input),
-          output: Number(cat.pricingUsd.output),
-          cacheRead: cat.pricingUsd.cacheRead !== null && cat.pricingUsd.cacheRead !== undefined
-            ? Number(cat.pricingUsd.cacheRead)
-            : null
-        } : null;
-
-        record = {
-          slug: key,
-          model: cat ? cat.name : entry.model,
-          provider: cat ? cat.provider : entry.provider,
-          providerBadge: getProviderBadge(cat ? cat.provider : entry.provider),
-          domestic: cat ? Boolean(cat.domestic) : entry.domestic,
-          openWeights: cat ? Boolean(cat.openWeights) : entry.openWeights,
-          weightsUrl: (cat && cat.weightsUrl) || '',
-          officialUrl: cat?.officialUrl || '',
-          pricingUrl: cat?.pricingUrl || '',
-          pricingNote: cat?.pricingNote || null,
-          subscriptionOnly: Boolean(cat?.subscriptionOnly),
-          reasoning: cat ? Boolean(cat.reasoning) : entry.reasoning,
-          releaseDate: (cat && cat.releaseDate) || entry.releaseDate || '',
-          contextLength: (cat && Number(cat.contextLength)) || null,
-          pricingUsd,
-          blendedUsd: computeBlendedUsd(pricingUsd),
-          scores: {},
-          normalizedScores: {},
-          benchNotes: {},
-          domainScores: {},
-          domainBenchCounts: {},
-          benchCount: 0,
-          coveragePct: 0,
-          compositeScore: 0,
-          avgNormalized: 0,
-          ranked: false,
-          rank: null,
-          unrankedReason: '',
-          relatedNews: []
-        };
+        record = createRecord(key, cat, entry);
         modelMap.set(key, record);
       } else {
         if (!record.releaseDate && entry.releaseDate) record.releaseDate = entry.releaseDate;
@@ -509,7 +524,9 @@ function buildOverviewMatrix(benchmarks, catalog = { models: [] }, newsIndex = [
     const unrankedReason = ranked
       ? ''
       : (benchCount === 0
-        ? '目前仅有参考项成绩，待补充综合榜所需评测'
+        ? (Object.keys(row.scores).length
+          ? '目前仅有参考项成绩，待补充综合榜所需评测'
+          : '待评测：暂无已验证成绩')
         : `评测覆盖不足（当前 ${benchCount}/${totalScoringBenchmarks} 项，需至少 ${minBenchmarksForRank} 项且覆盖 ${minDomainsForRank} 个领域）`);
 
     const cat = catalogBySlug.get(row.slug);

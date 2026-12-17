@@ -167,6 +167,9 @@ const evaluatedBenchmarks = benchmarks.filter(
     <!-- Per-Benchmark Detail Table -->
     <section class="model-detail-section">
       <h2 data-i18n-key="models.detail.benchmarksTitle">Evaluated Benchmarks (<%= evaluatedBenchmarks.length %>)</h2>
+      <% if (!evaluatedBenchmarks.length) { %>
+        <p data-en="Awaiting evaluation: no verified scores yet." data-zh="待评测：暂无已验证成绩">Awaiting evaluation: no verified scores yet.</p>
+      <% } else { %>
       <div class="models-table-card">
         <div class="models-table-wrap">
           <table class="models-table">
@@ -215,6 +218,7 @@ const evaluatedBenchmarks = benchmarks.filter(
           </table>
         </div>
       </div>
+      <% } %>
     </section>
 
     <!-- Related News from /news/ -->
