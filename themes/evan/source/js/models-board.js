@@ -741,7 +741,8 @@
           </td>
           <td class="col-composite">—</td>
           <td><span class="models-model-notes">${mode === 'zh' ? escapeHtml(row.unrankedReason) :
-            (row.benchCount ? 'Insufficient coverage across ranking benchmarks and domains.' : 'Only reference scores are available.')}</span></td>
+            (row.benchCount ? 'Insufficient coverage across ranking benchmarks and domains.' :
+              Object.keys(row.scores || {}).length ? 'Only reference scores are available.' : 'Awaiting evaluation: no verified scores yet.')}</span></td>
         </tr>`)
         .join('');
     }
