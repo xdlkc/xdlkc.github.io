@@ -1,5 +1,271 @@
 [
   {
+    "id": "aihot-20261217-the-verge-ai-fe9e92bf",
+    "title": "AI 代理动用你的钱出了错谁负责？目前没人说得清",
+    "originalTitle": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "author": "Mia Sato",
+    "summary": "花旗、美国银行、摩根大通等多家金融机构近月接连提醒用户：若让 AI 代理访问你的账户，出了损失银行可能概不负责。随着用户开始让 AI 代理接入生活的方方面面，各机构正在用户条款中新增针对代理操作的具体内容，但出错后的责任归属目前仍无定论。",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-17T13:30:00.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.148Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 治理",
+      "AI Agent",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI 代理",
+      "责任界定",
+      "银行业"
+    ],
+    "context": "AI 代理正加速接入支付与消费场景，金融损失的责任划分成为行业与监管都尚未回答的问题。",
+    "contentHtml": "<p>Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all <a href=\"https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/\">warned</a> their customers: If you give an AI agent access to your account, don’t come crying to us.</p><p>As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta’s Muse or ChatGPT’s Dots. PNC Bank, for example, is updating its terms effective December 19th to state that “subject to applicable law, you’re responsible for the activity of any agent you authorize, including transactions it initiates and information it accesses or shares,” according to a message to customers seen by <em>The Verge</em>.</p><p>Consumers have unleashed agents on their email inboxes, bank accounts, restaurant reservation systems, and online shopping sites. But using agents can also have unintended consequences. <em>Reuters</em> <a href=\"https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/\">reported</a> in November that Meta employees flagged internally a range of issues with Muse, including the agent booking non-refundable lodging, making up prices on items that it purchased, and informing employees of bank account balances they didn’t recognize. In tests, <em>The Verge</em> was able to use Muse to <a href=\"https://www.theverge.com/report/1015811/ai-shopping-agents-blocked-amazon-the-realreal-target-meta-muse\">hold luxury items hostage</a>, for example, but also <a href=\"https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test\">ran into restrictions on human-driven purchases</a> after using agents to shop. Even as retailers and other entities introduce partnerships with agentic systems, it’s still unclear who — or what — bears responsibility when an agent goes off the rails.</p><p>Citibank says it will consider actions taken by an agent to be authorized by the human user, even in the case of data leaks</p><p>There’s something of a game of liability hot potato happening between banks, customers, and AI companies making agentic tools — and perhaps unsurprisingly, nobody wants to be on the hook for mistakes. As agents have become more widely used, entities like banks and retailers have developed their own rules around who’s responsible for what actions AI takes, putting the onus on AI companies and/or customers. Walmart, for example, <a href=\"https://goto.walmart.com/c/482924/565706/9383?u=https%3A%2F%2Fwww.walmart.com%2Fhelp%2Farticle%2Fwalmart-agentic-access-terms%2Fd048fc229d7549738d7c05a4317e24d7&amp;partnerpropertyid=7032191\">states</a> the company is not liable for “decisions made by an agent, including but not limited to product or quantity selections, delivery choices, substitution decisions, or out-of-scope or misaligned actions taken by an agent.” Citibank’s terms go one step further, saying it will consider actions taken by an agent to be authorized by the human user, even in the case of data leaks. If an agent makes an error or goes against a user’s prompt, “Citi shall have no responsibility or other obligation to investigate the authority or validity of any such actions,” <a href=\"https://go.skimresources.com/?id=87443X1797501&amp;xs=1&amp;url=http%3A%2F%2Fciti.com%2Ftandc%2Fview-printable-version\">the company writes</a>. <em>Semafor</em> <a href=\"https://www.semafor.com/article/12/08/2026/banks-take-on-the-ai-agents\">reported</a> this month that the Bank Policy Institute is <a href=\"https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/\">calling for more stringent guardrails</a> around agents, including having agents clearly identified and holding AI companies liable when an agent acts without a user’s authorization.</p><p>Until now, US laws on financial transactions have focused on who has authority to take actions — someone stealing your credit card to make purchases is cut and dry in a way that agentic transactions are not. There’s also no precedent for agents making financial transactions.</p><p>“All emerging technologies, but AI in particular, challenge one of the central assumptions of US law, which is that a human has made a decision at some point,” says Tracy Pearl, a law professor at Arizona State University.</p><p>One comparison Pearl offers is romance traps, where people willingly send money to entities that may turn out to be scammers. Both cases highlight a difficulty in holding other parties responsible while also acknowledging a person’s agency to do what they want with their money.</p><p>“It turns out that that was a really foolish idea or that they were making those decisions without all of the information, and banks are not on the hook for that. Banks have warned people,” Pearl says. What’s more, without access to things like a customer’s chat logs with AI, Pearl says banks are not equipped to investigate whether an agent’s action was authorized and reverse transactions.</p><p>“Banks don’t want to invest the time, effort, and capital that is required to try to disentangle each of these transactions that somebody challenges,” she says.</p><p>“Who’s left as collateral damage?”</p><p>Clarifying questions around AI agents would ordinarily be the job of regulators like the Consumer Financial Protection Bureau, says Evan LeFlore, director of AI, innovation, and economic opportunity at Better Markets. (The CFPB, created in the wake of the 2008 financial crisis, was <a href=\"https://apnews.com/article/donald-trump-doge-cfpb-elon-musk-456b747c367fccbcf3b74d2893cd1a35\">gutted by the Trump administration</a> and Elon Musk’s Department of Government Efficiency last year.) Federal banking regulators like the Office of the Comptroller of the Currency, the Fed, or the FDIC could also step in and define how agents and liability should be treated, LeFlore says. Agent actions also are on a spectrum of seriousness: There’s a difference between buying the wrong sweater and making irreversible financial transactions.</p><p>“Consumers probably just won’t know [about the ambiguity] until it’s too late, and that’s the real devastating part,” LeFlore says. “Who’s left as collateral damage? It is the people who are potentially harmed by the agents going rogue.” People may allow agents to take actions on their behalf assuming their money is protected under existing rules, only to later realize that it’s not clear cut.</p><p>Both Meta and OpenAI said user approval is required before agents make purchases, allowing customers to review transactions before they’re initiated.</p><p>OpenAI spokesperson Shaokyi Amdo told <em>The Verge</em> in an email that users should contact customer support if ChatGPT purchases something different from what a user approves or if a user believes someone else gained access to their account. For unrecognized charges or disputes, Amdo said users should contact their credit card issuer and said that order issues, cancellations, returns, and refunds are handled by merchants under their own policies. OpenAI’s terms of use include a clause limiting the company’s liability at $100 or the amount a user paid OpenAI in the last 12 months. Meta caps that first figure at $250.</p><p>“We have safeguards in place to protect your information, sign-in uses Meta Account authentication, and eligible purchases through Link come with purchase protections,” Meta spokesperson Tracy Clayton said in an email.</p><p>In the absence of federal action, some state regulators are voicing skepticism of banks’ ability to offload all the responsibility onto customers. In California, secretary of Business and Consumer Services Agency Rohit Chopra <a href=\"https://www.reuters.com/legal/transactional/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-2026-12-07/\">told</a> <em>Reuters</em> he was “concerned the banks are trying to pass off on consumers a liability that should be the banks’ or the AI provider’s.”</p><p>“Until we have [regulatory and legal bodies saying] this is where things stand, consumers, banks, technology companies, and other intermediaries are kind of left shaping the rules themselves,” LeFlore says.</p><p>In early December, New York’s Department of Financial Services put out <a href=\"https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI\">a request for information</a> seeking details on the financial industry’s use of AI, including how companies ensure actions taken by agents align with what a consumer wants. Kaitlin Asrow, acting superintendent of DFS, <a href=\"https://www.newyorkfed.org/research/conference/2026/nyfed-innovation\">said in June</a> that the department was focused on agentic AI systems.</p><p>“Where does liability sit? How do we maintain those essential consumer protections and the payments flow in our financial system that we’ve had for a very long time?” she said. “The idea that a transaction can self-execute is a little bit jarring for a regulator. How do I make sure that the consumer is protected throughout?” DFS didn’t respond to a request for comment.</p><p>Cities including New York have <a href=\"https://www.nyc.gov/site/dca/news/082-26/mamdani-administration-examine-impacts-agentic-ai-consumers-markets-affordability\">indicated</a> they’re assessing the risks of AI agents and potential regulatory actions. In the absence of settled case law, users are finding themselves in a strange middle ground. Consumer protection and product liability laws require that companies put out safe products, Pearl says, but consumers shouldn’t count on recovering money through those avenues.</p><p>“Whenever you have a situation where we don’t have well-developed laws, you really are counting on things to go well, and if things don’t go well, it really is unclear what remedies you have available to you,” Pearl says. “I think people need to be really honest with themselves about <span>that.”<span></span></span></p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Mia Sato</span></span></span></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
+    "id": "aihot-20261217-eastmoney-724-54257478",
+    "title": "德勤：2026年A股IPO融资额增长80% 北交所新股数居首",
+    "summary": "德勤中国资本市场服务部12月17日发布《中国内地及香港IPO市场2026年回顾与2027年前景展望》报告，预计2026年A股将有144只新股、合计融资2371亿元，较2025年的116只新股融资1318亿元分别上升24%和激增80%。其中北交所新股数量居首。",
+    "url": "https://finance.eastmoney.com/a/202612173958162168.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-17T13:28:10.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.149Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "市场动态",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "IPO",
+      "德勤",
+      "北交所"
+    ],
+    "context": "德勤年度IPO市场回顾与展望报告，是观察A股一级市场融资节奏与券商投行业务的重要参考。",
+    "contentHtml": "<p>　　12月17日，德勤中国资本市场服务部（下称“德勤”）发布的《中国内地及香港IPO市场2026年回顾与2027年前景展望》报告预计，2026年，A股将有144只新股，合计融资额2371亿元，较2025年的116只新股融资1318亿元，新股数量上升24% ，融资额激增80%。</p><p>　　具体来看，上交所预计有34只新股，合计融资1256亿元；深交所预计有36只新股，合计融资860亿元；北交所预计以74只新股居内地各交易所之首，合计融资255亿元。</p><p>　　德勤中国资本市场服务部华东区上市业务合伙人胡科在发布会上表示：“2026年，以提升上市公司质量与投资者回报为首的资本市场改革成效显著，推动A股新股市场表现位居全球资本市场前列。”</p><p>　　展望2027年，德勤预计，在“投融资<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1217\">综合</a></span><span></span>改革深化+常态化稳市机制”的支撑下，A股新股发行将继续温和增长。</p><p>（文章来源：澎湃新闻）</p><p><span>文章来源：澎湃新闻</span>\n                                        <span>责任编辑：98</span>\n                            </p><p>原标题：德勤：2026年A股IPO融资额增长80%，北交所新股数居首</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e5%be%b7%e5%8b%a4%ef%bc%9a2026%e5%b9%b4A%e8%82%a1IPO%e8%9e%8d%e8%b5%84%e9%a2%9d%e5%a2%9e%e9%95%bf80%25+%e5%8c%97%e4%ba%a4%e6%89%80%e6%96%b0%e8%82%a1%e6%95%b0%e5%b1%85%e9%a6%96&amp;systype=3&amp;id=202612173958162168\">举报</a>\n                                    </p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
+  },
+  {
+    "id": "aihot-20261217-cnbc-markets-18d58b0f",
+    "title": "欧洲央行跟随美联储加息",
+    "originalTitle": "European Central Bank follows Fed with interest rate hike",
+    "summary": "欧洲央行宣布跟随美联储加息，并公布新一轮工作人员宏观经济预测。预测显示2026年和2027年通胀率平均为3.1%，要到2029年才能回归2%的目标水平。",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "source": "CNBC Markets",
+    "publishedAt": "2026-12-17T13:27:49.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.148Z",
+    "score": 92,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "央行政策",
+      "宏观经济",
+      "海外市场",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "欧洲央行",
+      "加息",
+      "美联储",
+      "通胀"
+    ],
+    "context": "美联储率先行动后欧洲央行跟进加息，通胀回落慢于预期意味着紧缩周期可能比市场此前预计的更持久。",
+    "contentHtml": "<p>The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, meeting market expectations with a third and final hike of 2026 amid continued inflationary pressures.</p><p>In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, and not return to the bank's 2% target until 2029.</p><p>Energy prices in the euro zone were up 17.9% year-on-year in November, according to Eurostat data published earlier on Thursday, contributing to a headline inflation rate of 3.7%.</p><p>The 21-nation bloc started 2026 with inflation at just 1.7%, but prices began rising sharply after the Iran war began in late February. </p><p>\"The energy shock that started in March has proved more persistent over recent months,\" the ECB said in a statement Thursday. </p><p>\"This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.\"</p><p>Lorenzo Codogno, founder and chief economist at LC Macro Advisors, told CNBC the decision at the December meeting was \"absolutely as expected\" but left the possibility of future rate hikes \"still wide open.\" </p><p>\"The question is whether at some point companies, given that the state of demand is still decently good, will start moving prices higher. I think the chances are better than even, so I would expect prices to start moving higher in December and January, and that would be the trigger in my view,\" Codogno said.</p><p>It comes after the U.S. Federal Reserve <a href=\"https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html\">hiked rates</a> by 25 basis points on Dec. 9, and signaled the potential for two more increases in 2027.</p><p>The Bank of England, however, surprised traders when it unexpectedly held rates earlier on Thursday. Money market pricing had indicated a high probability of a hike.</p><p><em><strong>This is a breaking news story and will be updated shortly.</strong></em></p>",
+    "author": "Jenni Reid, Chloe Taylor",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>欧洲中央银行周四将关键利率从2.5%上调至2.75%，在通胀压力持续的背景下完成2026年第三次也是最后一次加息，符合市场预期。</p><p>\", \"</p><p>在最新的工作人员宏观经济预测中，欧洲央行预计2026年和2027年通胀率平均为3.1%，要到2029年才能回到该行2%的目标。</p><p>\", \"</p><p>根据欧盟统计局周四早些时候公布的数据，欧元区11月能源价格同比上涨17.9%，推高整体通胀率至3.7%。</p><p>\", \"</p><p>这个由21个国家组成的集团以仅1.7%的通胀率开启2026年，但在2月下旬伊朗战争爆发后，物价开始大幅上涨。</p><p>\", \"</p><p>“始于3月份的能源冲击在过去几个月已被证明更具持久性，”欧洲央行在周四的一份声明中表示。</p><p>\", \"</p><p>“预计这将产生更强的通胀压力，尤其是在近期。尽管迄今为止对潜在通胀和工资的影响有限，但这场冲击的全面影响仍在显现。”</p><p>\", \"</p><p>LC Macro Advisors创始人兼首席经济学家Lorenzo Codogno告诉CNBC，12月会议的决定“完全符合预期”，但未来加息的可能性“依然完全敞开”。</p><p>\", \"</p><p>“问题在于，鉴于需求状况仍然相当不错，企业是否会在某个时点开始上调价格。我认为可能性高于五五开，因此我预计价格将在12月和1月开始上涨，在我看来那将是触发因素，”Codogno说。</p><p>\", \"</p><p>此前，美联储已于12月9日<a href=\"https://www.cnbc.com/%22https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html/%22\">加息</a>25个基点，并暗示2027年可能还有两次加息。</p><p>\", \"</p><p>然而，英国央行周四早些时候意外维持利率不变，令交易员感到意外。货币市场定价此前显示加息概率很高。</p><p>\", \"</p><p><em><strong>这是一则突发新闻，稍后将进行更新。</strong></em></p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261217-eastmoney-724-f75a5f6a",
+    "title": "消息人士：印度阿达尼集团正探索与靛蓝航空联合创始人拉凯什·甘瓦尔合作",
+    "summary": "消息人士称，印度阿达尼集团正探索与靛蓝航空联合创始人拉凯什·甘瓦尔合作。此次合作旨在推进阿达尼集团计划中的航空业进军。",
+    "url": "https://finance.eastmoney.com/a/202612173958160623.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-17T13:24:09.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.149Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国际财经",
+      "航空产业",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "阿达尼集团",
+      "靛蓝航空",
+      "航空业",
+      "印度市场"
+    ],
+    "context": "该消息来自知情人士，合作尚处探索阶段，关系到阿达尼集团的航空业扩张计划。"
+  },
+  {
+    "id": "aihot-20261217-wscn-global-997b725b",
+    "title": "欧洲央行如期加息25个基点，大幅上调2027年通胀预期",
+    "author": "李佳",
+    "summary": "欧洲央行宣布加息25个基点，与市场预期一致，同时大幅上调2027年通胀预期。决议结果符合预期，而远期通胀预期的显著上修是本次声明的核心变化。",
+    "url": "https://wallstreetcn.com/articles/3788356",
+    "source": "华尔街见闻 · 全球",
+    "publishedAt": "2026-12-17T13:24:02.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.149Z",
+    "score": 90,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观",
+      "央行政策",
+      "市场政策",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "宏观",
+      "欧洲央行",
+      "加息",
+      "通胀预期",
+      "货币政策"
+    ],
+    "context": "央行大幅上调2027年通胀预期通常被解读为鹰派信号，市场将重点关注其对后续利率路径的指引。"
+  },
+  {
+    "id": "aihot-20261217-sina-finance-429c1cea",
+    "title": "随着这些风险逼近，苹果股票2027年可能面临严重麻烦",
+    "originalTitle": "随着这些风险逼近，苹果股票在2027年可能面临严重麻烦",
+    "summary": "苹果股票年内上涨21%，成为“七巨头”中表现最好的成员和市场的避险首选，但随着风险逼近，2027年可能面临严重麻烦。在AI巨额支出与不确定性背景下，投资者对苹果正变得“危险地安心”。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkenfck0870826.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-17T13:24:02.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.149Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "苹果",
+      "美股",
+      "七巨头",
+      "市场分析"
+    ],
+    "context": "在AI巨额投入搅动市场的背景下，苹果的避险属性与2027年潜在风险的讨论对投资者有参考价值。"
+  },
+  {
+    "id": "aihot-20261217-eastmoney-724-3bb42a19",
+    "title": "交易员加大对欧洲央行加息的押注",
+    "summary": "交易员加大对欧洲央行加息的押注，市场已完全消化再加息25个基点的预期。该消息属利率预期的盘中变化，尚非央行政策决定。",
+    "url": "https://finance.eastmoney.com/a/202612173958158889.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-17T13:23:00.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.149Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "全球市场",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "欧洲央行",
+      "加息预期",
+      "交易员押注",
+      "宏观利率"
+    ],
+    "context": "利率预期变化对欧元汇率与债市有指示意义，后续可跟踪欧洲央行官员表态与利率决议。"
+  },
+  {
+    "id": "aihot-20261217-the-decoder-1c6e9e0b",
+    "title": "GPT-6.3 Astra 助力清华研究者构建针对通用网络与比特币加密的理论攻击",
+    "originalTitle": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+    "author": "Maximilian Schreiner",
+    "summary": "清华大学一位数学家利用 OpenAI 的 GPT-6.3 Astra 开发出针对椭圆曲线加密的理论攻击方法，该加密保护着比特币、网络流量和即时通讯应用。该方法目前速度太慢，尚无法用于现实攻击，但专家警告 AI 可能帮助优化它。OpenAI 与该研究者均建议尽快迁移至后量子密码学。",
+    "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-17T12:47:00.000Z",
+    "fetchedAt": "2026-12-17T13:31:13.148Z",
+    "score": 88,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "前沿模型",
+      "研究进展",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "GPT-6.3 Astra",
+      "OpenAI",
+      "密码学攻击",
+      "后量子加密"
+    ],
+    "context": "AI 首次深度介入主流加密体系的攻击研究，凸显后量子密码迁移的紧迫性。",
+    "contentHtml": "<p><strong>Mathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography.</strong> The Tsinghua University researcher used OpenAI's new model in Codex to build a classical algorithm for solving the elliptic curve discrete logarithm problem.</p><p>Elliptic curve cryptography helps secure Bitcoin, web traffic, and some messaging apps, among other things. <a href=\"https://www.kaiyizhang.com/articles/discrete-logarithms.html\">Zhang</a> says the <a href=\"https://hexagonmath.org/2612.02490v1\">approach he describes in a preprint</a> is still too slow for real-world attacks and doesn't outperform existing methods on 256-bit curves. He writes that AI generated most of the preprints and that no one has both checked and understood any part of them.</p><p>Chris Peikert of the University of Michigan told the <a href=\"https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23\">Financial Times</a> that the result was very strong in theory, but warned that AI could help optimize the approach for practical attacks. OpenAI and Anthropic had previously pointed to their models' mathematical abilities, prompting <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">a warning from the US National Security Agency</a>. OpenAI said the shift to post-quantum cryptography is becoming increasingly urgent. Zhang also recommends making the switch soon.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>数学家 Kaiyi Zhang 表示，他使用 GPT-6.3 Astra 开发了一种针对椭圆曲线密码学的理论性攻击方法。</strong>这位清华大学研究员在 Codex 中使用 OpenAI 的新模型，构建了一个用于求解椭圆曲线离散对数问题的经典算法。</p><p>椭圆曲线密码学为比特币、网络流量以及一些即时通讯应用等提供安全保障。<a href=\"https://the-decoder.com/%22https://www.kaiyizhang.com/articles/discrete-logarithms.html/%22\">Zhang</a> 表示，<a href=\"https://the-decoder.com/%22https://hexagonmath.org/2612.02490v1/%22\">他在一篇预印本中描述的方法</a>对于现实世界中的攻击而言仍然太慢，并且在 256 位曲线上并未超越现有方法。他写道，这些预印本大部分由 AI 生成，而且目前还没有任何人既核查过又理解过其中的任何部分。</p><p>密歇根大学的 Chris Peikert 向 <a href=\"https://the-decoder.com/%22https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23/%22\">《金融时报》</a>表示，这一结果在理论上非常有力，但他警告说，AI 或许有助于优化该方法以用于实际攻击。OpenAI 和 Anthropic 此前曾强调其模型的数学能力，这促使<a href=\"https://the-decoder.com/%22https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography//%22\">美国国家安全局发出警告</a>。OpenAI 表示，向后量子密码学的过渡正变得日益紧迫。Zhang 也建议尽快完成这一转变。</p><p>\"]}</p>"
+  },
+  {
     "id": "aihot-20261217-eastmoney-724-9326c0bf",
     "title": "英国拟入股英国人工智能公司和项目，计划优先生产AI芯片",
     "originalTitle": "英国拟入股英国人工智能公司和项目",
@@ -3544,39 +3810,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>Google 周三宣布，已向一小批合作组织<a href=\"https://techcrunch.com/%22https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense//%22\">推出</a>其首个专门的网络安全前沿模型 Titanium。这家搜索巨头称该模型“达到了最先进水平”，并夸口称其在某些基准测试上胜过竞争对手的网络模型。</p><p>Titanium 专为七个特定的安全工作领域而设计：漏洞发现、漏洞利用、渗透测试、漏洞修补、恶意软件逆向工程、安全运营辅助，以及 AI 红队测试。</p><p>该公司声称，在与五名网络安全研究人员及研究团队共享该模型后，这些人员在短短 48 小时内，就利用它发现了“互联网关键系统”中的 100 多个零日漏洞。</p><p>Google 还表示，在多项旨在衡量网络安全工具性能的知名基准测试中，包括 WebExploitBench、SRE Bench 和 SEC-bench Pro，Titanium 的表现均优于竞争对手——包括 OpenAI 的 GPT Astra 和 Anthropic 的 Claude Fable。</p><p>“随着攻击者开始使用智能体来自动化网络攻击，标准防御已不再足够，”Google 在周三的一篇博客文章中表示。“Titanium 旨在超越通用模型所能安全提供的范围，在最严苛的安全测试工作流中实现端到端的前沿性能。”</p><p>Titanium 接续 <a href=\"https://techcrunch.com/%22https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon//%22\">Gemini 4 Carbon</a> 而来，后者是 Google 于 10 月下旬发布的最新前沿模型。该模型虽然并非专门的网络模型，但在设计上强化了网络安全能力，并已在发现和修补漏洞等领域</p>"
   },
   {
-    "id": "aihot-20261216-sina-finance-228a0b0d",
-    "title": "12月17日收盘：纳指、标普500涨超1%，费城半导体指数大涨6%",
-    "originalTitle": "12月17日收盘：纳指、标普500涨超1% 费城半导体指数大涨6%",
-    "summary": "美股三大指数12月17日收盘全线上涨，纳指、标普500均涨超1%，费城半导体指数大涨6%。半导体与AI芯片板块迎来报复性大涨带动买盘重新集结，纳指领涨大盘，市场在此前连续回调后企稳回升。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektai7396123.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-16T21:51:47.000Z",
-    "fetchedAt": "2026-12-16T21:53:06.242Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场行情",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美股收盘",
-      "纳斯达克",
-      "费城半导体指数",
-      "AI芯片"
-    ],
-    "context": "此前美股连续回调，半导体与AI芯片板块的大幅反弹是本轮行情核心看点，对判断科技股情绪修复具有参考意义。"
-  },
-  {
     "id": "aihot-20261216-google-research-e7061593",
     "title": "Google Research 用 Earth AI 构建应对疾病暴发的行星级韧性",
     "originalTitle": "Building planetary resilience against disease outbreaks",
@@ -3609,174 +3842,6 @@
     ],
     "context": "该文展示 Google Research 将 Earth AI 应用于疾病暴发防控的研究方向，值得关注。",
     "contentHtml": "<p>Today, we're sharing how we are bringing <a href=\"https://ai.google/earth-ai/\">Google Earth AI</a> to public health to help partners strengthen anticipatory action and health system preparedness against disease threats. As part of Google's broader <a href=\"https://crisisresilience.google/\">Crisis Resilience</a> initiative—which applies AI to physical-world emergencies like <a href=\"https://sites.research.google/gr/floodforecasting/\">flood forecasting</a>, <a href=\"https://sites.research.google/gr/wildfires/\">wildfire tracking</a>, and <a href=\"https://sites.research.google/gr/heat-resilience/\">extreme heat</a>—we are launching our new <a href=\"https://sites.research.google/gr/earth-ai-outbreak-resilience\">Outbreak Resilience</a> initiative.</p><p>Disease outbreaks are heavily shaped by environmental and human factors—from seasonal climate shifts and standing water to population mobility and infrastructure disruptions. In Nigeria’s Adamawa State, for example, <a href=\"https://www.unocha.org/publications/report/nigeria/anticipatory-action-framework-nigeria-floods-28-august-2026\">UN OCHA's Floods Anticipatory Action Framework</a> draws on forecasting tools, including Google's river flood forecasts, to connect early flood warnings to pre-arranged health, water, and sanitation support. That gives teams a head start on preventing subsequent outbreaks like cholera before flood waters rise.</p><p>To support these efforts globally, we are expanding our Earth AI research community and offering trusted partners <a href=\"https://forms.gle/Yn7L6aUH14UvPSZg9\">early access</a> to experimental capabilities—including foundation-model embeddings, multi-step geospatial reasoning, and automated spatial forecasting—already being evaluated with partners tackling Ebola, dengue, and routine health data gaps. Academic, scientific, and public health organizations can apply to test, refine, and help shape these capabilities.</p><h2>Connecting planetary and local data for earlier action</h2><p>Outbreak risk rarely stems from one signal. Where and when a disease spreads is shaped by the interplay of climate, land use, infrastructure, and human mobility alongside local health capacity. When scientists and public health teams can bring satellite observations, weather forecasts, and dynamic population context together with local health data, they gain the foresight needed to strengthen anticipatory action and health system preparedness.</p><p>Often, disease monitoring has relied on static censuses, reporting delayed by weeks or months, and coarse, aggregated data that masks local hotspots - leaving geographic gaps where vulnerability may be highest. By pairing local health data with dynamic environmental and mobility signals—and applying Google Earth AI’s super-resolution capabilities to downscale broad planetary data to finer geographic detail—teams can pinpoint local risk clusters and unearth those blind spots, building lasting preparedness capacity before emergencies threaten routine healthcare.</p><p>Together, continuous preparedness and anticipatory action build true outbreak resilience. Combining planetary and local signals in minutes rather than weeks lets health leaders act ahead of predicted surges—pre-positioning vaccines, diagnostics, and mobile labs to help protect lives and livelihoods while helping health systems address outbreaks and recover without disrupting essential health services.</p><h2>Building outbreak resilience with Google Earth AI</h2><p>Google Earth AI fuses satellite remote sensing, weather models, and population dynamics, alongside other rich geospatial data, with reasoning capabilities built with Gemini to assist public health teams with analyzing environmental and human risk factors together. Our goal is to support core public health tasks—forecasting outbreaks and hotspots through spatial modeling, pinpointing localized risk clusters at finer geographic detail with super-resolution, and filling reporting gaps through spatial interpolation and extrapolation.</p><p>Three complementary Google Earth AI capabilities enable health decision-makers to build this continuous analytical capacity rather than starting from scratch in every crisis:</p><h3>Population Dynamics Foundation Model (PDFM)</h3><p>The <a href=\"https://research.google/blog/insights-into-population-dynamics-a-foundation-model-for-geospatial-inference/\">Population Dynamics Foundation Model</a> (PDFM) generates self-supervised, 330-dimensional \"place\" embeddings refreshed monthly across geographies. Each embedding compresses anonymized search trends and busyness patterns, maps points of interest, and weather and air quality signals into a compact location vector. The embeddings, available as <a href=\"https://developers.google.com/maps/documentation/population-dynamics-insights/overview\">Population Dynamics Insights</a> (PDI) from Google Maps Platform, <a href=\"https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/\">enable organizations</a> to understand the \"DNA\" of any location, fill critical data gaps, and model human-environment interactions globally with unprecedented precision and zero manual feature engineering.</p><p>Because these embeddings act as plug-and-play covariates, researchers can feed them directly into interpretable statistical, Bayesian, or time-series models without rebuilding pipelines.</p><h3>Geospatial Reasoning</h3><p>Earth AI’s <a href=\"https://sites.research.google/gr/geospatial-reasoning/\">Geospatial Reasoning</a> agent built with Gemini unites these models and prediction engines in one conversational workflow. Given a natural-language question, the agent constructs a multi-step plan and orchestrates over 70 Google Earth AI tools and public datasets—including WeatherNext, Flood Forecasting, PDFM, AlphaEarth Foundations, <a href=\"https://research.google/blog/google-earth-ai-unlocking-geospatial-insights-with-foundation-models-and-cross-modal-reasoning/\">Remote Sensing Foundations</a>, <a href=\"https://mapsplatform.google.com/maps-products/\">Google Maps Platform</a>, <a href=\"https://earthengine.google.com/\">Google Earth Engine</a>, <a href=\"https://datacommons.org/\">Data Commons</a>, and <a href=\"https://datasetsearch.research.google.com/\">Google Dataset Search</a>.</p><p>Scientists and health decision-makers can bring their own local datasets—such as aggregated case counts or custom health-zone boundaries—and cross-reference them with planetary data layers. Human oversight remains central throughout: every run produces auditable plans, clear data attribution, and inspectable code that teams can review before acting.</p><h3>Planetary Prediction Engine (PPE)</h3><p>When teams need to move quickly from an epidemiological question to a validated spatial forecast, Earth AI’s experimental <a href=\"https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai/\">Planetary Prediction Engine</a> (PPE) automates the modeling pipeline. Given a plain-language query and local outcome data, PPE identifies relevant public and private datasets, selects the most impactful model features, prevents data leakage, and trains and validates the predictive model. Tasks that used to take weeks to run, such as spatial regression, super-resolution downscaling, and real-time spread forecasting (nowcasting), can now run in minutes.</p><h2>Evaluation with global health partners</h2><p>To see how these tools perform in practice, we've collaborated with international response agencies and academic modeling groups—spanning health system preparedness in data-constrained settings, seasonal dengue forecasting, and active outbreak response.</p><h3>Ebola response and spatial transmission prediction in DRC</h3><p>During an active Ebola outbreak in the Democratic Republic of the Congo (DRC), the <a href=\"https://www.afro.who.int/\">WHO Regional Office for Africa</a> (WHO AFRO) Emergency Preparedness Hub in Dakar used Geospatial Reasoning to map remote mining corridors where mobility and exposure can intersect. In minutes—saving experts weeks of manual GIS work—the team pinpointed 48 exposed settlements and over 45,500 at-risk people, helping prioritize mobile labs and cross-border monitoring.</p><p>\"Every day counts in an outbreak. The WHO AFRO Regional Emergency Hub for Public Health Intelligence and Data Innovation brings together surveillance, laboratory, geospatial and open-source intelligence so that countries can detect and act on threats sooner. Between 2023 and 2025, we reduced the time to detect outbreaks in the African Region from seven days to two. With Google Research and Earth AI, we are now working to give our teams and member states earlier warning and the lead time to prepare and respond. These tools strengthen the judgment of our epidemiologists and field teams in the region.\"</p><p>Dr. Etien Luc Koua, Programme Area Manager, Health Emergency Intelligence and Surveillance, and Dakar Emergency Hub Coordinator, WHO Regional Office for Africa</p><p>Alongside the Epidemic Modeling and Intelligence Unit (UMIE) at the DRC's <a href=\"https://inrb.net/index.php\">National Institute of Biomedical Research</a> (INRB), the team also evaluated PPE for real-time spread forecasting during the <a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614\">2026 Bundibugyo ebolavirus outbreak</a>. Across five weekly forecasts ranking which uninfected health zones faced the highest risk of transmission, PPE reached 83.3% <a href=\"https://en.wikipedia.org/wiki/Precision_and_recall\">Recall@10</a>—correctly flagging 15 of 18 newly affected zones in its top ten predictions. Fusing epidemiological signals with PDFM embeddings and PPE-selected covariates delivered a 10.3 percentage point gain over the published <a href=\"https://www.epidemiological.org/t/real-time-spatiotemporal-risk-modelling-of-the-bundibugyo-ebola-virus-outbreak-2026/16\">Bayesian baseline</a> (~73%), detailed in our <a href=\"https://research.google/pubs/pub1108070/\">Planetary Prediction paper</a>.</p><h3>Closing gaps in routine health data for stronger preparedness in Malawi</h3><p>Health system preparedness starts long before an outbreak begins, yet reliable local data is often sparse. In a <a href=\"https://arxiv.org/abs/2510.25954\">study</a> led by <a href=\"https://coopersmith.org/\">Cooper/Smith</a>, PDFM and AlphaEarth embeddings were combined with other data sources available to Cooper/Smith to estimate health and population indicators across 552 health facility catchment areas in Malawi. Approaches built on geospatial foundation models outperformed traditional geostatistical methods on 13 of 15 indicators, demonstrating how combining planetary and local signals can strengthen ongoing disease monitoring and health-system planning in data-constrained settings.</p><h3>Forecasting seasonal dengue surges in Brazil</h3><p>Researchers at the <a href=\"https://www.psi.ox.ac.uk/\">University of Oxford</a>, working with Brazilian and international collaborators, <a href=\"https://www.medrxiv.org/content/10.64898/2026.11.05.26367335v1\">evaluated</a> dengue forecasts across more than 5,500 Brazilian municipalities at horizons ranging from one month to one year. By incorporating our PDFM embeddings, which capture aspects of human activity, mobility, the built environment and climate, the researchers improved mean probabilistic forecasting performance in 19 of 20 model–horizon combinations, with benefits varying across models and geographical settings. Google's time-series foundation model, TimesFM, demonstrated strong predictive performance at longer horizons compared with the other models evaluated. Together, these retrospective findings highlight how foundation models can strengthen dengue forecasting, with the potential to support earlier epidemic preparedness, resource allocation and public health planning.</p><h2>Connecting with Google's broader infectious disease research</h2><p>Geospatial intelligence addresses one part of the infectious disease challenge—understanding the environmental and population context behind where and when risks emerge. Our work complements parallel research spanning frontline diagnostics and scientific modeling across Google. At the point of care, open health models like <a href=\"https://blog.google/innovation-and-ai/technology/health/medgemma-global-healthcare/\">MedGemma</a>, acoustic screening via <a href=\"https://blog.google/innovation-and-ai/technology/health/ai-model-cough-disease-detection/\">HeAR</a>, and machine learning for <a href=\"https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/\">frontline TB screening</a> help accelerate diagnosis in resource-limited settings. Meanwhile, our <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts/\">Empirical Research Assistant (ERA)</a>—whose flu model ranked first for predicting U.S. influenza hospitalizations in the 2025–26 CDC FluSight season—shows how automated scientific software can strengthen forecasting. Together, these efforts reflect Google’s wider work <a href=\"https://blog.google/innovation-and-ai/technology/health/ai-health-research/\">applying technology to understand and treat disease</a>.</p><h2>Looking ahead: Building outbreak resilience together</h2><p>Strengthening anticipatory action and health system preparedness for lasting outbreak resilience won't happen inside a single lab. It requires connecting Earth scientists, machine learning researchers, anticipatory-action networks, and local health leaders around open evaluations, field realities, and workflows that respect national data sovereignty.</p><p>We're inviting researchers, health ministries, and public health organizations to test and refine these experimental tools with us. Explore demos, partner case studies, and ways to get early access <a href=\"https://sites.research.google/gr/earth-ai-outbreak-resilience\">here</a>.</p><h2>Acknowledgements</h2><p><i>We thank and acknowledge the contributions from our partner collaborators—including WHO AFRO, INRB Epidemic Modeling and Intelligence Unit , Cooper/Smith and Dylan Green, and University of Oxford Pandemic Sciences Institute.</i></p>"
-  },
-  {
-    "id": "aihot-20261216-wscn-global-7294ccab",
-    "title": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工",
-    "author": "鲍奕龙",
-    "summary": "据报道，SpaceX正联手博通研发AI芯片，目标在2028年完成芯片设计，台积电可能负责代工生产。该消息意味着SpaceX将切入AI算力硬件领域，博通的定制芯片业务与台积电的代工订单预期由此受到市场关注。",
-    "url": "https://wallstreetcn.com/articles/3788287",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-16T21:33:41.000Z",
-    "fetchedAt": "2026-12-16T21:53:06.242Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "半导体",
-      "市场动态",
-      "AI基础设施",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "SpaceX",
-      "博通",
-      "AI芯片",
-      "台积电"
-    ],
-    "context": "若消息属实，SpaceX入局将搅动AI芯片竞争格局，定制芯片赛道及产业链相关公司预期值得关注。"
-  },
-  {
-    "id": "aihot-20261216-bloomberg-markets-db3e75a2",
-    "title": "美光因85亿美元苹果合作大涨8%，芯片股集体走强",
-    "originalTitle": "Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally | Closing Bell",
-    "summary": "美光科技因与苹果达成的85亿美元合作关系股价大涨8%，芯片股同步走强。该消息为彭博Closing Bell节目报道的当日美股收盘焦点之一。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-16T21:24:24.000Z",
-    "fetchedAt": "2026-12-16T21:53:06.242Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "半导体",
-      "市场动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美光",
-      "苹果",
-      "芯片股",
-      "美股收盘"
-    ],
-    "context": "存储芯片龙头与苹果的大额合作带动半导体板块情绪，是当日美股收盘的重要市场动态。",
-    "contentHtml": "<p>Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>彭博电视、彭博电台和 YouTube 将由 Romaine Bostick、Carol Massar 和 Tim Stenovec 为您带来美股收盘的全方位跨平台报道。（来源：彭博）</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261216-eastmoney-724-324dfb46",
-    "title": "据悉OpenAI最新一轮融资仍未完成，估值目标已降至1.25万亿美元",
-    "originalTitle": "据悉OpenAI最新一轮融资仍未完成",
-    "summary": "OpenAI最新一轮融资仍未完成，公司正寻求以1.25万亿美元的估值融资至多200亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金。该估值目标此前至少为1.4万亿美元，后被下调，越来越多投资者开始对其高估值持怀疑态度。",
-    "url": "https://finance.eastmoney.com/a/202612173957271262.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-16T21:20:38.000Z",
-    "fetchedAt": "2026-12-16T21:53:06.242Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "AI产业",
-      "一级市场",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "OpenAI",
-      "融资",
-      "估值",
-      "AI行业"
-    ],
-    "context": "OpenAI大规模融资遇阻、估值目标遭下调，是观察投资者对AI公司高估值态度变化的重要信号。"
-  },
-  {
-    "id": "aihot-20261216-eastmoney-724-d47eb8e2",
-    "title": "富时A50期指连续夜盘收涨0.19%，报12686点",
-    "originalTitle": "富时A50期指连续夜盘收涨0.19% 报12686点",
-    "summary": "富时A50期指连续夜盘收涨0.19%，报12686点。",
-    "url": "https://finance.eastmoney.com/a/202612173957271167.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-16T21:15:45.000Z",
-    "fetchedAt": "2026-12-16T21:53:06.242Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "市场行情",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "富时A50",
-      "期指夜盘",
-      "市场快讯"
-    ],
-    "context": "富时A50期指覆盖A股大型蓝筹股，夜盘走势常被视为观察次日A股开盘情绪的参考指标。"
-  },
-  {
-    "id": "aihot-20261216-bloomberg-markets-a7be934c",
-    "title": "AI交易如何变成ANT交易：华尔街审视首只纯前沿AI概念股",
-    "originalTitle": "How the AI Trade Became the ANT Trade",
-    "author": "Joe Weisenthal and Tracy Alloway",
-    "summary": "彭博市场专栏解析AI交易如何演变为ANT交易，聚焦华尔街对首只纯前沿AI概念股的看法。该股被视为前沿AI行情的纯粹标的，其走势成为市场研判AI交易的新焦点。",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/how-the-ai-trade-became-the-ant-trade",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-16T21:13:28.000Z",
-    "fetchedAt": "2026-12-16T21:53:06.242Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场动态",
-      "AI",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "AI交易",
-      "ANT",
-      "美股",
-      "华尔街"
-    ],
-    "context": "纯前沿AI标的成为华尔街新焦点，是观察AI行情资金走向与情绪变化的重要窗口。",
-    "contentHtml": "<p>What Wall Street thinks about the first pure play frontier AI stock.</p>"
   },
   {
     "id": "aihot-20261216-techcrunch-ai-bf7b9845",
@@ -4422,40 +4487,6 @@
     "contentHtml": "<p><a href=\"https://www.theverge.com/authors/lauren-feiner\"><img alt=\"Lauren Feiner\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Lauren_BLURPLE.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Lauren Feiner</span></span></span></p><p><span>is a senior policy reporter at The Verge, covering the intersection of Silicon Valley and Capitol Hill. She spent 5 years covering tech policy at CNBC, writing about antitrust, privacy, and content moderation reform.</span></p><p>Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).</p><p>On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a <a href=\"https://blog.google/products-and-platforms/products/education/ai-products-controls/\">blog post</a> that Google would soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.” Parents will also get access to similar options for their kids’ accounts.</p><p>Google will soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens”</p><p>As part of the settlement with the FTC, Google agreed to pay $1 billion to resolve claims it violated the Children’s Online Privacy Protection Act (COPPA) and deceptively rolled out its AI to minors without parents’ consent, an unnamed FTC official <a href=\"https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\">told <em>Reuters</em></a>, making it the largest COPPA settlement to date. The FTC confirmed the settlement amount in a blog post. “Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents’ consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI,”bureau of consumer protection director Christopher Mufarrige said in a statement, using the abbreviation for <a href=\"https://www.theverge.com/policy/1002468/trump-ai-superintelligence-executive-order-ai\">President Donald Trump’s preferred term for AI</a>, Super Intelligence. “Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”</p><p>Google sparked immediate backlash last month when it announced that it would <a href=\"https://www.theverge.com/tech/1025411/google-turn-off-search-ai-features\">shut off access to Google Search</a> in schools that turn off AI features for K-12 student accounts. The move prompted several major school districts to <a href=\"https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google\">consider alternatives</a> to Google’s ecosystem. Parents of school-aged kids from eight states <a href=\"https://abc7ny.com/story/google-faces-lawsuit-parents-ai-schools/20110577/\">filed a class action lawsuit</a> seeking to get Google to purge Gemini AI from its education products. And several lawmakers sent letters to Google and federal enforcers <a href=\"https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-and-hawley-demand-answers-from-google-about-aggressive-ai-push-in-classrooms\">pushing back on the policy</a> and <a href=\"https://www.politico.com/news/2026/12/01/democrats-urge-probe-of-googles-ai-policies-in-schools-01185866\">urging investigation</a>. Phillips initially <a href=\"http://nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html?unlocked_article_code=1.NlE.VMKr.Cr-g-C6phyfH\">told <em>The New York Times</em></a> that, “Search and AI are deeply integrated.”</p><p>Common Sense Media Founder and CEO Jim Steyer called the settlement “a major victory for kids and schools.”</p><p>Google says it still believes AI can play a valuable role in education, and it will still offer options like “Guided Learning in Search,” which walks through learning problems rather than directly providing a final answer, though these features can be turned off.</p><p><em><strong>Update, December 16th: </strong>Added statement from FTC.</em></p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Lauren Feiner</span></span></span></li><li></li><li></li><li></li><li></li><li></li></ul>"
   },
   {
-    "id": "aihot-20261216-techcrunch-ai-9fea410c",
-    "title": "Cognition 收购 Zellic：两个月内第二起网络安全收购",
-    "originalTitle": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "author": "Russell Brandom",
-    "summary": "AI 编程代理 Devin 的开发商 Cognition 收购安全初创公司 Zellic，这是其两个月内的第二起网络安全领域收购。Cognition 正借此持续扩充自身的网络安全业务布局。本次交易凸显该公司在核心编程代理产品之外向安全能力延伸的战略动作。",
-    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-16T18:00:00.000Z",
-    "fetchedAt": "2026-12-16T18:32:12.576Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "行业并购",
-      "AI编程",
-      "网络安全",
-      "模型发布"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Cognition",
-      "Devin",
-      "收购",
-      "网络安全"
-    ],
-    "context": "头部 AI 编程代理公司连续并购切入安全赛道，反映 coding agent 厂商加速向企业安全能力拓展。",
-    "contentHtml": "<p>Cognition, maker of the AI coding agent Devin, has acquired another startup as it builds out its cybersecurity offerings. On Wednesday, the company announced the acquisition of <a href=\"https://www.zellic.io/\">Zellic</a>, a security firm best known for its work in cryptocurrency.</p><p>“For the next 6-12 months, the most urgent threat every company will face is cybersecurity,” said Cognition in its announcement. “We’re preparing our customers and ourselves for a world where swarms of malicious agents are constantly attacking every single endpoint and system.”</p><p>Zellic has worked as a contractor for some of the most high-profile projects in the cryptocurrency space, including ZCash, the Solana Foundation, and Polymarket. The acquisition also includes V12, an autonomous application-security agent previously spun off from Zellic. Cognition declined to give details on the terms of the acquisition.</p><p>The new acquisition comes <a href=\"https://dealroom.co/news/168226-cognition-buys-code-security-startup-corridor-to-harden-devin/\">less than two months</a> after Cognition acquired Corridor Security, a startup aimed at securing code written by AI agents. Cognition brought on Alex Stamos as its chief security officer earlier this year.</p><p>“We just want to get all the most thoughtful builders and security experts together to build the AI security product that will actually defend against these new attacks,” Cognition co-founder Steve Hao told TechCrunch.</p><p>The new focus comes at an exceptionally chaotic time for cybersecurity professionals. AI models have enabled a new wave of easy-to-exploit cyberattacks, often coordinated autonomously at relentless speed using <a href=\"https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/\">tools like Artex</a>. In December alone, AI-powered attackers have been responsible for <a href=\"https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/\">a breach at DoorDash</a>, a breach at <a href=\"https://www.wsj.com/finance/apollo-globals-athene-says-customer-data-accessed-in-hack-f4db3c8c\">the insurance giant Athene</a>, and <a href=\"https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/\">a string of attacks on U.S. government infrastructure</a>.</p><p>Cognition’s answer to these new threats is a product called <a href=\"https://devin.ai/blog/red-teaming\">Devin Red Team</a>, released earlier this month. Similar to human-led red-teaming, the product launches a swarm of agents to seek out vulnerabilities in a company’s infrastructure, testing attacks from a range of different privilege levels. Once the weak points have been revealed, a separate <a href=\"https://docs.devin.ai/security/security-bot\">Security Bot</a> offering can triage the vulnerabilities and get to work fixing them.</p><p>Some might see it as using AI to solve a problem created by AI — but for Hao, it’s the only way forward.&nbsp;</p><p>“AI is reducing the cost of defense, but it’s reducing the cost of offense even more, and that that asymmetry is why we’re seeing so much like chaos in the security world now,” Hao told TechCrunch. “The offense has adopted AI much more rapidly and deeply. They’re using frontier models to conduct cyber offensive attacks, whereas the defenders are oftentimes still using the same technology they’ve been using for the past 30 years for defense.”</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>\n\t\tRussell Brandom has been covering the tech industry since 2012, with a focus on platform policy and emerging technologies. He previously worked at The Verge and Rest of World, and has written for Wired, The Awl and MIT’s Technology Review.\n He can be reached at <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection\">[email&nbsp;protected]</a> or on Signal at 412-401-5489.\t</p><p>\n\t<a href=\"https://techcrunch.com/author/russell-brandom/\">View Bio </a>\n</p>"
-  },
-  {
     "id": "aihot-20261216-hacker-news-top-002eaba1",
     "title": "多伦多批准为期一年的数据中心暂停令",
     "originalTitle": "Toronto approves one-year data centre moratorium",
@@ -4490,41 +4521,6 @@
     "context": "大城市对数据中心建设按下暂停键，对云与 AI 基础设施选址和布局具有参考意义。",
     "contentHtml": "<h4>Author: Joe Peck</h4><p><img src=\"https://dcnnmagazine.com/wp-content/uploads/2026/12/toronto-data-centre-moratorium.jpg\"></p><p>Toronto City Council has voted 22-2 to introduce a one-year moratorium on new hyperscale data centres, making it the largest city in Canada to adopt such a measure.</p><p><a href=\"https://secure.toronto.ca/council/agenda-item.do?item=2027.MM2.22\">The motion</a>, introduced by Councillor Alejandra Bravo, follows concerns over the environmental impact, water consumption, noise, and electricity demand associated with AI data centres. Opponents of further development have also raised concerns about the potential impact on electricity bills in surrounding communities.</p><p>The decision follows community campaigns across Toronto and Ontario calling for local authorities to pause new AI data centre developments. Ahead of the vote, residents rallied at city hall, while more than 20,000 emails and comments supporting Alejandra’s motion were submitted to the council.</p><p>Evelyn Austin, an organiser with Common Horizon Toronto, comments, “This is a huge win. Big tech billionaires are rolling out behemoth data centres as fast as they can, threatening our environment, straining our energy grid, and driving up electricity bills for working families navigating a cost-of-living crisis.</p><p>“Canada’s largest city just voted to press pause and put the interests of residents ahead of tech giants.”</p><p>Speaking at a press conference before the vote, Alejandra stated, “Big tech would prefer to steamroll ahead, but […] city council [has] a tool to protect our communities and to make sure your voices are heard.”</p><h2>Residents call for greater scrutiny of data centre development</h2><p>The moratorium follows months of campaigning by residents in Scarborough, where people living near the STACK data centre have called for a pause on further development.</p><p>Diane Holmlund, a Scarborough Southwest resident and member of Stop STACK, says, “Passing this motion marks a great win for all who care about the environment, our health, our economy, and our privacy in the face of the insane AI race to dominate the planet.”</p><p>Toronto joins Oakville and Mississauga in adopting restrictions on <a href=\"https://dcnnmagazine.com/?s=Build\">data centre development</a>, alongside municipalities in the USA and elsewhere.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><h4>作者：Joe Peck</h4><p><img src=\"https://dcnnmagazine.com/%22https://dcnnmagazine.com/wp-content/uploads/2026/12/toronto-data-centre-moratorium.jpg/%22\"></p><p>多伦多市议会以 22 票对 2 票表决通过，对新建超大规模数据中心实施为期一年的暂停令，成为加拿大采取此类措施的最大城市。</p><p><a href=\"https://dcnnmagazine.com/%22https://secure.toronto.ca/council/agenda-item.do?item=2027.MM2.22\\%22\">该动议</a>由议员 Alejandra Bravo 提出，源于人们对 AI 数据中心相关的环境影响、水资源消耗、噪音及电力需求的担忧。反对进一步开发的人士还对周边社区电费可能受到的影响表示了担忧。</p><p>这一决定是在多伦多和安大略省各地开展社区运动、呼吁地方当局暂停新建 AI 数据中心之后作出的。投票前，居民在市政厅集会，并向市议会提交了超过 2 万封支持 Alejandra 动议的电子邮件和评论。</p><p>Common Horizon Toronto 的组织者 Evelyn Austin 评论道：“这是一场巨大的胜利。科技亿万富翁们正以最快的速度推出庞大的数据中心，威胁着我们的环境，给我们的电网带来压力，并推高了在生活成本危机中艰难支撑的工薪家庭的电费。</p><p>“加拿大最大的城市刚刚投票按下暂停键，将居民的利益置于科技巨头之上。”</p><p>Alejandra 在投票前举行的新闻发布会上表示：“科技巨头更希望一路横冲直撞地推进，但[…] 市议会[拥有]一种工具，可以保护我们的社区，确保你们的声音被听到。”</p><h2>居民呼吁对数据中心开发进行更严格的审查</h2><p>在实施暂停令之前，士嘉堡的居民已开展了数月的运动，居住在 STACK 数据中心附近的人们呼吁暂停进一步的开发。</p><p>士嘉堡西南区居民、Stop STACK 成员 Diane Holmlund 表示：“在 AI 疯狂竞逐主宰地球之际，这项动议的通过，对所有关心环境、我们的健康、我们的经济和我们的隐私的人来说，都是一次重大胜利。”</p><p>多伦多加入了奥克维尔和密西沙加的行列，对<a href=\"https://dcnnmagazine.com/%22https://dcnnmagazine.com/?s=Build\\%22\">数据中心开发</a>实施限制，与此同时也加入了美国及其他地区的市政当局行列。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261216-ars-technica-ai-4acca283",
-    "title": "Google 校园 AI 搜索强硬立场代价 10 亿美元，与 FTC 达成和解",
-    "originalTitle": "Google’s hard stance on AI search in schools just cost it $1 billion",
-    "author": "Ashley Belanger",
-    "summary": "Google 与美国 FTC 达成 10 亿美元和解，同意让学生可以在学校选择退出 AI 搜索。此次和解由 FTC 促成，回应了家长对校园 AI 搜索的诉求。",
-    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-    "source": "Ars Technica · AI",
-    "publishedAt": "2026-12-16T17:49:10.000Z",
-    "fetchedAt": "2026-12-16T19:39:50.268Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "政策监管",
-      "AI 应用",
-      "研究",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Google",
-      "FTC",
-      "AI 教育",
-      "和解"
-    ],
-    "context": "科技巨头与监管机构围绕校园 AI 使用的博弈以高额和解收场，家长诉求成为影响 AI 进校园方式的关键变量。",
-    "contentHtml": "<p>In late November, lawmakers sent a <a href=\"https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/congressional-letter-to-department-of-justice-federal-trade-commission-concerning-google-disabling.pdf\">letter</a> to FTC chair Andrew Ferguson and the Department of Justice Acting Assistant Attorney General Stanley Woodward, Jr. They warned that Google’s bid to force AI on kids could “expose students to technology that appears more and more likely to have serious negative impacts on young learners.”</p><p>Not only would Google “essentially shut down their access to the open Internet,” lawmakers alleged, but surveys indicated that students using AI may also become vulnerable to “cognitive decline, emotional dependence, and depressed academic performance.”</p><p>To lawmakers, Google seemed to be trying to force kids to “submit to digital surveillance” to expand its tech empire. Accusing Google of putting its “business interests over students’ education and wellbeing,” lawmakers suggested that Google was ultimately angling to use its dominant position in schools to boost key AI market shares.</p><p>“More than 150 million students use Google Classroom, and about 59 percent of the devices shipped to US schools last year were Google Chromebooks,” lawmakers said. “The heavy reliance of schools on Google Search, Chromebooks, and Google Classroom presented an opportunity for Google to gain market share for its AI search products, and Google took it.”</p><h2>Google heard parents, FTC “clearly”</h2><p>In a <a href=\"https://blog.google/products-and-platforms/products/education/ai-products-controls/\">blog post</a> discussing the FTC settlement, Google said it “heard clearly” from parents, lawmakers, and the FTC “that schools and families want more control over AI products for students.”</p><p>“Today, based on their feedback and following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control,” Google said.</p><p>As Google explained, K-12 school administrators around the world will see new options appear “in the coming months.” Specifically, administrators can choose to use “a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.”</p><p>“Parents will also be able to do the same at home for their kids’ accounts through Family Link,” Google said.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>11月下旬，议员们向联邦贸易委员会（FTC）主席 Andrew Ferguson 和司法部代理助理部长 Stanley Woodward, Jr. 发送了一封<a href=\"https://arstechnica.com/%22https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/congressional-letter-to-department-of-justice-federal-trade-commission-concerning-google-disabling.pdf/%22\">信函</a>。他们警告称，谷歌强行向儿童推广人工智能的做法可能“让学生接触到看似越来越可能对年轻学习者产生严重负面影响的技术”。</p><p>\", \"</p><p>议员们声称，谷歌不仅会“基本上切断他们访问开放互联网的渠道”，而且调查显示，使用人工智能的学生还可能容易受到“认知衰退、情感依赖和学业成绩下滑”的影响。</p><p>\", \"</p><p>在议员们看来，谷歌似乎是在试图强迫儿童“屈服于数字监控”，以扩张其科技帝国。议员们指责谷歌将其“商业利益置于学生的教育和福祉之上”，并暗示谷歌最终是想利用其在学校的主导地位来提升其关键人工智能产品的市场份额。</p><p>\", \"</p><p>“超过1.5亿学生使用 Google Classroom，去年运往美国学校的设备中约有59%是 Google Chromebook，”议员们表示。“学校对 Google 搜索、Chromebook 和 Google Classroom 的严重依赖，为谷歌提供了为其人工智能搜索产品抢占市场份额的机会，而谷歌抓住了这一机会。”</p><p>\", \"</p><h2>谷歌“清楚地”听到了家长和 FTC 的声音</h2><p>\", \"</p><p>在一篇讨论与 FTC 达成和解的<a href=\"https://arstechnica.com/%22https://blog.google/products-and-platforms/products/education/ai-products-controls//%22\">博客文章</a>中，谷歌表示，它从家长、议员和 FTC 那里“清楚地听到”，“学校和家庭希望对学生的人工智能产品拥有更多控制权”。</p><p>\", \"</p><p>“今天，根据他们的反馈，并在与联邦贸易委员会（FTC）达成协议之后，我们将赋予学校和家庭更多控制权，”谷歌表示。</p><p>\", \"</p><p>正如谷歌所解释的，全球 K-12 学校的管理员将在“未来几个月”内看到新选项出现。具体而言，管理员可以选择使用“一个不包含 AI Overviews、AI Mode 或 Lens 的搜索版本，但保留网页、图片、视频、新闻和图书标签页”。</p><p>\", \"</p><p>“家长也可以在家中通过 Family Link 对孩子的账户进行同样的设置，”谷歌表示。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261216-github-engineering-ff759bcd",
