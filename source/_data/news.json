@@ -642,6 +642,41 @@
     "contentHtml": "<p>Bloomberg’s Ben Steverman joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Fewer than 4% of Americans take a chance on starting a company, according to research from prominent economists. (Source: Bloomberg)</p>"
   },
   {
+    "id": "aihot-20261218-sec-press-385e2dcd",
+    "title": "SEC 撤销 Regulation NMS 第 611 条与第 610(e) 条规则",
+    "originalTitle": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+    "summary": "美国SEC当日通过修正案，正式撤销Regulation NMS第611条和第610(e)条规则。第611条此前限制对全国市场系统股票的跳价交易，第610(e)条则包含对锁定和交叉报价的限制。两项规则的废除意味着美国股票市场长期执行的跳价保护与锁市约束将被取消。",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+    "source": "美国证监会 (SEC)",
+    "publishedAt": "2026-12-18T21:12:39.000Z",
+    "fetchedAt": "2026-12-18T23:03:37.576Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "监管政策",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "监管"
+    ],
+    "tags": [
+      "监管",
+      "政策",
+      "SEC",
+      "Reg NMS",
+      "监管政策",
+      "市场结构"
+    ],
+    "context": "这是对美国股票市场结构核心交易规则的重大调整，将影响交易所与做市商的报价和执行安排。",
+    "contentHtml": "<p>The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>美国证券交易委员会（SEC）今日通过修订案，废除《NMS 条例》（Regulation NMS）第 611 条和第 610(e) 条。《NMS 条例》第 611 条限制针对所有全国市场系统股票的穿透交易。第 610(e) 条包含对锁定和……的限制</p><p>\"]}</p>"
+  },
+  {
     "id": "aihot-20261218-hacker-news-top-619c208a",
     "title": "Redis 确认 GitHub 遭入侵：被劫持账号波及包签名密钥",
     "originalTitle": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
@@ -4319,40 +4354,6 @@
     "context": "Meta 将旗下 AI 智能体的语音底层模型开放给开发者使用，是语音 AI 生态值得关注的动向。",
     "contentHtml": "<p><strong>Developers can now use Muse Realtime Voice, the voice model behind the speech features in <a href=\"https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-computer-running-ubuntu-linux/\">Meta's AI agent Muse</a>.</strong> The <a href=\"https://research.meta.ai/blog/muse-realtime-voice\">speech-to-speech model</a> takes in spoken audio and responds directly in a synthetic voice. Meta says it hands more complex tasks off to a language model or a developer's own agent and keeps talking in the meantime. The results then feed into its next response. The model runs a simple reasoning step before every reply, and responses are supposed to arrive within a few hundred milliseconds.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.de/wp-content/uploads/2026/12/meta-muse-realtime-voice-airline-support-call-1.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Muse Realtime Voice scores 87 on the <a href=\"https://artificialanalysis.ai/speech-to-speech#sts-quality-index\">Artificial Analysis Speech-to-Speech Index</a>. Meta ran the test with <a href=\"https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/\">Muse Ember</a> as the text backend, at a cost of $1.41 per hour of input audio. <a href=\"https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/\">Google's Gemini Live Duplex 1</a> leads the index with 91 points. Developers can choose from more than 200 voices. Meta trained the model on more than 70 languages and says it has extensively verified eleven of them, including German.</p><p>Muse Realtime Voice is available through the Meta Model API and on the LiveKit and Pipecat platforms. In September, Meta released <a href=\"https://the-decoder.com/metas-new-real-time-audio-model-is-the-foundation-for-ai-assistants-that-never-stop-listening/\">Muse Voice Transcribe</a>, a real-time model that transcribes conversations, tells speakers apart, and detects when a sentence ends.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>开发者现在可以使用 Muse Realtime Voice，即 <a href=\"https://the-decoder.com/%22https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-computer-running-ubuntu-linux//%22\">Meta 的 AI 智能体 Muse</a> 语音功能背后的语音模型。</strong>这款<a href=\"https://the-decoder.com/%22https://research.meta.ai/blog/muse-realtime-voice/%22\">语音到语音模型</a>接收口头音频，并直接以合成的语音作出回应。Meta 表示，它会将较复杂的任务交给语言模型或开发者自己的智能体处理，同时继续对话，这些结果随后会纳入它的下一次回应。该模型在每次回复前都会执行一个简单的推理步骤，响应应在几百毫秒内到达。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.de/wp-content/uploads/2026/12/meta-muse-realtime-voice-airline-support-call-1.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>Muse Realtime Voice 在 <a href=\"https://the-decoder.com/%22https://artificialanalysis.ai/speech-to-speech#sts-quality-index\\%22\">Artificial Analysis Speech-to-Speech Index</a> 上获得 87 分。Meta 使用 <a href=\"https://the-decoder.com/%22https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do//%22\">Muse Ember</a> 作为文本后端进行了测试，成本为每小时输入音频 1.41 美元。<a href=\"https://the-decoder.com/%22https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations//%22\">Google 的 Gemini Live Duplex 1</a> 以 91 分领跑该指数。开发者可以从 200 多种语音中选择。Meta 用 70 多种语言训练了该模型，并表示其中 11 种已得到广泛验证，包括德语。</p><p>Muse Realtime Voice 可通过 Meta Model API 获取，也可在 LiveKit 和 Pipecat 平台上使用。今年 9 月，Meta 发布了 <a href=\"https://the-decoder.com/%22https://the-decoder.com/metas-new-real-time-audio-model-is-the-foundation-for-ai-assistants-that-never-stop-listening//%22\">Muse Voice Transcribe</a>，这是一款实时模型，能够转录对话、区分不同说话者，并检测句子何时结束。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-16868ca7",
-    "title": "纽约广场饭店将闭店翻新至少四年，住客抢订最后一住",
-    "originalTitle": "People Splurge Before The Plaza Closes For Renovations",
-    "summary": "纽约地标建筑广场饭店将因修缮受地标保护的外立面而闭店至少四年，纽约客与游客正抢在关门前入住告别。闭店前的最后一住需求带动消费升温，住客愿为告别体验慷慨买单。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/new-yorkers-splurge-before-the-plaza-hotel-closes-for-renovations",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T11:00:49.000Z",
-    "fetchedAt": "2026-12-18T11:36:43.571Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "消费与旅游",
-      "宏观经济",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "广场饭店",
-      "纽约",
-      "酒店翻新",
-      "旅游消费"
-    ],
-    "context": "广场饭店是纽约最具标志性的奢华酒店之一，长期闭店将牵动当地高端酒店业与旅游消费。",
-    "contentHtml": "<p>New York City’s iconic Plaza Hotel will close for “at least four years” as it undergoes renovations to its landmark-protected facade. As a result, New Yorkers and tourists are splurging to get one last stay at the hotel. @sarahffoster has more. (Source: Bloomberg)</p>"
   },
   {
     "id": "aihot-20261218-the-decoder-1599f561",
