@@ -1,5 +1,73 @@
 [
   {
+    "id": "aihot-20261218-wscn-global-d35afa88",
+    "title": "李强主持召开国务院常务会议，听取公立医院改革进展汇报，研究预算管理制度改革，部署防灾减灾救灾和安全生产工作",
+    "originalTitle": "李强主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。（新华社）",
+    "author": "葛冬瑾",
+    "summary": "李强主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作。会议同时部署了防灾减灾救灾和安全生产工作。",
+    "url": "https://wallstreetcn.com/articles/3788453",
+    "source": "华尔街见闻 · 全球",
+    "publishedAt": "2026-12-18T11:54:24.000Z",
+    "fetchedAt": "2026-12-18T11:55:44.632Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "政策",
+      "宏观经济",
+      "宏观",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "宏观",
+      "国常会",
+      "公立医院改革",
+      "预算管理制度改革",
+      "防灾减灾"
+    ],
+    "context": "国务院常务会议一次部署医疗、财政预算与安全生产等多领域工作，是观察后续政策走向的重要窗口。"
+  },
+  {
+    "id": "aihot-20261218-the-decoder-1eb0bf6b",
+    "title": "Mistral 5 Flash 在智能指数获 40 分，成为中国以外最强开源模型",
+    "originalTitle": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+    "author": "Jonathan Kemper",
+    "summary": "Mistral 发布 Mistral 5 Flash 和 Nano 两款开放权重模型，体积更小却在性能上反超旗舰 Large 4。Flash 在 Artificial Analysis Intelligence Index 拿到 40 分，比 Large 4 高出 14 分，成为中国以外最强的开放模型。不过 Flash 与 OpenAI、Anthropic 和 Google 的顶级闭源模型之间仍有明显差距。",
+    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-18T11:49:29.000Z",
+    "fetchedAt": "2026-12-18T11:55:44.632Z",
+    "score": 90,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "开源生态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Mistral",
+      "开源模型",
+      "基准测试",
+      "Mistral 5 Flash"
+    ],
+    "context": "小尺寸开源模型反超自家旗舰并领跑中国以外开源阵营，是开源生态的标志性进展。",
+    "contentHtml": "<p><strong>Ten weeks after launching Large 4, Mistral has released a preview of two new open-weight models code-named \"NemoChonks\" that the company says outperform its previous flagship despite being significantly smaller.</strong></p><p>Mistral says Mistral 5 Nano has 95 billion parameters, about 7 billion of which are active per token. It runs on a single Nvidia H100 or H200 GPU. Mistral 5 Flash has 422 billion parameters, 24 billion of them active. Both models process text and images, have a 1 million-token context window, and offer three levels of reasoning.</p><p>Flash scored 40 points on the <a href=\"https://artificialanalysis.ai/models/mistral-5-0-flash\">Artificial Analysis</a> Intelligence Index, which combines independent tests of knowledge, coding, and science. That's 14 points higher than <a href=\"https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall/\">Large 4</a>. Nano scored 36 points. The only open models to beat Flash were <a href=\"https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/\">Kimi K3.1 Pro</a> with 47 points and <a href=\"https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/\">Deepseek V4.1 Flash 1214</a> with 41. According to Artificial Analysis, that makes Flash the best-performing open model developed outside China, ahead of the recently released <a href=\"https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/\">Amazon Ergo</a>, which scored 38 points.</p><p>Flash outperforms Amazon Ergo despite activating just 24 billion parameters per token to Ergo's 55 billion. No open model with fewer than 16 billion active parameters scored higher than Nano.</p><p>Artificial Analysis also calculates how much it costs to run a task from the index via API. Flash costs $0.83 per task, slightly less than the $0.86 Deepseek V4.1 Flash 1214 costs. At $0.48 per task, Nano costs about a quarter as much as Claude Haiku 5.5, which earned a similar score and is <a href=\"https://the-decoder.com/claude-haiku-5-5-arrives-with-massive-price-cuts-proving-the-ai-pricing-arms-race-is-far-from-over/\">already priced aggressively</a> by Anthropic's standards.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-artificial-analysis-5acdae326646f8dd0e876016ff8e8ca4037cd7ef-2766x2316-1.avif\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-artificial-analysis-5acdae326646f8dd0e876016ff8e8ca4037cd7ef-2766x2316-1.avif\" alt=\"Zwei Diagramme von Artificial Analysis. Oben zeigt ein Balkendiagramm den Intelligence Index für offene und proprietäre Modelle. Claude Fable 5.2 führt mit 65 Punkten, Mistral 5 Flash kommt auf 40 und Mistral 5 Nano auf 36 Punkte, beide sind mit Pfeilen markiert. Unten trägt ein Streudiagramm den Index gegen die Kosten pro Aufgabe auf einer logarithmischen Dollar-Skala auf, Flash und Nano liegen im günstigen Bereich unter einem Dollar.\" width=\"1600\" height=\"1340\"></a><figcaption>Flash and Nano rank among the top five open models on the Artificial Analysis Intelligence Index and cost less than a dollar per task. | Image: Artificial Analysis</figcaption></figure><h2>Flash gains just two points in an independent coding test</h2><p>Mistral developed its own coding tests, turning 200 pull requests from its internal code repository that weren't part of the training data into tasks with verifiable results. Flash solved 77 percent of them, up from 60 percent for Large 4. Mistral says Nano outperformed Large 4 and was more than 15 times as fast. Surge AI had reviewers compare the models' results. They preferred Flash to <a href=\"https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/\">Kimi K3.1 Pro</a> 68 percent of the time and to <a href=\"https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/\">Deepseek V4.1 Flash 1214</a> 64 percent of the time. Flash won 28 percent of its matchups against Claude Opus 5.5.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-02-monorepo-benchmark.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-02-monorepo-benchmark.jpg\" alt=\"Balkendiagramm mit dem Anteil gelöster Aufgaben aus 200 Pull Requests in Mistrals internem Code-Repository. Mistral Large 4 erreicht 60,5 Prozent, Mistral 5 Nano 68,3, Mistral 5 Flash 77,2, Kimi K3.1 74,0, Deepseek V4.1 Flash 1214 77,8 und Claude Opus 5.5 82,3 Prozent.\" width=\"1660\" height=\"1084\"></a><figcaption>Flash tied Deepseek V4.1 Flash 1214 and trailed Claude Opus 5.5 on Mistral's internal coding test. | Image: Mistral</figcaption></figure><p>Artificial Analysis found a smaller improvement. Flash scored 43 points on the Coding Agent Index, which tested it as a coding agent in Mistral's own Vibe software. Large 4 scored 41 points but cost twice as much per task. Deepseek V4.1 Flash 1214 scored 49 points. Nano earned 31 points, roughly on par with Claude Haiku 5.5.</p><p>Mistral uses its models to develop its own software, too. The company says that after the models started tackling real tasks in its internal repository, weekly code contributions more than quintupled in November alone. It says that's a big reason it was able to follow up on Large 4 so quickly.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-04-monorepo-contributions-chart.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-04-monorepo-contributions-chart.jpg\" alt=\"Säulendiagramm der wöchentlichen Code-Beiträge in Mistrals internem Repository von Dezember 2025 bis November 2026. Die Säulen bleiben bis September flach und steigen ab Oktober steil an, die Markierung lautet &quot;13x in 9 weeks&quot;.\" width=\"807\" height=\"499\"></a><figcaption>Weekly code contributions to Mistral's repository have risen sharply since October, largely thanks to the company's own models, according to Mistral. | Image: Mistral</figcaption></figure><h2>Flash and Nano lead the Cyber Index among open models</h2><p>As it did with Large 4, Mistral is putting cybersecurity front and center. Flash scored 65 points on the Artificial Analysis Cyber Index. Nano and Kimi K3.1 Pro, which has about 2.8 trillion parameters, scored 64 points each. Large 4 scored 51. Per task, Flash costs about a fifth as much as Kimi K3.1 Pro, and Nano costs about an eighth as much. Mistral says both new models reject more harmful cybersecurity requests than any other leading open model. The company measured refusal rates in internal tests and on CyberSecEval 4, StrongREJECT, and JailbreakBench. Vetted partners get access for penetration testing and red teaming through a cybersecurity program that requires identity verification.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-05-cyberseceval-refusal-chart.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-05-cyberseceval-refusal-chart.jpg\" alt=\"Balkendiagramm zur Ablehnungsrate schädlicher Cyberanfragen in CyberSecEval 4. Mistral Large 4 erreicht 71,1 Prozent, Mistral 5 Nano 81,8, Mistral 5 Flash 82,3, Deepseek V4.1 Flash 1214 54,5 und Kimi K3.1 Pro 66,2 Prozent.\" width=\"830\" height=\"518\"></a><figcaption>Both new models rejected more harmful cybersecurity requests than Deepseek and Kimi did on CyberSecEval 4. | Image: Mistral</figcaption></figure><p>The weights are available on <a href=\"https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview\">Hugging Face</a> under a modified MIT license. Providers that sell access to the model as a cloud service and companies with more than $1 billion in annual revenue need a separate agreement with Mistral. As recently as March, Mistral released the similarly sized <a href=\"https://the-decoder.com/mistrals-new-small-4-model-punches-above-its-weight-with-128-expert-modules/\">Small 4, with 119 billion parameters</a>, under the Apache 2.0 license, which allows unrestricted commercial use.</p><p>Mistral recommends a minimum of eight H100 GPUs or two B200 GPUs for Flash. Through the Mistral API and OpenRouter, Flash costs $0.21 per million input tokens and $0.60 per million output tokens. Nano costs half as much for both. Mistral's most recent rates for Large 4 were $0.70 and $2.10, respectively. Paying <a href=\"https://the-decoder.com/mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operating-systems/\">Vibe</a> users can already use both models.</p><p>Mistral is a founding member of the <a href=\"https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/\">Nemotron Coalition</a>, where Nvidia works with other AI companies to develop open models. Mistral and Nvidia's team jointly pretrained Mistral 5, but Mistral handled post-training on its own.</p><h2>EU servers alone aren't a selling point yet</h2><p>Mistral has long lagged well behind its rivals in independent comparisons. Over the summer, the company <a href=\"https://the-decoder.com/mistral-ceo-mensch-says-proprietary-ai-models-give-labs-a-front-row-seat-to-your-business-processes/\">had little that could compete with OpenAI's and Anthropic's top models on performance</a>. Even with roughly 1 trillion parameters, <a href=\"https://the-decoder.com/mistral-large-4-is-said-to-be-the-most-powerful-open-ai-model-from-europe-and-the-u-s/\">Large 4</a> still trailed Claude, GPT-6, and China's best open models by a wide margin in October. With Flash, Mistral has caught up to Deepseek among open models, but it's still a long way behind the closed models from OpenAI, Anthropic, and Google.</p><p>Europe urgently needs a competitive AI model if businesses and government agencies are going to rely less on US providers. Mistral has gotten noticeably more aggressive about pitching businesses on data privacy, EU-based servers, and independence from US companies. That pitch seems to be working: <a href=\"https://the-decoder.com/mistrals-revenue-grows-20x-in-one-year-as-europe-pushes-for-ai-independence/\">CEO Arthur Mensch said in February that Mistral's annualized revenue had topped $400 million</a>, and the company aimed to cross the $1 billion mark by the end of the year. But privacy and European servers alone aren't enough to make the sale as long as Mistral's models lag too far behind US and Chinese rivals on coding and agent tasks.</p><p>Mistral is betting primarily on more computing power to close that gap. In March, the company took out an $830 million loan to build its own data centers. In September, Samsung led a <a href=\"https://the-decoder.com/mistral-ai-raises-3-billion-euros-in-europes-largest-ever-tech-funding-round-despite-lagging-behind-rivals/\">€3 billion funding round</a> that valued Mistral at more than €21 billion. Mistral says it plans to spend most of the money on research, computing capacity, and infrastructure.</p>"
+  },
+  {
     "id": "aihot-20261218-bloomberg-markets-cda837da",
     "title": "Bloomberg专栏作家John Authers用虚构基金\"Hindsight Capital\"复盘2026年最赚钱交易",
     "originalTitle": "Three Trades You Should’ve Made In 2026",
@@ -32,6 +100,76 @@
     ],
     "context": "Bloomberg年末固定复盘栏目，以虚构基金形式回顾全年市场表现，对投资者具有回顾参考价值。",
     "contentHtml": "<p>If you could go back to the beginning of 2026, where would you have invested your money? Bloomberg Opinion columnist John Authers breaks down some of the most lucrative trades of the year with his fictional hedge fund Hindsight Capital LLC. (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261218-hacker-news-top-21d90a34",
+    "title": "德国批准 ISP 保留用户 IP 地址",
+    "originalTitle": "IP address retention by ISPs approved in Germany",
+    "author": "ratio53",
+    "summary": "德国批准互联网服务提供商（ISP）保留用户 IP 地址，相关决议文件已发布在德国联邦议院官网。该政策明确了 ISP 在 IP 地址留存方面的义务，具体内容以官方文件为准。",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-18T11:30:32.000Z",
+    "fetchedAt": "2026-12-18T11:55:44.632Z",
+    "score": 77,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "政策监管",
+      "隐私与合规",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "德国",
+      "ISP",
+      "IP地址保留",
+      "隐私监管"
+    ],
+    "context": "IP 数据留存直接关系 ISP 合规义务与用户隐私，是值得工程与隐私社区关注的政策动向。",
+    "contentHtml": "<p><span>Schutz des Fernmeldegeheimnisses versus Verfolgung von Verbrechen: Zwischen diesen beiden Polen wird seit mehr als 20 Jahren über die Speicherung sogenannter</span><span> IP</span><span>-Adressen diskutiert. Die</span><span> internet protocol address</span><em><span>&nbsp;</span></em><span>gilt als „digitale Anschrift“ für </span><span>Computer</span><span> in Netzwerken oder im Internet. Am <strong>Freitag, 18. Dezember 2026</strong>, verabschiedete der Bundestag mit den Stimmen der Koalitionsfraktionen CDU/CSU und SPD nun ein Gesetz, das Internetanbieter verpflichtet, diese </span><span>IP</span><span>-Adressen und damit auch die Namen von deren jeweiligen Inhabern für drei Monate zu speichern. Polizei und Justiz erhoffen sich damit eine erfolgreichere Verfolgung von Verbrechen.&nbsp;Kritiker sehen in dem neuen Gesetz eine unangemessene Überwachung und zweifeln daran, dass es verfassungskonform ist.</span></p><p><span>Der Gesetzentwurf der Bundesregierung</span> zur <strong>Einführung einer </strong><span><strong>IP</strong></span><strong>-Adressspeicherung</strong> und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren (<a href=\"https://dserver.bundestag.de/btd/21/065/2106581.pdf\"><span>21/6581</span><span>(Dokument, öffnet ein neues Fenster)</span></a>, <a href=\"https://dserver.bundestag.de/btd/21/071/2107154.pdf\"><span>21/7154</span><span>(Dokument, öffnet ein neues Fenster)</span></a>) wurde nach einstündiger Aussprache in der vom Ausschuss für Recht und Verbraucherschutz geänderten Fassung (<span><a href=\"https://dserver.bundestag.de/btd/21/099/2109929.pdf\"><span>21/9929</span><span>(Dokument, öffnet ein neues Fenster)</span></a>)</span> gegen die Stimmen der Oppositionsfraktionen AfD, Bündnis 90/Die Grünen und Die Linke angenommen. Zur Abstimmung lag auch ein Bericht des Haushaltsausschusses gemäß Paragraf 96 der Geschäftsordnung des Bundestages zur Finanzierbarkeit (<span><a href=\"https://dserver.bundestag.de/btd/21/099/2109930.pdf\"><span>21/9930</span><span>(Dokument, öffnet ein neues Fenster)</span></a>) </span>vor.</p><p>Abgelehnt wurde in dritter Beratung ein Entschließungsantrag der Fraktion Die Linke (<a href=\"https://dserver.bundestag.de/btd/21/099/2109931.pdf\"><span>21/9931</span><span>(Dokument, öffnet ein neues Fenster)</span></a>) zu dem Gesetz. Neben den Antragstellern stimmten auch die Grünen für den Entschließungsantrag, während Union, AfD und SPD ihn ablehnten.</p><p>Mit der Mehrheit von CDU/CSU und SPD gegen die Stimmen von AfD, Grünen und Linksfraktion nahm der Bundestag zudem eine Entschließung zu dem Gesetz an.&nbsp;</p><h2><span>SPD: Freifunk unterliegt auch künftig keiner Speicherpflicht</span></h2><p><span>In der Debatte wies <strong>Carmen Wegge</strong>, rechtspolitische Sprecherin der <strong>SPD-Fraktion</strong>, diese Bedenken zurück. Mit dem Gesetz erhielten die Ermittler mehr Zeit, es werde dadurch jedoch nicht möglich, dass Bewegungsprofile erstellt oder Kommunikation mitgelesen werden könne. „Wir sorgen lediglich dafür, dass eine Spur nicht verschwindet, bevor jemand ihr rechtzeitig folgen kann“, so Wegge wörtlich.&nbsp;</span></p><p><span>Besonders wichtig sei ihr, dass der Freifunk, also die Möglichkeit, kostenlos und unabhängig von kommerziellen Anbietern auf das Internet zugreifen zu können, auch zukünftig keiner Speicherpflicht unterliege. Darüber hinaus werde auch der Schutz der Träger von Berufsgeheimnisträgern gestärkt.</span></p><h2><span>AfD: Täter können sich hinter anderen</span><span> IP</span><span>-Adressen verstecken</span></h2><p><span>Seit der Normalbürger das Internet nutze, interessiere sich der Staat dafür, was er dort so treibe, meinte <strong>Fabian Jacobi</strong>, Obmann der <strong>AfD-Fraktion</strong> im Rechtsausschuss. Diese „staatliche Wissbegier“ führe dazu, dass sich Menschen im Netz anders verhielten. Dies betreffe sowohl deren Meinungsäußerungen als auch das Einholen von Informationen.&nbsp;</span></p><p><span>Die AfD sei gegen das neue Gesetz, weil auch „eine abgeschwächte Vorratsdatenspeicherung“ es Tätern ermögliche, sich hinter anderen </span><span>IP</span><span>-Adressen zu verstecken. Umgekehrt könnten vermeintlich eindeutige Zuordnungen auch falsch sein.</span></p><h2><span>CDU/CSU: &nbsp;Meilenstein besonders für die Sicherheit der Kinder&nbsp;</span></h2><p><span>Von einem „Meilenstein“ für die Sicherheit im Allgemeinen und besonders für Kinder sprach der Vize-Vorsitzende der <strong>CDU/CSU-Fraktion, Prof. Dr. Günter Krings</strong>. Erstmals habe er vor 20 Jahren im Bundestag eine Vorratsdatenspeicherung gefordert.&nbsp;</span></p><p><span>Da es sie bis heute nicht gebe, habe die Polizei in tausenden Fällen kapitulieren müssen, seien viele Kinder nicht vor Missbrauch geschützt worden. Das neue Gesetz bedeute nur einen minimalen Eingriff in die Grundrechte, sei aber ein maximaler Schutz für Betroffene von sexuellem Missbrauch.</span></p><h2><span>Grüne: Massenhafte anlasslose Vorratsdatenspeicherung</span></h2><p><span>Liberale Demokratie bedeute, dass der Staat behutsam mit den Daten der Menschen umgeht, so <strong>Lukas Benner</strong>, Obmann der Fraktion <strong>Bündnis 90/Die Grünen </strong>im Innenausschuss. Eine „massenhafte anlasslose Vorratsdatenspeicherung“ gehöre nicht dazu. Obwohl sie juristisch mehrfach gescheitert sei, werde jetzt ein neuer Versuch unternommen.&nbsp;</span></p><p><span>Warum sei es nötig, die </span><span>IP</span><span>-Adressen drei Monate zu speichern, warum nicht nur vier oder zwei Wochen?, fragte Benner. Personenbezogene Daten seien kein Wocheneinkauf. Hier gelte nicht „haben ist besser als brauchen“.&nbsp;</span></p><h2><span>Linke: Gesetz bietet großes Missbrauchspotenzial</span></h2><p><span>Auch </span><span><strong>Luke </strong></span><span><strong>Hoss</strong>, rechtspolitischer Sprecher der Fraktion <strong>Die Linke</strong>, lehnte das Gesetz ab. Es zeuge von Überwachungseifer und biete großes Missbrauchspotenzial. Zudem sei der Entwurf nicht geeignet, die beschriebenen und erhofften Ziele zu erreichen, denn die Datenspeicherung führe erwiesenermaßen nicht zu messbaren Ermittlungserfolgen.&nbsp;</span></p><p><span>Hauptaufgabe des Staates sei es Taten zu verhindern, und das bedeute vor allem die Prävention zu stärken, sagte Hoss.</span></p><h2><span>Justizministerin: Grundrecht und Freiheit im Netz bleiben gewahrt</span></h2><p><span>Für die Bundesregierung betonte <strong>Justizministerin Dr. Stefanie Hubig (SPD)</strong>, das neue Gesetz werde sowohl „dem Grundgesetz als auch dem europäischen Recht gerecht“. Man speichere die Daten nicht zum Spaß, sondern um Kindesmissbrauch und digitale Gewalt im Internet aufklären zu können.&nbsp;</span></p><p><span>Die </span><span>IP-</span><span>Adresse sei dabei oftmals die einzige Spur der Täter. Anbieter von Internetzugängen seien dazu verpflichtet, Anschluss und Inhaber zu speichern, aber keine Inhalte. Grundrecht und Freiheit im Netz blieben gewahrt.</span></p><h2><span>Innenminister: Den Tätern die Tarnkappen wegnehmen</span></h2><p><span>Das Gesetz bringe „Licht in digitale Schattenräume“, sagte <strong>Bundesinnenminister Alexander Dobrindt (CSU)</strong>. Täter könnten nun ermittelt, erkannt und ergriffen werden, Opfer geschützt und vermieden.&nbsp;</span></p><p><span>Wer Kinder missbraucht oder Terror verbreitet habe, habe sich in der Anonymität des Netzes viel zu lange sicher fühlen können. „Nehmen wir den Tätern die Tarnkappen weg“, so Dobrindt wörtlich. Das neue Gesetz schränke die Freiheit der Bürgerinnen und Bürger nicht ein, sondern schütze sie.</span></p><h2>Gesetzentwurf der Bundesregierung</h2><p>Dem Gesetz zufolge werden Internetzugangsdiensteanbieter verpflichtet, für drei Monate die von ihnen an Endkunden vergebenen <span>IP</span>-Adressen zu speichern, um den Strafverfolgungsbehörden und anderen berechtigten Stellen die zuverlässige Identifikation eines Anschlussinhabers anhand einer<span> IP</span>-Adresse zu ermöglichen. Damit könnten die Behörden „ein Instrument nutzen, das es ihnen erlaubt, dem häufig einzigen, aber nahezu immer effizientesten Ermittlungsansatz zu folgen“, schreibt die Bundesregierung dazu in der Vorlage.</p><p>Daneben soll mit dem Gesetzentwurf im Bereich der Strafverfolgung und der Gefahrenabwehr durch die Bundespolizei für Verkehrsdaten das Instrument der Sicherungsanordnung geschaffen werden. „Damit können diese Behörden die Sicherung von Verkehrsdaten veranlassen, sofern und solange die rechtlichen oder tatsächlichen Voraussetzungen einer Datenerhebung noch nicht vorliegen“, führt die Bundesregierung ferner aus. Des Weiteren soll der Strafverfolgungspraxis mit dem Gesetzentwurf wieder ermöglicht werden, bei Straftaten von erheblicher Bedeutung eine Funkzellenabfrage vorzunehmen.</p><h2>Änderungen im Rechtsausschuss</h2><p>Der Rechtsausschuss hatte in seiner abschließenden Beratung am Mittwoch, 16. Dezember, auf Antrag der Koalitionsfraktionen CDU/CSU und SPD Änderungen am Regierungsentwurf vorgenommen. Mit den Änderungen griffen die Fraktionen unter anderem eine Forderung des Bundesrates auf. Danach dürfen Telekommunikationsanbieter Verkehrsdaten auch zur Erfüllung von Sicherungsanordnungen der Gefahrenabwehrbehörden der Länder sichern. Entsprechende Regelungen wurden zudem für die Generalzolldirektion, das Bundesamt für Verfassungsschutz und den Bundesnachrichtendienst aufgenommen.</p><p>Für Berufsgeheimnisträger wie Rechtsanwälte, Ärzte und Journalisten ist ein besonderer Schutz vorgesehen. Die Erhebung zuvor mittels Sicherungsanordnung gesicherter Verkehrsdaten ist grundsätzlich unzulässig, wenn sich die Maßnahme gegen Berufsgeheimnisträger richtet und Erkenntnisse zu erwarten sind, über die sie das Zeugnis verweigern dürfen.</p><p>Klargestellt wird durch die Änderungen ferner, dass Internetzugangsdiensteanbieter, die keine Bestandsdaten erheben und speichern und hierzu auch nicht verpflichtet sind, von der <span>IP</span>-Adressspeicherpflicht ausgenommen sind. Dies sei regelmäßig bei Angeboten von Freifunkvereinen, Hotelnetzwerken und vergleichbaren Landes- oder kommunalen Diensten der Fall, heißt es in der Begründung.</p><h2>Entschließung verabschiedet</h2><p>Auf Antrag der Koalitionsfraktionen hatte der Rechtsausschuss dem Bundestag darüber hinaus die Annahme einer Entschließung zu dem Gesetz empfohlen. Darin wird die Bundesregierung aufgefordert, mit den Ländern die Bündelung von Digitalisierungsprojekten der Justiz zu prüfen, um erfolgreiche Fördervorhaben zu ermöglichen und die Fördermittel des europäischen Justizprogramms umfangreicher auszuschöpfen.</p><p>Mit den Ländern soll auch geprüft werden, ob und gegebenenfalls welche Maßnahmen erforderlich sind, um eine automatisierte Erfassung und Erhebung der statistischen Angaben nach Paragraf 101b der Strafprozessordnung zu ermöglichen und auf diesem Wege zusätzlichen Erfassungsaufwand für die Staatsanwaltschaften und Justizverwaltungen zu vermeiden.&nbsp;</p><p>Drei Jahre nach Inkrafttreten des Gesetzes sollen die Länder zu ihren Erfahrungen mit der Beschränkung des Anwendungsbereiches des Paragrafen 177 Absatz 1 Satz 1 des Telekommunikationsgesetzes, insbesondere für Freifunk, befragt werden, um herauszufinden, ob und inwieweit die von der Speicherpflicht ausgenommenen Dienste entgegen der derzeitigen Einschätzung der Praxis vermehrt genutzt werden, um Straftaten zu begehen. Sollte dies der Fall sein, sei zu klären, ob und inwieweit sich dies auf die Möglichkeiten der Strafverfolgung auswirkt. Dem Rechtsausschuss des Bundestages soll über das Ergebnis dieser Befragung berichtet werden.</p><h2>Stellungnahme des Bundesrates</h2><p>Der Bundesrat begrüßte den Gesetzentwurf in seiner Stellungnahme als „wesentlichen Beitrag zur inneren Sicherheit“. Zugleich plädierte er unter anderem dafür, die sogenannte erste Tür der vorgesehenen Sicherungsanordnung auch für die Gefahrenabwehrbehörden sowie die Verfassungsschutzbehörden der Länder zu öffnen.</p><p>Zur Begründung verwies die Länderkammer darauf, dass der Gesetzgeber „nach dem Bild einer Doppeltür sowohl für die Übermittlung der Daten durch die Anbieter von Telekommunikationsdiensten als auch für den Abruf dieser Daten durch die Behörden jeweils Rechtsgrundlagen schaffen“ müsse. Bislang sehe der Entwurf die Übermittlungsbefugnis als erste Tür bei der Sicherungsanordnung nur strafprozessual und zum Zwecke der Gefahrenabwehr ausschließlich für Übermittlungen an das Bundeskriminalamt sowie die Bundespolizei vor. Zur Gefahrenabwehr und insbesondere zur Verhütung von Straftaten seien indes in erster Linie die Länder zuständig.</p><h2>Gegenäußerung der Bundesregierung</h2><p>In der Bundesregierung fand laut ihrer Gegenäußerung (<a href=\"https://dserver.bundestag.de/btd/21/071/2107154.pdf\"><span>21/7154</span><span>(Dokument, öffnet ein neues Fenster)</span></a>) der Vorschlag einer Öffnungsklausel auch in Bezug auf Sicherungsanordnungen der Verfassungsschutzbehörden der Länder keine Zustimmung. Auch der Gesetzentwurf sehe keine Befugnis zur entsprechenden Datenverarbeitung in Bezug auf Sicherungsanordnungen von Nachrichtendiensten des Bundes vor, schreibt die Bundesregierung.&nbsp;</p><p>„Im Übrigen <span>–</span> also in Bezug auf die Ermöglichung von Sicherungsanordnungen durch die Länderpolizeien <span>–</span> wird die Bundesregierung den Vorschlag des Bundesrates prüfen“, heißt es dazu ferner. (es/sto/18.12.2026)</p>"
+  },
+  {
+    "id": "aihot-20261218-the-decoder-0950989f",
+    "title": "Meta 开放 Muse Realtime Voice 语音模型：语音持续对话，文本模型承担主要推理",
+    "originalTitle": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+    "author": "Jonathan Kemper",
+    "summary": "Meta 面向开发者开放 Muse Realtime Voice 语音模型，该模型此前是 Meta AI 智能体 Muse 语音功能背后的模型。其架构采用分工方式，由语音模型负责持续对话输出，主要推理工作交由文本模型完成。",
+    "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-18T11:05:32.000Z",
+    "fetchedAt": "2026-12-18T11:55:44.632Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "产品发布",
+      "语音交互",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Meta",
+      "Muse Realtime Voice",
+      "语音模型",
+      "开发者"
+    ],
+    "context": "Meta 将旗下 AI 智能体的语音底层模型开放给开发者使用，是语音 AI 生态值得关注的动向。",
+    "contentHtml": "<p><strong>Developers can now use Muse Realtime Voice, the voice model behind the speech features in <a href=\"https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-computer-running-ubuntu-linux/\">Meta's AI agent Muse</a>.</strong> The <a href=\"https://research.meta.ai/blog/muse-realtime-voice\">speech-to-speech model</a> takes in spoken audio and responds directly in a synthetic voice. Meta says it hands more complex tasks off to a language model or a developer's own agent and keeps talking in the meantime. The results then feed into its next response. The model runs a simple reasoning step before every reply, and responses are supposed to arrive within a few hundred milliseconds.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.de/wp-content/uploads/2026/12/meta-muse-realtime-voice-airline-support-call-1.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Muse Realtime Voice scores 87 on the <a href=\"https://artificialanalysis.ai/speech-to-speech#sts-quality-index\">Artificial Analysis Speech-to-Speech Index</a>. Meta ran the test with <a href=\"https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do/\">Muse Ember</a> as the text backend, at a cost of $1.41 per hour of input audio. <a href=\"https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/\">Google's Gemini Live Duplex 1</a> leads the index with 91 points. Developers can choose from more than 200 voices. Meta trained the model on more than 70 languages and says it has extensively verified eleven of them, including German.</p><p>Muse Realtime Voice is available through the Meta Model API and on the LiveKit and Pipecat platforms. In September, Meta released <a href=\"https://the-decoder.com/metas-new-real-time-audio-model-is-the-foundation-for-ai-assistants-that-never-stop-listening/\">Muse Voice Transcribe</a>, a real-time model that transcribes conversations, tells speakers apart, and detects when a sentence ends.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>开发者现在可以使用 Muse Realtime Voice，即 <a href=\"https://the-decoder.com/%22https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-computer-running-ubuntu-linux//%22\">Meta 的 AI 智能体 Muse</a> 语音功能背后的语音模型。</strong>这款<a href=\"https://the-decoder.com/%22https://research.meta.ai/blog/muse-realtime-voice/%22\">语音到语音模型</a>接收口头音频，并直接以合成的语音作出回应。Meta 表示，它会将较复杂的任务交给语言模型或开发者自己的智能体处理，同时继续对话，这些结果随后会纳入它的下一次回应。该模型在每次回复前都会执行一个简单的推理步骤，响应应在几百毫秒内到达。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.de/wp-content/uploads/2026/12/meta-muse-realtime-voice-airline-support-call-1.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>Muse Realtime Voice 在 <a href=\"https://the-decoder.com/%22https://artificialanalysis.ai/speech-to-speech#sts-quality-index\\%22\">Artificial Analysis Speech-to-Speech Index</a> 上获得 87 分。Meta 使用 <a href=\"https://the-decoder.com/%22https://the-decoder.com/meta-launches-muse-ember-a-small-ai-model-built-for-the-repetitive-work-agents-actually-do//%22\">Muse Ember</a> 作为文本后端进行了测试，成本为每小时输入音频 1.41 美元。<a href=\"https://the-decoder.com/%22https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations//%22\">Google 的 Gemini Live Duplex 1</a> 以 91 分领跑该指数。开发者可以从 200 多种语音中选择。Meta 用 70 多种语言训练了该模型，并表示其中 11 种已得到广泛验证，包括德语。</p><p>Muse Realtime Voice 可通过 Meta Model API 获取，也可在 LiveKit 和 Pipecat 平台上使用。今年 9 月，Meta 发布了 <a href=\"https://the-decoder.com/%22https://the-decoder.com/metas-new-real-time-audio-model-is-the-foundation-for-ai-assistants-that-never-stop-listening//%22\">Muse Voice Transcribe</a>，这是一款实时模型，能够转录对话、区分不同说话者，并检测句子何时结束。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261218-bloomberg-markets-16868ca7",
@@ -3322,40 +3460,6 @@
     "context": "属于盘中常规板块异动快讯，反映短线资金在人形机器人主题上的活跃度，可作热点方向观察。"
   },
   {
-    "id": "aihot-20261218-eastmoney-724-9ac4cff4",
-    "title": "英欧央行“打退堂鼓”：英国意外按兵不动 欧洲央行释放观望信号",
-    "originalTitle": "“不求同年同月升”！英欧打起退堂鼓 全球加息阵营要散伙？",
-    "summary": "英国央行周四意外维持利率不变并下调通胀预期，欧洲央行也在最新一次加息后释放观望信号，市场原本预期的G4央行“同步紧缩”进程按下暂停键。业内人士指出，这一系列动向或为2027年美联储与全球其他央行之间的货币政策分化埋下伏笔。",
-    "url": "https://finance.eastmoney.com/a/202612183958817759.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-18T01:47:00.000Z",
-    "fetchedAt": "2026-12-18T01:53:22.432Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "央行政策",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "英国央行",
-      "欧洲央行",
-      "货币政策",
-      "美联储"
-    ],
-    "context": "英欧两大央行同步转向观望，打破全球同步紧缩预期，后续利率路径与资产定价面临重估。",
-    "contentHtml": "<p>　　市场原本预期的全球G4央行“同步紧缩”进程在周四按下了暂停键——英国央行意外维持利率不变并下调通胀预期，欧洲央行则在最新一次加息后释放出观望信号。业内人士指出，这一系列动向，或将为2027年美联储与全球其他央行之间的货币政策分化埋下伏笔。</p><p>　　<strong>周四英国央行按兵不动的决定，可谓大出市场所料——英国央行货币政策委员会以5票赞成、4票反对的微弱优势，决定将基准利率维持在4%不变。</strong></p><p>　　尽管英国央行在声明中保留了政策弹性，称随着该行继续致力于将通胀拉回2%的目标水平，2月份仍存在加息的可能。但这一决议结果依然表明英国央行已将目光投向通胀预期的峰值之后，并冒险押注可能已无需进一步收紧政策——而这正是美联储官员一直不愿承担的风险。</p><p>　　此外，此次投票也暴露出英国央行内部明显的“分歧博弈”，美联储主席凯文·沃什此前曾表示希望美联储内部也能展开此类的公开交锋；而英国央行此次正是基于一套投资者尚未完全消化的最新经济数据，一举打破了市场原有预期。</p><p>　　英国央行行长安德鲁·贝利与另外四名投票支持“按兵不动”的委员认为，继11月上调借贷成本后，目前没有必要进行连续加息。英国央行还将对明年的通胀预期<strong>从5%大幅下调至4%</strong>，官员们指出，此前推高物价的“能源冲击尚未显现出明显的连锁反应”。</p><p>　　<strong>与此同时，欧洲央行周四虽然如市场所料将三大主要利率上调了25个基点，但其政策声明也指出，通胀上行的风险已变得“更加平衡”——这一措辞变化或许暗示，该行已准备好暂停进一步加息。</strong></p><p>　　即将卸任的欧洲央行行长拉加德在决议后的新闻发布会上表示：“我们正置身于一片不确定性的迷雾之中。这让大多数委员更加确信，我们不应预设并锁定任何特定的政策路径。”</p><p>　　她指出，就目前而言，全球能源价格高企带来的冲击比预期的“更猛烈、更持久”，但与此同时，“我们尚未看到大量足以构成加息理由的间接效应和二次传导效应”。她补充道，2027年开年的头几个月，将为“交叉核对并验证”这一判断提供关键窗口。</p><p>　　<span><strong>“同步紧缩”宣告落空？</strong></span></p><p>　　<strong>无论如何，上述举措可能使英国央行和欧洲央行走上一条与美联储截然不同的轨道。</strong></p><p>　　美联储在上周已加息25个基点，并释放出明年将继续加息的强烈信号——目前市场高度确信美联储将在<strong>明年1月再次提高借贷成本</strong>，利率<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1361\">期货</a></span><span></span>定价也显示，市场对美联储在3月连续第三次加息的押注正在升温。</p><p>　　与欧英央行的官员相比，美联储政策制定者目前依然担忧，持续的能源冲击，叠加经济处于实质性充分就业状态以及<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0800\">人工智能</a></span><span></span>热潮疯狂扩张所带来的强劲需求，将意味着如果FOMC不采取进一步行动，通胀率短期内将难以回落至2%的目标。</p><p>　　克利夫兰联储主席哈马克周四在领英上写道：“根据我目前掌握的情况，我预计委员会在2027年还需要再加息几次，才能及时实现我们的通胀目标。”</p><p>　　美联储上周会后发布的利率点阵图也显示，官员们在明年需要再加息两次还是三次的问题上势均力敌，但仅有一名官员预计到2027年底利率会有所下降。沃什本人则依旧未提交预测。</p><p>　　有意思的是，在上周的会后新闻发布会上，沃什曾指出，高企的通胀“并不局限于美国本土”。<strong>沃什当时对记者表示：“我们并非孤军奋战：其他主要央行似乎正在做出与我们相似的判断。预计全球将迎来一轮同步紧缩。”</strong></p><p>　　<strong>而如今看来，这一预判或许将不再成立。</strong></p><p>　　虽然日本央行预计也将于周五加息，以应对该国数十年来最高水平的通胀、持续疲软的日元汇率，以及即将受近期税收政策调整提振的经济增长。但在美联储频放鹰声之际，其两大重要欧洲同行如今却开始<strong>打起“退堂鼓”</strong>，这一分化势必将对美元汇率、美国市场利率以及围绕美联储的政治氛围产生深远影响。</p><p>　　事实上，在近期，衍生品市场已经消化了澳大利亚明年降息50个基点的预期；在另一个G10央行挪威央行方面，市场也认为到2027年底降息的可能性大于加息。</p><p>　　<strong>这或许也将给美国总统特朗普带来更多抨击美联储的口实</strong>——特朗普近期已再次对美联储所谓的“疯狂”政策炮火全开，指责央行正在破坏他的经济议程。这位美国总统声称美国国内根本不存在真正的通胀，并直言他亲自挑选的美联储掌门人沃什，不愿与主张加息的其他美联储理事正面交锋。自出任美联储主席以来，沃什对已进行的两次加息均投了赞成票。</p><p>　　<strong>前美联储官员、现任Evercore ISI副主席的Krishna Guha评价称，英国央行贝利周四愿意投下决定性一票以维持利率不变，“这是一个勇敢的决定——在其他央行采取行动时选择按兵不动”</strong></p><p>　　Guha指出，英国央行“释放的信号十分明确：如果能源成本维持低位或进一步回落，且薪资与通胀预期对4%的通胀峰值保持克制，那么本轮紧缩周期或许就此画上句号”。</p><p>（文章来源：财联社）</p>"
-  },
-  {
     "id": "aihot-20261218-techcrunch-ai-03616ef5",
     "title": "Thinking Machines 以限量预览推出其实时 AI 模型，距首次展示约七个月",
     "originalTitle": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -4235,75 +4339,6 @@
     "author": "A note for controller authors"
   },
   {
-    "id": "aihot-20261217-techcrunch-ai-f8b94ff0",
-    "title": "Mistral 发布两款新开源模型，挑战中国的开源 AI 主导地位",
-    "originalTitle": "Mistral takes aim at China’s open AI dominance with two new models",
-    "author": "Rebecca Bellan",
-    "summary": "法国 AI 创业公司 Mistral 发布两款更小但能力强劲的开源权重模型，在性能与效率上可与中国竞争对手匹敌。公司希望借此冲击 AI 前沿领域的领先地位。",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-17T18:29:37.000Z",
-    "fetchedAt": "2026-12-17T19:09:27.078Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "大模型",
-      "开源生态",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Mistral",
-      "开源模型",
-      "模型发布",
-      "法国AI"
-    ],
-    "context": "开源权重模型赛道目前由中国厂商主导，Mistral 此番双模型发布为欧洲开源力量增添了新的竞争变量。",
-    "contentHtml": "<p>French AI startup <a href=\"https://techcrunch.com/tag/mistral-ai/\">Mistral</a> released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week.</p><p>“These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.”&nbsp;</p><p>The release comes just four months after the launch of its latest flagship model Mistral Flash 4, and could put Mistral <a href=\"https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/\">ahead of Chinese competitors</a> with two models that are cheap to run and highly capable.&nbsp;</p><p>Mistral Nano is just a tenth of the size of standard frontier models, yet it outperforms larger models like Thinking Machines’s Inkling 2 Small by “a good margin with six times fewer parameters,” said Stock. He also noted that Mistral Nano is on par, performance-wise, with Anthropic’s Claude Haiku 5.5.&nbsp;</p><figure><img height=\"534\" width=\"680\" src=\"https://techcrunch.com/wp-content/uploads/2026/12/image-22.png?w=680\" alt=\"\"><figcaption><span>Mistral’s latest models are more efficient than many competitors, per Artificial Analysis. </span><span><strong>Image Credits:</strong>Mistral</span></figcaption></figure><p>According to an evaluation from Artificial Analysis, Flash 5 even beats Amazon’s impressive new Ergo model on the intelligence index.&nbsp;&nbsp;&nbsp;</p><p>As for the Chinese competition, Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1. But at 422B parameters, Mistral’s latest model is seven times smaller than Kimi, which might give businesses a reason to switch, said Stock.</p><p>Both models were pre-trained from scratch in collaboration with Nvidia, which Stock says was necessary for the novel architecture. The executive said Mistral put a lot of emphasis on the models’ “attention mechanism” to make them more suited for long and agentic sequences.</p><p>Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis. Flash 5, on the other hand, is best for finance, agentic engineering, and cyber defense, he said.&nbsp;</p><figure><img height=\"482\" width=\"680\" src=\"https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-12.35.50-PM.png?w=680\" alt=\"\"><figcaption><span>Mistral 5 Flash outperforms rival deepseek’s latest model.</span><span><strong>Image Credits:</strong>Mistral</span></figcaption></figure><p>“By using Nano and Flash, you get frontier agents with a fraction of the cost, and also way, way faster,” Stock said. “The smaller the model, the cheaper the cost, the faster the generation.”</p><p>He added that Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics to use. Flash 5 would eight H100s, four H200s, or two newer generation B200s or B300s, he said.&nbsp;</p><p>“Most of our customers care about having the model on-prem, so their data and IP stays within their ecosystem,” Stock said.</p><p>Stock said the gains in both efficiency and performance mean there’s no reason for European companies to bother with Chinese open models anymore.&nbsp;</p><p>“I think it’s important to remind everyone that just because a model is open source,doesn’t mean that it is safe,” Stock said. “What we can guarantee is that Mistral’s models are trained with our data, or NVIDIA’s, and post-trained on our own infrastructure in Europe. The lineage and the traceability of the model is important.”</p><p>Stock added that Mistral tests its models extensively to ensure they refuse to comply with malicious requests.&nbsp;</p><p>“We found internally that our model refuses to do malicious actions way more than all the open-source competitors,” Stock said.</p><p>Mistral’s ambitions are broader than just beating Chinese open models. The plucky French company sees its latest releases as evidence that it can compete with the world’s leading AI labs, open or closed.</p><p>“The ambition of Mistral is to dictate the pace of the frontier on our own terms by 2027,” Stock said, noting the company <a href=\"https://www.linkedin.com/posts/today-we-announced-a-229-million-financing-share-7538344880583122944-c06s/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAC2OtG8BqG2VWBMrFwYoCuSxCK8DvDjVDwg\">announced earlier this week</a> €229 million (~$250 million) in debt financing to expand data centers in France. “For that, I believe we have everything. We have the talent, we have the proof points with these models, and we have a super aggressive plan to onboard compute in 2027.”</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>Rebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications. </p><p>You can contact or verify outreach from Rebecca by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection#88faedeaedebebe9a6eaede4e4e9e6c8fcedebe0ebfafde6ebe0a6ebe7e5\"><span>[email&nbsp;protected]</span></a> or via encrypted message at rebeccabellan.491 on Signal.</p><p>\n\t<a href=\"https://techcrunch.com/author/rebecca-bellan/\">View Bio </a>\n</p>"
-  },
-  {
-    "id": "aihot-20261217-aws-ml-25af1e53",
-    "title": "运营团队如何使用 AWS Quick 实现卓越运营",
-    "originalTitle": "How operations teams use AWS Quick to achieve operational excellence",
-    "author": "Michael Griffiths",
-    "summary": "AWS Quick 帮助运营团队解决数据分散在互不连通系统中、管理层简单问题需数天才能回答的痛点。方案通过自动化跨系统工作流、定时交付报表，并支持用自然语言从团队集体知识中获取答案，实现卓越运营。",
-    "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-    "source": "AWS Machine Learning Blog",
-    "publishedAt": "2026-12-17T18:12:48.000Z",
-    "fetchedAt": "2026-12-17T18:38:47.263Z",
-    "score": 63,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI 应用",
-      "工程实践",
-      "基础设施",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "工程",
-      "AWS Quick",
-      "工程实践",
-      "自然语言问答",
-      "企业运营"
-    ],
-    "context": "来自 AWS 官方博客的工程实践分享，展示跨系统数据整合与自然语言问答在企业运营场景的落地方式。",
-    "contentHtml": "<p>In operations, teams manage data across multiple disconnected systems. Equipment performance lives in one dashboard, delivery metrics in another, compliance records in a third. Straightforward questions from leadership take days to answer because someone has to pull the data from each source and assemble it by hand. Teams have an abundance of information but no single place to access it.</p><p>In this post, we describe how <a href=\"https://aws.amazon.com/quick/\">AWS Quick</a> helps operations teams achieve operational excellence in three areas. Quick automates the multi-step work between systems, including threshold monitoring and alerting. It assembles and delivers operational reports on a schedule. It also answers questions from your team’s collective knowledge in natural language.</p><p>The following video shows how an Amazon supply chain team uses flows, agents, and knowledge spaces to automate its daily operations.</p><h2>Automate the work that slows you down</h2><p>Most operational delays happen in the handoffs between systems. This section shows how automated flows take over those handoffs, including the monitoring that triggers them.</p><h3>The challenge: More time on process than on progress</h3><p>Operations managers spend much of their time on approval workflows, exception handling, and cross-team coordination. Rush orders, supplier delays, shift handovers, and compliance escalations each involve multiple systems, people, and steps. The core workflow moves slowly because someone has to bridge each gap between tools by hand.</p><h3>The solution: Automated flows that handle the steps between systems</h3><p>With AWS Quick Flows, you can define multi-step processes in natural language. For example, you can ask Quick to extract equipment performance metrics daily, flag threshold violations, and alert the operations team. Quick builds a step-by-step workflow that runs on a schedule or on demand.</p><p>Flows connect your dashboards, ticketing systems, email, Slack, and knowledge bases into one sequence. When a metric crosses a threshold, Quick can create a ServiceNow ticket and route it to the right team. When a shift ends, Quick can compile handover notes from several sources before the next team starts.</p><p>One internal Amazon facility operations team uses a flow like this to monitor sorter equipment, and estimates that it saves the team about 10 hours each week. An internal Amazon supply chain team built 10 flows for speed tracking, flash reports, and metric extraction. The team reports that these flows replaced 15–20 hours of manual work each week.</p><h2>Operational reporting in minutes, not hours</h2><p>Reporting is where disconnected data costs operations teams the most time. This section shows how Quick assembles and delivers the reports leadership relies on.</p><h3>The challenge: Reports that arrive too late to matter</h3><p>Program managers can spend several hours each week pulling numbers from multiple systems, adding context from historical documents, and formatting the results for leadership. The data sits across AWS Quick Sight dashboards, databases, and documents with no unified view. By the time the report lands, the numbers are stale and the opportunity to course-correct has passed.</p><h3>The solution: Reports that assemble and deliver themselves</h3><p>Quick pulls metrics from your dashboards and accounts for external factors such as weather and regional holidays. It then identifies what caused a deviation and formats a structured executive summary with tables, trend lines, root cause analysis, and recommended actions.</p><p>Ask: “What drove the drop in on-time delivery this week?” Quick draws on Quick Sight, operational logs, and supporting documents to pinpoint the specific issue. To make the report repeatable, configure a flow to compile and distribute it daily or weekly, so insights arrive before the meeting starts.</p><p>Internal Amazon teams use this approach for Weekly Business Reviews. Their flow extracts site-level metrics, identifies the 10 lowest-performing sites, and adds on-ground remarks from Microsoft SharePoint. The teams estimate that it saves about 100 hours of manual compilation each week across the organization.</p><p>The following video shows how to configure a flow that queries a dashboard daily, formats the results into a report, and sends it by email after a human approval step.</p><h2>Expert answers in seconds, not days</h2><p>When something breaks, the answer usually exists somewhere in your organization. This section shows how Quick makes that knowledge available on demand.</p><h3>The challenge: Knowledge scattered across too many places</h3><p>Equipment failures and compliance questions demand immediate answers. The information that resolves them is spread across maintenance logs, standard operating procedures (SOPs), troubleshooting guides, event histories, and training material in different systems. Aderant found that its engineers spent 30–45 minutes per task searching across systems. Much of the remaining knowledge is undocumented and sits with a few specialists who aren’t always available.</p><h3>The solution: Ask once, get the full picture</h3><p>Quick Spaces bring your datasets, dashboards, policies, SOPs, and reference guides into one curated hub. Attach a Quick Chat Agent to that space, and your team can ask questions about your entire operation in natural language.</p><p>Ask: “What’s causing the pressure drop in line 3?” Quick searches your maintenance logs, equipment manuals, and event history to return troubleshooting steps grounded in your operational context. Junior team members get the same institutional knowledge as veterans. They can also draft escalation email messages, create tickets, or update records from the same conversation.</p><h2>Customer spotlight: Aderant</h2><p><a href=\"https://aws.amazon.com/blogs/machine-learning/aderant-transforms-cloud-operations-with-amazon-quick/\">Aderant</a> is a global legal technology company. Its 38-person Cloud Engineering team supports more than 200 daily tickets with round-the-clock global coverage. The team deployed Quick to automate monitoring and knowledge retrieval, with the following results:</p><ul>\n        <li><strong>90% faster cross-system search</strong>, from 30–45 minutes to 3–5 minutes.</li>\n        <li><strong>95% adoption</strong> across the engineering team.</li>\n        <li><strong>Client history research in 2–3 minutes</strong>, down from 2–4 hours.</li>\n        <li><strong>3x documentation output</strong>, with the article backlog cut from more than 40 items to fewer than 10.</li>\n        <li><strong>60–70% faster root cause analysis</strong>.</li>\n       </ul><h2>How Quick works for operations teams</h2><p>The following video shows how operations teams use Quick to monitor equipment metrics, create tickets automatically when anomalies appear, and get troubleshooting guidance in one place.</p><h3>Integrations with your operations tools</h3><p>Quick integrates with ServiceNow, Jira, PagerDuty, Slack, Microsoft Teams, and Outlook, among others. It also connects to AWS data services, including Quick Sight, <a href=\"https://aws.amazon.com/s3/\">Amazon Simple Storage Service (Amazon S3)</a>, <a href=\"https://aws.amazon.com/rds/\">Amazon Relational Database Service (Amazon RDS)</a>, <a href=\"https://aws.amazon.com/redshift/\">Amazon Redshift</a>, <a href=\"https://aws.amazon.com/lake-formation/\">AWS Lake Formation</a>, and <a href=\"https://aws.amazon.com/athena/\">Amazon Athena</a>. You can add other systems through Model Context Protocol (MCP) and OpenAPI as your needs evolve.</p><h3>Custom agents for operations workflows</h3><p>You can build agents tailored to your equipment, processes, and performance benchmarks. For example, an <em>Operations Advisor</em> agent can combine live key performance indicator (KPI) data, compliance documentation, and troubleshooting guidance in one conversation.</p><h3>Security and compliance built on AWS</h3><p>Your data stays in your environment. Quick runs on the same AWS security and compliance infrastructure that your workloads already use. Quick doesn’t use queries or answers to train external models, and role-based access controls limit each user to the data they are authorized to see.</p><h2>From execution to strategy</h2><p>You already have enough dashboards. What you’re missing is a way to make them work as one. Operational excellence starts when automation handles the repetitive work, reporting delivers itself on schedule, and knowledge is available the moment it’s needed. Quick connects the tools you already have so your team spends less time assembling data and more time acting on it.</p><p><strong>Get started with Quick for your operations team today.</strong></p><p><a href=\"https://aws.amazon.com/quick/operations/\">Explore Quick for Operations</a> | <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/getting-started.html\">Get started using Quick</a> | <a href=\"https://aws.amazon.com/blogs/machine-learning/aderant-transforms-cloud-operations-with-amazon-quick/\">See how Amazon and customers are using Quick</a></p><hr><h2>About the authors</h2>"
-  },
-  {
     "id": "aihot-20261217-hacker-news-top-8c9a6f5a",
     "title": "1Password 自动填充功能泄露姓名、邮箱与银行卡卡号",
     "originalTitle": "1Password Autofill Leaked Name, Email and Card Digits",
@@ -4978,38 +5013,5 @@
     "context": "同日政府还建议民众储备现金物资以防 AI 驱动的网络攻击，隐私监管与安全议题叠加，直接冲击数字服务行业。",
     "contentHtml": "<table><tbody><tr><td><span></span></td><td></td><td><span><a href=\"https://news.ycombinator.com/item?id=50927980\">Canada just passed privacy destroying Bill C-22, and companies are leaving</a></span></td></tr><tr><td colspan=\"2\"></td><td><span><span>193 points</span> by <a href=\"https://news.ycombinator.com/user?id=slopinthebag\">slopinthebag</a> <span><a href=\"https://news.ycombinator.com/item?id=50927980\">1 hour ago</a></span> <span></span> | <a href=\"https://hn.algolia.com/?query=Canada%20just%20passed%20privacy%20destroying%20Bill%20C-22%2C%20and%20companies%20are%20leaving&amp;type=story&amp;dateRange=all&amp;sort=byDate&amp;storyText=false&amp;prefix&amp;page=0\">past</a> | <a href=\"https://news.ycombinator.com/fave?id=50927980\">favorite</a> | <a href=\"https://news.ycombinator.com/item?id=50927980\">61&nbsp;comments</a></span></td></tr><tr><td colspan=\"2\"></td><td><p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.</p><p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.</p><p>The bill was opposed by all opposing parties in Canada’s legislature.</p><p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/</p><p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p></td></tr><tr></tr><tr><td colspan=\"2\"></td><td></td></tr></tbody></table>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><table><tbody><tr><td><span></span></td><td></td><td><span><a href=\"https://news.ycombinator.com/%22https://news.ycombinator.com/item?id=50927980\\%22\">加拿大刚刚通过侵犯隐私的 C-22 法案，企业纷纷撤离</a></span></td></tr><tr><td colspan=\"\\&quot;2\\&quot;\"></td><td><span><span>193 分</span> 来自 <a href=\"https://news.ycombinator.com/%22https://news.ycombinator.com/user?id=slopinthebag\\%22\">slopinthebag</a> <span></span></span></td></tr></tbody></table>"
-  },
-  {
-    "id": "aihot-20261216-hacker-news-top-5c30112f",
-    "title": "Hacker News 热帖：我不想看你们的该死 Claude 输出",
-    "originalTitle": "I don't want your goddamn Claude output",
-    "author": "pupppet",
-    "summary": "一位 Hacker News 用户发帖抱怨同事不断把 Claude 生成的长篇文字砸向他，认为仅会写提示词并不等于专业能力。他批评发帖者自己不懂内容却要求他人核验、甚至让模型输出给自己派活，认为这种协作方式在把方向带偏。",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-16T23:28:40.000Z",
-    "fetchedAt": "2026-12-17T01:33:44.532Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "研发效能",
-      "AI 文化",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Claude",
-      "AI 生成内容",
-      "Hacker News",
-      "社区讨论"
-    ],
-    "context": "AI 编程助手普及后，未经消化的模型输出正在成为团队沟通负担，这一抱怨反映出社区对 AI 生成内容滥用的新焦虑。"
   }
 ]
