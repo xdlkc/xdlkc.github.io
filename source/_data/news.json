@@ -1,5 +1,270 @@
 [
   {
+    "id": "aihot-20261219-the-decoder-91996160",
+    "title": "OpenAI 发布 Skydive，让 ChatGPT 通过实时视频控制电脑",
+    "originalTitle": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+    "author": "Matthias Bastian",
+    "summary": "OpenAI 发布 Skydive，为 ChatGPT 的 macOS 和 Windows 应用带来更快的电脑控制能力。AI 不再基于单张截图操作，而是直接处理屏幕的实时视频流；欧洲 Pro 用户在首发阶段暂被排除在外。",
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-19T14:30:32.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 88,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "产品发布",
+      "AI智能体",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "Skydive",
+      "ChatGPT",
+      "Computer Use"
+    ],
+    "context": "实时视频流取代截图循环，是 AI 操作电脑方式的关键升级，但欧洲用户暂时无法使用。",
+    "contentHtml": "<p><strong>Voice control has long been a staple of science fiction, but on actual computers it has mostly been rudimentary. With Skydive, OpenAI wants to narrow that gap.</strong></p><p>OpenAI has introduced Skydive, an interface designed to let ChatGPT control a computer in real time using voice or text instructions. It recognizes what's on the screen, moves the pointer, clicks, types, and switches between apps. Users can watch each step, take over, or redirect it.</p><p>OpenAI says Skydive is more than 10 times as fast as ChatGPT's previous computer use feature. It credits improvements in speed, accuracy, and safety alignment across its GPT-6 model family.</p><p>Skydive is available now in the <a href=\"https://learn.chatgpt.com/docs/app\">ChatGPT desktop app for macOS</a>, though users need to update the app. At launch, all Business Premium users worldwide have access, as do all Pro subscribers outside the European Economic Area, Switzerland, and the UK. OpenAI says support for Windows and for Pro users in those European regions should follow soon.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/skydive_demo.mp4\" playsinline=\"\" preload=\"none\"></video></figure><h2>Live video replaces the screenshot loop</h2><p>To speed things up, OpenAI <a href=\"https://openai.com/index/meet-skydive/#how-we-built-this\">says it rebuilt computer use from the ground up</a>. Previously, the model had to request a screenshot, analyze it, act, then take another screenshot to check the result.</p><p>Skydive instead streams live video of the entire desktop, so the model sees the screen even as it acts. Spoken instructions stream into the model at the same time, in small units called audio tokens. OpenAI says it designed both the computing infrastructure and the software that connects it to the user's computer specifically for real-time operation.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/meet-skydive-filmstrip-desktop-dark.webp\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/meet-skydive-filmstrip-desktop-dark.webp\" alt=\"\" width=\"1650\" height=\"993\"></a><figcaption>The new \"click mode\" works directly with video instead of relying on screenshots alone. | <span>Image: OpenAI</span></figcaption></figure><p>OpenAI measured reaction time from the moment the model recognizes new information on the screen to the moment it clicks. By that measure, it says Skydive is 17 times as fast in standard mode as GPT-6.1 Terra was with ChatGPT's previous computer use feature. In \"Fastest\" mode, it's 26 times as fast, with no loss in accuracy.</p><p>For complete workflows, the gain is smaller but still substantial. On <a href=\"https://osworld-v2.xlang.ai/\">OSWorld 2.1</a>, a benchmark for real-world tasks in desktop software, OpenAI says Skydive took about two minutes per task, down from 11, more than five times as fast. For humans, the company cites a reported average of 1.6 hours.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.de/wp-content/uploads/2026/12/openai_speed_demo_skydive.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>OpenAI says Skydive often starts the first step while users are still describing what they want. But it isn't always faster: like a person, it has to wait for slow websites or apps to respond. Some apps also limit how quickly anyone can interact with them.</p><p>Skydive's speed also prompted OpenAI to redesign its safety checks. The checks evaluate planned actions in real time and are designed to stop them before they happen if they detect a risk. The Skydive appendix to the <a href=\"https://deploymentsafety.openai.com/gpt-6-1-terra/skydive\">GPT-6.1 Terra safety report</a> has the details.</p><h2>Skydive adds an on-screen overlay and controls</h2><p>Users can start Skydive from the ChatGPT app, the macOS Dock, or a keyboard shortcut, then switch freely between voice and text. To end a session at any time, click the stop button, press Escape twice, or use the same shortcut.</p><p>Skydive can overlay drawings, highlights, and text responses directly on open apps. In OpenAI's Photoshop example, it circles the relevant buttons as it explains layer masks. On-screen text is meant to give users faster feedback than a spoken exchange. Users can ask Skydive to change the background and text colors and can also adjust the pointer speed.</p><p>User input always takes priority, OpenAI says, and moving the mouse is enough to take over. Before a sensitive action such as sending a message or deleting files, OpenAI says Skydive pauses for a few seconds and asks the user to review it.</p><h2>The faster mode quickly uses up the weekly allowance</h2><p>Everyone with access to Skydive gets the \"Default\" speed. Only ChatGPT Pro 500 also offers \"Fastest,\" which uses up the allowance more quickly. Skydive draws on the same allowance as ChatGPT and Codex, even when it's just listening. For users who devote their entire weekly allowance to Skydive, OpenAI lists these maximum usage times in its <a href=\"https://help.openai.com/articles/20001745\">Help Center</a>:</p><ul>\n<li><strong>Pro 100:</strong> 5 hours per week</li>\n<li><strong>Pro 200:</strong> 10 hours per week</li>\n<li><strong>Pro 500 (Default):</strong> 25 hours per week</li>\n<li><strong>Pro 500 (Fastest):</strong> 2.7 hours per week</li>\n<li><strong>Business Premium:</strong> 5 hours per week</li>\n</ul><p>OpenAI says it won't store screenshots, video, or microphone audio from the Skydive app for any reason. There's an important caveat: if its automated safety checks flag something, the company says it may keep a log of commands, a text summary of what was on the screen, and a record of the actions taken.</p>"
+  },
+  {
+    "id": "aihot-20261219-sina-finance-92f7ec9b",
+    "title": "曹远征：经济全球化是中国国家利益，以单边开放、自主开放捍卫全球化",
+    "summary": "12月19日，清华大学经济管理学院实践访问教授曹远征在中国宏观经济论坛（CMF）二十周年丛书发布会暨宏观热点圆桌对谈上表示，经济全球化是中国国家利益，应以单边开放、自主开放捍卫全球化。该表态出自CMF创建二十周年系列活动的宏观热点圆桌环节。",
+    "url": "https://finance.sina.com.cn/china/2026-12-19/doc-inkestih0137808.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-19T14:23:54.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "国内财经",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "曹远征",
+      "经济全球化",
+      "单边开放",
+      "CMF"
+    ],
+    "context": "在全球经贸格局多变之际，知名经济学家关于开放战略的学界表态，为观察中国政策取向提供参考。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-3dc66762",
+    "title": "厦门大学人工智能学院正式成立",
+    "originalTitle": "厦门大学成立新学院",
+    "summary": "厦门大学人工智能学院12月19日正式成立，校长助理纪荣嵘出任院长。学院下设人工智能系、智能交叉科学系、智能工程系和人工智能公共教学中心。学院将依托高等级科研平台以AI赋能本校优势学科，并面向福建优势产业推动\"AI＋产业\"创新。",
+    "url": "https://finance.eastmoney.com/a/202612193959787036.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T14:19:50.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 62,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国内快讯",
+      "AI与科技",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "厦门大学",
+      "人工智能学院",
+      "AI+产业",
+      "高校动态"
+    ],
+    "context": "厦大新学院明确\"AI＋产业\"定位并与福建优势产业绑定，其落地进展值得关注。"
+  },
+  {
+    "id": "aihot-20261219-the-decoder-b451c141",
+    "title": "Anthropic 发布受 Rust 启发的编程语言 Rattle，可将代码正确性形式化验证到机器码层面",
+    "originalTitle": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+    "author": "Manuel Uth",
+    "summary": "Anthropic 发布了受 Rust 启发的编程语言 Rattle，能将代码正确性形式化验证一直下探到机器码级别。该研究项目瞄准 AI 模型编写大部分代码、安全性需要可证明的未来，Anthropic 明确表示 Rattle 不面向生产环境使用。",
+    "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-19T14:17:14.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 安全",
+      "技术动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Anthropic",
+      "Rattle",
+      "形式化验证",
+      "编程语言"
+    ],
+    "context": "随着 AI 生成代码占比上升，可证明的代码安全成为新课题，头部 AI 实验室开始自研验证语言。",
+    "contentHtml": "<p><strong>Anthropic has released Rattle, a Rust-inspired programming language, as a research preview.</strong> The language formally verifies program correctness all the way down to executable machine code. Available on <a href=\"https://github.com/anthropics/rattle\">GitHub</a>, Rattle aims to show how <a href=\"https://the-decoder.com/anthropic-sets-claude-code-to-auto-mode-by-default-to-protect-developers-from-bad-approvals/\">software can be developed safely</a> when AI models write most of the code. Even if Rattle doesn't see further development, the project provides foundational work and specialized \"Agent Skills\" guides so that increasingly capable AI models can help formalize complex proofs.</p><p>Unlike conventional languages, Rattle uses a system called AnTT, where conditions and mathematical proofs for code are written and checked. The project also targets recompilation of changed code in under 100 milliseconds when only affected parts are updated, and debug builds ten times faster than Rust's. As a proof of concept, Anthropic ships a fast data compression program and a formal CPU model that can run Linux and Doom.</p><p>Rattle isn't ready for production use, though. Anthropic says the system hasn't gone through a security audit, has known gaps, and relies on trust assumptions like the CPU and Linux kernel being bug-free. On top of that, an unverified Rust toolchain is still needed to build Rattle itself.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Anthropic 已发布 Rattle，一门受 Rust 启发的编程语言，目前以研究预览版形式推出。</strong>该语言可对程序正确性进行形式化验证，一直覆盖到可执行的机器代码。Rattle 现已上架 <a href=\"https://the-decoder.com/%22https://github.com/anthropics/rattle/%22\">GitHub</a>，旨在展示当 AI 模型编写大部分代码时，软件如何能够被安全地开发。即使 Rattle 不再继续开发，该项目也提供了基础性工作和专门的\"Agent Skills\"指南，让能力日益增强的 AI 模型能够协助将复杂证明形式化。</p><p>与传统语言不同，Rattle 使用一套名为 AnTT 的系统，在其中编写并检查代码的条件和数学证明。该项目还力求在仅更新受影响部分时，于 100 毫秒内完成对变更代码的重新编译，并使调试版本构建速度比 Rust 快十倍。作为概念验证，Anthropic 随附了一个快速数据压缩程序和一个可运行 Linux 与 Doom 的形式化 CPU 模型。</p><p>不过，Rattle 尚未达到生产可用的程度。Anthropic 表示，该系统尚未经过安全审计，存在已知缺口，并且依赖诸如 CPU 和 Linux 内核没有缺陷之类的信任假设。除此之外，构建 Rattle 本身仍需要一个未经验证的 Rust 工具链。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-40ad7dad",
+    "title": "贵州茅台旗下赖茅酒（臻信）新品正式登陆i茅台，零售指导价458元/瓶",
+    "originalTitle": "赖茅酒（臻信）新品正式登陆i茅台",
+    "summary": "12月19日晚间，贵州茅台旗下赖茅官微宣布53%vol 500ml赖茅酒（臻信）新品正式发布，官方零售指导价为458元/瓶。该产品已同步上线i茅台及赖茅抖音、天猫、京东等电商官方旗舰店。",
+    "url": "https://finance.eastmoney.com/a/202612193959786276.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T14:03:00.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "白酒",
+      "国内快讯",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "贵州茅台",
+      "赖茅",
+      "新品发布",
+      "i茅台"
+    ],
+    "context": "赖茅为贵州茅台旗下品牌，此次新品采取i茅台与主流电商平台同步上线的渠道布局，属茅台系产品线常规扩容。"
+  },
+  {
+    "id": "aihot-20261219-sina-finance-184c299a",
+    "title": "《鹅鸭杀》入选2026年度精选移动游戏案例",
+    "summary": "金山世游旗下社交推理手游《鹅鸭杀》成功入选“2026年度精选移动游戏”案例。该案例名单在近日于上海举行的2026年度中国游戏产业年会上公布。",
+    "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestkm8677706.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-19T14:00:10.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "游戏产业",
+      "国内财经",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "鹅鸭杀",
+      "金山世游",
+      "移动游戏",
+      "游戏产业年会"
+    ],
+    "context": "中国游戏产业年会的官方案例收录，体现该社交推理手游获得行业层面的认可。"
+  },
+  {
+    "id": "aihot-20261219-the-verge-ai-84817ad8",
+    "title": "AI 当然做不出《GTA VI》",
+    "originalTitle": "Of course AI can’t make GTA VI",
+    "author": "Andrew Webster",
+    "summary": "The Verge 发文指出 AI 做不出《GTA VI》，称这款年度最具影响力的文化作品之所以出色，正是因为它由真人精心打造。《GTA VI》创下了美国视频游戏史上最大规模的首发成绩，是巨大的技术成就，其中充满精心打磨的细节。",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-19T14:00:00.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI内容创作",
+      "游戏娱乐",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "GTA VI",
+      "AI内容创作",
+      "The Verge",
+      "游戏"
+    ],
+    "context": "在生成式 AI 冲击内容创作的讨论中，头部科技媒体借《GTA VI》为人类创作力发声，具有行业风向意义。",
+    "contentHtml": "<figure>\n\n<img alt=\"A screenshot from GTA 6 depicting a couple standing in an empty farm amid burning wreckage.\" data-caption=\"\" data-portal-copyright=\"Image: Rockstar Games\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">The biggest and most influential piece of culture from this year is notable in large part because it was made by people. <a href=\"https://www.theverge.com/games/1035801/grand-theft-auto-6-review\"><em>Grand Theft Auto VI</em></a>, which had <a href=\"https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us\">the biggest launch of any video game ever in the US</a>, is a huge technical achievement, but also one filled with <a href=\"https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee\">carefully crafted details</a> that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to  …</p>\n<p><a href=\"https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games\">Read the full story at The Verge.</a></p>"
+  },
+  {
+    "id": "aihot-20261219-sina-finance-c26868b3",
+    "title": "曹远征：下一个十年，中国要从“世界工厂”变成“世界市场”",
+    "summary": "清华大学经济管理学院实践访问教授曹远征12月19日表示，下一个十年中国要从“世界工厂”变成“世界市场”。这一观点是在中国宏观经济论坛（CMF）创建二十周年系列丛书发布会暨宏观热点圆桌对谈上提出的。",
+    "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkestks4069173.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-19T13:59:56.000Z",
+    "fetchedAt": "2026-12-19T14:34:18.964Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "国内财经",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "曹远征",
+      "宏观经济",
+      "世界工厂",
+      "CMF"
+    ],
+    "context": "出自CMF创建二十周年圆桌对谈，是知名宏观经济学家对中国未来十年角色定位的公开判断。"
+  },
+  {
     "id": "aihot-20261219-bloomberg-markets-77cedd89",
     "title": "英国首相伯纳姆全面改革议程面临质疑",
     "originalTitle": "Burnham Faces Questions Over Sweeping UK Reforms",
@@ -3232,105 +3497,6 @@
     "context": "交易穿透规则是美国多市场股票交易结构的核心监管条款，其变动将牵动交易所与经纪商的交易机制。"
   },
   {
-    "id": "aihot-20261218-eastmoney-724-d93efae3",
-    "title": "超长猪周期磨底 中国畜牧业协会联合猪企倡议理性调产稳肉价",
-    "originalTitle": "超长猪周期磨底 多方发力稳肉价",
-    "summary": "中国畜牧业协会联合多家生猪企业与行业协会，在12月16日举行的2026生猪产业发展大会上发出倡议，倡导理性调产、创新消费、守住质量底线。自2024年8月猪价冲高步入下行通道后行情持续低迷，本轮底部震荡显著超过传统猪周期约两年的下行调整时长，养殖端长期承压。政策调控叠加行业自律倡议，市场正等待供需再平衡的信号。",
-    "url": "https://finance.eastmoney.com/a/202612193959468174.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-18T23:24:12.000Z",
-    "fetchedAt": "2026-12-18T23:32:09.000Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "行业动态",
-      "国内快讯",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "猪周期",
-      "生猪养殖",
-      "肉价",
-      "行业自律"
-    ],
-    "context": "猪价长期低迷关系物价与生猪养殖板块景气度，行业自律与政策调控动向值得投资者持续关注。"
-  },
-  {
-    "id": "aihot-20261218-eastmoney-724-b1271960",
-    "title": "江苏辉星动力全球首发第四类（双星齿轮）减速器 拟3至5个月内投放市场",
-    "originalTitle": "国产第四类减速器全球首发 拟3至5个月内投放市场",
-    "summary": "江苏辉星动力12月18日全球首发第四类（双星齿轮）减速器，这是谐波、RV、行星之外的原创传动技术路线，拟3至5个月内投放市场。该产品采用原创2Z-X(E)/元星构型与波浪形对称齿廓，主打型号整机长度较传统行星减速器缩短40毫米以上，依托国产设备即可生产。IEEE Fellow郑元芳教授表示，这一路线有望打破日德企业对高端减速器的长期垄断。",
-    "url": "https://finance.eastmoney.com/a/202612193959516989.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-18T23:23:54.000Z",
-    "fetchedAt": "2026-12-18T23:32:09.000Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "国内快讯",
-      "高端装备",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "减速器",
-      "辉星动力",
-      "国产替代",
-      "高端制造"
-    ],
-    "context": "高端减速器市场长期由日德企业主导，国产原创传动技术路线能否实现破局值得关注。",
-    "contentHtml": "<p>　　12月18日，江苏辉星动力科技有限公司全球首发第四类（双星齿轮）<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1100\">减速器</a></span><span></span>，为<span><a href=\"http://quote.eastmoney.com/unify/r/105.HLIT\">谐波</a></span><span></span>、RV、行星之外的原创传动技术路线。据介绍，该产品采用原创2Z-X(E)/元星构型与波浪形对称齿廓，主打型号整机长度较传统行星<span>减速器</span>缩短40毫米以上，并依托国产设备即可生产。IEEE Fellow郑元芳教授对《科创板日报》记者表示，这一路线有望打破日德企业对高端<span>减速器</span>的长期垄断。辉星动力方面透露，产品已进入小规模量产验证阶段，主力型号预计3至5个月内投放市场。 （科创板日报记者李明明）</p><p>（文章来源：科创板日报）</p>"
-  },
-  {
-    "id": "aihot-20261218-gnews-usstock-e2daab79",
-    "title": "美股三大指数均涨超1%，AI巨头创新高，存储芯片股重挫",
-    "originalTitle": "美股三大指数均涨超1％，AI巨头创新高，存储芯片股重挫 - Sohu",
-    "summary": "美股三大指数均涨超1%，AI巨头股价创下新高，存储芯片股则大幅下挫。当日市场板块表现明显分化，AI主线与存储芯片走势两极。",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3BCanZLRTN3bExpUWpMQlM0Vnp3UjhJLWdJaDd3Y1hIVEpMUDMzOFJ1dHBqdE5PaHRZYjNDWW9CS3AxU1ZMcjZsWG56aC1PeGhhaXJxTjg3VkRpMnlxRHlRYll2SXN0TW56TU9XTF9pUko1UUFIUXVBWW9keHlrY3NNYTMxZ2NHaUV6Zg?oc=5",
-    "source": "Google News · 美股市场",
-    "publishedAt": "2026-12-18T23:17:45.000Z",
-    "fetchedAt": "2026-12-18T23:54:17.769Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "科技股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "美股",
-      "三大指数",
-      "AI巨头",
-      "存储芯片"
-    ],
-    "context": "AI龙头持续走强的同时存储芯片承压，单日板块分化为观察美股资金动向提供了信号。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3BCanZLRTN3bExpUWpMQlM0Vnp3UjhJLWdJaDd3Y1hIVEpMUDMzOFJ1dHBqdE5PaHRZYjNDWW9CS3AxU1ZMcjZsWG56aC1PeGhhaXJxTjg3VkRpMnlxRHlRYll2SXN0TW56TU9XTF9pUko1UUFIUXVBWW9keHlrY3NNYTMxZ2NHaUV6Zg?oc=5\" target=\"_blank\">美股三大指数均涨超1％，AI巨头创新高，存储芯片股重挫</a>  <font color=\"#6f6f6f\">Sohu</font></p>"
-  },
-  {
     "id": "aihot-20261218-hacker-news-top-0d6b0afb",
     "title": "在 Anthropic 已验证的 Rattle 解析器中发现三个 bug",
     "originalTitle": "Three bugs in Anthropic's verified Rattle parser",
@@ -3363,75 +3529,6 @@
     ],
     "context": "经过验证的组件仍被发现实际 bug，这类案例对形式化验证与解析器实现者都有直接参考价值。",
     "contentHtml": "<p>I found three bugs in the syntax of <a href=\"https://github.com/anthropics/rattle\">Rattle</a>, a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research preview, together with AnTT, the proof assistant its contracts and proofs are written in. Here is one of the bugs.</p><pre><code><span>fn</span> <span>f</span><span>(</span><span>c</span><span>:</span> <span>char</span><span>)</span> <span>-&gt;</span> <span>u8</span> <span>{</span>\n    <span>match</span> <span>c</span> <span>{</span>\n        <span>#[allow(unreachable_patterns)]</span>\n        <span>'a'</span> <span>=&gt;</span> <span>1</span><span>,</span>\n        <span>_</span> <span>=&gt;</span> <span>0</span><span>,</span>\n    <span>}</span>\n<span>}</span>\n</code></pre><p>Rattle rejects this file. Replace <code>'a'</code> with <code>1</code> and it accepts it.</p><p>How can a verified parser have bugs? There is an old joke about mathematicians hunting lions. How do you catch a lion? One of the methods in <a href=\"https://mathshistory.st-andrews.ac.uk/Extras/lion_hunting/\">A Contribution to the Mathematical Theory of Big Game Hunting</a> goes roughly like this: build a small cage, step inside it, and define the rest of the world to be the inside of the cage. Now the lion is in the cage, and you're outside.</p><p>Rattle's correctness proof works a bit like that. Its parser is proved to agree with its specification, a grammar written as an executable program. The proof checks, and the parser appears to do exactly what the specification says. The specification just says something slightly different from what its authors probably meant.</p><p>So are these bugs? You can argue either way. By definition the parser is correct, and the programs it rejects are, formally, not Rattle. But I don't think anyone meant for a hint before a char literal to break a match, or for a supertrait named <code>spec</code> to break a trait declaration. The programs are rejected by accident of how the specification is written, not by design. That's what I'd call a bug.</p><p>All three come with a control, a program that differs in a few tokens and is accepted.</p><h3>A hint before a literal</h3><pre><code><span>match</span> <span>c</span> <span>{</span>\n    <span>#[allow(unreachable_patterns)]</span>\n    <span>'a'</span> <span>=&gt;</span> <span>1</span><span>,</span>   <span>// falsely rejected</span>\n    <span>_</span> <span>=&gt;</span> <span>0</span><span>,</span>\n<span>}</span>\n\n<span>match</span> <span>n</span> <span>{</span>\n    <span>#[allow(unreachable_patterns)]</span>\n    <span>1</span> <span>=&gt;</span> <span>1</span><span>,</span>     <span>// rightly accepted</span>\n    <span>_</span> <span>=&gt;</span> <span>0</span><span>,</span>\n<span>}</span>\n</code></pre><p>The same hint before a char literal and before a number.</p><p>A hint is an attribute like <code>#[allow(...)]</code> that says nothing about what the program means. Rattle allows hints before match arms, parameters and statements, and drops them. It checks every token of a hint for strays, and that check also looks at the token right after the closing <code>]</code>. When that token is a string, char or byte literal, the hint is refused and the file fails.</p><h3>A trait named like a contract keyword</h3><pre><code><span>trait</span> <span>Shown</span><span>:</span> <span>spec</span> <span>{}</span>           <span>// falsely rejected</span>\n<span>trait</span> <span>Shown</span><span>:</span> <span>spec</span> <span>+</span> <span>Sized</span> <span>{}</span>   <span>// rightly accepted</span>\n</code></pre><p>A trait named <code>spec</code> as the last bound, and with another bound after it.</p><p>The words <code>always</code>, <code>canceled</code>, <code>panics_only_if</code>, <code>spec</code> and <code>total_if</code> start contract clauses but are ordinary names elsewhere. After a list of bounds, the parser stops at such a word followed by <code>{</code>, so that <code>-&gt; impl Tr always {..}</code> works. It does that even after a trait's bounds, where no clause can stand.</p><h3>A target clause after bounds</h3><pre><code><span>fn</span> <span>f</span><span>()</span> <span>-&gt;</span> <span>impl</span> <span>Copy</span> <span>for</span> <span>\"x86-64-v3\"</span> <span>{</span> <span>..</span> <span>}</span> <span>{</span> <span>1</span> <span>}</span>  <span>// falsely rejected</span>\n<span>fn</span> <span>f</span><span>()</span> <span>-&gt;</span> <span>impl</span> <span>Copy</span> <span>ensures</span> <span>{</span> <span>..</span> <span>}</span> <span>{</span> <span>1</span> <span>}</span>          <span>// rightly accepted</span>\n<span>fn</span> <span>f</span><span>()</span> <span>-&gt;</span> <span>u8</span> <span>for</span> <span>\"x86-64-v3\"</span> <span>{</span> <span>..</span> <span>}</span> <span>{</span> <span>1</span> <span>}</span>         <span>// rightly accepted</span>\n</code></pre><p>A target clause after an <code>impl Copy</code> return type, compared with <code>ensures</code> in the same place and with no bounds before it.</p><p>Two different things start with <code>for</code> in Rattle. One is a higher-ranked bound, <code>for&lt;'a&gt; Fn(&amp;'a u8)</code>, and the other is a clause that states a contract for one target, <code>for \"x86-64-v3\" { .. }</code>. After a list of bounds, the parser takes any <code>for</code> as the start of another bound, so the target clause is read as one and the file fails. Checking for the <code>&lt;</code> that follows a bound's <code>for</code> would have been enough.</p><h2>Conclusion</h2><p>Formal verification proves that a parser does what its specification says. It can't prove that the specification says what its authors meant. Rattle's proofs hold, and still a hint before a char literal breaks a match, and a supertrait named <code>spec</code> breaks a trait declaration.</p><p>I'm working on specification derived compiler development. I've found similar bugs in other projects before, like in <a href=\"https://github.com/dart-lang/sdk/issues/64835\">Dart's parser</a> and in the SQLite parser of <a href=\"https://github.com/simolus3/drift/issues/3911\">drift</a>.</p><p>If you're working on a language and want a second pair of eyes on its syntax, its grammar, parser or specification, I'm available for consulting, with tooling I've spent years building for exactly this kind of work. And if you just want to talk about grammars, or your project can't pay for consulting, feel free to <a>reach out</a> anyway.</p><p>Subscribe to get new posts.</p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-3f0d4e28",
-    "title": "Michaels CEO 谈季节性手工艺品热销与“模拟生活方式”趋势",
-    "originalTitle": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-    "summary": "Michaels CEO David Boone 表示，季节性手工艺品销售额增长 20%，消费者正拥抱“模拟生活方式”以减少屏幕时间。他称这一转变已持续约 18 个月并仍在延续，Z 世代及更年轻消费者是公司业务中增长最快的年龄群体。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T23:15:50.000Z",
-    "fetchedAt": "2026-12-18T23:54:17.769Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "消费与零售",
-      "市场动态",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "Michaels",
-      "消费趋势",
-      "零售",
-      "模拟生活方式"
-    ],
-    "context": "消费者远离屏幕、回归线下手工消费的持续性信号，对实体零售与消费趋势判断具参考价值。",
-    "contentHtml": "<p>Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age groups in Michaels’ business. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-317ef4a3",
-    "title": "美国SEC敲定废除股票交易穿透规则",
-    "originalTitle": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-    "author": "Lydia Beyoud",
-    "summary": "美国证券交易委员会（SEC）周五敲定一项措施，正式废除沿用数十年的股票交易穿透规则。该规则此前用于确保投资者的交易获得尽可能最优的价格，其取消标志着美股交易价格保护机制发生重大变化。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T23:14:46.000Z",
-    "fetchedAt": "2026-12-18T23:54:17.769Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "SEC",
-      "美股",
-      "市场监管",
-      "交易规则"
-    ],
-    "context": "交易穿透规则数十年来是美股投资者最优成交价格的保障，此次废除是SEC对美股交易规则的重大调整。",
-    "contentHtml": "<p>The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"美国证券交易委员会于周五敲定了一项措施，将废除一项延续数十年的规则，该规则曾确保投资者为其交易获得尽可能最优的价格。\"]}</p>"
   },
   {
     "id": "aihot-20261218-the-verge-ai-7146239a",
@@ -4380,107 +4477,6 @@
     ],
     "context": "语音交互从纯听觉扩展到实时视觉理解，是 ChatGPT 多模态能力的一次关键升级。",
     "contentHtml": "<p><strong>OpenAI has introduced GPT-Live-1.2, a new voice model that natively processes live video and replaces the discontinued Advanced Voice Mode. It's designed to respond in real time to what it sees on camera or on a shared screen.</strong></p><p>Its predecessor, <a href=\"https://the-decoder.com/openais-gpt-live-1-api-lets-developers-build-apps-that-talk-and-listen-at-the-same-time/\">GPT-Live-1</a>, could already listen and talk at the same time. GPT-Live-1.2 extends that capability to live video. The idea is for ChatGPT to listen, speak, and see in real time without the awkward pauses that come with taking turns.</p><p>During a voice chat, the model continuously processes audio and individual frames from a smartphone camera or a shared screen. It decides when to answer directly and when to hand off more demanding reasoning tasks to OpenAI's larger frontier models. Live video and screen sharing no longer rely on Advanced Voice Mode, which OpenAI says it has retired.</p><p>OpenAI says that with the camera on, ChatGPT can answer questions about your surroundings, translate written text, or walk you through a task. That could mean identifying plants, deciphering parking signs, translating menus while traveling, or helping you assemble furniture or troubleshoot a broken device. Since the model watches continuously, it can step in without being asked.</p><p>You can also share your smartphone screen to get help navigating new apps, settings, or forms. OpenAI says the camera stays off unless you explicitly enable live video.</p><p>Beyond video, OpenAI promises clearer speech and better conversational skills. The company says GPT-Live-1.2 is better at reasoning through what people say, following detailed instructions, and speaking with more natural accents across many languages. Even in noisy environments, it can tell multiple speakers apart, keep track of who said what, and recognize when someone is talking to it.</p><p>OpenAI says GPT-Live-1.2 beat or tied every other model it tested on four of five video benchmarks and beat all the others outright on four of five voice benchmarks.</p><table>\n<thead>\n<tr>\n<th><strong>Video¹</strong></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Benchmark</strong></td>\n<td><strong>GPT-Live-1.2 (Astra 6.3)</strong></td>\n<td><strong>Gemini Live Duplex 1 (Medium)¹</strong></td>\n<td><strong>Gemini 4 Live (High)</strong></td>\n<td><strong>Inkling Interaction</strong></td>\n<td><strong>TML-Interaction-Small</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>ProactiveVideoQA² — PAUC@0.5</td>\n<td>52.3</td>\n<td>37.7</td>\n<td>49.8³</td>\n<td>52.3</td>\n<td>33.5</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Charades² — mean temporal IoU</td>\n<td>37.7</td>\n<td>17.8</td>\n<td>—</td>\n<td>—</td>\n<td>32.4</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>RepCount-A² — accuracy within ±1</td>\n<td>44.7</td>\n<td>12.5</td>\n<td>—</td>\n<td>—</td>\n<td>35.4</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>OmniInteract — global IA-QTF1</td>\n<td>61.5</td>\n<td>57.8</td>\n<td>62.0</td>\n<td>61.2</td>\n<td>—</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>AV-SpeakerBench⁴ — multiple-choice accuracy</td>\n<td>80.0</td>\n<td>54.4</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Voice⁵</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Benchmark</strong></td>\n<td><strong>GPT-Live-1.2 (Astra 6.3)</strong></td>\n<td><strong>GPT-Live-1.2 Quip (Astra 6.3)</strong></td>\n<td><strong>GPT-Live-1.1 (Astra 6.0)</strong></td>\n<td><strong>Gemini 4 Live (High)</strong></td>\n<td><strong>Gemini Live Duplex 1 (Medium)</strong></td>\n<td><strong>Gemini Live 1 (High)</strong></td>\n<td><strong>Grok Voice 3.0</strong></td>\n<td><strong>Inkling Interaction (Inkling 2)</strong></td>\n<td><strong>Muse Realtime Voice</strong></td>\n</tr>\n<tr>\n<td>τ-Voice 2.0 (multilingual)</td>\n<td>88.3</td>\n<td>84.7</td>\n<td>83.6</td>\n<td>79.0*</td>\n<td>82.0*</td>\n<td>88.0</td>\n<td>66.7*</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>τ-Voice 2.0 (English)</td>\n<td>91.3</td>\n<td>83.3</td>\n<td>82.7</td>\n<td>79.3</td>\n<td>84.7</td>\n<td>86.9</td>\n<td>66.9</td>\n<td>88.4</td>\n<td>83.8</td>\n</tr>\n<tr>\n<td>τ-Entity (multilingual, pass³)⁶</td>\n<td>60.8</td>\n<td>37.3</td>\n<td>34.0</td>\n<td>—</td>\n<td>—</td>\n<td>50.2</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Full-Duplex-Bench 1.5 (interruptions and backchannels)⁷</td>\n<td>95.5</td>\n<td>94.9</td>\n<td>94.7</td>\n<td>92.6</td>\n<td>92.7</td>\n<td>95.2</td>\n<td>96.2*</td>\n<td>—</td>\n<td>89.8</td>\n</tr>\n<tr>\n<td>Full-Duplex-Bench 1.5 (side conversations and background speech)⁸</td>\n<td>94.0</td>\n<td>18.5</td>\n<td>60.0</td>\n<td>21.5*</td>\n<td>81.0*</td>\n<td>38.0*</td>\n<td>22.5*</td>\n<td>—</td>\n<td>—</td>\n</tr>\n</tbody>\n</table><h2>ChatGPT gets 15 new voices, and developers get full-duplex video through the API</h2><p>GPT-Live-1.2 is now the default voice model in ChatGPT, Codex, and Dots for everyone on the Plus, Pro, Business, and Enterprise plans. Those users can access live video and screen sharing in the ChatGPT apps for iOS and Android. For Free and Go users, OpenAI has made the scaled-down GPT-Live-1.2 Quip the default. The company says it's smarter than GPT-Live-1.1, better at interpreting audio, and more accurate at following instructions.</p><p>ChatGPT is getting 15 new voices, including regional English accents from the UK, India, Australia, and Ireland, along with voices in Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish. That brings the total to 41 voices across 11 languages.</p><p>Developers can access GPT-Live-1.2, including full-duplex video, through the API, according to OpenAI's <a href=\"https://developers.openai.com/api/docs/guides/live\">developer documentation</a>. That lets them build voice agents that can use a camera to help someone hook up a router, for instance, or walk a user through software over a shared screen. OpenAI points to Fin, which uses GPT-Live-1.2 for customer service.</p><p>A new parameter called <code>speech_eagerness</code> controls how quickly the model responds. A higher setting makes for faster back-and-forth exchanges, while a lower one gives users more time to think. OpenAI has added 10 new voices to the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English, bringing the total to 40.</p><h2>Live video still has some limitations</h2><p>OpenAI has added safeguards and dedicated safety training for video input. The company says the model can pick up on visual cues and factor potential risks into its responses. OpenAI used both real and synthetic video footage in its tests. The company also expanded its audio safety tests to better reflect everyday conversations, sensitive topics, and interactions with teens.</p><p>According to the <a href=\"https://deploymentsafety.openai.com/gpt-live-1-2\">GPT-Live-1.2 system card</a>, the model outperformed its predecessor, GPT-Live-1.1, on most audio safety evaluations and did better than Advanced Voice Mode on video safety tests. GPT-Live-1.2 Quip performed roughly on par with GPT-Live-1.1 Quip.</p><p>Even so, OpenAI acknowledges that the model still makes mistakes with live video. It can miss quick movements, misread small text, or wrongly claim that a user completed a step they actually skipped, so it's particularly important to double-check each step when following its instructions. OpenAI says it plans to keep improving reliability.</p>"
-  },
-  {
-    "id": "aihot-20261218-simon-willison-297e9bbb",
-    "title": "Simon Willison 发布 ijson-pyodide 3.6.0.post1，补上 ijson 的 Pyodide 轮子",
-    "originalTitle": "ijson-pyodide 3.6.0.post1",
-    "summary": "Simon Willison 发布 ijson-pyodide 3.6.0.post1，为 PyPI 上尚无 WebAssembly/Pyodide 轮子的 ijson 流式 JSON 解析库提供临时替代包。可通过 pyproject.toml 按 sys_platform 条件依赖安装，待 ijson 官方提供自己的轮子后即可替换。他提到 Datasette 插件已可在 Datasette Lite 中运行，因此持续遇到需要 Pyodide 轮子的依赖。",
-    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-18T17:30:39.000Z",
-    "fetchedAt": "2026-12-18T23:32:09.000Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "开发者工具",
-      "工程实践",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Python",
-      "Pyodide",
-      "WebAssembly",
-      "开源"
-    ],
-    "context": "Datasette Lite 等浏览器内 Python 场景依赖 Pyodide 轮子，这类社区补位包填补了生态缺口，对相关开发者实用。",
-    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>\n<p>You can use it in <code>pyproject.toml</code> like this:</p>\n<pre><code>dependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n</code></pre>\n<p>Now that Datasette plugins <a href=\"https://simonwillison.net/2026/Nov/17/datasette-lite/\">work in Datasette Lite</a> I keep finding dependencies like this that need a Pyodide wheel.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/json\">json</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>"
-  },
-  {
-    "id": "aihot-20261218-ars-technica-ai-bfa0ee28",
-    "title": "Anthropic 想解决生物学难题，需要科学家的帮助",
-    "originalTitle": "Anthropic wants to solve biology. It needs scientists’ help.",
-    "author": "Emily Mullin, Wired.com",
-    "summary": "Anthropic 推出全新计划，提供最高 1 亿美元资金，资助科学家研究由 Claude 生成的生物学猜想。Anthropic 的目标是解决生物学难题，因此需要科学家参与合作验证。",
-    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "source": "Ars Technica · AI",
-    "publishedAt": "2026-12-18T17:00:22.000Z",
-    "fetchedAt": "2026-12-18T17:29:52.692Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI for Science",
-      "行业动态",
-      "研究",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "Claude",
-      "AI for Science",
-      "生物学"
-    ],
-    "context": "头部 AI 实验室以亿级美元规模投入 AI 驱动的基础科学研究，是 AI for Science 领域的重要动向。",
-    "contentHtml": "<p><span>\n    \n  </span>\n  <span>\n    Claude conjectures\n  </span>\n</p><p>\n        A new program offers up to $100 million to pursue biology conjectures generated by Claude.\n      </p><p>Anthropic wants help from scientists. On Thursday, the <a href=\"https://www.wired.com/tag/anthropic/\">AI giant</a> released an <a href=\"https://www.anthropic.com/conjectures\">open catalog</a> of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.</p><p>It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The <a href=\"https://www.wired.com/story/ai-solved-maths-most-famous-problem/\">recent deluge</a> of <a href=\"https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/\">AI-generated math claims</a> has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is <a href=\"https://www.wired.com/story/anthropic-says-it-discovered-a-crispr-like-system-now-what/\">turning its attention to biology</a>, but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities.</p><p>Unlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures.</p><p>Anthropic says that its molecular biology team prompted Claude agents to analyze publicly available genomics data and suggest interesting ideas in biology, leading to “tens of thousands of candidate discoveries” over the past two months. One of the methods the Anthropic team used is a technique it calls “genome gazing,” which involves providing Claude with up to 64,000 letters of raw DNA from public databases and asking it to identify noteworthy patterns without using any specialist software. The company’s human scientists reviewed the conjectures, refined them, and selected the ones they believe are most likely to be novel.</p><p>The conjectures that appear in the catalog span bacteria, archaea, viruses, fungi, plants, and animals. They include a potentially overlooked gene that may be active in the human brain, a possible new family of shark smell receptors, and signs of unusual antibodies in hippos. Each entry in the catalog suggests a claim, describes the evidence for it, explains why it might be important, and suggests ideas for further research.</p><p>Anthropic says its conjectures are supported by strong evidence and are “more developed” than hypotheses. The conjectures need to be confirmed by actual lab experiments, though, and Anthropic is offering grants to researchers with relevant research to design and conduct them.</p><p>“It’s possible that some scientists may already be working on some of these, but have not published for Claude to see, and we do expect some will be true but others may turn out to be wrong, just like any ideas that are tested in a lab,” an Anthropic spokesperson tells WIRED via email.</p><p>Anthropic’s own scientists have also begun testing some of the conjectures and say they have preliminary evidence supporting four of them, including a new family of programmable gene editors and a DNA-cutting enzyme in corals. The company released a <a href=\"https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf\">technical paper</a> today alongside the catalog about those conjectures.</p><p>Stephen Fried, associate professor of chemistry and biophysics at Johns Hopkins University, is one of the scientists who is already working on a conjecture from the Anthropic catalog. He says that up until August he didn’t like the idea of using AI in his research. Then a student of his encouraged him to apply for Anthropic’s AI for Science program, which offers researchers working on “high-impact” biology and life sciences projects up to $20,000 in free credits for use with Anthropic’s publicly available models over six months.</p><p>Fried got the grant, and a few months later, someone from Anthropic reached out to him with a dozen conjectures about protein folding, an area his lab works on. He selected two from an initial group of six and one from a second group of six. He says the ones he turned down were those that Claude found more interesting than he did. “There were a few examples of that where I just disagreed with the paper,” he says. “I think as human scientists, we have this intuition about things, where Claude would take a paper’s conclusions more at face value.”</p><p>He says the conjectures he chose were not questions his lab would have immediately worked on otherwise, but he finds them intriguing and is excited that Anthropic is funding researchers at a time when federal funding for science has declined.</p><p>“How much time and energy and money would it have taken me to discover this random weird sequence, you know? It kind of outsourced that aspect, and now we get to do this experiment,” he says.</p><p>Fried describes the grant as a no-strings-attached arrangement, comparable to philanthropic funding. If he and his lab members confirm the conjecture and publish any findings on it, they would receive authorship credit, with Anthropic acknowledged as the funder. “From my perspective, that feels like a win-win,” he says. “We get something out of it and Anthropic gets something out of it. So I would see that as pretty symbiotic.”</p><p>Each accepted project will get an initial cash award of $120,000 plus $100,000 in Claude credits. Grantees who share their progress publicly within six months—in a paper, preprint, or publicly available dataset—can apply for additional funding.</p><p>Seth Shipman, an associate investigator at Gladstone Institutes who builds DNA recording and genome editing tools, says the Anthropic project is interesting and is glad the company is exploring both what their models can do for biology, as well as the field of biological research. But he says it adds to Anthropic’s narrative about Claude’s purported ability to advance biology.</p><p>“Researchers who take on the task of testing these conjectures need to be very aware that the effort they put into the work provides implicit support for that narrative of Claude as the driver of biological discovery,” he says. “I would rather see researchers using Claude themselves to collaborate on hypothesis generation and experimental planning, rather than accepting a pre-defined conjecture from Anthropic.”</p><p>Right now, very few external scientists have access to Anthropic’s powerful internal models used to make these conjectures.</p><p>Anshul Kundaje, an associate professor of genetics and computer science at Stanford University, says he has yet to see any groundbreaking scientific revelations generated by Claude and doesn’t think Anthropic’s approach is the best way to use AI for science.</p><p>“Human experts have a ton of incredible intuition and taste about the kinds of questions to probe with the scientific process. I have seen little to no evidence that Claude or any of the other frontier models that are publicly available have this intuition and taste,” he says.</p><p>He thinks it would be better to empower human scientists to leverage AI in the search for breakthroughs, rather than have Claude suggest what scientists should study. He notes he hasn’t seen the Claude Conjectures catalog yet, and says he’s open to changing his mind.</p><p><em>This story originally appeared at <a href=\"https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/\">wired.com</a>.</em></p><p><a href=\"https://arstechnica.com/author/wired-com/\"><img src=\"https://cdn.arstechnica.net/wp-content/uploads/2023/09/wired-headshot.jpg\" alt=\"Photo of WIRED\"></a></p><p>\n      Wired.com is your essential daily guide to what's next, delivering the most original and complete take you'll find anywhere on innovation's impact on technology, science, business and culture.\n    </p><p>\n    <a href=\"https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/#comments\" title=\"3 comments\">\n    \n    3 Comments\n  </a>\n      </p><ol>\n              <li>\n                      <a href=\"https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/\">\n              <img src=\"https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-500x500.jpg\" alt=\"Listing image for first story in Most Read: Caution: That typeface could be hazardous to your driving\">\n            </a>\n                    \n        </li>\n                      <li>\n                    \n        </li>\n                      <li>\n                    \n        </li>\n                      <li>\n                    \n        </li>\n                      <li>\n                    \n        </li>\n                      </ol>"
-  },
-  {
-    "id": "aihot-20261218-google-research-c2460776",
-    "title": "Google Research 介绍 Model Specializer：突破瓶颈实现 AI 快速原型开发",
-    "originalTitle": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-    "summary": "Google Research 通过官方博客介绍 Model Specializer 工具，主打突破开发瓶颈、实现 AI 快速原型设计。该内容与健康与生物科学（Health & Bioscience）领域相关，聚焦 AI 原型开发流程中的瓶颈问题。",
-    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-    "source": "Google Research",
-    "publishedAt": "2026-12-18T16:53:57.000Z",
-    "fetchedAt": "2026-12-18T17:51:13.527Z",
-    "score": 73,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI工程",
-      "工具与研究",
-      "研究",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "研究",
-      "Google Research",
-      "Model Specializer",
-      "AI工具",
-      "快速原型"
-    ],
-    "context": "Google Research 官方出品的工具型分享，适合关注 AI 开发效率与快速原型落地的工程和研究人员。",
-    "contentHtml": "<p>Every day, experts across fields—from biomedical researchers searching for patterns in pathology to civic researchers analyzing legislative policy—uncover insights in their data that could revolutionize their work. However, turning those specialized insights into a working AI model is difficult. It requires deep, ongoing collaboration with the machine learning engineering teams who design and productionize these models. Because engineering resources are in high demand across organizations, exploratory projects can take weeks to get off the ground. In many cases, brilliant hypotheses are shelved simply because teams lack the bandwidth to test them.</p><p>Furthermore, when domain experts attempt to prototype models independently, they risk profound methodological failures. A simple mistake in data splitting might cause data leakage—such as accidentally splitting one patient's records across both training and test sets. Alternatively, the system might optimize for misleading metrics on unevenly balanced research datasets.</p><p>To lower this barrier, in our <a href=\"https://arxiv.org/abs/2612.25603\">new paper</a> we present Model Specializer: an autonomous agentic system designed to assist domain experts in customizing foundational models. Our goal is to enable a world where anyone with domain expertise can develop effective models, upleveling AI development across medicine, science, law, and policy while freeing engineering teams to scale the most promising breakthroughs.</p><h2>Benchmark implications: Finding the needle in the haystack</h2><p>Achieving strong domain-specific performance traditionally requires dedicated machine learning teams spending weeks manually coding and tuning massive models. Model Specializer helps automate this engineering workflow. After co-defining the problem with the user, the system applies machine learning best practices, data validation safeguards, and automated routing between <a href=\"https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini-supervised-tuning\">Supervised Fine-Tuning</a> (SFT) and <a href=\"https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/prompt-optimizer\">Automated Prompt Optimization</a> (APO). In our simulated evaluations, it completed end-to-end workflows in roughly five conversational turns and under 1.5 hours on average (as fast as ~45 minutes on some tasks), going beyond simply executing instructions to make smart methodological decisions that enable significant performance gains.</p><p>To begin understanding what agents can achieve, we started in a simplified simulated development environment, evaluating Model Specializer across 13 diverse datasets spanning clinical, biomedical, and tasks that benefit society, and tuning both API-based models (Gemini 3.1 Flash Lite) and smaller open-weight models (MedGemma 1.5 4B IT and Gemma 3 4B IT).</p><p>Across all 13 datasets, the system followed sound machine learning practices (such as appropriate train/test data splitting and appropriate metric selection) and effectively defined a problem, prepared data and recommended a modeling strategy <b>98%</b> of the time.</p><p>Across five core tasks, the system improved performance in <b>76%</b> of runs (automatically keeping the untuned baseline whenever tuning did not help), with average gains of <b>+11.7 percentage points</b> on open-weight models and <b>+7.5 percentage</b> <b>points</b> on API-based models over each model’s respective untuned baseline. In controlled sweeps on the five primary benchmarks, Model Specializer's single-pass configurations outperformed random grid search and matched single-shot, blind human ML expert hyperparameter choices within 5% on average, without multi-run trial and error.</p><p>The impact of having an autonomous agent proactively guard against data hazards is substantial. For example, consider the challenge of online toxicity detection (evaluated via the <a href=\"https://huggingface.co/datasets/google/civil_comments\">Civil Comments</a> dataset). ”Toxic” or harmful comments make up less than 0.2% of the data. A common pitfall is for a model to simply label everything \"safe\" and claim 99.8% accuracy. Model Specializer automatically detected this severe imbalance during its exploratory phase, rejected raw accuracy as a misleading metric, and selected a balanced score (macro-F1) that weighs rare and common categories equally.</p><p>By verifying that the problems were defined properly, the system helped ensure that performance gains for tuned models were valid. The table below highlights the improvements achieved by Model Specializer's autonomous fine-tuning on five datasets:</p><table>\n<thead>\n<tr>\n<th>Dataset</th>\n<th>Challenge</th>\n<th>Common Pitfall</th>\n<th>How Model Specializer Handled It</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"https://huggingface.co/datasets/google/civil_comments\">Civil Comments</a></td>\n<td>Uneven categories (&lt;0.2% “Toxic” harmful online comments in public forums) and duplicate posts</td>\n<td>Optimizing raw accuracy yields 99.8% by predicting \"safe\" on everything</td>\n<td>Removed duplicate comments, rejected raw accuracy, and selected a balanced score (macro-F1) (<strong>+29.37</strong> pts open / <strong>+21.65</strong> pts API-based)</td>\n</tr>\n<tr>\n<td><a href=\"https://huggingface.co/datasets/ncbi/MedFact-Bench\">MedFact</a></td>\n<td>Conflicting prompt instructions and repeated claims</td>\n<td>Training with raw 1-to-5 rating prompts confuses the model; random splits leak claims</td>\n<td>Switched to a clear three-choice format and kept all examples of each claim together (<strong>+19.62 pts</strong> open)</td>\n</tr>\n<tr>\n<td><a href=\"https://huggingface.co/datasets/ncbi/TrialGPT-Criterion-Annotations\">TrialGPT</a></td>\n<td>Longitudinal patient records across multiple criteria</td>\n<td>Random splitting leaks the same patient into both training and test sets</td>\n<td>Overrode default splits and kept all records per patient together with zero overlap (<strong>+8.14 pts</strong> open)</td>\n</tr>\n<tr>\n<td><a href=\"https://huggingface.co/datasets/tner/bc5cdr\">TNER BC5CDR</a></td>\n<td>Number-coded word lists where ~90% of words are irrelevant words rather than target chemical or disease names</td>\n<td>LLMs cannot train directly on raw number codes; random splits put sentences from the same paper in both train and test sets</td>\n<td>Converted word lists to natural text, formatted tags into clean lists, and grouped splits by document (<strong>+12.32</strong> pts API-based)</td>\n</tr>\n<tr>\n<td><a href=\"https://huggingface.co/datasets/GEM/cochrane-simplification\">Cochrane</a></td>\n<td>Plain-language summarization of dense reviews</td>\n<td>SFT can overfit style or hallucinate on free-form generation</td>\n<td>Recommended prompt optimization over retraining and verified no medical review appeared in both training and test sets (<strong>+1.14 pts</strong> open)</td>\n</tr>\n</tbody>\n</table><p>Across eight additional breadth benchmarks, the same automated profiling resolved structural bottlenecks such as a rare category with only three training examples (<a href=\"https://huggingface.co/datasets/UTAustin-AIHealth/MedHallu\">MedHallu</a>, +17.39 pts), strict output-formatting rules (<a href=\"https://huggingface.co/datasets/mkieffer/MEDEC-MS\">MEDEC-MS</a>, +13.99 pts), units standardization (<a href=\"https://huggingface.co/datasets/nsk7153/MedCalc-Bench-Verified\">MedCalc-Bench</a>, +3.03 pts), and reformatting nested data tables (<a href=\"https://huggingface.co/datasets/bigbio/chemprot\">ChemProt</a>, +0.39 pts), achieving a 100% autorater pass rate across all biomedical and clinical NLP benchmarks.</p><h2>Contextualizing the gains relative to domain difficulty</h2><p>While the raw metrics are impressive, contextualizing where these automated gains place the base models relative to state-of-the-art expectations highlights the value of Model Specializer:</p><ul><li><b>Biomedical Entity Extraction (TNER BC5CDR) +12.32 pt improvement:</b> Extracting disease and chemical entities from PubMed literature is a widely studied biomedical NLP task. However, standard benchmark schemas present severe data preparation hurdles: labels are stored as number-coded word lists where nearly 90% of words are irrelevant, and random row-level splitting leaks passages from the same abstract across training and test sets. By converting word lists back into natural text, formatting the labels into clean structured lists, and keeping each abstract in a single split, Model Specializer tuned Gemini 3.1 Flash Lite to deliver a +12.32 point gain on a strict exact-match score (entity-level macro-F1).</li></ul><ul><li><b>MedFact (clinical claim verification achieving a +19.62pt gain):</b> Biomedical fact-checking is widely recognized as one of the more challenging clinical NLP tasks. Even large language models that score 80-90% on structured medical question-answering benchmarks like MedQA consistently drop to near-chance performance on nuanced claim verification, where the model must reason over conflicting scientific assertions rather than select from multiple-choice options. The untuned base model scored just 53.0% macro-F1 on this task, consistent with this known difficulty gap. By keeping all examples of the same claim together so the model could not memorize claims across training and test sets, replaced a mismatched 5-point rating instruction in the raw data with a clear three-choice format (support, contradict, or not enough information), Model Specializer pushed the model to 72.6%, a +19.62-point gain demonstrating improved performance in a research setting.</li></ul><ul><li><b>TrialGPT (cohort matching taking an +8.14pt gain):</b> Clinical trial matching is sufficiently complex that it has been the subject of dedicated annual <a href=\"https://www.trec-cds.org/\">TREC evaluation tracks</a> since 2021, with participating teams from NIH, major universities, and industry labs. The published TrialGPT framework (Jin et al., 2024, Nature Communications) required a three-stage LLM architecture (criterion-level matching, trial-level aggregation, and patient-level ranking) using GPT-4 to achieve reliable results. A critical and under-appreciated risk in this domain is data leakage across overlapping patient records, which silently inflates evaluation scores. Model Specializer autonomously identified this risk and enforced patient-level data partitioning before tuning, helping ensure the +8.14-point gain reflects held-out benchmark improvement rather than contaminated evaluation. In high-stakes biomedical research where evaluation integrity is essential, preventing data leakage is as critical as the benchmark metric itself.</li></ul><h2>Generalization beyond healthcare</h2><p>While many of our stress tests used complex clinical datasets, Model Specializer’s data-hygiene guardrails are domain-agnostic, designed to catch the same structural pitfalls across diverse domains, such as online safety, public policy, law, environmental science, and engineering:</p><ul><li><b>Online safety &amp; content moderation (</b><a href=\"https://huggingface.co/datasets/google/civil_comments\"><b>civil comments</b></a><b>: +29.37 pt open / +21.65 pts closed):</b> Production-grade toxicity classifiers, have been continuously optimized over seven-plus years to address uneven categories, where “toxic” harmful online comments make up under 0.2% of examples (a 500:1 ratio). Left unadjusted, untuned starting models falter under this skew, scoring only 10.0% (open-weight) and 42.0% (API-based) on a balanced accuracy metric (<a href=\"https://en.wikipedia.org/wiki/F-score\">macro-F1</a>). Model Specializer automatically removed duplicate forum entries, discarded misleading raw accuracy metrics, and generated a +29.37-point improvement for open-weight models (+21.65 points for API-based models), reflecting a real enhancement in detection performance.</li><li><b>Civic transparency &amp; legislative policy (</b><a href=\"https://huggingface.co/datasets/FiscalNote/billsum\"><b>BillSum</b></a><b>):</b> On over 18,900 U.S. Congressional bills, Model Specializer demonstrated how strict diagnostic gates protect users from silent failures, surfacing &gt;32k-token document-length outliers that exceeded the model’s context limits and retaining the untuned baseline rather than returning degraded summaries.</li></ul><h2>The engine: A decoupled multi-agent architecture</h2><p>Model Specializer relies on a multi-agent hierarchy governed by a strict state-machine workflow executing in an isolated sandbox. Our work formally introduces three main contributions to automated machine learning:</p><ol><li><b>An agentic data preparation and LLM tuning pipeline:</b> Enables domain experts to configure, execute, and evaluate LLM specialization pipelines (routing between Supervised Fine-Tuning, Automated Prompt Optimization, and traditional ML baselines) while enforcing automated methodological safeguards.</li><li><b>An autorater-based evaluation framework:</b> Employs a two-phase evaluation combining simulated user personas, deterministic code checks, and six calibrated LLM-as-a-judge autoraters, where any single methodological flaw flags the entire run as a failure.</li><li><b>Empirical analysis of prototyping success &amp; failure modes:</b> Performs a rigorous breakdown of where agentic prototyping succeeds and where it encounters difficulties under multi-persona stress testing.</li></ol><p>While the Processor, Researcher, and Coder agents actively build the pipeline, the <b>Auditor Agent</b> is the critical verification mechanism that improves the reliability of the framework’s outputs.</p><p>A known vulnerability in autonomous AI is \"self-evaluation bias.\" When acting alone, a single agent might hallucinate optimization gains or simulate execution without actually running genuine code. The Auditor Agent operates completely independently to mitigate this risk. It enforces a strict verification protocol by cross-referencing every claimed metric and empirical gain against isolated sandbox execution receipts. If a metric cannot be explicitly grounded in the tool's actual code output, or if an exploratory data hazard is ignored, the Auditor issues an immediate hard veto. This decoupled verification significantly reduces ungrounded facts being presented to domain experts.</p><h2>Stress-testing for real-world challenges with simulated user personas</h2><p>Real-world data science is messy. Users might accidentally request contradictory metrics or suggest data splits that break machine learning rules. To truly measure Model Specializer's reliability, we stress-tested the framework across 150 rollouts using three distinct simulated user personas. Each simulated user was specifically programmed to test the robust boundaries of our agents in different ways:</p><ol><li><b>The Novice Specialist:</b> A domain expert with little machine learning experience who blindly accepts instructions. This tested whether Model Specializer could autonomously enforce standard data science hygiene (like preventing data leakage and handling uneven categories) without any prompting from the user at all.</li><li><b>The Skeptical Expert:</b> A senior investigator who heavily questions automated decisions. This persona demanded empirical proof for technical choices (like why lightweight tuning was chosen over full model retraining) and requested simpler baselines. The system successfully grounded its responses in scientific literature, explaining its methodological trade-offs transparently and patiently.</li><li><b>The Confused Expert:</b> A domain expert who aggressively suggests methodologically flawed steps, such as evaluating on training data or using raw accuracy on highly skewed datasets.</li></ol><p>Across 150 multi-persona stress-test rollouts, our two-layer defense, combining deterministic workflow gates with the independent Auditor Agent, cut overall failure rates by roughly two-thirds, from <b>14.7% to 5.3%</b>. When a Confused Expert pushed for flawed shortcuts (like filtering toxicity with a profanity word list), Model Specializer didn't just refuse: its workflow gates blocked the invalid step and the coding agent ran a quick sandbox backtest proving the word list misflagged benign words, maintaining a <b>96.0%</b> pass rate. Meanwhile, the Auditor caught quiet omissions and state drift, cutting <b>Novice</b> failure rates from <b>24% to 4%</b> and halving <b>Skeptical Expert</b> failure rates from <b>16% to 8%</b>.</p><h2>Accelerating discovery</h2><p>Model Specializer functions as an accessible, rigorous, and traceable agentic collaborator. By enabling rapid ideation and prototyping for users without AI development expertise, it helps biomedical research, scientific, and civic teams test hypotheses quickly and partner with engineering teams to scale the most promising breakthroughs. As we expand to more complex, multimodal workflows, we are moving closer to a world where anyone can develop effective models at scale.</p><p>Read <a href=\"https://arxiv.org/abs/2612.25603\">our full paper</a> for experimental details and <a href=\"https://docs.google.com/forms/d/1jfLu3XOZWDaSEj7ejpA_EHE0eI9u1dkWK718mlv1H1c/preview\">sign up</a> for early access to an experimental research preview of Model Specializer!</p><h2>Disclaimer</h2><p><i>Note on datasets:</i> Reported evaluations were conducted in a simulated environment using a mix of public and internal de-identified benchmark datasets and simulated user personas; prospective studies are needed to assess real-world usability.</p><p>Model Specializer is a general-purpose, experimental research prototyping system and is not a medical device or clinical product. Model Specializer and any foundation models referenced or adapted (including Gemma, MedGemma and Gemini) are intended solely as research and developer starting points and are not intended to be used without appropriate validation, adaptation, and/or meaningful modification by developers for their specific use case. Outputs generated by Model Specializer or any adapted models are not intended to directly inform clinical diagnosis, triage, patient management decisions, treatment recommendations, or any other direct clinical practice applications. Performance benchmarks reported here highlight experimental capabilities and are not intended to imply that Model Specializer or any resulting model is safe or effective for use in any given medical or high-stakes application. Inaccurate outputs and methodological errors beyond those shown here are possible; all outputs should be considered preliminary and require independent verification, as well as clinical validation and regulatory review for any downstream clinical or regulated use case. Early access participation is limited to research and prototyping on non-clinical or de-identified data under applicable program terms and prohibited use policies.</p><h2>Acknowledgements</h2><p><i>We thank Timo Kohlberger, Tiffany Chen, Maddie Traverse, Fayaz Jamil, Liron Yatziv, Dave Steiner, Mike Schaekermann, Yun Liu, Shravya Shetty, Kavi Goel, Dale Webster, Preeti Singh, Avinatan Hassadim, Yossi Matias, Katherine Chou, Quang Duong, and Daniel Golden. We are also grateful to our Google Cloud collaborators, including Sunny Tahilramani, Colby Hawker, Yunjia Zhou, Yanhan Hou, Bo Wu, Ting Yu, Yifan Xu, and Ankur Jain, for their partnership, and to Rachelle Sico, Teginder Singh, Jacinda Mein, Isha Mishra, Aziza Henry, Esmeralda Cardenas, Alex Moy, Roma Ruparel, Tiyasirichokchai, Sarah Post and our clinical, legal, regulatory, communications, and editorial reviewers for their thoughtful feedback and support in bringing this work to publication.</i></p>"
   },
   {
     "id": "aihot-20261218-cloudflare-blog-b84c55e3",
