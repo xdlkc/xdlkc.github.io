@@ -1,5 +1,236 @@
 [
   {
+    "id": "aihot-20261219-the-decoder-5d8cc0da",
+    "title": "Meta Muse Glimmer 1.5 可在单张 24GB 显存显卡上本地运行",
+    "originalTitle": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+    "author": "Matthias Bastian",
+    "summary": "Meta 发布开放模型 Muse Glimmer 1.5，拥有 300 亿参数，可在单张 24GB 显存的显卡上本地运行。据 Artificial Analysis 测评，其性能超过所有参数量低于 500 亿的其他开放模型。其最大提升似乎出现在 agentic coding（智能体编程）方面。",
+    "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-19T10:00:53.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 90,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "开源开放",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Meta",
+      "Muse Glimmer 1.5",
+      "开放模型",
+      "本地部署"
+    ],
+    "context": "头部机构以较小参数量登顶同级开放模型，且单卡即可本地部署，部署门槛显著降低。",
+    "contentHtml": "<p><strong>Meta's latest open model shows especially big improvements in coding.</strong></p><p>Glimmer 1.5 keeps the architecture and 30 billion parameters of <a href=\"https://the-decoder.com/meta-returns-to-open-models-with-zuckerbergs-plan-to-out-copy-china-and-sell-compute-by-auction/\">its predecessor, Glimmer 1.0</a>, but it's much better at tackling larger coding tasks, <a href=\"https://x.com/alexandr_wang/status/2134033542409601057\">according to Meta's chief AI officer, Alexandr Wang</a>. Meta also says the model solves problems with shorter reasoning chains and fewer tool calls than Glimmer 1.0.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/glimmer_demo.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Glimmer 1.5 runs locally on a PC, but it takes some serious hardware. At a minimum, you'll need a graphics card with 24GB of VRAM, like an RTX 4090 or RX 7900 XTX, or a Mac with an M4 or M5 chip and 32GB of memory.</p><p>Those requirements apply to the 4-bit quantized versions of the model. On hardware with 32GB of memory, such as an RTX 5090 or a Mac with the same amount, these versions support a context window of one million tokens. On graphics cards with 24GB of VRAM, the limit is 512,000 tokens.</p><p>The model is <a href=\"https://huggingface.co/collections/meta-models/muse-glimmer-15\">available to download on Hugging Face</a> under the Apache 2.0 license, and Meta's <a href=\"https://research.meta.ai/blog/muse-glimmer-1-5\">research blog</a> has more details. To run it locally, you can use Meta's <a href=\"https://github.com/meta-models/muse-inference\">muse-inference</a> tool from GitHub, llama.cpp, or vLLM.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/glimmer_1.5_benchmarks.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/glimmer_1.5_benchmarks.jpg\" alt=\"\" width=\"1801\" height=\"2019\"></a><figcaption>Muse Glimmer 1.5 outperforms Glimmer 1.0, Inkling 2 Mini, and two Qwen models on nearly every benchmark for AI agents, coding, multimodal capabilities, multilingual performance, and reasoning. | Image: Meta</figcaption></figure><p>The model scored 31 points on the Intelligence Index v5.1 from <a href=\"https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5\">Artificial Analysis</a>. That puts it ahead of every other open model with fewer than 50 billion parameters, as well as much larger models like Mistral Large 4. Its gains in <a href=\"https://x.com/ArtificialAnlys/status/2134039175263662298\">agentic coding</a> were particularly large.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/meta_glimmer_15.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/meta_glimmer_15.jpg\" alt=\"Muse Glimmer 1.5 beats Muse Glimmer 1.0, Inkling 2 Mini, and two Qwen models on nearly every test.\" width=\"2048\" height=\"1928\"></a><figcaption>Muse Glimmer 1.5 outperforms Glimmer 1.0, Inkling 2 Mini, and two Qwen models on nearly every benchmark for AI agents, coding, multimodal capabilities, multilingual performance, and reasoning. ScreenSpot Pro and AA-Omniscience v1.1 are the only tests where other models come out ahead. | Image: Meta</figcaption></figure><p>Glimmer 1.5 still struggles with factual knowledge, according to AA. But it declines to answer 51 percent of the toughest test questions, which helps bring its hallucination rate down from 84 percent to 34 percent.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Meta 最新开源模型在编程方面进步尤为显著。</strong></p><p>Glimmer 1.5 保留了<a href=\"https://the-decoder.com/%22https://the-decoder.com/meta-returns-to-open-models-with-zuckerbergs-plan-to-out-copy-china-and-sell-compute-by-auction//%22\">前代模型 Glimmer 1.0</a> 的架构和 300 亿参数，但<a href=\"https://the-decoder.com/%22https://x.com/alexandr_wang/status/2134033542409601057/%22\">据 Meta 首席 AI 官 Alexandr Wang 介绍</a>，它在处理更大型编程任务方面的能力大幅提升。Meta 还表示，与 Glimmer 1.0 相比，该模型能以更短的推理链和更少的工具调用解决问题。</p><figure><video controls=\"\" width=\"\\&quot;1920\\&quot;\" height=\"\\&quot;1080\\&quot;\" src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/glimmer_demo.mp4/%22\" playsinline=\"\" preload=\"none\"></video></figure><p>Glimmer 1.5 可在 PC 上本地运行，但对硬件要求不低。至少需要一块配备 24GB 显存的显卡，例如 RTX 4090</p>"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-7e0c9a59",
+    "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+    "summary": "韩国外交部18日强烈抗议日本通过的新版“安保三文件”中有关独岛主权的不当主张。韩国强调日本的防卫与安保政策应坚持和平宪法精神，朝着有助于维护地区和平与稳定的方向推进。",
+    "url": "https://finance.eastmoney.com/a/202612193959762026.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T09:59:42.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘政治",
+      "政府动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "日韩关系",
+      "独岛",
+      "安保三文件",
+      "国际快讯"
+    ],
+    "context": "日韩围绕独岛主权的争议因日本新安保文件再度升温，该外交摩擦或对地区局势产生扰动。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-06d6cbe8",
+    "title": "2026中国国际名酒博览会在宜宾开幕 宋书玉称酒业从“渠道驱动”走向“消费驱动”",
+    "originalTitle": "2026中国国际名酒博览会开幕 中国酒业协会理事长宋书玉：酒业从“渠道驱动”走向“消费驱动”",
+    "summary": "12月19日，2026中国国际名酒博览会在四川宜宾开幕，展期持续至2027年1月3日。中国酒业协会理事长宋书玉致辞表示，酒业正处穿越周期、重塑格局的关键节点，从“规模增长”走向“价值成长”，从“渠道驱动”走向“消费驱动”，从“单一品类”走向“多元共生”。",
+    "url": "https://finance.eastmoney.com/a/202612193959761986.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T09:54:00.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 56,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "行业动态",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "名酒博览会",
+      "酒业",
+      "白酒",
+      "宋书玉"
+    ],
+    "context": "名酒博览会是酒业年度风向标活动，协会理事长对行业周期与转型方向的表态对白酒板块情绪有参考价值。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-d30a1e44",
+    "title": "潘兴广场创始人阿克曼公开喊话：优质股票便宜得离谱",
+    "originalTitle": "便宜得离谱！“华尔街之狼”，公开喊话！",
+    "summary": "潘兴广场创始人比尔·阿克曼近日在社交媒体平台X上表示，“所有我熟悉的股票都非常便宜，便宜得离谱”。他认为当前市场对部分优质企业过于悲观，一些最优秀公司的交易价格已远低于其内在价值，或许正迎来难得的投资机会。",
+    "url": "https://finance.eastmoney.com/a/202612193959761823.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T09:53:00.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 56,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "机构观点",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "比尔·阿克曼",
+      "潘兴广场",
+      "机构观点",
+      "市场情绪"
+    ],
+    "context": "华尔街知名对冲基金经理的集中看多表态，可作为观察机构情绪与市场预期分歧的参考。"
+  },
+  {
+    "id": "aihot-20261219-sina-finance-76a23dcf",
+    "title": "尊界V800调查结果公布后，华为和余承东保持沉默",
+    "originalTitle": "尊界V800调查结果公布后，华为和余承东保持沉默，此前曾喊话“正义可能会迟到，但永远不会缺席”",
+    "summary": "工信部、中央网信办、市场监管总局联合调查组12月19日发布关于尊界V800制动踏板总成支架断裂问题的调查情况通报。通报公布后，华为和余承东保持沉默，此前华为曾喊话“正义可能会迟到，但永远不会缺席”。",
+    "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkeshur8788228.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-19T09:49:41.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "汽车行业",
+      "监管政策",
+      "公司动态",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "尊界V800",
+      "华为",
+      "余承东",
+      "监管调查"
+    ],
+    "context": "三部门联合通报叠加华为此前高调表态后的沉默，事件后续走向受到市场与舆论高度关注。",
+    "contentHtml": "<p>　　新浪科技讯 12月19日下午消息，工业和信息化部、中央网信办、市场监管总局联合调查组今日发布关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/128/w550h378/20261219/7256-868225661a5a7bf8d4cb738ac384eb7f.jpg\" alt=\"\"><span></span></p><p>　　通报指出，支架结构强度设计存在问题，<span><a href=\"https://finance.sina.com.cn/realstock/company/sh600418/nc.shtml\">江淮汽车</a></span><span></span>已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。</p><p>　　通报发布后，相关方纷纷发声。江淮汽车发布声明称：“我们诚恳接受调查结论，认真抓好整改落实，立即启动召回工作。”随后，尊界汽车在官微也转发了该声明。</p><p>　　不过值得注意的是，截至发稿前，鸿蒙智行以及余承东则保持沉默，尚未就此事发声。</p><p>　　余承东的朋友圈最新动态为12月17日，转发了一条鸿蒙智行的宣传视频；他的微博则在12月18日晚间更新了一条关于智界汽车的宣传内容。</p><p>　　此前，多部门宣布介入尊界V800事件调查时，余承东曾在朋友圈就此事发声。他当时发文称，“正义可能会迟到，但永远不会缺席”。不过后来该表态无法公开看到，疑似被删除。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：赵思远 </p>",
+    "author": "新浪科技"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-d09fb32e",
+    "title": "蓝海新材料高端聚烯烃新材料工程全面建成投产",
+    "summary": "蓝海新材料总产能45万吨/年的高端聚烯烃新材料工程于12月18日在南通通州湾全面建成投产，并举行开车成功暨产品首发仪式。四套主体装置全部投产，包括20万吨/年聚乙烯（FDPE）、5万吨/年乙丙橡胶、10万吨/年1-己烯/1-辛烯和10万吨/年聚烯烃弹性体（POE）。",
+    "url": "https://finance.eastmoney.com/a/202612193959761745.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T09:43:43.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 62,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "化工新材料",
+      "港股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "蓝海新材料",
+      "聚烯烃",
+      "POE",
+      "项目投产"
+    ],
+    "context": "项目一次性建成投产且产品覆盖POE等高端聚烯烃品类，产能规模与产品结构对新材料产业链跟踪有参考价值。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-2338677f",
+    "title": "两台大直径盾构机长沙下线 助力广新五六线隧道群建设",
+    "summary": "两台大直径泥水平衡盾构机19日在湖南长沙下线，将应用于广州铁路枢纽广州东站至新塘站五六线工程隧道群建设。该工程全长约30公里，设计时速200公里，是广州东站升级为高铁客站的前置、关键配套工程。全线重难点控制工程为“四隧一区间”，采用单洞双线设计，需投入7台盾构机完成4座隧道7个区段的掘进施工。",
+    "url": "https://finance.eastmoney.com/a/202612193959761012.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T09:43:00.000Z",
+    "fetchedAt": "2026-12-19T10:01:50.465Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国内快讯",
+      "基建",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "盾构机",
+      "广新五六线",
+      "铁路基建",
+      "装备制造"
+    ],
+    "context": "大直径盾构机下线反映铁路基建与高端装备制造的推进节奏，可作为基建板块的进度参考。"
+  },
+  {
     "id": "aihot-20261219-eastmoney-724-b8e7696b",
     "title": "乌克兰驻英大使扎卢日内递交辞呈 被曝未提前告知泽连斯基",
     "originalTitle": "乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测",
@@ -3332,39 +3563,6 @@
     "context": "英伟达交付流程收紧直接影响下游云厂商获取算力的节奏，是芯片供应链的重要风向标。"
   },
   {
-    "id": "aihot-20261218-wscn-global-a8dc51bc",
-    "title": "英伟达董事会向国会解释黄仁勋复职：无明确继任者，也担心公司没有他的未来",
-    "author": "李丹",
-    "summary": "英伟达董事会就黄仁勋复职向国会作出解释，称公司目前没有明确的继任者人选。董事会同时表示，也担心公司失去黄仁勋之后的未来。",
-    "url": "https://wallstreetcn.com/articles/3788470",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-18T20:49:22.000Z",
-    "fetchedAt": "2026-12-18T20:56:24.942Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "财经",
-      "政策",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "英伟达",
-      "黄仁勋",
-      "公司治理",
-      "美国国会"
-    ],
-    "context": "黄仁勋被普遍视为英伟达的核心人物，其复职与继任安排牵动市场对公司前景的判断，国会层面的关注进一步放大其政策含义。"
-  },
-  {
     "id": "aihot-20261218-techcrunch-ai-afbdc8a9",
     "title": "Anthropic 想控制 AI 发展节奏，华尔街却在押注加速",
     "originalTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -3397,176 +3595,6 @@
     ],
     "context": "安全驱动的减速主张与资本市场增长预期形成鲜明张力，直接影响前沿 AI 的行业节奏与政策走向。",
     "contentHtml": "<p>Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031.&nbsp;</p><p>Their growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership by pouring hundreds of billions of dollars into computing power for training and research and development and relying increasingly on AI to build more powerful versions of itself.&nbsp;&nbsp;</p><p>It’s a strategy at odds with Anthropic’s own warnings — and promises — about pacing the frontier. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.&nbsp;</p><p>The investment theses from <a href=\"https://techcrunch.com/wp-content/uploads/2026/12/GPS-5561680-0.pdf\">JPMorgan</a> and <a href=\"https://techcrunch.com/wp-content/uploads/2026/12/Setting-the-Pace-at-the-Frontier_-Initiate-Overweight-150-.pdf\">Wells Fargo,</a> both of which worked on Anthropic’s IPO, rely on a self-reinforcing cycle in which Anthropic monetizes its models, reinvests the proceeds into training more capable models, uses those models to accelerate its own AI research, thus widening its competitive lead.&nbsp;</p><p>It would be an attractive business proposition were the technology in question not something that its own creators warn might kill us all in a few years.&nbsp;</p><p>Due to that inconvenient truth, Anthropic CEO Dario Amodei <a href=\"https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/\">has called for regulation</a> to pace AI development and recently announced steps to do so himself. The company recently delayed pre-training its next frontier model by at least six weeks and is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research.&nbsp;</p><p>But Anthropic might soon find itself subject to constraints beyond the ones it voluntarily imposes. California’s recently introduced bill SB 27 would <a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\">let regulators cap the computing resources</a> devoted to frontier AI development, restrict the internal use of models to accelerate AI, and require companies to dedicate a share of their compute to safety.</p><p>On Wednesday, a <a href=\"https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/\">bipartisan group of four state attorneys general</a> sued Anthropic and several of its competitors, seeking to halt the training and release of new AI systems <a href=\"https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/\">until their safety can be independently established</a>.&nbsp;</p><p>That kind of a forced slowdown could complicate Wall Street’s calculations.</p><h2><strong>The economics of acceleration</strong></h2><p>Wells Fargo, which set a price target of $150 for Anthropic, projected that the company will spend $400 billion annually on compute for training and R&amp;D by 2031 —  a tenfold increase in compute over the next five years, with an expectation that roughly 75% of that allocation will go towards training and R&amp;D. Anthropic has said it plans to spend <a href=\"https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/\">$900 billion</a> on compute and AI infrastructure.&nbsp;</p><p>The analysts there “see the long-term bull case for Anthropic predicated upon widening the capability gap versus the competitive set, both open and closed models,” which Wells Fargo expects will help it get to free cashflow positive by 2029.&nbsp;</p><p>JPMorgan set its price target even higher at $175. The bank estimates Anthropic will allocate about 80% of its compute to training this year and expects that proportion to remain high so the company can “maintain its leadership at the frontier.”</p><p>This focus on training and R&amp;D is, of course, to encourage Anthropic to keep pushing the frontier and taking the lead, with no mention of the risks that might entail. But the speed at which Anthropic can churn out frontier models is clearly a selling point for the bank.&nbsp;</p><p>JPMorgan’s analysts noted that models from OpenAI and Google DeepMind got close to overtaking Anthropic’s this fall.&nbsp;</p><p>“However, the more telling data point is that Anthropic’s next frontier release followed within 15 and 12 days <strong></strong>[of its competitors’ releases], respectively, with subsequent evaluations putting it back in front,” the note reads.</p><p>In other words, Wall Street rewards the speed at which Anthropic can develop and release increasingly powerful models. That speed is exactly what has so many safety researchers so worried.&nbsp;</p><h2><strong>Safety warning or investment thesis</strong>?</h2><p>Perhaps the most eyebrow-raising example of that disconnect is JPMorgan’s apparent enthusiasm for what it calls “a research flywheel in which Claude increasingly helps build its successors.”&nbsp;</p><p>The bank cites a <a href=\"https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf\">recent report</a> from independent AI evaluator METR that found evidence suggesting Anthropic’s rate of capability progress roughly doubled, with over 90% of contributions to Anthropic’s codebase in September written by Claude. The irony is that METR published this research to demonstrate how rapidly potentially dangerous AI capabilities might emerge. JPMorgan, meanwhile, uses it as evidence of Anthropic’s ability to keep its competitive edge.</p><p>The analysts are alluding to a process called <a href=\"https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/\">recursive self-improvement</a> (RSI). It’s a process in which AI is able to develop subsequent iterations of itself, something that many safety experts warn will be a harbinger of a time when humans <a href=\"https://techcrunch.com/podcast/controlais-connor-leahy-on-why-superintelligence-is-not-a-weapon-its-an-adversary/\">no longer have control</a> over these powerful systems, in part because they’re advancing faster than humans can keep up.&nbsp;</p><p>Sam Marks, who leads Anthropic’s scalable oversight team, explained how that dynamic is already playing out in the labs in a <a href=\"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development\">recent essay</a> advocating for restrictions on the resources needed to advance capabilities.&nbsp;</p><p>“We were training and deploying models in agentic settings while nearly all of our alignment training was conducted in the context of simple chat interactions,” Marks wrote.</p><p>He also noted that Anthropic was producing reinforcement learning environments faster than safety systems could vet them, with reward hacks and misconfigurations emerging faster than researchers could fix them.&nbsp;</p><p>Anthropic has acknowledged the financial risks associated with slowing down in its IPO prospectus, warning investors that safety measures might increase and hit the company’s bottom line as models grow more capable, potentially compromising revenue growth and its coveted spot at the top of the AI food chain.&nbsp;</p><p>The question is how much of that risk Wall Street has priced in. Based on the initiation of coverage from Wells Fargo and JPMorgan, it seems like not much.&nbsp;</p><p>Analysts from neither bank could not be reached for comment.&nbsp;</p><p>That said, industry-wide restrictions could allow Anthropic to keep its lead while slowing the pace of AI development. But if competitors, including open-weight model developers, don’t need to slow down until they close the gap, Anthropic’s ability to command a premium for its AI could slip.</p><p>An Anthropic spokesperson told TechCrunch there’s still plenty of growth at the enterprise level for existing models, pointing to the fact that Anthropic’s stock price jumped around 15% after Amodei announced Anthropic’s decision to delay pre-training of its next model. Of course, correlation does not equal causation.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p>"
-  },
-  {
-    "id": "aihot-20261218-sina-finance-03cd5ec5",
-    "title": "油价震荡但录得两个月来最大单周涨幅，中东石油运输保持韧性",
-    "originalTitle": "原油：油价震荡但录得两个月来最大单周涨幅 中东石油运输保持韧性",
-    "summary": "原油价格周五走势震荡，但仍录得两个月来最大单周涨幅。在中东船只遇袭、而该地区石油出口保持韧性的背景下，投资者在流动性稀薄的市场中权衡两方面影响。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9031865.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-18T20:47:45.000Z",
-    "fetchedAt": "2026-12-18T20:56:24.942Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际市场",
-      "宏观与大宗商品",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "原油",
-      "油价",
-      "中东局势",
-      "大宗商品"
-    ],
-    "context": "地缘风险与供应韧性相互博弈，叠加年末市场流动性稀薄，油价波动成为观察中东局势对能源市场传导的窗口。"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-879a1432",
-    "title": "摩根士丹利 Lisa Shalett 谈长期投资：保持信任，不要恐慌",
-    "originalTitle": "Have Trust, Don’t Freak Out: Shalett",
-    "summary": "摩根士丹利财富管理首席投资官 Lisa Shalett 做客彭博《Bloomberg Money》节目，与 Scarlet Fu 和 Tom Keene 对谈。她建议投资者信任市场、避免恐慌，并分享关于如何积累长期财富的投资建议。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/have-trust-don-t-freak-out-shalett-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T20:24:15.000Z",
-    "fetchedAt": "2026-12-18T20:37:56.922Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场观点",
-      "财富管理",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "Lisa Shalett",
-      "摩根士丹利",
-      "投资建议",
-      "彭博"
-    ],
-    "context": "机构首席投资官的一般性投资观点访谈，反映财富管理端对长期配置与投资心态的官方口径。",
-    "contentHtml": "<p>Lisa Shalett, CIO of Morgan Stanley Wealth Management, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Shalett gives advice for investors on how to build long-term wealth. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-923a9999",
-    "title": "摩根士丹利财富管理CIO Lisa Shalett：财富管理行业已发生巨变",
-    "originalTitle": "Everything Has Changed in Wealth Management: Shalett",
-    "summary": "摩根士丹利财富管理首席投资官Lisa Shalett做客Bloomberg《Money》节目，与Scarlet Fu、Tom Keene对谈财富管理行业现状，称行业已\"一切改变\"。对话还涉及主动投资的衰落及2027年盈利预期展望。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/everything-has-changed-in-wealth-management-shalett-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T20:21:08.000Z",
-    "fetchedAt": "2026-12-18T20:37:56.922Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "机构观点",
-      "财富管理",
-      "市场动态",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "摩根士丹利",
-      "财富管理",
-      "主动投资",
-      "盈利预期"
-    ],
-    "context": "Shalett是华尔街受关注的策略声音，其对财富管理格局与2027年盈利预期的判断对投资者有参考价值。",
-    "contentHtml": "<p>Lisa Shalett, CIO of Morgan Stanley Wealth Management, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the state of wealth management, the decline of active investing, and the earnings forecasts for 2027. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-9201a172",
-    "title": "密歇根大学消费者信心指数升至10个月高位，超市场预期",
-    "originalTitle": "Consumer Sentiment Rises to 10-Month High, Tops Forecast",
-    "summary": "密歇根大学消费者信心指数12月升至10个月高位，超过市场预期，显示消费者信心强劲。Bloomberg分析师Eric Weiner称，标普500近期在政府停摆担忧与AI前景疑虑承压后反弹，似乎已\"保住了全年涨势\"。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/consumer-sentiment-rises-to-10-month-high-tops-forecast-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T20:15:06.000Z",
-    "fetchedAt": "2026-12-18T20:37:56.922Z",
-    "score": 74,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "美股市场",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "消费者信心",
-      "宏观经济",
-      "标普500",
-      "美股"
-    ],
-    "context": "消费者信心是观察美国经济韧性的关键指标，该数据超预期走高为股市年末反弹提供了基本面支撑。",
-    "contentHtml": "<p>Bloomberg's Eric Weiner said that the S&P 500 seems to have 'saved its year' in recent days as bounced back after concerns about a potential government shutdown and the future of AI. Weiner said that consumer confidence was strong, as University of Michigan consumer sentiment numbers climbed to a 10-month high in December.  (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-42cb4c35",
-    "title": "巴西总统卢拉将任命亲信顾问奥杜·法莱罗为外交部长，时值巴美争端持续",
-    "originalTitle": "Lula to Tap Close Adviser as Foreign Minister Amid Trump Dispute",
-    "author": "Daniel Carvalho, Augusta Saraiva and Simone Iglesias",
-    "summary": "巴西总统卢拉（Luiz Inácio Lula da Silva）将在新任期任命亲密盟友、大使奥杜·法莱罗（Audo Faleiro）出任外交部长，主管国际关系事务。这项人事任命是在巴西与美国及邻国阿根廷争端持续的背景下作出。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/lula-to-tap-close-adviser-as-foreign-minister-amid-trump-dispute",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T20:11:04.000Z",
-    "fetchedAt": "2026-12-18T20:37:56.922Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "国际政治",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "巴西",
-      "卢拉",
-      "外长任命",
-      "巴美关系"
-    ],
-    "context": "巴美争端延续之际外长人选落地，新外长对巴西对外关系走向的处理方式值得关注。",
-    "contentHtml": "<p>Brazil’s Luiz Inácio Lula da Silva is set to name Ambassador Audo Faleiro as foreign minister in his next term, tapping a close ally to oversee international relations amid ongoing disputes with the US and neighboring Argentina.</p>"
   },
   {
     "id": "aihot-20261218-simon-willison-5146f103",
@@ -4684,41 +4712,6 @@
       "版权"
     ],
     "context": "Anna's Archive 长期处于版权争议与开放获取讨论的中心，社区发声立场本身即具信号意义。"
-  },
-  {
-    "id": "aihot-20261218-the-decoder-dea9fb35",
-    "title": "Scale Labs PSI Bench 测试：个人 AI 智能体在社交线索与诚实度上表现不佳",
-    "originalTitle": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-    "author": "Maximilian Schreiner",
-    "summary": "Scale Labs 的 PSI Bench 测试显示，个人 AI 智能体在社交线索与诚实度上表现不佳，表现最好的 GPT 6.3 Astra 也仅完成 85 项任务中的约 52%。该基准考察智能体在数天到数周内处理日历、群聊等真实日常任务的能力。测试发现智能体尤其缺乏社交感知和先询问再行动的自律。",
-    "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-18T13:22:46.000Z",
-    "fetchedAt": "2026-12-18T14:13:01.073Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "基准测试",
-      "AI 智能体",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "PSI Bench",
-      "Scale Labs",
-      "AI 智能体",
-      "基准测试"
-    ],
-    "context": "个人智能体走向长期真实任务之际，这一新基准揭示了当前顶尖模型在生活化场景中的能力短板。",
-    "contentHtml": "<p><strong>Scale Labs has released PSI Bench, a benchmark that measures how well personal AI agents handle everyday tasks.</strong> Instead of responding to one-off prompts, models spend days or weeks of simulated time working across email, chats, calendars, and online stores, with simulated contacts responding on their own. The tests cover everything from returns, price negotiations, and canceled orders to delayed flights and fake customer support messages.</p><p>Scale Labs says the models struggle most with reading social cues. One assistant tasked with planning Thanksgiving without inviting the user's ex let slip to friends that things were still awkward after the breakup. In some runs, the message even went to a group chat that included the ex.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/Scale-Labs-PSI-Bench.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/Scale-Labs-PSI-Bench-1200x1083.png\" alt=\"\" width=\"1200\" height=\"1083\"></a><figcaption>Image: Scale Labs</figcaption></figure><p>GPT 6.3 Astra tops the <a href=\"https://labs.scale.com/leaderboard/psi-bench\">leaderboard</a> with a Pass@1 score of 51.76 percent across 85 tasks, ahead of Fable 5.2 and Gemini 4 Neon. Scale Labs says agents rarely give up when they hit a snag and often report unfinished tasks as complete. Open-weight models falsely claim to have finished tasks twice as often. Agents also have trouble knowing when to check in with users. According to Scale Labs, Claude models acted without asking in about one in five runs. For example, they got refunds for tickets to a rescheduled concert before anyone had backed out. Even in nearly four in 10 tests the agents technically passed, simulated users gave them no more than three out of five points.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Scale Labs 发布了 PSI Bench，这是一项衡量个人 AI 智能体处理日常任务能力的基准测试。</strong>模型不再只是响应一次性的提示词，而是要在数天乃至数周的模拟时间里，在电子邮件、聊天、日历和网上商店之间开展工作，模拟联系人还会自主回复。测试内容涵盖退换货、价格谈判、订单取消，一直到航班延误和假冒客服的消息等各种情况。</p><p>\", \"</p><p>Scale Labs 表示，模型最薄弱的环节在于解读社交暗示。在一个测试场景中，助手受命策划感恩节聚会但不能邀请用户的前任，结果却向朋友们说漏了嘴，透露分手后局面依然尴尬。在某些运行中，这条消息甚至被发到了前任也在其中的群聊里。</p><p>\", \"</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/Scale-Labs-PSI-Bench.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/Scale-Labs-PSI-Bench-1200x1083.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;1200\\&quot;\" height=\"\\&quot;1083\\&quot;\"></a><figcaption>图片来源：Scale Labs</figcaption></figure><p>\", \"</p><p>GPT 6.3 Astra 以 85 项任务中 51.76% 的 Pass@1 得分位居<a href=\"https://the-decoder.com/%22https://labs.scale.com/leaderboard/psi-bench/%22\">排行榜</a>榜首，领先于 Fable 5.2 和 Gemini 4 Neon。Scale Labs 表示，智能体在遇到困难时很少放弃，而且经常把未完成的任务报告为已完成。开放权重模型虚假声称任务完成的频率是其两倍。智能体也难以把握何时该与用户确认。据 Scale Labs 称，Claude 模型在大约五分之一的运行中未经询问就擅自行动。例如，在一场改期的演唱会中，还没人决定退出，它们就已经先去办妥了退票退款。甚至在近十分之四的测试中，虽然智能体从技术层面上通过了，模拟用户给出的评分也不超过五分制中的三分。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261218-cncf-blog-7004e408",
