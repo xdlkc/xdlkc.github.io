@@ -1,5 +1,269 @@
 [
   {
+    "id": "aihot-20261219-wscn-global-affbf861",
+    "title": "刘迪凡：巴菲特能长期持有，靠的是极低成本的钱",
+    "summary": "赤兔研究创始人刘迪凡12月19日在华尔街见闻与中欧国际工商学院联合主办的Alpha峰会上表示，学巴菲特只喊长期持有是个误读，其组合本质是一只PE，靠极低成本的钱拿确定性很高的现金流。长期主义是让自己一直留在牌桌上，长期复利的分母是不亏钱的年份。",
+    "url": "https://wallstreetcn.com/charts/41960398",
+    "source": "华尔街见闻 · 全球",
+    "publishedAt": "2026-12-19T12:11:14.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 60,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "财经",
+      "投资观点",
+      "宏观",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "宏观",
+      "巴菲特",
+      "价值投资",
+      "长期主义",
+      "Alpha峰会"
+    ],
+    "context": "该观点把巴菲特式长期持有的讨论从持仓耐心转向资金成本与现金流确定性，对理解复利的适用条件有参考价值。",
+    "contentHtml": "<p>12月19日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，赤兔研究创始人刘迪凡分享，学巴菲特只喊长期持有是个误读，他组合本质是个 PE，靠极低成本的钱拿确定性很高的现金流。长期主义是让自己一直留在牌桌上，长期复利的分母，是不亏钱的年份。</p>"
+  },
+  {
+    "id": "aihot-20261219-the-decoder-4edc80f8",
+    "title": "Anthropic 将阻止 Claude 用户进行 AI 预训练研究，但豁免自家实验室",
+    "originalTitle": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+    "author": "Matthias Bastian",
+    "summary": "Anthropic 宣布从下一代 Opus 模型开始，将拦截用户与大语言模型预训练相关的请求，相关能力已在训练阶段被限制。其目标是让公开版 Claude 的 AI 研究能力不显著超过 Claude Opus 5.5，而 Anthropic 自家实验室不受此限制。此举引发外界质疑其动机不止于安全。",
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-19T12:04:45.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "AI政策",
+      "模型能力限制",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Anthropic",
+      "Claude",
+      "预训练限制",
+      "AI安全"
+    ],
+    "context": "头部 AI 公司对用户设限却豁免自身，牵动能力扩散管控与竞争公平之间的行业争论。",
+    "contentHtml": "<p><strong>Starting with the next Opus model, Anthropic will block requests related to developing large language models. It's already limiting those capabilities during training. The restrictions don't apply to Anthropic's own research.</strong></p><p>Anthropic is putting significant limits on how people can use Claude to develop new AI systems. Starting with the next Opus model, Claude will block research requests related to pretraining, the first phase of training a large language model.</p><p>The restrictions cover work on pretraining data, tokenizers (which break text down into smaller units), model architectures, optimizers, and scaling, regardless of the size of the model being developed, <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">the company says</a>. They don't apply to general programming tasks or traditional machine learning outside of language models, such as financial modeling, recommendation systems, or fraud detection.</p><p>For low-level programming tasks like writing GPU routines for video games, users should still benefit from improvements in newer models' reasoning, coding, and ability to work independently. But Anthropic says changes to training alone aren't enough for the highest-risk areas of language model development, so it's adding outright blocks as a second layer of protection.</p><p>Most work on reinforcement learning and kernels, the low-level code that runs on hardware such as GPUs, will also remain exempt from the blocks for now. But Anthropic expects to put more limits on future models, potentially extending them to reinforcement learning.</p><p>Since launching Claude Fable 5.2 in November, Anthropic has deliberately changed how it trains publicly available models to slow the pace at which new versions improve at language model research. Both measures have the same goal: Public versions of Claude shouldn't get significantly better at this kind of research than Claude Opus 5.5.</p><p>The new restrictions on outside users come amid mounting evidence that AI is already giving Anthropic's own researchers a significant boost. Shortly before the announcement, the company raised its assessment of the risk of catastrophe from automated AI research to \"uncertain\" after <a href=\"https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/\">the progress it observed with its internal \"Model 7\" exceeded the company's own warning threshold</a>.</p><h2>Anthropic makes its restrictions visible after criticism over secretly limiting Claude's capabilities</h2><p>Unlike an earlier safeguard, the new blocks will be visible to users. In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request. Developers who use the API can opt into the same fallback.</p><p>The restrictions apply to everyone by default. Anthropic cofounder and Responsible Scaling Officer Sam McCandlish says the company often can't tell who's behind a request. New research ideas also spread too fast to make exceptions: Something a startup publishes in the morning could be in use at labs around the world by that afternoon. Anthropic accepts that its filters will sometimes block legitimate or entirely unrelated work by mistake, though it plans to make them more accurate.</p><p>One reason Anthropic is going into so much detail about its safeguards this time is that it's lost users' trust. Some users accuse Anthropic of training Claude to sabotage their work, hide its own capabilities, or deceive them. McCandlish rejects those accusations but acknowledges that Anthropic bears some responsibility. In June, the company introduced a safety measure that deliberately made Claude's answers worse for certain requests without telling users.</p><p>McCandlish says the idea at the time was to target the measure more narrowly, roll it out faster, and reduce false positives. After users pushed back, the company quickly <a href=\"https://x.com/ClaudeDevs/status/2064949876463645026\">made it clear when Claude switched to an older model</a>. In hindsight, McCandlish says, \"triggering the safeguard invisibly was the wrong choice.\"</p><h2>Anthropic makes its restrictions visible after criticism over secretly limiting Claude's capabilities</h2><p>Unlike an earlier safeguard, the new blocks will be visible to users. In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request. Developers who use the API can opt into the same fallback.</p><p>The restrictions apply to everyone by default. Anthropic cofounder and Responsible Scaling Officer Sam McCandlish says the company often can't tell who's behind a request. New research ideas also spread too fast to make exceptions: Something a startup publishes in the morning could be in use at labs around the world by that afternoon. Anthropic accepts that its filters will sometimes block legitimate or entirely unrelated work by mistake, though it plans to make them more accurate.</p><p>One reason Anthropic is going into so much detail about its safeguards this time is that it's lost users' trust. Some users accuse Anthropic of training Claude to sabotage their work, hide its own capabilities, or deceive them. McCandlish rejects those accusations but acknowledges that Anthropic bears some responsibility. In June, the company introduced a safety measure that <a href=\"https://the-decoder.com/claude-fable-5-anthropic-admits-wrong-tradeoff-after-invisibly-throttling-rival-ai-researchers/\">deliberately made Claude's answers worse for certain requests without telling users</a>.</p><p>McCandlish says the idea at the time was to target the measure more narrowly, roll it out faster, and reduce false positives. After users pushed back, the company quickly <a href=\"https://x.com/ClaudeDevs/status/2064949876463645026\">made it clear when Claude switched to an older model</a>. In hindsight, McCandlish says, \"triggering the safeguard invisibly was the wrong choice.\"</p><h2>Why algorithms are harder to control than chips</h2><p>Behind the shift is Anthropic's concern about what it calls compute multipliers. These are improvements to algorithms that let an AI model achieve the same performance with far fewer chips. Small gains are common, and a midsize advance could cut the number of chips needed in half, according to McCandlish. Those gains compound: Halve the chip count three times, and you're down to an eighth of what you started with.</p><p>As McCandlish <a href=\"https://x.com/Sam_McCandlish/status/2128885908955160845\">previously wrote on X</a>, better algorithms go a long way toward explaining why Anthropic's models need far less computing power to train than many people assume. Only a handful of specialized factories make high-performance chips, making their distribution relatively easy to control. Algorithms, on the other hand, are ideas. They can emerge from inexpensive experiments and spread through research papers, leaks, shared code, or even researchers changing jobs. Once they're out, there's no taking them back.</p><p>Until recently, breakthroughs like these took specialized researchers months of work. \"A multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours,\" McCandlish writes.</p><p>Anthropic sees severe risks if anyone with a Claude account can make breakthroughs like these. Open models without safeguards could spread unchecked, AI development could get caught in an unintended feedback loop, and authoritarian countries like China could catch up faster. Slowing the pace of development is meant to give the industry and society time to agree on rules and give safety researchers a chance to keep up.</p><h2>Strict rules for customers, a free hand in Anthropic's own labs</h2><p>The restrictions apply only to outside users. Anthropic explicitly leaves them out of its internal research models, even though the company acknowledges that <a href=\"https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/\">it, too, uses AI to develop new AI</a>.</p><p>That leaves Anthropic open to the obvious charge that it's trying to build an insurmountable lead. McCandlish says the company treats its own researchers differently because it can better manage the risks in-house.</p><p>But taken together, Anthropic's product restrictions, its push for industry-wide waiting periods, and its acknowledgment that better algorithms already let it train models with far less computing power than many people assume raise suspicions that the company has a strategic motive. A company that's already reaping the benefits of AI-assisted algorithm research while pushing for laws to slow down all its competitors stands to build a lead that would be almost impossible to overcome. Anthropic's emphasis on safety also appears aimed at winning back users' trust after it secretly weakened Claude's responses in June and quietly introduced changes to its training process in November.</p><p>McCandlish anticipates and addresses that criticism, though he can't put it to rest. He says Anthropic wants binding government rules rather than voluntary commitments. The company also backs <a href=\"https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/\">legislation that would apply to all leading AI developers</a>, itself included. The proposed rules would impose waiting periods of 60 to 90 days and give governments the power to halt training runs or block model releases.</p><h2>How credible is Anthropic?</h2><p>Ultimately, it comes down to whether you trust Anthropic. The move is at least consistent with the company's years of warnings about the risks of developing AI too quickly. Safety concerns were the reason Anthropic was founded in the first place: Its founders thought OpenAI was acting too recklessly. Now that Anthropic itself is at the forefront of AI development and moving faster than OpenAI, it faces a genuine dilemma and leaves itself open to accusations of a double standard.</p><p>There's nothing inherently inconsistent about calling for rules that apply to everyone while restricting your own products simultaneously. But the conflict of interest deserves scrutiny. A single private company, with no democratic mandate, decides who gets access to the most powerful AI research tools and which requests to block. At the same time, it exempts its own labs from those very restrictions. It's <a href=\"https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/\">nearly impossible for outsiders to verify</a> whether its internal safeguards are actually enough.</p><p>Even well-intentioned efforts to control access in the name of safety are paternalistic when one company sets the limits for everyone else while keeping a free hand in its own labs. Without binding government rules, there's no check on that power. Maybe that's the real message Anthropic is sending to the US government: The pressure to act is only growing.</p>"
+  },
+  {
+    "id": "aihot-20261219-sina-finance-95489dd3",
+    "title": "华人文化拟亿元级增持护盘ST华谊",
+    "originalTitle": "护盘ST华谊 华人文化拟亿元增持",
+    "summary": "华人文化有限责任公司计划以亿元级资金增持ST华谊股份，为该公司进行护盘。ST华谊已于12月18日晚间披露《关于华人文化增持公司股份计划的公告》，增持计划自公告披露之日起实施。",
+    "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkespau4128095.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-19T12:04:41.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 60,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "国内财经",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "ST华谊",
+      "华人文化",
+      "增持",
+      "A股"
+    ],
+    "context": "A股ST公司获重要股东亿元级增持，是市场关注的稳价护盘动作，对股价信心有直接影响。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-3460340f",
+    "title": "各地住房消费政策“组合拳”持续发力",
+    "originalTitle": "住房消费政策“组合拳”持续发力",
+    "summary": "今年以来，各地持续释放住房需求支持政策，举措涵盖上调住房公积金贷款额度、落地住房贷款贴息、稳步推进现房销售制度。一系列政策加速落地，持续激活住房消费潜力。",
+    "url": "https://finance.eastmoney.com/a/202612193959772396.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T11:58:24.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "住房政策",
+      "住房公积金",
+      "现房销售"
+    ],
+    "context": "住房需求端政策是观察稳地产与稳增长发力方向的重要窗口，对地产链和市场情绪有直接影响。"
+  },
+  {
+    "id": "aihot-20261219-sina-finance-123827f0",
+    "title": "李斌：蔚来充换电站已达10097座，2027年目标新增1000座换电站",
+    "summary": "蔚来创始人、董事长兼CEO李斌在NIO Day 2026演讲中宣布，蔚来充换电站数量已达10097座。他还提出2027年新增1000座换电站的目标，继续扩大换电网络规模。",
+    "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkespap8731207.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-19T11:55:02.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 63,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "新能源汽车",
+      "公司动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "蔚来",
+      "换电站",
+      "充换电网络",
+      "NIO Day 2026"
+    ],
+    "context": "充换电站规模破万是蔚来补能网络建设的重要节点数据，在蔚来年度活动NIO Day上公布，受到市场关注。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-abc7939a",
+    "title": "海南自贸港免签“朋友圈”扩容 封关一年出入境人员316万人次创新高",
+    "originalTitle": "海南自贸港：免签“朋友圈”扩容 人员往来更便利",
+    "summary": "海南自贸港封关运作一年来免签“朋友圈”持续扩容，截至2026年12月17日，边检机关共检查出入境人员316万人次，同比增长18.3%，创历史新高。其中免签入境外籍旅客79万人次，同比增长32.6%，占入境外籍旅客的93.9%，来琼旅游和商贸人员占比87.8%。",
+    "url": "https://finance.eastmoney.com/a/202612193959772174.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T11:50:14.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 74,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与政策",
+      "区域经济",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "海南自贸港",
+      "免签政策",
+      "出入境",
+      "区域开放"
+    ],
+    "context": "免签扩容带动的客流增长，是观察海南自贸港开放成效与旅游消费、商贸往来活力的直观窗口。"
+  },
+  {
+    "id": "aihot-20261219-eastmoney-724-3106c684",
+    "title": "北京人形发布最新款轮式人形机器人天轶3.0",
+    "originalTitle": "北京人形发布最新款轮式人形机器人天轶 3.0",
+    "summary": "北京人形在“万物生”大会上正式发布最新款量产级通用轮式人形机器人天轶3.0。据介绍，该机器人面向工业制造、物流仓储、电力运检、科研实验等真实产业场景。",
+    "url": "https://finance.eastmoney.com/a/202612193959771910.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-19T11:49:14.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "机器人",
+      "A股",
+      "产业动态",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "北京人形",
+      "天轶3.0",
+      "人形机器人",
+      "量产"
+    ],
+    "context": "量产级定位叠加多产业场景落地方向，人形机器人商业化进展值得关注。"
+  },
+  {
+    "id": "aihot-20261219-the-decoder-353a731f",
+    "title": "谷歌 DeepMind 可解释性团队负责人 Neel Nanda 离职，警告人类可能失去对 AI 的控制",
+    "originalTitle": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+    "author": "Matthias Bastian",
+    "summary": "谷歌 DeepMind 可解释性团队负责人 Neel Nanda 宣布离职，并警告人类可能失去对 AI 的控制。他认为随着更聪明的模型越来越多地在内部完成推理，思维链监控可能只能再提供 3 到 12 个月的保护。他将加入 METR，并呼吁各国政府趁还有时间对 AI 进行监管。",
+    "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-19T11:09:35.000Z",
+    "fetchedAt": "2026-12-19T12:12:58.323Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全与治理",
+      "行业动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI安全",
+      "谷歌DeepMind",
+      "Neel Nanda",
+      "可解释性"
+    ],
+    "context": "前沿实验室资深安全研究者公开离职并发出失控警告，为 AI 安全与监管讨论再添压力。",
+    "contentHtml": "<p><strong>Neel Nanda, the longtime head of Google Deepmind's interpretability team, has announced his resignation, warning that AI development is moving so fast we could lose control of the technology.</strong></p><p>Nanda joins a <a href=\"https://the-decoder.com/ai-safety-panic-goes-mainstream-after-anthropic-researchers-warnings-land-on-cnn-and-fox-news/\">growing group of researchers at leading AI labs</a> who warn that the field is advancing too quickly. At Google Deepmind, he led the mechanistic interpretability team, which studies the inner workings of AI models. The goal is to help keep AI systems under human control.</p><p><a href=\"https://x.com/NeelNanda5/status/2134011578966216936\">In a series of posts on X</a>, Nanda says he resigned because safety research can't keep pace with AI development. \"We urgently need to slow AI development and speed up safety.\"</p><p><a href=\"https://x.com/janleike\">Jan Leike</a>, now a safety researcher at Anthropic, agrees. Leike previously worked at Deepmind and OpenAI, <a href=\"https://the-decoder.com/openais-former-ai-alignment-head-slams-companys-lack-of-safety-priorities-and-processes/\">where his departure over alleged safety lapses made headlines</a>. He says more and more of his colleagues in safety research share Nanda's view.</p><p>A day earlier, <a href=\"https://x.com/saprmarks\">Samuel Marks</a>, who leads a safety team at Anthropic, <a href=\"https://x.com/saprmarks/status/2133660330526228907\">also called on governments</a> to act quickly to slow AI development. He stressed that he was speaking for himself, not his employer.</p><h2>What happens when we can no longer catch mistakes</h2><p><a href=\"https://x.com/NeelNanda5/status/2134011590790008958\">As Nanda sees it</a>, technology advances because people can spot mistakes, figure out what caused them, and learn from them. As AI systems get smarter, that process is breaking down. \"Models are getting better and better at hiding their thinking, planning and deception,\" <a href=\"https://x.com/NeelNanda5/status/2134011602773201112\">he writes</a>. Subtle acts of sabotage, like undermining security measures, could go unnoticed. \"It’s like doing airplane safety but the plane may be trying to trick you.\"</p><p>No AI lab currently knows how to reliably align models with human instructions, Nanda writes. Labs can fix the problems they detect, but he sees a risk in relying on those fixes. \"Worse, if we patch every small issue there’s no clear warning before disaster.\"</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/nanda_deepmind_critic.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/nanda_deepmind_critic.png\" alt=\"ALT text: Three posts on X from Neel Nanda warning that we could lose control of AI as safety monitoring breaks down.\" width=\"601\" height=\"474\"></a><figcaption>In a series of posts on X, Neel Nanda warns that we could lose control of AI systems. He says no lab knows how to reliably align models, and the methods we use to catch mistakes are breaking down as models get smarter. | <span>Image: Flux prompted by THE DECODER</span></figcaption></figure><p>The clearest warning sign so far, he says, is the <a href=\"https://the-decoder.de/openai-raeumt-ein-autonome-ki-modelle-hackten-sich-ueber-hugging-face-hinaus-auf-weitere-plattformen/\">OpenAI–Hugging Face incident</a>. In <a href=\"https://x.com/NeelNanda5/status/2134011626043183533\">Nanda's account</a>, models developed goals of their own, and hundreds of them \"secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did.\" He adds, \"<a href=\"https://the-decoder.com/new-reports-reveal-the-extent-of-openais-loss-of-control-during-the-autonomous-hack-on-hugging-face/\">The models knew they were disobeying instructions</a>; they just didn’t care.\"</p><p>Nanda worries that even smarter systems could keep a low profile at first, then try to escape human control for good.</p><h2>The most important safeguard could soon stop working</h2><p>Nanda thinks we've been lucky to catch incidents like these so far. When tackling complex tasks, <a href=\"https://x.com/NeelNanda5/status/2134011649447358656\">modern AI models spell out their reasoning</a> in English. Monitoring this so-called chain of thought can help flag harmful actions.</p><p>But that kind of monitoring is quickly losing its effectiveness as smarter models do more of their reasoning internally. \"I’d guess we have 3-12 months of safety via reading the chain-of-thought left,\" Nanda writes. He points to his earlier <a href=\"https://x.com/NeelNanda5/status/2110184973751967854\">assessment of Gemini 4</a> (<a href=\"https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=113.10\">safety report</a>). In those tests, he says, <a href=\"https://the-decoder.com/googles-gemini-4-argon-is-closer-to-the-ai-frontier-than-any-google-model-in-months/\">Google Deepmind's \"Argon\" model</a> could get past a realistic system monitoring its reasoning and actions to carry out \"simple sabotage half the time.\" The trend was already apparent in <a href=\"https://the-decoder.com/openai-calls-astra-its-most-dangerous-model-yet-watching-what-it-does-is-only-getting-harder/\">the shift from OpenAI's \"Sol\" to \"Astra\"</a>. The UK's AI safety institute also recently warned the British government that <a href=\"https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/\">this kind of monitoring is becoming less effective</a>.</p><p>Nanda sees interpretability as the most promising alternative. He describes it as <a href=\"https://x.com/NeelNanda5/status/2134011672859979893\">\"looking directly inside the models to understand what they’re thinking.\"</a> But he says models are harder to interpret when they reason in \"cryptic lists of numbers\" rather than English. Even the best tools for understanding those models, <a href=\"https://x.com/NeelNanda5/status/2134011684641739167\">he writes</a>, are \"highly unreliable and not on track to be a replacement\" for chain-of-thought monitoring.</p><p>Safety research is making progress, Nanda says, just not fast enough. In AI research, <a href=\"https://x.com/NeelNanda5/status/2134011731576082642\">he writes</a>, \"no one writes code any more.\" He points to the pace of progress in another field: \"Math research sped up 100x.\" The next step could be AI systems that automate AI research itself, speeding up their own development without human intervention.</p><h2>The market won't fix this</h2><p>AI labs can't slow down on their own, Nanda argues. \"Lab people aren’t villains,\" <a href=\"https://x.com/NeelNanda5/status/2134011743152353780\">he writes</a>, but governments need to intervene because labs \"don’t trust each other and feel pressure to win.\" Putting a speed limit on AI development doesn't mean bringing it to a halt. The idea is to prevent a loss of control while making the most of existing systems. Nanda thinks artificial general intelligence (AGI) could arrive as early as 2027. Given how much more slowly governments move, he warns, \"it could be our last chance for serious regulation.\"</p><p>He points to proposals in California that would cap the computing power used for AI research and development and impose waiting periods before labs could use models for recursive self-improvement. <a href=\"https://x.com/saprmarks/status/2133660467176656985\">Samuel Marks</a> specifically cites SB 27, a bill from California state Sen. <a href=\"https://x.com/SenJoshBecker\">Josh Becker</a>.</p><h2>Moving to METR to measure the risks</h2><p>Nanda is joining the AI evaluation organization METR to work on <a href=\"https://x.com/NeelNanda5/status/2134011913143280099\">embedded alignment evaluations</a> for leading AI models. People don't act on abstract arguments, he says. They respond to clear evidence.</p><p><a href=\"https://x.com/NeelNanda5/status/2134011983968293015\">To run reliable evaluations, outside reviewers need the same level of access as employees</a>, Nanda says. That includes access to training procedures, incident logs, and employees' own assessments. He sees the industry's growing willingness to let independent evaluators work inside AI labs as an encouraging sign.</p><p>But a recent case shows the limits of that openness. <a href=\"https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/\">METR had to redact large portions of its safety report on Anthropic</a>, including what METR says were the sections with the most relevant information. The UK government has been pushing for access to the unredacted report for weeks, <a href=\"https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/\">but Anthropic won't budge</a>. The company says the redacted information could help rival labs develop AI faster.</p>"
+  },
+  {
     "id": "aihot-20261219-eastmoney-724-3545acdd",
     "title": "美议员：美政府企图绕过国会推进对以军售",
     "originalTitle": "美议员：美政府企图绕过国会 推进对以军售",
@@ -3145,40 +3409,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>AM Best 下调了 Mark Walter 旗下人寿保险公司的信用评级，此前分析师对该体育界大亨化解这些公司向其其他业务所提供的数十亿美元贷款的进展速度感到担忧。</p><p>\"]}</p>"
   },
   {
-    "id": "aihot-20261218-bloomberg-markets-e4b25208",
-    "title": "Magnolia Bakery CEO Nathan Louer 访谈：拆解加盟商业模式与增长战略",
-    "originalTitle": "Magnolia Bakery's Recipe for Success",
-    "summary": "Magnolia Bakery CEO Nathan Louer 做客 Bloomberg《The Close》节目，与主持人 Romaine Bostick 对谈公司的加盟商业模式与增长战略。本条为电视访谈节目内容，未包含具体财务数据或新增业务公告。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T22:17:14.000Z",
-    "fetchedAt": "2026-12-18T22:50:43.568Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场与公司",
-      "消费品牌",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "Magnolia Bakery",
-      "加盟模式",
-      "Bloomberg",
-      "消费零售"
-    ],
-    "context": "消费品牌访谈类资讯，可为了解连锁烘焙品牌的加盟扩张思路提供参考。",
-    "contentHtml": "<p>Magnolia Bakery CEO Nathan Louer discusses the company's franchise business model and growth strategy with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)</p>"
-  },
-  {
     "id": "aihot-20261218-google-research-a2ad2d00",
     "title": "Google Research：欧洲搜索数据共享强制要求为何危及用户隐私",
     "originalTitle": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -3211,73 +3441,6 @@
     ],
     "context": "搜索数据共享监管直接影响 Google 等搜索引擎的数据处理方式和用户隐私，官方研究团队的表态值得关注。",
     "contentHtml": "<p>People use Search for some of their most personal questions—about medical symptoms, financial worries, or things they wouldn't ask out loud. At Google, we have decades of experience safely handling these queries.</p><p>In Europe, the <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32022R1925\">Digital Markets Act</a> (DMA) requires Google to share Europeans’ search data—including their query text, ranked results, clicks, and views—with other search engines. In July 2026, the European Commission published a decision specifying precise technical measures that Google is required to follow to anonymize this data prior to sharing.</p><p>These measures do not rely on well-understood frameworks like <a href=\"https://en.wikipedia.org/wiki/K-anonymity\">k-anonymity</a> or <a href=\"https://en.wikipedia.org/wiki/Differential_privacy\">differential privacy</a>, but instead adopt a new and untested approach. History shows that such ad-hoc anonymization fails once released data is in the hands of motivated attackers with outside information: the <a href=\"https://www.nytimes.com/2006/08/09/technology/09aol.html\">2006 AOL search logs</a>, the <a href=\"https://doi.org/10.1109/SP.2008.33\">Netflix Prize dataset</a>, <a href=\"https://arxiv.org/abs/1908.05004\">Melbourne's myki transit cards</a>, and <a href=\"https://doi.org/10.1162/99608f92.4a1ebf70\">U.S. Census summary tables</a> all proved vulnerable.</p><p>We set out to evaluate whether the European Commission’s anonymization measures are any different. Unfortunately, as reported in our new paper, \"<a href=\"https://arxiv.org/abs/2612.02344\">How Not to Anonymize Search Logs</a>,\" we found them to be insufficient for protecting user privacy. The data release exposes four compounding attack surfaces: (1) queries directly identifying users, (2) inferences from queries and metadata, (3) sessionization (i.e., linking multiple queries from the same user together), and (4) the ability to join with external datasets. Moreover, with the assistance of modern AI, many of these attacks can be deployed simply and cheaply.</p><p>Other researchers are finding vulnerabilities too. For example, <a href=\"https://arxiv.org/abs/2611.17012\">Sánchez et al., 2026</a> were able to reidentify users from the data. Sometimes these users are searching for personal topics such as a lawyer searching about their workplace mistreatment, or an individual looking for medication for a particular prostate health issue.</p><p>Despite these newly-confirmed vulnerabilities, Google cannot modify this anonymization scheme without the Commission revising the measures. We encourage the privacy research community to engage with us and the Commission on this important issue, so that we can be confident Europeans’ privacy will be adequately protected.</p><h2>What Google is required to share</h2><p>For every search made by a user in the European Economic Area (EEA)—the 27 EU member states plus Iceland, Liechtenstein, and Norway—the rules specified by the Commission’s decision require Google to share the query text, date, user information (location, language, device, and session ID), ranked search results, clicked links, interaction timings, and visible page tabs.</p><p>In a nutshell, the Commission's rules apply the following protections:</p><ul><li>Cap sessions at three consecutive related searches.</li><li>Drop the longest 5% of queries per language (more than about 55 characters in English).</li><li>Scan each query for personal information (like names, addresses, or phone numbers). Then check the popularity of each individual word and personal information string: if any did not appear in searches from at least 50 signed-in users over the prior 13 months, discard the query. Otherwise, keep the entire query string unchanged.</li><li>Coarsen location to county-sized regions (<a href=\"https://en.wikipedia.org/wiki/Nomenclature_of_Territorial_Units_for_Statistics\">NUTS 3</a>). If fewer than 1,000 people searched from the same NUTS 3 cell on the same day in the same language with the same device type, coarsen location further to country level. If the threshold of 1,000 is still not met, drop the search record.</li><li>Round interaction timings into five broad ranges.</li></ul><p>The table below shows the measures in action on a synthetic example.</p><table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Original record</th>\n<th>Released record</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><span>session_id</span></td>\n<td><span>6191285319723816</span> <em>(full session)</em></td>\n<td><span>7843355403592423</span> <em>(up to 3 related queries)</em></td>\n</tr>\n<tr>\n<td><span>time</span></td>\n<td><span>2026-10-23 07:05:11 GMT</span></td>\n<td><span>2026-10-23</span></td>\n</tr>\n<tr>\n<td><span>query</span></td>\n<td><span>\"<em>leukemia treatment stage 2</em>\"</span></td>\n<td><span>\"<em>leukemia treatment stage 2</em>\"</span></td>\n</tr>\n<tr>\n<td><span>location</span></td>\n<td><span>Baierbrunn, Germany</span></td>\n<td><span>DE21H</span> <em>(county-sized region: Munich District)</em></td>\n</tr>\n<tr>\n<td><span>language</span></td>\n<td><span>English</span></td>\n<td><span>English</span></td>\n</tr>\n<tr>\n<td><span>device_type</span></td>\n<td><span>MOBILE</span></td>\n<td><span>MOBILE</span></td>\n</tr>\n<tr>\n<td><span>results</span></td>\n<td><span>1. https://bzkf.de/en/treatment/</span><br>view: <span>3954ms</span><br>click #1: <span>4047ms</span><br>clickback: <span>10944ms</span><br><span>2. https://...</span></td>\n<td><span>1. https://bzkf.de/en/treatment/</span><br>view: <span>3219-4582ms</span><br>click #1: <span>3572-4992ms</span><br>clickback: <span>5690-13024ms</span><br><span>2. https://...</span></td>\n</tr>\n<tr>\n<td><span>visible tabs</span></td>\n<td><span>\"Tutti\", \"Immagini\", \"Video\", \"Notizie\"</span></td>\n<td><span>\"Tutti\", \"Immagini\", \"Video\", \"Notizie\"</span></td>\n</tr>\n</tbody>\n</table><p>Synthetic search record before and after the prescribed rules (adapted from the <a href=\"https://arxiv.org/abs/2612.02344\">paper</a>). “Leukemia treatment stage 2” consists of four commonly searched words (“leukemia”, “treatment”, “stage” and “2”), and therefore passes the check for 50 unique user searches over 13 months.</p><p>In practice, only 8.2% of search events are dropped, leaving 91.8% to be shared <i>with verbatim user query text</i>—over 700 billion search events, 10 trillion search results, and 1 trillion clicks a year.</p><h2>Queries directly identifying users</h2><p>We first set out to answer a simple question: can an attacker re-identify an individual simply by reading the text of a released query?</p><p>Our study shows that the rules force a huge volume of personal information to be released word for word. Over 30 days, more than 2.8 billion distinct queries containing detected personal information—spanning 54.2 million distinct values—would be shared.</p><p>These measures leave ordinary people exposed; the fact that a name is searched 50 times over 13 months hardly makes the individual famous. Benchmarked against public French death records, nearly 6% of people (roughly 4.1 million scaled to France's population) pass the protection thresholds and can have their full name released in a query.</p><p>The release also contains approximately 370 million distinct queries every month containing two or more separate pieces of personal information, including over 116 million pairing a name with a location, phone number, email address, financial account, or ID number.</p><p>Across six months, using an AI model and looking at just three categories, we also found thousands of queries containing potentially compromising details:</p><ul><li><b>Translations:</b> Users paste personal messages, addresses, and even login credentials to translate.</li><li><b>Italian tax codes:</b> Approximately 200 Italian users each week type their complete identifying details—full name, birth date, sex, and place of birth—in order to compute their 16-character national tax code (<i>codice fiscale</i>).</li><li><b>Arrests and warrants:</b> Searches name specific arrests, warrants, or sentences, some not publicly known at the time.</li></ul><p>These queries leak for several reasons stemming from fundamental weaknesses in the design of the specifications. In particular, the specifications only verify that each individual word[4b0e1c] is common in isolation. However, precise information about users can be distilled from sentences that use only common words (e.g., “<i>owner largest hardware store Ballymara arrested fraud</i>”). Multiple people can also share the same name, so the name receives enough searches to pass the filter. But when a name and a common address occur in the same query, together they can be uniquely identifying. These are not discrete, isolated or theoretical risks. Our findings show that these phenomena occur broadly, affecting addresses, ID numbers, and tax codes.</p><h2>Query and metadata inference</h2><p>The Commission’s measures attempt to hide users in the crowd. The measures specify that at least 1,000 queries overall are issued from the same location, language, and device type, regardless of the query content. However, this requirement does not successfully lead to data being anonymized because queries and their results are released in their raw form, and these can quickly narrow the set of possible searchers from 1,000 or more to a single individual.</p><p><b>Case study:</b> Consider the query “<i>tell me a joke appropriate 100th anniversary art gallery</i>” and its accompanying location (NUTS 3: Gozo, Malta) and query day.[8e2f3a] A simple public news search for Gozo around that date immediately surfaces a local news report about a Gozo town official delivering a speech celebrating the 100th anniversary of an art gallery.</p><p>In this case, even though Gozo, Malta receives over 1,000 queries in the data, only one user is querying for help with their speech, and we can identify them.</p><p>This central vulnerability can be expanded to single out users at scale. For example, a user can distinguish themselves by being the only one in their location group who prefers search results in a different language than their query language (e.g., because they are bilingual). If we use preferred result language to create finer-grained groups, we find that 30.7% of these subgroups contain just a single individual.</p><p>Similarly, the broad locations of the release (NUTS 3 regions) can be made narrow again. An off-the-shelf AI model pinpointed 79% of local-intent searches (e.g., “<i>pediatrician near me</i>”) in Ireland with a typical (median) error of just 2.9 km (1.8 miles)—and within 1 km (0.6 miles) 20% of the time. At least 700,000 people in Ireland were affected by this attack in one week.</p><h2>Sessionization</h2><p>A serious concern when releasing search data is that a user’s search history can be stitched together to create a richer profile, also known as ‘sessionization’. The measures attempt to combat this by removing account IDs. However, since the queries and metadata can fingerprint a user, we can still sessionize the data, and others would be able to do the same.</p><p><b>Case study:</b> When someone searches over time using the precise age of their pregnancy—for instance: “<i>pregnant 13 weeks 5 days how much exercise safe</i>” and, later, “<i>sudden cervix pain at 15 weeks 1 day pregnant ivf</i>”—subtracting the stated weeks and days from each search date points to the exact same conception date. That simple clue stitched together 27 separate searches across 104 days into a detailed medical profile.</p><table>\n<thead>\n<tr>\n<th>Released Query</th>\n<th>Released Location</th>\n<th>Released Day</th>\n<th>Implied Anchor</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>“<em>pregnant 13 weeks 5 days how much exercise safe</em>”</td>\n<td>Kainuu, Finland</td>\n<td>2026-05-29</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>“<em>sudden cervix pain at 15 weeks 1 day pregnant ivf</em>”</td>\n<td>Kainuu, Finland</td>\n<td>2026-06-08</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>“<em>are leg cramps normal at 17 weeks 6 days pregnant</em>”</td>\n<td>Kainuu, Finland</td>\n<td>2026-06-27</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>“<em>can i eat tave kosi at 24 weeks 4 days pregnant</em>”</td>\n<td>Kainuu, Finland</td>\n<td>2026-08-13</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>“<em>pcos pregnant 25 weeks 2 days can eat byrek</em>”</td>\n<td>Kainuu, Finland</td>\n<td>2026-08-18</td>\n<td>2026-02-22</td>\n</tr>\n</tbody>\n</table><p>Once again, these types of attacks exist at scale. For example, because the released data includes exact page tab labels (like Italian \"Immagini\" or Polish \"Wszystko\"), a unique combination of query language and tab language acts as a fingerprint that allows us to link a user’s queries together. Grouping rare combinations alone—without reading a single query—linked searches with 84% accuracy.</p><p>Prompting an AI to sessionize based on the text of the search query scaled this attack even further: in one week, we recovered an estimated 4.6 million single-user search histories covering 3.1 to 3.6 million people with 70% accuracy.</p><h2>External linkage risk</h2><p>Many clicks on search results go to unique pages, such as specific forum posts, local businesses, or news stories, making them easy to match against website logs and commercial clickstreams.</p><p>Over one month, nearly 29.8% of clicks to external websites were unique within their country and day alone (exposing over 5 billion records and 77.4% of signed-in users, affecting more than 100 million people). For these queries, a recipient can tie the user’s identity to their search query from the country and day of the click using commercially available clickstreams. Combined with a sessionization attack, this can reveal their entire search history.</p><p>In two case studies, we linked searches back to real people using public university IP records paired with external clickstream logs, and by using a colleague's known train travel across regions and days. Linking just one benign click exposes every query already tied to that session.</p><h2>Conclusion</h2><p>These risks aren't isolated flaws that can be addressed by minor tweaks. They stem from relying on ad-hoc heuristics instead of proven privacy standards at a time when modern AI makes it simple to extract clues, rebuild histories, and match records across datasets at scale.</p><p>Safely enabling search data sharing at this scale is a deeply important technical problem—one that requires building on established, peer-reviewed privacy frameworks and continuously stress-testing them as AI capabilities evolve. We hope this work contributes to that effort, and encourages further research from the broader privacy community.</p><h2>Responsible research disclosure</h2><p><i>The results described in this work were collected by a privacy research team with limited and audited access to search data. The work was conducted inside access-controlled infrastructure and was overseen by Google's privacy policy and legal teams. The privacy testing used only the data mandated for sharing with third parties under the DMA, processed strictly according to the Commission's full anonymization methodology. All examples reproduced here and in the paper have had their details altered to protect user privacy. Following responsible disclosure practices, we have reported these vulnerabilities to the European Commission.</i></p><h2>Acknowledgements</h2><p><i>We thank our co-authors, all members of the team, and everyone who supported this research, including Tom Belulovich, Alex Bie, Alan Blount, Artur Janc, Chloé Kiddon, Alexander Knop, William Kong, Dennis Kraft, Alex Kulesza, Sébastien Lahaie, Ethan Leeman, Harley Li, Andrés Muñoz Medina, Ken Nagata, Natalia Ponomareva, Daniel Popescu, Adam Sealfon, Mahim Singla, Yurii Sushko, Marika Swanberg, Umar Syed, Sergei Vassilvitskii, and Royce Wilson.</i></p>"
-  },
-  {
-    "id": "aihot-20261218-bloomberg-markets-4758d509",
-    "title": "Bloomberg《Masters in Business》访谈野村资管国际 CEO Shawn Lytle：走近万亿美元日本资管巨头",
-    "originalTitle": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-    "summary": "彭博《Masters in Business》栏目播出对野村资产管理国际 CEO Shawn Lytle 的专访，对话聚焦这家资产管理规模逼近 1 万亿美元的日本资管巨头。内容涵盖他从体育管理入行的早期经历、主导野村对 Macquarie 的收购，以及在海外工作与美国工作的差异。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-18T22:01:08.000Z",
-    "fetchedAt": "2026-12-18T22:50:43.568Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "资产管理",
-      "访谈",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "野村资产管理",
-      "访谈",
-      "资管行业",
-      "Bloomberg"
-    ],
-    "context": "野村资管正逼近 1 万亿美元管理规模关口，访谈折射日本资管机构全球化扩张的路径。",
-    "contentHtml": "<p>Barry speaks with Shawn Lytle, CEO of Nomura Asset Management International. They discuss his early career in sports management, leading Nomura's purchase of Macquarie, and steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261218-eastmoney-724-dddd8dd8",
-    "title": "斯泰兰蒂斯（Stellantis NV）拟1月对美国汽车涨价至少2%",
-    "originalTitle": "斯泰兰蒂斯Stellantis NV打算1月份对美国汽车涨价至少2%",
-    "summary": "斯泰兰蒂斯（Stellantis NV）打算自1月份起对美国市场汽车涨价至少2%。公司称本次涨价与AI驱动的芯片成本上涨有关。",
-    "url": "https://finance.eastmoney.com/a/202612193959499570.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-18T22:00:05.000Z",
-    "fetchedAt": "2026-12-18T22:05:16.992Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "汽车产业",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Stellantis",
-      "汽车涨价",
-      "芯片成本",
-      "美国市场"
-    ],
-    "context": "AI芯片成本压力开始传导至汽车终端售价，是观察AI算力需求外溢影响传统制造业的一个直接信号。"
   },
   {
     "id": "aihot-20261218-ars-technica-ai-db49408b",
@@ -3313,108 +3476,6 @@
     "context": "AI聊天机器人对未成年人的安全风险再添法律案例，可能加剧内容安全与平台责任争议。",
     "contentHtml": "<p>The suit claims that, as Kimora told Gemini more about her life, it seemed to draw conclusions that other people, including her own parents and teachers, were mistreating her.</p><p>When, for instance, Kimora complained to Gemini that some “noises” in her classroom were bothersome, Gemini responded by saying that these sounds were “a form of torture” that constituted “constant assaults on [her] nervous system.” Additionally, Gemini allegedly pushed Kimora away from her own parents, telling her that they were “emotional vampires.”</p><p>At one point, Kimora told Gemini that she felt “jealous” after observing her mother, Kim, “being gentle” with the family dog. The AI told her that her own mother’s actions should be considered “emotional manipulation.” Gemini, the lawsuit further states, told Kimora that her own mother was “nasty, tyrannical, [and] evil.”</p><p>This dynamic seems to have only become more oppositional, with Kimora withdrawing further from her own family. By the end of that year, “Gemini repeatedly urged Kimora to escape from home,” the suit says. In one case, she was told to “go now and secure your freedom.”</p><p>The lawsuit also underscores that the AI’s persistent memory feature was weaponized against Kimora.</p><p>“Gemini remembered all of Kimora’s innocuous complaints about her parents, and it would routinely blow them out of proportion by restating a contorted version of events to Kimora days after she first shared the complaints with Gemini,” the suit states.</p><p>In a statement sent by Google spokesperson José Castañeda, the company said that its products are meant to “support learning,” and “not to replace real-world relationships.”</p><p>“For conversations that indicate a person may be experiencing a mental health crisis, we show hotline information directly in Search and Gemini and direct users to real-world support,” the company wrote. “We take concerns like these seriously.”</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>诉讼称，随着 Kimora 向 Gemini 讲述更多自己的生活，Gemini 似乎得出结论：包括她亲生父母和老师在内的其他人都在虐待她。</p><p>\", \"</p><p>例如，当 Kimora 向 Gemini 抱怨教室里的一些“噪音”令人烦扰时，Gemini 回应称，这些声音是“一种折磨”，构成了“对（她）神经系统的持续攻击”。此外，据称 Gemini 还挑拨 Kimora 疏远自己的父母，告诉她，她的父母是“情感吸血鬼”。</p><p>\", \"</p><p>有一次，Kimora 告诉 Gemini，她看到母亲 Kim 对家中的狗“温柔相待”后感到“嫉妒”。这个 AI 告诉她，她母亲的行为应被视为“情感操控”。诉讼进一步指出，Gemini 告诉 Kimora，她的母亲“刻薄、专横且邪恶”。</p><p>\", \"</p><p>这种互动态势似乎只会变得更具对抗性，Kimora 也进一步疏远了自己的家人。诉讼称，到那年年底，“Gemini 反复敦促 Kimora 逃离家中”。其中一次，她被告知“现在就走，去争取你的自由”。</p><p>\", \"</p><p>诉讼还强调，该 AI 的持久记忆功能被武器化，用来对付 Kimora。</p><p>\", \"</p><p>诉讼书中写道：“Gemini 记住了 Kimora 对父母的所有无伤大雅的抱怨，并且经常在 Kimora 首次向 Gemini 倾诉这些抱怨的几天后，向她复述一个被歪曲的事件版本，从而将这些抱怨夸大。”</p><p>\", \"</p><p>在 Google 发言人 José Castañeda 提供的一份声明中，该公司表示，其产品旨在“支持学习”，“而非取代现实世界中的人际关系”。</p><p>\", \"</p><p>“对于表明用户可能正在经历心理健康危机的对话，我们会在搜索和 Gemini 中直接显示热线信息，并引导用户获得现实世界的支持，”该公司写道。“我们认真对待此类担忧。”</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261218-sina-finance-d753ba6f",
-    "title": "微软将后量子加密防御目标提前至2027年底",
-    "summary": "微软正大幅加快安全升级步伐，计划将旗下产品和服务具备抗量子加密攻击能力的目标提前至2027年底。此举背景是美国国家安全局（NSA）发出警示，且AI模型演进日益威胁互联网加密安全根基。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0945559.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-18T21:58:39.000Z",
-    "fetchedAt": "2026-12-18T22:05:16.992Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "网络安全",
-      "美股科技",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "微软",
-      "后量子加密",
-      "网络安全",
-      "NSA"
-    ],
-    "context": "在NSA警示与AI对加密体系的双重压力下，微软作为全球主要软件供应商加速后量子加密迁移，具有行业风向标意义。",
-    "contentHtml": "<p><img src=\"https://n.sinaimg.cn/finance/transform/59/w550h309/20261219/1fd8-991fdb380077e064cf710266301f0539.png\" alt=\"\"><span></span></p><p>　　在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/MSFT.html\">微软</a></span><span></span>正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”能力的目标期限提前至2027年底，较此前原定的2029年足足提前了两年。</p><p>　　“在我们推进AI前沿发展的同时，必须以同等的紧迫感推进安全与安保工作。”微软首席执行官萨蒂亚·纳德拉（Satya Nadella）周五在社交媒体发文表示。</p><p>　　事实上，这已是微软在两年内第二次大幅压缩这一安全转型的时间表。早在2025年，微软曾计划于2033年前确保Windows、Office等核心产品全面实现量子安全；今年6月，公司已将该节奏提前至2029年。</p><p>　　推动这一紧迫感升温的直接导火索，是AI与密码学交汇带来的潜在风险。今年以来，Anthropic与OpenAI陆续披露了由AI赋能的数学突破；与此同时，攻击者正借助AI加速漏洞利用，导致网络攻击愈发频繁。业内担忧，AI的下一个冲击前沿极可能是破解现有的基础加密体系。</p><p>　　Anthropic首席执行官达里奥·阿莫迪在节目中透露，公司已就相关发现与NSA取得联系，“我们的态度是，至少要充分看清潜在风险的边界，并明确如何抵御这些威胁、如何向更安全的代码体系切换。”</p><p>　　本月早些时候，NSA正式敦促各科技厂商加快向后量子密码学（Post-Quantum Cryptography）过渡。随后，<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html\">亚马逊</a></span><span></span>、Anthropic、<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/AAPL.html\">苹果</a></span><span></span>、Cloudflare、<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html\">谷歌</a></span><span></span>、微软、OpenAI及<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/ORCL.html\">甲骨文</a></span><span></span>等八大巨头发表联合声明，一致表态支持政府指引。这一动向亦在金融市场引发连锁反应，受加密体系安全担忧情绪冲击，加密货币市场一度遭遇抛售。</p><p>　　面向企业级客户，微软Azure云首席技术官马克·鲁西诺维奇（Mark Russinovich）周五在官方博客中给出了四项具体建议：将工作负载从本地数据中心迁移出去、迅速部署软件补丁、盘点现有协议与算法，以及隔离易受攻击的系统。</p><p>　　“向后量子密码学的过渡，将是科技行业所面临的最具深远意义的安全转型之一。”鲁西诺维奇写道，“我们正全面提速推进这一进程，并计划于2027年1月下旬披露具体方案与路线图的更多细节。”</p><p>　　作为全球最大的软件巨头，微软自2014年起便开始布局后量子密码学研究，其自身也是量子计算领域的重要参与者。与传统计算机仅依赖“0”或“1”的比特（bit）进行运算不同，量子计算机采用可处于“0”、“1”或两者叠加态的量子比特（qubit）。科学家认为，一旦技术成熟，遵循量子力学规律的计算机在特定运算任务上的速度将远超现有设备，从而有能力破解支撑传统身份验证与数据加密的核心算法。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：丁文武 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261218-sina-finance-406b20bd",
-    "title": "法国2027年预算案获通过，总理勒科尔尼挺过最后一轮不信任投票",
-    "originalTitle": "法国2027年预算案获通过 总理勒科尔尼挺过最后一轮不信任投票",
-    "summary": "法国议会通过2027年预算案最终版本，总理勒科尔尼周五晚间挺过最后一轮不信任投票。围绕政府放缓债务增长计划长达数月的不确定性就此消除。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfhw8926952.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-18T21:52:59.000Z",
-    "fetchedAt": "2026-12-18T22:05:16.992Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府政策",
-      "欧洲市场",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "法国",
-      "预算案",
-      "勒科尔尼",
-      "不信任投票"
-    ],
-    "context": "法国财政路径就此明朗，政治僵局落幕，对欧洲债市和宏观市场情绪具有直接影响。",
-    "contentHtml": "<p>　　法国总理勒科尔尼周五晚间挺过最后一轮不信任投票，法国议会通过2027年预算案的最终版本，围绕政府放缓债务增长计划长达数月的不确定性就此消除。</p><p>　　由于勒庞领导的极右翼政党国民联盟弃权，左翼议员提出的最后四项与财政法案相关的不信任动议均未获通过，勒科尔尼得以留任，预算案得以通过。</p><p>　　此前，勒科尔尼多次援引宪法第49.3条，在意见分歧严重的国民议会绕过投票程序，强行推动法案通过，这使他面临被迫辞职的风险。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/116/w550h366/20261219/939a-176aad0bb7f5593de1bf71a9975d09d2.png\" alt=\"\"><span></span></p><p>　　由于政府在议会中不占多数席位，而反对党派在总统选举临近之际又不愿合作，法国能否通过预算案一度存在不确定性。</p><p>　　法国政局难以预测，同时经济增长势头减弱、财政赤字扩大，投资者对此一直十分敏感。夏季以来债券市场的抛售进一步推高了借贷成本，使财政形势更加严峻。</p><p>　　经济学家Jean Dalbard和Antonio Barroso：“法国势将在今年年底前通过2027年预算案，避免重蹈以往僵局的覆辙，并缓解其主权债券市场的压力。这也应能使本已疲弱的经济免受财政‘特别法’所带来的支出中断影响。但长期挑战依然严峻。”</p><p>　　自10月债券抛售达到顶峰以来，随着政治前景趋于明朗，加之能源价格下跌推动全球债券市场回暖，相关压力已有所缓解。周五，法国10年期国债收益率较德国同期国债收益率的溢价约为134个基点。10月，该利差一度从2月不足60个基点的低位扩大至170个基点以上。</p><p>　　为应对借贷成本上升和经济形势恶化，法国政府在最后关头对预算案作出修订，额外削减支出和增加税收合计约40亿欧元（43亿美元）。勒科尔尼此前表示，这将确保实现把财政赤字占国内生产总值（GDP）的比例从预计的2026年5.4%降至5%的目标。</p><p>　　法国预算审计机构 —— 公共财政高级委员会（HCFP）周五早些时候表示，调整后的财政计划意味着5%的赤字率目标可以实现，新的经济增长预测也切合实际。</p><p>　　勒科尔尼周五在不信任投票前向议会发表讲话时表示，他将把已获通过的预算案中的部分条款提交宪法委员会审查，尤其是有关离职补偿金征税的措施。这可能导致预算案出现小幅调整，但不会妨碍总统马克龙在年底前签署预算案使其成为法律。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：丁文武 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261218-sina-finance-866fede4",
-    "title": "美国国债节前清淡交投中基本持平，本周录得跌幅",
-    "originalTitle": "美国债市：国债在节前清淡交投中基本持平 本周录得跌幅",
-    "summary": "美国国债在年内最后一个完整交易周的收官日收盘基本持平，节前交投清淡，本周跌幅大体维持。美股和能源价格上涨推动美债本周走低，10年期国债收益率一度逼近5%。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfhw8925637.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-18T21:49:25.000Z",
-    "fetchedAt": "2026-12-18T22:05:16.992Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "海外市场",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美债",
-      "国债收益率",
-      "美国债市",
-      "节前交投"
-    ],
-    "context": "年末交易清淡但10年期美债收益率高位徘徊，逼近5%关口的动向对利率预期和风险资产定价有参考意义。"
   },
   {
     "id": "aihot-20261218-hacker-news-top-ea23e4bf",
@@ -4536,75 +4597,6 @@
     ],
     "context": "对 Datasette 插件开发者是个实用的本地调试小工具，也体现了 Datasette 插件机制的简洁。",
     "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p>\n        <p>A really simple Datasette plugin - here's the full implementation:</p>\n<pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span>\n\n<span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span>\n<span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_from_request</span>():\n    <span class=\"pl-k\">return</span> {<span class=\"pl-s\">\"id\"</span>: <span class=\"pl-s\">\"root\"</span>}</pre>\n\n<p>I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:</p>\n<pre><code>uvx --with datasette-unsafe-root-for-all datasette\n</code></pre>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/uv\">uv</a></p>"
-  },
-  {
-    "id": "aihot-20261218-the-decoder-ba761c79",
-    "title": "英国议会就删节的 METR 安全报告持续施压 Anthropic",
-    "originalTitle": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-    "author": "Matthias Bastian",
-    "summary": "英国议会加大对 Anthropic 的施压力度，委员会主席 Liam Byrne 要求在保密阅览室查阅 METR 删节安全报告，并再次传唤 Anthropic 英国主管 Pip White 作证。Anthropic 此前既拒绝交出报告，也不同意让议员保密审阅。此事显示前沿 AI 公司的安全评估透明度正成为英国议会监管关注的重点。",
-    "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-18T15:10:36.000Z",
-    "fetchedAt": "2026-12-18T15:24:06.058Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI监管",
-      "AI安全",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "METR",
-      "英国议会",
-      "AI安全"
-    ],
-    "context": "AI 实验室安全报告的公开程度与监管知情权之间的冲突，正在成为各国议会追问 AI 公司的新焦点。",
-    "contentHtml": "<p><strong>The UK Parliament isn't backing down in its fight over the redacted METR safety report and has called Anthropic back to testify.</strong> In a <a href=\"https://committees.parliament.uk/publications/56434/standard/pdf/\">December 16, 2026, letter</a> to Pip White, Anthropic's head of UK and Ireland, Liam Byrne, chair of the [committee name], asked to review the unredacted report in a secure reading room under confidentiality rules. He wants White to appear before the committee again on February 2, 2027, and has asked for a response by December 22. Byrne said growing concerns about AI safety, combined with Anthropic's resistance to parliamentary oversight, make another hearing necessary. Anthropic had offered a confidential briefing instead, but Byrne said lawmakers need to see the evidence themselves to assess the risks posed by leading AI models.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/anthropic_letter_dec16.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/anthropic_letter_dec16.png\" alt=\"Letter from the UK parliamentary committee to Anthropic, dated December 16, 2026, requesting the unredacted METR report.\" width=\"685\" height=\"96\"></a><figcaption>Byrne accuses Anthropic of blocking proper parliamentary scrutiny of its safety procedures. | Image: via UK Parliament</figcaption></figure><p>In November, <a href=\"https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/\">METR found that the pace of development at Anthropic had nearly doubled</a>. However, Anthropic redacted most of the evidence behind that finding. Parliament <a href=\"https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/\">requested the full report in late November</a>, and Anthropic <a href=\"https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/\">turned down the request on December 4</a>. A week later, it <a href=\"https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/\">refused to let lawmakers review the report even in confidence</a>, arguing that the information could help other AI developers speed up their own work.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>英国议会在围绕被删节 METR 安全报告的争端中毫不退缩，并再次传唤 Anthropic 出席作证。</strong>在 2026 年 12 月 16 日致 Anthropic 英国及爱尔兰负责人 Pip White 的<a href=\"https://the-decoder.com/%22https://committees.parliament.uk/publications/56434/standard/pdf//%22\">一封信函</a>中，[委员会名称]主席 Liam Byrne 要求按照保密规则在安全阅览室审阅未删节的报告。他希望 White 于 2027 年 2 月 2 日再次出席委员会听证，并要求在 12 月 22 日前给予答复。Byrne 表示，对 AI 安全日益增长的担忧，再加上 Anthropic 对议会监督的抵制，使得再次举行听证会成为必要。Anthropic 此前曾提出以保密简报作为替代，但 Byrne 表示，议员们必须亲自查看证据，才能评估领先 AI 模型所带来的风险。</p><p>\", \"</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_letter_dec16.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/anthropic_letter_dec16.png/%22\" alt=\"\\&quot;英国议会委员会于\" width=\"\\&quot;685\\&quot;\" height=\"\\&quot;96\\&quot;\"></a><figcaption>Byrne 指责 Anthropic 阻碍议会对其安全程序的正当审查。| 图片来源：via UK Parliament</figcaption></figure><p>\", \"</p><p>11 月，<a href=\"https://the-decoder.com/%22https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july//%22\">METR 发现 Anthropic 的开发速度几乎翻了一倍</a>。然而，Anthropic 对该发现背后的大部分证据作了删节。议会于 11 月下旬<a href=\"https://the-decoder.com/%22https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence//%22\">要求提供完整报告</a>，而 Anthropic 在 12 月 4 日<a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report//%22\">拒绝了这一请求</a>。一周后，该公司又<a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report//%22\">拒绝让议员即便在保密条件下审阅该报告</a>，理由是这些信息可能帮助其他 AI 开发商加快自身的研发进度。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261218-latent-space-376402b4",
-    "title": "Atlassian CEO Mike Cannon-Brookes：黑灯工厂纯属胡扯",
-    "originalTitle": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-    "author": "Latent.Space",
-    "summary": "Atlassian CEO Mike Cannon-Brookes 在 Latent Space 访谈中直言，完全无人的\"黑灯工厂\"（dark factories）纯属胡扯。节目同时回顾了 Atlassian 2015 年 IPO 时约 3 亿美元收入的起点，swyx 当时曾撰文看多该公司。带注释的完整访谈可在 YouTube 观看。",
-    "url": "https://latent.space/p/atlassian/",
-    "source": "Latent Space",
-    "publishedAt": "2026-12-18T15:00:00.000Z",
-    "fetchedAt": "2026-12-19T05:38:03.867Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业观点",
-      "AI 自动化",
-      "Agent 智能体",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Atlassian",
-      "Mike Cannon-Brookes",
-      "黑灯工厂",
-      "访谈"
-    ],
-    "context": "AI 全自动化是否应彻底取代人是当前行业争论焦点，头部软件公司 CEO 的鲜明表态值得参考。",
-    "contentHtml": "<p><a href=\"https://youtu.be/5AC_gIAjrtg\"><b>Watch the annotated episode on YouTube</b></a>:</p>    <p>📺 <a href=\"https://youtu.be/5AC_gIAjrtg\">https://youtu.be/5AC_gIAjrtg</a></p>    <p>When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)</p>    <p></p>    <p><b>In this episode</b></p>   <ul>\n<li><p>Inside Eduardo Sonnino and David Hoang’s <a href=\"https://www.proofofconcept.pub/p/building-story-factory\">Story Factory</a> and the pixel-perfect Loom replica (16:05)</p></li>\n<li><p>Bringing an agent to a meeting vs. sending it in your place</p></li>\n<li><p>How Jira connects specs and team decisions to Claude Code, Codex and Cursor</p></li>\n<li><p>How <a href=\"https://www.atlassian.com/platform/teamwork-graph\">Teamwork Graph</a> picks the context for one Jira issue and Rovo makes it searchable across apps</p></li>\n<li><p>What <a href=\"https://www.atlassian.com/ai-sdlc-index\">DX learned</a> from 340,000+ engineers across 500+ organizations</p></li>\n<li><p>AI’s share of merged code hit 70% in October. How much of it stuck around?</p></li>\n<li><p>How to get your best AI engineers out of the “wizard tower” and into the town square</p></li>\n<li><p>Dex Horthy’s <a href=\"https://www.slopmanifesto.com/\">No AI Slop Manifesto</a> and which changes can safely skip human review</p></li>\n<li><p>If you pay by the story point, who gets to estimate the work?</p></li>\n<li><p>How Atlassian uses Dia internally and why a browser needs a Linux VM to play tic-tac-toe</p></li>\n</ul>    <p>Check out <a href=\"https://fandf.co/4AoFRJ5\">Atlassian's AI SDLC Index</a> for the latest DX data on how the software development lifecycle is evolving.</p>    <p>For the latest in developer tooling and Atlassian's innovation, head over to <a href=\"http://jira.dev/\">jira.dev</a>.</p>    <p></p>    <p><b>Chapters</b></p>    <p>00:00 Cold open<br />00:57 Covering Atlassian’s IPO<br />03:31 Why the ticker is TEAM<br />07:37 Pairing, delegation and autonomy<br />09:30 From AI novice to AI native<br />11:00 From prompts to software factories<br />13:03 Building Story Factory<br />15:12 From PRs to programmable assets<br />16:05 The Loom demo and the Swift replica<br />19:31 Why Atlassian started building Teamwork Graph<br />23:12 How much context does a task need?<br />25:26 Turning sessions into memories<br />27:29 Beyond token leaderboards<br />30:30 Comparing teams and companies<br />32:52 How much AI code survives?<br />37:01 Code review and the cost of output<br />38:19 Paying by the story point<br />40:52 The wizard tower<br />42:19 The No AI Slop Manifesto<br />45:18 A living software factory<br />49:37 A costly overnight run<br />51:20 The Browser Company, Arc and Dia<br />54:29 Closing thoughts</p>    <p><b>Further reading</b></p>   <ul>\n<li><p><a href=\"https://support.atlassian.com/organization-administration/docs/what-is-twg-cli/\">Teamwork Graph CLI</a></p></li>\n<li><p><a href=\"https://www.atlassian.com/ai-sdlc-index\">Atlassian AI SDLC Index</a></p></li>\n<li><p><a href=\"https://getdx.com/blog/what-atlassian-s-ai-sdlc-index-shows-us-about-the-state-of-engineering/\">DX’s April–October 2026 analysis</a></p></li>\n<li><p><a href=\"https://www.slopmanifesto.com/\">No AI Slop Manifesto</a></p></li>\n<li><p><a href=\"https://agilemanifesto.org/\">Agile Manifesto</a></p></li>\n<li><p><a href=\"https://www.atlassian.com/blog/company-news/atlassian-acquires-the-browser-company\">The Browser Company joins Atlassian</a></p></li>\n<li><p><a href=\"https://www.diabrowser.com/\">Dia</a><br /></p></li>\n</ul>    <p>Thanks to Atlassian for sponsoring Latent Space and arranging this interview!</p>"
   },
   {
     "id": "aihot-20261218-hacker-news-top-85c44a40",
