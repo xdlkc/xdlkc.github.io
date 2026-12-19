@@ -10,6 +10,9 @@ tags:
   - AI
 categories:
   - 翻译
+audio: /uploads/ai-10x-acceleration-in-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "08:03"
 ---
 
 中文翻译｜原作者 [Elad Gil](https://x.com/eladgil)
