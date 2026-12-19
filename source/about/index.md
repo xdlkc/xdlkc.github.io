@@ -30,7 +30,7 @@ layout: page
 - **[loom](https://github.com/xdlkc/loom)** (`Rust · Gateway`) — <span data-i18n-key="index.project.loom">Local-only unified model gateway with built-in trace observability powering downstream apps and agents.</span>
 - **[vitro](https://github.com/xdlkc/vitro)** (`Rust · Language`) — <span data-i18n-key="index.project.vitro">Agent-first systems programming language built around explicit side effects, contracts, and fast local verification.</span>
 
-<span data-i18n-key="about.p1.supporting">Supporting runtime &amp; harness tools:</span> [harness-swarm](https://github.com/xdlkc/harness-swarm) · [shuttle](https://github.com/xdlkc/shuttle) · [mini-codex](https://github.com/xdlkc/mini-codex) · [rock-marketplace](https://github.com/xdlkc/rock-marketplace)
+<span data-i18n-key="about.p1.supporting">Supporting runtime &amp; harness tools:</span> [harness-swarm](https://github.com/xdlkc/harness-swarm) · [shuttle](https://github.com/xdlkc/shuttle) · [rock-marketplace](https://github.com/xdlkc/rock-marketplace) · [rock-agents](https://github.com/xdlkc/rock-agents)
 
 ### <span data-i18n-key="about.p2.heading">02 · Local-First Native Craft</span>
 
@@ -50,7 +50,7 @@ layout: page
 - **[lstack](https://github.com/xdlkc/lstack)** (`Skills · Workflow`) — <span data-i18n-key="index.project.lstack">Reusable Agent Skills and repository governance hooks shared across modern AI coding tools.</span>
 - **[sillage](https://github.com/xdlkc/sillage)** (`Python · Eval`) — <span data-i18n-key="index.project.sillage">Text fingerprinting and blind model-family verification for auditing unified LLM gateways.</span>
 
-<span data-i18n-key="about.p3.supporting">Supporting skills, harnesses &amp; evals:</span> [SkillHub](https://github.com/xdlkc/SkillHub) · [deepseek-harness-explained](https://github.com/xdlkc/deepseek-harness-explained) · [uncle-bob-harness](https://github.com/xdlkc/uncle-bob-harness) · [notebooklm-workflow](https://github.com/xdlkc/notebooklm-workflow) · [evan-llm-wiki](https://github.com/xdlkc/evan-llm-wiki) · [skill-dissector](https://github.com/xdlkc/skill-dissector) · [AgentForge](https://github.com/xdlkc/AgentForge)
+<span data-i18n-key="about.p3.supporting">Supporting skills, harnesses &amp; evals:</span> [deepseek-harness-explained](https://github.com/xdlkc/deepseek-harness-explained) · [notebooklm-workflow](https://github.com/xdlkc/notebooklm-workflow) · [evan-llm-wiki](https://github.com/xdlkc/evan-llm-wiki) · [save-and-summary-anything](https://github.com/xdlkc/save-and-summary-anything) · [terminal-visual-qa](https://github.com/xdlkc/terminal-visual-qa)
 
 ## <span data-i18n-key="about.writing.heading">Selected Writing &amp; Living Boards</span>
 
