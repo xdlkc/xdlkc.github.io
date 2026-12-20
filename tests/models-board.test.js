@@ -154,6 +154,7 @@ test('Verified Epoch AI runs add partial coverage without a composite rank', () 
       assert.ok(entry.notes.includes(effort));
       assert.match(entry.notes, /Epoch AI.*CC BY 4\.0.*run /);
       assert.match(entry.sourceUrl, /^https:\/\/(?:logs\.)?epoch\.ai\//);
+      if (slug === "gpt-6-3-astra") assert.equal(entry.sourceUrl, "https://epoch.ai/models/gpt-6-3-astra");
     }
   }
 });
