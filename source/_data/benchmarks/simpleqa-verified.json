@@ -9,7 +9,7 @@
   "higherIsBetter": true,
   "sourceName": "SimpleQA / Artificial Analysis",
   "sourceUrl": "https://openai.com/index/introducing-simpleqa/",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-20",
   "entries": [
     { "model": "Gemini 4 Carbon", "provider": "Google", "openWeights": false, "reasoning": true, "score": 74.2, "releaseDate": "2026-10-28" },
     { "model": "Claude Fable 5.2", "provider": "Anthropic", "openWeights": false, "reasoning": true, "score": 72.8, "releaseDate": "2026-11-09" },
@@ -35,6 +35,9 @@
     { "model": "MiMo-V2.6-Flash", "provider": "Xiaomi", "openWeights": true, "reasoning": true, "score": 50.8, "releaseDate": "2026-10-21" },
     { "model": "GPT-6 Luna", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 48.2, "releaseDate": "2026-10-08" },
     { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 45.6, "releaseDate": "2026-10-12" },
-    { "model": "GLM-5.4", "provider": "Zhipu AI", "openWeights": false, "reasoning": true, "score": 37.0, "releaseDate": "2026-11-23", "sourceUrl": "https://epoch.ai/benchmarks/simple-qa-verified", "notes": "Epoch AI · Max" }
+    { "model": "GLM-5.4", "provider": "Zhipu AI", "openWeights": false, "reasoning": true, "score": 37.0, "releaseDate": "2026-11-23", "sourceUrl": "https://epoch.ai/benchmarks/simple-qa-verified", "notes": "Epoch AI · Max" },
+    {"model": "GPT-6.3 Astra", "score": 76.4, "sourceUrl": "https://epoch.ai/models/gpt-6.3-astra", "notes": "Epoch AI, Capabilities & benchmarking (CC BY 4.0) · Max · gpt-6.3-astra_max · run cnzrMBAd97Wsv2tLZjbGPD"},
+    {"model": "Qwen4-35B-A3B", "score": 12.9, "sourceUrl": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RQ4abX6PfmL9cWTb8YQNV.eval", "notes": "Epoch AI, Capabilities & benchmarking (CC BY 4.0) · Xhigh · Qwen4-35B-A3B_xhigh · run 7RQ4abX6PfmL9cWTb8YQNV"},
+    {"model": "Amazon Ergo 1.0", "score": 39.3, "sourceUrl": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FauEB5bUpZzBCWLUf9rJyfv.eval", "notes": "Epoch AI, Capabilities & benchmarking (CC BY 4.0) · Ergo · Ergo · run auEB5bUpZzBCWLUf9rJyfv"}
   ]
 }
