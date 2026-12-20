@@ -9,7 +9,7 @@
   "higherIsBetter": true,
   "sourceName": "Epoch AI / Artificial Analysis",
   "sourceUrl": "https://epoch.ai/benchmarks",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-20",
   "entries": [
     { "model": "GPT-6.2 Astra", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 97.0, "releaseDate": "2026-11-17", "notes": "前沿科学推理接近饱和" },
     { "model": "Gemini 4 Argon", "provider": "Google", "openWeights": false, "reasoning": true, "score": 96.5, "releaseDate": "2026-11-05" },
@@ -33,6 +33,9 @@
     { "model": "MiniMax M3.1 Flash", "provider": "MiniMax", "openWeights": true, "reasoning": true, "score": 84.1, "releaseDate": "2026-10-26" },
     { "model": "MiMo-V2.6-Flash", "provider": "Xiaomi", "openWeights": true, "reasoning": true, "score": 82.6, "releaseDate": "2026-10-21" },
     { "model": "GPT-6 Luna", "provider": "OpenAI", "openWeights": false, "reasoning": true, "score": 81.2, "releaseDate": "2026-10-08" },
-    { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 78.4, "releaseDate": "2026-10-12" }
+    { "model": "GLM-5.3 Flash", "provider": "Zhipu AI", "openWeights": true, "reasoning": true, "score": 78.4, "releaseDate": "2026-10-12" },
+    {"model": "GPT-6.3 Astra", "score": 96.53, "sourceUrl": "https://epoch.ai/models/gpt-6-3-astra", "notes": "Epoch AI, Capabilities & benchmarking (CC BY 4.0) · Max · gpt-6.3-astra_max · run gvdQyWPUD5FSEbqUcERZfi"},
+    {"model": "Qwen4-35B-A3B", "score": 88.01, "sourceUrl": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSZGDApfMM5CeyBWBD56CvT.eval", "notes": "Epoch AI, Capabilities & benchmarking (CC BY 4.0) · Xhigh · Qwen4-35B-A3B_xhigh · run SZGDApfMM5CeyBWBD56CvT"},
+    {"model": "Amazon Ergo 1.0", "score": 91.54, "sourceUrl": "https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKnePW5CKfnPUogPwmptYFa.eval", "notes": "Epoch AI, Capabilities & benchmarking (CC BY 4.0) · Ergo · Ergo · run KnePW5CKfnPUogPwmptYFa"}
   ]
 }

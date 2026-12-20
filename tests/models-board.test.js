@@ -107,8 +107,7 @@ test('A search from the composite view reveals matching unranked models and the 
 test('Catalog-only releases are searchable without changing scoring or borrowing older results', () => {
   const payload = ModelsGenerator.buildModelsPayload();
   const newSlugs = [
-    'gpt-6-3-astra', 'deepseek-v4-1-flash-1214', 'qwen4-35b-a3b',
-    'amazon-ergo-1-0', 'ling-3-2-flash', 'minicpm5-15b-a2-5b'
+    'deepseek-v4-1-flash-1214', 'ling-3-2-flash', 'minicpm5-15b-a2-5b'
   ];
   for (const slug of newSlugs) {
     const row = payload.unranked.find(item => item.slug === slug);
@@ -129,11 +128,35 @@ test('Catalog-only releases are searchable without changing scoring or borrowing
   const doc = dom.window.document;
   ModelsBoard.initModelsBoard({ root: doc });
   const search = doc.querySelector('[data-models-search]');
-  search.value = 'gpt 6.3 astra';
+  search.value = 'deepseek v4.1 flash 1214';
   search.dispatchEvent(new dom.window.Event('input'));
-  const link = doc.querySelector('[data-models-unranked-tbody] a[href="/models/gpt-6-3-astra/"]');
+  const link = doc.querySelector('[data-models-unranked-tbody] a[href="/models/deepseek-v4-1-flash-1214/"]');
   assert.ok(link);
   assert.match(link.closest('tr').textContent, /待评测/);
+});
+
+test('Verified Epoch AI runs add partial coverage without a composite rank', () => {
+  const payload = ModelsGenerator.buildModelsPayload();
+  for (const [slug, gpqa, simpleqa, effort] of [
+    ['gpt-6-3-astra', 96.53, 76.4, 'Max'],
+    ['qwen4-35b-a3b', 88.01, 12.9, 'Xhigh'],
+    ['amazon-ergo-1-0', 91.54, 39.3, 'Ergo']
+  ]) {
+    const row = payload.unranked.find(item => item.slug === slug);
+    assert.ok(row, slug);
+    assert.equal(row.benchCount, 2);
+    assert.equal(row.coveredDomains, 2);
+    assert.equal(row.rank, null);
+    assert.equal(row.compositeScore, null);
+    assert.deepEqual(row.scores, { 'gpqa-diamond': gpqa, 'simpleqa-verified': simpleqa });
+    for (const id of Object.keys(row.scores)) {
+      const entry = payload.benchmarks.find(item => item.id === id).entries.find(item => item.slug === slug);
+      assert.ok(entry.notes.includes(effort));
+      assert.match(entry.notes, /Epoch AI.*CC BY 4\.0.*run /);
+      assert.match(entry.sourceUrl, /^https:\/\/(?:logs\.)?epoch\.ai\//);
+      if (slug === "gpt-6-3-astra") assert.equal(entry.sourceUrl, "https://epoch.ai/models/gpt-6-3-astra");
+    }
+  }
 });
 
 test('Missing scores are not zeros; measured zero remains valid', () => {

@@ -306,7 +306,7 @@ const fmtCny = (usd) => model_price(usd, 'cny', rate);
                     <td><a class="models-model-name" href="<%- url_for('/models/' + row.slug + '/') %>"><%= row.model %></a></td>
                     <td><%= row.benchCount %> / <%= modelsData.activeBenchmarkCount %></td>
                     <td>—</td>
-                    <td><%= row.benchCount ? 'Insufficient benchmark coverage.' : 'Only reference scores are available.' %></td>
+                    <td><%= row.benchCount ? 'Insufficient benchmark coverage.' : Object.keys(row.scores || {}).length ? 'Only reference scores are available.' : 'Awaiting evaluation: no verified scores yet.' %></td>
                   </tr>
                 <% }) %>
               </tbody>
