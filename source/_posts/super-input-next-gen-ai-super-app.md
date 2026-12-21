@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/yusen/status/2134858025735500233
 original_title: "Super Input：下一代 AI 超级应用的机会"
 canonical_original: true
+audio: /uploads/super-input-next-gen-ai-super-app/audio.mp3
+audio_mode: podcast
+audio_duration: "07:30"
 ---
 
 > 有感于最近 Skydive 和 GPT-live-1.2 带来的AI 理解输入能力的变化，周末写了一篇小文，抛砖引玉。
