@@ -11,6 +11,9 @@ tags:
   - 生产力
 categories:
   - 翻译
+audio: /uploads/dankoe-fix-your-life-in-1-day/audio.mp3
+audio_mode: podcast
+audio_duration: "07:35"
 ---
 
 中文翻译｜原作者 [DAN KOE](https://x.com/thedankoe)
