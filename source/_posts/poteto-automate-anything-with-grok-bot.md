@@ -11,6 +11,9 @@ tags:
   - 自动化
 categories:
   - 翻译
+audio: /uploads/poteto-automate-anything-with-grok-bot/audio.mp3
+audio_mode: podcast
+audio_duration: "06:36"
 ---
 
 中文翻译｜原作者 [lauren](https://x.com/poteto)
