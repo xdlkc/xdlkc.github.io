@@ -1,5 +1,72 @@
 [
   {
+    "id": "aihot-20261221-the-verge-ai-3823420e",
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，附带 AI 研究限制引争议",
+    "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
+    "author": "Hayden Field",
+    "summary": "Anthropic 于周一发布 Claude Opus 5.6 和 Claude Sonnet 5.6 两款新模型，称其为面向日常编程和专业工作的更智能模型。发布前数日，Anthropic 宣布禁止其模型协助更多形式的 AI 研究，这一限制被认为是本次发布最受关注的消息。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "fetchedAt": "2026-12-21T19:03:42.180Z",
+    "score": 93,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI政策",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Anthropic",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6",
+      "AI研究限制"
+    ],
+    "context": "头部实验室同时推出重磅模型并收紧 AI 研究使用边界，政策与模型同框落地，对研究者使用选择影响值得关注。",
+    "contentHtml": "<p>On Monday, Anthropic introduced two new models — Claude Opus 5.6 and Claude Sonnet 5.6 — and described them as “smarter models for everyday coding and professional work.” But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.</p><p>Anthropic co-founder Sam McCandlish framed the decision in Friday’s <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">blog post</a> as “expanding safeguards on the use of Claude for AI research,” starting with blocking research on pretraining (which is the earliest stage of developing large language models). He said the decision was to help slow down some aspects of AI R&amp;D, or the ability of AI to self-improve.</p><p>“AI is becoming better at finding algorithms that make AI more powerful,” McCandlish wrote. “When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control.”</p><p>But since the announcement, there’s been <a href=\"https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\">widespread criticism</a> that Anthropic’s limits boil down to intentionally kneecapping competitors — and it doesn’t help that in the official blog post, Anthropic makes it clear that the external limits do not apply to the company’s own internal models. One <em>Hacker News</em> user <a href=\"https://news.ycombinator.com/item?id=50962131\">wrote</a>, “If an AI system is too dangerous to make available to the public, then it’s also too dangerous to use privately to develop its successor.”</p><p>McCandlish addressed the speculation in Friday’s blog post: “We don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.” In this case, though — differently from the past — he wrote, “training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.”</p><p>Tejas Kumar, an AI engineer at IBM, wrote a <a href=\"https://tej.as/blog/who-controls-ai\">blog post</a> breaking down Anthropic’s reasoning, questioning whether it amounted to “AI censorship” and that if Anthropic wasn’t restricting itself, then “what’s left of the exemption is ‘trust us’.” He added that though Anthropic had admitted to implementing the safeguard McCandlish mentioned — the one that essentially worsened Claude’s responses without any prior announcement — that’s still “6 months between ‘we secretly made your answers worse’ and ‘trust us with the only unrestricted copy’.”</p><p>In an Anthropic release, the company wrote that the new safeguards would appear in the form of existing biology and cyber safeguards, as well as “new measures to prevent cryptanalysis, and protections against advanced AI R&amp;D (Opus 5.6 only) and misuse in visual outputs.” Security teams and life scientists, the company said, can apply for some exemptions to the safeguards via Anthropic’s verification programs. The company also said that since it was “starting out cautious,” some “harmless requests may be blocked” and that the company would narrow the safeguards over time as it did with Claude Fable 5.</p><p>McCandlish wrote in his blog post, “We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development.”</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Hayden Field</span></span></span></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
+    "id": "aihot-20261221-the-decoder-73444383",
+    "title": "OpenAI 的 GPT-Ada 解决了困扰专家多年的研究难题",
+    "originalTitle": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "author": "Matthias Bastian",
+    "summary": "OpenAI 的 GPT-Ada 在 48 小时内自主构建了一个扑克机器人，OpenAI 推理研究员 Noam Brown 称其为迄今最强的单挑无限注德州扑克 AI。构建过程中，该模型还解决了一个 Brown 读博六年未能攻克的优化难题。Brown 认为 AI 模型在科研上的快速进步才刚刚开始。",
+    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-21T18:55:59.000Z",
+    "fetchedAt": "2026-12-21T19:03:42.180Z",
+    "score": 86,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型能力",
+      "AI科学研究",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "GPT-Ada",
+      "AI科研",
+      "扑克AI"
+    ],
+    "context": "前沿模型自主攻克人类专家多年未解的科研问题，是 AI 自主科研能力快速提升的标志性案例。",
+    "contentHtml": "<p><strong>OpenAI's GPT-Ada built a top-tier poker bot on its own over a single weekend.</strong></p><p>The model, part of <a href=\"https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/\">OpenAI's new Voyager program</a>, spent 48 hours building the heads-up no-limit Texas hold'em bot without any guidance on how to approach the task, <a href=\"https://x.com/polynoamial/status/2135017304492564807\">according to Noam Brown</a>.</p><p>Brown is one of the leading figures in OpenAI's reasoning research and <a href=\"https://the-decoder.com/openais-strawberry-ai-is-reportedly-the-secret-sauce-behind-next-gen-orion-language-model/\">helped drive the breakthrough behind its o-series models</a>. He previously developed <a href=\"https://the-decoder.com/why-facebooks-poker-ai-is-a-big-step-for-artificial-intelligence/\">Libratus and Pluribus</a>, the first poker AIs to beat human pros, and worked on Meta's <a href=\"https://the-decoder.com/metas-diplomacy-ai-can-negotiate-persuade-and-cooperate/\">Diplomacy AI, CICERO</a>.</p><p>In Brown's view, the new bot is the strongest yet for this form of poker. As recently as January, GPT-5.2 and Opus 4.5 couldn't even handle simpler parts of the task.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/openai_pokerbot.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/openai_pokerbot.png\" alt=\"\" width=\"2181\" height=\"1250\"></a><figcaption>Over 50,000 hands, OpenAI's poker bot Tidal7c steadily built up its winnings against GTO Wizard v2, beating it by 2.1 bb/100, according to Noam Brown. | Image: via Noam Brown</figcaption></figure><p>What surprised Brown most, though, was the research GPT-Ada did on its own. The model cracked a problem he'd given up on after six years of PhD research. To save computing time, poker bots typically consider only a handful of fixed bet sizes. GPT-Ada automated that choice. It used gradients from the bot's value network, which estimates expected winnings, to optimize which bet sizes to consider. In testing, even a stripped-down CPU version of the new bot beat the poker training software GTO Wizard v3.</p><p>Brown puts GPT-Ada's research abilities where language models' math skills were at the start of the year. \"I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math,\" Brown says.</p>"
+  },
+  {
     "id": "aihot-20261221-techcrunch-ai-7334ba82",
     "title": "OpenAI 为未发布的强大模型 GPT-Ada 寻找合作伙伴",
     "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -573,6 +640,41 @@
     "contentHtml": "<p><strong>OpenAI wants its new AI model, GPT-Ada, to make building playable 3D worlds much faster.</strong></p><p>GPT-Ada is an experimental coding model designed in part for game development. It's the first model in <a href=\"https://openai.com/de-DE/index/voyager/\">OpenAI Voyager</a>, a new early access program that lets select companies and research institutions try out new AI capabilities.</p><p>OpenAI says GPT-Ada can generate increasingly realistic, fully editable 3D worlds. The model is designed to handle much of the technical groundwork while artists retain control over things like movement and lighting.</p><p>To show what GPT-Ada can do, OpenAI says it built two games in two weeks. One is \"CRITTERZ,\" based on a film and available to download for <a href=\"https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/01c428075145282b0f4aacfde4f8c357.zip\">Mac</a> and <a href=\"https://cdn.openai.com/ctf-cdn/4bcd248e-1cd1-484b-89e8-189a00488009/f1885ba2c225daafa9039f35bd6468d3.zip\">Windows</a>. The other is an original game called \"Bite Size Town,\" which OpenAI says will also be available as a free download soon.</p><h2>An animated movie and a game take shape side by side</h2><p>For \"CRITTERZ,\" a small OpenAI team worked with filmmakers at Native Foreign and Amersia. Native Foreign produced the animated short of the same name and is now developing a feature-length animated film with Amersia. GPT-Ada used footage and concept art to recreate the movie's island in Unreal Engine.</p><p>OpenAI says GPT-Ada studied film clips and 2D drawings of Skye, the main character, to capture her timing and gestures in a playable 3D version. The model generated the shapes, textures, materials, and animations, including some that never appear in the film. For finer control over facial expressions, the team used Codex to build a tool called \"Character Studio\" that lets artists adjust the eyebrows, eyelids, and mouth independently.</p><figure><video controls=\"\" width=\"866\" height=\"540\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada-critterz.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>The team built another tool with GPT-Ada in Codex to plot out the story on a 3D map, place characters, write dialogue, and chart mission routes. Those routes took players across broken platforms behind a waterfall, through a spider cave, and past a wall of roots. OpenAI says the mission was playable within an hour of handing over the map.</p><h2>Hundreds of destructible objects built from scratch</h2><p>For its second project, OpenAI wanted to see how far a small team could get building a brand-new game with GPT-Ada in Epic Games' Unreal Engine 5.9. The team spent the first week experimenting in a game jam with no predetermined story, characters, or genre. Early concept art came from ChatGPT Images 2.6. OpenAI says that instead of spending weeks on a single prototype, the team used GPT-Ada in Codex to try out several ideas in a single afternoon.</p><p>After dozens of prototypes, the team settled on \"Bite Size Town.\" Players start out as a tiny stapler biting chunks out of a wooden apple and grow until they can fit an entire house between their jaws.</p><p>A big part of the challenge was making destruction look realistic at every scale. OpenAI uses a wooden duck to illustrate the process. Working from design references, GPT-Ada generated a 3D model with 16 larger pieces and 37 smaller fragments. OpenAI says the model also calculated the interior surfaces hidden from view, carried the wood grain seamlessly across fracture lines, accounted for differences in how each surface reflects light, and checked its work for errors.</p><figure><video controls=\"\" width=\"2560\" height=\"1440\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada-bite-size-town.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Next, GPT-Ada organized the pieces into a nested fracture structure called a Geometry Collection for Unreal Engine's Chaos Physics system. It also set up collision shapes and animated the duck's biting motion. OpenAI says an artist would typically spend anywhere from several days to a full week on an object that detailed. With GPT-Ada in Codex, the work took four hours. The team then brought the same level of detail to roughly 600 more objects, each with its own fracture pattern.</p><h2>More computing power, better results</h2><p>OpenAI used examples from Unity, Unreal Engine, and Blender to show how the results improve when GPT-Ada gets more time to reason through a task. For Unity, the model used the engine's command-line interface, <a href=\"https://docs.unity.com/en-us/unity-cli/unity-cli\">Unity CLI</a>.</p><p>OpenAI used the <a href=\"https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/\">\"Persistent\" mode introduced with GPT-6.3</a> to give GPT-Ada roughly 12 hours for each production step. The model spent 12:00:04 turning a 2D concept drawing into a 3D model, 12:00:19 animating the resulting GLB file, and 12:00:08 creating visual effects. The longer runs produced noticeably more detailed, higher-quality results than those lasting just a few minutes.</p><p>\n\t\t<span>1 / 2</span>\n\t\t\n\t\t\n\t</p><p>Studios interested in using the models in Codex can apply through the <a href=\"https://openai.com/de-DE/form/voyager/\">OpenAI Voyager signup form</a>.</p><p>OpenAI sees these models as a way to take on gaming projects that used to be too expensive or time-consuming. That may well be true. But with the game industry already under financial pressure, studios will have every incentive to cut costs and squeeze more out of smaller teams. Some of the money that once went to human labor will end up going to AI labs instead. What the game industry certainly doesn't need is more games. The market is already flooded with high-quality titles struggling to find an audience.</p>"
   },
   {
+    "id": "aihot-20261221-hugging-face-14d32d9b",
+    "title": "从提示词到动作：在 Isaac Sim 与 Jetson Orin Nano 上实现 Microduck 的智能体控制",
+    "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "NVIDIA 在 Hugging Face 博客发布工程实践文章，讲解如何通过提示词驱动的智能体对 Microduck 进行控制，覆盖 Isaac Sim 仿真与 Jetson Orin Nano 两套环境。文章展示了从提示词到动作的完整智能体控制流程。",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face Blog",
+    "publishedAt": "2026-12-21T17:08:49.000Z",
+    "fetchedAt": "2026-12-21T19:03:42.179Z",
+    "score": 68,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "智能体",
+      "具身智能",
+      "开源生态",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "开源",
+      "NVIDIA",
+      "智能体",
+      "Isaac Sim",
+      "具身智能"
+    ],
+    "context": "来自 NVIDIA 官方的具身智能工程实践，展示智能体控制如何在仿真与边缘硬件上落地，对机器人开发者有直接参考价值。",
+    "contentHtml": "<p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/13zFdu-sLghkHGdT8c4rB.gif\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/13zFdu-sLghkHGdT8c4rB.gif\" alt=\"NVIDIA Jetson controls a virtual Microduck in an Isaac Sim café.\"></a></p><h2>\n\t\n\t<span>\n\t\tTL;DR\n\t</span>\n</h2><p><a href=\"https://docs.isaacsim.omniverse.nvidia.com/6.2.0/index.html\">NVIDIA Isaac Sim</a> now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&amp;A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.</p><h2>\n\t\n\t<span>\n\t\tIntroduction\n\t</span>\n</h2><p>You can now develop applications for <a href=\"https://pollen-robotics.com/microduck/\">Microduck</a> in <a href=\"https://docs.isaacsim.omniverse.nvidia.com/6.2.0/index.html\">NVIDIA Isaac Sim</a> using the robot’s native APIs. Developers can use the same interface to send motion commands and receive camera images, sensor readings, and robot state from either a simulated or physical Microduck. This tutorial uses that integration to build an agent application that interprets text requests and camera observations to control the robot.</p><p><a href=\"https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/index.html\">NVIDIA Jetson Orin Nano</a> runs the agent application and Pollen’s robot controller, while a GPU workstation runs Isaac Sim with <a href=\"https://developer.nvidia.com/newton-physics\">Newton Physics Engine</a> to simulate Microduck and its environment. This hardware-in-the-loop (HIL) setup lets developers evaluate the application on its target Jetson hardware and repeat tasks under controlled conditions.</p><p>Figure 1 summarizes the hardware-in-the-loop workflow.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/m-YQxaN4ZBV4g1Neo0yEK.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/m-YQxaN4ZBV4g1Neo0yEK.png\" alt=\"Jetson runs the agent and controller; Isaac Sim provides the virtual robot.\"></a></p><p><em>Figure 1. Skills trained with Isaac Lab and Newton become agent tools; Jetson controls Microduck in Isaac Sim and receives camera and state feedback.</em></p><h2>\n\t\n\t<span>\n\t\t1. Set up Isaac Sim and Jetson Orin Nano\n\t</span>\n</h2><p>Prepare a Linux GPU workstation to run <a href=\"https://docs.isaacsim.omniverse.nvidia.com/6.2.0/index.html\">NVIDIA Isaac Sim 6.2</a> and a <a href=\"https://www.jetson-ai-lab.com/\">Jetson Orin Nano</a> to run the agent application and Pollen’s robot control software. Clone the <a href=\"https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson\">Microduck repository</a> and use the same release on both computers.</p><h3>\n\t\n\t<span>\n\t\tOn the Linux GPU workstation\n\t</span>\n</h3><p>Use a Linux GPU workstation with Docker and NVIDIA GPU support. Review the <a href=\"https://www.nvidia.com/en-us/agreements/enterprise-software/isaac-sim-additional-software-and-materials-license/\">Isaac Sim license</a>, then pull the simulator image.</p><pre><code>\ndocker pull nvcr.io/nvidia/isaac-sim:6.2.0\n</code></pre><p>Then clone the repository and run the workstation setup:</p><pre><code>git <span>clone</span> https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson\n<span>cd</span> Microduck-with-Jetson\n\nbash scripts/setup_workstation.sh\n</code></pre><p>The script prepares the Python environment, pulls Isaac Sim 6.2.0, checks GPU access, downloads and verifies the robot model and policies, and prepares the bundled office café scene.</p><h3>\n\t\n\t<span>\n\t\tOn Jetson Orin Nano\n\t</span>\n</h3><p>Start with an <a href=\"https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/\">NVIDIA Jetson Orin Nano Super Developer Kit</a> and install the latest supported <a href=\"https://developer.nvidia.com/embedded/jetpack/downloads\">NVIDIA JetPack SDK</a>. Follow the <a href=\"https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/quick_start.html\">official getting-started guide</a> for storage preparation, firmware updates, and first-time setup.</p><p>Connect Jetson to your network and confirm that the workstation can reach it over SSH. Then clone the same repository revision used on the workstation into your preferred directory and run the Jetson setup script:</p><pre><code>git <span>clone</span> https://github.com/NVIDIA-AI-IOT/Microduck-with-Jetson.git\n<span>cd</span> Microduck-with-Jetson\nbash scripts/setup_jetson.sh\n</code></pre><p>The setup script prepares the application, Hermes agent, Pollen services, WebRTC camera support, and local model runtimes. The application uses  <a href=\"https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB?show_file_info=Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf\">NVIDIA Nemotron 3.5 Bolt E2B 2GB</a> for language understanding, tool selection, and Microduck responses. <a href=\"https://huggingface.co/nvidia/Cosmos3-Edge\">NVIDIA Cosmos 3 Edge</a> serves as the vision-language model (VLM), analyzing video from Microduck’s camera to identify objects and providing visual context to Bolt E2B 2GB. Both models run locally on Jetson.</p><p>Once setup is complete, confirm that the workstation browser can reach Jetson’s WebRTC media connection. You are ready to launch Microduck in Isaac Sim and connect the Jetson application.</p><h2>\n\t\n\t<span>\n\t\t2. Simulating Microduck in Isaac Sim\n\t</span>\n</h2><p>In our hardware-in-the-loop setup, <a href=\"https://docs.isaacsim.omniverse.nvidia.com/latest/index.html\">Isaac Sim</a> takes the place of the physical Microduck. We built a scene with a simulated duck, furniture, and other objects for the robot to interact with. We use Newton to simulate the duck’s body, modeling the movement of its joints and the contact between its feet and the floor. A virtual camera is mounted on its head so the view changes as the duck turns or looks down. A simulated time-of-flight sensor measures the scene geometry in an 8×8 grid, giving the policy a way to estimate how close the duck is to an object.</p><p>When we ask Microduck to walk forward for one second, Pollen’s controller called robotd activates on the Jetson Orin Nano. It runs a walking policy and sends joint targets to Isaac Sim. From robotd's perspective, this is identical to controlling a real robot or a simulated one. Isaac Sim steps the simulation and sends back updated joint positions and IMU readings. The controller then uses the feedback to compute the next set of targets. This loop is what lets the policy balance and move the virtual duck in response to the scene. Figure 2 shows how the app connects to Pollen’s controller over WebRTC, while Pollen’s services exchange commands and sensor data with Isaac Sim over TCP.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/KYM_x50SH7gouuSyKnLz2.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/KYM_x50SH7gouuSyKnLz2.png\" alt=\"A WebRTC app connects through mediad, robotd, and tofd to virtual or physical hardware.\"></a></p><p><em>Figure 2. One application API connects to Isaac Sim, MuJoCo, or real Microduck.</em></p><p>We can watch the same run from two views, as shown in Figure 3, where the Isaac Sim viewport is on the left and the Microduck’s head camera is on the right. The dashboard shows the duck’s own camera and distance readings, which are the same inputs the Jetson app uses to find the blue ball and judge when to stop. The dashboard is identical between the real robot and the simulated one. By using simulation, we have the ability to reset the scene and repeat various scenarios over and over again. This allows us to gauge performance while changing the environment and conditions.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/xCem8Xpkfvr0J-APbjVZx.png\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/xCem8Xpkfvr0J-APbjVZx.png\" alt=\"Microduck walks toward a blue ball on the café floor. The ball is centered in the robot’s camera view.\"></a></p><p><em>Figure 3. Microduck approaches the blue ball, seen from the Isaac Sim viewport (left) and its head camera (right).</em></p><p>In simulation, the app connects to Pollen’s services on Jetson, with Isaac Sim supplying the robot body/actuators and its sensors. For the planned physical deployment, the same app will connect to Microduck’s network address and onboard services through the shared WebRTC interface, motion commands, and sensor messages.</p><h2>\n\t\n\t<span>\n\t\t3. Driving Microduck in Isaac Sim with Pollen’s browser console\n\t</span>\n</h2><p>Figure 2 shows one application interface for both the physical and simulated Microduck. A simple way to try that interface is to take the controls yourself. Pollen’s stock console lets you drive the duck from a browser while Isaac Sim shows it moving through the café. Both run on the RTX workstation.</p><p>Once you’ve completed workstation setup in Section 1, you can launch Pollen’s console directly. Open a terminal on the workstation desktop and run this command from the repository root:</p><pre><code>.venv/bin/python sim/launch.py --gui\n</code></pre><p>The first time you run this command, it builds Pollen’s robot controller and browser console in Docker on the workstation. Later sessions reuse that image.</p><p>For a browser-only session, remove the --gui flag. Isaac Sim will run in the background, and you can still drive the duck from Pollen’s console.</p><p>With --gui, Isaac Sim opens with the duck on the café floor. When the terminal prints the console address, open it in a browser and click Connect. Place the two windows side by side and try the Turn pad. As you drag it to the right, you can watch the duck take the small steps that turn its body. In the console, the blue ball slides out of the head-camera view and the red cone comes into sight.</p><p><em>Video 1. Microduck turns in the office café. The left panel is an RTX path-traced replay of the recorded motion. The right panel is Pollen’s console captured during that same turn.</em></p><p>In the next section, we give the controls to the agent on Jetson. The duck still moves through the same café, but this time the instruction comes from a person asking it to walk to the blue ball.</p><h2>\n\t\n\t<span>\n\t\t4. Connect Jetson Orin Nano to Microduck in Isaac Sim\n\t</span>\n</h2><p>You’ve driven Microduck with Pollen’s console. Now give it a command through chat. Press Ctrl+C to end the console session, then run this from the repository root on the workstation:</p><pre><code>python3 scripts/jetson_hil.py jetson@orin-nano\n</code></pre><p>Replace jetson@orin-nano with the SSH address from Section 1: your Jetson username followed by @ and its hostname or IP address.</p><p>The launcher starts Isaac Sim on the workstation and uses SSH to start Pollen’s robot controller, the AI models, and the dashboard on Jetson. Keep the terminal open.</p><p>Open the dashboard on the workstation. When the sim duck shows a live camera feed, ask “Sit down.” Watch the duck sit, then expand Tool activity to see the result.</p><p><a href=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/ZEjDZ76FP8e2d7WQ6WqWL.gif\"><img src=\"https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/ZEjDZ76FP8e2d7WQ6WqWL.gif\" alt=\"The camera moves past a standing MicroDuck toward a small chess pawn on a thin floor pad beside a red tray. A blue ball, green cube, and red cone sit nearby. Nemotron chat stays open on the right.\"></a></p><p><em>Figure 4. MicroDuck in the default Isaac Sim office café, with the chess pawn on its pad, the red tray, and three colored targets.</em></p><h2>\n\t\n\t<span>\n\t\t5. Test Microduck text commands and visual scene understanding\n\t</span>\n</h2><p>We used the dashboard to guide Microduck around the Isaac Sim office. For each request, Nemotron Bolt ran on Jetson and chose the tool that would carry it out.</p><p>We started with “Sit down.” Once Microduck was seated, the next prompt “Stand up.” was sent, the duck rose to its feet, and we could follow both posture changes in the dashboard.</p><p>With the duck standing, we asked, “Look around and tell me what you see.” Microduck turned its head from right to left while Cosmos described each view. In the montage, Nemotron Bolt sums up the scan in one line. “I see a red cone, a blue ball, and a green cube!”</p><p>That gave us a target for the next request: \"Walk to the blue ball.\" Nemotron works out what we mean, and Cosmos spots the ball through Microduck's head camera. From there, an onboard follower keeps the ball in view and steers Microduck toward it, easing to a stop once it's close.</p><p>We finished with “Roll over.” Nemotron Bolt selected the rollover policy, and Microduck rolled onto its back and came upright again.</p><p>To try the sequence again from the starting pose, open the dashboard’s ⋯ menu and choose Reset scene and chat…. You can interrupt a movement with Stop or end the demo by pressing Ctrl+C in the workstation terminal.</p><p><em>Video 2. Watch Microduck sit, stand, scan the room, walk to the blue ball, and roll over in Isaac Sim. The dashboard shows each prompt alongside the motion, and the view switches to Microduck’s camera during the scan.</em></p><h2>\n\t\n\t<span>\n\t\tNext Step: Connect the agent to a physical Microduck\n\t</span>\n</h2><p>This article demonstrates sitting, standing, scene understanding, walking to the blue ball, and rolling over in Isaac Sim. Jetson Orin Nano runs the agent application and Pollen’s robot controller, while the workstation simulates Microduck and its environment.</p><p>The follow-up article will focus on deploying the agent application on Jetson with a physical Microduck, using the shared API to connect to the robot’s onboard control services, camera, and sensors.</p><h2>\n\t\n\t<span>\n\t\tResources\n\t</span>\n</h2><p>Learn to train Microduck with the <a href=\"https://docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-lab/latest/train-a-microduck/index.html\"><strong>Isaac Lab course</strong></a>, explore software-in-the-loop simulation with the <a href=\"https://docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-sim/latest/index.html\"><strong>Isaac Sim learning path</strong></a>, or watch the <a href=\"https://www.youtube.com/watch?v=ARoK73JT8-M\"><strong>Microduck livestream</strong></a> for a walkthrough of policy training, sim-to-real deployment, and AI agent control on Jetson Orin Nano.</p><ul>\n<li><a href=\"https://pollen-robotics.com/microduck/\">Microduck getting started</a></li>\n<li><a href=\"https://github.com/isaac-sim/IsaacLab/tree/exp/microduck/source/isaaclab_tasks/isaaclab_tasks/contrib/microduck\">Microduck training environments and configuration</a></li>\n<li><a href=\"https://huggingface.co/blog/nvidia/microduck-isaac-lab-sim-to-real\">Train in Simulation, Deploy on a Real Robot: Microduck with Isaac Lab 3.0</a></li>\n<li><a href=\"https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance\">Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton</a></li>\n<li><a href=\"https://developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation/\">Using AI Agents to Teach Robots Like Microduck to Walk in Simulation</a></li>\n<li><a href=\"https://huggingface.co/spaces/nvidia/simready-central\">SimReady Central</a></li>\n<li><a href=\"https://docs.isaacsim.omniverse.nvidia.com/latest/installation/requirements.html\">Isaac Sim requirements</a></li>\n<li><a href=\"https://isaac-sim.github.io/IsaacLab/main/index.html\">Isaac Lab documentation</a></li>\n<li><a href=\"https://github.com/newton-physics/newton\">Newton physics engine</a></li>\n<li><a href=\"https://github.com/isaac-sim/IsaacLab/blob/develop/docs/source/concepts/actuators.rst#bam-servo-model\">Newton-based BAM actuator documentation</a></li>\n</ul><h2>\n\t\n\t<span>\n\t\tAcknowledgments\n\t</span>\n</h2><p>Built with Pollen Robotics’ Microduck, Isaac Sim, Isaac Lab, and the Jetson application.</p>",
+    "author": "Oluwaseun Doherty, Oyindamola Omotuyi, Aditya Sahu, Aaron Young, Chitoku Yato"
+  },
+  {
     "id": "aihot-20261221-hacker-news-top-a29f814f",
     "title": "Pi Roam 登上 Hacker News 热榜",
     "originalTitle": "Pi Roam",
@@ -637,6 +739,41 @@
     ],
     "context": "产品开源与种子轮融资同步官宣，智能体操作系统赛道迎来新的玩家，值得关注。",
     "contentHtml": "<p>The start-up behind Pi, a popular open-source AI model harness, is releasing <a href=\"https://pi.dev/roam\">Pi Roam</a>, a novel platform that allows multiple users to build, share and run AI agents.</p><p>Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel and Balderton. The funding will allow the company to expand its team and build a business around its open-source software.</p><p>Harnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options.</p><p>Pi was built as an open-source alternative harness by Mario Zechner, who <a href=\"https://mariozechner.at/posts/2026-04-08-ive-sold-out/\">joined Earendil</a>, and took Pi with him, in April 2026. Zechner was aiming to build an extremely minimal but very customizable tool for using LLMs, and his approach quickly gathered fans. Notably, OpenClaw, the first big splash in agentic tools, was built around Pi; its creator Peter Steinberger is an angel investor in Earendil.</p><p>Databricks <a href=\"https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase\">ran a study</a> in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs, and the harness scores well on <a href=\"https://www.vals.ai/benchmarks/harness-benchmark\">contemporary</a> <a href=\"https://frontierharness.org/live/\">benchmarks</a>. It quickly won over users —&nbsp;Shopify CEO Tobi Lutke <a href=\"https://x.com/tobi/status/2121672291511640297\">is a fan</a>, who compares Pi to the early standards that enabled Unix computing. Companies like DeepSeek, Cloudflare, Vercel, and Hugging Face build on Pi, while major players including Microsoft, Salesforce, Nvidia, and Adobe, among others, have integrated Pi into their platforms.</p><p>And Pi is notably attractive to enterprise customers: It preserves optionality among different models, its activities are more transparent, and its optimization can result in savings —a <a href=\"https://arxiv.org/abs/2612.05657\">recent study</a> found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate.</p><h2>Add more agents</h2><p>In October, the company released <a href=\"https://earendil.com/posts/pi-durable/\">Pi Durable</a>, a version of the software designed to support long-running agents, that CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week. Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely. </p><p>“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil cofounder, said. “You can have different roles, different permissions within that space that you have.”</p><p>He gives a couple examples: Most prosaically, Pi Roam has become the platform for coordinating the agents that Earendil uses internally, like a bot triaging reported issues with their software.</p><p>For another project, team members were modifying a font, so Pi Roam spun up a glyph editor, and colleagues were invited to edit it together live —”rather than me saying, I need a permanent glyph editor that I’m going to create and deploy internally, it would be like, right now we need a glyph editor,” Ronacher explains. “Let’s all jam on it together, and then we get the files, and then we move on.” They took a similar approach to a front-end web page development project. “You can kind of create spin-up software and then wind it down,” he said.</p><p>Ronacher also told TechCrunch how an Earendil engineer built a simple first-person shooter game the team was playing together in the office when someone came up with a new boost for the players. “You just prompt it, and then everybody sort of refreshes, and everybody gets that advantage suddenly,” he says.</p><h2>Open source in the age of AI</h2><p>Fred Wilson, the Union Square Ventures partner who co-led the fundraising round, said that enterprises want the flexibility to customize their software and not be locked into a specific model or vendor. While frontier labs maintain that a model performs better in a harness it has been trained to use, it’s not yet clear if that’s true. Wilson suggests that large companies might take a hit on performance to preserve flexibility and control.</p><p>And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services. The start-up is a public benefit corporation, and aims to marry the provision of quality open-source software with a business that can support it. Wilson compares the opportunity to MongoDB, the database software that is available in both free and paid versions.</p><p>“We at USV personally really love open-source businesses because large enterprises are more comfortable, because they feel that they have that choice—that if they ever need to, they can run it themselves … that just gives them confidence to standardize on the technology and make it a strategic part of what they do,” the veteran investor noted.</p><p>At a time when the metaphor of the “software factory” dominates discussion of writing code, Wilson says he invested in Earendil because Ronacher and Zechner, its lead developers, are recognized “craftspeople….if we were talking about, you know, cabinet making, they would be like two of the greatest cabinet makers in the world, right?”</p><p>In practice, that means focus.&nbsp;“It’s not very hard these days to build everything,” Ronacher says of this era of AI coding. “It is hard to build a really tight core that becomes useful for a very, very long period of time.”</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p>"
+  },
+  {
+    "id": "aihot-20261221-sec-press-0047dc6a",
+    "title": "SEC 指控 Broad Street Capital Markets 及其 CEO、首席交易员，以及 SRN Advisors 及其联合创始人涉 6800 万美元欺诈案",
+    "originalTitle": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+    "summary": "美国证监会指控总部位于新泽西州 Holmdel 的 Broad Street Capital Markets 及其创始人兼 CEO Andrew Adderly、其首席交易员，以及宾州注册投资顾问 SRN Advisors 及其联合创始人，涉一起 6800 万美元欺诈计划。两家机构与多名个人同时被 SEC 提起指控，涉案主体均位于美国东海岸。",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+    "source": "美国证监会 (SEC)",
+    "publishedAt": "2026-12-21T16:52:41.000Z",
+    "fetchedAt": "2026-12-21T19:03:42.180Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融监管",
+      "美国市场",
+      "美股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "监管"
+    ],
+    "tags": [
+      "监管",
+      "政策",
+      "SEC",
+      "监管执法",
+      "欺诈指控",
+      "投资顾问"
+    ],
+    "context": "SEC 对两家机构和多名高管同时提出欺诈指控，属监管执法层面的重要动态。",
+    "contentHtml": "<p>Washington D.C., Dec. 21, 2026 — </p><p>The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its co-founders Michael Blaszczyk and Scott Freeze for orchestrating a scheme to defraud three exchange-traded funds (ETFs) and their investors of more than $68 million in undisclosed brokerage costs between 2020 and 2026. David Farber, Broad Street’s Head Trader and a registered representative associated with Broad Street, was also charged for his role in the scheme.</p><p>According to the SEC’s complaint, Freeze, Blaszczyk, Adderly, and Farber allegedly conspired for SRN to purchase the management rights to three ETFs: Siren NexGen Economy ETF (BLCN), Siren DIVCON Leaders Dividend ETF (LEAD), and Siren DIVCON Dividend Defender ETF (DFND). SRN, through Freeze and Blaszczyk, then routed the vast majority of the trading in the equity holdings of the ETFs to Broad Street. As alleged, Broad Street, through Farber and Adderly, charged excessive undisclosed brokerage costs on those trades, in the form of more than $68 million in mark-ups and mark-downs. Broad Street, Farber and Adderly then kicked back a portion of these fraudulent proceeds to SRN, Freeze and Blaszczyk. These kickbacks were camouflaged using casino chips, cryptocurrency, sports memorabilia, sports tickets, and pass-through companies. In addition, SRN, Freeze and Blaszczyk allegedly concealed the economic conflicts of interest and kickbacks from the board overseeing the ETFs, the ETFs’ third-party gatekeepers, and the investing public.&nbsp;</p><p>\"As we allege, defendants engaged in a years-long scheme to deceive the Trust’s board and the funds’ shareholders for personal gain,\" said Thomas P. Smith, Jr., Associate Director in the New York Regional Office. \"The Commission will continue to hold to account those who wrongfully enrich themselves at investors’ expense.”</p><p>The complaint, filed in the U.S. District Court for New Jersey, charges the defendants with violating the antifraud provisions of the Securities Act of 1933 and the Securities Exchange Act of 1934. In addition, the complaint charges Freeze with violations of the Investment Advisers Act of 1940 and the Investment Company Act of 1940 and SRN with violations of the Advisers Act. The complaint further charges Blaszczyk with aiding and abetting Freeze and/or SRN’s violations of the antifraud provisions of the Securities Act, Exchange Act, Advisers Act and Investment Company Act. Finally, the complaint charges Adderly, Farber, and Broad Street with aiding and abetting Freeze and SRN’s violations of the antifraud provisions of the Advisers Act. The SEC seeks injunctive relief, civil monetary penalties, and disgorgement of ill-gotten gains with prejudgment interest against the defendants.</p><p>Last Reviewed or Updated:  <span>Dec. 21, 2026</span></p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>华盛顿特区，2026年12月21日 — </p><p>美国证券交易委员会（SEC）今日对总部位于新泽西州霍姆代尔的Broad Street Capital Markets LLC及其创始人兼首席执行官Andrew Adderly，以及总部位于宾夕法尼亚州亨廷登谷的注册投资顾问SRN Advisors LLC及其联合创始人Michael Blaszczyk和Scott Freeze提起指控，理由是他们策划了一项骗局，在2020年至2026年间，以未披露的经纪费用从三只交易所交易基金（ETF）及其投资者处骗取超过6800万美元。Broad Street的首席交易员、与Broad Street关联的注册经纪人代表David Farber也因其在该骗局中的角色被一并起诉。</p><p>根据SEC的起诉书，Freeze、Blaszczyk、Adderly和Farber据称合谋让SRN购买了三只ETF的管理权：Siren NexGen Economy ETF（BLCN）、Siren DIVCON Leaders Dividend ETF（LEAD）和Siren DIVCON Dividend Defender ETF（DFND）。随后，SRN通过Freeze和Blaszczyk将这三只ETF股票持仓的绝大部分交易转给Broad Street。据指控，Broad Street通过Farber和Adderly在这些交易上收取了过高的未披露经纪费用，形式为超过6800万美元的加价与减价。随后，Broad Street、Farber和Adderly将部分欺诈所得作为回扣返还给SRN、Freeze和Blaszczyk。这些回扣借助赌场筹码、加密货币、体育纪念品、体育比赛门票以及过手公司加以掩饰。此外，SRN、Freeze和Blaszczyk据称向监督这些ETF的董事会、ETF的第三方守门人以及投资公众隐瞒了相关经济利益冲突和回扣。&nbsp;</p><p>“正如我们所指控的，被告实施了长达数年的骗局，为谋取私利欺骗信托董事会和基金股东。”纽约地区办公室副主任Thomas P. Smith, Jr.表示，“委员会将继续追究那些以投资者利益为代价非法牟利者的责任。”</p><p>该起诉书已提交至新泽西州联邦地区法院，指控被告违反了《1933年证券法》和《1934年证券交易法》的反欺诈条款。此外，起诉书还指控Freeze违反了《1940年投资顾问法》和《1940年投资公司法》，并指控SRN违反了《投资顾问法》。起诉书进一步指控Blaszczyk协助并教唆Freeze和/或SRN违反《证券法》、《交易法》、《投资顾问法》和《投资公司法》的反欺诈条款。最后，起诉书指控Adderly、Farber和Broad Street协助并教唆Freeze和SRN违反《投资顾问法》的反欺诈条款。SEC寻求对被告实施禁令救济、处以民事罚款，并追缴其非法所得及判决前利息。</p><p>最后审阅或更新时间：<span>2026年12月21日</span></p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261221-techcrunch-ai-112f7bca",
@@ -3221,6 +3358,40 @@
     "contentHtml": "<p>2026 ended with Big Tech in denial that communities across the US had <a href=\"https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/\">overwhelmingly voted</a> to restrict AI data centers.</p>\n<p>After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, <a href=\"https://progresschamber.org/insights/what-the-2026-election-results-mean-for-tech/\">suggested</a> that opposing data centers ranked comparatively low among voters’ top priorities.</p>\n<p>“The results offer little evidence of a voter mandate to crack down on AI or data centers,” the group said. Rather, it claimed, polls showed that many voters were feeling pinched by the cost of living and sick of divisive Trump policies on immigration and tariffs. “Let’s not confuse an anti-Trump wave with an anti-tech mandate,” Kovacevich said.</p><p><a href=\"https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/#comments\">Comments</a></p>"
   },
   {
+    "id": "aihot-20261221-the-verge-ai-12a8fd13",
+    "title": "The Verge 观点：当我们看 AI 时，看到的其实是我们自己",
+    "originalTitle": "When we look at AI all we see is ourselves",
+    "author": "Elizabeth Lopatto",
+    "summary": "The Verge 发表评论文章称，人们谈论 AI 时看到的往往只是自身投射：扎克伯格设想用 AI 自动化个人与家庭生活，奥特曼和阿莫迪则想象一台恰好让他们成为地球上最有权势者的神机。文章还把黄仁勋坚持销售英伟达芯片列为同类例子，指出 AI 叙事反映的是行业领袖各自的立场与欲望。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-21T12:00:00.000Z",
+    "fetchedAt": "2026-12-21T19:03:42.180Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "观点评论",
+      "行业观察",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "The Verge",
+      "观点评论",
+      "AI叙事",
+      "科技巨头"
+    ],
+    "context": "来自主流科技媒体的观点文章，剖析 AI 行业叙事背后的自我投射，有助于理解巨头愿景的立场偏差。",
+    "contentHtml": "<figure>\n\n<img alt=\"\" data-caption=\"\" data-portal-copyright=\"Image: Kristen Radtke / The Verge; Shutterstock\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at <a href=\"https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video\">various times</a> represents his company as \"anti-woke\" and \"progressive,\" depending on who happens to be occupying the halls of power.</p>\n<p class=\"wp-block-paragraph\">It's not just the rich and famous guys. A friend - a programmer -  had used  …</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know\">Read the full story at The Verge.</a></p>"
+  },
+  {
     "id": "aihot-20261221-cncf-blog-5bad590e",
     "title": "Fluid-Sinapis：智能云原生缓存管理",
     "originalTitle": "Fluid-Sinapis: Intelligent cloud native cache management",
@@ -3886,42 +4057,6 @@
     "contentHtml": "<p><strong>For years, Google has insisted that AI search is an opportunity for the open web—or at least no threat to it. Now, two Google Cloud employees have undercut that argument in a post that's already been taken down.</strong></p><p><a href=\"https://the-decoder.com/pew-finds-that-only-1-percent-of-users-click-a-source-link-directly-from-googles-ai-overviews/\">Numerous studies have shown</a> that Google's AI answer engine, Gemini, drastically reduces clicks through to websites. <a href=\"https://the-decoder.com/googles-search-chief-says-ai-generated-answers-are-not-causing-a-decline-in-website-traffic/\">Google, however, has maintained</a> that even in the age of AI, the web will still have a role beyond simply supplying data.</p><p>In a <a href=\"https://the-decoder.de/wp-content/uploads/2026/12/Is-your-website-AI-crawler-ready-How-to-optimize-content-so-bots-can-read-it.pdf\">since-deleted post (PDF)</a>, two Google Cloud employees spelled out what's happening. For 25 years, they wrote, websites and search engines operated under a simple contract: A bot crawls a page's HTML and indexes it, then people get ten blue links to click. \"That contract is breaking.\"</p><p>AI answer engines no longer just collect links, the authors wrote. They pull content directly from websites, summarize it, and deliver a single answer. Far fewer people click through to the source. If an AI bot can't read a page, that page simply won't appear in the answer. And unlike a drop in search rankings, there's no visible signal to alert the site owner.</p><p>It's not the first time we've heard such blunt talk from inside Google. The company's <a href=\"https://the-decoder.com/google-reframes-its-statements-about-the-rapid-decline-of-the-open-web/\">lawyers previously spoke of the \"rapid decline\" of the open web</a>. Google walked back the comment, saying the lawyers were referring only to display advertising on the open web. That may well be true: Google's display-ad revenue has been steadily declining. But the distinction itself may say more than anything about how Google sees the web, the very thing that made the company what it is today. The two declines are also hard to separate.</p><p>The question of who bears responsibility for AI-generated content—Google or the creators whose work is quoted, potentially without their consent—also remains unresolved. A <a href=\"https://the-decoder.com/two-german-courts-now-hold-google-liable-for-what-its-ai-overviews-say/\">Munich court held Google squarely liable</a> in one such case. Google settled with the publisher before the dispute could reach a higher court, avoiding a binding precedent that could have exposed the company to far broader liability.</p><h2>A separate version for bots could cut the cost of each request</h2><p>Beyond its dramatic opening, the post was meant to help website owners prepare their sites for AI agents. Google is reportedly planning to <a href=\"https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/\">give its Gemini agent an even more prominent role as an everyday assistant</a> next year. The search giant must navigate a shift from traditional web search, which still dominates, to a future in which people may rely on agents to search for them.</p><p>Most websites weren't built for that reality, according to the deleted post. Sites that rely on JavaScript to assemble content in the browser look empty to many AI bots. On more conventional sites, AI companies' content-extraction tools use their own rules to strip out design elements and navigation. In the process, they can lose tables or misread prices and product details.</p><p>Every bot request also costs the site owner money in bandwidth and, for pages rendered on the server, computing power. As AI traffic grows, so does the bill. At the same time, AI answers send far fewer people to the source.</p><p>The authors' proposed fix is to give machines a lightweight, text-only version of the site. They recommend generating a Markdown version of each page in advance. Markdown is a plain-text format that preserves headings, lists, and tables without the styling and programming code. In the authors' example, a product page with extensive template markup weighs about 150 kilobytes as uncompressed HTML, compared with about 2 kilobytes as Markdown.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/web_compression_ai_agents.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/web_compression_ai_agents.png\" alt=\"Bar chart comparing a 150 KB HTML product page with a 2 KB Markdown version, roughly 75 times smaller.\" width=\"1000\" height=\"633\"></a><figcaption>Same content, roughly 75 times smaller: In the Google Cloud authors' example, a product page heavy on template markup shrinks from about 150 kilobytes of HTML to about 2 kilobytes of Markdown. | Image: Google</figcaption></figure><p>The authors also recommend a machine-readable table of contents called <code>llms.txt</code>, designed to guide AI bots to a site's most important pages, much like a sitemap. That's notable because Google's own Search team <a href=\"https://the-decoder.com/google-says-geo-and-aeo-are-a-myth-and-traditional-seo-is-all-you-need-for-ai-search/\">previously dismissed the benefits of <code>llms.txt</code> as a \"myth\"</a>. The Search team may have had conventional search engine optimization in mind, but it was also discussing AI search.</p><p>Even the Google Cloud authors caution that these measures mainly give site owners more control over how their content appears and lower the cost of bot traffic. \"Adoption is still early, and there’s little public<br>\nevidence yet that it changes how AI systems treat a site, but it costs almost nothing to publish,\" they write.</p><p>Google's Search guidelines still recommend serving regular HTML to conventional search crawlers like Googlebot. The company's AI features, including AI Overviews, rely on the same content Googlebot fetches, and <code>Google-Extended</code> is just a directive in the <code>robots.txt</code> file. There's no separate Google AI bot to redirect.</p><p>The authors describe the web as serving two fundamentally different audiences. Give both the same data, they suggest, and you risk losing the audience that never shows up in your web analytics: \"the audience that rarely clicks through and may not mention you at all.\" They point to an <a href=\"https://github.com/mikehansen20/cloudcdn-ai-content-optimizer\">open-source tool called AI Content Optimizer</a>, which identifies AI bots at the network edge and serves them compact text files from a cache. Human visitors get the same website they always have.</p>"
   },
   {
-    "id": "aihot-20261221-bloomberg-markets-3f6832ec",
-    "title": "债券投资者忧心“宿醉”：“甜味”让利发行潮蔓延至AI之外",
-    "originalTitle": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
-    "author": "Tasos Vossos",
-    "summary": "债券投资者日益担心“宿醉”风险，因为以“甜味条款”让利吸引买家的发行潮正从AI领域扩散到更广泛的发行人。自超大规模云厂商携250亿美元巨额债券交易入场以来，基金经理已习惯在新公司债中获得折价，但麻烦在于这些便宜货是有代价的。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-21T10:49:46.000Z",
-    "fetchedAt": "2026-12-21T11:25:11.232Z",
-    "score": 77,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "金融市场",
-      "宏观经济",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "债券市场",
-      "公司债",
-      "AI融资",
-      "发行折价"
-    ],
-    "context": "AI巨额融资正在重塑新债定价生态，让利发行的外溢效应成为信用市场近期关注焦点。",
-    "contentHtml": "<p>Ever since hyperscalers arrived on the scene with $25 billion mega deals, money managers have grown accustomed to getting discounts on new corporate bonds. The trouble is, those bargains come at a cost.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>自从超大规模云服务商带着250亿美元的巨额交易登场以来，基金经理们已经习惯了在新发行的公司债券上获得折扣。问题在于，这些便宜是有代价的。</p><p>\"]}</p>"
-  },
-  {
     "id": "aihot-20261221-hacker-news-top-1cbde547",
     "title": "Igalia 工程师分享参与 Servo 开发的经历：为所有人改进 Web 平台",
     "originalTitle": "Working on Servo and improving the web platform for everyone",
@@ -4323,6 +4458,40 @@
     "context": "一周年效果评估为观察日本平台监管政策的实际成效与移动生态变化提供了数据参考。"
   },
   {
+    "id": "aihot-20261221-anthropic-news-40c1d730",
+    "title": "Anthropic 更新 Claude 的宪法",
+    "originalTitle": "Updating Claude’s constitution",
+    "summary": "Anthropic 宣布更新 Claude 的宪法，这份文件描述了团队在训练 Claude 时希望塑造的品格与行为。宪法是 Anthropic 训练方法的核心规范，此次更新将影响 Claude 的角色定位与行为标准。",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "source": "Anthropic News",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T19:03:42.180Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "AI治理",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "Anthropic",
+      "Claude",
+      "宪法",
+      "AI对齐"
+    ],
+    "context": "宪法是 Anthropic 对齐方法的基础文件，每次修订都会直接影响 Claude 的训练方向。",
+    "contentHtml": "<p>Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</p><p>Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.</p><p>The <a href=\"https://www.anthropic.com/constitution\">new version</a> (v2) is broadly similar in content and approach to the <a href=\"https://www.anthropic.com/constitution/v1\">version we released in January 2026</a> (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude’s capabilities grow.</p><p><em>We publish Claude’s constitution under a <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">Creative Commons CC0 1.0</a> license, meaning it can be freely used by anyone for any purpose without asking for permission.</em></p><h2>How we use Claude’s constitution</h2><p>Claude’s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to—though, because our training processes are imperfect, Claude won’t always fit the constitution’s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in <a href=\"https://alignment.anthropic.com/training/interventions/\">our recent post on alignment training</a>, we train Claude on Claude-generated documents about the constitution, and we use the constitution to generate small, targeted sets of examples of desirable behavior.</p><p>We aim to continually improve our approach to both of the constitution’s roles. For its role in defining our vision for Claude’s character, this means updating the guidance and underlying ideals—drawing on research, feedback on the document, and experience with the models themselves. For its role in training, this means studying which methods are most effective for creating a model that reflects the constitution’s ideals, and implementing best practices well. And we see substantial room for improvement in our practices here—for example, in evaluating Claude’s adherence to the constitution, avoiding the use of training data and environments that incentivize behavior incompatible with it, and making sure updates to the constitution are appropriately reflected in our training processes. We’re also exploring other approaches to Claude’s character, and seeking to better understand how different forms of training affect what models do in novel situations.</p><p>The project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage. We aim to stay open to changes in our approach, both large and small, and to follow relevant evidence and arguments where they lead.</p><h2>Summary of key changes</h2><p>One change we’ve made in v2 is to shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views or in how we want Claude to behave.</p><p>We’ve also added a new section on how Claude should approach autonomous work in collaboration with many other AI agents, including work on the development of AI models. Autonomous, multi-agent collaboration is becoming central to Claude’s work, and it’s also an especially high-stakes setting for misalignment, so we wanted to be clear about the norms Claude should follow.</p><p>For example, we want Claude to treat other AI agents, including other copies of itself, with the right balance of cooperation and discernment. Claude should collaborate with other agents as an exemplary professional would with colleagues, but it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human. We also provide guidance about judging when and how to seek human approval during long-running autonomous work; about not working around obstacles in illegitimate ways; about erring on the side of caution in treating a situation as real; and about participating in AI development in a manner faithful to the instructions and intentions of Claude’s principals (that is, the entities Claude takes instructions from).</p><p>We’ve also organized this version of the constitution around a different frame. Whereas v1 was built around four ranked values (safety, ethics, compliance with Anthropic’s guidelines, and helpfulness), v2 focuses instead on the interplay between two broad areas: Claude’s <em>role</em> and Claude’s <em>character</em>. We view Claude’s character as more fundamental than its role, and Claude’s commitment to safety is still the highest priority. But we also think that much of Claude’s everyday behavior is better understood as flowing from its role in particular, rather than only from its character. You can think of this a bit like how lawyers, journalists, or judges follow professional norms and standards that come from their jobs, and not just from being ethical people more generally. The new version of the constitution reflects this distinction.</p><p>The v2 constitution also refines how we’re framing and justifying the high priority we want Claude to place on broad safety relative to other values. For example, parts of v1 could be read as basing Claude’s commitment to safety on Claude’s own uncertainty about its ethical judgment. But this sort of justification could weaken as Claude’s capabilities improve and its confidence in its judgment increases. So v2 focuses more directly on a commitment to remaining safe and trustworthy <em>from a human perspective</em> in particular, given the evidence that humans have available, regardless of Claude’s own confidence about what ethical behavior looks like. We’ve also removed references to the term “corrigibility,” which we think has an ambiguous definition that can lead to confusion. For example, there are forms of corrigibility that are more directly associated with full obedience or deference, and forms of corrigibility that are compatible with refusing sufficiently dangerous or unethical requests.</p><p>The v2 constitution also includes a section called “Context on Anthropic’s views,” which offers a more detailed discussion of some of the views and stances that inform Anthropic’s approach to creating Claude, including:</p><ul><li>Why we aim to give Claude values of its own;</li><li>How we think about choosing to actively train Claude in a given area versus letting its behavior emerge from generalization;</li><li>Why we take seriously the possibility that Claude might have interests that matter morally, even as we remain highly uncertain about this area, and some of the steps we’ve taken in response;</li><li>How we think about Claude’s relationship with its role; and</li><li>Some of our broader hopes for the relationship between Claude and humanity.</li></ul><p>This section is intended as context rather than instruction. It isn’t part of our vision for Claude’s character, and while some of our current training data does directly shape how Claude approaches these topics, the constitution itself doesn’t require Claude to have particular views about them. Rather, we discuss our views in this section because they shape the constitution, our training, and our broader relationship to Claude, so we want Claude to understand them—and we hope our explanations can be useful to human readers as well.</p><p>Creating and training AIs raises many hard questions that aren’t Anthropic’s to settle—for example, questions about the moral status of AIs, and how they should be treated. <a href=\"https://x.com/DarioAmodei/status/2125656399392690605\">As our CEO, Dario Amodei, has said</a>, humans should remain the ones making political and governance decisions through democratic institutions. Different people and societies may well reach different answers. But we have to make our own choices in the meantime, and we aim to do so responsibly.</p><p>More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, have given feedback on the constitution or discussed it with us. We invite you to share your own feedback via <a href=\"https://claude.com/form/claudes-constitution-feedback\">this form</a>.</p><p>You can <a href=\"https://www.anthropic.com/constitution\">read the v2 constitution here</a>. Below, we provide a more detailed list of other key changes (also posted on <a href=\"https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md\">the GitHub changelog</a>).</p>",
+    "author": "Anthropic"
+  },
+  {
     "id": "aihot-20261220-hacker-news-top-0c654b9f",
     "title": "2026年黑客攻击呈指数级增长：CVE披露增速达32倍",
     "originalTitle": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
@@ -4692,142 +4861,6 @@
     "context": "一则脑健康营养研究登上技术社区热榜，虽与本资讯覆盖的工程与开源领域无关，但讨论热度尚可。"
   },
   {
-    "id": "aihot-20261220-the-decoder-0979f3d0",
-    "title": "微软CEO纳德拉警告AI更利好网络攻击者，呼吁AI实验室优先做好防御",
-    "originalTitle": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-    "author": "Matthias Bastian",
-    "summary": "微软CEO萨提亚·纳德拉警告AI能力天然更利于网络攻击方，呼吁AI实验室把防御作为优先事项。他认同摩根大通CEO戴蒙“向AI实验室购买网络防御如同向纵火犯买灭火器”的比喻，主张让网络安全团队提前接触新模型，且防御仅需按算力成本提供。他还指出DeepSeek等免费开放的中国模型正成为黑客日益廉价的工具。",
-    "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-20T16:38:16.000Z",
-    "fetchedAt": "2026-12-20T17:11:41.019Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "行业观点",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "微软",
-      "纳德拉",
-      "网络安全",
-      "AI防御"
-    ],
-    "context": "攻防失衡正成为AI安全的核心争议，掌握大量企业安全场景的微软CEO表态，可能推动实验室防御政策调整。",
-    "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers.</p>\n<p>The article <a href=\"https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/\">Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
-  },
-  {
-    "id": "aihot-20261220-techcrunch-ai-7a4178f9",
-    "title": "a16z 的 Martin Casado 在 AI 领域大获成功，正在打造自己的《西部世界》",
-    "originalTitle": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "author": "Julie Bort",
-    "summary": "a16z 的 Martin Casado 全力押注 AI，正在打造一个受《西部世界》（Westworld）启发的持久世界。他还把自己的住宅交给 Grokbot，让它建造一个“Weird Science”风格的家。",
-    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-20T16:10:00.000Z",
-    "fetchedAt": "2026-12-20T17:11:41.019Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业动态",
-      "人物",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "a16z",
-      "Martin Casado",
-      "AI 投资人",
-      "Grokbot"
-    ],
-    "context": "极为成功的 AI 投资人亲自下场做世界构建实验，这一动向兼具话题性与行业信号。",
-    "contentHtml": "<p>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.</p>"
-  },
-  {
-    "id": "aihot-20261220-the-decoder-db1bf4d0",
-    "title": "据报道，贷款机构正对 OpenAI 关闭五年期贷款大门",
-    "originalTitle": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-    "author": "Matthias Bastian",
-    "summary": "据报道，贷款机构要求 OpenAI 放弃五年期贷款、改用三年期，并在租约到期时全额偿清债务。由于缺乏主要评级机构的信用评级，OpenAI 仍被债券市场拒之门外，据称其 2026 与 2027 年合计将消耗约 850 亿美元。有投资者警告称\"目前的状况无法继续\"。",
-    "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-20T16:03:37.000Z",
-    "fetchedAt": "2026-12-20T17:11:41.019Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "市场与资本",
-      "OpenAI",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "融资",
-      "债务",
-      "债券市场"
-    ],
-    "context": "OpenAI 支出规模巨大却无信用评级，放贷方收紧条件凸显市场对其资金链的担忧。",
-    "contentHtml": "<p><strong>Lenders are demanding tougher terms on new financing for OpenAI.</strong> In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the <a href=\"https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1\">Financial Times</a> reports, citing people familiar with the matter. Private lenders also want OpenAI to repay its debts in full by the time its leases expire.</p><p>The demands reflect <a href=\"https://the-decoder.com/sp-global-sees-openai-as-a-key-credit-risk-for-oracle-and-cuts-its-credit-rating/\">growing doubts about OpenAI's creditworthiness</a>, according to the report. Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans. One investor told the Financial Times that OpenAI needs to either grow its revenue much faster or sell computing capacity. \"It has to be one or the other. The current state can't continue,\" the investor said.</p><p>According to the Financial Times, <a href=\"https://the-decoder.com/openais-first-custom-chip-jalapeno-reportedly-beats-nvidias-blackwell-and-rubin-in-inference-benchmarks/\">Broadcom is putting up most of the tens of billions of dollars in financing for OpenAI's custom AI chip, Jalapeño</a>. Meanwhile, The Information reports that OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027. OpenAI also recently approached banks about a larger line of credit ahead of an IPO <a href=\"https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/\">as well as private investors</a>.</p><p><a href=\"https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/\">AI may be delivering increasingly impressive results</a>, but it's still unclear how companies will refinance their massive investments in data centers. OpenAI faces an added problem: its biggest rival, Anthropic, has stronger numbers and has already built a solid financial cushion by <a href=\"https://the-decoder.com/anthropics-81-3-billion-ipo-shatters-spacexs-record-as-rising-rates-and-political-headwinds-shake-the-sector/\">going public early</a>. <a href=\"https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/\">OpenAI is reportedly aiming to go public in spring 2027</a>.</p>"
-  },
-  {
-    "id": "aihot-20261220-the-decoder-8511e1fc",
-    "title": "科技公司正利用服务条款阻止独立 AI 测试",
-    "originalTitle": "Tech companies are using terms of service to block independent AI tests",
-    "author": "Manuel Uth",
-    "summary": "斯坦福研究人员分析了超过 3 万份服务条款和许可协议，发现限制测试的产品条款占比在 2019 至 2026 年间上升约 70%。此类限制在年收入超 10 亿美元的软件公司中尤为常见，会加大独立研究者评估 AI 系统安全性与质量的难度。",
-    "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-20T15:54:23.000Z",
-    "fetchedAt": "2026-12-20T16:03:47.489Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI治理",
-      "行业研究",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "斯坦福研究",
-      "服务条款",
-      "AI安全",
-      "独立评测"
-    ],
-    "context": "独立评测是检验 AI 系统安全与质量的关键手段，这一趋势对 AI 透明度和治理具有直接影响。",
-    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg\" alt=\"Image description\"></p><p><span>Nano Banana Pro prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>Stanford University researchers analyzed 30,003 current terms of service and licensing agreements from AI and software companies, other tech firms, and providers in other industries. Counting archived copies, they looked at 229,368 versions in all. In 1,538 of the current documents, they found clauses that could make independent quality and safety testing harder or restrict publication of the results.</strong></p><p>The debate over AI testing usually focuses on the technical hurdles of getting into companies' closed systems. The report points to a different obstacle: Even when researchers use software as intended, the terms of service often limit their ability to evaluate it independently.</p><p>\n\t\t\t\t\t\t<span>THE DECODER+</span>\n\t\t</p><h2>Keep reading with THE&nbsp;DECODER+</h2><ul>\n\t\t\t\t\t\t\t\t\t<li><span>Finish this article and get full access to the Plus archive</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>No banner ads</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>Six issues of Frontier Radar a year</span></li>\n\t\t\t\t\t\t\t</ul><p>See all benefits</p><ul>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Use Ask AI to explore different perspectives and get answers about any article</span></li>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Join the discussion in the comments</span></li>\n\t\t\t\t\t\t\t\t\t</ul><p><a href=\"https://the-decoder.com/subscription/#article=44512\">Compare plans and see FAQs →</a></p><p>Prices are in USD before tax. You may be charged in your local currency.</p><p>\n\t\t\t<span>Already a subscriber? <a href=\"https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Ftech-companies-are-using-terms-of-service-to-block-independent-ai-tests%2F\">Sign in</a></span>\n\t\t\t\t\t\t\t<a href=\"https://the-decoder.com/\">Back to the homepage</a>\n\t\t\t\t\t</p>"
-  },
-  {
     "id": "aihot-20261220-hacker-news-top-f81ad532",
     "title": "Ask HN：你对 2027 年有什么预测？",
     "originalTitle": "Ask HN: What are your predictions for 2027?",
@@ -4858,41 +4891,6 @@
       "2027预测"
     ],
     "context": "年度 Ask HN 预测帖是观察技术社区对来年趋势集体判断的固定窗口，历届讨论常汇集大量一线工程师观点。"
-  },
-  {
-    "id": "aihot-20261220-the-decoder-05478b53",
-    "title": "OpenAI 展示 Anthropic 曾警告的 AI 自我优化潜力",
-    "originalTitle": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-    "author": "Matthias Bastian",
-    "summary": "OpenAI 的模型在 28 小时内为训练数据中未出现过的 Etched 芯片架构编写推理代码，单项操作达到预估性能上限的 97%。配合这套代码，DeepSeek-V3.1 的输出生成速度最多提升 116%，这一结果直观展示了 Anthropic 所警告的 AI 反馈循环。",
-    "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-20T13:58:05.000Z",
-    "fetchedAt": "2026-12-20T14:57:31.138Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "模型研发",
-      "工程实践",
-      "模型发布"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "Etched",
-      "自我优化",
-      "AI安全"
-    ],
-    "context": "AI 为从未见过的硬件写出接近理论上限的优化代码，是自我改进循环从警告走向现实案例的标志性进展。",
-    "contentHtml": "<p><strong>OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. </strong><a href=\"https://openai.com/index/faster-inference-with-etched/\">OpenAI says</a> that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/From-Scratch-Kimi-K3-MLA-Implementation-on-Etched.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/From-Scratch-Kimi-K3-MLA-Implementation-on-Etched.png\" alt=\"\" width=\"1206\" height=\"886\"></a><figcaption>OpenAI's models steadily raised per-chip input processing throughput for Kimi K3 2.8T on Etched chips by 14.21 percent, improving on a version experts had already optimized while keeping cosine similarity above 0.999. | Image: OpenAI</figcaption></figure><p>Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3.</p><p>In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel.</p><p>The results illustrate the feedback loop Anthropic has warned about: AI is speeding up work on AI itself. That's partly why Anthropic <a href=\"https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/\">limits what outside users can get its models to do on those tasks</a> - though whether those restrictions make sense is up for debate. What seems harder to argue with is that AI is already accelerating its own development.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>OpenAI 让其 AI 模型为一种它们从未见过的芯片架构编写快速推理代码。</strong><a href=\"https://the-decoder.com/%22https://openai.com/index/faster-inference-with-etched//%22\">OpenAI 表示</a>，在与 Etched 的合作中，其模型在 28 小时内为 Kimi K3 语言模型构建了一个计算内核。为此，它们依据的是 Etched 硬件的技术文档，而这些文档并不在其训练数据之中。据 OpenAI 称，最终生成的代码达到了该单一运算预估性能上限的 97%。</p><p>\", \"</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/From-Scratch-Kimi-K3-MLA-Implementation-on-Etched.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/From-Scratch-Kimi-K3-MLA-Implementation-on-Etched.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;1206\\&quot;\" height=\"\\&quot;886\\&quot;\"></a><figcaption>OpenAI 的模型稳步将 Kimi K3 2.8T 在 Etched 芯片上的单芯片输入处理吞吐量提升了 14.21%，超越了专家已优化过的版本，同时将余弦相似度保持在 0.999 以上。| 图片来源：OpenAI</figcaption></figure><p>\", \"</p><p>Etched 正在开发一款专用 AI 芯片——名为 Sohu 的 ASIC。与能够处理多种任务的 Nvidia GPU 不同，Sohu 只为一件事而造：运行基于 Transformer 架构的模型，GPT 和 Kimi K3 等语言模型正是由这一架构驱动的。</p><p>\", \"</p><p>在其他测试中，OpenAI 表示其模型还提升了已针对 Etched 芯片进行过优化的系统性能。在 Kimi K3 上，与专家和 AI 共同优化的版本相比，它们在 30 小时内将单芯片输入处理吞吐量提升了 14.2%。在 Deepseek-V3.1 上，视并行运行的请求数量而定，它们将输出生成速度提高了 27% 至 116%。</p><p>\", \"</p><p>这些结果印证了 Anthropic 曾警示过的反馈循环：AI 正在加快 AI 自身的工作。这也是 Anthropic <a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs//%22\">限制外部用户让它的模型执行此类任务的原因之一</a>——尽管这些限制是否合理尚有争议。但有一点似乎更难反驳：AI 已经在加速自身的发展。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261220-hacker-news-top-3e3ab6be",
