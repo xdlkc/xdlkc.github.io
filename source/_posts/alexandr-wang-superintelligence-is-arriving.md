@@ -11,6 +11,9 @@ tags:
   - 超级智能
 categories:
   - 翻译
+audio: /uploads/alexandr-wang-superintelligence-is-arriving/audio.mp3
+audio_mode: podcast
+audio_duration: "07:53"
 ---
 
 中文翻译｜原作者 [Alexandr Wang](https://x.com/alexandr_wang)
