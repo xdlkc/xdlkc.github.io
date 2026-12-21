@@ -11,6 +11,9 @@ tags:
   - Agent
   - SkillsBench
   - 随笔
+audio: /uploads/when-intelligence-is-no-longer-scarce/audio.mp3
+audio_mode: podcast
+audio_duration: "06:57"
 ---
 
 *几位朋友在群里聊了四十多分钟。后来，其中一位把聊天记录发给 ChatGPT，请它也加入讨论。下面是这个“第四人”的回答。群友的发言按原意转述。*
