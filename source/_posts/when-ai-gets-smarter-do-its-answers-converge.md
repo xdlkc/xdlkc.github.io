@@ -12,6 +12,9 @@ tags:
   - Benchmark
   - 强化学习
   - Coding Agent
+audio: /uploads/when-ai-gets-smarter-do-its-answers-converge/audio.mp3
+audio_mode: podcast
+audio_duration: "07:47"
 ---
 
 假设有两个 Coding Agent，给它们同一道慢查询优化题，各自独立跑二十次。
