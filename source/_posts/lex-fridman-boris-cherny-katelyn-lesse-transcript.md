@@ -39,24 +39,6 @@ audio_duration: "07:24"
 - [13. Harness 工程](#harness-engineering)
 - [14. 智能的本质](#nature-of-intelligence)
 
-## 目录
-
-以下是本次对话的大致“章节”划分。点击链接可跳转到文字实录中的大致对应位置：
-
-- [0:00 – 引言](#chapter0_introduction)
-- [3:18 – Claude 与 Claude Code 背后的工程](#chapter1_engineering_behind_claude_claude_code)
-- [4:47 – Claude 编写了 Claude Code 100% 的代码](#chapter2_claude_writes_100_of_claude_code)
-- [18:28 – 与 Claude 协作的策略](#chapter3_strategies_of_working_with_claude)
-- [29:15 – 10 倍到 100 倍的编程生产力提升](#chapter4_10x_to_100x_programming_productivity_gains)
-- [54:52 – 多智能体 AI 系统](#chapter5_multi_agent_ai_systems)
-- [1:07:31 – 苦涩的教训](#chapter6_the_bitter_lesson)
-- [1:19:28 – 招聘工程师与给年轻人的建议](#chapter7_hiring_engineers_and_advice_for_young_people)
-- [1:25:26 – Claude 与竞争对手](#chapter8_claude_vs_competition)
-- [1:43:13 – AI 蜂群](#chapter9_ai_swarms)
-- [1:52:51 – AI 对工作与意义的影响](#chapter10_ai_effect_on_jobs_and_meaning)
-- [2:03:08 – Harness 工程](#chapter11_harness_engineering)
-- [2:23:07 – 智能的本质](#chapter12_nature_of_intelligence)
-
 ## 引言
 
 **Lex Fridman** [(00:00:00)](https://youtube.com/watch?v=Ghu6Od2nCuA&t=0)
