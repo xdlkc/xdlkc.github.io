@@ -17,6 +17,9 @@ original_url: https://x.com/Khazix0918/status/2130869392066126206
 original_title: "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。"
 canonical_original: true
 cover: /uploads/khazix-agent-dispatch-skill/cover-3_2130868569420476416.jpg
+audio: /uploads/khazix-agent-dispatch-skill/audio.mp3
+audio_mode: podcast
+audio_duration: "06:55"
 ---
 
 ![](/uploads/khazix-agent-dispatch-skill/cover-3_2130868569420476416.jpg)

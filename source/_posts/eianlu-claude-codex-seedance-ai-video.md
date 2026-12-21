@@ -16,6 +16,9 @@ original_url: https://x.com/EianLu/status/2118317430665613741
 original_title: "Claude code/Codex+Seedance AI视频：从一个想法到成片的全流程"
 canonical_original: true
 cover: /uploads/eianlu-claude-codex-seedance-ai-video/cover-3_2118305515495424000.jpg
+audio: /uploads/eianlu-claude-codex-seedance-ai-video/audio.mp3
+audio_mode: podcast
+audio_duration: "06:59"
 ---
 
 ![](/uploads/eianlu-claude-codex-seedance-ai-video/cover-3_2118305515495424000.jpg)

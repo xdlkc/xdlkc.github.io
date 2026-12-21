@@ -15,6 +15,9 @@ original_url: https://x.com/Khazix0918/status/2125803873575284892
 original_title: "分享一个我觉得每个人都该试试的Prompt，帮你设计出人生的意义。"
 canonical_original: true
 cover: /uploads/khazix-life-meaning-prompt/cover-3_2125801961907998720.jpg
+audio: /uploads/khazix-life-meaning-prompt/audio.mp3
+audio_mode: podcast
+audio_duration: "07:30"
 ---
 
 人生的意义，一直是一个永恒的命题，特别是在AI时代。
