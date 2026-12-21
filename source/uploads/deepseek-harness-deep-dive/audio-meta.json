@@ -8,5 +8,13 @@
   "chunks": 1,
   "duration_ms": 409536,
   "duration": "06:50",
-  "cache_hash": "6f75c0c3dc9a6789"
+  "cache_hash": "6f75c0c3dc9a6789",
+  "highlights": [
+    "运行时与持久事实双内核咬合：Cordis 运行时内核管理可热更新与销毁的插件、服务与 Fiber 生命周期，Session Event Log 事实内核记录不可篡改的交互事件并派生所有模型上下文与 UI 投影。",
+    "Profile 与 Bundle 构成可追踪装配语言：依托稳定行 ID、有序浅层 Patch 与条件插件树复用同一底座组装 Web 与 Headless 形态，热更新时仅局部重绑变更节点而非全量重启。",
+    "Agent Scope 统一可见性与清理所有权：作用域不仅隔离当前 Agent 可见的工具与系统提示词片段，还将事件监听、服务与子任务绑定为同源 Effect，随作用域销毁自动释放。",
+    "薄策略 Loop 与并发工具确定性提交：Agent Loop 将提示词组装、请求头快照（request/header）与工具执行解耦；多工具可并行运行，但结果严格按模型调用顺序写入日志以保证重放一致。",
+    "持续收敛单一权威计算点的演进纪律：从 12,293 次提交可见，团队先后砍掉瞬态事件镜像、撤回上线当天的客户端领域折叠并收回 Host 单点投影，始终围绕“状态归谁拥有”裁剪多余抽象。"
+  ],
+  "highlights_source": "agy:gemini-4-carbon-high"
 }

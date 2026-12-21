@@ -11,7 +11,8 @@
     "new": "hexo new",
     "test": "jest tests/",
     "news:digest": "node tools/generate-news-digest.js",
-    "audio:generate": "python3 tools/generate_audio.py"
+    "audio:generate": "python3 tools/generate_audio.py",
+    "audio:highlights": "python3 tools/generate_audio.py --highlights-only"
   },
   "jest": {
     "modulePathIgnorePatterns": ["<rootDir>/tmp/news-sync-worktree/"]

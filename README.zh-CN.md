@@ -89,7 +89,7 @@ npx hexo clean         # 或：npm run clean
 
 同步完成后执行 `npx hexo generate` 重新生成站点即可。
 
-### 本地生成文章音频（`tools/generate_audio.py`）
+### 本地生成文章音频与 `agy + Carbon` 核心要点（`tools/generate_audio.py`）
 
 通过环境变量或根目录 `.env` 中的 `MINIMAX_API_KEY`（或 `MINIMAX_TOKEN`，可选 `MINIMAX_API_HOST`），生成 `source/uploads/<slug>/` 下的 `audio.mp3`、`audio-script.txt` 与 `audio-meta.json` 并回写文章 front-matter：
 
@@ -97,7 +97,17 @@ npx hexo clean         # 或：npm run clean
 npm run audio:generate -- source/_posts/your-slug.md
 ```
 
-支持 `--mode podcast|full`、`--voice-id`、`--tts-model`、`--llm-model`、`--speed`、`--regenerate-script` 与 `--force`。
+音频抽屉中的「核心要点速览」（`audio-meta.json` 的 `highlights`）默认优先调用本机已登录的 **Antigravity CLI（`agy`）+ `Gemini 4 Carbon`（`gemini-4-carbon-high`）** 通过 `--json-schema` 提炼 5 条 `「核心命题：机制取舍与论据」` 结构化要点（在无 `agy` 的云端 CI 环境则自动回退至 MiniMax LLM 生成）。也可在不重新合成 MP3 的情况下单独用 `agy + Carbon` 生成或刷新核心要点：
+
+```bash
+# 单篇文章生成 / 刷新核心要点（无需 MINIMAX_API_KEY）
+npm run audio:highlights -- source/_posts/your-slug.md --highlights-provider agy --agy-model carbon --force
+
+# 批量刷新全站所有已配音频文章的核心要点
+npm run audio:highlights -- --all --highlights-provider agy --agy-model carbon --force
+```
+
+支持 `--mode podcast|full`、`--highlights-provider auto|agy|minimax|none`、`--agy-model carbon|gemini-4-carbon-high|gemini-4-carbon-medium`、`--highlights-only`、`--regenerate-highlights`、`--voice-id`、`--tts-model`、`--llm-model`、`--speed`、`--regenerate-script` 与 `--force`。
 
 ### 新闻摘要自动化
 

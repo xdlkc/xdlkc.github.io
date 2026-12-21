@@ -71,15 +71,18 @@ For example:
 
 After syncing, regenerate the static site with `npx hexo generate`.
 
-### Audio Narration Generation (`tools/generate_audio.py`)
+### Audio Narration & `agy + Carbon` Core Takeaways (`tools/generate_audio.py`)
 
-Generate `audio.mp3`, `audio-script.txt`, and `audio-meta.json` under `source/uploads/<slug>/` using MiniMax APIs (`MINIMAX_API_KEY` or `MINIMAX_TOKEN` in environment or `.env`):
+Generate `audio.mp3`, `audio-script.txt`, and `audio-meta.json` under `source/uploads/<slug>/` using MiniMax APIs (`MINIMAX_API_KEY` or `MINIMAX_TOKEN` in environment or `.env`), while automatically preferring local **Antigravity CLI (`agy`) + `Gemini 4 Carbon` (`gemini-4-carbon-high`)** with `--json-schema` to distill the 5 structured `highlights` shown in the player's Core Takeaways tab (falling back to MiniMax LLM in CI):
 
 ```bash
 npm run audio:generate -- source/_posts/your-slug.md
+
+# Generate or refresh only `highlights` in audio-meta.json via agy + Carbon (no TTS regeneration):
+npm run audio:highlights -- source/_posts/your-slug.md --highlights-provider agy --agy-model carbon --force
 ```
 
-Supports `--mode podcast|full`, `--voice-id`, `--tts-model`, `--llm-model`, `--speed`, `--regenerate-script`, and `--force`.
+Supports `--mode podcast|full`, `--highlights-provider auto|agy|minimax|none`, `--agy-model`, `--highlights-only`, `--all`, `--regenerate-highlights`, `--voice-id`, `--tts-model`, `--llm-model`, `--speed`, `--regenerate-script`, and `--force`.
 
 ### News Digest Automation
 

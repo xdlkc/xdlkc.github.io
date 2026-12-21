@@ -25,25 +25,84 @@ function formatSeconds(sec) {
   return `${mm}:${ss}`;
 }
 
+const CONVERSATIONAL_FILLER_RE =
+  /^(?:嗨[，,！!]|你好[，,！!]|欢迎收听|今天咱们|今天带大家|先\s*imagine|先想象一下|想象一下|那你可能会问|你可能会问|这事儿到底|好玩的地方就在|你想想看|如果答案是|有人会本能地|更扎心的是|先别被|最后一句话|好了[，,]|今天的分享就到|下期再见)|去\s*GitHub\s*搜/i;
+
+function splitHighlightLead(rawPoint) {
+  if (rawPoint && typeof rawPoint === 'object') {
+    const lead = String(rawPoint.lead || rawPoint.title || '').trim();
+    const body = String(rawPoint.body || rawPoint.detail || rawPoint.text || '').trim();
+    const raw = lead && body ? `${lead}：${body}` : (body || lead);
+    return { lead, body: body || raw, raw };
+  }
+
+  const raw = String(rawPoint || '').trim();
+  if (!raw) return { lead: '', body: '', raw: '' };
+
+  const match = /^([^：:。！？!?\n]{2,32})[：:]\s*(.+)$/.exec(raw);
+  if (match && match[2].trim().length >= 12) {
+    return {
+      lead: match[1].trim(),
+      body: match[2].trim(),
+      raw
+    };
+  }
+  return { lead: '', body: raw, raw };
+}
+
 function deriveHighlightsFromParagraphs(paragraphs) {
   if (!Array.isArray(paragraphs) || paragraphs.length === 0) return [];
+
+  // Exclude opening greeting and closing sign-off paragraphs when enough paragraphs exist
+  const slice = paragraphs.length >= 6
+    ? paragraphs.slice(1, -1)
+    : paragraphs;
+
   const candidates = [];
-  for (const p of paragraphs) {
-    const firstSentence = String(p.text || '')
-      .split(/(?<=[。！？!?])/)[0]
-      .trim();
-    if (firstSentence.length >= 18 && firstSentence.length <= 110) {
-      candidates.push(firstSentence);
+  for (const p of slice) {
+    const sentences = String(p.text || '')
+      .split(/(?<=[。！？!?])/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+
+    // Pick the most substantive declarative sentence in the paragraph
+    let best = '';
+    for (const sent of sentences) {
+      if (sent.length < 24 || sent.length > 125) continue;
+      if (/[？?]$/.test(sent)) continue;
+      if (CONVERSATIONAL_FILLER_RE.test(sent)) continue;
+      if (sent.length > best.length) {
+        best = sent;
+      }
+    }
+    if (best) candidates.push(best);
+  }
+
+  // Fallback if strict filtering left nothing
+  if (candidates.length === 0) {
+    for (const p of paragraphs) {
+      const firstSentence = String(p.text || '')
+        .split(/(?<=[。！？!?])/)[0]
+        .trim();
+      if (firstSentence.length >= 18 && firstSentence.length <= 120 && !CONVERSATIONAL_FILLER_RE.test(firstSentence)) {
+        candidates.push(firstSentence);
+      }
     }
   }
-  if (candidates.length <= 4) return candidates;
-  const step = (candidates.length - 1) / 3;
-  return [
-    candidates[0],
-    candidates[Math.round(step)],
-    candidates[Math.round(step * 2)],
-    candidates[candidates.length - 1]
-  ];
+
+  if (candidates.length <= 5) return candidates;
+  const targetCount = 5;
+  const step = (candidates.length - 1) / (targetCount - 1);
+  const picked = [];
+  const seen = new Set();
+  for (let i = 0; i < targetCount; i += 1) {
+    const item = candidates[Math.round(i * step)];
+    if (item && !seen.has(item)) {
+      seen.add(item);
+      picked.push(item);
+    }
+  }
+  return picked;
 }
 
 function resolvePostAudioData(page, { rootDir = path.join(__dirname, '..', '..') } = {}) {
@@ -99,9 +158,13 @@ function resolvePostAudioData(page, { rootDir = path.join(__dirname, '..', '..')
     };
   });
 
-  const highlights = Array.isArray(meta.highlights) && meta.highlights.length > 0
+  const rawHighlights = Array.isArray(meta.highlights) && meta.highlights.length > 0
     ? meta.highlights
     : deriveHighlightsFromParagraphs(paragraphs);
+  const highlightItems = rawHighlights
+    .map(splitHighlightLead)
+    .filter((item) => Boolean(item.raw));
+  const highlights = highlightItems.map((item) => item.raw);
 
   return {
     mode: page.audio_mode || meta.mode || 'podcast',
@@ -109,8 +172,10 @@ function resolvePostAudioData(page, { rootDir = path.join(__dirname, '..', '..')
     totalSeconds,
     voiceId: meta.voice_id || 'presenter_male',
     ttsModel: meta.tts_model || 'speech-2.8-hd',
+    highlightsSource: meta.highlights_source || '',
     paragraphs,
-    highlights
+    highlights,
+    highlightItems
   };
 }
 
@@ -171,6 +236,7 @@ if (typeof hexo !== 'undefined' && hexo.extend && hexo.extend.filter) {
 module.exports = {
   parseDurationToSeconds,
   formatSeconds,
+  splitHighlightLead,
   deriveHighlightsFromParagraphs,
   resolvePostAudioData
 };

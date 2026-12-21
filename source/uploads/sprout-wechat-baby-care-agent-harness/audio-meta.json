@@ -8,5 +8,13 @@
   "chunks": 1,
   "duration_ms": 434124,
   "duration": "07:14",
-  "cache_hash": "97f2cdb000e4bc23"
+  "cache_hash": "97f2cdb000e4bc23",
+  "highlights": [
+    "日常离线秒记与无状态 AI 容器彻底解耦：喂奶、睡眠与生长曲线等高频记录先落本机并与 PostgreSQL 17 原子合并，零依赖 AI 服务存活；助手与管理面收敛为单一小于 30MB 的无状态 Rust 二进制。",
+    "上游原生双协议直连与前后端四事件瘦流：Rust Harness 原生直连 OpenAI/Anthropic 官方接口并完整回传思考签名块，向小程序仅下发轻量 SSE 事件，兼顾微信域名白名单限制、弱网单连接与提议确认分离。",
+    "两阶段渐进式 Skill 披露与中文流式脱敏：首轮仅注入技能 YAML 索引，命中场景再按需调取正文与内置月子餐词典以压缩首字延迟；双通道流式缓冲按中文标点切块并实时拦截跨分片敏感密钥。",
+    "数据库层强制 RLS 与开源三层配置隔离：全表启用 FORCE ROW LEVEL SECURITY 与 SECURITY DEFINER RPC 杜绝多家庭串户，并将小程序锚点、宿主机环境变量与 AES-256-GCM 加密模型密钥严格分层。",
+    "面向 iOS 微信真机的三项关键工程修正：绕过 wx.canIUse 对分块传输的假阴性直连流式接口、修复全局 button 宽度重置引发的网格图片 0×0 塌缩，以及实时重算滚动后 Canvas 生长曲线的触控坐标。"
+  ],
+  "highlights_source": "agy:gemini-4-carbon-high"
 }

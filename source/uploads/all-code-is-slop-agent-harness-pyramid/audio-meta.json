@@ -8,5 +8,13 @@
   "chunks": 1,
   "duration_ms": 394956,
   "duration": "06:35",
-  "cache_hash": "66825bc07b893c4a"
+  "cache_hash": "66825bc07b893c4a",
+  "highlights": [
+    "自然语言规则的结构性失效：随着 AGENTS.md 膨胀，注意力稀释、作用域模糊与零编译期阻断力会导致模型遗忘规则或过度旋转，必须用确定性工具链替代口头叮嘱。",
+    "信任与成本倒金字塔（Poteto Pyramid）：工程约束应优先上推至零边际 Token 成本的 API 形态收敛与静态编译检查，其次才是运行时自动化验证，最后才动用自然语言规范与人工审查。",
+    "代码库即最大隐式少样本上下文：高并发 PR 下现存坏模式会被后续 Agent 指数级复制；Grok Bot 通过自研 Dune 框架封杀业务层 useEffect，并用目录加静态依赖图锁死 Electron 进程边界。",
+    "禁掉 99% 注释以关闭免责逃生舱：编码 Agent 常靠冗长注释为 setTimeout 等临时补丁辩解；取消注释通道并改用带修复指引的教学型 Linter 报错，可强制模型执行根因修复。",
+    "验证经济学反转与内外循环铁律：将约 70% Token 预算投向 CDP 闭环、Bombadil 属性测试、TLA+ 与 Lean 证据链，先把单次内循环硬化到高可靠，再开启全自动外循环编排以避免误差复利坍缩。"
+  ],
+  "highlights_source": "agy:gemini-4-carbon-high"
 }

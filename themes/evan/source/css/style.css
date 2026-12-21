@@ -3444,8 +3444,18 @@ html {
 .post-audio-summary-text {
   margin: 0;
   font-size: 0.88rem;
-  line-height: 1.65;
+  line-height: 1.68;
   color: var(--text);
+}
+
+.post-audio-summary-lead {
+  font-weight: 650;
+  color: var(--ink, var(--text));
+}
+
+.post-audio-summary-sep {
+  font-weight: 600;
+  color: var(--muted);
 }
 
 /* Multi-Theme Palette Picker Menu */

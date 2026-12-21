@@ -68,9 +68,17 @@ canonical_original: true
 ### 资源与语音注意事项
 
 1. **图片资源**：文章引用的本地图片统一放在 `source/uploads/<slug>/<filename>`，Markdown 中使用绝对路径 `![alt](/uploads/<slug>/<filename>)`。
-2. **AI 语音导读**：
+2. **AI 语音导读与「核心要点速览」（`agy + Carbon`）**：
    - **默认开启**：**不要**给普通转载文章加 `skip_audio: true`（除非用户明确要求不生成音频）。推送到 `master` 后，GitHub Actions 中的 `tools/auto_generate_audio.py` 会自动调用 MiniMax 生成播客导读 MP3 并回写 `audio` / `audio_mode` / `audio_duration`。
-   - 若本机已配置 `MINIMAX_API_KEY` 且用户希望本地立即生成音频，可运行：`npm run audio:generate -- source/_posts/<slug>.md`。
+   - **核心要点速览（`highlights`）优先由 `agy` + `Gemini 4 Carbon` 生成**：
+     - 本机装有并已登录 `agy` CLI 时，`publish_article.py` 与 `generate_audio.py` 会默认调用无头模式 `agy -p ... --model gemini-4-carbon-high --output-format json --json-schema ...`，将 5 条 `「核心命题：机制取舍与论据」` 结构化要点写入 `source/uploads/<slug>/audio-meta.json`（GitHub Actions 后续合成 MP3 时会自动保留该 `highlights`）。
+     - 单独用 `agy + Carbon` 生成或强制刷新某篇（或全部）音频文章的核心要点（无需重跑 TTS）：
+       ```bash
+       npm run audio:highlights -- source/_posts/<slug>.md --highlights-provider agy --agy-model carbon --force
+       # 或批量刷新全部带音频文章：
+       npm run audio:highlights -- --all --highlights-provider agy --agy-model carbon --force
+       ```
+   - 若本机已配置 `MINIMAX_API_KEY` 且希望本地一次生成音频 + 核心要点，可运行：`npm run audio:generate -- source/_posts/<slug>.md`。
 
 ---
 
@@ -83,5 +91,5 @@ canonical_original: true
 npx hexo generate
 
 # 2. 若修改了主题模板、Helper 或脚本，运行回归测试
-node --test tests/repost-support.test.js tests/article-layout.test.js tests/lang-toggle.test.js
+node --test tests/repost-support.test.js tests/audio-highlights.test.js tests/article-layout.test.js tests/lang-toggle.test.js
 ```

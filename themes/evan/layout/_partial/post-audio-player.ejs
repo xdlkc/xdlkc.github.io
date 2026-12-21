@@ -193,6 +193,16 @@
         <% } %>
 
         <% if (highlights.length > 0) { %>
+          <% const highlightItems = (audioData && Array.isArray(audioData.highlightItems) && audioData.highlightItems.length === highlights.length)
+            ? audioData.highlightItems
+            : highlights.map(function(rawPoint) {
+                const raw = String(rawPoint || '').trim();
+                const m = /^([^：:。！？!?\n]{2,32})[：:]\s*(.+)$/.exec(raw);
+                return (m && m[2].trim().length >= 12)
+                  ? { lead: m[1].trim(), body: m[2].trim(), raw: raw }
+                  : { lead: '', body: raw, raw: raw };
+              });
+          %>
           <div
             class="post-audio-panel post-audio-summary"
             data-audio-panel="summary"
@@ -200,10 +210,10 @@
             <%= paragraphs.length > 0 ? 'hidden' : '' %>
           >
             <ol class="post-audio-summary-list">
-              <% highlights.forEach(function(point, idx) { %>
+              <% highlightItems.forEach(function(item, idx) { %>
                 <li class="post-audio-summary-item">
                   <span class="post-audio-summary-idx"><%= String(idx + 1).padStart(2, '0') %></span>
-                  <p class="post-audio-summary-text"><%= point %></p>
+                  <p class="post-audio-summary-text"><% if (item.lead) { %><strong class="post-audio-summary-lead"><%= item.lead %></strong><span class="post-audio-summary-sep">：</span><%= item.body %><% } else { %><%= item.raw %><% } %></p>
                 </li>
               <% }); %>
             </ol>

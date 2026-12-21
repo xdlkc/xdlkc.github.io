@@ -57,13 +57,33 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--push", action="store_true", help="Push to origin/master after publishing.")
     parser.add_argument(
         "--proxy",
-        default="http://127.0.0.1:6789",
-        help="Proxy used by git push when --push is set.",
+        default="auto",
+        help="Proxy used by git push when --push is set ('auto' uses http://127.0.0.1:6789 only when reachable).",
+    )
+    parser.add_argument(
+        "--no-proxy",
+        action="store_true",
+        help="Disable git push proxy override even if 127.0.0.1:6789 is listening.",
     )
     parser.add_argument(
         "--with-audio",
         action="store_true",
-        help="Generate MiniMax audio narration and attach it to the post front-matter.",
+        help="Generate MiniMax audio narration (and agy + Carbon highlights) locally.",
+    )
+    parser.add_argument(
+        "--with-highlights",
+        action="store_true",
+        help="Require generating `highlights` in audio-meta.json locally via agy + Carbon before publishing.",
+    )
+    parser.add_argument(
+        "--skip-highlights",
+        action="store_true",
+        help="Skip pre-generating `highlights` via local `agy` CLI during publish.",
+    )
+    parser.add_argument(
+        "--agy-model",
+        default="carbon",
+        help="Antigravity CLI model slug/alias for highlights generation (default: carbon -> gemini-4-carbon-high).",
     )
     parser.add_argument(
         "--audio-mode",
@@ -384,7 +404,25 @@ def main(argv: list[str] | None = None) -> None:
             slug=slug,
             mode=args.audio_mode,
             voice_id=args.voice_id,
+            highlights_provider="none" if args.skip_highlights else "auto",
+            agy_model=args.agy_model,
         )
+    elif args.with_highlights or not args.skip_highlights:
+        from generate_audio import find_agy_bin, generate_highlights_for_post_file
+
+        if args.with_highlights or find_agy_bin():
+            try:
+                generate_highlights_for_post_file(
+                    post_path=post_path,
+                    repo=repo,
+                    slug=slug,
+                    provider="agy" if args.with_highlights else "auto",
+                    agy_model=args.agy_model,
+                )
+            except Exception as exc:
+                if args.with_highlights:
+                    raise
+                print(f"[Publish] Skipping local agy highlights pre-generation ({exc}); CI will handle it.")
 
     if args.push:
         args.commit = True

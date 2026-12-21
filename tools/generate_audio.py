@@ -24,6 +24,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -34,7 +35,51 @@ DEFAULT_API_HOST = "https://api.minimaxi.com"
 DEFAULT_LLM_MODEL = "MiniMax-M3.1-Flash"
 DEFAULT_TTS_MODEL = "speech-2.8-hd"
 DEFAULT_VOICE_ID = "presenter_male"
+DEFAULT_AGY_MODEL = "gemini-4-carbon-high"
 MAX_TTS_CHUNK_CHARS = 4500
+
+AGY_MODEL_ALIASES: dict[str, str] = {
+    "carbon": "gemini-4-carbon-high",
+    "carbon-high": "gemini-4-carbon-high",
+    "carbon-medium": "gemini-4-carbon-medium",
+    "carbon-low": "gemini-4-carbon-low",
+    "neon": "gemini-4-neon-high",
+    "neon-xhigh": "gemini-4-neon-xhigh",
+    "neon-high": "gemini-4-neon-high",
+    "neon-medium": "gemini-4-neon-medium",
+    "hydrogen": "gemini-4-hydrogen-high",
+    "helium": "gemini-helium-high",
+    "orchestrator": "Orchestrator (Carbon)",
+    "orchestrator-carbon": "Orchestrator (Carbon)",
+}
+
+HIGHLIGHTS_JSON_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "highlights": {
+            "type": "array",
+            "items": {"type": "string"},
+            "minItems": 4,
+            "maxItems": 6,
+        }
+    },
+    "required": ["highlights"],
+}
+
+HIGHLIGHTS_SYSTEM_PROMPT = """你是一位资深系统架构师与技术主编，负责为技术博客音频播放器的「核心要点速览」面板提炼高信息密度的核心洞察。
+请直接基于文章完整技术原文，提炼出 **5 条**（允许 4~6 条）最具技术含金量与可带走价值的工程要点。
+
+硬性质量标准（严禁水话与播客口语）：
+1. **统一采用「核心命题：机制取舍与论据」结构**：
+   - 每条必须以 **4~14 字的凝练概念/机制短语** 开头，紧跟全角冒号 `：`，后接 **45~95 字的具体技术机制、设计取舍、关键量化指标或反直觉结论**（单条总字数控制在 55~115 字）。
+   - 示例："双层解耦架构：常驻 Router 层维护跨信道全局连续性并支持事件批处理，隔离 Worker 层专注高并发任务执行，让 Session 退化为底层实现细节。"
+2. **拒绝空洞套话与口播寒暄**：
+   - 严禁出现“本文介绍了……”、“作者探讨了……”、“总而言之……”、“嗨欢迎收听……”等废话开场，直接亮出具体架构判断、协议细节、数据对比或方法论边界。
+3. **覆盖文章完整论证弧线**：
+   - 5 条要点应依次覆盖：核心破题洞察/反直觉主论点 → 关键架构或机制拆解（2~3 条，保留关键术语与量化数据） → 落地边界/演进启示。
+4. **纯文本格式**：
+   - 不要带序号（如 `1.`、`01`、`-`），不要包含 Markdown 加粗 `**`、反引号 `` ` `` 或换行符。
+   - 严格返回符合 Schema 的 JSON 对象：`{"highlights": ["要点1", "要点2", ...]}`。"""
 
 PODCAST_SYSTEM_PROMPT = """你是一位极具感染力的技术播客主理人，正在像跟一位懂技术的老朋友喝咖啡聊天一样，带听众精读一篇硬核技术文章。
 你的任务是将输入的技术博客文章改写为一段**生动、有聊天感、有画面感的单人音频导读稿**（时长 4~6 分钟，总字数约 1400~2000 字）。
@@ -388,6 +433,453 @@ def generate_podcast_script_via_minimax(
     return script
 
 
+def resolve_agy_model_slug(model_arg: str | None) -> str:
+    raw = (model_arg or os.environ.get("AGY_HIGHLIGHTS_MODEL") or DEFAULT_AGY_MODEL).strip()
+    if not raw:
+        return DEFAULT_AGY_MODEL
+    return AGY_MODEL_ALIASES.get(raw.lower(), raw)
+
+
+def find_agy_bin(agy_bin: str | None = None) -> str | None:
+    candidate = (agy_bin or os.environ.get("AGY_BIN") or "agy").strip()
+    if not candidate:
+        return None
+    if os.path.sep in candidate:
+        p = Path(candidate).expanduser()
+        return str(p) if (p.exists() and os.access(p, os.X_OK)) else None
+    return shutil.which(candidate)
+
+
+def normalize_highlight_item(item: Any) -> str:
+    text = str(item or "").strip()
+    if not text:
+        return ""
+    # Strip leading bullets / numbering (e.g. "1. ", "01 ", "- ", "• ")
+    text = re.sub(r"^(?:[-*•]\s*|\d{1,2}[.、)\]:：]\s*)", "", text)
+    # Strip markdown bold/code markers
+    text = text.replace("**", "").replace("`", "")
+    text = re.sub(r"\s+", " ", text).strip()
+    # Normalize ASCII colon after a short lead-in title into full-width Chinese colon
+    text = re.sub(r"^([^:：。！？!?\n]{2,32}):\s*", r"\1：", text)
+    return text
+
+
+def normalize_highlights_list(raw_items: Any) -> list[str]:
+    if not isinstance(raw_items, list):
+        return []
+    cleaned: list[str] = []
+    seen: set[str] = set()
+    for raw in raw_items:
+        item = normalize_highlight_item(raw)
+        if len(item) < 16:
+            continue
+        if item in seen:
+            continue
+        seen.add(item)
+        cleaned.append(item)
+    return cleaned[:6]
+
+
+def parse_highlights_json_payload(raw_text: str) -> list[str]:
+    text = strip_thinking_blocks(str(raw_text or "")).strip()
+    if not text:
+        return []
+
+    # Strip optional markdown code fences
+    fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", text, re.IGNORECASE)
+    candidates = [text]
+    if fence_match:
+        candidates.insert(0, fence_match.group(1).strip())
+
+    obj_match = re.search(r"\{[\s\S]*\}", text)
+    if obj_match:
+        candidates.append(obj_match.group(0))
+    arr_match = re.search(r"\[[\s\S]*\]", text)
+    if arr_match:
+        candidates.append(arr_match.group(0))
+
+    for candidate in candidates:
+        try:
+            parsed = json.loads(candidate)
+        except Exception:
+            continue
+        if isinstance(parsed, dict) and "highlights" in parsed:
+            items = normalize_highlights_list(parsed.get("highlights"))
+            if items:
+                return items
+        elif isinstance(parsed, list):
+            items = normalize_highlights_list(parsed)
+            if items:
+                return items
+    return []
+
+
+def build_highlights_prompt(
+    title: str,
+    markdown_body: str,
+    origin_context: dict[str, str] | None = None,
+    *,
+    include_system_instructions: bool = False,
+) -> str:
+    # Keep technical terminology, headings, and metrics intact; only remove base64/SVG noise
+    compact_body = re.sub(r"data:image/[^)]+", "image", markdown_body)
+    compact_body = compact_body[:45000].strip()
+
+    ctx = origin_context or {}
+    meta_lines = [f"文章标题：《{title}》"]
+    if ctx.get("kind") in ("repost", "translate"):
+        if ctx.get("author"):
+            meta_lines.append(f"原作者：{ctx['author']}")
+        if ctx.get("source_name"):
+            meta_lines.append(f"来源：{ctx['source_name']}")
+        if ctx.get("repost_note"):
+            meta_lines.append(f"博主按：{ctx['repost_note']}")
+
+    parts: list[str] = []
+    if include_system_instructions:
+        parts.append(HIGHLIGHTS_SYSTEM_PROMPT)
+        parts.append(
+            "执行约束：不要调用任何读写文件或终端命令工具，仅根据下方直接提供的文章原文提炼，并立即输出符合 JSON Schema 的结果。"
+        )
+    parts.append("\n".join(meta_lines))
+    parts.append(f"文章原文如下：\n\n{compact_body}")
+    return "\n\n".join(parts)
+
+
+def _invoke_agy_json(
+    *,
+    agy_executable: str,
+    prompt: str,
+    model_slug: str,
+    schema_path: Path,
+    timeout: int,
+) -> subprocess.CompletedProcess[str]:
+    cmd = [
+        agy_executable,
+        "-p",
+        prompt,
+        "--model",
+        model_slug,
+        "--output-format",
+        "json",
+        "--json-schema",
+        str(schema_path),
+        "--print-timeout",
+        f"{max(30, int(timeout))}s",
+    ]
+    return subprocess.run(
+        cmd,
+        capture_output=True,
+        text=True,
+        timeout=max(35, int(timeout) + 15),
+        check=False,
+    )
+
+
+def generate_highlights_via_agy(
+    *,
+    title: str,
+    markdown_body: str,
+    origin_context: dict[str, str] | None = None,
+    agy_bin: str | None = None,
+    agy_model: str | None = DEFAULT_AGY_MODEL,
+    timeout: int = 300,
+) -> tuple[list[str], str]:
+    """Generate structured article highlights using Antigravity CLI (`agy`) + Gemini 4 Carbon."""
+    resolved_bin = find_agy_bin(agy_bin)
+    if not resolved_bin:
+        raise RuntimeError("`agy` CLI binary not found on PATH (or AGY_BIN).")
+
+    requested_raw = (agy_model or os.environ.get("AGY_HIGHLIGHTS_MODEL") or DEFAULT_AGY_MODEL).strip()
+    primary_slug = resolve_agy_model_slug(requested_raw)
+    candidate_models = [primary_slug]
+    if primary_slug == "gemini-4-carbon-high" and requested_raw.lower() in (
+        "",
+        "carbon",
+        "gemini-4-carbon-high",
+    ):
+        candidate_models.append("gemini-4-carbon-medium")
+
+    prompt = build_highlights_prompt(
+        title,
+        markdown_body,
+        origin_context,
+        include_system_instructions=True,
+    )
+
+    with tempfile.NamedTemporaryFile(
+        mode="w", suffix="-highlights-schema.json", encoding="utf-8", delete=False
+    ) as tmp_schema:
+        json.dump(HIGHLIGHTS_JSON_SCHEMA, tmp_schema, ensure_ascii=False)
+        schema_path = Path(tmp_schema.name)
+
+    last_error = ""
+    try:
+        for idx, model_slug in enumerate(candidate_models):
+            res = _invoke_agy_json(
+                agy_executable=resolved_bin,
+                prompt=prompt,
+                model_slug=model_slug,
+                schema_path=schema_path,
+                timeout=timeout,
+            )
+            stdout_raw = (res.stdout or "").strip()
+            stderr_raw = (res.stderr or "").strip()
+
+            envelope: dict[str, Any] = {}
+            if stdout_raw:
+                # Parse the last JSON line/envelope emitted on stdout
+                for line in reversed(stdout_raw.splitlines()):
+                    line = line.strip()
+                    if line.startswith("{") and line.endswith("}"):
+                        try:
+                            envelope = json.loads(line)
+                            break
+                        except Exception:
+                            continue
+                if not envelope:
+                    try:
+                        envelope = json.loads(stdout_raw)
+                    except Exception:
+                        envelope = {}
+
+            status = str(envelope.get("status") or "").upper()
+            err_msg = str(envelope.get("error") or stderr_raw or f"exit code {res.returncode}")
+
+            if res.returncode == 0 and (not status or status == "SUCCESS"):
+                structured = envelope.get("structured_output")
+                items: list[str] = []
+                if isinstance(structured, dict):
+                    items = normalize_highlights_list(structured.get("highlights"))
+                if not items:
+                    items = parse_highlights_json_payload(
+                        str(envelope.get("response") or stdout_raw)
+                    )
+                if len(items) >= 3:
+                    return items, f"agy:{model_slug}"
+                last_error = f"agy ({model_slug}) returned fewer than 3 valid highlights"
+            else:
+                last_error = f"agy ({model_slug}) failed: {err_msg}"
+                if idx + 1 < len(candidate_models) and (
+                    "not recognized" in err_msg.lower() or "invalid model" in err_msg.lower()
+                ):
+                    continue
+                break
+    finally:
+        try:
+            schema_path.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+    raise RuntimeError(last_error or "agy highlights generation failed.")
+
+
+def generate_highlights_via_minimax(
+    *,
+    title: str,
+    markdown_body: str,
+    api_key: str,
+    api_host: str = DEFAULT_API_HOST,
+    llm_model: str = DEFAULT_LLM_MODEL,
+    origin_context: dict[str, str] | None = None,
+) -> tuple[list[str], str]:
+    """Fallback structured highlights generation via MiniMax OpenAI-compatible API."""
+    url = f"{api_host.rstrip('/')}/v1/chat/completions"
+    user_prompt = build_highlights_prompt(
+        title,
+        markdown_body,
+        origin_context,
+        include_system_instructions=False,
+    )
+    payload = {
+        "model": llm_model,
+        "messages": [
+            {"role": "system", "content": HIGHLIGHTS_SYSTEM_PROMPT},
+            {"role": "user", "content": user_prompt},
+        ],
+        "temperature": 0.35,
+        "stream": False,
+    }
+    res = http_post_json(url, api_key=api_key, payload=payload, timeout=180)
+    base_resp = res.get("base_resp") or {}
+    if base_resp.get("status_code") not in (None, 0):
+        raise RuntimeError(f"MiniMax highlights LLM error: {base_resp}")
+
+    choices = res.get("choices") or []
+    if not choices:
+        raise RuntimeError(f"Unexpected MiniMax highlights response: {res}")
+
+    content = choices[0].get("message", {}).get("content", "")
+    items = parse_highlights_json_payload(content)
+    if len(items) < 3:
+        raise RuntimeError("MiniMax LLM did not return valid structured JSON highlights.")
+    return items, f"minimax:{llm_model}"
+
+
+def generate_post_highlights(
+    *,
+    title: str,
+    markdown_body: str,
+    origin_context: dict[str, str] | None = None,
+    provider: str = "auto",
+    agy_model: str | None = DEFAULT_AGY_MODEL,
+    agy_bin: str | None = None,
+    api_key: str | None = None,
+    api_host: str = DEFAULT_API_HOST,
+    llm_model: str = DEFAULT_LLM_MODEL,
+) -> tuple[list[str], str]:
+    mode = (provider or "auto").strip().lower()
+    if mode == "none":
+        return [], ""
+
+    if mode == "agy":
+        resolved_slug = resolve_agy_model_slug(agy_model)
+        print(f"[Highlights] Generating core takeaways via agy + {resolved_slug}...")
+        return generate_highlights_via_agy(
+            title=title,
+            markdown_body=markdown_body,
+            origin_context=origin_context,
+            agy_bin=agy_bin,
+            agy_model=agy_model,
+        )
+
+    if mode == "minimax":
+        if not api_key:
+            raise RuntimeError("MiniMax API key is required when --highlights-provider=minimax.")
+        print(f"[Highlights] Generating core takeaways via MiniMax ({llm_model})...")
+        return generate_highlights_via_minimax(
+            title=title,
+            markdown_body=markdown_body,
+            api_key=api_key,
+            api_host=api_host,
+            llm_model=llm_model,
+            origin_context=origin_context,
+        )
+
+    # provider == "auto": prefer local `agy` + Carbon whenever available
+    if find_agy_bin(agy_bin):
+        resolved_slug = resolve_agy_model_slug(agy_model)
+        print(f"[Highlights] Trying agy + {resolved_slug} for core takeaways...")
+        try:
+            return generate_highlights_via_agy(
+                title=title,
+                markdown_body=markdown_body,
+                origin_context=origin_context,
+                agy_bin=agy_bin,
+                agy_model=agy_model,
+            )
+        except Exception as exc:
+            print(f"[Highlights] agy + {resolved_slug} unavailable ({exc}); checking fallback...")
+
+    if api_key:
+        print(f"[Highlights] Falling back to MiniMax ({llm_model}) for core takeaways...")
+        return generate_highlights_via_minimax(
+            title=title,
+            markdown_body=markdown_body,
+            api_key=api_key,
+            api_host=api_host,
+            llm_model=llm_model,
+            origin_context=origin_context,
+        )
+
+    raise RuntimeError(
+        "Could not generate highlights: `agy` CLI is unavailable/unauthenticated and MINIMAX_API_KEY is not set."
+    )
+
+
+def generate_highlights_for_post_file(
+    *,
+    post_path: Path,
+    repo: Path,
+    slug: str | None = None,
+    provider: str = "auto",
+    agy_model: str | None = DEFAULT_AGY_MODEL,
+    agy_bin: str | None = None,
+    api_key: str | None = None,
+    api_host: str = DEFAULT_API_HOST,
+    llm_model: str = DEFAULT_LLM_MODEL,
+    force: bool = False,
+) -> dict[str, Any]:
+    """Generate or refresh `highlights` in `source/uploads/<slug>/audio-meta.json` without TTS."""
+    load_dotenv(repo)
+    resolved_key = (
+        api_key
+        or os.environ.get("MINIMAX_API_KEY")
+        or os.environ.get("MINIMAX_TOKEN")
+    )
+    resolved_host = os.environ.get("MINIMAX_API_HOST", api_host)
+
+    post_path = post_path.resolve()
+    if not post_path.exists():
+        raise SystemExit(f"Post file not found: {post_path}")
+
+    resolved_slug = slug or post_path.stem
+    uploads_dir = repo / "source" / "uploads" / resolved_slug
+    uploads_dir.mkdir(parents=True, exist_ok=True)
+    meta_path = uploads_dir / "audio-meta.json"
+
+    meta_payload: dict[str, Any] = {"slug": resolved_slug}
+    if meta_path.exists():
+        try:
+            loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                meta_payload = loaded
+        except Exception:
+            pass
+
+    existing = meta_payload.get("highlights")
+    if isinstance(existing, list) and len(existing) >= 3 and not force:
+        print(f"[Highlights] Keeping existing {len(existing)} highlights in {meta_path}")
+        return {
+            "post_path": post_path,
+            "meta_path": meta_path,
+            "highlights": existing,
+            "source": meta_payload.get("highlights_source", "existing"),
+            "updated": False,
+        }
+
+    raw_markdown = post_path.read_text(encoding="utf-8")
+    fm, body = split_front_matter(raw_markdown)
+    title = extract_title_from_post(fm, body, fallback=resolved_slug)
+    origin_context = extract_origin_context_from_front_matter(fm)
+
+    highlights, source_tag = generate_post_highlights(
+        title=title,
+        markdown_body=body,
+        origin_context=origin_context,
+        provider=provider,
+        agy_model=agy_model,
+        agy_bin=agy_bin,
+        api_key=resolved_key,
+        api_host=resolved_host,
+        llm_model=llm_model,
+    )
+    if not highlights:
+        return {
+            "post_path": post_path,
+            "meta_path": meta_path,
+            "highlights": [],
+            "source": "",
+            "updated": False,
+        }
+
+    meta_payload["slug"] = meta_payload.get("slug") or resolved_slug
+    meta_payload["highlights"] = highlights
+    meta_payload["highlights_source"] = source_tag
+    meta_path.write_text(
+        json.dumps(meta_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"[Highlights] Saved {len(highlights)} highlights ({source_tag}) -> {meta_path}")
+    return {
+        "post_path": post_path,
+        "meta_path": meta_path,
+        "highlights": highlights,
+        "source": source_tag,
+        "updated": True,
+    }
+
+
 def synthesize_tts_chunks_via_minimax(
     *,
     chunks: list[str],
@@ -477,6 +969,10 @@ def generate_audio_for_post(
     voice_id: str = DEFAULT_VOICE_ID,
     speed: float = 1.0,
     regenerate_script: bool = False,
+    regenerate_highlights: bool = False,
+    highlights_provider: str = "auto",
+    agy_model: str | None = DEFAULT_AGY_MODEL,
+    agy_bin: str | None = None,
     force: bool = False,
 ) -> dict[str, Any]:
     """End-to-end audio generation and front-matter update for a post."""
@@ -548,14 +1044,26 @@ def generate_audio_for_post(
         speed=speed,
     )
 
-    duration_label = ""
-    if mp3_path.exists() and meta_path.exists() and not force:
+    old_meta: dict[str, Any] = {}
+    if meta_path.exists():
         try:
-            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            loaded_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_meta, dict):
+                old_meta = loaded_meta
         except Exception:
-            meta = {}
-        if meta.get("cache_hash") == cache_hash:
-            duration_label = str(meta.get("duration") or "")
+            old_meta = {}
+
+    existing_highlights = (
+        old_meta.get("highlights")
+        if isinstance(old_meta.get("highlights"), list) and old_meta.get("highlights")
+        else None
+    )
+    existing_highlights_source = str(old_meta.get("highlights_source") or "")
+
+    duration_label = ""
+    if mp3_path.exists() and old_meta and not force:
+        if old_meta.get("cache_hash") == cache_hash:
+            duration_label = str(old_meta.get("duration") or "")
             print(f"[Audio] Cache hit ({cache_hash}), skipping TTS synthesis: {mp3_path}")
 
     if not duration_label or not mp3_path.exists() or force:
@@ -592,14 +1100,6 @@ def generate_audio_for_post(
             if res_ff.returncode == 0 and tmp_fixed.exists():
                 tmp_fixed.replace(mp3_path)
         duration_label = format_duration_ms(duration_ms) if duration_ms > 0 else ""
-        existing_highlights = None
-        if meta_path.exists():
-            try:
-                old_meta = json.loads(meta_path.read_text(encoding="utf-8"))
-                if isinstance(old_meta.get("highlights"), list) and old_meta["highlights"]:
-                    existing_highlights = old_meta["highlights"]
-            except Exception:
-                pass
         meta_payload: dict[str, Any] = {
             "slug": resolved_slug,
             "mode": mode,
@@ -612,13 +1112,42 @@ def generate_audio_for_post(
             "duration": duration_label,
             "cache_hash": cache_hash,
         }
-        if existing_highlights:
-            meta_payload["highlights"] = existing_highlights
-        meta_path.write_text(
-            json.dumps(meta_payload, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
         print(f"[Audio] Saved MP3 ({len(mp3_bytes) / 1024:.1f} KB, {duration_label}) -> {mp3_path}")
+    else:
+        meta_payload = dict(old_meta)
+
+    resolved_highlights = existing_highlights
+    resolved_highlights_source = existing_highlights_source
+    if highlights_provider != "none" and (not resolved_highlights or regenerate_highlights):
+        try:
+            new_highlights, new_source = generate_post_highlights(
+                title=title,
+                markdown_body=body,
+                origin_context=origin_context,
+                provider=highlights_provider,
+                agy_model=agy_model,
+                agy_bin=agy_bin,
+                api_key=resolved_key,
+                api_host=resolved_host,
+                llm_model=llm_model,
+            )
+            if new_highlights:
+                resolved_highlights = new_highlights
+                resolved_highlights_source = new_source
+        except Exception as exc:
+            if highlights_provider == "agy":
+                raise
+            print(f"[Highlights] Warning: failed to generate highlights ({exc})")
+
+    if resolved_highlights:
+        meta_payload["highlights"] = resolved_highlights
+        if resolved_highlights_source:
+            meta_payload["highlights_source"] = resolved_highlights_source
+
+    meta_path.write_text(
+        json.dumps(meta_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
     fm_updates = {
         "audio": public_audio_url,
@@ -639,14 +1168,31 @@ def generate_audio_for_post(
         "audio_url": public_audio_url,
         "mode": mode,
         "duration": duration_label,
+        "highlights": resolved_highlights or [],
     }
+
+
+def discover_audio_posts(repo: Path) -> list[Path]:
+    """Find all markdown posts under source/_posts that have audio configured."""
+    posts_dir = repo / "source" / "_posts"
+    found: list[Path] = []
+    for md in sorted(posts_dir.glob("*.md")):
+        raw = md.read_text(encoding="utf-8")
+        fm, _ = split_front_matter(raw)
+        if fm and re.search(r"^audio:\s*\S+", fm, re.MULTILINE):
+            found.append(md)
+    return found
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Generate MiniMax audio narration for a Hexo blog post."
+        description="Generate MiniMax audio narration and agy + Carbon core takeaways for Hexo posts."
     )
-    parser.add_argument("post", help="Path to the markdown post (e.g. source/_posts/my-post.md).")
+    parser.add_argument(
+        "post",
+        nargs="?",
+        help="Path to the markdown post (e.g. source/_posts/my-post.md). Optional when --highlights-only --all is used.",
+    )
     parser.add_argument("--repo", default=str(Path(__file__).resolve().parents[1]))
     parser.add_argument("--slug", help="Override asset folder slug (defaults to post filename stem).")
     parser.add_argument(
@@ -668,7 +1214,39 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--llm-model",
         default=DEFAULT_LLM_MODEL,
-        help=f"MiniMax LLM model for podcast script generation (default: {DEFAULT_LLM_MODEL}).",
+        help=f"MiniMax LLM model for podcast script / fallback highlights (default: {DEFAULT_LLM_MODEL}).",
+    )
+    parser.add_argument(
+        "--highlights-provider",
+        choices=["auto", "agy", "minimax", "none"],
+        default="auto",
+        help="Core takeaways generator: 'auto' (prefers agy + Carbon, falls back to MiniMax), 'agy', 'minimax', or 'none'.",
+    )
+    parser.add_argument(
+        "--agy-model",
+        default=DEFAULT_AGY_MODEL,
+        help=f"Antigravity CLI model slug or alias ('carbon' -> {DEFAULT_AGY_MODEL}).",
+    )
+    parser.add_argument(
+        "--agy-bin",
+        default=None,
+        help="Optional path to `agy` CLI executable (defaults to AGY_BIN or `agy` on PATH).",
+    )
+    parser.add_argument(
+        "--highlights-only",
+        action="store_true",
+        help="Only generate/update `highlights` in audio-meta.json (skips TTS MP3 synthesis).",
+    )
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        dest="all_audio_posts",
+        help="With --highlights-only, process all posts that currently have audio.",
+    )
+    parser.add_argument(
+        "--regenerate-highlights",
+        action="store_true",
+        help="Regenerate core takeaways even if audio-meta.json already defines `highlights`.",
     )
     parser.add_argument(
         "--speed",
@@ -689,13 +1267,59 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Force re-synthesizing MP3 even if cache hash matches.",
+        help="Force re-synthesizing MP3 (or regenerating highlights in --highlights-only mode).",
     )
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> None:
     args = parse_args(argv)
+    repo = Path(args.repo).resolve()
+
+    if args.highlights_only:
+        if args.all_audio_posts:
+            targets = discover_audio_posts(repo)
+            if not targets:
+                print("[Highlights] No posts with `audio:` found.")
+                return
+            for post in targets:
+                m = re.search(
+                    r"^audio:\s*/uploads/([^/\s]+)/",
+                    post.read_text(encoding="utf-8"),
+                    re.MULTILINE,
+                )
+                post_slug = m.group(1) if m else post.stem
+                generate_highlights_for_post_file(
+                    post_path=post,
+                    repo=repo,
+                    slug=post_slug,
+                    provider=args.highlights_provider,
+                    agy_model=args.agy_model,
+                    agy_bin=args.agy_bin,
+                    api_host=args.api_host,
+                    llm_model=args.llm_model,
+                    force=args.force or args.regenerate_highlights,
+                )
+            return
+
+        if not args.post:
+            raise SystemExit("Please specify a post path or pass --all with --highlights-only.")
+        generate_highlights_for_post_file(
+            post_path=Path(args.post),
+            repo=repo,
+            slug=args.slug,
+            provider=args.highlights_provider,
+            agy_model=args.agy_model,
+            agy_bin=args.agy_bin,
+            api_host=args.api_host,
+            llm_model=args.llm_model,
+            force=args.force or args.regenerate_highlights,
+        )
+        return
+
+    if not args.post:
+        raise SystemExit("Please specify a post path (e.g. source/_posts/my-post.md).")
+
     generate_audio_for_post(
         post_path=Path(args.post),
         repo=Path(args.repo).resolve(),
@@ -707,6 +1331,10 @@ def main(argv: list[str] | None = None) -> None:
         voice_id=args.voice_id,
         speed=args.speed,
         regenerate_script=args.regenerate_script,
+        regenerate_highlights=args.regenerate_highlights,
+        highlights_provider=args.highlights_provider,
+        agy_model=args.agy_model,
+        agy_bin=args.agy_bin,
         force=args.force,
     )
 
