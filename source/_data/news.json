@@ -1,5 +1,103 @@
 [
   {
+    "id": "aihot-20261221-techcrunch-ai-7334ba82",
+    "title": "OpenAI 为未发布的强大模型 GPT-Ada 寻找合作伙伴",
+    "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "author": "Tim Fernholz",
+    "summary": "OpenAI 正在征集合作伙伴，对尚未正式发布的强大 AI 模型 GPT-Ada 进行测试。该模型目前仍未公开发布，OpenAI 希望借助外部合作共同检验其表现。",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-21T18:05:35.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "行业动态",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "GPT-Ada",
+      "模型测试"
+    ],
+    "context": "新模型在发布前就寻找外部伙伴测试，是观察 OpenAI 后续模型动向与发布节奏的重要信号。",
+    "contentHtml": "<p>On Monday, OpenAI announced <a href=\"https://openai.com/index/voyager/\">a new program called Voyager</a>, designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model that appears to be among the most powerful LLMs yet developed.</p><p>Through Voyager, companies and research organizations can partner with OpenAI to work on their hardest problems with GPT-Ada, named after the pioneering mathematician Ada Lovelace. Frontier labs are constantly searching for harder problems to throw at their models as existing benchmarks become saturated or trivial for the newest generation of LLMs.</p><p>In this case, OpenAI is looking for teams with challenges that seem too time-consuming or expensive, ideally with unique data at hand. Enterprise users will pay for tokens (OpenAI didn’t share pricing data) and other users will be able to negotiate costs on a case-by-case basis.</p><p>Companies partnering with the labs can face concerns about future competition. It’s not clear what kind of intellectual property agreements govern these collaborations, but early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games. </p><p>In a post announcing Voyager, OpenAI described how the new model was able to take on challenging tasks like semiconductor design and kernel programming with impressive results. One test using benchmarks from SemiAnalysis suggested that improved chip software could “cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.” It also demonstrates advanced abilities in simulating realistic situations in the world and operating robots to perform complex tasks.</p><p>Noam Brown, an OpenAI researcher, <a href=\"https://x.com/polynoamial/status/2135017304492564807\">wrote on social media</a> that he tasked GPT-Ada to build a poker bot, a computationally challenging task that Brown worked on himself as a graduate student. He said the model developed an elegant approach to deciding how to bet that Brown himself had previously thought was a dead end. For Brown, that’s a major sign of capability.</p><p>“I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems,” Brown wrote. “I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.”</p><p>The new program comes as frontier AI labs struggle to balance access to their technology with concerns over safe usage and their competitive position.</p><p>As OpenAI offers trusted organizations a more powerful model, Anthropic has been taking steps to limit the use of its public models for AI research, a move that led to complaints from users in those fields; it’s not clear whether Voyager will include teams working on deep-learning related challenges.</p><p>At the same time, Anthropic has launched a new collaboration for biology researchers to work on a variety of research conjectures proposed by Claude, but some academics say the ideas are <a href=\"https://bsky.app/profile/danielhandwerker.bsky.social/post/3n4vkjvfk322x\">less than novel</a> or remain <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/\">skeptical</a> of collaborating with the lab. </p><p>GPT-Ada achieved the highest score recorded on <a href=\"https://www.vals.ai/benchmarks/rsi_index\">the Vals RSI index</a>, one attempt to measure the ability of a deep-learning model to perform AI research itself.  Fears that models will be able to begin improving themselves without human control or understanding are a touchstone in the AI safety community. However, the model scores well on internal tests of alignment with users, although it does not appear that OpenAI allowed independent evaluators to test the alignment or evasiveness of this model.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>\n\t\tTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of <i> Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race.</i> Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C. \n\nYou can contact or verify outreach from Tim by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection\">[email&nbsp;protected]</a> or via an encrypted message to tim_fernholz.21 on Signal.\n\t</p><p>\n\t<a href=\"https://techcrunch.com/author/tim-fernholz/\">View Bio </a>\n</p>"
+  },
+  {
+    "id": "aihot-20261221-cncf-blog-a8291576",
+    "title": "深入解读 Kubernetes 上的 Agent Substrate：超越“每个 Agent 一个 Pod”",
+    "originalTitle": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+    "author": "Abdel Sghiouar (CNCF Ambassador)",
+    "summary": "CNCF 博客深度解析 Agent Substrate 架构，指出自治 AI Agent 的运行模式既不同于无状态微服务，也不同于长期运行的有状态数据库。文章探讨在 Kubernetes 上超越“每个 Agent 一个 Pod”的部署思路，场景涵盖编码助手、研究工作流及有状态 Model Context Protocol 服务。",
+    "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+    "source": "CNCF Blog",
+    "publishedAt": "2026-12-21T17:59:47.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "开源生态"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "云原生",
+      "Kubernetes",
+      "AI Agent",
+      "Agent Substrate"
+    ],
+    "context": "AI Agent 正成为云原生新型工作负载，平台团队如何承载它们是当前基础设施领域的热点问题。",
+    "contentHtml": "<p>CNCF projects highlighted in this post</p><p><a title=\"Go to Agent Substrate\" href=\"https://www.cncf.io/projects/agent-substrate\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/79c167098d36d014ab21f2999555792f4d483b8121251fa61c1cb51892c0e3c6.svg\" alt=\"Agent Substrate logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><p>Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither.</p><p>An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol (MCP) tool server, spends most of its life waiting. It waits for model inference, external tool calls, or a human reply, executes for a few seconds, and then goes idle again for minutes or hours. At the same time, it holds in-memory session state and local filesystem changes that users expect to persist across turns, and it frequently executes untrusted, model-generated code.</p><p>Giving every agent session its own Kubernetes Pod runs into four problems:</p><ul>\n<li><strong>Idle compute waste:</strong> Always-on Pods reserve memory, CPU, and node Pod slots while doing nothing.</li>\n\n\n\n<li><strong>API server and</strong> <strong>etcd</strong> <strong>pressure:</strong> Kubernetes excels at reconciling tens of thousands of long-lived resources asynchronously, not storing millions of short-lived agent states or absorbing hundreds of state transitions per second.</li>\n\n\n\n<li><strong>Cold-start latency:</strong> Scheduling a fresh Pod, pulling images, and waiting for controllers to converge takes seconds. That is acceptable for a service running all week, but painful when a user is waiting on a single agent turn.</li>\n\n\n\n<li><strong>Volume churn:</strong> Kubernetes PersistentVolume attach/detach lifecycles are built for durable service storage, not millions of ephemeral workspaces moving across nodes at sub-second speed.</li>\n</ul><p><a href=\"https://ate.dev/\">Agent Substrate</a> (<code>github.com/agent-substrate/substrate,</code> Apache 2.0, CNCF Sandbox) is an open-source, zero-trust runtime built to solve this mismatch on standard Kubernetes. Instead of forcing Kubernetes primitives into a high-churn request path, Agent Substrate layers an actor execution plane on top of Kubernetes, keeping kube-apiserver focused on infrastructure while resuming sandboxed agents in <a href=\"https://github.com/agent-substrate/substrate/blob/main/docs/concepts/architecture.md#overview\">under 500ms at over 500 activations per second</a>.</p><h2><strong>Separating infrastructure from Agent State</strong></h2><p>The core design choice in Agent Substrate is separating slow-moving cluster infrastructure from high-frequency workload state. Rather than putting every concept into Custom Resource Definitions (CRDs), Agent Substrate exposes two APIs backed by two different stores:</p><figure><table><thead><tr><th><strong>Layer</strong></th><th><strong>API and Store</strong></th><th><strong>Resources</strong></th><th><strong>Cadence and Ownership</strong></th></tr></thead><tbody><tr><td><strong>Infrastructure</strong></td><td><code>Kubernetes API (ate.dev/v1 CRDs in etcd)</code></td><td><code>WorkerPool, SandboxConfig</code></td><td>Low frequency. Managed by platform teams with standard Kubernetes RBAC, Deployments, and autoscaling.</td></tr><tr><td><strong>Actor Runtime</strong></td><td><code>Substrate gRPC API (ate-api-server + PostgreSQL)</code></td><td><code>Atespace, ActorTemplate, Actor, Tag, Worker, ActorAssignment, EgressPolicy</code></td><td>High frequency. Managed via kubectl ate or gRPC clients with per-atespace OpenFGA authorization.</td></tr></tbody></table></figure><p>That boundary keeps both layers doing what they are good at. Platform teams declare warm compute capacity using <code>WorkerPool</code> CRDs and define runtime binaries and assets using cluster-scoped SandboxConfig CRDs. The Substrate controller (<code>atecontroller</code>) reconciles each <code>WorkerPool</code> into a standard Kubernetes Deployment of pre-warmed worker Pods (ateworker-gvisor or ateworker-microvm). Because those pools are ordinary Kubernetes objects, cluster autoscaling, node selectors, taints, tolerations, and NetworkPolicy keep working the way your team already expects.</p><p>Everything that changes at agent speed stays out of <code>etcd</code>. Actor records, ActorTemplate definitions, <code>Atespace</code> isolation boundaries (Substrate’s namespace-like grouping), and live <code>Worker</code> assignments live in PostgreSQL behind ate-api-server. In practice, that means kubectl get <code>WorkerPool</code> talks to <code>kube-apiserver</code> as usual, while <code>kubectl</code> <code>get actor</code> returns nothing. You query actors, templates, and workers through the <code>kubectl ate</code> plugin, which talks to <code>ate-api</code>–<code>server</code> over gRPC.</p><figure><img width=\"2048\" height=\"687\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-99602e5c.png\" alt=\"Figure 1: Infrastructure resources live as CRDs in etcd under kube-apiserver, while high-churn actor state lives in PostgreSQL behind ate-api-server.\"></figure><p><em>Figure 1: Infrastructure resources live as CRDs in etcd under kube-apiserver, while high-churn actor state lives in PostgreSQL behind ate-api-server.</em></p><h3><strong>Why</strong> <strong><code>CreateActor</code></strong> <strong>does not create a pod</strong></h3><p>When you register an immutable ActorTemplate defining the Open Container Initiative (OCI) image, resource limits, wakeup probe, volumes, and snapshot settings, Agent Substrate boots a temporary golden actor and captures a <strong>golden snapshot</strong> (Version 0).</p><p>After that, calling <code>CreateActor</code> never touches the Kubernetes scheduler. It simply inserts a row into PostgreSQL in state <code>ACTOR_STATE_SUSPENDED</code> pointing at the template’s golden snapshot. That lets a cluster hold a large registry of dormant actors at almost zero compute cost and multiplex them across a small warm pool of worker Pods (10x to 30x oversubscription in multiplexing demos, such as running roughly 250 stateful actors across 8 worker Pods).</p><h2><strong><strong>How a request wakes a suspended actor</strong></strong></h2><p>Keeping actors suspended only works if waking them up is transparent to the caller and fast enough to sit in the request path. Here is what happens when an HTTP request arrives for a suspended actor:</p><ol>\n<li><strong>Request parking (<code>atenet-router</code>):</strong> Inbound traffic hits <code>atenet-router</code>, an Envoy proxy paired with an <code>ext_proc </code>external processor. The caller identifies the target in the <code>ate-target-actor</code> header (&lt;atespace&gt;/&lt;actor&gt;), leaving the HTTP <code>Host</code> header for application routing. Because the actor is suspended, <code>ext_proc</code> pauses the request and calls <code>ResumeActor</code> on <code>ate-api-server</code>.</li>\n\n\n\n<li><strong>Atomic worker assignment (<code>ate-api-server</code>):</strong> The control plane claims a ready <code>WORKER_STATE_ACTIVE </code>worker in PostgreSQL. There are no <code>kube-apiserver </code>writes, no <code>kube-scheduler </code>hops, and no container image pulls.</li>\n\n\n\n<li><strong>Snapshot hydration (</strong><code><strong>atelet</strong> <strong>and</strong> <strong>ateworker</strong></code><strong>):</strong> <code>ate-api-server</code> instructs atelet (a node-level DaemonSet) to restore the actor onto that worker Pod. If atelet still has a node-local copy of the snapshot, it restores directly from disk. Otherwise, its <code>objectstore-plugin</code> sidecar fetches the snapshot from object storage (S3 or GCS). <code>atelet</code> then calls <code>RestoreWorkload</code> on the Pod’s <code>ateworker</code> process.</li>\n\n\n\n<li><strong>Authenticated tunneling (<code>atunnel</code>):</strong> Once the actor reaches ACTOR_STATE_RUNNING, <code>ate-api-server</code> returns the worker Pod IP to <code>atenet-router</code>. The router opens a mutual TLS (mTLS) HTTP <code>CONNECT</code> tunnel to <code>atunnel</code> on worker port <code>8443</code>, which forwards the parked request into the actor’s private virtual Ethernet (<code>veth</code>) interface.</li>\n</ol><figure><img width=\"2048\" height=\"808\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-0a948132.png\" alt=\"Figure 2: Request wake-up flow through atenet-router, ate-api-server, atelet, and atunnel without touching kube-apiserver.\"></figure><p><em>Figure 2: Request wake-up flow through <code>atenet-router</code>, ate-api-server, <code>atelet</code>, and atunnel without touching kube-apiserver.</em></p><p>When the agent finishes its turn, calling <code>SuspendActor</code> runs the sequence in reverse. <code>atelet</code> tells <code>ateworker</code> to freeze the sandbox and write a checkpoint, keeps a node-local copy for fast reactivation, uploads the snapshot to object storage, wipes the sandbox, and returns the worker Pod to the <code>WorkerPool</code>.</p><h3><strong>Keeping untrusted code contained</strong></h3><p>Multiplexing multiple tenants onto shared worker Pods only makes sense if the isolation boundary is solid. Agent Substrate treats every actor as untrusted and does not support plain Linux containers. Every actor runs inside a VM-grade sandbox backed by three runtime controls:</p><ul>\n<li><strong>Pluggable sandbox classes:</strong> Each <code>WorkerPool</code> selects either <a href=\"https://gvisor.dev/\"><strong>gVisor</strong></a> (<code>ateworker</code>–<code>gvisor</code>, the default using <code>runsc</code>, and itself a <a href=\"https://gvisor.dev/blog/2026/10/02/gvisor-is-being-donated-to-cncf/\">CNCF Sandbox project</a>) or <strong>microVMs</strong> (<code>ateworker-microvm</code>, running a Kata Containers guest on Cloud Hypervisor). Sandbox binaries are not baked into worker images. Instead, <code>atelet</code> fetches and SHA-256-verifies them from the cluster-scoped <code>SandboxConfig</code> into a content-addressed node cache.</li>\n\n\n\n<li><strong>Per-actor SPIFFE identity:</strong> Each active actor gets a short-lived <a href=\"https://spiffe.io/\">SPIFFE</a> X.509 certificate, and the egress gateway can mint per-actor JWTs on demand when an egress policy requires federation with an external service.</li>\n\n\n\n<li><strong>Default-deny networking and credential-less egress:</strong> Actors have no lateral actor-to-actor access and cannot reach the Kubernetes control plane. Outbound traffic flows through <code>atunnel</code> to <code>atenet-egress</code>, which enforces per-actor <code>EgressPolicy</code> rules and injects API keys or tokens outside the sandbox. If a prompt injection compromises the agent, there are no raw secrets sitting inside the container to exfiltrate.</li>\n</ul><h2><strong>Try it locally on</strong> <strong>kind</strong></h2><p>You can run the full stack locally on kind with no cloud account.</p><h3><strong>Prerequisites</strong></h3><p>Make sure <a href=\"https://go.dev/doc/install\">Go</a>, <a href=\"https://kubernetes.io/docs/tasks/tools/\"><code>kubectl</code></a>, and <a href=\"https://www.docker.com/\">Docker</a> are installed. The repository manages <a href=\"https://kind.sigs.k8s.io/\"><code>kind</code></a> automatically through Go.</p><h3><strong>1. Boot the cluster and install Agent Substrate</strong></h3><p>On kind, ate-setup also provisions PostgreSQL, an in-cluster S3-compatible snapshot store (rustfs), and Jaeger:</p><pre><code>git clone https://github.com/agent-substrate/substrate.git\ncd substrate\n\n# Create a local kind cluster and container registry\nhack/create-kind-cluster.sh\n\n# Target the local kind cluster in every shell running ate-setup\nexport ATE_INSTALL_KIND=true\n\n# Deploy Agent Substrate, PostgreSQL, and local snapshot storage (rustfs)\ngo run ./cmd/ate-setup deploy ate-system \\\n--credential-provider='{\"name\":\"k8s.io\"}' \\\n--ingress-allowed-spiffe-ids=spiffe://cluster.local/ns/ate-system/sa/atenet-client\n\n# Deploy the stateful Counter demo (WorkerPool, Atespace, and ActorTemplate)\ngo run ./cmd/ate-setup deploy demo counter\n\n# Install the kubectl-ate plugin\ngo install ./cmd/kubectl-ate</code></pre><h3><strong>2. Inspect both APIs side by side</strong></h3><p>The Counter demo splits infrastructure and actor definitions across two resources:</p><pre><code>apiVersion: ate.dev/v1\nkind: WorkerPool\nmetadata:\n  name: counter\n  namespace: ate-demo-counter\n  labels:\n    workload: counter\nspec:\n  replicas: 3\n  workerImage: ko://go.ate.dev/substrate/cmd/ateworker-gvisor\n  sandboxClasses:\n  - name: gvisor\n  template:\n    resources:\n      limits:\n        cpu: \"1\"\n        memory: 1Gi\n      requests:\n        cpu: 250m\n        memory: 1Gi</code></pre><p>ActorTemplate (PostgreSQL in ate-api-server, bound via workerSelector with memory snapshots enabled):</p><pre><code>metadata:\n  atespace: ate-demo-counter\n  name: counter\nworkerSelector:\n  matchLabels:\n    workload: counter\ncontainers:\n- name: counter\n  image: ko://go.ate.dev/substrate/demos/counter\n  wakeupProbe:\n    httpGet:\n      path: /readyz\n      port: 80\n  volumeMounts:\n  - name: data\n    mountPath: /home/counter\nresources:\n  limits:\n    cpuMillicores: 1000\n    memoryBytes: 536870912 # 512Mi\nsnapshotConfig:\n  preferredFidelity: SNAPSHOT_FIDELITY_MEMORY\nvolumes:\n- name: data\n  durableDir: {}</code></pre><p>Verify the split from your terminal:</p><pre><code># Kubernetes CRD in etcd\nkubectl get workerpools -n ate-demo-counter\n\n# Substrate control-plane records in PostgreSQL\nkubectl ate get workers -n ate-demo-counter\nkubectl ate get actor-templates -a ate-demo-counter</code></pre><h3><strong>3. Watch, state, survive, suspend, and resume</strong></h3><p>Create the actor and open a local proxy through atenet-router:</p><pre><code># Registers an actor in ACTOR_STATE_SUSPENDED pointing at the golden snapshot\nkubectl ate create actor my-counter-1 -a ate-demo-counter --template counter\n\n# Forward local port 8000 through atenet-router to actor port 80\nkubectl ate proxy actor my-counter-1 -a ate-demo-counter</code></pre><p>In a second terminal, test suspend and resume:</p><pre><code># 1. First request wakes my-counter-1 from the golden snapshot\ncurl -X POST http://localhost:8000\n# preserved memory count: 1 | preserved file counter: 1 | preserved rootfs counter: 1\n\n# 2. Confirm ACTOR_STATE_RUNNING and note the WORKER POD column\nkubectl ate get actor my-counter-1 -a ate-demo-counter\n\n# 3. Suspend the actor (checkpoints RAM, rootfs, and durableDir, then frees the worker)\nkubectl ate suspend actor my-counter-1 -a ate-demo-counter\n\n# 4. Next request resumes the actor onto an available warm worker\ncurl -X POST http://localhost:8000\n# preserved memory count: 2 | preserved file counter: 2 | preserved rootfs counter: 2</code></pre><p>All three counters (in-memory process state, container rootfs overlay, and the <code>DurableDir</code> volume) continue from <code>1</code> to <code>2</code>, even if the actor resumes on a different worker Pod.</p><h3><strong>4. Trace an activation locally (optional)</strong></h3><p>Append –trace to any kubectl ate command to inspect control-plane spans in the bundled Jaeger UI:</p><pre><code>kubectl port-forward -n otel-system svc/jaeger 16686:16686 &amp;\nkubectl ate get actor my-counter-1 -a ate-demo-counter --trace\n# Open http://localhost:16686 to inspect the trace</code></pre><p>Clean up:</p><pre><code>./hack/delete-kind-cluster.sh</code></pre><h2><strong>Trade-offs worth knowing</strong></h2><p>Decoupling actors from Pods solves idle compute waste and <code>kube-apiserver</code> pressure, but it introduces state management choices that platform teams need to tune:</p><ul>\n<li><strong>Snapshot fidelity:</strong> <code>preferredFidelity</code> trades snapshot size for continuity across <code>VOLUMES</code> (<code>DurableDir</code> only), <code>ROOTFS</code> (plus container overlay writes), and <code>MEMORY</code> (the default, adding process RAM). Memory snapshots are tied to the sandbox runtime version that captured them, falling back to a <code>ROOTFS</code> cold boot after runtime upgrades.</li>\n\n\n\n<li><strong>gVisor versus microVMs:</strong> <code>ateworker-gvisor</code> runs on standard Linux nodes without <code>/dev/kvm. ateworker-microvm</code> provides hardware KVM isolation via Kata Containers and Cloud Hypervisor, using <code>userfaultfd</code> demand paging and <code>virtio-fs</code>.</li>\n\n\n\n<li><strong>Speed versus durability:</strong> <code>SuspendActor</code> defaults to asynchronous uploads, keeping a node-local snapshot until <code>--snapshot-detach-delay</code> for fast reactivation. Workloads that cannot risk losing a turn on node failure can pass <code>--mode=sync</code> and recover with <code>RevertActor</code>.</li>\n</ul><p>Before adopting an actor layer in production, check three things: whether your agents are actually idle enough to benefit from multiplexing (continuously busy services are simpler as Deployments), whether your worker nodes expose<code> /dev/kvm</code>, and whether you can move raw API keys out of agent containers into an egress gateway like <code>atenet-egress</code>.</p><h2><strong>Where This Fits in the Cloud Native Stack</strong></h2><p>Agent Substrate is intentionally a runtime, not an agent SDK. Because every actor is a standard OCI container and security controls sit outside the workload, you can run existing agent frameworks (such as LangChain, LangGraph, or the Agent Development Kit), coding agents, or sandboxed MCP servers without changing application code.</p><p>It also fits alongside the tools platform teams already run. Kubernetes handles nodes, autoscaling, and worker Pods. <a href=\"https://gvisor.dev/\">gVisor</a> and <a href=\"https://katacontainers.io/\">Kata Containers</a> with <a href=\"https://www.cloudhypervisor.org/\">Cloud Hypervisor</a> provide the isolation boundary. Envoy and SPIFFE handle routing and workload identity. OpenTelemetry covers metrics, logs, and traces. Higher-level Kubernetes-native frameworks such as <a href=\"https://github.com/kagent-dev/kagent\">kagent</a> can target Agent Substrate as their sandboxed execution layer. Keeping agents on the same Kubernetes infrastructure as inference, training, and reinforcement learning pipelines avoids splitting your platform into separate silos.</p><h2><strong>Get Involved</strong></h2><p>Agent Substrate’s 1.0 release provides API and CLI compatibility guarantees under the Apache 2.0 license:</p><ul>\n<li><strong>Documentation and guides:</strong> <a href=\"https://ate.dev/\">ate.dev</a></li>\n\n\n\n<li><strong>Source code and roadmap:</strong> <a href=\"https://github.com/agent-substrate/substrate\">github.com/agent-substrate/substrate</a></li>\n\n\n\n<li><strong>Contributing:</strong> Read <code><a href=\"https://github.com/agent-substrate/substrate/blob/main/CONTRIBUTING.md\">CONTRIBUTING.md</a> </code>and look for issues labeled <a href=\"https://github.com/agent-substrate/substrate/issues?q=state%3Aopen%20label%3Aready-for-pr\"><code>ready-for-pr</code></a>.</li>\n\n\n\n<li><strong>Community channels:</strong> Join the <a href=\"https://groups.google.com/g/ate-dev\"><code>ate-dev</code> Google Group</a>, drop into <code>#substrate-users</code> or <code>#substrate-dev</code> on the CNCF Slack, or join the weekly Thursday community meeting listed in the repository README.</li>\n</ul>"
+  },
+  {
+    "id": "aihot-20261221-wscn-hkstock-19fb2449",
+    "title": "美据报在伊拉克袭击伊朗目标",
+    "summary": "据Axios记者巴拉克·拉维德援引美国官员消息，美国已在伊拉克发动针对伊朗相关人员的袭击。该消息经CCTV国际时讯转引发布，属社交媒体披露的突发地缘动态。",
+    "url": "https://wallstreetcn.com/livenews/3218632",
+    "source": "华尔街见闻 · 港股",
+    "publishedAt": "2026-12-21T17:50:25.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘政治",
+      "宏观经济",
+      "港股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "港股",
+      "地缘政治",
+      "中东局势",
+      "美伊关系",
+      "突发快讯"
+    ],
+    "context": "美伊紧张局势升级信号，或对油价、避险资产及全球风险偏好形成扰动，值得持续跟踪。",
+    "contentHtml": "<p>美国“阿克西奥斯新闻网（Axios）”记者巴拉克·拉维德援引美国官员消息在社交媒体发文称，美国在伊拉克发动了针对伊朗相关人员的袭击。 (CCTV国际时讯)</p>"
+  },
+  {
     "id": "aihot-20261221-the-decoder-12f75343",
     "title": "研究发现：AI 聊天机器人公司阻碍心理健康风险独立测试",
     "originalTitle": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
@@ -68,6 +166,40 @@
     "context": "训练数据透明度与 AI 内容溯源长期是版权争议焦点，州级立法落地将直接影响开发者与创作者的权益界定。",
     "contentHtml": "<p><strong>New York Gov. Kathy Hochul has signed two bills into law, one requiring greater transparency about AI training data and the other targeting deepfakes.</strong> The laws aim to better protect the public and creators from the risks of AI, according to a December 20 <a href=\"https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency#main-content\">press release</a>.</p><p>The training data law (A6578B/S6955A) requires developers of generative AI models to publish information online about the data they used for training. Developers don't have to disclose the data itself, just a broad summary of the datasets. The idea is to give consumers and regulators a way to assess whether developers built their systems responsibly. The summaries are also supposed to reveal biases in the models and whether developers used private data. Assemblymember Alex Bores said the disclosures should also help artists and authors determine whether tech companies used their work without <a href=\"https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/\">permission</a>. But a summary alone does little to help creators prove that a company used a specific work.</p><p>The second law (S6954B/A6540E) requires providers to embed metadata identifying the origins of <a href=\"https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/\">content generated or edited with AI</a>. That information is normally hidden in the file. Large online platforms can't strip it out and must display it to users whenever they detect it.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>纽约州州长凯茜·霍楚尔（Kathy Hochul）已签署两项法案，一项要求提高人工智能训练数据的透明度，另一项则针对深度伪造。</strong>据12月20日发布的一份<a href=\"https://the-decoder.com/%22https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency#main-content\\%22\">新闻稿</a>称，这些法律旨在更好地保护公众和创作者免受人工智能带来的风险。</p><p>训练数据法案（A6578B/S6955A）要求生成式人工智能模型的开发者在网上公布其训练所用数据的相关信息。开发者无须披露数据本身，只需提供数据集的大致摘要。此举旨在让消费者和监管机构能够评估开发者是否以负责任的方式构建了其系统。这些摘要还应揭示模型中的偏见，以及开发者是否使用了私人数据。州议员亚历克斯·博雷斯（Alex Bores）表示，这些披露还应帮助艺术家和作者判断科技公司是否未经<a href=\"https://the-decoder.com/%22https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy//%22\">许可</a>使用了他们的作品。但仅凭摘要，创作者很难证明某公司使用了特定作品。</p><p>第二项法案（S6954B/A6540E）要求服务提供商嵌入元数据，以标明<a href=\"https://the-decoder.com/%22https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model//%22\">用人工智能生成或编辑的内容</a>的来源。这些信息通常隐藏在文件中。大型在线平台不得将其去除，且一旦检测到就必须向用户展示。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261221-techcrunch-ai-c8ec2793",
+    "title": "Proton 推出注重隐私的 AI 翻译服务，对标 Google Translate",
+    "originalTitle": "Proton takes on Google Translate with a privacy-focused translation service",
+    "author": "Sarah Perez",
+    "summary": "Proton 推出一款注重隐私的 AI 翻译服务，支持文本、图片和文档翻译，覆盖 75 种语言。该服务不保留用户内容，也不会将其用于训练 AI 模型。",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-21T17:42:29.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI产品",
+      "隐私安全",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Proton",
+      "翻译服务",
+      "隐私",
+      "AI"
+    ],
+    "context": "Proton 以加密邮箱等隐私产品闻名，此次入局翻译领域，为在意数据隐私的用户提供了 Google Translate 的替代选择。",
+    "contentHtml": "<p><a href=\"https://proton.me/\">Proton</a>, the Swiss company that builds privacy-focused online services and is controlled by a non-profit foundation, released its latest software product on Monday: a private online translator called <a href=\"https://translate.proton.me/\">Proton Translate</a>. The company says the tool can translate across 75 languages while still protecting users’ privacy.</p><p>At launch, the service can translate text, images and documents, including PDFs, Word documents, and PowerPoint presentations, TXT or Markdown files, and more. Users will also be able to choose between a quicker translation mode and a slower but more accurate “Careful” mode. </p><p>In addition, they can pick a translation “style,” like a more literal, informal, or neutral one.</p><figure><img height=\"340\" width=\"680\" src=\"https://techcrunch.com/wp-content/uploads/2026/12/download-1.png?w=680\" alt=\"\"><figcaption><span><strong>Image Credits:</strong>Proton</span></figcaption></figure><p>Proton Translate is powered by Lumo, the company’s <a href=\"https://proton.me/blog/lumo-security-model\">privacy-focused AI assistant</a>. A user’s web browser encrypts text or files before sending them over the internet for translation. Proton’s AI server must decrypt the material to translate it, then re-encrypts the result for the trip back to the user’s browser, which unlocks it. For documents, the company says the browser also rebuilds the original layout using temporary memory and doesn’t save the content to the device’s storage drive during the process.</p><p>Proton also says it won’t keep records of users’ requests, known as server-side logs, and won’t store their data to train AI models. (Google Translate, by comparison, falls under Google’s general privacy policy, which <a href=\"https://policies.google.com/technologies/ai\">does allow</a> user data to be used for AI training.)</p><p>A more private translation service like this could help users feel more comfortable translating private documents, like medical records, business contracts, financial records, or other files that they may not want to upload to Google Translate, Proton believes. </p><p>The company <a href=\"https://proton.me/blog/proton-translate\">says</a> that it built the service in response to its own needs. It operates subsidiaries in around a dozen countries, which requires the use of translation services, but it didn’t want to upload its sensitive documents to conventional translation services.</p><p>Along with the translation service itself, Proton is offering the Proton Translate API that can bring the service to developers’ own websites and apps. </p><p>The service is available on the web with the ability to translate up to 2,000 characters at a time for free, without an account. Registered users can translate up to 5,000 characters at a time, while people on any paid Proton plan can translate up to 10,000 characters at a time.</p><p>The company says if there’s enough interest, it will consider building dedicated Proton Translate mobile apps in the future.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>\n\t\tSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.\n\n</p><p>You can contact or verify outreach from Sarah by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection#46352734272e36063223252e25343328252e6825292b\"><span>[email&nbsp;protected]</span></a> or via encrypted message at sarahperez.01 on Signal.</p><p>\n\t<a href=\"https://techcrunch.com/author/sarah-perez/\">View Bio </a>\n</p>"
   },
   {
     "id": "aihot-20261221-bloomberg-markets-a2d623a8",
@@ -241,6 +373,40 @@
     "context": "铜矿供应端突发变动，或影响市场对铜供应和铜价的预期，值得有色板块投资者关注。"
   },
   {
+    "id": "aihot-20261221-ft-markets-f28288e7",
+    "title": "阿根廷动用中国融资机制缓解偿债担忧",
+    "originalTitle": "Argentina taps China facility to ease debt repayment concerns",
+    "summary": "阿根廷动用中国融资机制，经济部长表示约170亿美元债券偿付已有着落，以缓解市场对偿债能力的担忧。此前阿根廷债券经历了长时间抛售，此举意在稳定投资者信心。",
+    "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-21T17:23:49.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "国际金融",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "阿根廷",
+      "债券偿付",
+      "中国融资",
+      "新兴市场"
+    ],
+    "context": "阿根廷债券持续遭抛售之际，中国融资机制的介入是观察其债务风险走向与中拉金融合作的重要窗口。",
+    "contentHtml": "<p>Economy minister says $17bn bond repayments are covered after prolonged sell-off</p>"
+  },
+  {
     "id": "aihot-20261221-sina-finance-3526a07b",
     "title": "欧洲债市：德国和英国国债收窄跌幅 表现优于美国国债",
     "summary": "随着Anthropic拖累纳斯达克100指数走低、油价回吐涨幅，德国和英国国债收窄跌幅，表现优于美国国债。法国和比利时国债表现略逊于欧元区其他国家国债。",
@@ -405,6 +571,72 @@
     ],
     "context": "OpenAI 将模型能力延伸至游戏开发垂直场景，实验定位与早期体验计划显示该方向仍处探索阶段。",
     "contentHtml": "<p><strong>OpenAI wants its new AI model, GPT-Ada, to make building playable 3D worlds much faster.</strong></p><p>GPT-Ada is an experimental coding model designed in part for game development. It's the first model in <a href=\"https://openai.com/de-DE/index/voyager/\">OpenAI Voyager</a>, a new early access program that lets select companies and research institutions try out new AI capabilities.</p><p>OpenAI says GPT-Ada can generate increasingly realistic, fully editable 3D worlds. The model is designed to handle much of the technical groundwork while artists retain control over things like movement and lighting.</p><p>To show what GPT-Ada can do, OpenAI says it built two games in two weeks. One is \"CRITTERZ,\" based on a film and available to download for <a href=\"https://cdn.openai.com/ctf-cdn/17bce258-4161-41af-982f-6ce1a4db4be9/01c428075145282b0f4aacfde4f8c357.zip\">Mac</a> and <a href=\"https://cdn.openai.com/ctf-cdn/4bcd248e-1cd1-484b-89e8-189a00488009/f1885ba2c225daafa9039f35bd6468d3.zip\">Windows</a>. The other is an original game called \"Bite Size Town,\" which OpenAI says will also be available as a free download soon.</p><h2>An animated movie and a game take shape side by side</h2><p>For \"CRITTERZ,\" a small OpenAI team worked with filmmakers at Native Foreign and Amersia. Native Foreign produced the animated short of the same name and is now developing a feature-length animated film with Amersia. GPT-Ada used footage and concept art to recreate the movie's island in Unreal Engine.</p><p>OpenAI says GPT-Ada studied film clips and 2D drawings of Skye, the main character, to capture her timing and gestures in a playable 3D version. The model generated the shapes, textures, materials, and animations, including some that never appear in the film. For finer control over facial expressions, the team used Codex to build a tool called \"Character Studio\" that lets artists adjust the eyebrows, eyelids, and mouth independently.</p><figure><video controls=\"\" width=\"866\" height=\"540\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada-critterz.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>The team built another tool with GPT-Ada in Codex to plot out the story on a 3D map, place characters, write dialogue, and chart mission routes. Those routes took players across broken platforms behind a waterfall, through a spider cave, and past a wall of roots. OpenAI says the mission was playable within an hour of handing over the map.</p><h2>Hundreds of destructible objects built from scratch</h2><p>For its second project, OpenAI wanted to see how far a small team could get building a brand-new game with GPT-Ada in Epic Games' Unreal Engine 5.9. The team spent the first week experimenting in a game jam with no predetermined story, characters, or genre. Early concept art came from ChatGPT Images 2.6. OpenAI says that instead of spending weeks on a single prototype, the team used GPT-Ada in Codex to try out several ideas in a single afternoon.</p><p>After dozens of prototypes, the team settled on \"Bite Size Town.\" Players start out as a tiny stapler biting chunks out of a wooden apple and grow until they can fit an entire house between their jaws.</p><p>A big part of the challenge was making destruction look realistic at every scale. OpenAI uses a wooden duck to illustrate the process. Working from design references, GPT-Ada generated a 3D model with 16 larger pieces and 37 smaller fragments. OpenAI says the model also calculated the interior surfaces hidden from view, carried the wood grain seamlessly across fracture lines, accounted for differences in how each surface reflects light, and checked its work for errors.</p><figure><video controls=\"\" width=\"2560\" height=\"1440\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada-bite-size-town.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Next, GPT-Ada organized the pieces into a nested fracture structure called a Geometry Collection for Unreal Engine's Chaos Physics system. It also set up collision shapes and animated the duck's biting motion. OpenAI says an artist would typically spend anywhere from several days to a full week on an object that detailed. With GPT-Ada in Codex, the work took four hours. The team then brought the same level of detail to roughly 600 more objects, each with its own fracture pattern.</p><h2>More computing power, better results</h2><p>OpenAI used examples from Unity, Unreal Engine, and Blender to show how the results improve when GPT-Ada gets more time to reason through a task. For Unity, the model used the engine's command-line interface, <a href=\"https://docs.unity.com/en-us/unity-cli/unity-cli\">Unity CLI</a>.</p><p>OpenAI used the <a href=\"https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/\">\"Persistent\" mode introduced with GPT-6.3</a> to give GPT-Ada roughly 12 hours for each production step. The model spent 12:00:04 turning a 2D concept drawing into a 3D model, 12:00:19 animating the resulting GLB file, and 12:00:08 creating visual effects. The longer runs produced noticeably more detailed, higher-quality results than those lasting just a few minutes.</p><p>\n\t\t<span>1 / 2</span>\n\t\t\n\t\t\n\t</p><p>Studios interested in using the models in Codex can apply through the <a href=\"https://openai.com/de-DE/form/voyager/\">OpenAI Voyager signup form</a>.</p><p>OpenAI sees these models as a way to take on gaming projects that used to be too expensive or time-consuming. That may well be true. But with the game industry already under financial pressure, studios will have every incentive to cut costs and squeeze more out of smaller teams. Some of the money that once went to human labor will end up going to AI labs instead. What the game industry certainly doesn't need is more games. The market is already flooded with high-quality titles struggling to find an audience.</p>"
+  },
+  {
+    "id": "aihot-20261221-hacker-news-top-a29f814f",
+    "title": "Pi Roam 登上 Hacker News 热榜",
+    "originalTitle": "Pi Roam",
+    "author": "warthog",
+    "summary": "Pi Roam 相关页面（pi.dev/roam）在 Hacker News 上获得 183 点热度与 53 条评论。该条目进入社区热榜，关于 Pi Roam 的具体功能与定位需以官方页面内容为准。",
+    "url": "https://pi.dev/roam",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-21T17:05:56.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Pi Roam",
+      "Hacker News",
+      "社区讨论"
+    ],
+    "context": "pi.dev 站点下的 Pi Roam 页面引发工程社区讨论，关注度较高，但公开信息有限。"
+  },
+  {
+    "id": "aihot-20261221-techcrunch-ai-eb9b3d11",
+    "title": "Earendil 发布开源智能体操作系统 Pi Roam",
+    "originalTitle": "Earendil releases Pi Roam, an open-source agentic operating system",
+    "author": "Tim Fernholz",
+    "summary": "Earendil 发布开源智能体操作系统 Pi Roam，并宣布完成 2500 万美元种子轮融资。该公司此前是编程 harness Pi 的开发团队，此次发布与融资同步进行。",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-21T17:00:00.000Z",
+    "fetchedAt": "2026-12-21T18:11:50.749Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "产品发布",
+      "开源",
+      "智能体",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Earendil",
+      "Pi Roam",
+      "开源",
+      "融资"
+    ],
+    "context": "产品开源与种子轮融资同步官宣，智能体操作系统赛道迎来新的玩家，值得关注。",
+    "contentHtml": "<p>The start-up behind Pi, a popular open-source AI model harness, is releasing <a href=\"https://pi.dev/roam\">Pi Roam</a>, a novel platform that allows multiple users to build, share and run AI agents.</p><p>Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel and Balderton. The funding will allow the company to expand its team and build a business around its open-source software.</p><p>Harnesses, the software that provides context and tools to work with a large language model, are the key interfaces between people and AI models. Anthropic’s Claude Code and OpenAI’s ChatGPT Codex have become key tools for software engineers and computer workers, but they aren’t the only options.</p><p>Pi was built as an open-source alternative harness by Mario Zechner, who <a href=\"https://mariozechner.at/posts/2026-04-08-ive-sold-out/\">joined Earendil</a>, and took Pi with him, in April 2026. Zechner was aiming to build an extremely minimal but very customizable tool for using LLMs, and his approach quickly gathered fans. Notably, OpenClaw, the first big splash in agentic tools, was built around Pi; its creator Peter Steinberger is an angel investor in Earendil.</p><p>Databricks <a href=\"https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase\">ran a study</a> in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs, and the harness scores well on <a href=\"https://www.vals.ai/benchmarks/harness-benchmark\">contemporary</a> <a href=\"https://frontierharness.org/live/\">benchmarks</a>. It quickly won over users —&nbsp;Shopify CEO Tobi Lutke <a href=\"https://x.com/tobi/status/2121672291511640297\">is a fan</a>, who compares Pi to the early standards that enabled Unix computing. Companies like DeepSeek, Cloudflare, Vercel, and Hugging Face build on Pi, while major players including Microsoft, Salesforce, Nvidia, and Adobe, among others, have integrated Pi into their platforms.</p><p>And Pi is notably attractive to enterprise customers: It preserves optionality among different models, its activities are more transparent, and its optimization can result in savings —a <a href=\"https://arxiv.org/abs/2612.05657\">recent study</a> found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate.</p><h2>Add more agents</h2><p>In October, the company released <a href=\"https://earendil.com/posts/pi-durable/\">Pi Durable</a>, a version of the software designed to support long-running agents, that CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week. Pi Roam is the next step forward: Now, long-running agents can be accessed cooperatively and remotely. </p><p>“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil cofounder, said. “You can have different roles, different permissions within that space that you have.”</p><p>He gives a couple examples: Most prosaically, Pi Roam has become the platform for coordinating the agents that Earendil uses internally, like a bot triaging reported issues with their software.</p><p>For another project, team members were modifying a font, so Pi Roam spun up a glyph editor, and colleagues were invited to edit it together live —”rather than me saying, I need a permanent glyph editor that I’m going to create and deploy internally, it would be like, right now we need a glyph editor,” Ronacher explains. “Let’s all jam on it together, and then we get the files, and then we move on.” They took a similar approach to a front-end web page development project. “You can kind of create spin-up software and then wind it down,” he said.</p><p>Ronacher also told TechCrunch how an Earendil engineer built a simple first-person shooter game the team was playing together in the office when someone came up with a new boost for the players. “You just prompt it, and then everybody sort of refreshes, and everybody gets that advantage suddenly,” he says.</p><h2>Open source in the age of AI</h2><p>Fred Wilson, the Union Square Ventures partner who co-led the fundraising round, said that enterprises want the flexibility to customize their software and not be locked into a specific model or vendor. While frontier labs maintain that a model performs better in a harness it has been trained to use, it’s not yet clear if that’s true. Wilson suggests that large companies might take a hit on performance to preserve flexibility and control.</p><p>And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services. The start-up is a public benefit corporation, and aims to marry the provision of quality open-source software with a business that can support it. Wilson compares the opportunity to MongoDB, the database software that is available in both free and paid versions.</p><p>“We at USV personally really love open-source businesses because large enterprises are more comfortable, because they feel that they have that choice—that if they ever need to, they can run it themselves … that just gives them confidence to standardize on the technology and make it a strategic part of what they do,” the veteran investor noted.</p><p>At a time when the metaphor of the “software factory” dominates discussion of writing code, Wilson says he invested in Earendil because Ronacher and Zechner, its lead developers, are recognized “craftspeople….if we were talking about, you know, cabinet making, they would be like two of the greatest cabinet makers in the world, right?”</p><p>In practice, that means focus.&nbsp;“It’s not very hard these days to build everything,” Ronacher says of this era of AI coding. “It is hard to build a really tight core that becomes useful for a very, very long period of time.”</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p>"
   },
   {
     "id": "aihot-20261221-techcrunch-ai-112f7bca",
@@ -3661,70 +3893,6 @@
     "author": "环球市场播报"
   },
   {
-    "id": "aihot-20261221-sina-finance-3687eba8",
-    "title": "先锋集团：即使从未买入AI股票，投资组合也可能已含AI敞口",
-    "originalTitle": "即使你从未买过AI股票，它们也可能已经在你的投资组合里",
-    "summary": "先锋集团（Vanguard）数据显示，其典型投资者对AI相关股票的敞口在过去两年增加了7个百分点，且多数情况下并未直接买入任何AI个股。这意味着即便从不主动买AI股，组合中的隐含AI敞口也可能在持续上升。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewuyw1291792.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-21T10:26:34.000Z",
-    "fetchedAt": "2026-12-21T10:30:37.965Z",
-    "score": 53,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "AI股票",
-      "先锋集团",
-      "投资组合"
-    ],
-    "context": "AI行情正通过持仓结构间接传导至普通投资者，评估组合真实风险敞口不能只看自己主动买过什么。"
-  },
-  {
-    "id": "aihot-20261221-eastmoney-724-af9a08a6",
-    "title": "通化金马拟1亿元-2亿元回购股份，回购价不超18.73元/股",
-    "originalTitle": "通化金马：拟1亿元-2亿元回购公司股份 回购价不超18.73元/股",
-    "summary": "通化金马12月21日公告，拟以集中竞价方式回购公司股份，回购总金额不低于1亿元且不超过2亿元，回购价格不超过18.73元/股。回购股份将用于股权激励或员工持股计划，回购期限为自董事会审议通过回购方案之日起12个月内。",
-    "url": "https://finance.eastmoney.com/a/202612213960318668.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-21T10:24:58.000Z",
-    "fetchedAt": "2026-12-21T10:30:37.965Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司动态",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "通化金马",
-      "股份回购",
-      "公司公告"
-    ],
-    "context": "单家A股公司的常规回购公告，具体金额区间与价格上限可供投资者跟踪后续实施进展。"
-  },
-  {
     "id": "aihot-20261221-hacker-news-top-1cbde547",
     "title": "Igalia 工程师分享参与 Servo 开发的经历：为所有人改进 Web 平台",
     "originalTitle": "Working on Servo and improving the web platform for everyone",
@@ -4733,41 +4901,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Meta 正在将其 Muse 智能体接入 Instagram 和 Facebook，以实现内容和广告的个性化。</strong>通过一项名为 Interests 的新功能，Muse 会根据你的对话总结你的兴趣和购物偏好，并将该总结分享给同一 Meta 账户下的其他个人资料。Meta 表示不会分享完整的聊天记录或“高度个人化的信息”——至于这具体指什么，就不得而知了。该公司计划最早于 3 月 31 日开始展示个性化广告。Interests 将在未来几天内推广至大多数地区。</p><p>\", \"</p><p>Meta 将 Interests 描述为可选功能，但对于 Meta 账户下还拥有其他个人资料的新 Muse 用户，该功能默认开启。如果你不想分享自己的数据，需要在设置中打开 Interests，然后断开个人资料的连接或关闭该功能。设置中还允许你查看总结内容，并为哪些内容会被分享设定规则。你可以自行编辑或删除条目，也可以让 Muse 代劳。</p><p>\"]}</p>"
   },
   {
-    "id": "aihot-20261220-the-decoder-1c98e86c",
-    "title": "剑桥与 Google Cloud AI 研究发现：优化后的单智能体或可取代多智能体团队",
-    "originalTitle": "Maybe your AI setup doesn't need a whole team of agents after all",
-    "author": "Matthias Bastian",
-    "summary": "剑桥大学与 Google Cloud AI Research 的测试显示，在 Claude Sonnet 5 和 Gemini 3.8 Flash 上，优化后的单智能体表现持平或超越研究测试的所有多智能体团队。单智能体成本通常更低，有时仅为团队方案的三分之一，运行速度最高快三倍。研究人员建议开发者先充分挖掘单个智能体的潜力。",
-    "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-20T13:15:42.000Z",
-    "fetchedAt": "2026-12-20T13:49:01.306Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "Agent智能体",
-      "AI工程实践",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "单智能体",
-      "多智能体系统",
-      "AI工程",
-      "研究"
-    ],
-    "context": "该结论对当下流行的多智能体协作架构提出质疑，为开发者提供了更省钱高效的选型参考。",
-    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png\" alt=\"Image description\"></p><p><span>Nano Banana prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>Multi-agent systems have become a popular way to tackle complex tasks, but a new study finds that a well-optimized single agent usually does just as well for less money.</strong></p><p>On paper, the idea makes sense: Instead of leaving everything to a single model, specialized agents split up the work and check each other's results. Each starts with a fresh context window. But does that actually produce better results, let alone make the process more efficient?</p><p>\n\t\t\t\t\t\t<span>THE DECODER+</span>\n\t\t</p><h2>Keep reading with THE&nbsp;DECODER+</h2><ul>\n\t\t\t\t\t\t\t\t\t<li><span>Finish this article and get full access to the Plus archive</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>No banner ads</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>Six issues of Frontier Radar a year</span></li>\n\t\t\t\t\t\t\t</ul><p>See all benefits</p><ul>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Use Ask AI to explore different perspectives and get answers about any article</span></li>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Join the discussion in the comments</span></li>\n\t\t\t\t\t\t\t\t\t</ul><p><a href=\"https://the-decoder.com/subscription/#article=44486\">Compare plans and see FAQs →</a></p><p>Prices are in USD before tax. You may be charged in your local currency.</p><p>\n\t\t\t<span>Already a subscriber? <a href=\"https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fmaybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all%2F\">Sign in</a></span>\n\t\t\t\t\t\t\t<a href=\"https://the-decoder.com/\">Back to the homepage</a>\n\t\t\t\t\t</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png/%22\" alt=\"\\&quot;Image\"></p><p><span>Nano Banana，由 THE DECODER 提示词生成</span>\\n\\t\\t\\t\\t\\t</p><p><strong>多智能体系统已成为解决复杂任务的流行方式，但一项新研究发现，经过良好优化的单个智能体通常表现同样出色，而且成本更低。</strong></p><p>从纸面上看，这个想法说得通：不是把所有事情都交给单个模型，而是由专门的智能体分工协作，并互相检查结果。每个智能体都从一个全新的上下文窗口开始。但这样做真的能产生更好的结果吗？更遑论让整个流程更高效？</p><p>\\n\\t\\t\\t\\t\\t\\t<span>THE DECODER+</span>\\n\\t\\t</p><h2>使用 THE&nbsp;DECODER+ 继续阅读</h2><ul>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>读完这篇文章，并获得 Plus 档案库的完整访问权限</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>无横幅广告</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>每年六期 Frontier Radar</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t</ul><p>查看全部权益</p><ul>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>使用 Ask AI 探索不同视角，获取针对任何文章的回答</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>加入评论区的讨论</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t</ul><p><a href=\"https://the-decoder.com/%22https://the-decoder.com/subscription/#article=44486\\%22\">比较各套餐并查看常见问题 →</a></p><p>价格以税前美元计。实际扣费可能使用您所在地区的货币。</p><p>\\n\\t\\t\\t<span>已经是订阅者？<a href=\"https://the-decoder.com/%22https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fmaybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all%2F\\%22\">登录</a></span>\\n\\t\\t\\t\\t\\t\\t\\t<a href=\"https://the-decoder.com/%22https://the-decoder.com//%22\">返回首页</a>\\n\\t\\t\\t\\t</p><p>\"]}</p>"
-  },
-  {
     "id": "aihot-20261220-hacker-news-top-3e3ab6be",
     "title": "GitHub 项目 robotic：屏蔽网站上的 Anthropic 流量",
     "originalTitle": "Block Anthropic traffic from your websites",
@@ -4798,74 +4931,6 @@
       "Hacker News"
     ],
     "context": "围绕 AI 流量与网站内容授权的争议持续，站长侧屏蔽工具正成为工程社区热点。"
-  },
-  {
-    "id": "aihot-20261220-the-verge-ai-73d21fbc",
-    "title": "OpenAI 宣称已解决又一道千禧年数学大奖难题",
-    "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "author": "Robert Hart",
-    "summary": "OpenAI 宣称解决了数学界悬挂数十年的一道千禧年大奖难题，该挑战此前一直令全球顶尖数学家束手无策。结果尚待验证，若获证实，将成为 AI 系列突破性数学成就的最新一例。",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "source": "The Verge · AI",
-    "publishedAt": "2026-12-20T11:59:15.000Z",
-    "fetchedAt": "2026-12-20T12:40:42.963Z",
-    "score": 93,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI前沿",
-      "科学研究",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "OpenAI",
-      "千禧年大奖难题",
-      "数学",
-      "AI科研"
-    ],
-    "context": "若验证通过，这将是 AI 攻克顶级数学难题的又一里程碑，凸显 AI 对基础数学研究的颠覆性冲击。",
-    "contentHtml": "<p>OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a <a href=\"https://www.theverge.com/ai-artificial-intelligence/1004933/ai-math-openai-breakthrough-solution\">growing series of groundbreaking AI achievements</a> that has rapidly upended the field and left mathematicians struggling to keep up.</p><p>In a <a href=\"https://x.com/danintheory/status/2134458685774876774?s=20\">casually worded X post</a>, OpenAI scientist Dan Roberts said the company had made a “millennial update” to its <a href=\"https://github.com/openai/math/blob/main/history.md#december-19-2026\">online repository of mathematics results</a>, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered some of the most formidable open challenges in the field. The <a href=\"https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/\">Birch and Swinnerton-Dyer conjecture</a> has stood for roughly 60 years and concerns the solutions to equations describing elliptic curves.</p><p>As with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified. It includes a <a href=\"https://x.com/danintheory/status/2134458685774876774?s=20\">900 page manuscript</a> that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning.</p><p>The result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved. Under the institute’s <a href=\"https://www.claymath.org/millennium-problems/rules/\">rules</a>, a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize, during which time it must have “received general acceptance in the global mathematics community.”</p><p>The conjecture could be the third Millennium Prize Problem to fall with the help of an unreleased frontier AI model in nearly as many months. In September, OpenAI <a href=\"https://www.theverge.com/ai-artificial-intelligence/992953/openai-math-millennium-prize-navier-stokes\">claimed</a> to have cracked the Navier-Stokes problem, which concerns the flow of fluids. In November, Anthropic mathematician Levent Alpöge <a href=\"https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem\">claimed</a> to have solved the Riemann hypothesis with the help of Claude. <a href=\"https://www.claymath.org/millennium/riemann-hypothesis/\">The Riemann hypothesis</a>, which was first proposed in 1859, concerns the <a href=\"https://www.science.org/content/article/skepticism-surrounds-renowned-mathematician-s-attempted-proof-160-year-old-hypothesis\">distribution of prime numbers</a>, was widely regarded as one of the most important and difficult unsolved problems in mathematics.</p><p>The consensus among mathematicians I’ve spoken to, and those who have weighed in publicly, is that the earlier results appear to hold up. Whether AI-assisted solutions qualify for the Millennium Prize, however, remains to be seen. The Clay Institute’s president Martin Bridson previously <a href=\"https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo\">told <em>BBC News</em></a> that it was unclear whether mathematicians who used AI tools to solve the problems would be eligible to claim the prize. The rules “were drawn up in a pre-AI era,” he said.</p><p>In the quarter-century since the prize was established, only one of the problems has been officially solved: The <a href=\"https://www.claymath.org/millennium/poincare-conjecture/\">Poincaré conjecture</a>, a problem in topology concerning three-dimensional spaces. Russian mathematician Grigori Perelman, who solved the problem in the early 2000s, famously <a href=\"https://www.theguardian.com/world/2010/mar/23/grigory-perelman-rejects-1m-dollars\">turned down</a> the $1 million prize.</p><p>The relatively muted announcement, unaccompanied by a press release or detailed write up and largely leaves mathematicians to digest the results themselves, stands in stark contrast to the fanfare (and <a href=\"https://www.theverge.com/ai-artificial-intelligence/994255/openai-millennium-prize-problem-tristan-buckmaster-competition\">controversy</a>) surrounding OpenAI’s previous Millennium Prize announcement and its unveiling of considerably <a href=\"https://www.theverge.com/ai-artificial-intelligence/977273/the-ai-takeover-of-mathematics-has-begun\">less seismic mathematical results</a> earlier this year. It reflects what appears to be an emerging norm among AI labs. Anthropic largely left the announcement of the Riemann hypothesis to Alpöge, whose casual language and social media posts rankled many mathematicians.</p><p>The shift comes amid growing criticism from mathematicians and other scientists who have described the <a href=\"https://www.theverge.com/ai-artificial-intelligence/1008726/openai-mathematics-solutions-chaos\">deluge of AI-generated research</a> coming out of AI labs as slop, with much of the burden of vetting and contextualizing results falling on the scientific community. The lack of transparency over how these results are produced, how they credit other researchers, and how much they cost remain a concern. A similar approach to <a href=\"https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics\">announcing scientific advances</a> is emerging in other disciplines, too, with Anthropic <a href=\"https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses\">releasing a slew of “discoveries” in biology</a> this week.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Robert Hart</span></span></span></li><li></li><li></li><li></li><li></li></ul>"
-  },
-  {
-    "id": "aihot-20261220-the-decoder-1b9e582d",
-    "title": "剑桥AI研究者Neil Lawrence：AI已能胜任人类几乎任何抽象演绎思维",
-    "originalTitle": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
-    "author": "Matthias Bastian",
-    "summary": "剑桥大学AI研究者Neil Lawrence盘点称，机器如今已能完成人类所做过的几乎所有抽象、逻辑性的演绎思考。他认为真正的挑战在社会智能，以及AI如何在医疗、教育和社会关怀中真正发挥作用。他还批评政府沉溺于\"战情室情结\"，宁可从科幻小说中取经也不愿直面真实问题。",
-    "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-20T11:56:11.000Z",
-    "fetchedAt": "2026-12-20T12:40:42.963Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业观点",
-      "AI发展",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Neil Lawrence",
-      "AI能力",
-      "社会智能",
-      "行业观点"
-    ],
-    "context": "知名剑桥AI学者的阶段性盘点，为判断AI能力边界与政策优先级提供了有分量的行业视角。",
-    "contentHtml": "<p><img width=\"1242\" height=\"698\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction.</p>\n<p>The article <a href=\"https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/\">Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   },
   {
     "id": "aihot-20261220-hacker-news-top-80bdf327",
@@ -4931,72 +4996,5 @@
       "Rust"
     ],
     "context": "Show HN 上的个人实验项目，把画布式 UI 从设计工具延伸到网页浏览，Rust 引擎实现值得关注。"
-  },
-  {
-    "id": "aihot-20261220-hacker-news-top-c62a1b26",
-    "title": "TypeScript 新 Content Mapper API 意义重大",
-    "originalTitle": "TypeScript's new Content Mapper API is a big deal",
-    "author": "colinmcd",
-    "summary": "一篇热门文章认为 TypeScript 新增的 Content Mapper API 是一次值得关注的重要变化。该文目前在 Hacker News 获得 130 分和 24 条评论，引发社区讨论。",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-20T07:48:49.000Z",
-    "fetchedAt": "2026-12-20T10:22:21.184Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "TypeScript",
-      "Content Mapper API",
-      "Hacker News",
-      "开发者生态"
-    ],
-    "context": "该文登上 Hacker News 热门榜，显示开发者社区对 TypeScript 新 API 设计的关注度较高。"
-  },
-  {
-    "id": "aihot-20261220-hacker-news-top-b7b79b34",
-    "title": "AMD Venice SoC 深度解析：数据通路导航",
-    "originalTitle": "AMD's Venice SoC: Navigating the Data Canals",
-    "author": "zdw",
-    "summary": "硬件分析站 Chips and Cheese 发文深度解析 AMD Venice SoC，以“数据运河”（Data Canals）为线索讲解芯片内部的数据通路设计。该文目前在 Hacker News 获得 28 个赞，暂无评论。",
-    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-20T03:36:13.000Z",
-    "fetchedAt": "2026-12-20T05:47:53.054Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "硬件架构",
-      "系统与芯片",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "AMD",
-      "Venice SoC",
-      "芯片架构",
-      "深度解析"
-    ],
-    "context": "Chips and Cheese 以硬件架构深读见长，这类分析对理解服务器芯片内部数据流转细节有较高参考价值。",
-    "contentHtml": "<p>Hello you fine Internet folks,</p><p><span>We previously looked inside AMD’s</span><a href=\"https://chipsandcheese.com/p/amds-zen-6-family-feeding-the-beast\"> Zen 6 and Zen 6c cores</a><span> where we discovered that Zen 6 and Zen 6c are not quite the same microarchitecture and we see a similar picture with the SoC design where Zen 6 CCDs aren’t quite the same as the Zen 6c CCDs when it comes to attaching to the IO dies.</span></p><p>Hope y’all enjoy!</p><p>Starting out with what our SP7 systems were equipped with, both the 9996 and the 9686F systems were equipped with 16 channels of 64 GB of MRDIMM-12800 for a theoretical memory bandwidth of 1,638 GB/s per socket which is about 2.67 times what Turin topped out at with DDR5-6400.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!9qMB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b630c06-1ed4-47f0-835a-f58a8fd90e68_2048x835.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!9qMB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b630c06-1ed4-47f0-835a-f58a8fd90e68_2048x835.png\" width=\"1456\" height=\"594\" alt=\"\"></picture></a></figure><p>Looking at the CCD level between the 9996 and the 9686F we see that beyond the cache differences, the 12 core CCD has 3 links to the IO die whereas the 32 core CCD has 4 links.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!YA3C!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e34c941-709e-463b-89ae-ca11300548f8_1299x738.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!YA3C!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e34c941-709e-463b-89ae-ca11300548f8_1299x738.png\" width=\"1299\" height=\"738\" alt=\"\"></picture></a></figure><p>Each of the links are capable of 32 Byte Reads plus 16 Byte Writes per cycle running at a FCLK of 1800 MHz. This is very similar to Turin but Venice has added more of these links. Venice has also brought forward the ability of having dual purpose wires to allow for writes to be over 25 Bytes per cycle which you can see in the write bandwidth being approximately 26 Byte Writes per cycle per link.</p><p>One of the big changes is that Venice now has two IO dies instead of the single IO die that all EPYCs from Rome to Turin used.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!XN7i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9a4272-ead7-40ce-8252-8c0eb052f0f8_1419x769.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!XN7i!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf9a4272-ead7-40ce-8252-8c0eb052f0f8_1419x769.png\" width=\"1419\" height=\"769\" alt=\"\"></picture></a></figure><p>With Venice maxing out at approximately 1.6 TB/s, this means that each of the IO dies handles approximately 800 GB/s of memory bandwidth. When in NPS1 mode, the memory controllers on the two IO dies are stripped together so half of the bandwidth from an IO die (~400 GB/s) has to go through the IO die interconnect. And we see that the IO die interconnect can move that 400GB/s in each direction which does suggest that at the FCLK of 1800 MHz the die to die is most likely 256 Bytes per direction.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!JfgX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeaa9d3d-d18a-4093-8453-79fcfcfc1484_1417x767.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!JfgX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeaa9d3d-d18a-4093-8453-79fcfcfc1484_1417x767.png\" width=\"1417\" height=\"767\" alt=\"\"></picture></a></figure><p>Looking at the memory latency of NPS1 versus NPS2 and we can see that NPS1 adds approximately 17 to 18 nanoseconds to the memory latency compared to the memory latency of accessing memory on the same IO die.</p><p>Looking at the whole Venice SoC, we see that Venice well more than doubles the socket level memory read and add bandwidth compared to Turin.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!xi70!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc21d403f-7715-4147-aadc-cdb154327094_1535x767.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!xi70!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc21d403f-7715-4147-aadc-cdb154327094_1535x767.png\" width=\"1456\" height=\"728\" alt=\"\"></picture></a></figure><p>The 9996 reads approximately 1.42 TB/s from a single socket, which is 86% of the theoretical bandwidth and about 2.5 times what the 9575F managed, whereas the 9686F tops out at approximately 1.25 TB/s. The reason the 9686F has lower read bandwidth compared to the 9996 is in due to the 3 links per CCD with 8 CCDs and an FCLK of 1800 MHz works out to approximately 1.38 TB/s at the very most, so the 9686F runs out of links before it runs out of memory. However, write and add bandwidth are within approximately 2% of each other on the two Venice parts which suggests that neither is being limited by the CCD links when not solely reading from DRAM.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!_nC8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff813896b-8a6f-499d-9951-9ba2477c2763_975x523.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!_nC8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff813896b-8a6f-499d-9951-9ba2477c2763_975x523.png\" width=\"975\" height=\"523\" alt=\"\"></picture></a></figure><p>Comparing Venice to the other server CPUs we have tested, we see that NVIDIA’s Vera, Intel’s Xeon 6975P-C, and AWS’s Graviton5 all get over 90% of their theoretical bandwidth, whereas the 9996 gets 86% and the 9686F gets 76%. Even so, Venice still tops the charts in terms of measured memory bandwidth.</p><p>Moving to loaded latency, we see that once Venice leaves the CCD the loaded latency stays pretty flat until the 9996 starts to run out of memory bandwidth.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!bf1N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff422eaf-a729-4a99-8d9a-caa672df51be_975x524.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!bf1N!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff422eaf-a729-4a99-8d9a-caa672df51be_975x524.png\" width=\"975\" height=\"524\" alt=\"\"></picture></a></figure><p>Looking at the core to core latency, we see a regression compared to Turin.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!oqxi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7789a85c-cbd6-4ea1-9b50-e3952a5c72b2_1445x530.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!oqxi!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7789a85c-cbd6-4ea1-9b50-e3952a5c72b2_1445x530.png\" width=\"1445\" height=\"530\" alt=\"\"></picture></a></figure><figure><a href=\"https://substackcdn.com/image/fetch/$s_!-9Im!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafc8ebcb-27c2-43ca-a0c6-f53fd844e669_1445x530.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!-9Im!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafc8ebcb-27c2-43ca-a0c6-f53fd844e669_1445x530.png\" width=\"1445\" height=\"530\" alt=\"\"></picture></a></figure><p>Compared to Venice’s 180-265 ns for CCD to CCD cache line transfers within the same CPU, Turin has approximately 150 ns of latency between CCDs and between sockets we see about 290 ns for Turin versus Venice’s 450-480 ns.</p><p>However, the positive here for Venice is that the CCDs are 50% (12 cores versus 8 cores) and 100% (32 cores versus 16 cores) larger than their respective Turin counterparts which means that workloads should spill out of the CCDs less often.</p><p>Moving to performance in SPEC 2026, the first question that has to be asked is NPS1 or, AMD’s Default, NPS2?</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!s11z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c0b58f0-8613-4d2b-a198-78606cabe9f7_975x522.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!s11z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c0b58f0-8613-4d2b-a198-78606cabe9f7_975x522.png\" width=\"975\" height=\"522\" alt=\"\"></picture></a></figure><p>We see that NPS2 does improve the average performance of the 9996 by 7% on the Integer side and 14% on the floating point side. The 9686F doesn’t see quite the same performance uplift of 4.5% and 7% on the integer and floating point side respectively.</p><p>Diving into the subtests, we see that while the integer subtests are spread pretty evenly, the floating point test deltas are centered around two subtests, 722.palm and 736.ocio.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!OPPy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7a5373a-3b9d-4169-9d45-530384c1844b_975x523.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!OPPy!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7a5373a-3b9d-4169-9d45-530384c1844b_975x523.png\" width=\"975\" height=\"523\" alt=\"\"></picture></a></figure><figure><a href=\"https://substackcdn.com/image/fetch/$s_!7J6C!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0eebda2-1b2a-474d-95be-babe90fe3f36_975x523.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!7J6C!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0eebda2-1b2a-474d-95be-babe90fe3f36_975x523.png\" width=\"975\" height=\"523\" alt=\"\"></picture></a></figure><p>722.palm_r nearly doubles on the 9996 going from 414 to 806 and gains 45% on the 9686F, while 736.ocio_r gains 42% and 28%. Why these two subtests specifically gain so much from NPS2, I don’t know. Perhaps the IO die interconnect doesn’t have enough bandwidth for these two subtests, or maybe it is the added memory latency, I can only guess at this point.</p><p>Comparing Venice to Turin and to the Arm competition, we see that the 9996 has the highest scores of the group with the 9686F’s high clock speed managing to grab second place in the FP tests despite having half the cores of the Graviton 5.</p><figure><a href=\"https://substackcdn.com/image/fetch/$s_!GAGY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d7bfa30-0145-4402-ab14-147300cd03cb_975x522.png\"><picture><img src=\"https://substackcdn.com/image/fetch/$s_!GAGY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d7bfa30-0145-4402-ab14-147300cd03cb_975x522.png\" width=\"975\" height=\"522\" alt=\"\"></picture></a></figure><p>Compared to Turin, the 9686F in NPS1 has approximately double the integer score and 2.25x the floating point score of the 9575F.</p><p>Against the Arm competition, Graviton 5 always runs as two NUMA nodes, we see that the 9996 scores over 1.4x in integer and 1.6x in floating point in NPS2 mode. Against Vera, the 9686F is the more interesting comparison with the 9686F in NPS1 is ahead of Vera by 16% in integer and 32% in floating point, which works out to approximately 7% and 21% more per core for Zen 6 over Olympus.</p><p>Venice’s SoC is built to move a lot more data than Turin could as it should be considering the ~2.5x-ing of memory bandwidth. And just like the cores themselves, the two CCD designs make different bets on how they tie into that memory subsystem. Giving the 32-core Zen 6c CCD four links lets the 9996 pull ~1.42 TB/s of read bandwidth before loaded latency finally spikes around 1,470 GB/s. The 12-core Zen 6 CCD gets three links, which means the 9686F hits its fabric ceiling around 1.25 TB/s before it can saturate DRAM. That does limit peak read throughput, though it also keeps loaded latency under 180 ns, and the write and add bandwidth are within roughly 2% of the 9996 regardless.</p><p>Splitting the single IO die into two does come with a tax. Even with a die-to-die link that pushes 426 GB/s in each direction, striping memory across both halves in NPS1 adds roughly 17 to 18 ns to DRAM latency compared to staying local in NPS2. That dual-IO-die layout also explains why AMD made NPS2 the default. In the SPEC CPU2026 runs, keeping the chips in NPS2 lifts the 9996 by about 7% in integer and 14% in floating point, with smaller gains of 4.5% and 7% on the 9686F. Regardless of what NUMA configuration you go with, both Venice chips sweep in SPEC FP with Graviton 5 being able to beat the 9686F largely due to it having twice the number of cores.</p><p>However in terms of x86 competition, Intel really doesn’t have anything that can compete with Venice. Granite Rapids is a part that is over 2 years old now and Clearwater Forest, while having launched earlier this year, both reuses the same platform as Granite Rapids while also not having been made available to reviewers for testing. So Intel is kinda out of the game until Diamond Rapids launches sometime next year.</p><p>That leaves Venice in a nearly uncontested spot for now. Combined with what we saw in our earlier core testing, AMD has the 9996 matching last generation’s high-frequency SKUs in single-threaded performance at 256 cores, and the 9686F delivering the fastest single-threaded server performance we’ve tested while still holding its own against CPUs with twice the cores.</p>"
   }
 ]
