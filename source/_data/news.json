@@ -1,5 +1,72 @@
 [
   {
+    "id": "aihot-20261221-ars-technica-ai-a92f2969",
+    "title": "Vibe coders 挑战 Strava 80 美元 \"Year in Sport\" 付费墙",
+    "originalTitle": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+    "author": "Cyrus Farivar",
+    "summary": "一批 Vibe coder 利用 Strava 的免费数据导出功能，自制可分享的年度运动总结卡片，绕开其 80 美元的 \"Year in Sport\" 付费墙。这股做法把免费导出的个人运动数据直接转化为可分享的卡片。Strava 官方如何回应这一 DIY 风潮尚待观察。",
+    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "source": "Ars Technica · AI",
+    "publishedAt": "2026-12-21T21:44:38.000Z",
+    "fetchedAt": "2026-12-21T21:50:58.931Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "开发者",
+      "研究",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Strava",
+      "Vibe Coding",
+      "数据导出",
+      "付费墙"
+    ],
+    "context": "Vibe coding 让普通开发者也能快速造出替代付费功能的工具，用户数据与付费墙的博弈值得持续关注。",
+    "contentHtml": "<p>Frustrated that Strava’s popular annual “Year in Sport” recaps are available—<a href=\"https://arstechnica.com/culture/2025/12/strava-puts-popular-year-in-sport-recap-behind-an-80-paywall/\">just like last year</a>—only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands.</p>\n<p>Om Lahore from Mumbai, India, created “<a href=\"https://yearbib.vercel.app/\">Yearbib</a>,” a browser-based tool that takes the .ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media.</p>\n<p>Lahore said that he's not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription.</p><p><a href=\"https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/#comments\">Comments</a></p>"
+  },
+  {
+    "id": "aihot-20261221-techcrunch-ai-6c1a26ee",
+    "title": "OpenAI 放宽面向网络安全专业人员的模型限制",
+    "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "author": "Tim Fernholz",
+    "summary": "OpenAI 面向网络安全专业人员放宽模型限制，并发布一款新的网络安全模型，旨在帮助防御方更快修补系统。这一调整源于企业用户的投诉。",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-21T21:35:40.000Z",
+    "fetchedAt": "2026-12-21T21:50:58.931Z",
+    "score": 86,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI政策",
+      "产品发布",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "网络安全",
+      "模型限制"
+    ],
+    "context": "企业对模型限制的抱怨推动 OpenAI 调整策略，网络安全防御工作将获得更适配的 AI 支持。",
+    "contentHtml": "<p>OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively.</p><p>ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser.</p><p>OpenAI said that its latest model can operate with very little human direction, and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.)</p><p>The new tool arrives as cybersecurity professionals face <a href=\"https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/\">significant strain</a> from a flood of new exploit attempts enabled by LLMs. Organizations tasked with securing critical information have complained about the costs of dealing with these challenges, with JPMorgan CEO Jamie Dimon reportedly comparing paying AI companies for protection to “buying a fire extinguisher from the arsonists.”</p><p>OpenAI’s representatives didn’t respond to questions about how much GPT-6.2 Cyber would cost users, although the company’s benchmark data showed that it used twice as many tokens as GPT-6.3 Astra while completing the ExploitBench Plus evaluation. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders like critical infrastructure operators. The company also didn’t say how much of that has been used.</p><p>“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Microsoft CEO Satya Nadella <a href=\"https://x.com/satyanadella/status/2134674194805731805\">wrote</a> on social media about the emerging dynamics of cybersecurity in the age of AI. “The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon.”</p><p>OpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts from using its models to bolster online defenses. That addresses a common complaint from cybersecurity professionals facing off against hackers who can access open-weight models. Those may be less capable but have fewer <a href=\"https://techcrunch.com/2026/09/03/abliteration-ai-is-making-a-business-out-of-removing-ai-guardrails/\">or no</a> restrictions on their work.</p><p>The company said GPT-6.2 Cyber was designed to assist with the kind of “red-teaming,” or simulated attacks to find weak spots, that Astra typically refuses.</p><p>New restrictions on cryptography research following still-vague announcements of discoveries by frontier labs have also drawn pushback from researchers. They argue that open cryptography research leads to more scrutiny and a safer environment overall. OpenAI also said it would launch a pilot program, Daybreak for Cryptography, to give hand-picked researchers access to advanced models.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>\n\t\tTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of <i> Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race.</i> Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C. \n\nYou can contact or verify outreach from Tim by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection\">[email&nbsp;protected]</a> or via an encrypted message to tim_fernholz.21 on Signal.\n\t</p><p>\n\t<a href=\"https://techcrunch.com/author/tim-fernholz/\">View Bio </a>\n</p>"
+  },
+  {
     "id": "aihot-20261221-wscn-hkstock-7531d4e5",
     "title": "美国人跳槽平均薪资门槛突破9万美元创历史新高 预期雇主开出的薪资却下降",
     "originalTitle": "美国人跳槽平均薪资门槛突破9万美元，创历史新高！预期雇主开出的薪资却下降",
@@ -4507,72 +4574,6 @@
       "股权变动"
     ],
     "context": "控股股东及实控人向外部公司协议转让5%股份，属影响公司股权结构的重要A股公司公告动态。"
-  },
-  {
-    "id": "aihot-20261221-sina-finance-10ed6430",
-    "title": "富特科技递交招股书冲刺港股：9个月营收38亿、净利2.8亿，长高电气与长江蔚来产业基金拟套现",
-    "originalTitle": "富特科技冲刺港股：9个月营收38亿，净利2.8亿 长高电气减持，套现超2亿 长江蔚来产业基金也要套现",
-    "summary": "浙江富特科技日前递交招股书，准备在港交所上市，最近9个月营收38亿元、净利润2.8亿元。公司此前已于2024年9月在深交所上市，发行价14元。股东长高电气已减持套现超2亿元，长江蔚来产业基金也拟套现。",
-    "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkexfqs1139478.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-21T12:47:05.000Z",
-    "fetchedAt": "2026-12-21T12:58:35.027Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股/港股",
-      "市场动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "富特科技",
-      "港股IPO",
-      "招股书",
-      "股东减持"
-    ],
-    "context": "深交所上市公司递表港交所再谋上市，业绩数据与股东减持套现动向值得二级市场关注。"
-  },
-  {
-    "id": "aihot-20261221-sina-finance-51048590",
-    "title": "光迅科技董事长黄宣泽卸任 总经理胡强高接任 副总经理田宇兴辞职",
-    "originalTitle": "光迅科技董事长黄宣泽卸任：总经理胡强高接任 副总经理田宇兴辞职 市值跌破千亿",
-    "summary": "光迅科技（002281）12月21日发布公告，董事会近日收到董事长黄宣泽的书面辞职报告，总经理胡强高接任，副总经理田宇兴亦辞职。公司市值已跌破千亿元。",
-    "url": "https://finance.sina.com.cn/china/2026-12-21/doc-inkexfqn8514119.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-21T12:47:05.000Z",
-    "fetchedAt": "2026-12-21T12:58:35.027Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国内财经",
-      "公司动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "光迅科技",
-      "高管变动",
-      "A股",
-      "公司公告"
-    ],
-    "context": "管理层多人同步变动叠加市值跌破千亿关口，公司治理与经营稳定性引发市场关注。"
   },
   {
     "id": "aihot-20261221-hacker-news-top-0f460fe5",
