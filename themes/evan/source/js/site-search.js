@@ -397,12 +397,42 @@
     const excerpt = typeof raw.excerpt === 'string' ? raw.excerpt : '';
     const content = typeof raw.content === 'string' ? raw.content : '';
     const rawText = typeof raw.raw === 'string' ? raw.raw : '';
+    const cleanCategories = categories.filter((c) => typeof c === 'string');
+    const cleanTags = tags.filter((t) => typeof t === 'string');
+
+    let kind = typeof raw.kind === 'string' ? raw.kind.trim().toLowerCase() : '';
+    if (!['original', 'translate', 'repost'].includes(kind)) {
+      const catLower = cleanCategories.map((c) => c.toLowerCase());
+      const tagLower = cleanTags.map((t) => t.toLowerCase());
+      if (
+        raw.repost === true ||
+        catLower.some((c) => ['转载', 'repost', 'reprint'].includes(c)) ||
+        tagLower.some((t) => ['转载', 'repost', 'reprint'].includes(t))
+      ) {
+        kind = 'repost';
+      } else if (
+        catLower.some((c) => ['翻译', '译文', 'translation'].includes(c)) ||
+        tagLower.some((t) => ['中文翻译', '翻译', '译文', 'translate', 'translation'].includes(t))
+      ) {
+        kind = 'translate';
+      } else {
+        kind = 'original';
+      }
+    }
+
+    const author = typeof raw.author === 'string' ? raw.author.trim() : '';
+    const sourceName = typeof (raw.sourceName || raw.source_name) === 'string'
+      ? String(raw.sourceName || raw.source_name).trim()
+      : '';
 
     return {
       title,
       path,
-      tags: tags.filter((t) => typeof t === 'string'),
-      categories: categories.filter((c) => typeof c === 'string'),
+      kind,
+      author,
+      sourceName,
+      tags: cleanTags,
+      categories: cleanCategories,
       date,
       excerpt,
       content,
@@ -414,6 +444,13 @@
     const title = (post.title || '').toLowerCase();
     const tags = (post.tags || []).map((t) => String(t).toLowerCase());
     const categories = (post.categories || []).map((c) => String(c).toLowerCase());
+    const author = String(post.author || '').toLowerCase();
+    const sourceName = String(post.sourceName || post.source_name || '').toLowerCase();
+    const kindAliases = post.kind === 'repost'
+      ? ['转载', 'repost', 'reprint']
+      : post.kind === 'translate'
+        ? ['译文', '翻译', 'translate', 'translation']
+        : [];
     const content = stripHtmlToText(post.content || '', {}).toLowerCase();
     const excerpt = stripHtmlToText(post.excerpt || '', {}).toLowerCase();
 
@@ -467,6 +504,24 @@
           hasTagOrCategoryMatch = true;
         }
       });
+
+      if (!isTagOnly && !isCategoryOnly) {
+        if (author && author.includes(token)) {
+          score += 5;
+          matchedThis = true;
+          hasTagOrCategoryMatch = true;
+        }
+        if (sourceName && sourceName.includes(token)) {
+          score += 4;
+          matchedThis = true;
+          hasTagOrCategoryMatch = true;
+        }
+        if (kindAliases.some((alias) => alias.includes(token))) {
+          score += 4;
+          matchedThis = true;
+          hasTagOrCategoryMatch = true;
+        }
+      }
 
       // Content search: lower priority than title/tags/categories
       // Only count content matches for tokens NOT already matched in title
@@ -1218,9 +1273,21 @@
       const badgesHtml = buildMatchBadgesHtml(post, parsedQuery, { langMode, highlightQuery });
 
       const formattedDate = formatPostDate(post.date);
-      const metaHtml = formattedDate
-        ? `<div class="site-search-meta">${escapeHtml(formattedDate)}</div>`
+      const authorMeta = typeof post.author === 'string' ? post.author.trim() : '';
+      const sourceMeta = typeof (post.sourceName || post.source_name) === 'string'
+        ? String(post.sourceName || post.source_name).trim()
         : '';
+      const metaParts = [formattedDate, authorMeta, sourceMeta].filter(Boolean);
+      const metaHtml = metaParts.length
+        ? `<div class="site-search-meta">${metaParts.map(escapeHtml).join(' · ')}</div>`
+        : '';
+
+      const postKind = post.kind || '';
+      const kindBadgeHtml = postKind === 'repost'
+        ? `<span class="site-search-kind-badge site-search-kind-badge--repost">${langMode === 'zh' ? '转载' : 'Repost'}</span>`
+        : postKind === 'translate'
+          ? `<span class="site-search-kind-badge site-search-kind-badge--translate">${langMode === 'zh' ? '译' : 'Trans'}</span>`
+          : '';
 
       const snippet = makeSnippet(post, highlightQuery, { document: root });
       const snippetHtml = snippet
@@ -1234,7 +1301,10 @@
       item.innerHTML = `
         <div class="site-search-row">
           <a class="site-search-link" href="${safeHref}">
-            <div class="site-search-title">${highlightText(post.title, highlightQuery)}</div>
+            <div class="site-search-title-row">
+              ${kindBadgeHtml}
+              <div class="site-search-title">${highlightText(post.title, highlightQuery)}</div>
+            </div>
             ${badgesHtml}
             ${metaHtml}
             ${snippetHtml}

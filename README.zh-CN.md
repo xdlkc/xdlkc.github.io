@@ -63,10 +63,29 @@ npx hexo clean         # 或：npm run clean
 
 `tools/publish_article.py` 会自动完成：
 
-1. 提取首行 `# 标题`（或通过 `--title` 覆盖）并剥离旧 front-matter。
+1. 提取首行 `# 标题`（或读取已有 front-matter `title` / `--title` 覆盖），并保留原稿中未冲突的 front-matter 元数据。
 2. 写入规范化 Hexo front-matter 至 `source/_posts/<slug>.md`，保留正文原始标题层级。
 3. 复制 Markdown 中引用的本地相对路径图片到 `source/uploads/<slug>/`，并改写为 `/uploads/<slug>/<文件名>`。
 4. 可选生成 MiniMax 音频导读（`--with-audio`、`--audio-mode podcast|full`、`--voice-id ...`）以及可选提交推送（`--commit`、`--push`）。
+
+#### 发布转载文章（`kind: repost` / `categories: [转载]`）
+
+支持通过 `npx hexo new repost "<标题>"` 创建转载脚手架，或直接用 `publish_article.py --repost` 发布：
+
+```bash
+./tools/publish_article.py "<你的 Markdown 路径>" \
+  --repost \
+  --author "原作者" \
+  --source-name "来源站点" \
+  --original-url "https://example.com/original-post" \
+  --repost-note "博主按：推荐理由与阅读批注" \
+  --slug your-repost-slug
+```
+
+转载文章会自动行为如下：
+- **首页分流**：不在首页精选与时间线出现，沉淀于 `/archives/`（支持 `全部 / 原创 / 译文 / 转载` 筛选）、`/categories/转载/` 与站内搜索（带 `转载` 徽章）。
+- **正文署名与版权**：正文顶部自动渲染「来源信息卡」（原作者、来源、原文外链与可选「博主按」），文末渲染版权归属声明，RSS `<content:encoded>` 自动附带来源头。
+- **SEO 与语音导读**：`<link rel="canonical">` 默认指向 `original_url`（可通过 `canonical_original: false` 或 `--no-canonical-original` 关闭），JSON-LD 自动写入原作者与 `isBasedOn`；推送后 CI 同样自动生成 MiniMax AI 语音导读，并在口播提示词中自动带入原作者与转载视角。
 
 同步完成后执行 `npx hexo generate` 重新生成站点即可。
 

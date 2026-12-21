@@ -25,7 +25,7 @@
       <link>{{ post.permalink | uriencode }}</link>
       <guid>{{ post.permalink | uriencode }}</guid>
       <pubDate>{{ post.date.toDate().toUTCString() }}</pubDate>
-      {% set post_author = post.author or config.author %}
+      {% set post_author = post.author or post.original_author or config.author %}
       {% if post_author %}
       <dc:creator><![CDATA[{{ post_author }}]]></dc:creator>
       {% endif %}
@@ -46,7 +46,11 @@
       <enclosure url="{{ url + post.audio | uriencode }}" type="audio/mpeg"/>
       {% endif %}
       {% if config.feed.content and post.content %}
-      <content:encoded><![CDATA[{{ post.content | noControlChars | safe }}]]></content:encoded>
+      {% set is_repost = (post.kind == 'repost') or (post.repost == true) %}
+      {% for cat in post.categories.toArray() %}{% if cat.name == '转载' or cat.name == 'Repost' %}{% set is_repost = true %}{% endif %}{% endfor %}
+      {% for tg in post.tags.toArray() %}{% if tg.name == '转载' or tg.name == 'Repost' %}{% set is_repost = true %}{% endif %}{% endfor %}
+      {% set origin_url = post.original_url or post.source_url or post.repost_url %}
+      <content:encoded><![CDATA[{% if is_repost and (origin_url or post.author or post.original_author or post.source_name or post.repost_note) %}<blockquote class="rss-origin-notice"><p><strong>转载声明</strong>{% if post.author or post.original_author %} ｜ 原作者：{{ (post.author or post.original_author) | escape }}{% endif %}{% if post.source_name %} ｜ 来源：{{ post.source_name | escape }}{% endif %}{% if origin_url %} ｜ 原文：<a href="{{ origin_url | escape }}" rel="noopener noreferrer">{{ (post.original_title or origin_url) | escape }}</a>{% endif %}{% if post.license %} ｜ 许可：{{ post.license | escape }}{% endif %}</p>{% if post.repost_note %}<p><strong>博主按：</strong>{{ post.repost_note | escape }}</p>{% endif %}</blockquote>{% endif %}{{ post.content | noControlChars | safe }}]]></content:encoded>
       {% endif %}
       {% for category in post.categories.toArray() %}
       <category domain="{{ url + category.path | uriencode }}">{{ category.name }}</category>

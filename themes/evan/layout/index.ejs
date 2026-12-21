@@ -2,10 +2,21 @@
   <%- partial('archive') %>
 <% } else {
 const essays = site.posts.sort('date', -1).toArray().filter(post => !/^news-midday-summary-/.test(post.slug));
-const original = essays.filter(post =>
-  !post.categories.toArray().some(category => category.name === '翻译') &&
-  !post.tags.toArray().some(tag => ['中文翻译', 'Translate'].includes(tag.name))
-);
+const isOriginalEssay = post => {
+  if (typeof post_origin === 'function') {
+    return post_origin(post).isOriginal;
+  }
+  const kind = String(post.kind || post.post_type || '').trim().toLowerCase();
+  if (['repost', 'reprint', '转载', 'translate', 'translation', '翻译', '译文'].includes(kind)) return false;
+  if (post.repost === true || post.is_repost === true) return false;
+  const nonOriginalCats = ['翻译', '译文', '转载', 'Repost', 'Reprint', 'Translation'];
+  const nonOriginalTags = ['中文翻译', '翻译', '译文', 'Translate', 'Translation', '转载', 'Repost', 'Reprint'];
+  return (
+    !post.categories.toArray().some(category => nonOriginalCats.includes(category.name)) &&
+    !post.tags.toArray().some(tag => nonOriginalTags.includes(tag.name))
+  );
+};
+const original = essays.filter(isOriginalEssay);
 const picks = new Set([
   'sprout-wechat-baby-care-agent-harness', 'all-code-is-slop-agent-harness-pyramid',
   'deepseek-harness-deep-dive', 'ai-book-attendant-notebooklm-workflow',

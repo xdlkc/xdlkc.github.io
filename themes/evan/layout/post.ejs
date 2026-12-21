@@ -11,14 +11,38 @@
   ? (primaryCategory.path ? url_for(primaryCategory.path) : url_for('/categories/' + primaryCategoryName + '/'))
   : '';
 %>
+<% const postOrigin = typeof post_origin === 'function'
+  ? post_origin(page)
+  : {
+      kind: (page.kind === 'repost' || page.repost === true || primaryCategoryName === '转载') ? 'repost' : 'original',
+      isOriginal: !(page.kind === 'repost' || page.repost === true || primaryCategoryName === '转载'),
+      isRepost: Boolean(page.kind === 'repost' || page.repost === true || primaryCategoryName === '转载'),
+      isTranslate: false,
+      rawAuthor: String(page.author || page.original_author || '').trim(),
+      hasExternalAuthor: Boolean(page.author && page.author !== config.author),
+      sourceName: String(page.source_name || '').trim(),
+      originalUrl: String(page.original_url || '').trim(),
+      originalTitle: String(page.original_title || '').trim(),
+      license: String(page.license || '').trim(),
+      repostNote: String(page.repost_note || '').trim()
+    };
+%>
+<% const showOriginCard = page.show_origin_card !== false && (
+  postOrigin.isRepost ||
+  (postOrigin.isTranslate && (page.kind === 'translate' || page.show_origin_card === true || Boolean(postOrigin.repostNote)))
+); %>
 <%- partial('_partial/header') %>
-<article class="article-shell container page-column journal-interior<%= page.deepseek_explorer ? ' dsh-article' : '' %>">
+<article class="article-shell container page-column journal-interior<%= page.deepseek_explorer ? ' dsh-article' : '' %>" data-post-kind="<%= postOrigin.kind %>">
   <div class="reading-progress" data-reading-minutes="<%= reading_time(page.content) %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
     <div class="reading-progress-bar"></div>
   </div>
 
   <header class="article-hero">
     <p class="tag">
+      <% if (postOrigin.isRepost && primaryCategoryName !== '转载') { %>
+        <span class="post-kind-pill post-kind-pill--repost" data-i18n-key="post.kind.repost">Repost</span>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+      <% } %>
       <% if (primaryCategoryUrl) { %>
         <a class="tag-link" href="<%- primaryCategoryUrl %>"><%= primaryCategoryName || 'ARTICLES' %></a>
       <% } else { %>
@@ -29,6 +53,10 @@
     <% const updatedLabelRaw = typeof updated_label === 'function' ? updated_label() : ''; %>
     <% const updatedDateStr = updatedLabelRaw ? updatedLabelRaw.replace(/^更新于\s*/, '').trim() : ''; %>
     <p class="article-meta">
+      <% if (postOrigin.hasExternalAuthor) { %>
+        <span class="article-meta-author"><span data-i18n-key="post.originalAuthor">Author</span> <%= postOrigin.rawAuthor %></span>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+      <% } %>
       <span class="article-meta-published"><span data-i18n-key="post.published">Published</span> <time class="article-meta-date" datetime="<%= date(page.date, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= date(page.date, 'YYYY-MM-DD') %></time></span>
       <span class="article-meta-sep" aria-hidden="true">·</span>
       <span class="article-meta-word-count"><span data-i18n-key="post.words">Words</span> <%= post_word_count(page.content) %></span>
@@ -54,12 +82,63 @@
           </details>
         </div>
       <% } %>
+      <% if (showOriginCard) { %>
+        <aside class="post-origin-card post-origin-card--<%= postOrigin.kind %>" aria-label="Article attribution" data-post-origin-card>
+          <div class="post-origin-head">
+            <% if (postOrigin.isRepost) { %>
+              <span class="post-origin-badge" data-i18n-key="post.kind.repost">Repost</span>
+            <% } else { %>
+              <span class="post-origin-badge" data-i18n-key="post.kind.translate">Translation</span>
+            <% } %>
+            <div class="post-origin-meta">
+              <% if (postOrigin.rawAuthor) { %>
+                <span class="post-origin-item">
+                  <span class="post-origin-label" data-i18n-key="post.origin.author">Original Author</span>
+                  <strong class="post-origin-value"><%= postOrigin.rawAuthor %></strong>
+                </span>
+              <% } %>
+              <% if (postOrigin.sourceName) { %>
+                <span class="post-origin-item">
+                  <span class="post-origin-label" data-i18n-key="post.origin.source">Source</span>
+                  <span class="post-origin-value"><%= postOrigin.sourceName %></span>
+                </span>
+              <% } %>
+              <% if (postOrigin.license) { %>
+                <span class="post-origin-item">
+                  <span class="post-origin-label" data-i18n-key="post.origin.license">License</span>
+                  <span class="post-origin-value"><%= postOrigin.license %></span>
+                </span>
+              <% } %>
+            </div>
+            <% if (postOrigin.originalUrl) { %>
+              <a class="post-origin-link" href="<%= postOrigin.originalUrl %>" target="_blank" rel="noopener noreferrer external">
+                <span data-i18n-key="post.origin.viewOriginal">View Original</span><% if (postOrigin.originalTitle) { %><span class="post-origin-title-hint"> · <%= postOrigin.originalTitle %></span><% } %>
+                <span aria-hidden="true">↗</span>
+              </a>
+            <% } %>
+          </div>
+          <% if (postOrigin.repostNote) { %>
+            <div class="post-origin-note">
+              <span class="post-origin-note-label" data-i18n-key="post.origin.noteLabel">Editor's Note</span>
+              <p class="post-origin-note-body"><%= postOrigin.repostNote %></p>
+            </div>
+          <% } %>
+        </aside>
+      <% } %>
       <article class="article-content">
         <% if (page.deepseek_explorer) { %>
           <%- partial('_partial/deepseek-harness-explorer') %>
         <% } %>
         <%- page.content %>
       </article>
+      <% if (postOrigin.isRepost) { %>
+        <footer class="post-repost-copyright" data-post-repost-copyright>
+          <span data-i18n-key="post.origin.copyrightNotice">This article is reposted for archival and learning purposes; copyright remains with the original author.</span>
+          <% if (postOrigin.originalUrl) { %>
+            <a href="<%= postOrigin.originalUrl %>" target="_blank" rel="noopener noreferrer external"><span data-i18n-key="post.origin.originalLinkLabel">Original Link</span> ↗</a>
+          <% } %>
+        </footer>
+      <% } %>
       <% if (page.tags && page.tags.length > 0) { %>
         <div class="article-meta-tags article-footer-tags" aria-label="Tags">
           <% page.tags.forEach(function(tag, index) { %>

@@ -91,6 +91,58 @@ def extract_title_from_post(front_matter: str | None, body: str, fallback: str) 
     return fallback
 
 
+def _extract_fm_scalar(front_matter: str, key: str) -> str:
+    match = re.search(rf"^{re.escape(key)}:\s*(.+?)\s*$", front_matter, re.MULTILINE)
+    if not match:
+        return ""
+    raw = match.group(1).strip()
+    if raw in ("''", '""', "~", "null"):
+        return ""
+    return raw.strip("'").strip('"').strip()
+
+
+def extract_origin_context_from_front_matter(front_matter: str | None) -> dict[str, str]:
+    """Extract repost/translation attribution metadata from front-matter for audio narration."""
+    if not front_matter:
+        return {"kind": "original"}
+
+    explicit_kind = (
+        _extract_fm_scalar(front_matter, "kind")
+        or _extract_fm_scalar(front_matter, "post_type")
+        or _extract_fm_scalar(front_matter, "origin_type")
+    ).lower()
+    repost_flag = _extract_fm_scalar(front_matter, "repost").lower() in ("true", "yes", "1")
+
+    kind = "original"
+    if explicit_kind in ("repost", "reprint", "转载") or repost_flag:
+        kind = "repost"
+    elif explicit_kind in ("translate", "translation", "翻译", "译文"):
+        kind = "translate"
+    else:
+        if re.search(r"(?:^|\s|\[|,)转载(?:\s|$|\]|,)", front_matter, re.MULTILINE) or re.search(
+            r"(?:^|\s|\[|,)Repost(?:\s|$|\]|,)", front_matter, re.MULTILINE | re.IGNORECASE
+        ):
+            kind = "repost"
+        elif re.search(
+            r"(?:^|\s|\[|,)(?:中文翻译|翻译|译文|Translate|Translation)(?:\s|$|\]|,)",
+            front_matter,
+            re.MULTILINE | re.IGNORECASE,
+        ):
+            kind = "translate"
+
+    return {
+        "kind": kind,
+        "author": _extract_fm_scalar(front_matter, "author")
+        or _extract_fm_scalar(front_matter, "original_author"),
+        "source_name": _extract_fm_scalar(front_matter, "source_name")
+        or _extract_fm_scalar(front_matter, "original_site"),
+        "original_url": _extract_fm_scalar(front_matter, "original_url")
+        or _extract_fm_scalar(front_matter, "source_url"),
+        "repost_note": _extract_fm_scalar(front_matter, "repost_note")
+        or _extract_fm_scalar(front_matter, "editor_note"),
+    }
+
+
 def clean_markdown_for_speech(markdown_body: str) -> str:
     """Strip code blocks, tables, HTML, images, and markdown formatting for TTS."""
     text = markdown_body
@@ -265,6 +317,39 @@ def http_post_json(
         raise RuntimeError(f"Network error calling {url}: {exc}") from exc
 
 
+def build_podcast_user_prompt(
+    title: str,
+    markdown_body: str,
+    origin_context: dict[str, str] | None = None,
+) -> str:
+    trimmed_body = markdown_body[:45000]
+    ctx = origin_context or {}
+    kind = ctx.get("kind", "original")
+    origin_lines: list[str] = []
+
+    if kind in ("repost", "translate"):
+        kind_label = "转载文章" if kind == "repost" else "海外技术译文"
+        origin_lines.append(f"文章性质：{kind_label}（非主播本人撰写的原创，而是精选分享）")
+        if ctx.get("author"):
+            origin_lines.append(f"原作者：{ctx['author']}")
+        if ctx.get("source_name"):
+            origin_lines.append(f"来源：{ctx['source_name']}")
+        if ctx.get("repost_note"):
+            origin_lines.append(f"博主推荐按语：{ctx['repost_note']}")
+        origin_lines.append(
+            "口播视角提示：请在开场自然点明原作者或出处（若有），以“今天带大家精读一篇来自……的好文”切入，"
+            "不要把原文中的第一人称“我/我们”当成主播自己的亲身经历。"
+        )
+
+    origin_block = ("\n".join(origin_lines) + "\n\n") if origin_lines else ""
+    return (
+        f"文章标题：《{title}》\n"
+        f"{origin_block}"
+        f"文章正文如下，请将其改写为 4~6 分钟的单人技术播客导读口播稿：\n\n"
+        f"{trimmed_body}"
+    )
+
+
 def generate_podcast_script_via_minimax(
     *,
     title: str,
@@ -272,16 +357,11 @@ def generate_podcast_script_via_minimax(
     api_key: str,
     api_host: str = DEFAULT_API_HOST,
     llm_model: str = DEFAULT_LLM_MODEL,
+    origin_context: dict[str, str] | None = None,
 ) -> str:
     """Call MiniMax OpenAI-compatible chat completions endpoint to produce podcast script."""
     url = f"{api_host.rstrip('/')}/v1/chat/completions"
-    # Truncate extremely huge bodies safely while keeping plenty of context
-    trimmed_body = markdown_body[:45000]
-    user_prompt = (
-        f"文章标题：《{title}》\n\n"
-        f"文章正文如下，请将其改写为 4~6 分钟的单人技术播客导读口播稿：\n\n"
-        f"{trimmed_body}"
-    )
+    user_prompt = build_podcast_user_prompt(title, markdown_body, origin_context)
     payload = {
         "model": llm_model,
         "messages": [
@@ -429,6 +509,7 @@ def generate_audio_for_post(
     raw_markdown = post_path.read_text(encoding="utf-8")
     fm, body = split_front_matter(raw_markdown)
     title = extract_title_from_post(fm, body, fallback=resolved_slug)
+    origin_context = extract_origin_context_from_front_matter(fm)
 
     if mode == "podcast":
         if script_path.exists() and not regenerate_script:
@@ -443,11 +524,20 @@ def generate_audio_for_post(
                 api_key=resolved_key,
                 api_host=resolved_host,
                 llm_model=llm_model,
+                origin_context=origin_context,
             )
             script_path.write_text(spoken_text + "\n", encoding="utf-8")
             print(f"[Audio] Saved podcast script ({len(spoken_text)} chars) -> {script_path}")
     elif mode == "full":
-        spoken_text = f"{title}。\n\n{clean_markdown_for_speech(body)}"
+        lead = f"{title}。"
+        if origin_context.get("kind") == "repost":
+            meta_bits = ["本文为转载文章"]
+            if origin_context.get("author"):
+                meta_bits.append(f"原作者：{origin_context['author']}")
+            if origin_context.get("source_name"):
+                meta_bits.append(f"来源：{origin_context['source_name']}")
+            lead = f"{title}。{'，'.join(meta_bits)}。"
+        spoken_text = f"{lead}\n\n{clean_markdown_for_speech(body)}"
     else:
         raise ValueError(f"Unsupported mode: {mode}")
 

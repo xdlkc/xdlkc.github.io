@@ -1,4 +1,5 @@
 const { buildBreadcrumbStructuredData } = require('./breadcrumb-structured-data');
+const { resolvePostOrigin } = require('./post-origin');
 
 function cleanText(input) {
   return String(input || '')
@@ -27,11 +28,14 @@ function buildStructuredData({
 } = {}) {
   if (!isPostPage(page)) return null;
 
+  const origin = resolvePostOrigin(page, site);
   const headline = cleanText(page.title) || cleanText(site.title);
   const description =
     cleanText(page.description) || cleanText(page.excerpt) || cleanText(page.content);
   const datePublished = toIso8601(page.date);
   const dateModified = toIso8601(page.updated);
+  const authorName =
+    origin.rawAuthor || cleanText(site.author) || cleanText(site.title);
 
   const result = {
     '@context': 'https://schema.org',
@@ -41,10 +45,11 @@ function buildStructuredData({
     mainEntityOfPage: canonicalUrl,
     author: {
       '@type': 'Person',
-      name: cleanText(site.author) || cleanText(site.title)
+      name: authorName
     }
   };
 
+  if (origin.originalUrl) result.isBasedOn = origin.originalUrl;
   if (description) result.description = description;
   if (image) result.image = [image];
   if (datePublished) result.datePublished = datePublished;

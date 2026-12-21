@@ -63,10 +63,11 @@ For example:
 
 `tools/publish_article.py` handles:
 
-1. Extracting the top-level `# Title` (or `--title` override) and stripping existing front-matter.
+1. Extracting the top-level `# Title` (or existing front-matter `title` / `--title` override) while preserving non-conflicting front-matter fields.
 2. Writing `source/_posts/<slug>.md` with normalized Hexo front-matter while preserving heading structure.
 3. Copying relative local images into `source/uploads/<slug>/` and rewriting Markdown image paths to `/uploads/<slug>/<filename>`.
-4. Optionally generating MiniMax audio narration (`--with-audio`, `--audio-mode podcast|full`, `--voice-id ...`) and optionally committing/pushing (`--commit`, `--push`).
+4. Supporting repost articles (`--repost` / `npx hexo new repost "<Title>"` with `--author`, `--source-name`, `--original-url`, `--repost-note`), which are excluded from the original-only homepage, render an attribution card + copyright footer, point `<link rel="canonical">` to `original_url` by default, and receive MiniMax AI audio narration with repost-aware attribution prompts.
+5. Optionally generating MiniMax audio narration (`--with-audio`, `--audio-mode podcast|full`, `--voice-id ...`) and optionally committing/pushing (`--commit`, `--push`).
 
 After syncing, regenerate the static site with `npx hexo generate`.
 

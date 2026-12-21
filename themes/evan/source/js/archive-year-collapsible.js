@@ -108,12 +108,66 @@
         toggleYearCollapsed(yearDiv, year, collapsedYears, storage);
       });
     });
+
+    initArchiveKindFilter({ root });
+  }
+
+  function applyArchiveKindFilter(root, kind) {
+    if (!root?.querySelectorAll) return;
+    const normalized = ['all', 'original', 'translate', 'repost'].includes(kind) ? kind : 'all';
+
+    root.querySelectorAll('[data-archive-kind]').forEach(btn => {
+      const active = btn.getAttribute('data-archive-kind') === normalized;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    const archiveCard = root.querySelector('.archive-card') || root;
+    archiveCard.querySelectorAll('.archive-year').forEach(yearSection => {
+      let visibleInYear = 0;
+      yearSection.querySelectorAll('.archive-item').forEach(item => {
+        const itemKind = item.getAttribute('data-post-kind') || 'original';
+        const visible = normalized === 'all' || itemKind === normalized;
+        item.hidden = !visible;
+        if (visible) visibleInYear += 1;
+      });
+      yearSection.hidden = visibleInYear === 0;
+    });
+  }
+
+  function initArchiveKindFilter({ root = document, locationSearch = globalThis.location?.search } = {}) {
+    if (!root?.querySelector) return;
+    const toolbar = root.querySelector('[data-archive-kind-filter]');
+    if (!toolbar) return;
+    if (toolbar.dataset?.archiveKindBound === '1') return;
+    toolbar.dataset.archiveKindBound = '1';
+
+    toolbar.querySelectorAll('[data-archive-kind]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetKind = btn.getAttribute('data-archive-kind') || 'all';
+        applyArchiveKindFilter(root, targetKind);
+      });
+    });
+
+    if (locationSearch) {
+      try {
+        const params = new URLSearchParams(locationSearch);
+        const initialKind = params.get('kind');
+        if (initialKind && ['original', 'translate', 'repost'].includes(initialKind)) {
+          applyArchiveKindFilter(root, initialKind);
+        }
+      } catch {
+        // ignore invalid search string
+      }
+    }
   }
 
   // Auto-init in browsers.
   if (typeof window !== 'undefined' && typeof document !== 'undefined') {
     window.ArchiveYearCollapsible = window.ArchiveYearCollapsible || {};
     window.ArchiveYearCollapsible.initArchiveYearCollapsible = initArchiveYearCollapsible;
+    window.ArchiveYearCollapsible.initArchiveKindFilter = initArchiveKindFilter;
+    window.ArchiveYearCollapsible.applyArchiveKindFilter = applyArchiveKindFilter;
     window.addEventListener('DOMContentLoaded', () => {
       if (document.querySelector('.archive-card')) {
         initArchiveYearCollapsible();
@@ -128,5 +182,7 @@
     writeCollapsedYears,
     toggleYearCollapsed,
     initArchiveYearCollapsible,
+    initArchiveKindFilter,
+    applyArchiveKindFilter,
   };
 });

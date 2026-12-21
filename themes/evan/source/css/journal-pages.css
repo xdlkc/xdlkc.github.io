@@ -156,3 +156,218 @@
 .lang-switch:not(:has(.lang-slider[style])) .lang-btn[aria-pressed="true"] {
   background: var(--ink);
 }
+
+/* Repost & Translation origin attribution card, badges, and archive kind filter */
+.post-kind-pill,
+.post-kind-badge,
+.post-origin-badge,
+.site-search-kind-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--hairline-strong);
+  color: var(--muted-hover);
+  background: var(--bg-paper);
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.post-kind-pill--repost,
+.post-kind-badge--repost,
+.post-origin-card--repost .post-origin-badge,
+.site-search-kind-badge--repost {
+  color: var(--ink);
+  border-color: var(--ink);
+  background: transparent;
+}
+
+.post-origin-card {
+  max-width: 52rem;
+  margin: 0 0 28px;
+  padding: 16px 18px;
+  border: 1px solid var(--hairline-strong);
+  border-left: 3px solid var(--ink);
+  border-radius: 6px;
+  background: var(--bg-paper);
+  color: var(--ink);
+}
+
+.post-origin-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.post-origin-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  min-width: 0;
+}
+
+.post-origin-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.post-origin-label {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.post-origin-value {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.post-origin-link {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  max-width: 100%;
+}
+
+.post-origin-title-hint {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted-hover);
+  font-weight: 400;
+}
+
+.post-origin-note {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--hairline-strong);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.post-origin-note-label {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted-hover);
+}
+
+.post-origin-note-body {
+  margin: 0;
+  color: var(--ink);
+}
+
+.post-repost-copyright {
+  max-width: 52rem;
+  margin: 28px 0 8px;
+  padding: 12px 14px;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted-hover);
+}
+
+.post-repost-copyright a {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.archive-item-main {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+}
+
+.archive-item-main .post-kind-badge {
+  transform: translateY(-1px);
+}
+
+.archive-item[hidden],
+.archive-year[hidden] {
+  display: none !important;
+}
+
+.archive-kind-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.archive-kind-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 4px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--bg-surface);
+  color: var(--muted-hover);
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.archive-kind-btn:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.archive-kind-btn.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg-surface);
+}
+
+.archive-kind-count {
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+.site-search-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .post-origin-link {
+    margin-left: 0;
+  }
+  .post-origin-card {
+    padding: 14px;
+  }
+}
+

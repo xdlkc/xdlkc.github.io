@@ -1,3 +1,5 @@
+const { resolvePostOrigin } = require('./post-origin');
+
 function stripQueryAndHash(urlString) {
   const url = new URL(urlString);
   url.search = '';
@@ -5,7 +7,20 @@ function stripQueryAndHash(urlString) {
   return url.toString();
 }
 
-function buildCanonicalUrl({ siteUrl, pagePath }) {
+function stripHashOnly(urlString) {
+  const url = new URL(urlString);
+  url.hash = '';
+  return url.toString();
+}
+
+function buildCanonicalUrl({ siteUrl, pagePath, page } = {}) {
+  if (page && typeof page === 'object') {
+    const origin = resolvePostOrigin(page);
+    if (origin.canonicalOverride) {
+      return stripHashOnly(origin.canonicalOverride);
+    }
+  }
+
   const normalizedSiteUrl = siteUrl || '/';
   const normalizedPagePath = pagePath || '/';
 
@@ -23,7 +38,8 @@ if (typeof hexo !== 'undefined' && hexo.extend && hexo.extend.helper) {
   hexo.extend.helper.register('canonical_url', function canonicalUrl() {
     return buildCanonicalUrl({
       siteUrl: this.config.url,
-      pagePath: this.path || '/'
+      pagePath: this.path || '/',
+      page: this.page
     });
   });
 }

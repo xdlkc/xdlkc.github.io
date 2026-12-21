@@ -1,13 +1,28 @@
 <%
 const posts = (page.posts || site.posts).sort('date', -1).toArray();
+const resolveKind = post => {
+  if (typeof post_origin === 'function') return post_origin(post).kind;
+  const kind = String(post.kind || post.post_type || '').trim().toLowerCase();
+  if (['repost', 'reprint', '转载'].includes(kind) || post.repost === true) return 'repost';
+  if (['translate', 'translation', '翻译', '译文'].includes(kind)) return 'translate';
+  const cats = post.categories && typeof post.categories.toArray === 'function' ? post.categories.toArray().map(c => c.name) : [];
+  const tags = post.tags && typeof post.tags.toArray === 'function' ? post.tags.toArray().map(t => t.name) : [];
+  if (cats.some(c => ['转载', 'Repost', 'Reprint'].includes(c)) || tags.some(t => ['转载', 'Repost', 'Reprint'].includes(t))) return 'repost';
+  if (cats.some(c => ['翻译', '译文', 'Translation'].includes(c)) || tags.some(t => ['中文翻译', '翻译', '译文', 'Translate', 'Translation'].includes(t))) return 'translate';
+  return 'original';
+};
+const kindCounts = { all: posts.length, original: 0, translate: 0, repost: 0 };
 const groups = new Map();
 posts.forEach(post => {
+  const kind = resolveKind(post);
+  if (kindCounts[kind] !== undefined) kindCounts[kind] += 1;
   const year = date(post.date, 'YYYY');
   if (!groups.has(year)) groups.set(year, []);
-  groups.get(year).push(post);
+  groups.get(year).push({ post, kind });
 });
 const period = [page.year, page.month && String(page.month).padStart(2, '0'), page.day && String(page.day).padStart(2, '0')].filter(Boolean).join('-');
 const section = page.tag || page.category || period;
+const showKindFilter = !section && (kindCounts.repost > 0 || kindCounts.translate > 0);
 %>
 <%- partial('_partial/header') %>
 <div class="archive-shell container page-column journal-interior">
@@ -18,16 +33,47 @@ const section = page.tag || page.category || period;
     <% } else { %>
       <h1 data-en="Archive" data-zh="文章归档">Archive</h1>
     <% } %>
+    <% if (showKindFilter) { %>
+      <div class="archive-kind-filter" role="toolbar" aria-label="Filter posts by type" data-archive-kind-filter>
+        <button type="button" class="archive-kind-btn is-active" data-archive-kind="all" aria-pressed="true">
+          <span data-i18n-key="archive.filter.all">All</span>
+          <span class="archive-kind-count"><%= kindCounts.all %></span>
+        </button>
+        <button type="button" class="archive-kind-btn" data-archive-kind="original" aria-pressed="false">
+          <span data-i18n-key="archive.filter.original">Original</span>
+          <span class="archive-kind-count"><%= kindCounts.original %></span>
+        </button>
+        <% if (kindCounts.translate > 0) { %>
+          <button type="button" class="archive-kind-btn" data-archive-kind="translate" aria-pressed="false">
+            <span data-i18n-key="archive.filter.translate">Translation</span>
+            <span class="archive-kind-count"><%= kindCounts.translate %></span>
+          </button>
+        <% } %>
+        <% if (kindCounts.repost > 0) { %>
+          <button type="button" class="archive-kind-btn" data-archive-kind="repost" aria-pressed="false">
+            <span data-i18n-key="archive.filter.repost">Repost</span>
+            <span class="archive-kind-count"><%= kindCounts.repost %></span>
+          </button>
+        <% } %>
+      </div>
+    <% } %>
   </header>
   <main id="main-content" class="archive-card" tabindex="-1">
     <% groups.forEach((items, year) => { %>
       <section class="archive-year">
         <h2><%= year %></h2>
         <div class="archive-items-list">
-          <% items.forEach(post => { %>
-            <article class="archive-item">
+          <% items.forEach(({ post, kind }) => { %>
+            <article class="archive-item" data-post-kind="<%= kind %>">
               <time class="timeline-date" datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'MM-DD') %></time>
-              <a class="timeline-title" href="<%- url_for(post.path) %>"><%= post.title %></a>
+              <div class="archive-item-main">
+                <% if (kind === 'repost') { %>
+                  <span class="post-kind-badge post-kind-badge--repost" data-i18n-key="post.kind.repost">Repost</span>
+                <% } else if (kind === 'translate') { %>
+                  <span class="post-kind-badge post-kind-badge--translate" data-i18n-key="post.kind.translateShort">Trans</span>
+                <% } %>
+                <a class="timeline-title" href="<%- url_for(post.path) %>"><%= post.title %></a>
+              </div>
             </article>
           <% }) %>
         </div>
