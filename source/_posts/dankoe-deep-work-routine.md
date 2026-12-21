@@ -11,6 +11,9 @@ tags:
   - 生产力
 categories:
   - 翻译
+audio: /uploads/dankoe-deep-work-routine/audio.mp3
+audio_mode: podcast
+audio_duration: "07:23"
 ---
 
 中文翻译｜原作者 [DAN KOE](https://x.com/thedankoe)
