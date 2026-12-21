@@ -1,0 +1,96 @@
+{
+  "id": "terminal-bench-4-1",
+  "name": "Terminal-Bench 4.1",
+  "status": "reference",
+  "domain": "coding",
+  "category": "编程",
+  "description": "摘录官方 4.1 提交。分数对应模型、评测框架和推理档位的组合，不是同框架的模型对比。不计入综合分、7 项覆盖率或性价比前沿；4.0 单独保留。",
+  "descriptionEn": "Selected official 4.1 submissions. Scores describe model, harness, and effort combinations, not a controlled model-only comparison. Excluded from composite scores, seven-benchmark coverage, and the Pareto frontier; 4.0 remains separate.",
+  "unit": "%",
+  "higherIsBetter": true,
+  "sourceName": "Terminal-Bench · Harbor Hub",
+  "sourceUrl": "https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench/6/leaderboard?leaderboard=4-1-0",
+  "updatedAt": "2026-12-21",
+  "entries": [
+    {
+      "model": "GPT-6.3 Astra",
+      "score": 68.18,
+      "notes": "Codex 0.177.1 · max · 95% CI ±2.1 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json",
+      "modelId": "openai/gpt-6.3-astra",
+      "sourceJobId": "4b30c4e8-e97e-5c34-9e4f-05dfc27246f6"
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "score": 65.76,
+      "notes": "Claude Code 2.1.321 · max · 95% CI ±2.85 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-11-10-anthropic-claude-fable-5-2-max-claude-code.json",
+      "modelId": "anthropic/claude-fable-5-2",
+      "sourceJobId": "fbe95b83-08c5-52c4-914a-ce3961fe3bf6"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "score": 64.55,
+      "notes": "Antigravity CLI 1.5.7 · high · 95% CI ±3.23 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-11-14-4-1-0-gemini-gemini-4-carbon-high-antigravity-cli.json",
+      "modelId": "gemini/gemini-4-carbon",
+      "sourceJobId": "67143d52-f46c-5074-8f6b-90416e627c2b"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "score": 62.12,
+      "notes": "Codex 0.169.0 · max · 95% CI ±2.3 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json",
+      "modelId": "openai/gpt-6.2-astra",
+      "sourceJobId": "b98231ef-de8b-5552-b38d-63cd7772303e"
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "score": 61.52,
+      "notes": "Codex 0.169.0 · max · 95% CI ±2.75 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-sol-max-codex.json",
+      "modelId": "openai/gpt-6.2-sol",
+      "sourceJobId": "599de402-853f-5d2a-ba01-99dd7095987f"
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "score": 61.21,
+      "notes": "Antigravity CLI 1.5.12 · xhigh · 95% CI ±2.85 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-11-20-4-1-0-gemini-gemini-4-neon-xhigh-antigravity-cli.json",
+      "modelId": "gemini/gemini-4-neon",
+      "sourceJobId": "dc187a75-4c76-52ea-8616-eb89847d4542"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash-1214",
+      "score": 56.97,
+      "notes": "Claude Code 2.1.346 · max · 95% CI ±3.61 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json",
+      "modelId": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+      "sourceJobId": "c0b77234-a89f-5e1d-8c49-4a4964a3d5b4"
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "score": 56.36,
+      "notes": "Antigravity CLI 1.5.7 · high · 95% CI ±2.97 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json",
+      "modelId": "gemini/gemini-4-hydrogen",
+      "sourceJobId": "67e8bb27-fed1-5143-b7d5-58f7a2a1d6af"
+    },
+    {
+      "model": "Qwen4 Max",
+      "score": 45.15,
+      "notes": "mini-swe-agent 2.4.6 · xhigh · 95% CI ±3.54 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-01-4-1-0-dashscope-qwen4-max-xhigh-mini-swe-agent.json",
+      "modelId": "dashscope/qwen4-max",
+      "sourceJobId": "1e7c6a26-14c1-5d31-86a5-bf3d80a5bff3"
+    },
+    {
+      "model": "Amazon Ergo 1.0",
+      "score": 33.94,
+      "notes": "mini-swe-agent 2.4.6 · max · 95% CI ±3.8 pp",
+      "sourceUrl": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json",
+      "modelId": "bedrock/global.amazon.ergo-1.0",
+      "sourceJobId": "e39c7d22-ebb4-5bcb-abba-2fd7a952cc5e"
+    }
+  ]
+}

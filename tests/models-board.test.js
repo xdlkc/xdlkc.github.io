@@ -24,7 +24,7 @@ function makeTempDir(prefix) {
 test('Registry: discovers benchmarks across 5 domains, gates unranked models, and computes Pareto frontier', () => {
   const payload = ModelsGenerator.buildModelsPayload();
 
-  assert.equal(payload.totalBenchmarks, 11);
+  assert.equal(payload.totalBenchmarks, 12);
   const ids = payload.benchmarks.map((b) => b.id).sort();
   assert.deepEqual(ids, [
     'aa-intelligence-index',
@@ -37,7 +37,8 @@ test('Registry: discovers benchmarks across 5 domains, gates unranked models, an
     'livecodebench',
     'simpleqa-verified',
     'swe-bench-verified',
-    'terminal-bench'
+    'terminal-bench',
+    'terminal-bench-4-1'
   ]);
 
   // All 5 domains must be active
@@ -68,6 +69,43 @@ test('Registry: discovers benchmarks across 5 domains, gates unranked models, an
     assert.ok(payload.paretoFrontier[i].blendedUsd > payload.paretoFrontier[i - 1].blendedUsd);
     assert.ok(payload.paretoFrontier[i].compositeScore > payload.paretoFrontier[i - 1].compositeScore);
   }
+});
+
+test('Terminal-Bench 4.1 is visible as a sourced single benchmark without changing the composite', () => {
+  const payload = ModelsGenerator.buildModelsPayload();
+  const id = 'terminal-bench-4-1';
+  const bench = payload.benchmarks.find(b => b.id === id);
+  const without41 = ModelsGenerator.buildOverviewMatrix(
+    payload.benchmarks.filter(b => b.id !== id), ModelsGenerator.loadCatalog()
+  );
+  const rankedFields = rows => rows.filter(r => r.ranked).map(r => [
+    r.slug, r.rank, r.compositeScore, r.benchCount, r.coveragePct, r.domainScores
+  ]);
+  assert.equal(bench.status, 'reference');
+  assert.equal(payload.activeBenchmarkCount, 7);
+  assert.deepEqual(rankedFields(payload.overview), rankedFields(without41));
+  const frontier = rows => ModelsGenerator.computeParetoFrontier(rows.filter(r => r.ranked)).map(r => r.slug);
+  assert.deepEqual(frontier(payload.overview), frontier(without41));
+
+  const astra = bench.entries.find(r => r.model === 'GPT-6.3 Astra');
+  const flash = bench.entries.find(r => r.model === 'DeepSeek V4.1 Flash-1214');
+  assert.equal(astra.score, 68.18);
+  assert.match(astra.notes, /Codex .*max/);
+  assert.match(astra.sourceUrl, /4-1-0-openai-gpt-6-3-astra-max-codex/);
+  assert.equal(flash.score, 56.97);
+  assert.match(flash.sourceUrl, /flash-1214-max/);
+  assert.ok(!bench.entries.some(r => r.model === 'DeepSeek V4.1 Flash'));
+  assert.equal(payload.overview.find(r => r.slug === astra.slug).benchCount, 2);
+  assert.equal(payload.overview.find(r => r.slug === flash.slug).benchCount, 0);
+
+  const doc = buildBoardDom(payload).window.document;
+  const ctrl = ModelsBoard.initModelsBoard({ root: doc });
+  ctrl.selectTab(id);
+  const row = doc.querySelector('[data-model-row="GPT-6.3 Astra"]');
+  assert.match(row.textContent, /68[.]2%/);
+  assert.match(row.textContent, /Codex .*max/);
+  ctrl.selectTab('terminal-bench');
+  assert.equal(doc.querySelector('[data-model-row="GPT-6.3 Astra"]'), null);
 });
 
 test('Reference-only results retain the source score without producing a composite rank or price', () => {
@@ -104,7 +142,7 @@ test('A search from the composite view reveals matching unranked models and the 
   assert.equal(ModelsBoard.formatPrice(null, 'usd', 7.25), '—');
 });
 
-test('Catalog-only releases are searchable without changing scoring or borrowing older results', () => {
+test('Catalog additions remain searchable without borrowing historical or reference scores', () => {
   const payload = ModelsGenerator.buildModelsPayload();
   const newSlugs = [
     'deepseek-v4-1-flash-1214', 'ling-3-2-flash', 'minicpm5-15b-a2-5b'
@@ -114,8 +152,9 @@ test('Catalog-only releases are searchable without changing scoring or borrowing
     assert.ok(row, slug);
     assert.equal(row.rank, null);
     assert.equal(row.compositeScore, null);
-    assert.deepEqual(row.scores, {});
-    assert.match(row.unrankedReason, /待评测/);
+    assert.equal(row.benchCount, 0);
+    assert.deepEqual(row.scores, slug === 'deepseek-v4-1-flash-1214' ? { 'terminal-bench-4-1': 56.97 } : {});
+    assert.match(row.unrankedReason, slug === 'deepseek-v4-1-flash-1214' ? /参考/ : /待评测/);
   }
   const catalog = ModelsGenerator.loadCatalog();
   const withoutNew = { ...catalog, models: catalog.models.filter(row => !newSlugs.includes(row.slug)) };
@@ -132,7 +171,7 @@ test('Catalog-only releases are searchable without changing scoring or borrowing
   search.dispatchEvent(new dom.window.Event('input'));
   const link = doc.querySelector('[data-models-unranked-tbody] a[href="/models/deepseek-v4-1-flash-1214/"]');
   assert.ok(link);
-  assert.match(link.closest('tr').textContent, /待评测/);
+  assert.match(link.closest('tr').textContent, /参考/);
 });
 
 test('Verified Epoch AI runs add partial coverage without a composite rank', () => {
@@ -148,8 +187,9 @@ test('Verified Epoch AI runs add partial coverage without a composite rank', () 
     assert.equal(row.coveredDomains, 2);
     assert.equal(row.rank, null);
     assert.equal(row.compositeScore, null);
-    assert.deepEqual(row.scores, { 'gpqa-diamond': gpqa, 'simpleqa-verified': simpleqa });
-    for (const id of Object.keys(row.scores)) {
+    const activeScores = Object.fromEntries(Object.entries(row.scores).filter(([id]) => id !== 'terminal-bench-4-1'));
+    assert.deepEqual(activeScores, { 'gpqa-diamond': gpqa, 'simpleqa-verified': simpleqa });
+    for (const id of Object.keys(activeScores)) {
       const entry = payload.benchmarks.find(item => item.id === id).entries.find(item => item.slug === slug);
       assert.ok(entry.notes.includes(effort));
       assert.match(entry.notes, /Epoch AI.*CC BY 4\.0.*run /);
