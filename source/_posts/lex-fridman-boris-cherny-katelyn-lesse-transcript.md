@@ -24,20 +24,6 @@ audio_duration: "07:24"
 
 - 返回[本期节目主页](https://lexfridman.com/boris-cherny-katelyn-lesse/)
 - 观看[播客完整 YouTube 视频](https://youtube.com/watch?v=Ghu6Od2nCuA)
-- [1. 目录](#table-of-contents)
-- [2. 引言](#introduction)
-- [3. Claude 与 Claude Code 背后的工程](#engineering-behind-claude-038-claude-code)
-- [4. Claude 编写了 Claude Code 100% 的代码](#claude-writes-100-of-claude-code)
-- [5. 与 Claude 协作的策略](#strategies-of-working-with-claude)
-- [6. 10 倍到 100 倍的编程生产力提升](#10x-to-100x-programming-productivity-gains)
-- [7. 多智能体 AI 系统](#multi-agent-ai-systems)
-- [8. 苦涩的教训](#the-bitter-lesson)
-- [9. 招聘工程师与给年轻人的建议](#hiring-engineers-and-advice-for-young-people)
-- [10. Claude 与竞争对手](#claude-vs-competition)
-- [11. AI 蜂群](#ai-swarms)
-- [12. AI 对工作与意义的影响](#ai-effect-on-jobs-and-meaning)
-- [13. Harness 工程](#harness-engineering)
-- [14. 智能的本质](#nature-of-intelligence)
 
 ## 引言
 
