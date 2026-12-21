@@ -330,6 +330,41 @@
     "context": "AI头部公司进入纳指100成分股与融资条件变化，是观察AI板块资金面与估值情绪的重要信号。"
   },
   {
+    "id": "aihot-20261221-github-ai-797ba360",
+    "title": "GitHub 员工分享他们每天使用的 Copilot 技能",
+    "originalTitle": "These are the Copilot skills GitHub employees use every day",
+    "author": "Ashley Wolf",
+    "summary": "五位 GitHub 员工分享了他们每天使用的 Copilot 技能与日常工作自动化方式。文章同时讲解如何构建自己的 skill，方便读者复用这些来自官方团队的一线实践。",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "source": "GitHub Blog · AI & ML",
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "fetchedAt": "2026-12-21T17:18:46.237Z",
+    "score": 63,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 编程",
+      "开发工具",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "GitHub Copilot",
+      "工程实践",
+      "AI 编程",
+      "效率工具"
+    ],
+    "context": "GitHub 官方博客的一线工程实践分享，可了解 Copilot skills 在真实日常工作中的具体用法。",
+    "contentHtml": "<p>You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context?</p><p>Laura Coursen (<a href=\"https://github.com/lecoursen\">@lecoursen</a>), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review.</p><p>I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: <strong>What do I want Copilot to get ready for me?</strong></p><p>An <a href=\"https://docs.github.com/copilot/concepts/agents/about-agent-skills\">agent skill</a> is a folder with a <code>SKILL.md</code> file that tells Copilot when and how to do a task. You can share that folder with a teammate, review changes in a pull request and improve the instructions together.</p><h2><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#try-your-first-skill-in-the-github-copilot-app\">Try your first skill in the GitHub Copilot app</a></h2><p>First, teach Copilot to tell articles from shared snippets by looking at their file paths. You don’t need the GitHub Docs repository or any of the example files. Copilot will classify the names you give it.</p><p><a href=\"https://docs.github.com/copilot/concepts/copilot-surfaces/github-copilot-app\">Download the GitHub Copilot app</a> and sign in. Start a local session in a repository you trust.</p><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#1-write-the-instructions\">1. Write the instructions</a></h3><p>Ask Copilot to create <code>.github/skills/sort-docs/SKILL.md</code> in this session using the text below. Review the file in Changes.</p><pre><code>--- \nname: sort-docs \ndescription: Classify a list of documentation paths before a review. \n--- \nUse only the paths supplied in the prompt. Don't use tools. \nPrint one line per path, in order: label, colon, space, path. \nUse these labels: \n- Article for .md paths under content/ \n- Shared snippet for .md paths under data/reusables/ \n- Check manually for everything else\n</code></pre><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#2-run-the-skill\">2. Run the skill</a></h3><p>Type <code>/skills reload</code>, then ask:</p><pre><code>Use the sort-docs skill to classify content/start.md\nand data/reusables/auth.md.\n</code></pre><p>Check that Copilot used sort-docs. Compare the result with the example below.</p><pre><code>Article: content/start.md\nShared snippet: data/reusables/auth.md\n</code></pre><p>If the skill doesn’t appear, check the file path in Changes and open Customize &gt; Skills in the app.</p><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#3-test-an-unfamiliar-file-path\">3. Test an unfamiliar file path</a></h3><p>Ask, “Use the sort-docs skill to classify README.md.” You should get <code>Check manually: README.md</code>. That’s deliberate. The folder names are a convention we chose for this example. Your project might use different ones.</p><p>Now go back to that pull request. Suppose the only file that changed was <code>data/reusables/auth.md</code>. Our skill flags it as a shared snippet. How do you find the pages that use it?</p><p>In a project that includes snippets by filename, search for <code>auth.md</code> in your editor. If <code>content/sign-in.md</code> includes it, add the sign-in guide to your review list. That page never appeared in the diff. Laura’s skill helps with this next step. Ours only sorts paths.</p><h2><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#four-more-workflows-at-github\">Four more workflows at GitHub</a></h2><p>You can adapt these example prompts to your own tools and permissions. Dan’s plugin is also publicly available.</p><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#check-a-contract-summary-against-the-source\">Check a contract summary against the source</a></h3><p><strong>The workflow:</strong> Dan Velton (<a href=\"https://github.com/dvelton\">@dvelton</a>) in GitHub Legal checks AI summaries against the source. A section number tells you where to look. It doesn’t tell you whether the summary got the clause right.</p><p><strong>The prompt:</strong> “Show me the exact language behind each claim in this summary.”</p><p><strong>The skill:</strong> Dan’s <a href=\"https://github.com/dvelton/eyeball\">Eyeball plugin</a> includes a <a href=\"https://github.com/dvelton/eyeball/blob/main/skills/eyeball/SKILL.md\">skill</a> that puts highlighted screenshots of relevant excerpts next to the analysis in a Word document.</p><p><strong>Why it works:</strong> Dan can compare the AI tool's claim with the clause and decide whether he agrees with the interpretation.</p><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#keep-captions-clear-of-video-controls\">Keep captions clear of video controls</a></h3><p><strong>The workflow:</strong> Amanda Evans Kramer (<a href=\"https://github.com/al-evans\">@al-evans</a>) works on social media at GitHub. A transcript can get every word right and still leave a viewer trying to read a caption behind a button.</p><p><strong>The prompt:</strong> “Add captions to this vertical clip using the attached SRT. Keep the text clear of the app UI on Instagram Reels and TikTok.”</p><p><strong>The skill:</strong> <code>embed-captions</code> breaks the supplied captions into short cues and burns them into the video. It uses Mona Sans in a rounded box, with captions placed in a safe zone away from platform controls.</p><p><strong>Why it works:</strong> The workflow makes caption placement consistent across clips. It also aligns captions to speech and scene cuts, then checks the rendered video for timing issues and flashes.</p><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#check-for-a-reply-before-following-up\">Check for a reply before following up</a></h3><p>If I ask a question in a message and someone answers on a GitHub Issue, I want to find that reply <em>before</em> I send a follow-up email.</p><p>So I ask, <strong>“Who am I waiting on this week?”</strong></p><p>I call my skill Cat Herder. It looks for replies across conversations, emails, and GitHub threads it can access. If it can’t find an answer, it drafts a follow-up for me to review.</p><p>Sometimes I check the thread and decide nobody needs another ping. When someone does, I edit the draft and send it myself.</p><h3><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#compare-uptime-targets-with-team-guidelines\">Compare uptime targets with team guidelines</a></h3><p><strong>The workflow:</strong> Mike Crittenden (<a href=\"https://github.com/crittermike\">@crittermike</a>), an engineering manager at GitHub, compares a service’s uptime target with GitHub’s internal guidelines.</p><p><strong>The prompt:</strong> “Where does this service’s uptime target differ from our guidelines?”</p><p><strong>The skill:</strong> Mike’s <code>slo-review</code> compares the service level objective, or SLO, with the guidelines and lists differences for the team to review.</p><p><strong>Why it works:</strong> The team can start with a specific difference and decide whether to change the target or explain the exception.</p><h2><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#give-a-teammate-a-turn\">Give a teammate a turn</a></h2><p>Pick a workflow you repeat. Write down one input, the result you expect, and a case where you’d rather have Copilot ask you than guess. Keep the first version small enough to check by hand.</p><p>To share your skill with a project, open a pull request with <code>.github/skills/&lt;name&gt;/SKILL.md</code>. Link to it from the README. Include the command, sample input and expected output.</p><p>Ask a teammate to try the skill on your branch without you there to explain it. Use their first question to improve <code>SKILL.md</code>.</p><p>Each person needs access to the repository, Copilot, and any tools or data the workflow uses. Instructions don’t grant or restrict permissions. Use the permission settings in your tools to limit what a skill can do.</p><h2><span></span><a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/#where-to-go-next\">Where to go next</a></h2><p><strong>Use a skill across projects.</strong> For personal use, put it in <code>~/.copilot/skills/&lt;name&gt;/SKILL.md</code>. For a team collection, create a private repository such as <code>my-skills</code> with a <code>skills/&lt;name&gt;/SKILL.md</code> folder structure. Give teammates read access. That alone won’t load the skills. After reviewing a skill, they can copy its whole folder into <code>~/.copilot/skills/</code> and start a new local session in the app.</p><p><strong>Prefer the terminal?</strong> Start <code>copilot</code> in the same project and enter <code>/sort-docs content/start.md data/reusables/auth.md</code>.</p><p><strong>Optionally, preview a public skill with GitHub CLI.</strong> <a href=\"https://cli.github.com/\">Install GitHub CLI</a> if you want to use this optional path. This is a different tool from the GitHub Copilot app and Copilot CLI. With <a href=\"https://github.com/cli/cli/releases/tag/v2.90.0\">GitHub CLI 2.90.0 or later</a>, run this in your terminal:</p><pre><code>gh skill preview github/awesome-copilot documentation-writer\n</code></pre><p>This shows you the instructions. It doesn’t install the skill or write documentation. Review the files and any scripts before you <a href=\"https://cli.github.com/manual/gh_skill_install\">install a skill</a>. If you adapt someone else’s work, check the license, and keep any required attribution.</p><p><strong>Contribute your own skill.</strong> Remove private details and check that you have permission to share it. If it fills a gap in Awesome Copilot, follow the <a href=\"https://github.com/github/awesome-copilot/blob/main/CONTRIBUTING.md#adding-skills\">contribution guide</a> to propose it.</p><p>You can ask for help in <a href=\"https://github.com/orgs/community/discussions/categories/copilot-conversations\">GitHub Community</a>. For more on sharing skills across tools, see <a href=\"https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/\">Build once, run on any agent</a>.</p>"
+  },
+  {
     "id": "aihot-20261221-eastmoney-724-50fc3c28",
     "title": "俄方称俄军在黑海击中两艘货船",
     "originalTitle": "俄罗斯方面表示：俄军在黑海击中了两艘货船",
@@ -4954,37 +4989,5 @@
     ],
     "context": "Datasette 作者亲自拆解自家网站的真实生产架构，是了解该开源工具实际工程用法的难得案例。",
     "contentHtml": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nI behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href=\"https://simonwillison.net/2021/Jul/28/baked-data/\">The Baked Data architectural pattern</a> and the <a href=\"https://github.com/simonw/datasette.io\">simonw/datasette.io</a> repository on GitHub.</p>\n<p><lite-youtube videoid=\"g3VUzwIihqU\" js-api=\"js-api\"\n  title=\"How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n  playlabel=\"Play: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/baked-data\">baked-data</a></p>"
-  },
-  {
-    "id": "aihot-20261219-simon-willison-dab109e8",
-    "title": "Simon Willison 引述 Maciej Cegłowski：AI 峰会上用与不用 AI 编程者观点尖锐分化",
-    "originalTitle": "Quoting Maciej Cegłowski",
-    "summary": "Simon Willison 引述 Maciej Cegłowski《Notes From Atop the AI Summit》中的观察：亲手用 AI 写代码、处理数据的人完全相信 AI 是变革性技术，而人文社科学者更倾向将其贬为把大规模版权侵权变成劣质学生作业的过度炒作引擎。Cegłowski 指出，跨越这道\"代码/文本鸿沟\"的讨论很难不显得居高临下或像狂热信徒。",
-    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-19T21:53:24.000Z",
-    "fetchedAt": "2026-12-19T22:49:49.948Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业观察",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "观点",
-      "AI编程助手",
-      "Maciej Cegłowski",
-      "LLM"
-    ],
-    "context": "这一观察把 AI 认知分裂归因于是否亲手使用，为理解行业舆论对立提供了一个切面。",
-    "contentHtml": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>\n<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\">Maciej Cegłowski</a>, Notes From Atop the AI Summit</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/maciej-ceglowski\">maciej-ceglowski</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>"
   }
 ]
