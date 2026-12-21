@@ -11,6 +11,9 @@ tags:
   - 开源硬件
 categories:
   - 翻译
+audio: /uploads/heypcbai-microduck/audio.mp3
+audio_mode: podcast
+audio_duration: "05:33"
 ---
 
 中文翻译｜原作者 [HeyPCB](https://x.com/heypcbai)
