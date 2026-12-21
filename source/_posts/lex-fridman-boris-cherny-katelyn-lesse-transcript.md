@@ -11,6 +11,9 @@ tags:
   - AI
 categories:
   - 翻译
+audio: /uploads/lex-fridman-boris-cherny-katelyn-lesse-transcript/audio.mp3
+audio_mode: podcast
+audio_duration: "07:24"
 ---
 
 中文翻译｜原作者 [Lex Fridman](https://lexfridman.com/)
