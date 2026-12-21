@@ -372,6 +372,38 @@
     "context": "AI 编程代理深度介入软件发布流程的背景下，此类针对自动化代理的指控引发社区对发布流水线可信度的关注。"
   },
   {
+    "id": "aihot-20261221-kubernetes-blog-6274c5c6",
+    "title": "Kubernetes v1.38：kubectl 用户偏好配置 kuberc 正式毕业至稳定版",
+    "originalTitle": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+    "summary": "Kubernetes v1.38 中，kubectl 用户偏好功能 kuberc 正式毕业为稳定版。它让用户自行选择启用更安全的行为，而不破坏 kubectl 严格保持的向后兼容性、不影响他人脚本。其功能分为三大类，别名（Aliases）为其中之一，该功能由 SIG CLI 推动落地。",
+    "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+    "source": "Kubernetes Blog",
+    "publishedAt": "2026-12-21T18:30:00.000Z",
+    "fetchedAt": "2026-12-21T19:51:05.712Z",
+    "score": 75,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "开源生态"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "云原生",
+      "Kubernetes",
+      "kubectl",
+      "kuberc"
+    ],
+    "context": "kubectl 长期因严格兼容承诺难以引入可防止误删的破坏性变更，kuberc 用用户级 opt-in 的方式化解了这一矛盾。",
+    "contentHtml": "<p>Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the <a href=\"https://kubernetes.io/releases/version-skew-policy/#kubectl\">version skew policy</a>\nor in the <a href=\"https://kubernetes.io/docs/reference/deprecation-policy/#deprecating-a-flag-or-cli\">deprecation policy</a>.\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent across versions. At the same time, this puts\na lot of pressure on the kubectl maintainers to ensure that this statement remains\ntrue. Unfortunately, sometimes this means not being able to introduce breaking\nchanges, even when they would protect users from unintentional deletions.\n<code>kuberc</code> solves this by letting each user opt into safer behavior, without breaking\nanyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited\nto announce that kubectl user preferences (<code>kuberc</code>) are graduating to stable\nin the 1.38 release.</p><p>The functionality of <code>kuberc</code> can be divided into three main categories:</p><ol><li><em>Aliases</em> let you create shorter alternatives to built-in kubectl commands,\noptionally with preset flags and arguments.</li><li><em>Defaults</em> let you set default values for kubectl flags.</li><li><em>Credential plugin policy</em> controls which credential plugins kubectl may execute.</li></ol><h2>How it works</h2><p>A full description of this functionality is available <a href=\"https://kubernetes.io/docs/reference/kubectl/kuberc/\">in our official documentation</a>,\nbut this blog post should give you a quick introduction into the land of customizing\nkubectl.</p><p><code>kuberc</code> is a configuration file like any other one you may be familiar with.\nBy default, it is located in <code>~/.kube/kuberc</code> and is loaded by <code>kubectl</code> during\nevery command invocation. You don't need to create it by hand, run <code>kubectl kuberc view</code>\nand if the file doesn't exist, <code>kubectl</code> offers to generate one:</p><h4>Note:</h4><p>Make sure to use kubectl v1.38 or later.</p><pre><code>$ kubectl kuberc view\nkuberc file not found at /home/user/.kube/kuberc\nWould you like to generate a default kuberc file with recommended options? (y/N): y\nUpdated /home/user/.kube/kuberc\n</code></pre><p>Answering <code>y</code> will create the file with the Kubernetes <a href=\"https://kubernetes.io/docs/reference/kubectl/kuberc/#suggested-defaults\">recommended default options</a>:</p><ul><li><code>apply</code> commands will use <code>--server-side</code> by default</li><li><code>delete</code> commands will use <code>--interactive</code> by default</li></ul><p>The <code>kuberc</code> entry for the above two options is shown below:</p><pre><code><span><span><span>apiVersion</span><span>:</span><span> </span><span>kubectl.config.k8s.io/v1</span><span>\n</span></span></span><span><span><span></span><span>kind</span><span>:</span><span> </span><span>Preference</span><span>\n</span></span></span><span><span><span></span><span>defaults</span><span>:</span><span>\n</span></span></span><span><span><span></span>- <span>command</span><span>:</span><span> </span><span>apply</span><span>\n</span></span></span><span><span><span>  </span><span>options</span><span>:</span><span>\n</span></span></span><span><span><span>  </span>- <span>default</span><span>:</span><span> </span><span>\"true\"</span><span>\n</span></span></span><span><span><span>    </span><span>name</span><span>:</span><span> </span><span>server-side</span><span>\n</span></span></span><span><span><span></span>- <span>command</span><span>:</span><span> </span><span>delete</span><span>\n</span></span></span><span><span><span>  </span><span>options</span><span>:</span><span>\n</span></span></span><span><span><span>  </span>- <span>default</span><span>:</span><span> </span><span>\"true\"</span><span>\n</span></span></span><span><span><span>    </span><span>name</span><span>:</span><span> </span><span>interactive</span><span>\n</span></span></span></code></pre><p>You can manage the file either by editing it directly or with the <code>kubectl kuberc</code>\ncommand, which has two subcommands: <code>view</code> shown earlier, which displays the current\nfile, and <code>set</code> which sets values in its sections.</p><h2>Aliases</h2><p>Aliases are meant to provide a shorthand for frequently used commands, or allow\nyou to customize the behavior of <code>kubectl</code> commands. For example, you can define\na shorthand for an extended <code>kubectl get</code> command like so:</p><pre><code><span><span>kubectl kuberc <span>set</span> --section aliases --name gj --command get --option <span>output</span><span>=</span>json\n</span></span></code></pre><p>which will result in the following section being added to your <code>kuberc</code> file:</p><pre><code><span><span><span>aliases</span><span>:</span><span>\n</span></span></span><span><span><span></span>- <span>command</span><span>:</span><span> </span><span>get</span><span>\n</span></span></span><span><span><span>  </span><span>name</span><span>:</span><span> </span><span>gj</span><span>\n</span></span></span><span><span><span>  </span><span>options</span><span>:</span><span>\n</span></span></span><span><span><span>  </span>- <span>default</span><span>:</span><span> </span><span>json</span><span>\n</span></span></span><span><span><span>    </span><span>name</span><span>:</span><span> </span><span>output</span><span>\n</span></span></span></code></pre><p>Now, running <code>kubectl gj</code> will execute <code>kubectl get</code> with <code>output=json</code> as the default.</p><h2>Defaults</h2><p>The defaults section was populated earlier when I showed an example of running\n<code>kubectl kuberc view</code>. It currently contains two default values: <code>--server-side=true</code>\nfor <code>kubectl apply</code> and <code>--interactive=true</code> for <code>kubectl delete</code>. As before, you\ncan adjust other commands by running <code>kubectl kuberc set</code>. Equivalent <code>kubectl kuberc set</code>\ncommands for setting these two defaults would look like:</p><pre><code><span><span>kubectl kuberc <span>set</span> --section defaults --command apply --option server-side<span>=</span><span>true</span>\n</span></span></code></pre><pre><code><span><span>kubectl kuberc <span>set</span> --section defaults --command delete --option <span>interactive</span><span>=</span><span>true</span>\n</span></span></code></pre><h2>Credential Plugin Policy</h2><p><a href=\"https://kubernetes.io/docs/reference/access-authn-authz/authentication/#client-go-credential-plugins\">Credential Plugins</a>\nallow users to execute binaries responsible for acquiring credentials to authenticate\nthe client to the cluster. Unfortunately, this mechanism provides no way to restrict\nwhich binaries can be executed. That is why <a href=\"https://www.kubernetes.dev/community/community-groups/sigs/cli/\">SIG CLI</a>\nin cooperation with <a href=\"https://git.k8s.io/community/sig-auth\">SIG Auth</a> decided to\nlet users restrict which binaries can run as credential plugins.</p><p>The simplest option, and <a href=\"https://kubernetes.io/docs/reference/kubectl/kuberc/#credential-plugin-policy\">recommended</a>,\nis the <code>DenyAll</code> policy, which prevents all exec plugins from running:</p><pre><code><span><span>kubectl kuberc <span>set</span> --section credentialplugin --policy DenyAll\n</span></span></code></pre><p>is equivalent to the following <code>kuberc</code> entry:</p><pre><code><span><span><span>credentialPluginPolicy</span><span>:</span><span> </span><span>DenyAll</span><span>\n</span></span></span></code></pre><p>Users can pick one of the three available policies:</p><ul><li><code>AllowAll</code> - no restrictions on which binaries are allowed to run. This is the\ndefault, for backwards compatibility.</li><li><code>DenyAll</code> - no binaries may run as credential plugins.</li><li><code>Allowlist</code> - only binaries on an explicit list may run as credential plugins.</li></ul><p>All the information you need to get going is available in <a href=\"https://kubernetes.io/docs/reference/kubectl/kuberc/#credential-plugin-policy\">our official documentation</a>.</p><h2>Debugging</h2><p>Whenever you're in doubt, feel free to run <code>kubectl</code> with increased verbosity.\nAt <code>-v=5</code>, you should get all the debugging information this feature provides,\nwhich will be crucial when reporting issues.</p><h2>What's next</h2><p>I hope that <code>kubectl</code> user preferences will open up new possibilities for Kubernetes\nand its users. There are many more tweaks and options to customize your <code>kubectl</code>\nexperience, but we couldn't cover all of them in this short post. You can learn\nmore about them in the official <a href=\"https://kubernetes.io/docs/reference/kubectl/kuberc/\">kuberc documentation</a>.</p><h2>Get involved</h2><p>Kubectl user preferences have graduated as a stable feature, but that doesn't mean\nwe are done. We'd love to hear what other problems you would like to see solved.\nFeel free to join the <a href=\"https://kubernetes.slack.com/archives/C2GL57FJ4\">SIG CLI slack channel</a>,\nor open an issue in the <a href=\"https://git.k8s.io/kubectl/\">kubectl repository</a>.\nYou can also join our <a href=\"https://www.kubernetes.dev/community/community-groups/sigs/cli/#meetings\">community meetings</a>,\nheld every other Wednesday, and share your stories with us.</p>",
+    "author": "By Maciej Szulik (Defense Unicorns, Inc.) |\nMonday, December 21, 2026"
+  },
+  {
     "id": "aihot-20261221-techcrunch-ai-7334ba82",
     "title": "OpenAI 为未发布的强大模型 GPT-Ada 寻找合作伙伴",
     "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -4959,37 +4991,5 @@
       "2027预测"
     ],
     "context": "年度 Ask HN 预测帖是观察技术社区对来年趋势集体判断的固定窗口，历届讨论常汇集大量一线工程师观点。"
-  },
-  {
-    "id": "aihot-20261220-hacker-news-top-3e3ab6be",
-    "title": "GitHub 项目 robotic：屏蔽网站上的 Anthropic 流量",
-    "originalTitle": "Block Anthropic traffic from your websites",
-    "author": "ashbreaker",
-    "summary": "GitHub 开源项目 robotic 提供在自有网站上屏蔽来自 Anthropic 流量的方案。该项目登上 Hacker News 热榜，获得 245 分和 126 条评论，显示社区对屏蔽 AI 流量这一话题的关注度较高。",
-    "url": "https://github.com/LEXUGE/robotic",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-20T12:37:23.000Z",
-    "fetchedAt": "2026-12-20T13:49:01.306Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Anthropic",
-      "开源项目",
-      "网站屏蔽",
-      "Hacker News"
-    ],
-    "context": "围绕 AI 流量与网站内容授权的争议持续，站长侧屏蔽工具正成为工程社区热点。"
   }
 ]
