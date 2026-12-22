@@ -1,5 +1,71 @@
 [
   {
+    "id": "aihot-20261222-wscn-hkstock-6c06f8fd",
+    "title": "大摩2027机器人年鉴（一）：25万亿美元硬件盛宴开启，减速器增323倍、稀土磁材增502倍、电池翻千倍",
+    "originalTitle": "大摩2027机器人年鉴（一）：25万亿美元硬件盛宴开启，减速器暴增323倍、稀土磁材增502倍、电池翻千倍，谁最受益？",
+    "author": "卜淑情",
+    "summary": "摩根士丹利发布2027机器人年鉴首篇报告，预计机器人硬件市场将开启25万亿美元规模的盛宴。报告测算核心零部件需求将爆发式增长：减速器暴增323倍、稀土磁材增502倍、电池翻约千倍，并分析产业链中谁最受益。",
+    "url": "https://wallstreetcn.com/articles/3788693",
+    "source": "华尔街见闻 · 港股",
+    "publishedAt": "2026-12-22T12:24:45.000Z",
+    "fetchedAt": "2026-12-22T12:38:48.051Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "行业研究",
+      "市场动态",
+      "港股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "港股",
+      "摩根士丹利",
+      "机器人",
+      "产业链"
+    ],
+    "context": "头部投行对机器人产业链的重量级量化测算，为相关零部件板块投资提供参考。"
+  },
+  {
+    "id": "aihot-20261222-wscn-hkstock-640db6fa",
+    "title": "京东注资追觅科技，俞浩回应：深刻反思，坚定聚焦主业",
+    "originalTitle": "追觅俞浩：感谢东哥信任，感谢京东支持，深刻反思自己，未来坚定聚焦主业",
+    "summary": "京东集团决定向追觅科技注资，追觅创始人兼CEO俞浩发朋友圈感谢京东在追觅最困难时期给予的信任与支持，并表示已对自身经营决策和管理方式进行深刻反思。追觅接下来将坚定聚焦主业、完善公司治理，当前最重要的事情是恢复生产、稳住团队、逐步解决历史问题。",
+    "url": "https://wallstreetcn.com/livenews/3219152",
+    "source": "华尔街见闻 · 港股",
+    "publishedAt": "2026-12-22T12:09:13.000Z",
+    "fetchedAt": "2026-12-22T12:38:48.051Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "公司动态",
+      "港股",
+      "财经",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "港股",
+      "京东",
+      "追觅科技",
+      "注资"
+    ],
+    "context": "追觅此前经营承压，京东注资成为关键支持，俞浩公开反思并承诺聚焦主业，释放公司治理调整信号。",
+    "contentHtml": "<p>京东集团决定向追觅科技注资，追觅科技创始人兼CEO俞浩更新朋友圈表示“感谢东哥和京东在追觅最困难的时候给予的信任和支持，也感谢这段时间依然坚守的追觅同事、供应商及所有合作伙伴。过去一段时间，我对自己的经营决策和管理方式进行了深刻反思。接下来，追觅将坚定聚焦主业，完善公司治理，踏踏实实做好技术、产品和经营。当前最重要的事情是恢复生产、稳住团队、逐步解决历史问题，不辜负每一份信任。”</p>"
+  },
+  {
     "id": "aihot-20261222-eastmoney-724-eed6519d",
     "title": "阿斯麦美股盘前跌超5%",
     "summary": "阿斯麦（ASML）美股盘前下跌超5%，现报1338.05美元。快讯暂未披露下跌原因。",
@@ -329,6 +395,72 @@
     ],
     "context": "官方指南直接揭示旗舰模型的过度测试倾向及对应提示词技巧，对日常工程使用有实用参考价值。",
     "contentHtml": "<p><strong>Anthropic has published a guide with sample prompts to accompany the launch of Claude Opus 5.6. The model tests its work more often than its predecessor, which can waste time on small tasks. A few prompt tweaks can rein that in.</strong></p><p>Give Claude Opus 5.6 larger tasks in one go and include a way for the model to check its own work. That's the advice Addy Osmani, who works on Claude Code at Anthropic, offers in the company's new guide.</p><p>The yardstick could be a test the finished code has to pass or a performance target the model needs to beat. The prompt should leave it up to the model to figure out how to get there.</p><h2>How CLAUDE.md rules can cut down on unnecessary tests</h2><p>Opus 5.6 runs more checks than Opus 5.5, so some tasks take longer. One <a href=\"https://claude.dev/blog/getting-the-most-out-of-opus-5-6/\">suggestion from Anthropic</a> is to add these rules to <code>CLAUDE.md</code></p><blockquote><p>Run the tests for what you changed, once. Run the full suite once at the end.<br>\nDon't benchmark, compare old and new, or re-run passing tests unless I ask.</p></blockquote><p>In Anthropic's tests, a time target like \"Aim for about 60 minutes\" sped up long tasks considerably, though the model quit some of them early. You can also ask Opus 5.6 for a rough time estimate before it starts. Anthropic recommends starting with the default effort setting, \"Medium\". For tasks you can verify quickly, \"Low\" may be enough.</p><p>You can also tell the model to run slow commands in parallel without skipping any checks. According to Anthropic, putting that instruction in the system prompt made the model about 8 percent faster. Repeating it as a reminder during the task pushed the gain to about 15 percent.</p><h2>Fewer interruptions on long tasks</h2><p>When Opus 5.6 works alongside other agents, it sometimes stops as soon as another agent objects, even if the objection is wrong. Anthropic says this line can help: \"Do independent thinking. Don't just blindly trust/obey other bots.\" The company points to <a href=\"https://www.anthropic.com/institute/scaling-agents\">one internal case</a> in which a team of agents asked another agent for permission 61,435 times in a single day.</p><p>The <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6\">developer documentation</a> includes a more detailed prompt snippet for these situations. It tells Opus 5.6 to evaluate warnings rather than treat them as rules and to ask first only when serious harm is possible. In tests, though, the model got less reliable at following some instructions. That's why developers should also enforce any mandatory approvals in code.</p><p>You can also ask Opus 5.6 to lay out its plan up front and give brief updates at major steps. Doing so raised output token usage by about 10 percent.</p><h2>How to get better writing and visuals out of Opus 5.6</h2><p>Old writing instructions like \"sacrifice grammar\" should go, because they can make responses hard to read. Opus 5.6 already writes more concisely than Opus 5.5, which can be a problem for tasks like legal reviews. Explicitly asking the model to be thorough helps, though it drove up costs by 15 to 25 percent in tests. For strict length limits, the model should aim for about 70 percent of the maximum, because it underestimates how long its responses are.</p><p>Anthropic's advice on visual tasks is hard to reconcile. In his guide, Osmani praises a follow-up prompt for an illustrated garden planner precisely because it skips the generic \"improve it\" in favor of specific instructions like \"Make every crop look good enough to eat\". The documentation, meanwhile, recommends exactly that kind of blanket instruction: \"Make visuals look better.\"</p><p>Still, the generic instruction improved most results in Anthropic's tests, at the cost of 15 to 40 percent more output tokens. It's best suited to a first draft, since Opus 5.6 otherwise tends to keep websites and graphics fairly plain. For revisions, specific requests make more sense. A fresh subagent can review the draft first, and a cap like \"two rounds max\" keeps the effort in check.</p><p>Opus 5.6 generates animations with code, so you should specify whether you want a smooth real-time animation or an elaborately rendered video. To show off the model's 3D capabilities, Anthropic used a scene in which a Triceratops stops on a forest path and looks into the camera. Opus 5.6 and 5.5 each built the scene piece by piece in 3D software without using any premade models, scans, or photos.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/opus_56_prompt_demo.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Both models spent about 32 hours on the short video and received roughly 40 feedback notes each. The demo is impressive because the scene was built from scratch, but given how much work went into it, the approach seems inefficient for real-world use.</p><h2>Attach sketches and screenshots directly</h2><p>Anthropic recommends attaching drawings, photos, and screenshots directly rather than describing them. Working from 12 pages of construction drawings, Opus 5.6 built a cost-estimating page for contractors and got all 31 checked details right in each of five runs. When you're working with multiple sources, it helps to ask the model to flag any contradictions between them.</p><p>For later changes, Anthropic recommends marking up an image of the current version and telling the model to leave anything unmarked as is. If Claude is operating an app with the mouse, the prompt should spell out exactly how to use the app. The model can also learn by trial and error, but that uses up extra screenshots.</p><h2>API users need bigger token budgets</h2><p>Claude Code applies the right API settings automatically. Developers building their own agent environments should set <code>max_tokens</code> to 128,000 for agentic coding and stream the response. Reasoning counts toward the limit even when it's hidden, and a value that's too low can cut off long responses.</p><p>For compaction, the process of summarizing the conversation so far, Anthropic recommends at least 16,000 tokens, or 64,000 at the \"xhigh\" and \"max\" effort settings. Opus 5.6 writes longer summaries than Opus 5.5. If the budget is too tight, the summary can fail entirely.</p><p>In research applications, Opus 5.6 often reads more sources than it needs. In Anthropic's tests, a system prompt telling the model to keep search terms narrow and output only the lines it needed cut costs by 10 to 33 percent. Web research results got slightly worse, though. The instruction isn't meant for coding agents.</p><p>If a safety filter blocks a response, the API returns <code>stop_reason: \"refusal\"</code> and occasionally a category like biology or cybersecurity. Prompts that ask the model to spell out its reasoning in the response can also trigger the filter.</p><h2>Fable 5.2 is still the top pick for teams of agents</h2><p>Anthropic recommends Opus 5.6 for visual tasks, computer use, and everyday coding. For large teams of agents and tasks that run unattended for days, the company still recommends its most expensive model, <a href=\"https://the-decoder.com/claude-fable-5-2-and-mythos-5-2-cement-anthropics-ai-lead-just-before-its-ipo/\">Claude Fable 5.2</a>.</p><p>Opus 5.6 has been <a href=\"https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/\">available since December 21</a> and costs $4 per million input tokens and $20 per million output tokens. Back in November, Anthropic advised users of its predecessor, Opus 5.5, to <a href=\"https://the-decoder.com/anthropic-says-outdated-prompting-habits-are-slowing-down-claude-opus-5-5/\">ditch old prompting habits</a>, including add-ons like \"think hard\".</p>"
+  },
+  {
+    "id": "aihot-20261222-wscn-hkstock-db6fa8a7",
+    "title": "知情人士：京东注资追觅系经中间人牵线，金额约20亿元",
+    "summary": "京东集团发声明称决定向追觅科技注资，帮助其走出当前困境、恢复经营连续性；知情人士称金额约20亿元，约半个月前已敲定。此次注资并非追觅直接接触京东集团，而是经中间人牵线直接对接刘强东本人，京东与追觅对具体金额均未予回应。",
+    "url": "https://wallstreetcn.com/livenews/3219139",
+    "source": "华尔街见闻 · 港股",
+    "publishedAt": "2026-12-22T11:46:23.000Z",
+    "fetchedAt": "2026-12-22T12:38:48.051Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "港股",
+      "公司动态",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "港股",
+      "京东",
+      "追觅科技",
+      "注资",
+      "资本运作"
+    ],
+    "context": "追觅科技身陷经营困境，京东注资细节首度披露，这笔大额资本运作的后续走向值得关注。",
+    "contentHtml": "<p>京东集团发声明称，决定向追觅科技注资，帮助这家企业尽可能走出当前困境，恢复经营连续性。记者从知情人士处获悉，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，上述知情人士称，大概约为20亿元。对此，记者分别向京东集团和追觅求证，截至发稿，未获回应。 (蓝鲸新闻)</p>"
+  },
+  {
+    "id": "aihot-20261222-wscn-hkstock-3eb928a8",
+    "title": "中国大型LNG船建造首次反超韩国，进入“下饺子”式批量建造",
+    "originalTitle": "首次反超韩国！中国大型LNG船，也开始“下饺子”了",
+    "author": "李佳",
+    "summary": "中国大型LNG船建造首次反超韩国，进入“下饺子”式的批量建造阶段。这是中国在大型LNG船领域首次实现对韩国的反超，韩国此前在该领域的领先地位被打破。",
+    "url": "https://wallstreetcn.com/articles/3788687",
+    "source": "华尔街见闻 · 港股",
+    "publishedAt": "2026-12-22T11:19:22.000Z",
+    "fetchedAt": "2026-12-22T12:38:48.051Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "港股",
+      "产业动态",
+      "宏观经济",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "港股",
+      "LNG船",
+      "造船业",
+      "中韩竞争",
+      "行业格局"
+    ],
+    "context": "大型LNG船是中韩造船竞争的核心船型，此次反超反映全球高端造船竞争格局的重要变化。"
   },
   {
     "id": "aihot-20261222-wscn-hkstock-1a863985",
@@ -3160,138 +3292,6 @@
     ],
     "context": "金融业网络威胁升至纪录水平，反映 AI 时代金融机构面临的运营与安全风险正在快速上升。",
     "contentHtml": "<p>Material incidents post record high in November at more than five times the monthly average</p>"
-  },
-  {
-    "id": "aihot-20261222-gnews-hkstock-dcb629cd",
-    "title": "12月22日港股午盘：恒指涨0.22%，海底捞领涨成分股",
-    "originalTitle": "12月22日港股午盘：恒指涨0.22% 海底捞领涨成分股 - 中金在线",
-    "summary": "12月22日港股午盘，恒生指数上涨0.22%，海底捞领涨恒指成分股。中金在线发布当日午盘例行行情汇总。",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMm9FSmZEakVRSFNpTXFJYkdGQ3ZnSnlld0ZicnBFR002Wloyc2NZQ3c0ZDZlaTJ3NHRmV1k2NEFjODZqNDlScVA1TWNtRTRYUU55UUFpelZjdkQzWXVmRGsxaExPNEYyc3c?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-22T04:54:37.000Z",
-    "fetchedAt": "2026-12-22T09:21:39.447Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "午盘行情",
-      "海底捞"
-    ],
-    "context": "港股午盘常规行情快讯，可快速了解当日指数表现与领涨成分股动向。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMm9FSmZEakVRSFNpTXFJYkdGQ3ZnSnlld0ZicnBFR002Wloyc2NZQ3c0ZDZlaTJ3NHRmV1k2NEFjODZqNDlScVA1TWNtRTRYUU55UUFpelZjdkQzWXVmRGsxaExPNEYyc3c?oc=5\" target=\"_blank\">12月22日港股午盘：恒指涨0.22% 海底捞领涨成分股</a>  <font color=\"#6f6f6f\">中金在线</font></p>"
-  },
-  {
-    "id": "aihot-20261222-gnews-hkstock-8033e153",
-    "title": "港股午评：恒指涨0.22%，科指跌1.57%，科网股、半导体股下挫",
-    "originalTitle": "港股午评：恒指涨0.22%，科指跌1.57%！科网股、半导体股下挫_市场分析 - 中金在线",
-    "summary": "港股午盘收盘，恒生指数涨0.22%，恒生科技指数跌1.57%，主要指数走势分化。盘面上，科网股与半导体股走低，科技板块表现弱于大盘。",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tVWhUWWtNS3FxRkNLdG5WbnJXZ0ZqNkc5LWI5dzRzdUxYd2gtY2hvYm9mT281MVhPN3ZHS2YtSlRVSnF5bDNiU2FQdW9CeHo2ZTVRam9HRmVGeVhQd1U0N0VhcV9aQWliOFZVYjZRZw?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-22T04:54:23.000Z",
-    "fetchedAt": "2026-12-22T04:57:33.413Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场行情",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "恒生科技指数",
-      "午评"
-    ],
-    "context": "中金在线发布的当日午间行情综述，属常规盘面点评，可作了解港股短期分化的参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9tVWhUWWtNS3FxRkNLdG5WbnJXZ0ZqNkc5LWI5dzRzdUxYd2gtY2hvYm9mT281MVhPN3ZHS2YtSlRVSnF5bDNiU2FQdW9CeHo2ZTVRam9HRmVGeVhQd1U0N0VhcV9aQWliOFZVYjZRZw?oc=5\" target=\"_blank\">港股午评：恒指涨0.22%，科指跌1.57%！科网股、半导体股下挫_市场分析</a>  <font color=\"#6f6f6f\">中金在线</font></p>"
-  },
-  {
-    "id": "aihot-20261222-wscn-hkstock-f02a7acd",
-    "title": "蚂蚁国际在马来西亚做了一次AI普惠测试",
-    "author": "申思琦",
-    "summary": "蚂蚁国际在马来西亚开展了一次AI普惠测试。目前公开披露的信息有限，测试的具体内容与结果暂未展开。",
-    "url": "https://wallstreetcn.com/articles/3788649",
-    "source": "华尔街见闻 · 港股",
-    "publishedAt": "2026-12-22T04:44:00.000Z",
-    "fetchedAt": "2026-12-22T04:57:33.413Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "金融科技",
-      "AI应用",
-      "港股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "港股",
-      "蚂蚁国际",
-      "AI普惠",
-      "马来西亚",
-      "金融科技"
-    ],
-    "context": "AI能力与普惠金融在东南亚市场的结合尝试，可关注蚂蚁国际海外布局的后续进展。"
-  },
-  {
-    "id": "aihot-20261222-bloomberg-markets-11bb6c30",
-    "title": "澳大利亚锂生产商PLS据称拟加大现货市场锂销售并测试新平台",
-    "originalTitle": "Australia’s PLS Said to Eye More Lithium Sales Via Spot Market",
-    "author": "Annie Lee",
-    "summary": "澳大利亚主要锂生产商PLS集团计划通过现货市场出售更多锂产品，并测试新的销售平台。此举正值锂行业持续应对价格波动之际，该消息据称为知情人士披露、尚未获公司正式确认。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-22T04:33:58.000Z",
-    "fetchedAt": "2026-12-22T04:37:24.892Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "大宗商品",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "锂",
-      "PLS",
-      "现货市场",
-      "大宗商品"
-    ],
-    "context": "锂价波动持续背景下，头部生产商销售渠道与定价方式的调整受到市场关注。",
-    "contentHtml": "<p>Australia’s major lithium producer PLS Group Ltd. plans to offer more of the battery material via the spot market and test new platforms as the industry continues to grapple with price volatility.</p>"
   },
   {
     "id": "aihot-20261222-latent-space-2d3241e0",
