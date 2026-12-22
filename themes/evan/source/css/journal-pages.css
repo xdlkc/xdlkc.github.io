@@ -595,15 +595,27 @@ body.quote-card-modal-open {
   height: auto;
   border-radius: 4px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
-  -webkit-touch-callout: default;
+  -webkit-touch-callout: default !important;
+  -webkit-user-select: auto;
   user-select: auto;
+  pointer-events: auto;
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.quote-card-preview-img.is-pulse-guide {
+  transform: scale(1.018);
+  box-shadow: 0 0 0 3px var(--accent), 0 12px 28px rgba(0, 0, 0, 0.22);
 }
 
 .quote-card-hint {
   margin: 10px 0 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--bg-paper);
   font-size: 12px;
+  font-weight: 500;
   line-height: 1.45;
-  color: var(--muted-hover);
+  color: var(--ink);
   text-align: center;
   flex-shrink: 0;
 }

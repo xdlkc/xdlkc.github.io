@@ -228,6 +228,91 @@ test('mobile interaction docks toolbar as bottom pill and opens 3-theme switchab
   assert.equal(modal.hidden, true);
 });
 
+test('iOS Chrome/Safari hides file-download button, shares pure PNG File synchronously, and supports Copy Image', async () => {
+  const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/20/lex-fridman-boris-cherny-katelyn-lesse-transcript/');
+  const dom = new JSDOM(`<!doctype html><html data-lang-mode="zh">
+    <body>
+      <article
+        class="article-shell"
+        data-quote-share-meta
+        data-share-title="Boris Cherny 与 Katelyn Lesse 访谈"
+        data-share-url="https://xdlkc.github.io/2026/12/20/lex-fridman-boris-cherny-katelyn-lesse-transcript/"
+        data-share-qr="${qr}"
+        data-share-slug="lex-fridman-boris-cherny-katelyn-lesse-transcript"
+      >
+        <div class="article-content">
+          <p id="p1">作为人类，你是在派发智能体去处理事情。</p>
+        </div>
+      </article>
+    </body>
+  </html>`);
+
+  const { window } = dom;
+  const { document } = window;
+  const mock = createMockCanvas();
+  window.HTMLCanvasElement.prototype.getContext = mock.getContext.bind(mock);
+  window.HTMLCanvasElement.prototype.toDataURL = mock.toDataURL.bind(mock);
+
+  let sharedPayload = null;
+  let copiedItems = null;
+
+  class MockClipboardItem {
+    constructor(items) {
+      this.items = items;
+    }
+  }
+  window.ClipboardItem = MockClipboardItem;
+
+  const iosNavigator = {
+    userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/143.0.0.0 Mobile/15E148 Safari/604.1',
+    canShare(payload) {
+      return Boolean(payload && Array.isArray(payload.files) && payload.files.length === 1);
+    },
+    async share(payload) {
+      sharedPayload = payload;
+    },
+    clipboard: {
+      async write(items) {
+        copiedItems = items;
+      },
+      async writeText() {},
+    },
+  };
+
+  const controller = QuoteShareCard.initQuoteShareCard({
+    window,
+    document,
+    navigator: iosNavigator,
+  });
+
+  controller.openCardModal('作为人类，你是在派发智能体去处理事情。');
+
+  const modal = document.querySelector('[data-quote-card-modal]');
+  const saveBtn = modal.querySelector('[data-quote-modal-action="save"]');
+  const shareBtn = modal.querySelector('[data-quote-modal-action="share"]');
+  const copyImgBtn = modal.querySelector('[data-quote-modal-action="copy-image"]');
+
+  // On iOS, file-manager <a download> button is hidden; primary button says "分享 / 存相册"
+  assert.equal(saveBtn.hidden, true);
+  assert.equal(shareBtn.hidden, false);
+  assert.equal(shareBtn.textContent.trim(), '分享 / 存相册');
+  assert.equal(copyImgBtn.hidden, false);
+
+  // Tapping "分享 / 存相册" passes ONLY { files: [pngFile] } without title/url
+  shareBtn.click();
+  await new Promise((r) => setTimeout(r, 10));
+  assert.ok(sharedPayload);
+  assert.deepEqual(Object.keys(sharedPayload), ['files']);
+  assert.equal(sharedPayload.files.length, 1);
+  assert.equal(sharedPayload.files[0].type, 'image/png');
+
+  // Tapping "复制图片" writes image/png Blob to ClipboardItem
+  copyImgBtn.click();
+  await new Promise((r) => setTimeout(r, 10));
+  assert.ok(Array.isArray(copiedItems) && copiedItems.length === 1);
+  assert.ok(copiedItems[0].items['image/png'] instanceof Blob);
+});
+
 test('post.ejs wires quote-share-card metadata and script cleanly', () => {
   const postEjs = fs.readFileSync(path.join(__dirname, '..', 'themes/evan/layout/post.ejs'), 'utf8');
   assert.match(postEjs, /data-quote-share-meta/);

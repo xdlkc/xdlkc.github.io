@@ -104,15 +104,18 @@
       themePaper: '暖白纸感',
       themeInk: '暗夜墨色',
       themeMinimal: '极简留白',
-      systemShare: '系统分享',
+      systemShare: '分享图片',
+      iosShareSave: '分享 / 存相册',
       saveImage: '保存图片',
+      copyImage: '复制图片',
       copyText: '复制文字',
-      longPressHint: '提示：手机端可直接长按上方卡片保存或转发微信好友',
-      desktopHint: '可切换卡片配色后保存高清 PNG 图片或复制引用文本',
+      longPressHint: '👆 长按上方卡片选「保存图片 / 存储到照片」可一步直存系统相册',
+      desktopHint: '可切换卡片配色后保存高清 PNG、复制图片或复制引用文本',
       toastCopied: '已复制金句引用',
-      toastCopyFailed: '复制失败，请手动复制',
-      toastSaved: '已开始下载分享卡片',
-      toastWechatSave: '请直接长按上方卡片图片保存或发送给朋友',
+      toastImageCopied: '图片已复制，可直接去微信或备忘录粘贴',
+      toastCopyFailed: '复制失败，请长按上方卡片操作',
+      toastSaved: '已保存高清分享卡片',
+      toastLongPressSave: '请直接长按上方卡片图片 → 选择「保存图片 / 存储到照片」',
       cardKicker: '摘录 · EVAN\'S TECH BLOG',
       kindRepost: '转载',
       kindTranslate: '译文',
@@ -128,15 +131,18 @@
       themePaper: 'Paper',
       themeInk: 'Ink Dark',
       themeMinimal: 'Minimal',
-      systemShare: 'Share',
+      systemShare: 'Share Image',
+      iosShareSave: 'Share / Photos',
       saveImage: 'Save PNG',
-      copyText: 'Copy Quote',
-      longPressHint: 'Tip: Long-press the card image above to save or share in WeChat',
-      desktopHint: 'Switch card themes above, then save as high-DPI PNG or copy quote',
+      copyImage: 'Copy Image',
+      copyText: 'Copy Text',
+      longPressHint: '👆 Long-press the card image above and tap "Save Image" to save directly to Photos',
+      desktopHint: 'Switch card themes above, then save PNG, copy image, or copy quote text',
       toastCopied: 'Quote copied to clipboard',
-      toastCopyFailed: 'Copy failed, please copy manually',
+      toastImageCopied: 'Card image copied to clipboard',
+      toastCopyFailed: 'Copy failed, please long-press the card image',
       toastSaved: 'Downloading quote card PNG',
-      toastWechatSave: 'Long-press the card image above to save or forward',
+      toastLongPressSave: 'Long-press the card image above and choose "Save Image" to save to Photos',
       cardKicker: 'EXCERPT · EVAN\'S TECH BLOG',
       kindRepost: 'REPOST',
       kindTranslate: 'TRANSLATION',
@@ -623,6 +629,36 @@
     return /MicroMessenger/i.test(ua);
   }
 
+  function isIOSDevice(navigator) {
+    const ua = String(navigator?.userAgent || '');
+    if (/iPad|iPhone|iPod/i.test(ua)) return true;
+    if (navigator?.platform === 'MacIntel' && Number(navigator?.maxTouchPoints) > 1) return true;
+    return false;
+  }
+
+  function canCopyImageToClipboard(navigator, window) {
+    const ClipboardItemCtor = window?.ClipboardItem || globalThis.ClipboardItem;
+    return Boolean(navigator?.clipboard?.write && typeof ClipboardItemCtor === 'function');
+  }
+
+  function dataUrlToBlobSync(dataUrl) {
+    const raw = String(dataUrl || '');
+    const commaIdx = raw.indexOf(',');
+    if (commaIdx < 0) return null;
+    const base64 = raw.slice(commaIdx + 1);
+    if (!base64 || typeof atob !== 'function') return null;
+    try {
+      const bin = atob(base64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i += 1) {
+        bytes[i] = bin.charCodeAt(i);
+      }
+      return new Blob([bytes], { type: 'image/png' });
+    } catch {
+      return null;
+    }
+  }
+
   async function copyToClipboard(text, { navigator, document } = {}) {
     if (navigator?.clipboard?.writeText) {
       await navigator.clipboard.writeText(text);
@@ -638,25 +674,6 @@
     const ok = document.execCommand('copy');
     document.body.removeChild(area);
     if (!ok) throw new Error('execCommand copy failed');
-  }
-
-  function canvasToBlobAsync(canvas) {
-    return new Promise((resolve) => {
-      if (typeof canvas.toBlob === 'function') {
-        canvas.toBlob((blob) => resolve(blob), 'image/png');
-        return;
-      }
-      try {
-        const dataUrl = canvas.toDataURL('image/png');
-        const base64 = dataUrl.split(',')[1] || '';
-        const bin = typeof atob === 'function' ? atob(base64) : '';
-        const bytes = new Uint8Array(bin.length);
-        for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
-        resolve(new Blob([bytes], { type: 'image/png' }));
-      } catch {
-        resolve(null);
-      }
-    });
   }
 
   function ensureSelectionToolbar(document) {
@@ -735,6 +752,9 @@
       '    <button type="button" class="quote-card-action-btn quote-card-action-btn--primary" data-quote-modal-action="save">',
       '      <span data-quote-label="saveImage"></span>',
       '    </button>',
+      '    <button type="button" class="quote-card-action-btn" data-quote-modal-action="copy-image" hidden>',
+      '      <span data-quote-label="copyImage"></span>',
+      '    </button>',
       '    <button type="button" class="quote-card-action-btn" data-quote-modal-action="copy">',
       '      <span data-quote-label="copyText"></span>',
       '    </button>',
@@ -781,13 +801,32 @@
     const hintEl = modal.querySelector('[data-quote-card-hint]');
     const shareBtn = modal.querySelector('[data-quote-modal-action="share"]');
     const saveBtn = modal.querySelector('[data-quote-modal-action="save"]');
+    const copyImgBtn = modal.querySelector('[data-quote-modal-action="copy-image"]');
 
     const FileCtor = window.File || globalThis.File;
-    const supportsFileShare = canBrowserShareImageFile(navigator, FileCtor);
+    const ClipboardItemCtor = window.ClipboardItem || globalThis.ClipboardItem;
+    const isIOS = isIOSDevice(navigator);
+    const isWeChat = isWeChatUserAgent(navigator);
+    const supportsFileShare = !isWeChat && canBrowserShareImageFile(navigator, FileCtor);
+    const supportsImageCopy = canCopyImageToClipboard(navigator, window);
+
+    if (supportsImageCopy && copyImgBtn) {
+      copyImgBtn.removeAttribute('hidden');
+    }
 
     if (supportsFileShare) {
       shareBtn.removeAttribute('hidden');
-      saveBtn.classList.remove('quote-card-action-btn--primary');
+      const shareLabelEl = shareBtn.querySelector('[data-quote-label]');
+      if (shareLabelEl && isIOS) {
+        shareLabelEl.setAttribute('data-quote-label', 'iosShareSave');
+      }
+      if (isIOS) {
+        // On iOS, <a download> never writes to Photos (it triggers Files / Google Drive).
+        // Hide the file-download button and route saving/sharing through native image share + long-press.
+        saveBtn.setAttribute('hidden', 'hidden');
+      } else {
+        saveBtn.classList.remove('quote-card-action-btn--primary');
+      }
     }
 
     let lastPointerType = '';
@@ -795,8 +834,12 @@
     let modalQuote = '';
     let activeRangeRect = null;
     let currentTheme = document.documentElement?.dataset?.theme === 'dark' ? 'ink' : 'paper';
+    let currentDataUrl = '';
+    let currentCardBlob = null;
+    let currentCardFile = null;
     let interactingWithBarUntil = 0;
     let toastTimer = null;
+    let pulseTimer = null;
 
     function showToast(msg) {
       if (!toast) return;
@@ -805,12 +848,25 @@
       window.clearTimeout(toastTimer);
       toastTimer = window.setTimeout(() => {
         toast.classList.remove('is-visible');
-      }, 1800);
+      }, 2200);
+    }
+
+    function pulsePreviewForLongPress(lang) {
+      if (previewImg) {
+        previewImg.classList.remove('is-pulse-guide');
+        void previewImg.offsetWidth;
+        previewImg.classList.add('is-pulse-guide');
+        window.clearTimeout(pulseTimer);
+        pulseTimer = window.setTimeout(() => {
+          previewImg.classList.remove('is-pulse-guide');
+        }, 1200);
+      }
+      showToast(t('toastLongPressSave', lang));
     }
 
     function syncCopyLabels() {
       const lang = resolveLang(document);
-      const isMobile = detectMobileInteraction({ window, lastPointerType });
+      const isMobile = isIOS || isWeChat || detectMobileInteraction({ window, lastPointerType });
       for (const el of document.querySelectorAll('[data-quote-label]')) {
         const key = el.getAttribute('data-quote-label');
         el.textContent = t(key, lang);
@@ -862,6 +918,7 @@
 
     function renderCurrentCard() {
       if (!modalQuote) return;
+      const filename = `${meta.slug || 'quote'}-${currentTheme}.png`;
       renderQuoteCardCanvas({
         canvas,
         document,
@@ -871,12 +928,20 @@
         scale: 2,
       });
       try {
-        const dataUrl = canvas.toDataURL('image/png');
-        if (previewImg && dataUrl) {
-          previewImg.src = dataUrl;
+        currentDataUrl = canvas.toDataURL('image/png');
+        if (previewImg && currentDataUrl) {
+          previewImg.src = currentDataUrl;
         }
+        // Pre-build Blob & File synchronously so navigator.share / clipboard.write
+        // run on the exact tap gesture tick without losing WebKit user activation.
+        currentCardBlob = dataUrlToBlobSync(currentDataUrl);
+        currentCardFile = (currentCardBlob && typeof FileCtor === 'function')
+          ? new FileCtor([currentCardBlob], filename, { type: 'image/png' })
+          : null;
       } catch {
-        // Ignore in headless/non-canvas test environments
+        currentDataUrl = '';
+        currentCardBlob = null;
+        currentCardFile = null;
       }
       syncThemeButtons();
       syncCopyLabels();
@@ -1075,44 +1140,60 @@
         return;
       }
 
-      if (action === 'share' && supportsFileShare) {
-        try {
-          const blob = await canvasToBlobAsync(canvas);
-          if (blob) {
-            const file = new FileCtor([blob], filename, { type: 'image/png' });
-            await navigator.share({
-              files: [file],
-              title: meta.title,
-            });
+      if (action === 'copy-image') {
+        if (supportsImageCopy && currentCardBlob) {
+          try {
+            await navigator.clipboard.write([
+              new ClipboardItemCtor({ 'image/png': currentCardBlob }),
+            ]);
+            showToast(t('toastImageCopied', lang));
             return;
+          } catch {
+            // Fall back to guiding long-press on mobile
           }
+        }
+        pulsePreviewForLongPress(lang);
+        return;
+      }
+
+      if (action === 'share' && supportsFileShare && currentCardFile) {
+        try {
+          // Pass ONLY { files } synchronously so iOS UIActivityViewController
+          // treats the item strictly as a photo (showing "存储图像 / Save Image" to Photos).
+          await navigator.share({ files: [currentCardFile] });
+          return;
         } catch (err) {
           if (err && err.name === 'AbortError') return;
+          if (isIOS) {
+            pulsePreviewForLongPress(lang);
+            return;
+          }
         }
       }
 
       if (action === 'save' || action === 'share') {
-        if (isWeChatUserAgent(navigator)) {
-          showToast(t('toastWechatSave', lang));
+        // Never invoke <a download> on iOS or WeChat: on iOS browsers <a download>
+        // dumps a file into Files / Google Drive instead of the iOS Photos album.
+        if (isIOS || isWeChat) {
+          pulsePreviewForLongPress(lang);
           return;
         }
         try {
-          const blob = await canvasToBlobAsync(canvas);
-          const href = blob && window.URL?.createObjectURL
-            ? window.URL.createObjectURL(blob)
-            : canvas.toDataURL('image/png');
+          const href = currentCardBlob && window.URL?.createObjectURL
+            ? window.URL.createObjectURL(currentCardBlob)
+            : (currentDataUrl || canvas.toDataURL('image/png'));
           const link = document.createElement('a');
           link.href = href;
           link.download = filename;
           document.body.appendChild(link);
           link.click();
           document.body.removeChild(link);
-          if (blob && window.URL?.revokeObjectURL) {
+          if (currentCardBlob && window.URL?.revokeObjectURL) {
             window.setTimeout(() => window.URL.revokeObjectURL(href), 3000);
           }
           showToast(t('toastSaved', lang));
         } catch {
-          showToast(t('toastWechatSave', lang));
+          pulsePreviewForLongPress(lang);
         }
       }
     });
@@ -1160,6 +1241,8 @@
     wrapTextLines,
     calculateDesktopToolbarPosition,
     detectMobileInteraction,
+    isIOSDevice,
+    dataUrlToBlobSync,
     buildAttributionMeta,
     renderQuoteCardCanvas,
     initQuoteShareCard,
