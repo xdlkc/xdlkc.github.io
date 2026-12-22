@@ -88,20 +88,73 @@ function detectPostKind(post = {}) {
   return 'original';
 }
 
+function extractInlineAttribution(post = {}) {
+  let inferredAuthor = '';
+  let inferredUrl = '';
+
+  const desc = String(post.description || '').trim();
+  if (desc) {
+    const authorMatch = desc.match(/(?:原作者|原文作者)\s*[：:]?\s*(.+?)(?=\s*(?:[。；;｜|\n]|原文(?:链接)?[：:\s]|$))/);
+    if (authorMatch && authorMatch[1]) {
+      inferredAuthor = cleanText(authorMatch[1]);
+    }
+    const urlMatch = desc.match(/原文(?:链接)?\s*[：:]\s*<?(https?:\/\/[^\s"'<>）)]+)>?/);
+    if (urlMatch && urlMatch[1]) {
+      inferredUrl = normalizeHttpUrl(urlMatch[1]);
+    }
+  }
+
+  const rawBody = String(post._content || post.raw || '').slice(0, 1200);
+  if (rawBody && (!inferredAuthor || !inferredUrl)) {
+    if (!inferredAuthor) {
+      const mdAuthor = rawBody.match(/(?:原作者|原文作者)\s*[：:]?\s*(?:\[([^\]]+)\]\([^)]+\)|([^\n｜|。<>]+))/);
+      if (mdAuthor) {
+        inferredAuthor = cleanText(mdAuthor[1] || mdAuthor[2]);
+      }
+    }
+    if (!inferredUrl) {
+      const mdUrl = rawBody.match(/原文(?:链接)?\s*[：:]\s*(?:\[[^\]]*\]\((https?:\/\/[^)\s]+)\)|<?(https?:\/\/[^\s"'<>）)]+)>?)/);
+      if (mdUrl) {
+        inferredUrl = normalizeHttpUrl(mdUrl[1] || mdUrl[2]);
+      }
+    }
+  }
+
+  const htmlBody = String(post.content || '').slice(0, 1600);
+  if (htmlBody && (!inferredAuthor || !inferredUrl)) {
+    if (!inferredAuthor) {
+      const htmlAuthor = htmlBody.match(/(?:原作者|原文作者)\s*[：:]?\s*(?:<a[^>]*>([^<]+)<\/a>|([^<\n｜|。]+))/i);
+      if (htmlAuthor) {
+        inferredAuthor = cleanText(htmlAuthor[1] || htmlAuthor[2]);
+      }
+    }
+    if (!inferredUrl) {
+      const htmlUrl = htmlBody.match(/原文(?:链接)?\s*[：:]\s*(?:<a[^>]+href=["'](https?:\/\/[^"']+)["']|<?(https?:\/\/[^\s"'<>）)]+)>?)/i);
+      if (htmlUrl) {
+        inferredUrl = normalizeHttpUrl(htmlUrl[1] || htmlUrl[2]);
+      }
+    }
+  }
+
+  return { inferredAuthor, inferredUrl };
+}
+
 function resolvePostOrigin(post = {}, site = {}) {
   const kind = detectPostKind(post);
   const isRepost = kind === 'repost';
   const isTranslate = kind === 'translate';
   const isOriginal = kind === 'original';
 
+  const inlineAttr = !isOriginal ? extractInlineAttribution(post) : { inferredAuthor: '', inferredUrl: '' };
+
   const siteAuthor = cleanText(site && site.author);
-  const rawAuthor = cleanText(post.author || post.original_author);
+  const rawAuthor = cleanText(post.author || post.original_author || inlineAttr.inferredAuthor);
   const hasExternalAuthor = Boolean(
     rawAuthor && (!siteAuthor || rawAuthor.toLowerCase() !== siteAuthor.toLowerCase())
   );
 
   const originalUrl = normalizeHttpUrl(
-    post.original_url || post.source_url || post.repost_url || ''
+    post.original_url || post.source_url || post.repost_url || inlineAttr.inferredUrl || ''
   );
   const sourceName =
     cleanText(post.source_name || post.original_site || post.repost_source) ||

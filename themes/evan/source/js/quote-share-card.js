@@ -353,6 +353,10 @@
     const cardLang = hasCjk ? 'zh' : 'en';
     const kind = String(meta.kind || 'original').toLowerCase();
     const author = String(meta.author || '').trim() || 'Evan Zhang';
+    const siteOwner = String(meta.siteOwner || 'Evan Zhang').trim().toLowerCase();
+    const hasExternalAuthor = meta.hasExternalAuthor !== undefined
+      ? Boolean(meta.hasExternalAuthor)
+      : Boolean(author && author.toLowerCase() !== siteOwner);
     const sourceName = String(meta.sourceName || '').trim();
     const dateStr = String(meta.date || '').trim();
     const siteHost = String(meta.siteHost || 'xdlkc.github.io').trim();
@@ -363,9 +367,15 @@
 
     const parts = [];
     if (kind === 'repost' || kind === 'translate') {
-      parts.push(cardLang === 'zh' ? `原作者：${author}` : `By ${author}`);
-      if (sourceName && sourceName !== author) {
-        parts.push(sourceName);
+      if (hasExternalAuthor) {
+        parts.push(cardLang === 'zh' ? `原作者：${author}` : `By ${author}`);
+        if (sourceName && sourceName !== author) {
+          parts.push(sourceName);
+        }
+      } else if (kind === 'translate') {
+        parts.push(cardLang === 'zh' ? `译者：${author}` : `Translated by ${author}`);
+      } else {
+        parts.push(author);
       }
     } else {
       parts.push(author);
@@ -596,13 +606,19 @@
     const dateEl = document.querySelector('.article-meta-date');
     const categoryEl = document.querySelector('.article-hero .tag-link') || document.querySelector('.article-hero .tag');
     const locHref = document.defaultView?.location?.href || '';
+    const author = shell?.getAttribute('data-share-author') || 'Evan Zhang';
+    const extAttr = shell?.getAttribute('data-share-external-author');
+    const hasExternalAuthor = extAttr === '1'
+      ? true
+      : (extAttr === '0' ? false : author.trim().toLowerCase() !== 'evan zhang');
 
     return {
       title: shell?.getAttribute('data-share-title') || titleEl?.textContent?.trim() || document.title || '',
       url: shell?.getAttribute('data-share-url') || locHref,
       qr: shell?.getAttribute('data-share-qr') || '',
       kind: shell?.getAttribute('data-post-kind') || 'original',
-      author: shell?.getAttribute('data-share-author') || 'Evan Zhang',
+      author,
+      hasExternalAuthor,
       sourceName: shell?.getAttribute('data-share-source') || '',
       date: shell?.getAttribute('data-share-date') || dateEl?.textContent?.trim() || '',
       category: shell?.getAttribute('data-share-category') || categoryEl?.textContent?.trim() || '',

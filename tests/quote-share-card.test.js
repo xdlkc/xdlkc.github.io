@@ -81,7 +81,38 @@ test('quoteShareQrHelper resolves relative paths against site config.url', () =>
   assert.equal(encoded, expected);
 });
 
-test('buildAttributionMeta preserves external author on reposts while pointing scan line to blog host', () => {
+test('buildAttributionMeta extracts original author on translated/repost posts and never labels blog owner as 原作者', () => {
+  const { resolvePostOrigin } = require('../scripts/helpers/post-origin');
+
+  const lexOrigin = resolvePostOrigin({
+    categories: { data: [{ name: '翻译' }] },
+    description: '中文翻译。原作者 Lex Fridman（嘉宾：Boris Cherny, Katelyn Lesse）。原文：https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/',
+  }, { author: 'Evan Zhang' });
+  assert.equal(lexOrigin.isTranslate, true);
+  assert.equal(lexOrigin.hasExternalAuthor, true);
+  assert.equal(lexOrigin.rawAuthor, 'Lex Fridman（嘉宾：Boris Cherny, Katelyn Lesse）');
+  assert.equal(lexOrigin.originalUrl, 'https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/');
+
+  const lexCardAttr = QuoteShareCard.buildAttributionMeta({
+    title: '文字实录：Anthropic、Claude、Claude Code | Lex Fridman Podcast #507',
+    kind: 'translate',
+    author: lexOrigin.rawAuthor,
+    hasExternalAuthor: lexOrigin.hasExternalAuthor,
+    date: '2026-12-20',
+  }, '我认为我们现在赋能大家做到的事情是同时并行推进更多事项。');
+  assert.equal(lexCardAttr.badge, '译文');
+  assert.equal(lexCardAttr.authorLine, '原作者：Lex Fridman（嘉宾：Boris Cherny, Katelyn Lesse） · 2026-12-20');
+
+  const noExtTranslate = QuoteShareCard.buildAttributionMeta({
+    title: 'Claude Code 提示词目录',
+    kind: 'translate',
+    author: 'Evan Zhang',
+    hasExternalAuthor: false,
+    date: '2026-04-01',
+  }, '核心系统提示词整理。');
+  assert.equal(noExtTranslate.badge, '译文');
+  assert.equal(noExtTranslate.authorLine, '译者：Evan Zhang · 2026-04-01');
+
   const repostAttr = QuoteShareCard.buildAttributionMeta({
     title: 'Super Input：下一代 AI 超级应用的机会',
     kind: 'repost',

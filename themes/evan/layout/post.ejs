@@ -36,6 +36,7 @@
 <% const sharePostUrl = /^https?:\/\//i.test(sharePostPath) ? sharePostPath : (siteOrigin + (sharePostPath.startsWith('/') ? sharePostPath : '/' + sharePostPath)); %>
 <% const sharePostQr = typeof quote_share_qr === 'function' ? quote_share_qr(sharePostUrl) : ''; %>
 <% const shareAuthor = (postOrigin.hasExternalAuthor && postOrigin.rawAuthor) ? postOrigin.rawAuthor : (config.author || 'Evan Zhang'); %>
+<% const shareSource = postOrigin.isRepost ? (postOrigin.sourceName || '') : String(page.source_name || '').trim(); %>
 <% const shareSlug = String(page.slug || (page.path || '').split('/').filter(Boolean).pop() || 'quote').replace(/\.html?$/i, ''); %>
 <%- partial('_partial/header') %>
 <article
@@ -46,7 +47,8 @@
   data-share-url="<%= sharePostUrl %>"
   data-share-qr="<%= sharePostQr %>"
   data-share-author="<%= shareAuthor %>"
-  data-share-source="<%= postOrigin.sourceName || '' %>"
+  data-share-external-author="<%= postOrigin.hasExternalAuthor ? '1' : '0' %>"
+  data-share-source="<%= shareSource %>"
   data-share-date="<%= date(page.date, 'YYYY-MM-DD') %>"
   data-share-category="<%= primaryCategoryName || '' %>"
   data-share-slug="<%= shareSlug %>"
@@ -339,7 +341,7 @@
 <script src="<%- url_for('/js/article-title-double-click-copy.js') %>" defer></script>
 <script src="<%- url_for('/js/relative-time-display.js') %>" defer></script>
 <script src="<%- url_for('/js/post-audio-player.js?v=20261101c') %>" defer></script>
-<script src="<%- url_for('/js/quote-share-card.js?v=20261222c') %>" defer></script>
+<script src="<%- url_for('/js/quote-share-card.js?v=20261222d') %>" defer></script>
 <% if (page.deepseek_explorer) { %>
 <script src="<%- url_for('/js/deepseek-harness-explorer.js') %>" defer></script>
 <% } %>
