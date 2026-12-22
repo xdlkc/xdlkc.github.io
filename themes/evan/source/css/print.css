@@ -18,7 +18,10 @@
 
   /* 隐藏分享按钮 */
   .article-share,
-  [data-article-share] {
+  [data-article-share],
+  .article-hero-share,
+  .article-share-footer,
+  [data-article-share-bar] {
     display: none !important;
   }
 

@@ -100,6 +100,7 @@
       copyQuote: '复制引用',
       dismiss: '关闭划线菜单',
       modalTitle: '金句分享卡片',
+      articleModalTitle: '文章分享卡片',
       close: '关闭',
       themePaper: '暖白纸感',
       themeInk: '暗夜墨色',
@@ -109,24 +110,31 @@
       saveImage: '保存图片',
       copyImage: '复制图片',
       copyText: '复制文字',
+      copyLink: '复制链接',
       longPressHint: '👆 长按上方卡片选「保存图片 / 存储到照片」可一步直存系统相册',
-      desktopHint: '可切换卡片配色后保存高清 PNG、复制图片或复制引用文本',
+      desktopHint: '可切换卡片配色后保存高清 PNG、复制图片或复制链接',
       toastCopied: '已复制金句引用',
+      toastLinkCopied: '已复制文章链接',
       toastImageCopied: '图片已复制，可直接去微信或备忘录粘贴',
       toastCopyFailed: '复制失败，请长按上方卡片操作',
       toastSaved: '已保存高清分享卡片',
       toastLongPressSave: '请直接长按上方卡片图片 → 选择「保存图片 / 存储到照片」',
       cardKicker: '摘录 · EVAN\'S TECH BLOG',
+      articleCardKicker: '文章 · EVAN\'S TECH BLOG',
+      articleBlogBrand: 'EVAN\'S TECH BLOG',
       kindRepost: '转载',
       kindTranslate: '译文',
       originalAuthorPrefix: '作者：',
       scanPrompt: '扫码阅读全文',
+      articleScanPrompt: '长按识别或扫码阅读全文',
+      readingTimeSuffix: '分钟阅读',
     },
     en: {
       shareCard: 'Share Card',
       copyQuote: 'Copy Quote',
       dismiss: 'Dismiss selection bar',
       modalTitle: 'Quote Share Card',
+      articleModalTitle: 'Article Share Card',
       close: 'Close',
       themePaper: 'Paper',
       themeInk: 'Ink Dark',
@@ -136,18 +144,24 @@
       saveImage: 'Save PNG',
       copyImage: 'Copy Image',
       copyText: 'Copy Text',
+      copyLink: 'Copy Link',
       longPressHint: '👆 Long-press the card image above and tap "Save Image" to save directly to Photos',
-      desktopHint: 'Switch card themes above, then save PNG, copy image, or copy quote text',
+      desktopHint: 'Switch card themes above, then save PNG, copy image, or copy link',
       toastCopied: 'Quote copied to clipboard',
+      toastLinkCopied: 'Article link copied to clipboard',
       toastImageCopied: 'Card image copied to clipboard',
       toastCopyFailed: 'Copy failed, please long-press the card image',
-      toastSaved: 'Downloading quote card PNG',
+      toastSaved: 'Downloading share card PNG',
       toastLongPressSave: 'Long-press the card image above and choose "Save Image" to save to Photos',
       cardKicker: 'EXCERPT · EVAN\'S TECH BLOG',
+      articleCardKicker: 'ARTICLE · EVAN\'S TECH BLOG',
+      articleBlogBrand: 'EVAN\'S TECH BLOG',
       kindRepost: 'REPOST',
       kindTranslate: 'TRANSLATION',
       originalAuthorPrefix: 'By ',
       scanPrompt: 'Scan to read full post',
+      articleScanPrompt: 'Scan QR code to read full article',
+      readingTimeSuffix: 'min read',
     },
   };
 
@@ -600,6 +614,243 @@
     return targetCanvas;
   }
 
+  function formatDisplayUrl(rawUrl, fallbackHost = 'xdlkc.github.io') {
+    const value = String(rawUrl || '').trim();
+    if (!value) return fallbackHost;
+    try {
+      const parsed = new URL(value);
+      const cleanPath = decodeURIComponent(parsed.pathname || '/').replace(/\/+$/, '');
+      return `${parsed.host}${cleanPath || ''}`;
+    } catch {
+      return value.replace(/^https?:\/\//i, '').replace(/\/+$/, '') || fallbackHost;
+    }
+  }
+
+  function renderArticleCardCanvas({
+    canvas,
+    document = globalThis.document,
+    meta = {},
+    themeId = 'paper',
+    scale = 2,
+  } = {}) {
+    const targetCanvas = canvas || document?.createElement?.('canvas');
+    if (!targetCanvas) return null;
+
+    const ctx = targetCanvas.getContext && targetCanvas.getContext('2d');
+    if (!ctx) return targetCanvas;
+
+    const theme = THEMES[themeId] || THEMES.paper;
+    const titleText = String(meta.title || '').trim() || 'Untitled Article';
+    const summaryText = truncateForCard(String(meta.summary || '').trim(), 190);
+    const info = buildAttributionMeta(meta, `${titleText} ${summaryText}`);
+    const cardLang = info.cardLang;
+    const kicker = meta.category
+      ? `${String(meta.category).toUpperCase()} · EVAN'S TECH BLOG`
+      : t('articleCardKicker', cardLang);
+
+    const logicalWidth = 720;
+    const outerPad = 36;
+    const cardX = outerPad;
+    const cardY = outerPad;
+    const cardW = logicalWidth - outerPad * 2;
+    const innerPadX = 48;
+    const contentX = cardX + innerPadX;
+    const contentW = cardW - innerPadX * 2;
+
+    const fontStack = '"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Inter", -apple-system, BlinkMacSystemFont, sans-serif';
+
+    const titleFontSize = titleText.length > 38 ? 27 : (titleText.length > 22 ? 31 : 34);
+    const titleLineHeight = Math.round(titleFontSize * 1.4);
+    ctx.font = `700 ${titleFontSize}px ${fontStack}`;
+    const titleLines = wrapTextLines(ctx, titleText, contentW, { maxLines: 4 });
+
+    const readingMin = Number(meta.readingTime);
+    const metaSegments = [];
+    if (info.authorLine) metaSegments.push(info.authorLine);
+    if (Number.isFinite(readingMin) && readingMin > 0) {
+      metaSegments.push(cardLang === 'zh'
+        ? `约 ${readingMin} ${t('readingTimeSuffix', 'zh')}`
+        : `${readingMin} ${t('readingTimeSuffix', 'en')}`);
+    }
+    const metaLineText = metaSegments.join(' · ');
+    ctx.font = `400 15px ${fontStack}`;
+    const metaLines = metaLineText
+      ? wrapTextLines(ctx, metaLineText, contentW, { maxLines: 2 })
+      : [];
+
+    const summaryFontSize = 19;
+    const summaryLineHeight = 33;
+    const summaryIndent = 18;
+    ctx.font = `400 ${summaryFontSize}px ${fontStack}`;
+    const summaryLines = summaryText
+      ? wrapTextLines(ctx, summaryText, contentW - summaryIndent, { maxLines: 6 })
+      : [];
+
+    const rawTags = Array.isArray(meta.tags)
+      ? meta.tags
+      : String(meta.tags || '').split(',');
+    const tags = rawTags
+      .map((item) => String(item || '').trim())
+      .filter(Boolean)
+      .slice(0, 4);
+    const tagsLineText = tags.map((tag) => `#${tag}`).join('   ');
+    ctx.font = `400 13.5px ${fontStack}`;
+    const tagLines = tagsLineText
+      ? wrapTextLines(ctx, tagsLineText, contentW, { maxLines: 1 })
+      : [];
+
+    const qrBoxSize = 104;
+    const footerTextWidth = contentW - qrBoxSize - 28;
+    const displayUrl = formatDisplayUrl(meta.url, meta.siteHost || 'xdlkc.github.io');
+    ctx.font = `400 12.5px ${fontStack}`;
+    const urlLines = wrapTextLines(ctx, displayUrl, footerTextWidth, { maxLines: 1 });
+
+    // Measure vertical layout (identical across paper / ink / minimal themes)
+    const headerBlockH = 88;
+    const titleBlockH = titleLines.length * titleLineHeight;
+    const metaGapTop = metaLines.length > 0 ? 16 : 0;
+    const metaLineH = 23;
+    const metaBlockH = metaLines.length * metaLineH;
+    const summaryGapTop = summaryLines.length > 0 ? 28 : 0;
+    const summaryBlockH = summaryLines.length > 0
+      ? summaryLines.length * summaryLineHeight
+      : 0;
+    const tagsGapTop = tagLines.length > 0 ? 22 : 0;
+    const tagsBlockH = tagLines.length > 0 ? 20 : 0;
+
+    const footerBlockH = Math.max(qrBoxSize + 6, 90);
+    const bodyTotalH = headerBlockH + titleBlockH + metaGapTop + metaBlockH
+      + summaryGapTop + summaryBlockH + tagsGapTop + tagsBlockH;
+    const cardH = Math.max(bodyTotalH, 320) + 38 + 30 + footerBlockH + 44;
+    const logicalHeight = cardH + outerPad * 2;
+
+    targetCanvas.width = Math.round(logicalWidth * scale);
+    targetCanvas.height = Math.round(logicalHeight * scale);
+    if (typeof ctx.setTransform === 'function') {
+      ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    } else if (typeof ctx.scale === 'function') {
+      ctx.scale(scale, scale);
+    }
+
+    // 1. Outer background
+    ctx.fillStyle = theme.outerBg;
+    ctx.fillRect(0, 0, logicalWidth, logicalHeight);
+
+    // 2. Inner Journal card surface
+    if (!theme.frameless) {
+      ctx.fillStyle = theme.cardBg;
+      ctx.fillRect(cardX, cardY, cardW, cardH);
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = theme.cardBorder;
+      ctx.strokeRect(cardX + 0.5, cardY + 0.5, cardW - 1, cardH - 1);
+    }
+
+    // 3. Top editorial rule
+    ctx.fillStyle = theme.topRule;
+    if (theme.shortTopRule) {
+      ctx.fillRect(contentX, cardY + 24, 44, 3);
+    } else {
+      ctx.fillRect(cardX, cardY, cardW, 4);
+    }
+
+    // 4. Kicker & optional kind badge pill (Repost / Translation)
+    const kickerY = cardY + 54;
+    ctx.font = `600 12px ${fontStack}`;
+    ctx.fillStyle = theme.kicker;
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText(kicker, contentX, kickerY);
+
+    if (info.badge) {
+      ctx.font = `600 11.5px ${fontStack}`;
+      const badgeTextWidth = ctx.measureText ? ctx.measureText(info.badge).width : info.badge.length * 14;
+      const badgePadX = 10;
+      const badgeW = Math.round(badgeTextWidth + badgePadX * 2);
+      const badgeH = 24;
+      const badgeX = contentX + contentW - badgeW;
+      const badgeY = kickerY - 16;
+      drawRoundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 4);
+      ctx.fillStyle = theme.badgeBg;
+      ctx.fill();
+      ctx.fillStyle = theme.badgeFg;
+      ctx.fillText(info.badge, badgeX + badgePadX, kickerY);
+    }
+
+    // 5. Article Title
+    let cursorY = cardY + headerBlockH + titleFontSize;
+    ctx.font = `700 ${titleFontSize}px ${fontStack}`;
+    ctx.fillStyle = theme.ink;
+    for (const line of titleLines) {
+      ctx.fillText(line, contentX, cursorY);
+      cursorY += titleLineHeight;
+    }
+
+    // 6. Author / Date / Reading Time metadata
+    if (metaLines.length > 0) {
+      cursorY = cardY + headerBlockH + titleBlockH + metaGapTop + 15;
+      ctx.font = `400 15px ${fontStack}`;
+      ctx.fillStyle = theme.muted;
+      for (const mLine of metaLines) {
+        ctx.fillText(mLine, contentX, cursorY);
+        cursorY += metaLineH;
+      }
+    }
+
+    // 7. Summary / Excerpt block with left editorial rule
+    if (summaryLines.length > 0) {
+      const summaryStartY = cardY + headerBlockH + titleBlockH + metaGapTop + metaBlockH + summaryGapTop;
+      ctx.fillStyle = theme.divider;
+      ctx.fillRect(contentX, summaryStartY + 4, 3, Math.max(24, summaryBlockH - 12));
+
+      ctx.font = `400 ${summaryFontSize}px ${fontStack}`;
+      ctx.fillStyle = theme.secondary;
+      let sumY = summaryStartY + summaryFontSize + 2;
+      for (const sLine of summaryLines) {
+        ctx.fillText(sLine, contentX + summaryIndent, sumY);
+        sumY += summaryLineHeight;
+      }
+    }
+
+    // 8. Tags row
+    if (tagLines.length > 0) {
+      const tagsY = cardY + headerBlockH + titleBlockH + metaGapTop + metaBlockH
+        + summaryGapTop + summaryBlockH + tagsGapTop + 13;
+      ctx.font = `400 13.5px ${fontStack}`;
+      ctx.fillStyle = theme.muted;
+      ctx.fillText(tagLines[0], contentX, tagsY);
+    }
+
+    // 9. Hairline divider
+    const dividerY = cardY + Math.max(bodyTotalH, 320) + 34;
+    ctx.fillStyle = theme.divider;
+    ctx.fillRect(contentX, dividerY, contentW, 1);
+
+    // 10. Footer left: Blog Brand, Scan Prompt, Short URL
+    const footerTopY = dividerY + 30;
+    let leftY = footerTopY + 24;
+
+    ctx.font = `600 17px ${fontStack}`;
+    ctx.fillStyle = theme.ink;
+    ctx.fillText(t('articleBlogBrand', cardLang), contentX, leftY);
+
+    leftY += 28;
+    ctx.font = `400 14.5px ${fontStack}`;
+    ctx.fillStyle = theme.secondary;
+    ctx.fillText(t('articleScanPrompt', cardLang), contentX, leftY);
+
+    leftY += 24;
+    ctx.font = `400 12.5px ${fontStack}`;
+    ctx.fillStyle = theme.muted;
+    ctx.fillText(urlLines[0] || displayUrl, contentX, leftY);
+
+    // 11. Footer right: Offline QR code pointing to blog post URL
+    const qrMatrix = decodeQrMatrix(meta.qr);
+    const qrX = contentX + contentW - qrBoxSize;
+    const qrY = footerTopY + Math.max(0, Math.round((footerBlockH - qrBoxSize) / 2) - 4);
+    drawQrMatrix(ctx, qrMatrix, qrX, qrY, qrBoxSize, theme);
+
+    return targetCanvas;
+  }
+
   function extractArticleShareMeta(document) {
     const shell = document.querySelector('[data-quote-share-meta]') || document.querySelector('.article-shell');
     const titleEl = document.querySelector('.article-hero h1');
@@ -611,6 +862,26 @@
     const hasExternalAuthor = extAttr === '1'
       ? true
       : (extAttr === '0' ? false : author.trim().toLowerCase() !== 'evan zhang');
+
+    let summary = shell?.getAttribute('data-share-summary') || '';
+    if (!summary) {
+      const paragraphs = document.querySelectorAll('.article-content p');
+      for (const p of paragraphs) {
+        const txt = String(p?.textContent || '').replace(/\s+/g, ' ').trim();
+        if (txt.length >= 16) {
+          summary = txt;
+          break;
+        }
+      }
+    }
+
+    const tagsRaw = shell?.getAttribute('data-share-tags') || '';
+    const tags = tagsRaw
+      ? tagsRaw.split(',').map((item) => item.trim()).filter(Boolean)
+      : Array.from(document.querySelectorAll('.article-footer-tags .article-meta-tag'))
+        .map((el) => String(el.textContent || '').replace(/^#\s*/, '').trim())
+        .filter(Boolean)
+        .slice(0, 4);
 
     return {
       title: shell?.getAttribute('data-share-title') || titleEl?.textContent?.trim() || document.title || '',
@@ -624,6 +895,10 @@
       category: shell?.getAttribute('data-share-category') || categoryEl?.textContent?.trim() || '',
       slug: shell?.getAttribute('data-share-slug') || 'quote',
       siteHost: shell?.getAttribute('data-share-host') || 'xdlkc.github.io',
+      summary,
+      readingTime: shell?.getAttribute('data-share-reading-time') || '',
+      words: shell?.getAttribute('data-share-words') || '',
+      tags,
     };
   }
 
@@ -815,15 +1090,19 @@
     const canvas = modal.querySelector('[data-quote-card-canvas]');
     const previewImg = modal.querySelector('[data-quote-card-img]');
     const hintEl = modal.querySelector('[data-quote-card-hint]');
+    const modalTitleEl = modal.querySelector('.quote-card-sheet-title');
     const shareBtn = modal.querySelector('[data-quote-modal-action="share"]');
     const saveBtn = modal.querySelector('[data-quote-modal-action="save"]');
     const copyImgBtn = modal.querySelector('[data-quote-modal-action="copy-image"]');
+    const copyActionBtn = modal.querySelector('[data-quote-modal-action="copy"]');
+    const copyActionLabelEl = copyActionBtn?.querySelector('[data-quote-label]');
 
     const FileCtor = window.File || globalThis.File;
     const ClipboardItemCtor = window.ClipboardItem || globalThis.ClipboardItem;
     const isIOS = isIOSDevice(navigator);
     const isWeChat = isWeChatUserAgent(navigator);
     const supportsFileShare = !isWeChat && canBrowserShareImageFile(navigator, FileCtor);
+    const supportsNativeShare = !isWeChat && typeof navigator?.share === 'function';
     const supportsImageCopy = canCopyImageToClipboard(navigator, window);
 
     if (supportsImageCopy && copyImgBtn) {
@@ -845,9 +1124,17 @@
       }
     }
 
+    // Reveal native system share buttons on article share bars when Web Share API is available
+    if (supportsNativeShare) {
+      for (const btn of document.querySelectorAll('[data-article-share-action="native"]')) {
+        btn.removeAttribute('hidden');
+      }
+    }
+
     let lastPointerType = '';
     let activeQuote = '';
     let modalQuote = '';
+    let modalMode = 'quote';
     let activeRangeRect = null;
     let currentTheme = document.documentElement?.dataset?.theme === 'dark' ? 'ink' : 'paper';
     let currentDataUrl = '';
@@ -878,6 +1165,19 @@
         }, 1200);
       }
       showToast(t('toastLongPressSave', lang));
+    }
+
+    function syncModalModeAttributes() {
+      modal.setAttribute('data-share-modal-mode', modalMode);
+      if (modalTitleEl) {
+        modalTitleEl.setAttribute('data-quote-label', modalMode === 'article' ? 'articleModalTitle' : 'modalTitle');
+      }
+      if (copyActionLabelEl) {
+        copyActionLabelEl.setAttribute('data-quote-label', modalMode === 'article' ? 'copyLink' : 'copyText');
+      }
+      if (previewImg) {
+        previewImg.alt = modalMode === 'article' ? 'Article Share Card' : 'Quote Share Card';
+      }
     }
 
     function syncCopyLabels() {
@@ -933,16 +1233,29 @@
     }
 
     function renderCurrentCard() {
-      if (!modalQuote) return;
-      const filename = `${meta.slug || 'quote'}-${currentTheme}.png`;
-      renderQuoteCardCanvas({
-        canvas,
-        document,
-        quoteText: modalQuote,
-        meta,
-        themeId: currentTheme,
-        scale: 2,
-      });
+      if (modalMode === 'quote' && !modalQuote) return;
+      const baseSlug = meta.slug || (modalMode === 'article' ? 'article' : 'quote');
+      const filename = `${baseSlug}-${currentTheme}.png`;
+
+      if (modalMode === 'article') {
+        renderArticleCardCanvas({
+          canvas,
+          document,
+          meta,
+          themeId: currentTheme,
+          scale: 2,
+        });
+      } else {
+        renderQuoteCardCanvas({
+          canvas,
+          document,
+          quoteText: modalQuote,
+          meta,
+          themeId: currentTheme,
+          scale: 2,
+        });
+      }
+
       try {
         currentDataUrl = canvas.toDataURL('image/png');
         if (previewImg && currentDataUrl) {
@@ -959,16 +1272,13 @@
         currentCardBlob = null;
         currentCardFile = null;
       }
+      syncModalModeAttributes();
       syncThemeButtons();
       syncCopyLabels();
     }
 
-    function openCardModal(quote) {
-      const cleaned = normalizeSelectionText(quote);
-      if (!cleaned) return;
-      modalQuote = cleaned;
+    function revealModal() {
       hideBar();
-
       modal.removeAttribute('hidden');
       modal.setAttribute('aria-hidden', 'false');
       modal.classList.add('is-open');
@@ -976,11 +1286,81 @@
       renderCurrentCard();
     }
 
+    function openCardModal(quote) {
+      const cleaned = normalizeSelectionText(quote);
+      if (!cleaned) return;
+      modalMode = 'quote';
+      modalQuote = cleaned;
+      revealModal();
+    }
+
+    function openArticleCardModal() {
+      modalMode = 'article';
+      revealModal();
+    }
+
     function closeCardModal() {
       modal.classList.remove('is-open');
       modal.setAttribute('aria-hidden', 'true');
       modal.setAttribute('hidden', 'hidden');
       document.body.classList.remove('quote-card-modal-open');
+    }
+
+    async function copyArticleLink(triggerBtn) {
+      const lang = resolveLang(document);
+      const urlToCopy = meta.url || document.defaultView?.location?.href || '';
+      if (!urlToCopy) return false;
+      try {
+        await copyToClipboard(urlToCopy, { navigator, document });
+        showToast(t('toastLinkCopied', lang));
+        if (triggerBtn && triggerBtn.classList) {
+          triggerBtn.classList.add('is-copied');
+          window.setTimeout(() => {
+            triggerBtn.classList.remove('is-copied');
+          }, 1600);
+        }
+        return true;
+      } catch {
+        showToast(t('toastCopyFailed', lang));
+        return false;
+      }
+    }
+
+    async function nativeShareArticle() {
+      const urlToShare = meta.url || document.defaultView?.location?.href || '';
+      if (!supportsNativeShare) {
+        return copyArticleLink();
+      }
+      try {
+        await navigator.share({
+          title: meta.title || document.title || '',
+          text: meta.summary || meta.title || '',
+          url: urlToShare,
+        });
+        return true;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return false;
+        return copyArticleLink();
+      }
+    }
+
+    // Bind hero and footer article share bars
+    for (const shareBar of document.querySelectorAll('[data-article-share-bar]')) {
+      shareBar.addEventListener('click', async (e) => {
+        const trigger = e.target.closest('[data-article-share-action]');
+        if (!trigger) return;
+        const action = trigger.getAttribute('data-article-share-action');
+        if (action === 'card') {
+          e.preventDefault();
+          openArticleCardModal();
+        } else if (action === 'copy-link') {
+          e.preventDefault();
+          await copyArticleLink(trigger);
+        } else if (action === 'native') {
+          e.preventDefault();
+          await nativeShareArticle();
+        }
+      });
     }
 
     function isNodeInSelectableArticle(node) {
@@ -1135,13 +1515,18 @@
       }
 
       const actionBtn = e.target.closest('[data-quote-modal-action]');
-      if (!actionBtn || !modalQuote) return;
+      if (!actionBtn || (modalMode === 'quote' && !modalQuote)) return;
 
       const action = actionBtn.getAttribute('data-quote-modal-action');
       const lang = resolveLang(document);
-      const filename = `${meta.slug || 'quote'}-${currentTheme}.png`;
+      const baseSlug = meta.slug || (modalMode === 'article' ? 'article' : 'quote');
+      const filename = `${baseSlug}-${currentTheme}.png`;
 
       if (action === 'copy') {
+        if (modalMode === 'article') {
+          await copyArticleLink();
+          return;
+        }
         const formatted = formatQuoteText({
           text: modalQuote,
           title: meta.title,
@@ -1232,9 +1617,13 @@
 
     return {
       openCardModal,
+      openArticleCardModal,
       closeCardModal,
+      copyArticleLink,
+      nativeShareArticle,
       evaluateSelection,
       getActiveQuote: () => activeQuote,
+      getModalMode: () => modalMode,
       getCurrentTheme: () => currentTheme,
       setTheme: (id) => {
         if (THEMES[id]) {
@@ -1253,6 +1642,7 @@
     truncateForCard,
     shouldShowToolbar,
     formatQuoteText,
+    formatDisplayUrl,
     decodeQrMatrix,
     wrapTextLines,
     calculateDesktopToolbarPosition,
@@ -1261,6 +1651,7 @@
     dataUrlToBlobSync,
     buildAttributionMeta,
     renderQuoteCardCanvas,
+    renderArticleCardCanvas,
     initQuoteShareCard,
   };
 });

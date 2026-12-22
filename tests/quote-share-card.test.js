@@ -9,6 +9,7 @@ const {
   encodeQrMatrix,
   decodeQrMatrix: helperDecodeQr,
   quoteShareQrHelper,
+  buildArticleShareSummary,
 } = require('../scripts/helpers/quote-share-qr');
 
 const QuoteShareCard = require('../themes/evan/source/js/quote-share-card');
@@ -344,10 +345,180 @@ test('iOS Chrome/Safari hides file-download button, shares pure PNG File synchro
   assert.ok(copiedItems[0].items['image/png'] instanceof Blob);
 });
 
-test('post.ejs wires quote-share-card metadata and script cleanly', () => {
+test('post.ejs wires quote-share-card metadata, hero/footer share bars, and script cleanly', () => {
   const postEjs = fs.readFileSync(path.join(__dirname, '..', 'themes/evan/layout/post.ejs'), 'utf8');
   assert.match(postEjs, /data-quote-share-meta/);
   assert.match(postEjs, /data-share-url="<%= sharePostUrl %>"/);
   assert.match(postEjs, /data-share-qr="<%= sharePostQr %>"/);
+  assert.match(postEjs, /data-share-summary="<%= shareSummary %>"/);
+  assert.match(postEjs, /data-article-share-bar="hero"/);
+  assert.match(postEjs, /data-article-share-bar="footer"/);
+  assert.match(postEjs, /data-article-share-action="card"/);
+  assert.match(postEjs, /data-article-share-action="copy-link"/);
+  assert.match(postEjs, /data-article-share-action="native"/);
+  assert.match(postEjs, /https:\/\/x\.com\/intent\/tweet/);
+  assert.match(postEjs, /https:\/\/service\.weibo\.com\/share\/share\.php/);
   assert.match(postEjs, /\/js\/quote-share-card\.js/);
 });
+
+test('buildArticleShareSummary prefers clean excerpt/description and skips translation boilerplate', () => {
+  const originalSummary = buildArticleShareSummary({
+    excerpt: '两个人都在给 AI 改作业。一个人觉得自己的饭碗又悬了一点，另一个人觉得明天又能多干点事情了。',
+    description: '备用简介',
+    content: '<p>正文首段</p>',
+  });
+  assert.match(originalSummary, /两个人都在给 AI 改作业/);
+
+  const translationSummary = buildArticleShareSummary({
+    description: '中文翻译。原作者 DAN KOE。原文：https://x.com/thedankoe/status/2117664712532123680',
+    content: '<p>原文：https://x.com/thedankoe/status/2117664712532123680</p><p>当每个人都能借助 AI 在一小时内搭出完整软件时，真正的稀缺不再是编码速度，而是你对具体问题的长期品味与分发能力。</p>',
+  });
+  assert.doesNotMatch(translationSummary, /^中文翻译/);
+  assert.match(translationSummary, /真正的稀缺不再是编码速度/);
+});
+
+test('renderArticleCardCanvas renders full-article poster with identical 2x dimensions across all 3 themes', () => {
+  const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+  const sizes = [];
+
+  for (const themeId of ['paper', 'ink', 'minimal']) {
+    const mockCanvas = createMockCanvas();
+    QuoteShareCard.renderArticleCardCanvas({
+      canvas: mockCanvas,
+      meta: {
+        title: '当智能不再稀缺，人类还剩下什么？',
+        summary: '从给大模型打分的玩笑出发，聊聊 AI 的创造力、经验的价值，以及一个越来越懂我们的助手能在多大程度上代表我们。',
+        kind: 'original',
+        author: 'Evan Zhang',
+        date: '2026-12-21',
+        readingTime: 9,
+        category: 'AI',
+        tags: ['AI', 'Agent', '随笔'],
+        url: 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/',
+        qr,
+      },
+      themeId,
+      scale: 2,
+    });
+
+    assert.equal(mockCanvas.width, 1440);
+    assert.ok(mockCanvas.height >= 900, `Expected height >= 900, got ${mockCanvas.height}`);
+    sizes.push(`${mockCanvas.width}x${mockCanvas.height}`);
+
+    const fillTexts = mockCanvas.ops.filter((op) => op[0] === 'fillText').map((op) => op[1]);
+    assert.ok(fillTexts.some((t) => t.includes('当智能不再稀缺')));
+    assert.ok(fillTexts.some((t) => t.includes('Evan Zhang')));
+    assert.ok(fillTexts.some((t) => t.includes('9 分钟阅读')));
+    assert.ok(fillTexts.some((t) => t.includes('从给大模型打分的玩笑出发')));
+    assert.ok(fillTexts.some((t) => t.includes('#AI')));
+    assert.ok(fillTexts.some((t) => t.includes('xdlkc.github.io')));
+  }
+
+  assert.equal(new Set(sizes).size, 1, `All article card themes must share identical dimensions, got ${sizes.join(', ')}`);
+});
+
+test('article hero and footer share bars open article card modal, copy link, and trigger native Web Share', async () => {
+  const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+  const dom = new JSDOM(`<!doctype html><html data-lang-mode="zh">
+    <body>
+      <article
+        class="article-shell"
+        data-quote-share-meta
+        data-post-kind="original"
+        data-share-title="当智能不再稀缺，人类还剩下什么？"
+        data-share-url="https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/"
+        data-share-qr="${qr}"
+        data-share-author="Evan Zhang"
+        data-share-date="2026-12-21"
+        data-share-category="AI"
+        data-share-slug="when-intelligence-is-no-longer-scarce"
+        data-share-summary="从给大模型打分的玩笑出发，聊聊 AI 的创造力与经验的价值。"
+        data-share-reading-time="9"
+        data-share-tags="AI,Agent"
+      >
+        <div data-article-share-bar="hero">
+          <button type="button" data-article-share-action="card">分享</button>
+          <button type="button" data-article-share-action="copy-link">复制链接</button>
+        </div>
+        <div class="article-content">
+          <p id="p1">生产力红利变成裁员还是假期取决于系统与时间归谁所有。</p>
+        </div>
+        <section data-article-share-bar="footer">
+          <button type="button" data-article-share-action="card">分享卡片</button>
+          <button type="button" data-article-share-action="copy-link">复制链接</button>
+          <button type="button" data-article-share-action="native" hidden>系统分享</button>
+        </section>
+      </article>
+    </body>
+  </html>`, { url: 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/' });
+
+  const { window } = dom;
+  const { document } = window;
+  const mock = createMockCanvas();
+  window.HTMLCanvasElement.prototype.getContext = mock.getContext.bind(mock);
+  window.HTMLCanvasElement.prototype.toDataURL = mock.toDataURL.bind(mock);
+
+  let copiedText = '';
+  let nativeSharedPayload = null;
+  const nav = {
+    userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 Safari/605.1.15',
+    async share(payload) {
+      nativeSharedPayload = payload;
+    },
+    clipboard: {
+      async writeText(text) {
+        copiedText = text;
+      },
+    },
+  };
+
+  const controller = QuoteShareCard.initQuoteShareCard({
+    window,
+    document,
+    navigator: nav,
+  });
+
+  // Native share button auto-reveals when navigator.share is available
+  const nativeBtn = document.querySelector('[data-article-share-action="native"]');
+  assert.equal(nativeBtn.hidden, false);
+
+  // Clicking hero "分享" opens modal in article mode
+  document.querySelector('[data-article-share-bar="hero"] [data-article-share-action="card"]').click();
+  const modal = document.querySelector('[data-quote-card-modal]');
+  assert.equal(modal.hidden, false);
+  assert.equal(controller.getModalMode(), 'article');
+  assert.equal(modal.querySelector('.quote-card-sheet-title').textContent, '文章分享卡片');
+  assert.equal(modal.querySelector('[data-quote-modal-action="copy"]').textContent.trim(), '复制链接');
+
+  // Clicking modal "复制链接" copies article URL
+  modal.querySelector('[data-quote-modal-action="copy"]').click();
+  await new Promise((r) => setTimeout(r, 10));
+  assert.equal(copiedText, 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+
+  // Close modal, then click footer "系统分享"
+  modal.querySelector('[data-quote-modal-close]').click();
+  assert.equal(modal.hidden, true);
+
+  nativeBtn.click();
+  await new Promise((r) => setTimeout(r, 10));
+  assert.deepEqual(nativeSharedPayload, {
+    title: '当智能不再稀缺，人类还剩下什么？',
+    text: '从给大模型打分的玩笑出发，聊聊 AI 的创造力与经验的价值。',
+    url: 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/',
+  });
+
+  // Clicking hero "复制链接" copies URL and applies .is-copied state
+  copiedText = '';
+  const heroCopyBtn = document.querySelector('[data-article-share-bar="hero"] [data-article-share-action="copy-link"]');
+  heroCopyBtn.click();
+  await new Promise((r) => setTimeout(r, 10));
+  assert.equal(copiedText, 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+  assert.equal(heroCopyBtn.classList.contains('is-copied'), true);
+
+  // Opening a quote card afterward switches modal back to quote mode
+  controller.openCardModal('生产力红利变成裁员还是假期取决于系统与时间归谁所有。');
+  assert.equal(controller.getModalMode(), 'quote');
+  assert.equal(modal.querySelector('.quote-card-sheet-title').textContent, '金句分享卡片');
+  assert.equal(modal.querySelector('[data-quote-modal-action="copy"]').textContent.trim(), '复制文字');
+});
+

@@ -38,6 +38,15 @@
 <% const shareAuthor = (postOrigin.hasExternalAuthor && postOrigin.rawAuthor) ? postOrigin.rawAuthor : (config.author || 'Evan Zhang'); %>
 <% const shareSource = postOrigin.isRepost ? (postOrigin.sourceName || '') : String(page.source_name || '').trim(); %>
 <% const shareSlug = String(page.slug || (page.path || '').split('/').filter(Boolean).pop() || 'quote').replace(/\.html?$/i, ''); %>
+<% const shareReadingMinutes = reading_time(page.content); %>
+<% const shareWords = post_word_count(page.content); %>
+<% const shareSummary = typeof article_share_summary === 'function' ? article_share_summary(page, { maxLength: 160 }) : ''; %>
+<% const shareTagsList = (page.tags && typeof page.tags.forEach === 'function') ? (() => { const out = []; page.tags.forEach((t) => { if (t && t.name) out.push(String(t.name).trim()); }); return out.slice(0, 4); })() : []; %>
+<% const shareTagsAttr = shareTagsList.join(','); %>
+<% const shareEncodedUrl = encodeURIComponent(sharePostUrl); %>
+<% const shareEncodedTitle = encodeURIComponent(String(page.title || '')); %>
+<% const shareXUrl = 'https://x.com/intent/tweet?text=' + shareEncodedTitle + '&url=' + shareEncodedUrl; %>
+<% const shareWeiboUrl = 'https://service.weibo.com/share/share.php?title=' + shareEncodedTitle + '&url=' + shareEncodedUrl; %>
 <%- partial('_partial/header') %>
 <article
   class="article-shell container page-column journal-interior<%= page.deepseek_explorer ? ' dsh-article' : '' %>"
@@ -52,8 +61,12 @@
   data-share-date="<%= date(page.date, 'YYYY-MM-DD') %>"
   data-share-category="<%= primaryCategoryName || '' %>"
   data-share-slug="<%= shareSlug %>"
+  data-share-summary="<%= shareSummary %>"
+  data-share-reading-time="<%= shareReadingMinutes %>"
+  data-share-words="<%= shareWords %>"
+  data-share-tags="<%= shareTagsAttr %>"
 >
-  <div class="reading-progress" data-reading-minutes="<%= reading_time(page.content) %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <div class="reading-progress" data-reading-minutes="<%= shareReadingMinutes %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
     <div class="reading-progress-bar"></div>
   </div>
 
@@ -72,21 +85,43 @@
     <h1><%= page.title %></h1>
     <% const updatedLabelRaw = typeof updated_label === 'function' ? updated_label() : ''; %>
     <% const updatedDateStr = updatedLabelRaw ? updatedLabelRaw.replace(/^更新于\s*/, '').trim() : ''; %>
-    <p class="article-meta">
-      <% if (postOrigin.hasExternalAuthor) { %>
-        <span class="article-meta-author"><span data-i18n-key="post.originalAuthor">Author</span> <%= postOrigin.rawAuthor %></span>
+    <div class="article-meta-row">
+      <p class="article-meta">
+        <% if (postOrigin.hasExternalAuthor) { %>
+          <span class="article-meta-author"><span data-i18n-key="post.originalAuthor">Author</span> <%= postOrigin.rawAuthor %></span>
+          <span class="article-meta-sep" aria-hidden="true">·</span>
+        <% } %>
+        <span class="article-meta-published"><span data-i18n-key="post.published">Published</span> <time class="article-meta-date" datetime="<%= date(page.date, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= date(page.date, 'YYYY-MM-DD') %></time></span>
         <span class="article-meta-sep" aria-hidden="true">·</span>
-      <% } %>
-      <span class="article-meta-published"><span data-i18n-key="post.published">Published</span> <time class="article-meta-date" datetime="<%= date(page.date, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= date(page.date, 'YYYY-MM-DD') %></time></span>
-      <span class="article-meta-sep" aria-hidden="true">·</span>
-      <span class="article-meta-word-count"><span data-i18n-key="post.words">Words</span> <%= post_word_count(page.content) %></span>
-      <span class="article-meta-sep" aria-hidden="true">·</span>
-      <span class="article-meta-reading-time"><span data-i18n-key="post.reading">Reading</span> <%= reading_time(page.content) %> <span data-i18n-key="post.min">min</span></span>
-      <% if (updatedDateStr) { %>
+        <span class="article-meta-word-count"><span data-i18n-key="post.words">Words</span> <%= shareWords %></span>
         <span class="article-meta-sep" aria-hidden="true">·</span>
-        <span class="article-meta-updated"><span data-i18n-key="post.updated">Updated</span> <time class="article-meta-updated-date" datetime="<%= date(page.updated, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= updatedDateStr %></time></span>
-      <% } %>
-    </p>
+        <span class="article-meta-reading-time"><span data-i18n-key="post.reading">Reading</span> <%= shareReadingMinutes %> <span data-i18n-key="post.min">min</span></span>
+        <% if (updatedDateStr) { %>
+          <span class="article-meta-sep" aria-hidden="true">·</span>
+          <span class="article-meta-updated"><span data-i18n-key="post.updated">Updated</span> <time class="article-meta-updated-date" datetime="<%= date(page.updated, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= updatedDateStr %></time></span>
+        <% } %>
+      </p>
+      <div class="article-hero-share" data-article-share-bar="hero" aria-label="Share article">
+        <button
+          type="button"
+          class="article-hero-share-btn"
+          data-article-share-action="card"
+          aria-label="Share article"
+        >
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          <span data-i18n-key="post.share">Share</span>
+        </button>
+        <button
+          type="button"
+          class="article-hero-share-btn"
+          data-article-share-action="copy-link"
+          aria-label="Copy article link"
+        >
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span data-i18n-key="post.copyLink">Copy Link</span>
+        </button>
+      </div>
+    </div>
     <%- partial('_partial/post-audio-player') %>
   </header>
 
@@ -166,6 +201,57 @@
           <% }); %>
         </div>
       <% } %>
+      <section class="article-share-footer" data-article-share-bar="footer" aria-label="Share article">
+        <span class="article-share-footer-label" data-i18n-key="post.shareSectionTitle">Share this article</span>
+        <div class="article-share-footer-actions">
+          <button
+            type="button"
+            class="article-share-action-btn article-share-action-btn--primary"
+            data-article-share-action="card"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 9h8"/><path d="M8 13h6"/><circle cx="16.5" cy="16.5" r="1.5"/></svg>
+            <span data-i18n-key="post.shareCard">Share Card</span>
+          </button>
+          <button
+            type="button"
+            class="article-share-action-btn"
+            data-article-share-action="copy-link"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            <span data-i18n-key="post.copyLink">Copy Link</span>
+          </button>
+          <button
+            type="button"
+            class="article-share-action-btn"
+            data-article-share-action="native"
+            hidden
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+            <span data-i18n-key="post.shareSystem">System Share</span>
+          </button>
+          <a
+            class="article-share-action-btn"
+            href="<%= shareXUrl %>"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-article-share-action="x"
+            aria-label="Share on X"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>X</span>
+          </a>
+          <a
+            class="article-share-action-btn"
+            href="<%= shareWeiboUrl %>"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-article-share-action="weibo"
+            aria-label="Share on Weibo"
+          >
+            <span data-i18n-key="post.shareWeibo">Weibo</span>
+          </a>
+        </div>
+      </section>
       <% if (comments.enable && comments.provider === 'utterances' && utterances.repo) { %>
         <section class="post-comments" aria-label="comments">
           <h2 class="post-comments-title" data-i18n-key="post.comments">Comments</h2>
@@ -341,7 +427,7 @@
 <script src="<%- url_for('/js/article-title-double-click-copy.js') %>" defer></script>
 <script src="<%- url_for('/js/relative-time-display.js') %>" defer></script>
 <script src="<%- url_for('/js/post-audio-player.js?v=20261101c') %>" defer></script>
-<script src="<%- url_for('/js/quote-share-card.js?v=20261222d') %>" defer></script>
+<script src="<%- url_for('/js/quote-share-card.js?v=20261222e') %>" defer></script>
 <% if (page.deepseek_explorer) { %>
 <script src="<%- url_for('/js/deepseek-harness-explorer.js') %>" defer></script>
 <% } %>
