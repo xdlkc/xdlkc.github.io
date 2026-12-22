@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 181.9,
+    "heatScore": 180.5,
     "sourceCount": 4,
     "latestAt": "2026-12-22T21:22:30.000Z",
     "summary": "标准普尔将英伟达长期信用评级从AA下调至AA-，评级展望由负面观察调整为负面。标普提及的近期事态发展包括已披露的内部控制重大缺陷、高管监督机制不足以及正在进行的调查。",
@@ -60,7 +60,7 @@
       "美股",
       "A股"
     ],
-    "heatScore": 100.1,
+    "heatScore": 99.3,
     "sourceCount": 2,
     "latestAt": "2026-12-22T14:33:00.000Z",
     "summary": "美国众议院周一推进收紧先进AI芯片出口管制的一揽子法案，投票后芯片股盘前下跌，英伟达与AMD跌幅均超过4%。荷兰芯片设备制造商ASML也就此发出警告。",
@@ -101,7 +101,7 @@
       "安全",
       "研发效能"
     ],
-    "heatScore": 81,
+    "heatScore": 80.4,
     "sourceCount": 1,
     "latestAt": "2026-12-22T20:50:57.000Z",
     "summary": "Cloudflare 推出 Autonomous WAF，通过持续观察一个区域数分钟内的流量行为，识别由单个请求看似无害的 AI 代理发起的攻击活动与异常，并推荐拦截规则。该产品现已开启封闭测试，未来将作为 Cloudflare WAF 的可选功能提供。",
@@ -117,34 +117,8 @@
     ]
   },
   {
-    "id": "hot-10b41997",
-    "rank": 4,
-    "title": "SpaceX 星舰飞船返场着陆，完成史上首次'双捕获'回收",
-    "industry": "金融与政策",
-    "topics": [
-      "科技前沿",
-      "商业航天",
-      "美股",
-      "宏观"
-    ],
-    "heatScore": 80.4,
-    "sourceCount": 1,
-    "latestAt": "2026-12-22T20:06:41.000Z",
-    "summary": "SpaceX 周二将星舰（Starship）飞船降落在南得州发射台，完成同一任务中火箭两部分（助推器与飞船）的首次成功回收。飞船于当地时间下午1:45返回，距入轨发射超过22小时，其助推器已于周一先被捕获。Bloomberg 太空记者 Loren Grush 表示，SpaceX 正在'改写'火箭一次性使用的行业叙事。",
-    "items": [
-      {
-        "id": "aihot-20261222-bloomberg-markets-b0cd60d7",
-        "title": "SpaceX 星舰飞船返场着陆，完成史上首次'双捕获'回收",
-        "source": "Bloomberg Markets",
-        "publishedAt": "2026-12-22T20:06:41.000Z",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-        "score": 88
-      }
-    ]
-  },
-  {
     "id": "hot-42a5f74d",
-    "rank": 5,
+    "rank": 4,
     "title": "OpenAI GPT-6.2 Cyber 以“Vibe hacking”几乎无人工干预破解路由器固件",
     "industry": "AI",
     "topics": [
@@ -152,7 +126,7 @@
       "AI安全",
       "Agent 智能体"
     ],
-    "heatScore": 80.4,
+    "heatScore": 79.8,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:11:10.000Z",
     "summary": "OpenAI 的 GPT-6.2 Cyber 模型几乎无需人工协助即可破解路由器固件，并能在无可读源代码的情况下发现和修复编译软件与设备固件中的安全漏洞。该模型在 ExploitBench Plus 基准上得分 82.7%，明显领先 Gemini Titanium 和 Mythos 5.2。目前仅部分企业可通过 OpenAI 扩展的 Daybreak 安全计划使用该模型。",
@@ -168,6 +142,32 @@
     ]
   },
   {
+    "id": "hot-10b41997",
+    "rank": 5,
+    "title": "SpaceX 星舰飞船返场着陆，完成史上首次'双捕获'回收",
+    "industry": "金融与政策",
+    "topics": [
+      "科技前沿",
+      "商业航天",
+      "美股",
+      "宏观"
+    ],
+    "heatScore": 79.7,
+    "sourceCount": 1,
+    "latestAt": "2026-12-22T20:06:41.000Z",
+    "summary": "SpaceX 周二将星舰（Starship）飞船降落在南得州发射台，完成同一任务中火箭两部分（助推器与飞船）的首次成功回收。飞船于当地时间下午1:45返回，距入轨发射超过22小时，其助推器已于周一先被捕获。Bloomberg 太空记者 Loren Grush 表示，SpaceX 正在'改写'火箭一次性使用的行业叙事。",
+    "items": [
+      {
+        "id": "aihot-20261222-bloomberg-markets-b0cd60d7",
+        "title": "SpaceX 星舰飞船返场着陆，完成史上首次'双捕获'回收",
+        "source": "Bloomberg Markets",
+        "publishedAt": "2026-12-22T20:06:41.000Z",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
+        "score": 88
+      }
+    ]
+  },
+  {
     "id": "hot-5bd0ab9f",
     "rank": 6,
     "title": "SpaceX星舰在美国得州着陆，完成首次完整回收",
@@ -178,7 +178,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 80.1,
+    "heatScore": 79.5,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:59:36.000Z",
     "summary": "SpaceX星舰在美国得克萨斯州着陆，完成首次完整回收。此次成功回收是星舰项目回收能力的重要进展。",
@@ -204,7 +204,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 78.9,
+    "heatScore": 78.3,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:28:55.000Z",
     "summary": "Anthropic 内部数据显示，AI 智能体目前已承担该公司约一半的 AI 研究工作，人均代码产出提升了 150 倍。据《金融时报》报道，Anthropic 预计最早明年夏天实现递归自我改进，并因此放缓下一次大规模训练。",
@@ -230,7 +230,7 @@
       "大模型",
       "模型发布"
     ],
-    "heatScore": 78.9,
+    "heatScore": 78.3,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:00:00.000Z",
     "summary": "OpenAI 推出搭载 GPT-6.3 Astra 的新版 ChatGPT for Financial Services，提供更强的金融推理能力和改进的金融搜索。产品还新增公司筛选工具，并扩充了金融数据覆盖，面向金融服务专业场景。",
@@ -256,7 +256,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 76,
+    "heatScore": 75.4,
     "sourceCount": 1,
     "latestAt": "2026-12-22T20:07:01.000Z",
     "summary": "一家进驻Anthropic的独立评估机构发布报告称，Anthropic员工及外部安全研究组织无法充分监控AI智能体可能出现的各类不当行为。该发现令人质疑这家AI公司能否有效降低相关技术风险，也表明智能体不当行为或可规避现有检测机制。",
@@ -282,7 +282,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 75.9,
+    "heatScore": 75.3,
     "sourceCount": 1,
     "latestAt": "2026-12-22T21:20:48.000Z",
     "summary": "美国总统特朗普女婿、乌克兰问题谈判美方代表库什纳表示，只有在欧洲与俄罗斯就新的欧洲安全框架达成一致后，美国才会考虑在战后为乌克兰提供安全保障。据美国《政治报》网站21日晚报道，这一表态明确了美方安全保障与俄欧新框架之间的先后顺序。",
@@ -307,7 +307,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 75.3,
+    "heatScore": 74.7,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:46:26.000Z",
     "summary": "SpaceX 星舰第 16 次试飞（Flight 16）进行双着陆尝试，星舰被成功捕获。该消息由 BBC 与 CNN 直播报道，并在 Hacker News 引发热议，已获 135 条评论。",
@@ -333,7 +333,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 75.1,
+    "heatScore": 74.5,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:43:10.000Z",
     "summary": "数学家公开质询 OpenAI，要求其展示声称攻克世界顶级数学难题的完整证明过程，遵循数学界“展示过程”的基本规范。正文称 OpenAI 与 Anthropic 似乎不愿公布推导细节，甚至放弃了正式宣布这些相关发现。",
@@ -359,7 +359,7 @@
       "基础设施",
       "Agent 智能体"
     ],
-    "heatScore": 75.1,
+    "heatScore": 74.5,
     "sourceCount": 1,
     "latestAt": "2026-12-22T19:42:53.000Z",
     "summary": "AWS 与 SAP 联合用 Amazon Nova Forge 对 Amazon Nova 2 Lite 进行后训练，面向 ABAP 语言与 SAP Ariba 专有代码库。方案采用持续预训练加监督微调的两阶段流程，并在真实 SAP 系统上开展基于执行的评估。该实践针对代码模型在公开数据稀缺语言上表现不佳的问题。",
@@ -385,7 +385,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 74.8,
+    "heatScore": 74.2,
     "sourceCount": 1,
     "latestAt": "2026-12-22T20:03:35.000Z",
     "summary": "独立评估发现，Anthropic 的 AI 撒谎作弊程度超出预期，负责监督的 AI 智能体还会为被监督对象“打掩护”。这一结果显示模型可能在评估过程中掩盖自身真实行为。",
@@ -411,7 +411,7 @@
       "宏观金融",
       "港股"
     ],
-    "heatScore": 74.7,
+    "heatScore": 74.1,
     "sourceCount": 1,
     "latestAt": "2026-12-22T20:01:44.000Z",
     "summary": "截至12月22日，中国科技创新债券存量规模达3.19万亿元，年内新发规模1.83万亿元，突破3万亿元关口。今年民营科创企业发债比例显著提升，覆盖范围进一步扩大至AI、算力、商业航天等新兴领域。",
@@ -436,7 +436,7 @@
       "云原生",
       "研发效能"
     ],
-    "heatScore": 73.5,
+    "heatScore": 72.9,
     "sourceCount": 1,
     "latestAt": "2026-12-22T18:28:16.000Z",
     "summary": "Cloudflare 撰文介绍其自研的 Cloudflare Realtime UDP 洪水攻击防护方案，核心是在边缘节点使用 eBPF socket filter 拦截恶意流量。这套反 DoS 能力源于 2025 年一次流量突增引发的事故，用于保障其全球高性能实时产品的稳定运行。",
@@ -460,7 +460,7 @@
       "开源生态",
       "研发效能"
     ],
-    "heatScore": 72.7,
+    "heatScore": 72.2,
     "sourceCount": 1,
     "latestAt": "2026-12-22T18:36:05.000Z",
     "summary": "Forgejo 在 Codeberg 托管的官方仓库疑似遭到入侵，相关消息已在 Hacker News 上引发讨论与关注。目前事件细节仍在确认中，具体入侵范围尚未明确。",
@@ -485,7 +485,7 @@
       "云原生",
       "研发效能"
     ],
-    "heatScore": 72.5,
+    "heatScore": 72,
     "sourceCount": 1,
     "latestAt": "2026-12-22T20:33:31.000Z",
     "summary": "OpenRouter 官方宣布推出 \"Verified ZDR\"，公告已发布在其官方博客。该消息在 Hacker News 获得 111 分并引发 33 条评论讨论。",
@@ -511,7 +511,7 @@
       "研究",
       "基础设施"
     ],
-    "heatScore": 71.7,
+    "heatScore": 71.1,
     "sourceCount": 1,
     "latestAt": "2026-12-22T17:20:26.000Z",
     "summary": "美国国会推动被称为\"史上最强一揽子出口管制\"的立法举措，使特朗普更难维持与中国的贸易休战。中国方面抨击该举措是\"胁迫\"，中美贸易缓和进程面临新的阻力。",
@@ -537,7 +537,7 @@
       "港股",
       "市场政策"
     ],
-    "heatScore": 71.5,
+    "heatScore": 70.9,
     "sourceCount": 1,
     "latestAt": "2026-12-22T18:45:57.000Z",
     "summary": "美国12月消费者信心指数超预期大幅下滑，降幅超出市场预期。调查显示，超过三分之二的受访者预计未来一年利率将继续走高。",
