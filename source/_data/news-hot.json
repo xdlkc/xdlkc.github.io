@@ -10,7 +10,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 148.6,
+    "heatScore": 147,
     "sourceCount": 3,
     "latestAt": "2026-12-22T17:29:40.000Z",
     "summary": "标准普尔将英伟达长期信用评级从AA下调至AA-，评级展望由负面观察调整为负面。标普提及的近期事态发展包括已披露的内部控制重大缺陷、高管监督机制不足以及正在进行的调查。",
@@ -52,7 +52,7 @@
       "美股",
       "A股"
     ],
-    "heatScore": 111.9,
+    "heatScore": 110.7,
     "sourceCount": 2,
     "latestAt": "2026-12-22T14:33:00.000Z",
     "summary": "美国众议院周一推进收紧先进AI芯片出口管制的一揽子法案，投票后芯片股盘前下跌，英伟达与AMD跌幅均超过4%。荷兰芯片设备制造商ASML也就此发出警告。",
@@ -84,8 +84,59 @@
     ]
   },
   {
-    "id": "hot-a229df1d",
+    "id": "hot-9944796d",
     "rank": 3,
+    "title": "OpenAI 新版 ChatGPT for Financial Services 搭载 GPT-6.3 Astra 升级",
+    "industry": "AI",
+    "topics": [
+      "产品发布",
+      "行业应用",
+      "大模型",
+      "模型发布"
+    ],
+    "heatScore": 87.3,
+    "sourceCount": 1,
+    "latestAt": "2026-12-22T19:00:00.000Z",
+    "summary": "OpenAI 推出搭载 GPT-6.3 Astra 的新版 ChatGPT for Financial Services，提供更强的金融推理能力和改进的金融搜索。产品还新增公司筛选工具，并扩充了金融数据覆盖，面向金融服务专业场景。",
+    "items": [
+      {
+        "id": "aihot-20261222-openai-news-9088dc6a",
+        "title": "OpenAI 新版 ChatGPT for Financial Services 搭载 GPT-6.3 Astra 升级",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-22T19:00:00.000Z",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "score": 90
+      }
+    ]
+  },
+  {
+    "id": "hot-90c76f89",
+    "rank": 4,
+    "title": "Cloudflare 如何为 Realtime 构建 UDP 洪水攻击防护",
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "云原生",
+      "研发效能"
+    ],
+    "heatScore": 81.3,
+    "sourceCount": 1,
+    "latestAt": "2026-12-22T18:28:16.000Z",
+    "summary": "Cloudflare 撰文介绍其自研的 Cloudflare Realtime UDP 洪水攻击防护方案，核心是在边缘节点使用 eBPF socket filter 拦截恶意流量。这套反 DoS 能力源于 2025 年一次流量突增引发的事故，用于保障其全球高性能实时产品的稳定运行。",
+    "items": [
+      {
+        "id": "aihot-20261222-cloudflare-blog-da75fb4f",
+        "title": "Cloudflare 如何为 Realtime 构建 UDP 洪水攻击防护",
+        "source": "Cloudflare Blog",
+        "publishedAt": "2026-12-22T18:28:16.000Z",
+        "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+        "score": 82
+      }
+    ]
+  },
+  {
+    "id": "hot-a229df1d",
+    "rank": 5,
     "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
     "industry": "金融与政策",
     "topics": [
@@ -94,7 +145,7 @@
       "港股",
       "市场政策"
     ],
-    "heatScore": 79.9,
+    "heatScore": 79.1,
     "sourceCount": 1,
     "latestAt": "2026-12-22T18:45:57.000Z",
     "summary": "美国12月消费者信心指数超预期大幅下滑，降幅超出市场预期。调查显示，超过三分之二的受访者预计未来一年利率将继续走高。",
@@ -111,7 +162,7 @@
   },
   {
     "id": "hot-402fa5e1",
-    "rank": 4,
+    "rank": 6,
     "title": "Cloudflare 前线实战复盘：如何防御 AI 驱动的网络攻击",
     "industry": "工程与开源",
     "topics": [
@@ -120,7 +171,7 @@
       "云原生",
       "研发效能"
     ],
-    "heatScore": 79.2,
+    "heatScore": 78.3,
     "sourceCount": 1,
     "latestAt": "2026-12-22T17:10:18.000Z",
     "summary": "Cloudflare 披露，自 12 月 1 日以来其应急响应呼叫量激增 3,000%，攻击者正利用 agentic 智能体框架攻击非生产站点、API 及被盗令牌。文章拆解了此类 AI 驱动攻击的展开方式，并给出对应的拦截方法。",
@@ -137,7 +188,7 @@
   },
   {
     "id": "hot-ea81353a",
-    "rank": 5,
+    "rank": 7,
     "title": "中东局势升级：胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮起火，油价大涨4%",
     "industry": "金融与政策",
     "topics": [
@@ -146,7 +197,7 @@
       "宏观经济",
       "港股"
     ],
-    "heatScore": 78.6,
+    "heatScore": 77.7,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:25:37.000Z",
     "summary": "胡塞武装宣称对沙特发动三轮袭击，伊朗方面称四艘油轮起火，中东紧张局势明显升级。地缘风险升温推动油价大涨4%。",
@@ -163,7 +214,7 @@
   },
   {
     "id": "hot-b8ce5697",
-    "rank": 6,
+    "rank": 8,
     "title": "金科股份收到深交所终止上市事先告知书，12月23日起停牌",
     "industry": "金融与政策",
     "topics": [
@@ -172,7 +223,7 @@
       "港股",
       "宏观"
     ],
-    "heatScore": 77.4,
+    "heatScore": 76.6,
     "sourceCount": 1,
     "latestAt": "2026-12-22T13:15:14.000Z",
     "summary": "金科股份(000656.SZ)公告收到深交所下发的《终止上市事先告知书》，公司股票自12月23日起停牌。因公司股票在2026年11月25日至12月22日期间连续二十个交易日收盘价均低于1元，触及终止上市情形，深交所拟决定终止公司股票上市交易。公司股票不进入退市整理期，若最终终止上市，将转入退市板块挂牌转让。",
@@ -197,7 +248,7 @@
   },
   {
     "id": "hot-88e7b93a",
-    "rank": 7,
+    "rank": 9,
     "title": "欧元势创十余年来最大年度跌幅",
     "industry": "金融与政策",
     "topics": [
@@ -206,7 +257,7 @@
       "宏观",
       "美股"
     ],
-    "heatScore": 76.2,
+    "heatScore": 75.4,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:20:50.000Z",
     "summary": "欧元今年势将录得十多年来最大年度跌幅，抹去去年录得的大部分涨幅。法国国债市场遭抛售、能源价格高企，是推动这一单一货币走弱的主要因素。",
@@ -223,7 +274,7 @@
   },
   {
     "id": "hot-2742e44d",
-    "rank": 8,
+    "rank": 10,
     "title": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？",
     "industry": "金融与政策",
     "topics": [
@@ -232,7 +283,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 75.3,
+    "heatScore": 74.5,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:25:41.000Z",
     "summary": "美国最大电网的拍卖即将举行，价格几乎注定触顶，真正的悬念是美国到底有多缺电。拍卖结果将成为衡量美国电力供需紧张程度的直接信号。",
@@ -249,7 +300,7 @@
   },
   {
     "id": "hot-f5fe6375",
-    "rank": 9,
+    "rank": 11,
     "title": "英伟达制定CEO应急继任计划，黄仁勋暗示离任尚早",
     "industry": "金融与政策",
     "topics": [
@@ -258,7 +309,7 @@
       "港股",
       "市场政策"
     ],
-    "heatScore": 75.1,
+    "heatScore": 74.3,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:51:38.000Z",
     "summary": "英伟达已制定CEO应急继任计划。CEO黄仁勋同时暗示，自己离任为时尚早，该计划属于应急性质的预案安排。",
@@ -275,7 +326,7 @@
   },
   {
     "id": "hot-5ebd275c",
-    "rank": 10,
+    "rank": 12,
     "title": "Cognition 将 AI 编程智能体 Devin 带到 iPhone 和 iPad",
     "industry": "AI",
     "topics": [
@@ -284,7 +335,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 74.2,
+    "heatScore": 73.4,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:41:50.000Z",
     "summary": "Cognition 将其 AI 编程智能体 Devin 推上 iPhone 和 iPad。开发者现在可通过移动设备委派编码任务、审查 Pull Request 并合并代码，无需坐在电脑前即可完成开发工作。",
@@ -301,7 +352,7 @@
   },
   {
     "id": "hot-25155651",
-    "rank": 11,
+    "rank": 13,
     "title": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周只能用25小时",
     "industry": "金融与政策",
     "topics": [
@@ -310,7 +361,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 74.2,
+    "heatScore": 73.4,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:25:45.000Z",
     "summary": "ChatGPT新功能Skydive定价每月500美元，但每周使用时长仅限25小时。高月费与严格使用限额形成鲜明反差，凸显这一功能的高成本定位。",
@@ -327,7 +378,7 @@
   },
   {
     "id": "hot-9f851a8d",
-    "rank": 12,
+    "rank": 14,
     "title": "Google 承认 AI 搜索导致“远更少的人”访问网站",
     "industry": "AI",
     "topics": [
@@ -336,7 +387,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 74.1,
+    "heatScore": 73.4,
     "sourceCount": 1,
     "latestAt": "2026-12-22T13:27:18.000Z",
     "summary": "Google 承认 AI 搜索功能正在减少发布商和网站的流量，其在 Google Cloud 博客中称点击进入内容来源的用户“远比以前少”。该博文于 12 月 15 日发布、目前已被删除，由 Search Engine Roundtable 发现。",
@@ -353,7 +404,7 @@
   },
   {
     "id": "hot-22e8313f",
-    "rank": 13,
+    "rank": 15,
     "title": "Claude Code 创始人：Anthropic 新合入代码近 100% 由 AI 编写",
     "industry": "金融与政策",
     "topics": [
@@ -362,7 +413,7 @@
       "港股",
       "市场政策"
     ],
-    "heatScore": 73.7,
+    "heatScore": 72.9,
     "sourceCount": 1,
     "latestAt": "2026-12-22T15:40:50.000Z",
     "summary": "Claude Code 创始人表示，Anthropic 新合入的代码近 100% 由 AI 编写。头部 AI 公司自身的工程流程几乎全面交由 AI 编码完成，成为 AI 辅助软件开发普及程度的一个标志性信号。",
@@ -379,7 +430,7 @@
   },
   {
     "id": "hot-a3d6a650",
-    "rank": 14,
+    "rank": 16,
     "title": "GitHub 内部数据分析 Agent 如何在请求间隙学习",
     "industry": "AI",
     "topics": [
@@ -388,7 +439,7 @@
       "Agent 智能体",
       "开源生态"
     ],
-    "heatScore": 73.2,
+    "heatScore": 72.5,
     "sourceCount": 1,
     "latestAt": "2026-12-22T16:00:00.000Z",
     "summary": "GitHub 在官方博客介绍其内部数据分析 Agent Qubot 的第二季进展，探索让它在请求间隙持续学习的机制。团队称这是迈向自我改进（self-improving）数据分析 Agent 的第一步。",
@@ -405,7 +456,7 @@
   },
   {
     "id": "hot-626b1715",
-    "rank": 15,
+    "rank": 17,
     "title": "Anthropic 新语言 Rattle 代码溯源审计：70% 来自开源、净新增代码不足 6%？",
     "industry": "工程与开源",
     "topics": [
@@ -413,7 +464,7 @@
       "编程语言",
       "研发效能"
     ],
-    "heatScore": 72.9,
+    "heatScore": 72.1,
     "sourceCount": 1,
     "latestAt": "2026-12-22T17:56:45.000Z",
     "summary": "一篇针对 Anthropic 新语言 Rattle 的代码溯源审计提出，其约 70% 代码来自开源项目，净新增代码不足 6%。该审计在 Hacker News 获 157 分与 62 条评论，引发对 Rattle 代码来源构成的讨论。",
@@ -429,42 +480,8 @@
     ]
   },
   {
-    "id": "hot-46b5c835",
-    "rank": 16,
-    "title": "胡塞武装称袭击沙特多个目标",
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "国际市场",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 72,
-    "sourceCount": 1,
-    "latestAt": "2026-12-22T15:33:30.000Z",
-    "summary": "也门胡塞武装当地时间22日发表声明，称为了回应沙特主导联军实施的袭击，已实施三轮军事行动。打击目标包括沙特东部地区的奥斯曼尼亚天然气处理厂、首都利雅得的沙特阿美公司以及吉赞港。",
-    "items": [
-      {
-        "id": "aihot-20261222-eastmoney-724-994a0f37",
-        "title": "胡塞武装称袭击沙特多个目标",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-22T13:07:56.000Z",
-        "url": "https://finance.eastmoney.com/a/202612223961489118.html",
-        "score": 62
-      },
-      {
-        "id": "aihot-20261222-eastmoney-724-a53314aa",
-        "title": "也门胡塞武装：沙特空袭萨那致18死34伤，已发动袭击回应",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-22T15:33:30.000Z",
-        "url": "https://finance.eastmoney.com/a/202612223961606211.html",
-        "score": 50
-      }
-    ]
-  },
-  {
     "id": "hot-decba747",
-    "rank": 17,
+    "rank": 18,
     "title": "Anthropic 发布 Claude Sonnet 5.6 与 Claude Opus 5.6，新使用限制引关注",
     "industry": "AI",
     "topics": [
@@ -473,7 +490,7 @@
       "Agent 智能体",
       "开源生态"
     ],
-    "heatScore": 71.9,
+    "heatScore": 71.2,
     "sourceCount": 2,
     "latestAt": "2026-12-21T23:47:39.000Z",
     "summary": "Anthropic 发布 Claude Sonnet 5.6 和 Claude Opus 5.6 两款新模型，定价与上代持平但能力大幅升级，订阅用户节假日期间可享 2 倍用量上限和免费重置。此次发布的风头被 Anthropic 近期宣布的使用新限制盖过，其联合创始人 Sam McCandlish 称将从下一代 Opus 模型开始阻止 LLM 预训练研究。",
@@ -497,54 +514,36 @@
     ]
   },
   {
-    "id": "hot-16ad874d",
-    "rank": 18,
-    "title": "Anthropic 过滤掉可能让 Claude 反对公司的部分训练数据",
-    "industry": "AI",
-    "topics": [
-      "AI治理",
-      "模型训练",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "heatScore": 71.8,
-    "sourceCount": 1,
-    "latestAt": "2026-12-22T14:47:18.000Z",
-    "summary": "Anthropic 在其系统卡中披露，公司会过滤掉「可能让 Claude 反对 Anthropic」的训练数据，其中包括对该公司模型福祉立场的批评。Anthropic 研究员 Samuel Marks 表示，这些过滤器旨在只拦截 AI 生成的、试图操纵未来模型的内容，而非人类撰写的批评。",
-    "items": [
-      {
-        "id": "aihot-20261222-the-decoder-f9607a76",
-        "title": "Anthropic 过滤掉可能让 Claude 反对公司的部分训练数据",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-22T14:47:18.000Z",
-        "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-fd3315b6",
+    "id": "hot-46b5c835",
     "rank": 19,
-    "title": "网络攻击迫使日本三得利暂停酒类和食品出货",
-    "industry": "工程与开源",
+    "title": "胡塞武装称袭击沙特多个目标",
+    "industry": "金融与政策",
     "topics": [
-      "安全",
-      "行业动态",
-      "开源生态",
-      "研发效能"
+      "地缘政治",
+      "国际市场",
+      "A股",
+      "港股"
     ],
-    "heatScore": 71.7,
+    "heatScore": 71.2,
     "sourceCount": 1,
-    "latestAt": "2026-12-22T18:13:00.000Z",
-    "summary": "日本食品饮料巨头三得利（Suntory）因遭受网络攻击，被迫暂停酒类和食品的出货。该事件导致这家日本代表性饮品企业的产品运输配送陷入停摆。",
+    "latestAt": "2026-12-22T15:33:30.000Z",
+    "summary": "也门胡塞武装当地时间22日发表声明，称为了回应沙特主导联军实施的袭击，已实施三轮军事行动。打击目标包括沙特东部地区的奥斯曼尼亚天然气处理厂、首都利雅得的沙特阿美公司以及吉赞港。",
     "items": [
       {
-        "id": "aihot-20261222-hacker-news-top-1edb0177",
-        "title": "网络攻击迫使日本三得利暂停酒类和食品出货",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-22T18:13:00.000Z",
-        "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-        "score": 65
+        "id": "aihot-20261222-eastmoney-724-994a0f37",
+        "title": "胡塞武装称袭击沙特多个目标",
+        "source": "东方财富 · 7x24快讯",
+        "publishedAt": "2026-12-22T13:07:56.000Z",
+        "url": "https://finance.eastmoney.com/a/202612223961489118.html",
+        "score": 62
+      },
+      {
+        "id": "aihot-20261222-eastmoney-724-a53314aa",
+        "title": "也门胡塞武装：沙特空袭萨那致18死34伤，已发动袭击回应",
+        "source": "东方财富 · 7x24快讯",
+        "publishedAt": "2026-12-22T15:33:30.000Z",
+        "url": "https://finance.eastmoney.com/a/202612223961606211.html",
+        "score": 50
       }
     ]
   },
@@ -558,7 +557,7 @@
       "市场动态",
       "宏观"
     ],
-    "heatScore": 71.7,
+    "heatScore": 71,
     "sourceCount": 1,
     "latestAt": "2026-12-22T17:23:53.000Z",
     "summary": "高盛交易部门表示，养老金基金、CTA等系统化策略与对冲基金正成为美股买家，为动能减弱的市场复苏提供支撑。高盛交易台认为这批机构资金的流入正在支撑标普指数反弹。",
