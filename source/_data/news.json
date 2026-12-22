@@ -263,6 +263,70 @@
     "contentHtml": "<p><strong>Kimi K3.2 Flash is Moonshot's first small AI model designed to handle everyday tasks quickly and cheaply.</strong></p><p><a href=\"https://x.com/Kimi_Moonshot\">Moonshot</a> has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost. The Chinese company says users have been asking for a cheaper alternative since Kimi K3 launched.</p><p>Moonshot is tempering expectations about Flash's performance on the toughest tasks. The company says Kimi K3.1 Pro still has the edge on more demanding work, and Flash continues to trail other leading models. K3.2 Flash has a one-million-token context window and can process text, images, and video but responds only in text.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/kimi_k3_flash.webp\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/kimi_k3_flash.webp\" alt=\"Benchmark table comparing Kimi K3.2 Flash with four rival models on coding, agentic, and reasoning tests, with the top scores highlighted in color.\" width=\"1600\" height=\"2357\"></a><figcaption>Kimi K3.2 Flash goes head-to-head with Deepseek V4.1-Flash-1214, MiniMax M4, GPT 6.2 Sol, and Claude Opus 5.5 on coding, agentic, reasoning, and knowledge tests. Blue highlights mark wins for K3.2 Flash, while gray highlights mark wins for its rivals. | Image: Moonshot</figcaption></figure><h2>High benchmark scores come with higher token usage</h2><p><a href=\"https://x.com/ArtificialAnlys/status/2135204301094150176\">According to Artificial Analysis on X</a>, Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro. That puts it on par with MiniMax M4 (43 points at the Max setting) and five points ahead of Deepseek V4.1 Flash 1214 (38 points at Max). Flash and Pro earned identical scores, yet Moonshot still recommends Pro for demanding tasks. That probably says something about the limits of benchmarks.</p><p>Moonshot recommends K3.2 Flash for high-volume tasks like document processing, information extraction, and classification, as well as applications where speed matters, like real-time assistants and browser automation. For agentic workflows, the company envisions K3.1 Pro breaking tasks down, planning the work, and checking the results. Multiple instances of Flash would work in parallel as subagents, exploring codebases, making changes, or running tests.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/artificial_analysis_kimi_flash.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/artificial_analysis_kimi_flash.png\" alt=\"\" width=\"2048\" height=\"861\"></a><figcaption>Kimi K3.2 Flash scores 43 points on the Artificial Analysis Intelligence Index v5.1, tying Kimi K3.1 Pro and MiniMax-M4. An arrow points from the Pro model to the new Flash model. | <span>Image: Artificial Analysis</span></figcaption></figure><p>On AA-Briefcase's multistep office and research tasks, K3.2 Flash earned an Elo rating of 1,747, <a href=\"https://x.com/ArtificialAnlys/status/2135204303707246881\">according to Artificial Analysis</a>. That's just shy of GPT-6.3 Astra's 1,750. Flash also scored 49 percent on GDP.pdf and outperformed its predecessor on physics and coding benchmarks. Its FrontierPhysics score doubled to 10 percent, while its FrontierCode-AA 2.0 score climbed five percentage points to 30 percent.</p><p>The catch: K3.2 Flash generates <a href=\"https://x.com/ArtificialAnlys/status/2135204308128006382\">an average of 277,000 output tokens per task</a>. That's 3.4 times as many as K3.1 Pro and one of the highest averages of any model in the Intelligence Index v5.1.</p><p>That takes some of the shine off the low prices Moonshot announced for <a href=\"https://platform.kimi.ai/\">API access</a>. The company plans to charge $0.30 per million input tokens and $1.20 per million output tokens. Cached input will cost $0.006 per million tokens, 98 percent less than uncached input, according to Moonshot. On demanding tasks, Flash's appetite for tokens could eat into those savings considerably.</p><p><a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">Moonshot acknowledges</a> that the model tends to write longer answers than necessary. Ask for a sentence and you might get an essay. Moonshot recommends specifying the desired length or format in the prompt. At its highest reasoning setting, \"Max,\" the model also tends to overthink things. And there's another caveat: \"K3.2 Flash may occasionally explore files or directories outside the scope of a task.\"</p><p>Beyond setting clear rules in the prompt, Moonshot recommends safeguards like sandboxed environments, restricted directory permissions, or manual approvals. But no AI model follows instructions perfectly. If a model might access files it has no business reading, simply asking it not to is hardly an adequate safeguard, especially in a corporate environment.</p><h2>Availability</h2><p>K3.2 Flash is rolling out now on <a href=\"https://www.kimi.ai/\">Kimi.ai</a>, in the mobile apps for iOS, Android, and HarmonyOS, and in the <a href=\"https://www.kimi.ai/products/kimi-work\">Kimi Work</a> desktop app for Windows and macOS. It's also coming to the <a href=\"https://www.kimi.ai/code\">Kimi Code</a> development environment, where users can select it with the <code>/model</code> command. Moonshot says it could take up to 12 hours for everyone to get access.</p><p>Moonshot plans to offer access through the <a href=\"https://platform.kimi.ai/\">Kimi API platform</a> and release the model's weights in the coming weeks. The company says it will announce the license when it releases the weights.</p>"
   },
   {
+    "id": "aihot-20261222-hacker-news-top-777378a4",
+    "title": "子宫内膜异位症：一种类癌现象",
+    "originalTitle": "Endometriosis: A Cancer-Like Phenomenon",
+    "author": "Topfi",
+    "summary": "IntechOpen 收录的学术章节将子宫内膜异位症描述为一种类癌现象。该话题在 Hacker News 社区获得 79 分与 7 条评论。",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-22T14:08:25.000Z",
+    "fetchedAt": "2026-12-22T14:55:25.412Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "社区讨论",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "子宫内膜异位症",
+      "医学研究",
+      "学术章节",
+      "Hacker News"
+    ],
+    "context": "从类癌视角解读子宫内膜异位症的生物学行为，是工程社区中引发讨论的医学学术话题。"
+  },
+  {
+    "id": "aihot-20261222-wscn-hkstock-6bb0d694",
+    "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+    "summary": "中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。双方通话的具体议题与内容暂未见进一步披露。",
+    "url": "https://wallstreetcn.com/livenews/3219200",
+    "source": "华尔街见闻 · 港股",
+    "publishedAt": "2026-12-22T13:58:39.000Z",
+    "fetchedAt": "2026-12-22T14:55:25.412Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "财经"
+    ],
+    "tags": [
+      "财经",
+      "港股",
+      "外交",
+      "中欧关系",
+      "政策动态"
+    ],
+    "context": "中欧高层外交沟通动态，双边关系走向对政策与市场环境有参考意义。",
+    "contentHtml": "<p>中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。</p>"
+  },
+  {
     "id": "aihot-20261222-techcrunch-ai-bd7b881f",
     "title": "印度非营利组织请求竞争监管机构封禁 WhatsApp 上的 Meta Muse，除非允许竞争对手 AI 助手接入",
     "originalTitle": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -3452,39 +3516,6 @@
     "contentHtml": "<p>阿里云正在推进后量子密码迁移，这是阿里云未来数年最重要的安全工程之一。这项工程预防的攻击有个共同特点：攻击者可以先保存加密数据，等未来可以被破解的时候再解密数据，因此有必要从现在起防范密文被截获、在未来被解密的风险。</p>"
   },
   {
-    "id": "aihot-20261222-wscn-hkstock-d592b835",
-    "title": "出口管制与融资压力夹击，机构下调英伟达2027年高端GPU出货预测50万颗",
-    "author": "张雅琦",
-    "summary": "受出口管制与融资压力双重影响，机构下调英伟达2027年高端GPU出货预测50万颗。出口限制与资金端压力成为压制高端GPU出货预期的两大主要因素。",
-    "url": "https://wallstreetcn.com/articles/3788658",
-    "source": "华尔街见闻 · 港股",
-    "publishedAt": "2026-12-22T06:38:26.000Z",
-    "fetchedAt": "2026-12-22T07:17:34.385Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "半导体",
-      "政策监管",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "港股",
-      "英伟达",
-      "GPU",
-      "出口管制",
-      "出货预测"
-    ],
-    "context": "英伟达高端GPU出货预期下修，直接牵动AI算力供给与相关产业链估值，是当前市场关注的焦点变量。"
-  },
-  {
     "id": "aihot-20261222-hacker-news-top-8b498bae",
     "title": "开发者称 Claude 在没有 \"Defense Access\" 时不肯完成其网站的 XSS 审计",
     "originalTitle": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
@@ -4925,36 +4956,5 @@
     ],
     "context": "分布式攻击下的全球计数同步是速率限制的工程难点，Cloudflare 官方披露了其底层实现方案。",
     "contentHtml": "<p>Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.</p><p>Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population&nbsp;with less than 50 ms latency. This capacity also allows us to absorb <a href=\"https://blog.cloudflare.com/ddos-threat-report-2025-q4\"><u>huge DDoS attacks</u></a>&nbsp;without customers noticing.&nbsp;</p><p>DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting&nbsp;rules define the maximum request rate at a data center level. While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local&nbsp;to each data center. When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center. However, when the rate limit is applied to other characteristics, such as API keys or session IDs, the lack of a global rate estimate is a problem. For example, an API key can be used globally, leaving customers to guess the appropriate request rate to enforce for each data center to protect their origins. This is often a trial-and-error process, making it difficult to set a limit that is tightly coupled to the actual origin capacity.</p><p>Today, we're introducing global rate limiting. The rate limits you configure now apply to your total traffic across all of our more than 340 data centers, not to each data center on its own. Counters from every location are combined into one global count, and every data center enforces against it. It builds on the infrastructure and <a href=\"https://blog.cloudflare.com/counting-things-a-lot-of-different-things/\"><u>sliding window algorithm</u></a>&nbsp;behind our existing rate limiting.</p><p>Global rate limiting is currently in early access as part of Advanced Rate Limiting, which lets you rate limit on characteristics&nbsp;beyond IP addresses. Because IP-based traffic typically hits the same data center and is largely unaffected by distributed counting issues, IP-based rules don't use global counters. Reach out to your account team to get started.</p><h2>The problem with current rate limiting</h2><p>With the current rate limiting in Rulesets, requests are rate limited at the scope of data centers. When a user makes requests to an origin, the nearest data center, through anycast, handles&nbsp;their traffic and evaluates rate limiting rules in that local context.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPPR4P975QXPYERYWGZ05.png&amp;w=715&amp;h=310&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"310\"></p><figcaption>With a limit of 10 requests per 10 seconds, matching requests in San Francisco (SFO) below the threshold&nbsp;continue to the origin.</figcaption></figure><p>When rate limiting is based on IP address, requests typically hit the same data center because IP routing is geographically stable — especially over the short, minute-scale windows used for rate-limit counting. However, this isn't always the case when rate limiting rules match&nbsp;on characteristics like headers, or when you need to cap total requests hitting a specific path regardless of the source IP.</p><p>In this scenario, requests can originate from anywhere in the world, and our current rate limit system is partitioned into our data centers, so traffic spread across multiple data centers can exceed an application’s intended global limit while remaining below the threshold at every individual data center. This can leave customer origins unprotected against highly distributed traffic, or add a configuration challenge&nbsp;for our customers who are left to guess what limit is appropriate.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPN05YF7KNV5281N7ZTZ9.png&amp;w=715&amp;h=503&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"503\"></p><figcaption>With a limit of 10 requests per 10 seconds, six matching requests in SFO and six in LHR (London) remain below each local threshold, even though the origin receives 12 requests.</figcaption></figure><p>With each data center counting separately, protecting origin servers with strict limits was not possible. While Cloudflare operates DDoS protection for highly distributed attacks based on IP information, this doesn’t let customers apply custom&nbsp;limits based on their application needs globally.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPV6F01ZT85ZGHW1MXEPF.png&amp;w=715&amp;h=304&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"304\"></p><figcaption>With a limit of 10 requests per 10 seconds, six matching requests in SFO and six in LHR cross the global threshold, preventing subsequent requests from reaching the origin&nbsp;based on the combined data center counts.</figcaption></figure><h2>How global rate limiting works</h2><p>Requests matching your criteria are tracked immediately at the edge data center&nbsp;where they enter our network. Periodically, our tiered replication infrastructure aggregates and synchronizes these tally metrics across all global locations. Each data center evaluates incoming traffic against these continuously updated global totals, ensuring that traffic arriving at geographically disparate edge locations contributes to a unified threshold. By evaluating metrics locally while syncing deltas in the background, we keep request processing latency minimal; however, because these asynchronous updates require a brief window to propagate, global metrics may experience slight latency during sharp traffic spikes.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MACBF9NB4NB5SDF9VDTAPW7Y.01MACBFAEPTX0JF4H1C2HXZ295.png&amp;w=715&amp;h=731&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"Global rate limiting uses a coordination layer to aggregate counters from different data centers.\" width=\"715\" height=\"731\"></p><figcaption>Global rate limiting uses a coordination layer to aggregate counters from different data centers.</figcaption></figure><p>Global counting is asynchronous: requests are evaluated locally using the latest available counter values rather than waiting for a cross-region round trip. Counts can therefore lag behind traffic during sharp spikes, letting extra requests through before every data center sees that the global threshold has been reached. To cover that window, each data center also keeps checking the rule's threshold against its own local count, the same way rate limiting works today. If traffic in a single data center crosses the limit before the global count catches up, that data center starts enforcing right away. And if global coordination is delayed or unavailable, rules fall back to this per-data-center enforcement, so protection is never weaker than it is without global counting.</p><h3>Who gets access and how to use it</h3><p>When you create or edit a rate limiting rule, tick the <em>Use global rate limiting</em>&nbsp;checkbox in the dashboard (or drop <code>cf.colo.id</code>&nbsp;from the <code>characteristics</code>&nbsp;field via the API) to enforce it globally. Global rate limiting can be used with all&nbsp;fields&nbsp;apart from <code>ip.src</code>&nbsp;and <code>cf.unique_visitor_id</code>&nbsp;as characteristics.&nbsp;To learn more about which characteristics you can use, read our <a href=\"https://developers.cloudflare.com/waf/rate-limiting-rules/\"><u>rate limiting rules documentation</u></a>.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPHW3V8RKKX28MPWS7D8P.png&amp;w=715&amp;h=205&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"205\"></p><figcaption>Global rate limiting can be enabled when selecting which characteristics the rule counts on.</figcaption></figure><p>Global rate limiting is in early access for Advanced Rate Limiting customers. Reach out to your account team to get it enabled.</p><h2>How we built it</h2><p>At a base level, we need to replicate a counter and its value from one server, in one data center, to another server, in another data center. Sounds simple enough, right?</p><h3>Observing the geographic distribution of counters</h3><p>Cloudflare has over 340&nbsp;data centers, which is a lot of places to replicate values unnecessarily. We also see tens of billions of active counters globally, thanks to the cardinality of characteristics in customers’ rules. Some of these counters get incremented very frequently, others hardly at all.</p><p>But we always had a feeling that we didn't need to replicate every counter to every part of the world. We could look at our sampled request <a href=\"https://blog.cloudflare.com/how-we-make-sense-of-too-much-data/\"><u>analytics</u></a>&nbsp;and ask a simple question about every counter to confirm our hypothesis: in how many data centers did we see it being read or incremented? Since we are dealing with rate limiting systems operating at Internet scale, our data is heavily sampled. We can't count every key exactly, so we computed both a pessimistic and an optimistic estimate, and both told the same story.</p><p>Most of the counters never leave their home data center. About 99% of counters are only incremented from a single data center in their observed 10-minute and 12-hour windows.&nbsp;And the decline of the frequency distribution is steep: there are over 100 times fewer keys seen in two data centers than in one, and roughly 10 times fewer again for three.</p><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPKD3VER60M9AP3MA8SAK.png&amp;w=715&amp;h=453&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"453\"></p></figure><p>So the challenge isn't replicating tens of billions of counters everywhere. It's finding the roughly 1% that need to be replicated, and replicating them quickly and cheaply.</p><h3>Discovering the global counters</h3><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPR6JF1R7765Q6STCMG68.png&amp;w=715&amp;h=417&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"417\"></p></figure><p>Initially, we tried to predict which counters could become global, but predicting turned out to be the wrong approach. It only introduced edge cases where we would skip replication for a genuinely global counter, or replicate something that can't be global. It made it much harder to reason about the capacity and accuracy of such a system, and it was almost impossible to explain to customers, or to ourselves, why the system behaved a certain way. Instead, we decided to build a system that acts like a cheap global registry of all active counters and can answer one question: is this counter accessed anywhere else in the world?</p><p>Our discovery service runs globally, collecting tiny fingerprints (hashes) of the counter keys. These are sent to a central top tier that collates the key hashes. When a fingerprint is reported, the discovery service notes which data center that hash came from. When the same fingerprint comes in from somewhere else, the discovery service knows the counter needs to be replicated up the hierarchy.&nbsp;The data center tier is the forwarder of hashes for a data center and receives the “promotions” for when keys should be replicated globally. This dramatically reduces the number of replications we need to send around the globe and directly gives us answers for how many counters are actually needed across multiple data centers. We can also use small hashes since collisions aren’t catastrophic; they just require us to replicate extra counters.</p><h3>Replicating the global counters</h3><figure><p><img src=\"https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01MA5RPYHW9WGBYSYSY38KJYDY.png&amp;w=715&amp;h=636&amp;f=webp&amp;fit=cover&amp;position=center\" alt=\"\" width=\"715\" height=\"636\"></p></figure><p>Now that we have filtered down the counters to those that are needed globally, we need to send them there. Sending counters directly from one data center to more than 340 others is an unnecessary use of our network bandwidth&nbsp;and can lead to overload in data centers that are not equipped to handle it. Instead, we position the service as a push-based tiered model. The bottom tier runs directly in-process in our request proxy (<a href=\"https://blog.cloudflare.com/20-percent-internet-upgrade/\"><u>FL2</u></a>), allowing minimal overhead on requests. Periodically, it syncs delta updates and requests for values up to the next tier: the data center. This mostly aggregates values for further synchronization to the top tier: the region. From there, the region tier communicates&nbsp;peer-to-peer to share information.</p><p>Push-based operations, coupled with the asynchronous nature of the system, avoid overloading the heterogeneous edge infrastructure with updates from other data centers. Updates are pushed up the hierarchy, and lower tiers subscribe to counters in higher tiers to get lower-volume aggregated values, applying backpressure when they can’t keep up. Keeping things asynchronous maintains functionality based on local data when individual machines fail, while providing performance where resources allow. The new system is also fully in-memory. To balance limited memory and high load, we use caching to approximate the most useful counters to keep around, based on a cache policy. This is coupled with the expiration times of each counter to inform evictions.</p><p>We are continually looking at the performance of this replication system so that when we notice a counter is global, we can replicate it as fast as we reliably can to protect our customers. While counting itself doesn’t seem like a hard problem, when scaled to Cloudflare’s network globally, it introduces lots of interesting complexities.</p><h2>What’s next</h2><p>Getting to general availability means solving the problems that only show up at full scale. Rules that count on high-cardinality characteristics, like session IDs or API keys, create huge numbers of keys that the discovery service has to fingerprint, even though very few of those keys ever turn global. We also want to shrink the propagation window, so that a counter seen in several data centers is enforced globally before a traffic spike gets through. And we need to do both while keeping replication reliable across more than 340 data centers built on different hardware.</p><p>Global rate limiting is currently in early access. Longer term, we plan to make it generally available for Advanced Rate Limiting&nbsp;and Workers. Reach out to your account team if you want to get access to Global Rate Limiting today.</p><h2><em>Acknowledgments</em></h2><p><em>Bringing this project to where it is today has taken almost a year of effort from multiple highly talented people. We’d particularly like to acknowledge Aditi Paul, Brad Swenson, and Peter Sutherland for being heavily involved in the early stages and building out the initial version, Harsh Saxena for providing the product insight needed to guide this large project, Malcolm Roalson for building out the discovery service during his internship, Herman Sildnes for helping us integrate with FL2, and Luis Miglietti, Laurence Welch, and Fabienne Semeria for their continued leadership, support, and belief in the project.</em></p>"
-  },
-  {
-    "id": "aihot-20261221-hacker-news-top-00f3a1d5",
-    "title": "OpenAI 宣布 Voyager",
-    "originalTitle": "OpenAI Voyager announced",
-    "author": "thm",
-    "summary": "OpenAI 宣布了 Voyager，公告页面已在其官网 openai.com 上线。该消息登上 Hacker News 热榜，目前获得 94 分和 66 条评论。",
-    "url": "https://openai.com/index/voyager/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-21T13:58:01.000Z",
-    "fetchedAt": "2026-12-21T14:44:05.284Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "OpenAI",
-      "Voyager",
-      "官方公告"
-    ],
-    "context": "OpenAI 的最新官方动向，社区讨论已启动，但具体形态与用途尚待官方进一步披露。"
   }
 ]
