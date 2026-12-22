@@ -371,3 +371,424 @@
   }
 }
 
+/* Quote selection floating toolbar (mobile bottom pill + desktop selection popover) & share card modal */
+.quote-share-bar {
+  position: fixed;
+  z-index: 1200;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 6px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg-surface);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 28px rgba(15, 15, 12, 0.28);
+  user-select: none;
+  -webkit-user-select: none;
+  animation: quoteBarFadeIn 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-theme="dark"] .quote-share-bar {
+  background: #2b2b26;
+  color: #f5f4ef;
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+.quote-share-bar[hidden] {
+  display: none !important;
+}
+
+.quote-share-bar[data-layout="mobile"] {
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  top: auto !important;
+  transform: translateX(-50%);
+  padding: 6px 8px;
+  gap: 6px;
+  max-width: calc(100vw - 24px);
+}
+
+.quote-share-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: inherit;
+  white-space: nowrap;
+  transition: background-color 140ms ease, opacity 140ms ease, transform 100ms ease;
+}
+
+.quote-share-bar[data-layout="mobile"] .quote-share-bar-btn {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13.5px;
+}
+
+.quote-share-bar-btn--primary {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.quote-share-bar-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.quote-share-bar-btn:active {
+  transform: scale(0.97);
+}
+
+.quote-share-bar-sep {
+  width: 1px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.quote-share-bar-dismiss {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  color: inherit;
+  opacity: 0.72;
+}
+
+.quote-share-bar[data-layout="mobile"] .quote-share-bar-dismiss {
+  display: inline-flex;
+}
+
+.quote-share-bar-dismiss:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+@keyframes quoteBarFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quote-share-bar[data-layout="mobile"] {
+  animation-name: quoteBarMobileSlideUp;
+}
+
+@keyframes quoteBarMobileSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* Modal / Mobile Bottom Sheet */
+body.quote-card-modal-open {
+  overflow: hidden;
+}
+
+.quote-card-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1350;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 15, 12, 0.56);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.quote-card-modal[hidden] {
+  display: none !important;
+}
+
+.quote-card-sheet {
+  width: min(460px, 100%);
+  max-height: min(88dvh, 820px);
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  color: var(--ink);
+  border: 1px solid var(--hairline-strong);
+  border-radius: 14px;
+  padding: 16px 18px 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+  animation: quoteSheetPop 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.quote-card-sheet-handle {
+  display: none;
+  width: 38px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--hairline-strong);
+  margin: 0 auto 10px;
+  flex-shrink: 0;
+}
+
+.quote-card-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.quote-card-sheet-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.quote-card-sheet-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted-hover);
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.quote-card-sheet-close:hover {
+  background: var(--bg-hover);
+  color: var(--ink);
+}
+
+.quote-card-preview-stage {
+  flex: 1 1 auto;
+  min-height: 160px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  background: var(--bg-paper);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.quote-card-preview-img {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  -webkit-touch-callout: default;
+  user-select: auto;
+}
+
+.quote-card-hint {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted-hover);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.quote-card-themes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+  flex-shrink: 0;
+}
+
+.quote-card-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--bg-paper);
+  color: var(--muted-hover);
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.quote-card-theme-btn:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.quote-card-theme-btn.is-active {
+  border-color: var(--ink);
+  background: var(--bg-surface);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.quote-card-theme-swatch {
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.quote-card-theme-swatch--paper {
+  background: linear-gradient(135deg, #f7f6f3 50%, #dcdad3 50%);
+}
+
+.quote-card-theme-swatch--ink {
+  background: linear-gradient(135deg, #1b1b18 50%, #44443c 50%);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.quote-card-theme-swatch--minimal {
+  background: #ffffff;
+}
+
+.quote-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-shrink: 0;
+}
+
+.quote-card-action-btn {
+  flex: 1 1 0;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 140ms ease, border-color 140ms ease, opacity 140ms ease;
+}
+
+.quote-card-action-btn[hidden] {
+  display: none !important;
+}
+
+.quote-card-action-btn:hover {
+  border-color: var(--ink);
+}
+
+.quote-card-action-btn--primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg-surface);
+}
+
+.quote-card-action-btn--primary:hover {
+  opacity: 0.9;
+}
+
+.quote-share-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  transform: translate(-50%, 8px);
+  z-index: 1450;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(23, 23, 20, 0.92);
+  color: #f7f6f3;
+  font-size: 13px;
+  line-height: 1.3;
+  white-space: nowrap;
+  max-width: calc(100vw - 32px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
+}
+
+html[data-theme="dark"] .quote-share-toast {
+  background: rgba(242, 241, 236, 0.94);
+  color: #171714;
+}
+
+.quote-share-toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+@keyframes quoteSheetPop {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .quote-card-modal {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .quote-card-sheet {
+    width: 100%;
+    max-height: 90dvh;
+    border-radius: 18px 18px 0 0;
+    border-bottom: 0;
+    padding: 10px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+    animation: quoteSheetSlideUp 210ms cubic-bezier(0.2, 0.85, 0.25, 1);
+  }
+
+  .quote-card-sheet-handle {
+    display: block;
+  }
+
+  .quote-card-preview-stage {
+    padding: 10px;
+  }
+}
+
+@keyframes quoteSheetSlideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media print {
+  .quote-share-bar,
+  .quote-card-modal,
+  .quote-share-toast {
+    display: none !important;
+  }
+}
+
+

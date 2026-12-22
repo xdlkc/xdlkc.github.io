@@ -1,0 +1,234 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { JSDOM } = require('jsdom');
+const QRCode = require('qrcode');
+
+const {
+  encodeQrMatrix,
+  decodeQrMatrix: helperDecodeQr,
+  quoteShareQrHelper,
+} = require('../scripts/helpers/quote-share-qr');
+
+const QuoteShareCard = require('../themes/evan/source/js/quote-share-card');
+
+function createMockCanvas() {
+  const ops = [];
+  const ctx = {
+    font: '',
+    fillStyle: '',
+    strokeStyle: '',
+    lineWidth: 1,
+    textBaseline: 'alphabetic',
+    setTransform(...args) { ops.push(['setTransform', ...args]); },
+    scale(...args) { ops.push(['scale', ...args]); },
+    fillRect(...args) { ops.push(['fillRect', this.fillStyle, ...args]); },
+    strokeRect(...args) { ops.push(['strokeRect', this.strokeStyle, ...args]); },
+    fillText(text, x, y) { ops.push(['fillText', text, x, y, this.fillStyle]); },
+    beginPath() { ops.push(['beginPath']); },
+    moveTo(...args) { ops.push(['moveTo', ...args]); },
+    arcTo(...args) { ops.push(['arcTo', ...args]); },
+    closePath() { ops.push(['closePath']); },
+    fill() { ops.push(['fill', this.fillStyle]); },
+    stroke() { ops.push(['stroke', this.strokeStyle]); },
+    measureText(str) {
+      let width = 0;
+      for (const ch of String(str || '')) {
+        width += ch.charCodeAt(0) > 255 ? 26 : 13;
+      }
+      return { width };
+    },
+  };
+  return {
+    width: 0,
+    height: 0,
+    ops,
+    getContext(type) {
+      return type === '2d' ? ctx : null;
+    },
+    toDataURL() {
+      return 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==';
+    },
+  };
+}
+
+test('encodeQrMatrix and decodeQrMatrix round-trip exact QR module bits', () => {
+  const url = 'https://xdlkc.github.io/2026/12/21/super-input-next-gen-ai-super-app/';
+  const rawQr = QRCode.create(url, { errorCorrectionLevel: 'M' });
+  const encoded = encodeQrMatrix(url);
+
+  assert.match(encoded, /^\d{2,3}:[0-9a-f]+$/);
+  const decodedFromHelper = helperDecodeQr(encoded);
+  const decodedFromClient = QuoteShareCard.decodeQrMatrix(encoded);
+
+  assert.ok(decodedFromHelper);
+  assert.deepEqual(decodedFromClient, decodedFromHelper);
+  assert.equal(decodedFromClient.size, rawQr.modules.size);
+  for (let i = 0; i < rawQr.modules.data.length; i += 1) {
+    assert.equal(decodedFromClient.modules[i], Boolean(rawQr.modules.data[i]));
+  }
+});
+
+test('quoteShareQrHelper resolves relative paths against site config.url', () => {
+  const ctx = {
+    config: { url: 'https://xdlkc.github.io' },
+    page: { path: '2026/12/21/test-post/' },
+    url_for: (p) => `/${p}`,
+  };
+  const encoded = quoteShareQrHelper.call(ctx);
+  const expected = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/test-post/');
+  assert.equal(encoded, expected);
+});
+
+test('buildAttributionMeta preserves external author on reposts while pointing scan line to blog host', () => {
+  const repostAttr = QuoteShareCard.buildAttributionMeta({
+    title: 'Super Input：下一代 AI 超级应用的机会',
+    kind: 'repost',
+    author: '戴雨森',
+    sourceName: '戴雨森公众号',
+    date: '2026-12-21',
+    siteHost: 'xdlkc.github.io',
+  }, '通用生成输出正急速商品化，真正的护城河转向差异化输入。');
+
+  assert.equal(repostAttr.badge, '转载');
+  assert.match(repostAttr.authorLine, /原作者：戴雨森/);
+  assert.match(repostAttr.authorLine, /戴雨森公众号/);
+  assert.match(repostAttr.scanLine, /xdlkc\.github\.io/);
+
+  const origAttr = QuoteShareCard.buildAttributionMeta({
+    title: '当智能不再稀缺，人类还剩下什么？',
+    kind: 'original',
+    author: 'Evan Zhang',
+    date: '2026-12-21',
+  }, '只要具备可靠评估回路，智能体便能摆脱模仿上限。');
+
+  assert.equal(origAttr.badge, '');
+  assert.equal(origAttr.authorLine, 'Evan Zhang · 2026-12-21');
+});
+
+test('wrapTextLines keeps English tokens intact and avoids leading closing punctuation', () => {
+  const lines = QuoteShareCard.wrapTextLines(
+    null,
+    '以 Othello-GPT 与 AlphaEvolve 为例，当验证回路建立后，模型便能突破人类老师上限。',
+    360
+  );
+  assert.ok(lines.length >= 2);
+  for (const line of lines) {
+    assert.doesNotMatch(line, /^[，。！？；：、]/, `Line should not start with punctuation: ${line}`);
+  }
+  const joined = lines.join('');
+  assert.ok(joined.includes('Othello-GPT'));
+  assert.ok(joined.includes('AlphaEvolve'));
+});
+
+test('renderQuoteCardCanvas renders 2x Retina poster across paper, ink, and minimal themes', () => {
+  const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+  for (const themeId of ['paper', 'ink', 'minimal']) {
+    const mockCanvas = createMockCanvas();
+    QuoteShareCard.renderQuoteCardCanvas({
+      canvas: mockCanvas,
+      quoteText: '生产力红利变成裁员还是假期取决于系统与时间归谁所有，而承担后果的承诺无法外包。',
+      meta: {
+        title: '当智能不再稀缺，人类还剩下什么？',
+        kind: 'original',
+        author: 'Evan Zhang',
+        date: '2026-12-21',
+        category: 'AI思考',
+        qr,
+      },
+      themeId,
+      scale: 2,
+    });
+
+    assert.equal(mockCanvas.width, 1440);
+    assert.ok(mockCanvas.height >= 750, `Expected height >= 750, got ${mockCanvas.height}`);
+    const fillTexts = mockCanvas.ops.filter((op) => op[0] === 'fillText').map((op) => op[1]);
+    assert.ok(fillTexts.some((t) => t.includes('当智能不再稀缺')));
+    assert.ok(fillTexts.some((t) => t.includes('Evan Zhang')));
+    assert.ok(fillTexts.some((t) => t.includes('xdlkc.github.io')));
+  }
+});
+
+test('mobile interaction docks toolbar as bottom pill and opens 3-theme switchable card modal', async () => {
+  const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/super-input-next-gen-ai-super-app/');
+  const dom = new JSDOM(`<!doctype html><html data-lang-mode="zh">
+    <body>
+      <article
+        class="article-shell"
+        data-quote-share-meta
+        data-post-kind="repost"
+        data-share-title="Super Input：下一代 AI 超级应用的机会"
+        data-share-url="https://xdlkc.github.io/2026/12/21/super-input-next-gen-ai-super-app/"
+        data-share-qr="${qr}"
+        data-share-author="戴雨森"
+        data-share-source="公众号"
+        data-share-date="2026-12-21"
+        data-share-slug="super-input-next-gen-ai-super-app"
+      >
+        <div class="article-content">
+          <p id="p1">真正改变世界的消费级超级应用，从来都是建立在原本被认为不可能的交互范式之上。</p>
+        </div>
+      </article>
+    </body>
+  </html>`, { url: 'https://xdlkc.github.io/2026/12/21/super-input-next-gen-ai-super-app/' });
+
+  const { window } = dom;
+  const { document } = window;
+  Object.defineProperty(window, 'innerWidth', { value: 390, configurable: true });
+
+  const mock = createMockCanvas();
+  window.HTMLCanvasElement.prototype.getContext = mock.getContext.bind(mock);
+  window.HTMLCanvasElement.prototype.toDataURL = mock.toDataURL.bind(mock);
+
+  const controller = QuoteShareCard.initQuoteShareCard({
+    window,
+    document,
+    navigator: window.navigator,
+  });
+
+  // Simulate selecting text inside #p1
+  const p1 = document.getElementById('p1');
+  const range = document.createRange();
+  range.selectNodeContents(p1);
+  range.getBoundingClientRect = () => ({ left: 16, top: 240, bottom: 290, width: 340, height: 50 });
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+
+  controller.evaluateSelection();
+
+  const bar = document.querySelector('[data-quote-share-bar]');
+  assert.ok(bar);
+  assert.equal(bar.hidden, false);
+  assert.equal(bar.getAttribute('data-layout'), 'mobile');
+  assert.equal(bar.querySelector('[data-quote-label="shareCard"]').textContent, '分享卡片');
+
+  // Tap "分享卡片" button
+  bar.querySelector('[data-quote-action="card"]').click();
+
+  const modal = document.querySelector('[data-quote-card-modal]');
+  assert.equal(modal.hidden, false);
+  assert.equal(bar.hidden, true);
+  assert.equal(controller.getCurrentTheme(), 'paper');
+
+  // Switch theme to Ink Dark & Minimal
+  modal.querySelector('[data-quote-theme="ink"]').click();
+  assert.equal(controller.getCurrentTheme(), 'ink');
+  assert.equal(modal.querySelector('[data-quote-theme="ink"]').getAttribute('aria-checked'), 'true');
+
+  modal.querySelector('[data-quote-theme="minimal"]').click();
+  assert.equal(controller.getCurrentTheme(), 'minimal');
+
+  // Close modal
+  modal.querySelector('[data-quote-modal-close]').click();
+  assert.equal(modal.hidden, true);
+});
+
+test('post.ejs wires quote-share-card metadata and script cleanly', () => {
+  const postEjs = fs.readFileSync(path.join(__dirname, '..', 'themes/evan/layout/post.ejs'), 'utf8');
+  assert.match(postEjs, /data-quote-share-meta/);
+  assert.match(postEjs, /data-share-url="<%= sharePostUrl %>"/);
+  assert.match(postEjs, /data-share-qr="<%= sharePostQr %>"/);
+  assert.match(postEjs, /\/js\/quote-share-card\.js/);
+});

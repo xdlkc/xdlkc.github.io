@@ -31,8 +31,26 @@
   postOrigin.isRepost ||
   (postOrigin.isTranslate && (page.kind === 'translate' || page.show_origin_card === true || Boolean(postOrigin.repostNote)))
 ); %>
+<% const siteOrigin = String(config.url || 'https://xdlkc.github.io').replace(/\/+$/, ''); %>
+<% const sharePostPath = url_for(page.path); %>
+<% const sharePostUrl = /^https?:\/\//i.test(sharePostPath) ? sharePostPath : (siteOrigin + (sharePostPath.startsWith('/') ? sharePostPath : '/' + sharePostPath)); %>
+<% const sharePostQr = typeof quote_share_qr === 'function' ? quote_share_qr(sharePostUrl) : ''; %>
+<% const shareAuthor = (postOrigin.hasExternalAuthor && postOrigin.rawAuthor) ? postOrigin.rawAuthor : (config.author || 'Evan Zhang'); %>
+<% const shareSlug = String(page.slug || (page.path || '').split('/').filter(Boolean).pop() || 'quote').replace(/\.html?$/i, ''); %>
 <%- partial('_partial/header') %>
-<article class="article-shell container page-column journal-interior<%= page.deepseek_explorer ? ' dsh-article' : '' %>" data-post-kind="<%= postOrigin.kind %>">
+<article
+  class="article-shell container page-column journal-interior<%= page.deepseek_explorer ? ' dsh-article' : '' %>"
+  data-post-kind="<%= postOrigin.kind %>"
+  data-quote-share-meta
+  data-share-title="<%= page.title %>"
+  data-share-url="<%= sharePostUrl %>"
+  data-share-qr="<%= sharePostQr %>"
+  data-share-author="<%= shareAuthor %>"
+  data-share-source="<%= postOrigin.sourceName || '' %>"
+  data-share-date="<%= date(page.date, 'YYYY-MM-DD') %>"
+  data-share-category="<%= primaryCategoryName || '' %>"
+  data-share-slug="<%= shareSlug %>"
+>
   <div class="reading-progress" data-reading-minutes="<%= reading_time(page.content) %>" role="progressbar" tabindex="0" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
     <div class="reading-progress-bar"></div>
   </div>
@@ -321,6 +339,7 @@
 <script src="<%- url_for('/js/article-title-double-click-copy.js') %>" defer></script>
 <script src="<%- url_for('/js/relative-time-display.js') %>" defer></script>
 <script src="<%- url_for('/js/post-audio-player.js?v=20261101c') %>" defer></script>
+<script src="<%- url_for('/js/quote-share-card.js?v=20261222a') %>" defer></script>
 <% if (page.deepseek_explorer) { %>
 <script src="<%- url_for('/js/deepseek-harness-explorer.js') %>" defer></script>
 <% } %>
@@ -392,4 +411,5 @@
   window.ImageLazyLoading?.initImageLazyLoading?.();
   window.ArticleTitleDoubleClickCopy?.init();
   window.PostAudioPlayer?.initPostAudioPlayer?.();
+  window.QuoteShareCard?.initQuoteShareCard?.();
 </script>

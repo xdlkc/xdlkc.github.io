@@ -1,0 +1,1169 @@
+/* Quote selection toolbar & Journal-style share card generator.
+ *
+ * - Mobile (touch / <= 768px): renders a bottom floating pill ("分享卡片" + "复制引用")
+ *   so iOS Safari / WeChat / Android native selection menus never overlap it.
+ * - Desktop: positions a floating toolbar near the selected text range.
+ * - Card modal / bottom sheet: renders a high-DPI PNG poster on <canvas> with
+ *   3 switchable Journal themes (paper / ink / minimal), offline build-time QR matrix,
+ *   Web Share API (image file share on mobile Safari/Chrome), PNG download,
+ *   and long-press image saving for WeChat WebView.
+ *
+ * Exposes window.QuoteShareCard in browser; exports for Node tests.
+ */
+(function(root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.QuoteShareCard = factory();
+    try {
+      if (root.document && root.document.readyState === 'loading') {
+        root.addEventListener('DOMContentLoaded', () => {
+          root.QuoteShareCard?.initQuoteShareCard?.();
+        });
+      } else {
+        root.QuoteShareCard?.initQuoteShareCard?.();
+      }
+    } catch {
+      // ignore
+    }
+  }
+})(typeof self !== 'undefined' ? self : this, function() {
+  const MIN_SELECTION_LENGTH = 4;
+  const MAX_CARD_QUOTE_CHARS = 360;
+
+  const THEMES = {
+    paper: {
+      id: 'paper',
+      outerBg: '#e9e8e4',
+      outerPad: 36,
+      cardBg: '#f7f6f3',
+      cardBorder: '#c9c8c4',
+      topRule: '#171714',
+      quoteMark: '#d7d5ce',
+      kicker: '#7a7972',
+      ink: '#171714',
+      secondary: '#57564f',
+      muted: '#8b8a83',
+      divider: '#d6d5d0',
+      badgeBg: '#e8e7e2',
+      badgeFg: '#3f3e38',
+      qrPadBg: '#ffffff',
+      qrFg: '#171714',
+      qrBorder: '#d6d5d0',
+    },
+    ink: {
+      id: 'ink',
+      outerBg: '#0f0f0d',
+      outerPad: 36,
+      cardBg: '#1a1a17',
+      cardBorder: '#34342e',
+      topRule: '#efeeea',
+      quoteMark: '#33332c',
+      kicker: '#919088',
+      ink: '#efeeea',
+      secondary: '#b9b8b0',
+      muted: '#828179',
+      divider: '#30302a',
+      badgeBg: '#2a2a24',
+      badgeFg: '#d8d7cf',
+      // Warm-ivory QR stamp pad guarantees 100% WeChat long-press QR recognition
+      qrPadBg: '#f4f3ee',
+      qrFg: '#171714',
+      qrBorder: '#3c3c35',
+    },
+    minimal: {
+      id: 'minimal',
+      outerBg: '#ffffff',
+      outerPad: 0,
+      cardBg: '#ffffff',
+      cardBorder: '#eaeaea',
+      topRule: '#111111',
+      shortTopRule: true,
+      quoteMark: '#ececec',
+      kicker: '#8a8a8a',
+      ink: '#111111',
+      secondary: '#525252',
+      muted: '#8c8c8c',
+      divider: '#eaeaea',
+      badgeBg: '#f3f3f3',
+      badgeFg: '#383838',
+      qrPadBg: '#ffffff',
+      qrFg: '#111111',
+      qrBorder: '#e5e5e5',
+    },
+  };
+
+  const COPY = {
+    zh: {
+      shareCard: '分享卡片',
+      copyQuote: '复制引用',
+      dismiss: '关闭划线菜单',
+      modalTitle: '金句分享卡片',
+      close: '关闭',
+      themePaper: '暖白纸感',
+      themeInk: '暗夜墨色',
+      themeMinimal: '极简留白',
+      systemShare: '系统分享',
+      saveImage: '保存图片',
+      copyText: '复制文字',
+      longPressHint: '提示：手机端可直接长按上方卡片保存或转发微信好友',
+      desktopHint: '可切换卡片配色后保存高清 PNG 图片或复制引用文本',
+      toastCopied: '已复制金句引用',
+      toastCopyFailed: '复制失败，请手动复制',
+      toastSaved: '已开始下载分享卡片',
+      toastWechatSave: '请直接长按上方卡片图片保存或发送给朋友',
+      cardKicker: '摘录 · EVAN\'S TECH BLOG',
+      kindRepost: '转载',
+      kindTranslate: '译文',
+      originalAuthorPrefix: '作者：',
+      scanPrompt: '扫码阅读全文',
+    },
+    en: {
+      shareCard: 'Share Card',
+      copyQuote: 'Copy Quote',
+      dismiss: 'Dismiss selection bar',
+      modalTitle: 'Quote Share Card',
+      close: 'Close',
+      themePaper: 'Paper',
+      themeInk: 'Ink Dark',
+      themeMinimal: 'Minimal',
+      systemShare: 'Share',
+      saveImage: 'Save PNG',
+      copyText: 'Copy Quote',
+      longPressHint: 'Tip: Long-press the card image above to save or share in WeChat',
+      desktopHint: 'Switch card themes above, then save as high-DPI PNG or copy quote',
+      toastCopied: 'Quote copied to clipboard',
+      toastCopyFailed: 'Copy failed, please copy manually',
+      toastSaved: 'Downloading quote card PNG',
+      toastWechatSave: 'Long-press the card image above to save or forward',
+      cardKicker: 'EXCERPT · EVAN\'S TECH BLOG',
+      kindRepost: 'REPOST',
+      kindTranslate: 'TRANSLATION',
+      originalAuthorPrefix: 'By ',
+      scanPrompt: 'Scan to read full post',
+    },
+  };
+
+  const CLOSING_PUNCT_RE = /^[，。！？；：、）》」』”’.,!?;:%)\]]/;
+
+  function resolveLang(document) {
+    const mode = document?.documentElement?.dataset?.langMode
+      || document?.documentElement?.getAttribute?.('data-lang-mode');
+    return mode === 'en' ? 'en' : 'zh';
+  }
+
+  function t(key, lang = 'zh') {
+    const dict = COPY[lang === 'en' ? 'en' : 'zh'] || COPY.zh;
+    return dict[key] || COPY.zh[key] || key;
+  }
+
+  function normalizeSelectionText(raw) {
+    return String(raw || '')
+      .replace(/\r\n/g, '\n')
+      .split('\n')
+      .map((line) => line.replace(/[ \t]+$/g, ''))
+      .join('\n')
+      .replace(/\n{3,}/g, '\n\n')
+      .trim();
+  }
+
+  function truncateForCard(text, maxChars = MAX_CARD_QUOTE_CHARS) {
+    const normalized = normalizeSelectionText(text);
+    if (normalized.length <= maxChars) return normalized;
+    const sliced = normalized.slice(0, maxChars).replace(/[，、；：\s,.!?;:]+$/u, '');
+    return `${sliced}……`;
+  }
+
+  function shouldShowToolbar(selectedText) {
+    const cleaned = normalizeSelectionText(selectedText).replace(/\s+/g, '');
+    return cleaned.length >= MIN_SELECTION_LENGTH;
+  }
+
+  function formatQuoteText({ text, title, url }) {
+    const normalized = normalizeSelectionText(text);
+    if (!normalized) return '';
+    const quoted = normalized
+      .split('\n')
+      .map((line) => (line.trim() ? `> ${line.trim()}` : '>'))
+      .join('\n');
+    const cleanTitle = String(title || '').trim();
+    const cleanUrl = String(url || '').trim();
+    if (cleanTitle && cleanUrl) {
+      return `${quoted}\n\n— 《${cleanTitle}》 ${cleanUrl}`;
+    }
+    if (cleanTitle) {
+      return `${quoted}\n\n— 《${cleanTitle}》`;
+    }
+    if (cleanUrl) {
+      return `${quoted}\n\n— ${cleanUrl}`;
+    }
+    return quoted;
+  }
+
+  function decodeQrMatrix(encoded) {
+    const raw = String(encoded || '').trim();
+    const match = raw.match(/^(\d{2,3}):([0-9a-f]+)$/i);
+    if (!match) return null;
+
+    const size = Number(match[1]);
+    const hex = match[2];
+    const total = size * size;
+    if (size < 17 || size > 177 || hex.length * 4 < total) return null;
+
+    const modules = new Array(total);
+    for (let idx = 0; idx < total; idx += 1) {
+      const nibble = parseInt(hex[idx >> 2], 16);
+      if (Number.isNaN(nibble)) return null;
+      modules[idx] = Boolean((nibble >> (3 - (idx & 3))) & 1);
+    }
+    return { size, modules };
+  }
+
+  function tokenizeParagraph(paragraph) {
+    const text = String(paragraph || '').trim();
+    if (!text) return [];
+    // Group ASCII words/URLs together; keep CJK chars & spaces individual
+    const rawTokens = text.match(/[A-Za-z0-9_./:@#+-]+|\s+|./gu) || [];
+    const tokens = [];
+    for (const tok of rawTokens) {
+      if (/^\s+$/.test(tok)) {
+        if (tokens.length > 0 && tokens[tokens.length - 1] !== ' ') {
+          tokens.push(' ');
+        }
+      } else {
+        tokens.push(tok);
+      }
+    }
+    return tokens;
+  }
+
+  function wrapTextLines(ctx, text, maxWidth, { maxLines = 0 } = {}) {
+    const measure = (str) => (ctx && typeof ctx.measureText === 'function'
+      ? ctx.measureText(str).width
+      : Array.from(str).reduce((acc, ch) => acc + (ch.charCodeAt(0) > 255 ? 24 : 13), 0));
+
+    const paragraphs = normalizeSelectionText(text).split('\n');
+    const lines = [];
+
+    for (let pIdx = 0; pIdx < paragraphs.length; pIdx += 1) {
+      const para = paragraphs[pIdx].trim();
+      if (!para) {
+        if (lines.length > 0 && lines[lines.length - 1] !== '') {
+          lines.push('');
+        }
+        continue;
+      }
+
+      const tokens = tokenizeParagraph(para);
+      let current = '';
+
+      for (let i = 0; i < tokens.length; i += 1) {
+        const token = tokens[i];
+        if (token === ' ' && !current) continue;
+
+        const candidate = current + token;
+        if (measure(candidate) <= maxWidth) {
+          current = candidate;
+          continue;
+        }
+
+        // Kinsoku: keep closing punctuation attached to the current line if close
+        if (current && CLOSING_PUNCT_RE.test(token) && measure(candidate) <= maxWidth * 1.08) {
+          lines.push(candidate);
+          current = '';
+          continue;
+        }
+
+        if (current.trim()) {
+          lines.push(current.trimEnd());
+          current = token === ' ' ? '' : token;
+        } else {
+          current = token;
+        }
+
+        // Break an oversized single ASCII token (e.g. long URL) character by character
+        while (current && measure(current) > maxWidth && current.length > 1) {
+          let cut = 1;
+          while (cut < current.length && measure(current.slice(0, cut + 1)) <= maxWidth) {
+            cut += 1;
+          }
+          lines.push(current.slice(0, cut));
+          current = current.slice(cut);
+        }
+      }
+
+      if (current.trim()) {
+        lines.push(current.trimEnd());
+      }
+    }
+
+    if (maxLines > 0 && lines.length > maxLines) {
+      const clipped = lines.slice(0, maxLines);
+      clipped[maxLines - 1] = `${clipped[maxLines - 1].replace(/[，、；：\s,.!?;:]+$/u, '')}…`;
+      return clipped;
+    }
+
+    return lines;
+  }
+
+  function calculateDesktopToolbarPosition(selectionRect, {
+    windowWidth = 1280,
+    toolbarWidth = 208,
+    toolbarHeight = 42,
+  } = {}) {
+    const margin = 12;
+    let x = selectionRect.left + (selectionRect.width / 2) - (toolbarWidth / 2);
+    let y = selectionRect.top - toolbarHeight - 10;
+
+    if (x < margin) x = margin;
+    if (x + toolbarWidth > windowWidth - margin) {
+      x = Math.max(margin, windowWidth - toolbarWidth - margin);
+    }
+    if (y < margin) {
+      y = selectionRect.bottom + 10;
+    }
+
+    return { x: Math.round(x), y: Math.round(y) };
+  }
+
+  function detectMobileInteraction({ window, lastPointerType } = {}) {
+    if (lastPointerType === 'touch') return true;
+    const win = window || globalThis.window;
+    if (!win) return false;
+    if (typeof win.innerWidth === 'number' && win.innerWidth <= 768) return true;
+    if (typeof win.matchMedia === 'function') {
+      try {
+        if (win.matchMedia('(pointer: coarse)').matches) return true;
+      } catch {
+        // ignore
+      }
+    }
+    return false;
+  }
+
+  function buildAttributionMeta(meta = {}, quoteText = '') {
+    const hasCjk = /[\u4e00-\u9fff]/.test(`${quoteText || ''}${meta.title || ''}`);
+    const cardLang = hasCjk ? 'zh' : 'en';
+    const kind = String(meta.kind || 'original').toLowerCase();
+    const author = String(meta.author || '').trim() || 'Evan Zhang';
+    const sourceName = String(meta.sourceName || '').trim();
+    const dateStr = String(meta.date || '').trim();
+    const siteHost = String(meta.siteHost || 'xdlkc.github.io').trim();
+
+    let badge = '';
+    if (kind === 'repost') badge = t('kindRepost', cardLang);
+    else if (kind === 'translate') badge = t('kindTranslate', cardLang);
+
+    const parts = [];
+    if (kind === 'repost' || kind === 'translate') {
+      parts.push(cardLang === 'zh' ? `原作者：${author}` : `By ${author}`);
+      if (sourceName && sourceName !== author) {
+        parts.push(sourceName);
+      }
+    } else {
+      parts.push(author);
+    }
+    if (dateStr) {
+      parts.push(dateStr);
+    }
+
+    const scanLine = `${t('scanPrompt', cardLang)} · ${siteHost}`;
+    const kicker = meta.category
+      ? `${String(meta.category).toUpperCase()} · EVAN'S TECH BLOG`
+      : t('cardKicker', cardLang);
+
+    return {
+      cardLang,
+      badge,
+      authorLine: parts.join(' · '),
+      scanLine,
+      kicker,
+    };
+  }
+
+  function drawRoundedRect(ctx, x, y, w, h, r) {
+    const radius = Math.max(0, Math.min(r, w / 2, h / 2));
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.arcTo(x + w, y, x + w, y + h, radius);
+    ctx.arcTo(x + w, y + h, x, y + h, radius);
+    ctx.arcTo(x, y + h, x, y, radius);
+    ctx.arcTo(x, y, x + w, y, radius);
+    ctx.closePath();
+  }
+
+  function drawQrMatrix(ctx, qrMatrix, x, y, boxSize, theme) {
+    // Draw quiet-zone pad
+    drawRoundedRect(ctx, x, y, boxSize, boxSize, 6);
+    ctx.fillStyle = theme.qrPadBg;
+    ctx.fill();
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = theme.qrBorder;
+    ctx.stroke();
+
+    if (!qrMatrix || !qrMatrix.size || !Array.isArray(qrMatrix.modules)) {
+      return;
+    }
+
+    const quietModules = 2.5;
+    const totalUnits = qrMatrix.size + quietModules * 2;
+    const cell = boxSize / totalUnits;
+    const offsetX = x + quietModules * cell;
+    const offsetY = y + quietModules * cell;
+
+    ctx.fillStyle = theme.qrFg;
+    for (let row = 0; row < qrMatrix.size; row += 1) {
+      for (let col = 0; col < qrMatrix.size; col += 1) {
+        if (!qrMatrix.modules[row * qrMatrix.size + col]) continue;
+        const px = offsetX + col * cell;
+        const py = offsetY + row * cell;
+        // Slight overlap (+0.25px) avoids subpixel hairline seams on mobile canvases
+        ctx.fillRect(px, py, cell + 0.25, cell + 0.25);
+      }
+    }
+  }
+
+  function renderQuoteCardCanvas({
+    canvas,
+    document = globalThis.document,
+    quoteText,
+    meta = {},
+    themeId = 'paper',
+    scale = 2,
+  } = {}) {
+    const targetCanvas = canvas || document?.createElement?.('canvas');
+    if (!targetCanvas) return null;
+
+    const ctx = targetCanvas.getContext && targetCanvas.getContext('2d');
+    if (!ctx) return targetCanvas;
+
+    const theme = THEMES[themeId] || THEMES.paper;
+    const clippedQuote = truncateForCard(quoteText);
+    const info = buildAttributionMeta(meta, clippedQuote);
+
+    const logicalWidth = 720;
+    const outerPad = theme.outerPad;
+    const cardX = outerPad;
+    const cardY = outerPad;
+    const cardW = logicalWidth - outerPad * 2;
+    const innerPadX = outerPad === 0 ? 56 : 48;
+    const contentX = cardX + innerPadX;
+    const contentW = cardW - innerPadX * 2;
+
+    const fontStack = '"PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Inter", -apple-system, BlinkMacSystemFont, sans-serif';
+    const quoteFontSize = clippedQuote.length > 180 ? 25 : (clippedQuote.length < 55 ? 31 : 28);
+    const quoteLineHeight = Math.round(quoteFontSize * 1.72);
+    const paragraphGap = Math.round(quoteFontSize * 0.62);
+
+    ctx.font = `400 ${quoteFontSize}px ${fontStack}`;
+    const quoteLines = wrapTextLines(ctx, clippedQuote, contentW);
+
+    const qrBoxSize = 104;
+    const footerTextWidth = contentW - qrBoxSize - 28;
+
+    ctx.font = `600 21px ${fontStack}`;
+    const titleLines = wrapTextLines(ctx, String(meta.title || '').trim(), footerTextWidth, { maxLines: 2 });
+
+    ctx.font = `400 15px ${fontStack}`;
+    const authorLines = wrapTextLines(
+      ctx,
+      info.badge ? `[${info.badge}] ${info.authorLine}` : info.authorLine,
+      footerTextWidth,
+      { maxLines: 2 }
+    );
+
+    // Measure vertical layout
+    const headerBlockH = 92;
+    let quoteBlockH = 0;
+    for (const line of quoteLines) {
+      quoteBlockH += (line === '' ? paragraphGap : quoteLineHeight);
+    }
+    quoteBlockH = Math.max(quoteBlockH, quoteLineHeight * 2);
+
+    const titleLineH = 30;
+    const authorLineH = 23;
+    const footerLeftH = (titleLines.length * titleLineH)
+      + 10
+      + (authorLines.length * authorLineH)
+      + 10
+      + 20;
+    const footerBlockH = Math.max(qrBoxSize + 6, footerLeftH);
+
+    const cardH = headerBlockH + quoteBlockH + 40 + 32 + footerBlockH + 46;
+    const logicalHeight = cardH + outerPad * 2;
+
+    targetCanvas.width = Math.round(logicalWidth * scale);
+    targetCanvas.height = Math.round(logicalHeight * scale);
+    if (typeof ctx.setTransform === 'function') {
+      ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    } else if (typeof ctx.scale === 'function') {
+      ctx.scale(scale, scale);
+    }
+
+    // 1. Outer background
+    ctx.fillStyle = theme.outerBg;
+    ctx.fillRect(0, 0, logicalWidth, logicalHeight);
+
+    // 2. Inner Journal card surface
+    if (outerPad > 0) {
+      ctx.fillStyle = theme.cardBg;
+      ctx.fillRect(cardX, cardY, cardW, cardH);
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = theme.cardBorder;
+      ctx.strokeRect(cardX + 0.5, cardY + 0.5, cardW - 1, cardH - 1);
+    } else {
+      ctx.fillStyle = theme.cardBg;
+      ctx.fillRect(0, 0, logicalWidth, logicalHeight);
+    }
+
+    // 3. Top editorial rule
+    ctx.fillStyle = theme.topRule;
+    if (theme.shortTopRule) {
+      ctx.fillRect(contentX, cardY + 42, 44, 3);
+    } else {
+      ctx.fillRect(cardX, cardY, cardW, 4);
+    }
+
+    // 4. Kicker & decorative opening quote mark
+    const kickerY = theme.shortTopRule ? cardY + 72 : cardY + 52;
+    ctx.font = `600 12px ${fontStack}`;
+    ctx.fillStyle = theme.kicker;
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText(info.kicker, contentX, kickerY);
+
+    ctx.font = `700 76px Georgia, "Times New Roman", serif`;
+    ctx.fillStyle = theme.quoteMark;
+    ctx.fillText('“', cardX + cardW - innerPadX - 42, kickerY + 28);
+
+    // 5. Quote body lines
+    ctx.font = `400 ${quoteFontSize}px ${fontStack}`;
+    ctx.fillStyle = theme.ink;
+    let cursorY = cardY + headerBlockH + quoteFontSize;
+    for (const line of quoteLines) {
+      if (line === '') {
+        cursorY += paragraphGap;
+        continue;
+      }
+      ctx.fillText(line, contentX, cursorY);
+      cursorY += quoteLineHeight;
+    }
+
+    // 6. Hairline divider
+    const dividerY = cardY + headerBlockH + quoteBlockH + 34;
+    ctx.fillStyle = theme.divider;
+    ctx.fillRect(contentX, dividerY, contentW, 1);
+
+    // 7. Footer left: Title, Author/Origin, Scan prompt
+    const footerTopY = dividerY + 32;
+    let leftY = footerTopY + 20;
+
+    ctx.font = `600 21px ${fontStack}`;
+    ctx.fillStyle = theme.ink;
+    for (const tLine of titleLines) {
+      ctx.fillText(tLine, contentX, leftY);
+      leftY += titleLineH;
+    }
+
+    leftY += 4;
+    ctx.font = `400 15px ${fontStack}`;
+    ctx.fillStyle = theme.secondary;
+    for (const aLine of authorLines) {
+      ctx.fillText(aLine, contentX, leftY);
+      leftY += authorLineH;
+    }
+
+    leftY += 4;
+    ctx.font = `400 13px ${fontStack}`;
+    ctx.fillStyle = theme.muted;
+    ctx.fillText(info.scanLine, contentX, leftY);
+
+    // 8. Footer right: Offline QR code pointing to blog post URL
+    const qrMatrix = decodeQrMatrix(meta.qr);
+    const qrX = contentX + contentW - qrBoxSize;
+    const qrY = footerTopY + Math.max(0, Math.round((footerBlockH - qrBoxSize) / 2) - 4);
+    drawQrMatrix(ctx, qrMatrix, qrX, qrY, qrBoxSize, theme);
+
+    return targetCanvas;
+  }
+
+  function extractArticleShareMeta(document) {
+    const shell = document.querySelector('[data-quote-share-meta]') || document.querySelector('.article-shell');
+    const titleEl = document.querySelector('.article-hero h1');
+    const dateEl = document.querySelector('.article-meta-date');
+    const categoryEl = document.querySelector('.article-hero .tag-link') || document.querySelector('.article-hero .tag');
+    const locHref = document.defaultView?.location?.href || '';
+
+    return {
+      title: shell?.getAttribute('data-share-title') || titleEl?.textContent?.trim() || document.title || '',
+      url: shell?.getAttribute('data-share-url') || locHref,
+      qr: shell?.getAttribute('data-share-qr') || '',
+      kind: shell?.getAttribute('data-post-kind') || 'original',
+      author: shell?.getAttribute('data-share-author') || 'Evan Zhang',
+      sourceName: shell?.getAttribute('data-share-source') || '',
+      date: shell?.getAttribute('data-share-date') || dateEl?.textContent?.trim() || '',
+      category: shell?.getAttribute('data-share-category') || categoryEl?.textContent?.trim() || '',
+      slug: shell?.getAttribute('data-share-slug') || 'quote',
+      siteHost: shell?.getAttribute('data-share-host') || 'xdlkc.github.io',
+    };
+  }
+
+  function canBrowserShareImageFile(navigator, FileCtor) {
+    if (!navigator || typeof navigator.share !== 'function' || typeof navigator.canShare !== 'function') {
+      return false;
+    }
+    if (typeof FileCtor !== 'function') return false;
+    try {
+      const probe = new FileCtor([new Uint8Array([137, 80, 78, 71])], 'quote.png', { type: 'image/png' });
+      return Boolean(navigator.canShare({ files: [probe] }));
+    } catch {
+      return false;
+    }
+  }
+
+  function isWeChatUserAgent(navigator) {
+    const ua = String(navigator?.userAgent || '');
+    return /MicroMessenger/i.test(ua);
+  }
+
+  async function copyToClipboard(text, { navigator, document } = {}) {
+    if (navigator?.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const area = document.createElement('textarea');
+    area.value = String(text || '');
+    area.setAttribute('readonly', 'readonly');
+    area.style.position = 'fixed';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(area);
+    if (!ok) throw new Error('execCommand copy failed');
+  }
+
+  function canvasToBlobAsync(canvas) {
+    return new Promise((resolve) => {
+      if (typeof canvas.toBlob === 'function') {
+        canvas.toBlob((blob) => resolve(blob), 'image/png');
+        return;
+      }
+      try {
+        const dataUrl = canvas.toDataURL('image/png');
+        const base64 = dataUrl.split(',')[1] || '';
+        const bin = typeof atob === 'function' ? atob(base64) : '';
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
+        resolve(new Blob([bytes], { type: 'image/png' }));
+      } catch {
+        resolve(null);
+      }
+    });
+  }
+
+  function ensureSelectionToolbar(document) {
+    let bar = document.querySelector('[data-quote-share-bar]');
+    if (bar) return bar;
+
+    bar = document.createElement('div');
+    bar.className = 'quote-share-bar';
+    bar.setAttribute('data-quote-share-bar', '');
+    bar.setAttribute('role', 'toolbar');
+    bar.setAttribute('hidden', 'hidden');
+
+    bar.innerHTML = [
+      '<button type="button" class="quote-share-bar-btn quote-share-bar-btn--primary" data-quote-action="card">',
+      '  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 9h8"/><path d="M8 13h6"/><circle cx="16.5" cy="16.5" r="1.5"/></svg>',
+      '  <span data-quote-label="shareCard"></span>',
+      '</button>',
+      '<span class="quote-share-bar-sep" aria-hidden="true"></span>',
+      '<button type="button" class="quote-share-bar-btn" data-quote-action="copy">',
+      '  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+      '  <span data-quote-label="copyQuote"></span>',
+      '</button>',
+      '<button type="button" class="quote-share-bar-dismiss" data-quote-action="dismiss" aria-label="关闭">',
+      '  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
+      '</button>',
+    ].join('');
+
+    document.body.appendChild(bar);
+    return bar;
+  }
+
+  function ensureCardModal(document) {
+    let modal = document.querySelector('[data-quote-card-modal]');
+    if (modal) return modal;
+
+    modal = document.createElement('div');
+    modal.className = 'quote-card-modal';
+    modal.setAttribute('data-quote-card-modal', '');
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-hidden', 'true');
+    modal.setAttribute('hidden', 'hidden');
+
+    modal.innerHTML = [
+      '<div class="quote-card-sheet" data-quote-card-sheet>',
+      '  <div class="quote-card-sheet-handle" aria-hidden="true"></div>',
+      '  <div class="quote-card-sheet-header">',
+      '    <h3 class="quote-card-sheet-title" data-quote-label="modalTitle"></h3>',
+      '    <button type="button" class="quote-card-sheet-close" data-quote-modal-close aria-label="Close">',
+      '      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
+      '    </button>',
+      '  </div>',
+      '  <div class="quote-card-preview-stage">',
+      '    <canvas class="quote-card-canvas" data-quote-card-canvas hidden></canvas>',
+      '    <img class="quote-card-preview-img" data-quote-card-img alt="Quote Share Card" />',
+      '  </div>',
+      '  <p class="quote-card-hint" data-quote-card-hint></p>',
+      '  <div class="quote-card-themes" role="radiogroup" aria-label="Card theme">',
+      '    <button type="button" class="quote-card-theme-btn is-active" data-quote-theme="paper" aria-checked="true" role="radio">',
+      '      <span class="quote-card-theme-swatch quote-card-theme-swatch--paper" aria-hidden="true"></span>',
+      '      <span data-quote-label="themePaper"></span>',
+      '    </button>',
+      '    <button type="button" class="quote-card-theme-btn" data-quote-theme="ink" aria-checked="false" role="radio">',
+      '      <span class="quote-card-theme-swatch quote-card-theme-swatch--ink" aria-hidden="true"></span>',
+      '      <span data-quote-label="themeInk"></span>',
+      '    </button>',
+      '    <button type="button" class="quote-card-theme-btn" data-quote-theme="minimal" aria-checked="false" role="radio">',
+      '      <span class="quote-card-theme-swatch quote-card-theme-swatch--minimal" aria-hidden="true"></span>',
+      '      <span data-quote-label="themeMinimal"></span>',
+      '    </button>',
+      '  </div>',
+      '  <div class="quote-card-actions">',
+      '    <button type="button" class="quote-card-action-btn quote-card-action-btn--primary" data-quote-modal-action="share" hidden>',
+      '      <span data-quote-label="systemShare"></span>',
+      '    </button>',
+      '    <button type="button" class="quote-card-action-btn quote-card-action-btn--primary" data-quote-modal-action="save">',
+      '      <span data-quote-label="saveImage"></span>',
+      '    </button>',
+      '    <button type="button" class="quote-card-action-btn" data-quote-modal-action="copy">',
+      '      <span data-quote-label="copyText"></span>',
+      '    </button>',
+      '  </div>',
+      '</div>',
+    ].join('');
+
+    document.body.appendChild(modal);
+    return modal;
+  }
+
+  function ensureToast(document) {
+    let toast = document.querySelector('[data-quote-share-toast]');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'quote-share-toast';
+      toast.setAttribute('data-quote-share-toast', '');
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toast);
+    }
+    return toast;
+  }
+
+  function initQuoteShareCard({
+    window = globalThis.window,
+    document = globalThis.document,
+    navigator = globalThis.navigator,
+  } = {}) {
+    if (!document?.querySelector || !window) return null;
+
+    const articleContent = document.querySelector('.article-content');
+    if (!articleContent) return null;
+    if (articleContent.getAttribute('data-quote-share-inited') === '1') return null;
+    articleContent.setAttribute('data-quote-share-inited', '1');
+
+    const meta = extractArticleShareMeta(document);
+    const bar = ensureSelectionToolbar(document);
+    const modal = ensureCardModal(document);
+    const toast = ensureToast(document);
+
+    const canvas = modal.querySelector('[data-quote-card-canvas]');
+    const previewImg = modal.querySelector('[data-quote-card-img]');
+    const hintEl = modal.querySelector('[data-quote-card-hint]');
+    const shareBtn = modal.querySelector('[data-quote-modal-action="share"]');
+    const saveBtn = modal.querySelector('[data-quote-modal-action="save"]');
+
+    const FileCtor = window.File || globalThis.File;
+    const supportsFileShare = canBrowserShareImageFile(navigator, FileCtor);
+
+    if (supportsFileShare) {
+      shareBtn.removeAttribute('hidden');
+      saveBtn.classList.remove('quote-card-action-btn--primary');
+    }
+
+    let lastPointerType = '';
+    let activeQuote = '';
+    let modalQuote = '';
+    let activeRangeRect = null;
+    let currentTheme = document.documentElement?.dataset?.theme === 'dark' ? 'ink' : 'paper';
+    let interactingWithBarUntil = 0;
+    let toastTimer = null;
+
+    function showToast(msg) {
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.add('is-visible');
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => {
+        toast.classList.remove('is-visible');
+      }, 1800);
+    }
+
+    function syncCopyLabels() {
+      const lang = resolveLang(document);
+      const isMobile = detectMobileInteraction({ window, lastPointerType });
+      for (const el of document.querySelectorAll('[data-quote-label]')) {
+        const key = el.getAttribute('data-quote-label');
+        el.textContent = t(key, lang);
+      }
+      const dismissBtn = bar.querySelector('[data-quote-action="dismiss"]');
+      if (dismissBtn) dismissBtn.setAttribute('aria-label', t('dismiss', lang));
+      const closeBtn = modal.querySelector('[data-quote-modal-close]');
+      if (closeBtn) closeBtn.setAttribute('aria-label', t('close', lang));
+      if (hintEl) {
+        hintEl.textContent = isMobile ? t('longPressHint', lang) : t('desktopHint', lang);
+      }
+    }
+
+    function syncThemeButtons() {
+      const buttons = modal.querySelectorAll('[data-quote-theme]');
+      buttons.forEach((btn) => {
+        const active = btn.getAttribute('data-quote-theme') === currentTheme;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-checked', active ? 'true' : 'false');
+      });
+    }
+
+    function hideBar() {
+      bar.setAttribute('hidden', 'hidden');
+      bar.classList.remove('is-visible');
+    }
+
+    function positionAndShowBar() {
+      const isMobile = detectMobileInteraction({ window, lastPointerType });
+      bar.setAttribute('data-layout', isMobile ? 'mobile' : 'desktop');
+      bar.removeAttribute('hidden');
+      bar.classList.add('is-visible');
+
+      if (isMobile) {
+        bar.style.left = '';
+        bar.style.top = '';
+      } else if (activeRangeRect) {
+        const barWidth = bar.offsetWidth || 214;
+        const barHeight = bar.offsetHeight || 40;
+        const pos = calculateDesktopToolbarPosition(activeRangeRect, {
+          windowWidth: window.innerWidth || 1280,
+          toolbarWidth: barWidth,
+          toolbarHeight: barHeight,
+        });
+        bar.style.left = `${pos.x}px`;
+        bar.style.top = `${pos.y}px`;
+      }
+    }
+
+    function renderCurrentCard() {
+      if (!modalQuote) return;
+      renderQuoteCardCanvas({
+        canvas,
+        document,
+        quoteText: modalQuote,
+        meta,
+        themeId: currentTheme,
+        scale: 2,
+      });
+      try {
+        const dataUrl = canvas.toDataURL('image/png');
+        if (previewImg && dataUrl) {
+          previewImg.src = dataUrl;
+        }
+      } catch {
+        // Ignore in headless/non-canvas test environments
+      }
+      syncThemeButtons();
+      syncCopyLabels();
+    }
+
+    function openCardModal(quote) {
+      const cleaned = normalizeSelectionText(quote);
+      if (!cleaned) return;
+      modalQuote = cleaned;
+      hideBar();
+
+      modal.removeAttribute('hidden');
+      modal.setAttribute('aria-hidden', 'false');
+      modal.classList.add('is-open');
+      document.body.classList.add('quote-card-modal-open');
+      renderCurrentCard();
+    }
+
+    function closeCardModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      modal.setAttribute('hidden', 'hidden');
+      document.body.classList.remove('quote-card-modal-open');
+    }
+
+    function isNodeInSelectableArticle(node) {
+      if (!node) return false;
+      const el = node.nodeType === 1 ? node : node.parentElement;
+      if (!el) return false;
+      if (!articleContent.contains(el)) return false;
+      if (el.closest('button, nav, .code-copy-btn, [data-deepseek-explorer]')) return false;
+      return true;
+    }
+
+    function evaluateSelection() {
+      if (!modal.hidden) return;
+      const sel = window.getSelection ? window.getSelection() : null;
+      if (!sel || sel.rangeCount === 0 || sel.isCollapsed) {
+        if (Date.now() < interactingWithBarUntil) return;
+        activeQuote = '';
+        activeRangeRect = null;
+        hideBar();
+        return;
+      }
+
+      if (!isNodeInSelectableArticle(sel.anchorNode) || !isNodeInSelectableArticle(sel.focusNode)) {
+        if (Date.now() < interactingWithBarUntil) return;
+        activeQuote = '';
+        activeRangeRect = null;
+        hideBar();
+        return;
+      }
+
+      const rawText = sel.toString();
+      if (!shouldShowToolbar(rawText)) {
+        activeQuote = '';
+        activeRangeRect = null;
+        hideBar();
+        return;
+      }
+
+      activeQuote = normalizeSelectionText(rawText);
+      const range = sel.getRangeAt(0);
+      const rect = range.getBoundingClientRect ? range.getBoundingClientRect() : null;
+      activeRangeRect = rect && (rect.width || rect.height)
+        ? rect
+        : { left: 24, top: 120, bottom: 148, width: 120, height: 28 };
+
+      syncCopyLabels();
+      positionAndShowBar();
+    }
+
+    // Track touch vs mouse pointer so mobile bottom pill activates reliably
+    document.addEventListener('touchstart', (e) => {
+      lastPointerType = 'touch';
+      if (bar.contains(e.target)) {
+        interactingWithBarUntil = Date.now() + 450;
+      }
+    }, { passive: true });
+
+    document.addEventListener('pointerdown', (e) => {
+      if (e.pointerType) lastPointerType = e.pointerType;
+      if (bar.contains(e.target)) {
+        interactingWithBarUntil = Date.now() + 450;
+      }
+    });
+
+    // Prevent desktop mousedown on toolbar buttons from collapsing text selection
+    bar.addEventListener('mousedown', (e) => {
+      interactingWithBarUntil = Date.now() + 450;
+      e.preventDefault();
+    });
+
+    bar.addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-quote-action]');
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+
+      const action = btn.getAttribute('data-quote-action');
+      const lang = resolveLang(document);
+
+      if (action === 'dismiss') {
+        activeQuote = '';
+        hideBar();
+        try { window.getSelection()?.removeAllRanges?.(); } catch {}
+        return;
+      }
+
+      if (!activeQuote) return;
+
+      if (action === 'card') {
+        const snapshot = activeQuote;
+        try { window.getSelection()?.removeAllRanges?.(); } catch {}
+        openCardModal(snapshot);
+        return;
+      }
+
+      if (action === 'copy') {
+        const formatted = formatQuoteText({
+          text: activeQuote,
+          title: meta.title,
+          url: meta.url,
+        });
+        try {
+          await copyToClipboard(formatted, { navigator, document });
+          showToast(t('toastCopied', lang));
+        } catch {
+          showToast(t('toastCopyFailed', lang));
+        }
+        hideBar();
+      }
+    });
+
+    let selectionTimer = null;
+    const scheduleEvaluate = () => {
+      window.clearTimeout(selectionTimer);
+      selectionTimer = window.setTimeout(evaluateSelection, 35);
+    };
+
+    document.addEventListener('selectionchange', scheduleEvaluate);
+    document.addEventListener('touchend', scheduleEvaluate, { passive: true });
+    document.addEventListener('mouseup', scheduleEvaluate);
+
+    window.addEventListener('scroll', () => {
+      if (bar.hidden) return;
+      const isMobile = bar.getAttribute('data-layout') === 'mobile';
+      if (isMobile) return;
+      const sel = window.getSelection ? window.getSelection() : null;
+      if (sel && sel.rangeCount > 0 && !sel.isCollapsed) {
+        activeRangeRect = sel.getRangeAt(0).getBoundingClientRect();
+        positionAndShowBar();
+      }
+    }, { passive: true });
+
+    window.addEventListener('resize', () => {
+      if (!bar.hidden) positionAndShowBar();
+    });
+
+    // Modal interactions
+    modal.addEventListener('click', async (e) => {
+      if (e.target === modal || e.target.closest('[data-quote-modal-close]')) {
+        closeCardModal();
+        return;
+      }
+
+      const themeBtn = e.target.closest('[data-quote-theme]');
+      if (themeBtn) {
+        const nextTheme = themeBtn.getAttribute('data-quote-theme');
+        if (THEMES[nextTheme] && nextTheme !== currentTheme) {
+          currentTheme = nextTheme;
+          renderCurrentCard();
+        }
+        return;
+      }
+
+      const actionBtn = e.target.closest('[data-quote-modal-action]');
+      if (!actionBtn || !modalQuote) return;
+
+      const action = actionBtn.getAttribute('data-quote-modal-action');
+      const lang = resolveLang(document);
+      const filename = `${meta.slug || 'quote'}-${currentTheme}.png`;
+
+      if (action === 'copy') {
+        const formatted = formatQuoteText({
+          text: modalQuote,
+          title: meta.title,
+          url: meta.url,
+        });
+        try {
+          await copyToClipboard(formatted, { navigator, document });
+          showToast(t('toastCopied', lang));
+        } catch {
+          showToast(t('toastCopyFailed', lang));
+        }
+        return;
+      }
+
+      if (action === 'share' && supportsFileShare) {
+        try {
+          const blob = await canvasToBlobAsync(canvas);
+          if (blob) {
+            const file = new FileCtor([blob], filename, { type: 'image/png' });
+            await navigator.share({
+              files: [file],
+              title: meta.title,
+            });
+            return;
+          }
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+
+      if (action === 'save' || action === 'share') {
+        if (isWeChatUserAgent(navigator)) {
+          showToast(t('toastWechatSave', lang));
+          return;
+        }
+        try {
+          const blob = await canvasToBlobAsync(canvas);
+          const href = blob && window.URL?.createObjectURL
+            ? window.URL.createObjectURL(blob)
+            : canvas.toDataURL('image/png');
+          const link = document.createElement('a');
+          link.href = href;
+          link.download = filename;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          if (blob && window.URL?.revokeObjectURL) {
+            window.setTimeout(() => window.URL.revokeObjectURL(href), 3000);
+          }
+          showToast(t('toastSaved', lang));
+        } catch {
+          showToast(t('toastWechatSave', lang));
+        }
+      }
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!modal.hidden) {
+          closeCardModal();
+        } else if (!bar.hidden) {
+          hideBar();
+        }
+      }
+    });
+
+    window.addEventListener('xdlkc:lang-change', () => {
+      syncCopyLabels();
+    });
+
+    syncCopyLabels();
+
+    return {
+      openCardModal,
+      closeCardModal,
+      evaluateSelection,
+      getActiveQuote: () => activeQuote,
+      getCurrentTheme: () => currentTheme,
+      setTheme: (id) => {
+        if (THEMES[id]) {
+          currentTheme = id;
+          renderCurrentCard();
+        }
+      },
+    };
+  }
+
+  return {
+    THEMES,
+    COPY,
+    resolveLang,
+    normalizeSelectionText,
+    truncateForCard,
+    shouldShowToolbar,
+    formatQuoteText,
+    decodeQrMatrix,
+    wrapTextLines,
+    calculateDesktopToolbarPosition,
+    detectMobileInteraction,
+    buildAttributionMeta,
+    renderQuoteCardCanvas,
+    initQuoteShareCard,
+  };
+});
