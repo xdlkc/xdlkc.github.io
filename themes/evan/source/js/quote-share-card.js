@@ -51,6 +51,44 @@
       qrFg: '#171714',
       qrBorder: '#d6d5d0',
     },
+    sepia: {
+      id: 'sepia',
+      outerBg: '#efe7d8',
+      outerPad: 36,
+      cardBg: '#fbf8f3',
+      cardBorder: '#d7c9b8',
+      topRule: '#b45309',
+      quoteMark: '#e2d5c1',
+      kicker: '#856c58',
+      ink: '#2c221e',
+      secondary: '#594438',
+      muted: '#8b7362',
+      divider: '#ddd0be',
+      badgeBg: '#efe2cc',
+      badgeFg: '#7c3a0b',
+      qrPadBg: '#ffffff',
+      qrFg: '#2c221e',
+      qrBorder: '#d7c9b8',
+    },
+    ocean: {
+      id: 'ocean',
+      outerBg: '#e4eef9',
+      outerPad: 36,
+      cardBg: '#ffffff',
+      cardBorder: '#c5d3e1',
+      topRule: '#1d4ed8',
+      quoteMark: '#d7e4f2',
+      kicker: '#516986',
+      ink: '#0f172a',
+      secondary: '#334155',
+      muted: '#64748b',
+      divider: '#d2deeb',
+      badgeBg: '#dbeafe',
+      badgeFg: '#1e40af',
+      qrPadBg: '#ffffff',
+      qrFg: '#0f172a',
+      qrBorder: '#c5d3e1',
+    },
     ink: {
       id: 'ink',
       outerBg: '#0f0f0d',
@@ -70,6 +108,25 @@
       qrPadBg: '#f4f3ee',
       qrFg: '#171714',
       qrBorder: '#3c3c35',
+    },
+    midnight: {
+      id: 'midnight',
+      outerBg: '#0b0916',
+      outerPad: 36,
+      cardBg: '#16132b',
+      cardBorder: '#383153',
+      topRule: '#a78bfa',
+      quoteMark: '#2b2449',
+      kicker: '#9b93c9',
+      ink: '#ede9fe',
+      secondary: '#c4b5fd',
+      muted: '#8f87ba',
+      divider: '#312a4d',
+      badgeBg: '#261f47',
+      badgeFg: '#ddd6fe',
+      qrPadBg: '#f6f5ff',
+      qrFg: '#16132b',
+      qrBorder: '#473d6b',
     },
     minimal: {
       id: 'minimal',
@@ -103,7 +160,10 @@
       articleModalTitle: '文章分享卡片',
       close: '关闭',
       themePaper: '暖白纸感',
+      themeSepia: '羊皮卷',
+      themeOcean: '极地蓝',
       themeInk: '暗夜墨色',
+      themeMidnight: '星云紫',
       themeMinimal: '极简留白',
       systemShare: '分享图片',
       iosShareSave: '分享 / 存相册',
@@ -139,7 +199,10 @@
       articleModalTitle: 'Article Share Card',
       close: 'Close',
       themePaper: 'Paper',
+      themeSepia: 'Sepia',
+      themeOcean: 'Ocean',
       themeInk: 'Ink Dark',
+      themeMidnight: 'Midnight',
       themeMinimal: 'Minimal',
       systemShare: 'Share Image',
       iosShareSave: 'Share / Photos',
@@ -170,6 +233,18 @@
   };
 
   const CLOSING_PUNCT_RE = /^[，。！？；：、）》」』”’.,!?;:%)\]]/;
+
+  function resolveDefaultCardTheme(document) {
+    const rootEl = document?.documentElement;
+    const siteTheme = String(rootEl?.dataset?.theme || rootEl?.getAttribute?.('data-theme') || '').trim().toLowerCase();
+    const palette = String(rootEl?.dataset?.themePalette || rootEl?.getAttribute?.('data-theme-palette') || '').trim().toLowerCase();
+
+    if (palette === 'midnight') return 'midnight';
+    if (siteTheme === 'dark' || palette === 'dark') return 'ink';
+    if (palette === 'sepia') return 'sepia';
+    if (palette === 'ocean') return 'ocean';
+    return 'paper';
+  }
 
   function resolveLang(document) {
     const mode = document?.documentElement?.dataset?.langMode
@@ -1031,9 +1106,21 @@
       '      <span class="quote-card-theme-swatch quote-card-theme-swatch--paper" aria-hidden="true"></span>',
       '      <span data-quote-label="themePaper"></span>',
       '    </button>',
+      '    <button type="button" class="quote-card-theme-btn" data-quote-theme="sepia" aria-checked="false" role="radio">',
+      '      <span class="quote-card-theme-swatch quote-card-theme-swatch--sepia" aria-hidden="true"></span>',
+      '      <span data-quote-label="themeSepia"></span>',
+      '    </button>',
+      '    <button type="button" class="quote-card-theme-btn" data-quote-theme="ocean" aria-checked="false" role="radio">',
+      '      <span class="quote-card-theme-swatch quote-card-theme-swatch--ocean" aria-hidden="true"></span>',
+      '      <span data-quote-label="themeOcean"></span>',
+      '    </button>',
       '    <button type="button" class="quote-card-theme-btn" data-quote-theme="ink" aria-checked="false" role="radio">',
       '      <span class="quote-card-theme-swatch quote-card-theme-swatch--ink" aria-hidden="true"></span>',
       '      <span data-quote-label="themeInk"></span>',
+      '    </button>',
+      '    <button type="button" class="quote-card-theme-btn" data-quote-theme="midnight" aria-checked="false" role="radio">',
+      '      <span class="quote-card-theme-swatch quote-card-theme-swatch--midnight" aria-hidden="true"></span>',
+      '      <span data-quote-label="themeMidnight"></span>',
       '    </button>',
       '    <button type="button" class="quote-card-theme-btn" data-quote-theme="minimal" aria-checked="false" role="radio">',
       '      <span class="quote-card-theme-swatch quote-card-theme-swatch--minimal" aria-hidden="true"></span>',
@@ -1166,7 +1253,8 @@
     let modalQuote = '';
     let modalMode = 'quote';
     let activeRangeRect = null;
-    let currentTheme = document.documentElement?.dataset?.theme === 'dark' ? 'ink' : 'paper';
+    let currentTheme = resolveDefaultCardTheme(document);
+    let manualThemeOverride = false;
     let currentDataUrl = '';
     let currentCardBlob = null;
     let currentCardFile = null;
@@ -1316,6 +1404,8 @@
 
     function revealModal() {
       hideBar();
+      currentTheme = resolveDefaultCardTheme(document);
+      manualThemeOverride = false;
       modal.removeAttribute('hidden');
       modal.setAttribute('aria-hidden', 'false');
       modal.classList.add('is-open');
@@ -1546,6 +1636,7 @@
         const nextTheme = themeBtn.getAttribute('data-quote-theme');
         if (THEMES[nextTheme] && nextTheme !== currentTheme) {
           currentTheme = nextTheme;
+          manualThemeOverride = true;
           renderCurrentCard();
         }
         return;
@@ -1655,6 +1746,30 @@
       syncCopyLabels();
     });
 
+    const MutationObserverCtor = window.MutationObserver || globalThis.MutationObserver;
+    if (typeof MutationObserverCtor === 'function' && document.documentElement) {
+      try {
+        const themeObserver = new MutationObserverCtor(() => {
+          const siteCardTheme = resolveDefaultCardTheme(document);
+          if (!modal.hidden && manualThemeOverride) return;
+          if (siteCardTheme !== currentTheme) {
+            currentTheme = siteCardTheme;
+            if (!modal.hidden) {
+              renderCurrentCard();
+            } else {
+              syncThemeButtons();
+            }
+          }
+        });
+        themeObserver.observe(document.documentElement, {
+          attributes: true,
+          attributeFilter: ['data-theme', 'data-theme-palette'],
+        });
+      } catch {
+        // ignore
+      }
+    }
+
     syncCopyLabels();
 
     return {
@@ -1670,6 +1785,7 @@
       setTheme: (id) => {
         if (THEMES[id]) {
           currentTheme = id;
+          manualThemeOverride = true;
           renderCurrentCard();
         }
       },
@@ -1679,6 +1795,7 @@
   return {
     THEMES,
     COPY,
+    resolveDefaultCardTheme,
     resolveLang,
     normalizeSelectionText,
     truncateForCard,

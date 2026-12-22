@@ -623,8 +623,8 @@ body.quote-card-modal-open {
 .quote-card-themes {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin-top: 12px;
+  gap: 6px;
+  margin-top: 10px;
   flex-shrink: 0;
 }
 
@@ -632,15 +632,16 @@ body.quote-card-modal-open {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  height: 36px;
-  padding: 0 10px;
+  gap: 6px;
+  height: 32px;
+  padding: 0 8px;
   border-radius: 6px;
   border: 1px solid var(--hairline-strong);
   background: var(--bg-paper);
   color: var(--muted-hover);
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 500;
+  white-space: nowrap;
   transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
 }
 
@@ -657,8 +658,8 @@ body.quote-card-modal-open {
 }
 
 .quote-card-theme-swatch {
-  width: 13px;
-  height: 13px;
+  width: 12px;
+  height: 12px;
   border-radius: 999px;
   flex-shrink: 0;
   border: 1px solid rgba(0, 0, 0, 0.2);
@@ -668,8 +669,21 @@ body.quote-card-modal-open {
   background: linear-gradient(135deg, #f7f6f3 50%, #dcdad3 50%);
 }
 
+.quote-card-theme-swatch--sepia {
+  background: linear-gradient(135deg, #fbf8f3 50%, #b45309 50%);
+}
+
+.quote-card-theme-swatch--ocean {
+  background: linear-gradient(135deg, #f0f6fc 50%, #1d4ed8 50%);
+}
+
 .quote-card-theme-swatch--ink {
   background: linear-gradient(135deg, #1b1b18 50%, #44443c 50%);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.quote-card-theme-swatch--midnight {
+  background: linear-gradient(135deg, #16132b 50%, #a78bfa 50%);
   border-color: rgba(255, 255, 255, 0.28);
 }
 

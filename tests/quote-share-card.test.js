@@ -525,3 +525,87 @@ test('article hero and footer share bars open article card modal, copy link, and
   assert.equal(modal.querySelector('[data-quote-modal-quick-links]').hidden, true);
 });
 
+test('share card defaults to current site theme/palette whenever opened and remains freely switchable across all 6 themes', () => {
+  const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+
+  // 1. All 6 themes produce identical 2x Retina dimensions for article cards
+  const sizes = [];
+  for (const themeId of ['paper', 'sepia', 'ocean', 'ink', 'midnight', 'minimal']) {
+    const mockCanvas = createMockCanvas();
+    QuoteShareCard.renderArticleCardCanvas({
+      canvas: mockCanvas,
+      meta: {
+        title: '当智能不再稀缺，人类还剩下什么？',
+        summary: '测试六种卡片配色尺寸一致性。',
+        author: 'Evan Zhang',
+        date: '2026-12-21',
+        qr,
+      },
+      themeId,
+      scale: 2,
+    });
+    assert.equal(mockCanvas.width, 1440);
+    sizes.push(`${mockCanvas.width}x${mockCanvas.height}`);
+  }
+  assert.equal(new Set(sizes).size, 1, `All 6 themes must share identical dimensions, got ${sizes.join(', ')}`);
+
+  // 2. Site palette -> default card theme mapping and dynamic sync on reopen
+  const dom = new JSDOM(`<!doctype html><html data-lang-mode="zh" data-theme="light" data-theme-palette="emerald">
+    <body>
+      <article class="article-shell" data-quote-share-meta data-share-title="测试文章" data-share-url="https://xdlkc.github.io/test/" data-share-qr="${qr}">
+        <div class="article-content"><p>这是一段正文内容用于测试主题同步。</p></div>
+      </article>
+    </body>
+  </html>`);
+
+  const { window } = dom;
+  const { document } = window;
+  const mock = createMockCanvas();
+  window.HTMLCanvasElement.prototype.getContext = mock.getContext.bind(mock);
+  window.HTMLCanvasElement.prototype.toDataURL = mock.toDataURL.bind(mock);
+
+  const controller = QuoteShareCard.initQuoteShareCard({ window, document, navigator: window.navigator });
+  const modal = document.querySelector('[data-quote-card-modal]');
+
+  // Default light/emerald -> paper
+  controller.openArticleCardModal();
+  assert.equal(controller.getCurrentTheme(), 'paper');
+  assert.equal(modal.querySelector('[data-quote-theme="paper"]').getAttribute('aria-checked'), 'true');
+
+  // User switches manually to minimal inside modal
+  modal.querySelector('[data-quote-theme="minimal"]').click();
+  assert.equal(controller.getCurrentTheme(), 'minimal');
+  controller.closeCardModal();
+
+  // User switches site theme to dark -> next open follows dark ('ink')
+  document.documentElement.dataset.theme = 'dark';
+  document.documentElement.dataset.themePalette = 'dark';
+  controller.openArticleCardModal();
+  assert.equal(controller.getCurrentTheme(), 'ink');
+  assert.equal(modal.querySelector('[data-quote-theme="ink"]').getAttribute('aria-checked'), 'true');
+  controller.closeCardModal();
+
+  // User switches site theme to sepia -> next open follows sepia
+  document.documentElement.dataset.theme = 'light';
+  document.documentElement.dataset.themePalette = 'sepia';
+  controller.openArticleCardModal();
+  assert.equal(controller.getCurrentTheme(), 'sepia');
+  controller.closeCardModal();
+
+  // User switches site theme to ocean -> next open follows ocean
+  document.documentElement.dataset.theme = 'light';
+  document.documentElement.dataset.themePalette = 'ocean';
+  controller.openArticleCardModal();
+  assert.equal(controller.getCurrentTheme(), 'ocean');
+  controller.closeCardModal();
+
+  // User switches site theme to midnight -> next open follows midnight, and user can still switch to paper
+  document.documentElement.dataset.theme = 'dark';
+  document.documentElement.dataset.themePalette = 'midnight';
+  controller.openArticleCardModal();
+  assert.equal(controller.getCurrentTheme(), 'midnight');
+  modal.querySelector('[data-quote-theme="paper"]').click();
+  assert.equal(controller.getCurrentTheme(), 'paper');
+});
+
+
