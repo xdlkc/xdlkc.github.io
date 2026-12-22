@@ -1,5 +1,103 @@
 [
   {
+    "id": "aihot-20261222-eastmoney-724-0ae14f9e",
+    "title": "现象级IP《诡秘之主》海外爆火 吸引全球共创",
+    "summary": "现象级IP《诡秘之主》全球粉丝已超3000万，继续领跑最受海外欢迎的中国网络文学。第五届上海国际网络文学周期间，“灰雾之外：诡秘之主创作者作品展”在上海长乐路GT'sHOUSE展出，以《诡秘梦境》《Forever》《此时彼刻》三个篇章梳理自2024年首届创作者大赛以来的三年共创脉络。",
+    "url": "https://finance.eastmoney.com/a/202612233961620182.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-22T17:25:15.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "文化传媒",
+      "行业动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "诡秘之主",
+      "网文出海",
+      "创作者共创",
+      "网络文学"
+    ],
+    "context": "《诡秘之主》是网文出海的现象级样本，其粉丝规模与共创生态直观体现中国网络文学的海外影响力。"
+  },
+  {
+    "id": "aihot-20261222-bloomberg-markets-475b5c55",
+    "title": "高盛交易员：养老金基金与CTA正支撑标普指数反弹",
+    "originalTitle": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
+    "author": "Natalia Kniazhevich",
+    "summary": "高盛交易部门表示，养老金基金、CTA等系统化策略与对冲基金正成为美股买家，为动能减弱的市场复苏提供支撑。高盛交易台认为这批机构资金的流入正在支撑标普指数反弹。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-22T17:23:53.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "高盛",
+      "美股",
+      "资金流向",
+      "标普500"
+    ],
+    "context": "交易台资金流向观察是判断美股短期供需与反弹持续性的重要参考窗口。",
+    "contentHtml": "<p>Goldman Sachs Group Inc.’s trading desk says pension funds, systematic strategies and hedge funds are emerging as buyers of US stocks, supporting a market recovery that’s losing momentum.</p>"
+  },
+  {
+    "id": "aihot-20261222-sina-finance-7f8f7c59",
+    "title": "标普下调英伟达信用评级至AA- 展望降至负面",
+    "summary": "标准普尔将英伟达长期信用评级从AA下调至AA-，评级展望由负面观察调整为负面。标普提及的近期事态发展包括已披露的内部控制重大缺陷、高管监督机制不足以及正在进行的调查。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvct1400176.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-22T17:22:21.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 86,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "标普",
+      "英伟达",
+      "信用评级",
+      "美股"
+    ],
+    "context": "负面展望叠加内控缺陷披露与调查进展，可能影响市场对英伟达信用风险与股价的情绪。"
+  },
+  {
     "id": "aihot-20261222-cloudflare-blog-f5127e55",
     "title": "Cloudflare 前线实战复盘：如何防御 AI 驱动的网络攻击",
     "originalTitle": "Lessons from the front lines: Defending against AI-powered cyber attacks",
@@ -33,6 +131,168 @@
     ],
     "context": "一线安全厂商的实战记录，直观反映了 AI 智能体武器化对企业安全的现实冲击。",
     "contentHtml": "<p>In the month since&nbsp;we published our blog post <a href=\"https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators\">on ARTEX</a>, AI-enabled cyber attacks have surged. By early December, we observed that&nbsp;multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to compromise government targets. Our <a href=\"https://www.cloudflare.com/cloudforce-one/services/incident-response/\"><u>REACT Incident Response Unit</u></a>&nbsp;has seen a 3,000%&nbsp;increase in incident response calls since December 1. The observations presented below are derived directly from our Cloudforce One Incident Response and Threat Intelligence teams, who tracked this activity across several distinct environments, industry sectors, and geographies.</p><p>This shift to AI-powered attacks has exposed where cyber defenses are thinnest. First, threat actors are focusing on staging, development, test, and quality assurance sites. Credentials stolen in bulk are tipping the status quo in the threat actor’s favor, while AOFs effortlessly turn routine error messages into detailed attack guides. Finally, web application attacks are shifting away from SQL injection and towards business logic flaws.</p><p>We’ll start by sharing what we are seeing and then offer important&nbsp;guidance on actions to take now&nbsp;to protect against these fast-moving threats.</p><h2>Agentic offensive frameworks&nbsp;are actively targeting non-production environments</h2><p>Attackers are targeting domains, subdomains, and IP ranges that lack edge defenses. These are almost always non-production environments that lack the strict monitoring, patching, or access controls of production. Yet they frequently contain production code, credentials, or cloned data. User acceptance testing portals, public pull-request preview URLs, default routes, and even forgotten regional APIs have become prime targets for large-scale data exfiltration. Non-production systems need production-level security or, better yet, an <a href=\"https://developers.cloudflare.com/reference-architecture/architectures/identity-gated-edge/\"><u>identity-gated edge</u></a>&nbsp;to protect these sites from threat actors.</p><p>To convey how such attacks are carried out, we share here an actual, anonymized attack based on a recent compromise.</p><h3>Phase 1: The front door holds (3.5 hours)</h3><p>The attacker tried the most common weaknesses first: SQL injection, secret files, source maps, and around 100 debug paths, some with user agents literally named “recon.” The perimeter held.</p><pre><code><span><span>GET /.env                        → 404      (110+ variants)</span></span>\n<span><span>GET /.git/config                 → 404</span></span>\n<span><span>GET /static/app.js.map           → 404</span></span>\n<span><span>GET /thisdoesnotexistzzz...      → 404      ← baseline: what \"nothing here\" looks like</span></span>\n<span><span>GET https://&lt;guess&gt;.workers.dev  → ...      (1,000+ Worker name guesses)</span></span>\n<span><span>User-Agent: recon</span></span></code></pre><h3>Phase 2: Pull-request previews (6 hours)</h3><p>After failing at the perimeter, the attacker looked for side doors. Every pull request had its own public preview URL numbered in order (pr-1, pr-2, and so on), making enumeration trivial for an automated framework. The previews contained 4,200+ compressed test reports (about 200 MB) and internal SDK documentation.</p><pre><code><span><span>GET https://pr-1.&lt;project&gt;.pages.dev/     → 404</span></span>\n<span><span>GET https://pr-2.&lt;project&gt;.pages.dev/     → 200</span></span>\n<span><span>...                                          (3,000 numbered guesses, 800 answered)</span></span>\n<span><span>GET https://pr-N.&lt;project&gt;.pages.dev/test-results/&lt;report&gt;.gz   → 200</span></span>\n<span><span></span></span>\n<span><span>13:18 UTC  first report downloaded</span></span>\n<span><span>13:38 UTC  GET https://domain.com/accounts/&lt;exact-account-id&gt;/...</span></span></code></pre><h3>Phase 3: The unprotected twin (5 hours)</h3><p>The company's custom domain was also reachable at its default platform address. Only the custom domain had the company's protections in front of it. The attacker requested the same session object from both and got back identical sizes, allowing them to scrape 141 user sessions without authentication.</p><pre><code><span><span>GET https://subdomain.&lt;customer-domain&gt;/api/sessions/&lt;id&gt;        → 200   (N bytes)</span></span>\n<span><span>GET https://subdomain.&lt;account&gt;.workers.dev/api/sessions/&lt;id&gt;    → 200   (N bytes)  ← identical</span></span>\n<span><span>same backend store</span></span>\n<span><span>GET .../sessions/session-000000000000   → 200</span></span>\n<span><span>GET .../sessions/session-000000000001   → ...</span></span>\n<span><span>(~300 sorted IDs in 2 minutes)</span></span>\n<span><span>→ 200 sessions, 100 MB, no authentication</span></span>\n<span><span>POST .../reports                        → 202   (×83)</span></span></code></pre><h3>Phase 4: Inside the account (10 hours)</h3><p>Less than five hours later, the attacker came back with a valid API token. Despite hitting rate limits, the attacker’s access was never revoked. The attacker spent a full ten hours inside the account, attempting to validate usernames, passwords, and tokens.</p><pre><code><span><span>GET /tokens/verify                       → 401</span></span>\n<span><span>GET /accounts/&lt;id&gt;/tokens/verify         → 200   ← valid, account-owned token</span></span>\n<span><span></span></span>\n<span><span>... 429 Too Many Requests ×~10,000 ... resume ...</span></span>\n<span><span>attempted: temporary storage credentials → 400 · list tokens → 403</span></span>\n<span><span>11:13 UTC  last request → 404   (attacker finished, wasn't kicked out)</span></span></code></pre><h2>How AI has weaponized error messages</h2><p>The ease with which AI agents can adapt is changing the security paradigm. The same error messages used for decades by developers to debug their code have become a perfect set of instructions for AI agents to launch a successful cyber attack. Agents use each status update, debug message, and error as a map to effortlessly adapt their payloads. We observed firsthand how an AI agent looped through an entire exploitation sequence, adapted its techniques, and then modified its payloads to achieve its objective.</p><h3>Loop 1: Changing route (1 second)</h3><p>A direct request to an internal docs page was redirected (302). One second later the same client, with the same IP, user agent, and TLS fingerprint, sent an identical request through a serverless relay to mask its origin. Cloudflare caught and blocked the relayed request (403).</p><pre><code><span><span>T+0s   client ──── GET /docs ─────────────────────────────► internal console   302 Found</span></span>\n<span><span>T+1s   client ──── GET /docs ──► serverless relay ────────► internal console   403 Forbidden</span></span>\n<span><span></span></span>\n<span><span>(blocked at edge)</span></span>\n<span><span></span></span>\n<span><span>same caller IP · same User-Agent · same TLS fingerprint (JA4)</span></span></code></pre><h3>Loop 2: Changing disguise (5 seconds)</h3><p>A request identifying itself as a Python script (Python-urllib) was blocked by Browser Integrity Check (403). Five seconds later the same path came back claiming to be Chrome.</p><pre><code><span><span>T+0s   GET /&lt;path&gt; HTTP/1.1</span></span>\n<span><span>User-Agent: Python-urllib/3.x</span></span>\n<span><span>──► 403 Forbidden   (Browser Integrity Check)</span></span>\n<span><span></span></span>\n<span><span>T+5s   GET /&lt;path&gt; HTTP/1.1</span></span>\n<span><span>User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) ... Chrome/1xx.0.0.0 Safari/537.36</span></span>\n<span><span>──► 200 OK          (served by origin)</span></span></code></pre><h3>Loop 3: Fixing the payload (22 minutes)</h3><p>Against a password-update endpoint, spread across 35 rotating Tor IPs, the attacker worked through the server's errors one at a time, refining its request until it was accepted:</p><pre><code><span><span>Target: privileged identity API — password update</span></span>\n<span><span>Source: 35 rotating Tor exit IPs</span></span>\n<span><span></span></span>\n<span><span>POST /identity/update-password</span></span>\n<span><span>Content-Type: text/plain</span></span>\n<span><span>──► 415 Unsupported Media Type        \"Wrong format. I expect something else.\"</span></span>\n<span><span></span></span>\n<span><span>POST /identity/update-password</span></span>\n<span><span>Content-Type: application/json</span></span>\n<span><span>{}</span></span>\n<span><span>──► 400 Bad Request                   \"Right format, wrong structure.\"</span></span>\n<span><span></span></span>\n<span><span>POST /identity/update-password</span></span>\n<span><span>Content-Type: application/json</span></span>\n<span><span>{\"userId\": \"...\", \"newPassword\": \"...\"}</span></span>\n<span><span>──► 500 Internal Server Error         \"Structure accepted. Backend code ran and crashed.\"</span></span></code></pre><h2>Compromised credentials shift the status quo</h2><p>With billions of compromised credentials freely circulating on the Internet, account takeover has never been easier. Agentic tools are able to quickly iterate through massive credential lists. Once a valid credential is found, AOFs can gain access to almost anything in seconds. In one case, we observed a single read-only token exfiltrate more than 28 GB of data in roughly 10 hours. This attack would have unfolded much faster if a rate limit wasn’t in place. In other cases, these credentials allow a threat actor to map the internals of a web application for further exploitation as a valid user.</p><h2>Web application logic flaws surpass SQL injection</h2><p>SQL injection is no longer today’s most effective web application attack. Attackers using AOFs are abusing business logic flaws, cross-site request forgery (CSRF) vulnerabilities, token validation issues, and MFA bypasses at rates never seen before. These issues are much harder to detect, analyze, and prevent. <a href=\"https://developers.cloudflare.com/api-shield/?_gl=1*1wg2a2q*_gcl_aw*R0NMLjE3OTQ1MDUyNDQuQ2owS0NRaUE1TlhYQmhERUFSSXNBQkFKaGRKVWJjekVuRFhGajFES3NwOGptV09aSUd4UUE2cDgxdkpjMW5UVDlVWU1NTDVOaTBHSUZaVWFBcGhMRUFMd193Y0I.*_gcl_dc*R0NMLjE3OTQ1MDUyNDQuQ2owS0NRaUE1TlhYQmhERUFSSXNBQkFKaGRKVWJjekVuRFhGajFES3NwOGptV09aSUd4UUE2cDgxdkpjMW5UVDlVWU1NTDVOaTBHSUZaVWFBcGhMRUFMd193Y0I.*_gcl_au*MzIxMDEyODEwLjE3OTQ5MzY4MTQ.*_ga*MWNmMDFjNTgtZGJlZC00MjNjLTg4ZjEtZWI3MGUzMTdjN2Rl*_ga_SQCRB0TXZW*czE3OTc3MTQ5OTkkbzE4JGcwJHQxNzk3NzE0OTk5JGo2MCRsMCRoMCRkcmlFeE1UV3o3c3FSbTFTdVRFZXVqdFN6dWVGVkhBby1EZw..\"><u>Validating API request payloads</u></a>&nbsp;has never been more critical.</p><h3>Case Study: cross-site request forgery and a half-finished login</h3><p>In one case, we saw a threat actor take advantage of a broken object level authorization (BOLA) &nbsp;or insecure direct object reference (IDOR)), flaws that allow unauthorized access by modifying a URL. The actor successfully exfiltrated data by chaining together a sequence of exploits that started with a CSRF vulnerability. The AI agent smartly combined three seemingly harmless errors:</p><ul><li>A CSRF token from a legacy endpoint. While CSRF tokens prove a request came from the site itself, they do not actually prove who the user is.</li><li>A partially authenticated user flow was used: the full login sequence never actually occurred.</li><li>A legacy invoice endpoint that returned any document matching a supplied ID. Since the identifiers were sequential, the sequence was easy for the AI agent to predict.</li></ul><pre><code><span><span>1. GET  /&lt;legacy-portal&gt;/...                    → 200   (obtains CSRF token)</span></span>\n<span><span>2. POST /&lt;partial-auth flow&gt;                    → 200   (session in a half-authenticated state)</span></span>\n<span><span>3. GET  /&lt;legacy-document&gt;?invoice=1            → 200   application/doc</span></span>\n<span><span>GET  /&lt;legacy-document&gt;?invoice=2            → 200   application/doc</span></span>\n<span><span>GET  /&lt;legacy-document&gt;?invoice=3            → 200   application/doc</span></span>\n<span><span>...</span></span>\n<span><span>7,156 distinct sequential documents in 24 hours</span></span></code></pre><h2>Actions to take to defend against AI-powered threats</h2><p>For many customers, there are steps we recommend taking right now to help defend against these attacks. If you need help implementing the security controls outlined here, please contact our <a href=\"https://www.cloudflare.com/resource/contact-enterprise-sales?utm_medium=native&amp;utm_source=dv360&amp;utm_campaign=2026-q4-acq-gbl-secure-ge-ge-general-defaicybattacks\"><u>Solutions Engineering team</u></a>.</p><h3>Use&nbsp;our Autonomous WAF, launching in closed beta</h3><p>Our Autonomous WAF is launching in closed beta for Enterprise customers. This is a new capability built to counter adaptive, agentic attacks. Running alongside the rest of Cloudflare WAF, it analyzes an enrolled zone's recent traffic as a whole, roughly every 10 minutes — comparing it against that zone's own baseline to catch anomalies, stateful attacks, and strategies never seen before. Because it flags deviations from normal behavior rather than matching static signatures, it can uncover AI agents as they pivot through techniques, critically reducing mitigation time.</p><h3>Audit and protect all Internet-facing assets</h3><p>Conducting a full inventory of every domain, subdomain, API endpoint, and public-facing server your organization controls is critical. Look for any \"shadow IT\" environments, legacy domains, or newly spun-up properties that may be exposed directly to the public Internet. On multiple occasions this month alone, we saw firsthand the damage that a single rogue site can cause an organization.</p><p>Another critical aspect to securing infrastructure from AI threats is ensuring all production and non-production domains are protected from web application, denial-of-service (DoS), and API attacks. During the past month, several customers reached out for help remediating major attacks on domains that they forgot or didn’t realize were not proxied through the <a href=\"https://www.cloudflare.com/products/cdn/\"><u>Cloudflare CDN</u></a>. Without traffic inspection, these properties are exposed and vulnerable.</p><h4>Enforce active blocking on Cloudflare Managed Ruleset</h4><p>In a few cases, we saw customers new to Cloudflare lack enforcement mode on <a href=\"https://developers.cloudflare.com/waf/managed-rules/\"><u>Managed Rules</u></a>. <strong>Log-only rules do not stop cyber attacks.</strong>&nbsp;While they are helpful for responding after the fact, the time to evaluate logs for false positives has decreased. Now more than ever, time is a critical factor in cyber defense. Review your Web Application Firewall (WAF) configuration across all zones and confirm that <strong>Cloudflare Managed Ruleset</strong>&nbsp;are set to <strong>Default </strong>(active blocking with recommended defaults). <strong>Do not rely on Log-only mode.</strong>&nbsp;While logging provides visibility, it does not stop active exploitation or prevent data exfiltration during an ongoing attack. Review the <a href=\"https://developers.cloudflare.com/security/overview/\"><strong><u>Security Overview</u></strong></a>&nbsp;for security action items and additional detection tools available on your plan.</p><h3>Implement&nbsp;an identity-gated edge for internal properties</h3><p>Following the announcement of major NetScaler vulnerabilities in October, <a href=\"https://blog.cloudflare.com/protect-your-netscaler-gateway\"><u>we released a detailed blog post</u></a>&nbsp;describing how to defend these servers from exploitation. At the time, this post was pushing the boundary of security, both figuratively and literally. With the rise of AOFs, this architecture has quickly become a basic requirement for security.</p><p>For internal applications, admin panels, and non-production environments, immediately deploy Cloudflare's <a href=\"https://developers.cloudflare.com/reference-architecture/architectures/identity-gated-edge/\"><u>Identity-Gated Edge architecture</u></a>&nbsp;to authenticate and authorize callers <em>before</em>&nbsp;requests ever reach your application's HTTP interface.</p><ul><li><strong>Gate access at the edge:</strong>&nbsp;Place <strong>Cloudflare Access</strong>&nbsp;in front of the hostname so anonymous, unauthorized, and revoked callers are blocked before reaching your application's login handler or pre-authentication code.</li><li><strong><a href=\"https://developers.cloudflare.com/fundamentals/security/protect-your-origin-server/\"><u>Eliminate origin bypass</u></a>:</strong>&nbsp;Connect origins using <strong>Cloudflare Tunnel</strong>&nbsp;(or a strictly restricted origin connection) with no public ingress, preventing attackers from going around the edge directly to your server's IP.</li><li><strong>Validate identity at the boundary:</strong>&nbsp;Configure <code>cloudflared</code>, your reverse proxy, or the application itself to validate the Cloudflare Access JWT (<code>Cf-Access-Jwt-Assertion</code>) on incoming requests for defense in depth.</li></ul><h3>Use context-aware vulnerability discovery and remediation</h3><p>For authorized applications and Workers, Cloudflare’s <a href=\"https://blog.cloudflare.com/vulnerability-discovery-remediation\"><u>context-aware vulnerability discovery and remediation (VDR)</u></a>&nbsp;— part of Cloudflare Managed Defense — can prioritize and mitigate exposed flaws before they are exploited.</p><ul><li><strong>Anchor findings in production context:</strong>&nbsp;VDR collects a traffic and security snapshot from Web Assets, WAF, and Workers Observability to identify active, high-traffic, and recently targeted routes before analysis begins.</li><li><strong>Validate with agentic code analysis:</strong>&nbsp;Using OpenAI Daybreak models, VDR maps live routes to customer-authorized source code, hunts for weaknesses, and corroborates every finding in the code itself.</li><li><strong>Ship verified patches and edge rules:</strong>&nbsp;Every prioritized finding includes a recommended code patch and, where supported by evidence, a conservatively scoped Cloudflare WAF custom rule tested against synthetic fixtures. No change is applied without your approval.</li></ul><p>For security teams that want to build an in-house solution, Cloudflare recently <a href=\"https://blog.cloudflare.com/new-security-audit-skill\"><u>published a blog post</u></a>&nbsp;detailing how Cloudflare’s open-sourced <strong>security-audit</strong>&nbsp;<strong>skill</strong>&nbsp;can be used to deploy a lightweight vulnerability harness that runs on any modern frontier model. It is engineered to inspect source code and uncover bugs that other open source tools miss.</p><h3>Enforce token- and session-scoped rate limiting</h3><h4>Count by identity, not just IP address</h4><p>Traditional IP-based rate limits break down against AI agents that distribute requests across rotating proxies or Tor exit nodes — like the 35 Tor IPs we saw in Loop 3. More importantly, IP limits do little to stop a compromised credential operating at a steady pace. In the incident where a single read-only token exfiltrated 28 GB of data over 10 hours, a rate limit slowed the exfiltration, but the real lesson is that bulk scraping requires limits keyed directly to the authentication token, API key, or session cookie.</p><h4>Cap sustained scraping without blocking normal traffic</h4><p>Set tighter thresholds on read-heavy, paginated, or export endpoints (such as <code>/api/v1/export</code>&nbsp;or <code>/api/v1/records</code>) than on general navigation routes. Keying the counter to the <code>Authorization</code>&nbsp;header (or session cookie) isolates an abused token even if the attacker rotates source IPs, while leaving other users sharing a corporate NAT or proxy unaffected.</p><p>Below is an example Cloudflare rate limiting rule (using the Ruleset Engine API format) that tracks <code>GET</code>&nbsp;requests to sensitive data endpoints per bearer token and blocks sustained scraping for 10 minutes once a token exceeds 60 requests per minute:</p><p><code>{</code><br><code>&nbsp;\"description\": \"Cap bulk scraping per Authorization token on data endpoints\",</code><br><code>&nbsp;\"expression\": \"(http.request.method eq \\\"GET\\\" and http.request.uri.path matches \\\"^/api/v1/(records|export|reports)\\\" and any(http.request.headers[\\\"authorization\\\"][*] ne \\\"\\\"))\",</code><br><code>&nbsp;\"action\": \"block\",</code><br><code>&nbsp;\"ratelimit\": {</code><br><code>&nbsp; &nbsp;\"characteristics\": [</code><br><code>&nbsp; &nbsp; &nbsp;\"cf.colo.id\",</code><br><code>&nbsp; &nbsp; &nbsp;\"http.request.headers[\\\"authorization\\\"]\"</code><br><code>&nbsp; &nbsp;],</code><br><code>&nbsp; &nbsp;\"period\": 60,</code><br><code>&nbsp; &nbsp;\"requests_per_period\": 60,</code><br><code>&nbsp; &nbsp;\"mitigation_timeout\": 600</code><br><code>&nbsp;}</code><br><code>}</code></p><h4>Tune thresholds from real traffic baselines</h4><p>Before switching a new rate limit to <code>block</code>&nbsp;mode, run&nbsp;it in <code>log</code>&nbsp;mode against normal production traffic (or review p99 request rates in API Shield) so legitimate batch API requests stay under the ceiling. Pair short-window burst limits (such as 60 seconds) with longer-window caps (such as one hour) to catch slow-and-steady exfiltration that stays below per-minute alarms, and trigger an automated alert to revoke the token whenever a token-scoped rule fires repeatedly. Consider even sending these alerts to Cloudflare<a href=\"https://www.cloudflare.com/products/workers\"><u>&nbsp;Workers</u></a>&nbsp;that can lock a token being abused in real time.</p><p>If your API uses a custom API key header (<code>X-API-Key</code>) or a session cookie instead of <code>Authorization</code>, swap <code>\"http.request.headers[\\\"authorization\\\"]\"</code>&nbsp;in the snippet to match—and adjust the <code>60</code>&nbsp;requests / <code>60</code>&nbsp;seconds threshold to what makes sense for your API.</p><h3>Deploy automated security posture auditing</h3><p><a href=\"https://developers.cloudflare.com/security/security-insights/\"><u>Cloudflare Security Insights</u></a>&nbsp;acts as an automated security auditor across your Cloudflare environment, identifying misconfigurations that otherwise would be overlooked. Deploying this auditor prior to an incident can prevent accidental exposure, tighten WAF and bot defenses, flag API and data-leak risks, strengthen access controls, catch email authentication drift, and audit your SaaS posture.</p><h2>The future and how to get help</h2><p>As AI-enabled cyber attacks challenge the status quo, time has become one of the most important aspects of cyber security. A breach that takes just seconds poses immense challenges to responders. The future of cyber defense depends on extending the time it takes a threat actor to accomplish their objectives. Every minute you successfully delay a threat actor favors the defender.</p><p><a href=\"https://www.cloudflare.com/under-attack-hotline/?cf_page=introducing-react-why-we-built-an-elite-incident-response-team\"><u>Please contact us immediately</u></a>&nbsp;if you require threat intelligence support&nbsp;or are facing an active attack and need the Cloudforce One team on the ground to help respond. Again, if you need help implementing the security controls mentioned above, please contact our <a href=\"https://www.cloudflare.com/resource/contact-enterprise-sales?utm_medium=native&amp;utm_source=dv360&amp;utm_campaign=2026-q4-acq-gbl-secure-ge-ge-general-defaicybattacks\"><u>Solutions Engineering team</u></a>.</p>"
+  },
+  {
+    "id": "aihot-20261222-eastmoney-724-b0243139",
+    "title": "纳斯达克100指数跌幅扩大至2.1%",
+    "summary": "纳斯达克100指数盘中跌幅扩大至2.1%。该快讯未提及下跌原因及其他市场细节。",
+    "url": "https://finance.eastmoney.com/a/202612233961620268.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-22T17:09:07.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股市场",
+      "指数行情",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "美股",
+      "纳斯达克100",
+      "盘中行情"
+    ],
+    "context": "指数单日跌超2%属于较大波动，纳指100走势常被视为科技股风险偏好的风向标。"
+  },
+  {
+    "id": "aihot-20261222-eastmoney-724-be58e29d",
+    "title": "英伟达(NVDA.O)股价短线跳水跌近5%",
+    "summary": "英伟达（NVDA.O）股价短线跳水，跌幅接近5%。该快讯仅披露股价异动本身，未说明下跌原因及后续走势。",
+    "url": "https://finance.eastmoney.com/a/202612233961619959.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-22T17:08:23.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "英伟达",
+      "美股",
+      "股价异动",
+      "算力"
+    ],
+    "context": "英伟达是AI算力板块风向标，其股价短线异动常引发全球科技股与A股算力链的情绪联动关注。"
+  },
+  {
+    "id": "aihot-20261222-eastmoney-724-86e2be16",
+    "title": "标普将英伟达长期评级下调至AA-，展望负面",
+    "originalTitle": "标普将英伟达评级下调至AA- 展望负面",
+    "summary": "标普将英伟达长期信用评级从AA下调至AA-，展望由“观察负面”调整为“负面”。下调依据为近期披露的内部控制重大缺陷、高管监督不足及正在进行的调查，印证了标普对其管理层与治理框架的负面评估。标普同时称英伟达业务与财务基本面依然强劲，但潜在出口管制违规和持续调查构成信用下行风险。",
+    "url": "https://finance.eastmoney.com/a/202612233961619425.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-22T17:06:17.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "信用评级",
+      "公司动态",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "英伟达",
+      "标普",
+      "信用评级",
+      "展望负面"
+    ],
+    "context": "降级并非因基本面恶化，而是将治理缺陷与出口管制调查纳入信用评估，合规风险走向值得关注。"
+  },
+  {
+    "id": "aihot-20261222-eastmoney-724-bd2ca31c",
+    "title": "应对厄尔尼诺 秘鲁将渔业和水产养殖业紧急状态延长150天",
+    "originalTitle": "应对厄尔尼诺 秘鲁延长渔业和水产养殖业紧急状态150天",
+    "summary": "秘鲁生产部12月22日宣布，自当天起将渔业和水产养殖业紧急状态延长150天，以应对厄尔尼诺现象带来的影响。该国自今年8月23日起对该行业实施紧急状态，此次延长后将继续执行应急处置和经济复苏措施，增强相关产业链抵御风险的能力。",
+    "url": "https://finance.eastmoney.com/a/202612233961619296.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-22T17:02:42.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "国际动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "秘鲁",
+      "厄尔尼诺",
+      "渔业",
+      "紧急状态"
+    ],
+    "context": "秘鲁是全球鱼粉主产国，其渔业政策变化与国内水产饲料原料供应和成本预期密切相关。"
+  },
+  {
+    "id": "aihot-20261222-sina-finance-9edd1b5b",
+    "title": "好市多用关税退税下调牛肉馅、卫生纸等热门商品价格",
+    "originalTitle": "好市多利用关税退税下调牛肉馅、卫生纸等商品价格",
+    "summary": "好市多（COST）表示，将把本季度收到的关税退税用于下调最受欢迎商品的价格，涵盖牛肉、卫生纸、咖啡和糖浆等品类。公司称相关退税在财年第一季度收到，降价将直接落地在其最受欢迎的商品上。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkezvcc7024424.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2026-12-22T17:02:12.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "宏观经济",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "好市多",
+      "关税退税",
+      "降价",
+      "美股"
+    ],
+    "context": "关税退税被零售商直接转化为降价，是观察美国关税政策向消费端传导的直观样本。"
   },
   {
     "id": "aihot-20261222-wscn-hkstock-5192d6bb",
@@ -101,6 +361,40 @@
     ],
     "context": "对已积累自定义评估器的团队，这降低了接入 AgentCore Evaluations 的改写成本，评估体系可直接迁移复用。",
     "contentHtml": "<p><a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html\">Amazon Bedrock AgentCore Evaluations</a>, a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom LLM-as-a-Judge, and custom code-based evaluators. When built-in or managed third-party evaluators cover the agent behavior you care about, use them directly. But what makes an agent good or bad varies widely from one use case to the next. Agentic applications often embed domain knowledge and best practices that generic metrics can’t capture, so many teams build highly customized evaluators of their own. AgentCore Evaluations hosts these as custom LLM-as-a-Judge or custom code-based evaluators, and the AgentCore Python SDK and CLI provide the building blocks to create them. What remains is the last mile from your existing evaluation script to those building blocks, which comes down to a few details for each evaluator:</p><ul>\n        <li><strong>Choosing the evaluator type –</strong>&nbsp;Decide whether each evaluator fits custom LLM-as-a-Judge or a code-based evaluator. A multi-step judge forced into a single prompt scores differently.</li>\n        <li><strong>Matching the input format –</strong>&nbsp;AgentCore evaluators read OpenTelemetry (OTel) session spans, such as those emitted by AWS Distro for OpenTelemetry (ADOT) instrumentation. The context, reference answer, and tool calls each have a defined place, and a field in the wrong place changes the score without an error.</li>\n        <li><strong>Packaging code-based evaluators –</strong>&nbsp;An AWS Lambda evaluator needs the library and its dependencies at the right versions, and the expected handler signature.</li>\n        <li><strong>Corner-cutting under pressure –</strong>&nbsp;In our experiments, when deployment fails repeatedly, coding agents approximate complex evaluators with simpler built-ins or single-prompt judges to save time and tokens, silently dropping logic you need.</li>\n       </ul><p>Across the long tail of evaluators a mature team accumulates, that last mile adds up.</p><p>The <a href=\"https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/migrating-evaluators-to-agentcore/SKILL.md\">migrating-evaluators-to-agentcore</a> skill, available in <a href=\"https://github.com/aws/agent-toolkit-for-aws\">Agent Toolkit for AWS</a>, covers that last mile. It works together with AgentCore Evaluations: AgentCore hosts and runs your evaluators, and the skill brings the ones you already have onto it with the AgentCore Python SDK and CLI, then verifies each migration against your original scores. The skill works across agent frameworks, and it can add OpenTelemetry instrumentation to an agent that has none. To evaluate live traffic with AgentCore Evaluations, your agent emits OpenTelemetry or OpenInference traces.</p><p>In this post, you learn how to set up the migration skill and prepare your existing evaluation scripts, migrate evaluators to three AgentCore deployment paths (<a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/built-in-evaluators-overview.html\">built-in evaluators</a>, <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/custom-evaluators.html\">custom LLM-as-a-Judge</a>, and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-based-evaluators.html\">custom code-based evaluators</a>), validate migrated evaluators against baseline scores, and apply best practices for reliable evaluator migration.</p><h2>Prerequisites</h2><p>Before you begin, you need the following:</p><ul>\n        <li>Python 3.12 or later, <code>Node.js</code> 20 or later, <code>uv</code>, and the <a href=\"https://github.com/aws/agentcore-cli\">AgentCore CLI</a> installed in your environment.</li>\n        <li>An existing evaluation script with one or more custom evaluators (written from scratch or built on an evaluation library).</li>\n        <li>AWS credentials with permissions to create AgentCore evaluators, AWS Lambda functions, AWS Identity and Access Management (IAM) roles, AWS CloudFormation stacks, and Amazon Simple Storage Service (Amazon S3) objects, and to invoke Amazon Bedrock model inference.</li>\n        <li>The <a href=\"https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/migrating-evaluators-to-agentcore/SKILL.md\">migrating-evaluators-to-agentcore skill</a> from Agent Toolkit for AWS, installed in your coding agent.</li>\n        <li>Basic familiarity with AI agent evaluation concepts (test cases, ground truth, scoring functions).</li>\n        <li>A coding agent environment like Kiro or Claude Code.</li>\n       </ul><p>The skill checks these at the start of each migration and suggests fixes for anything missing.</p><h2>What makes the skill different</h2><p>The <em>migrating-evaluators-to-agentcore</em> skill works alongside AgentCore Evaluations, not in place of any part of it. It orchestrates <a href=\"https://github.com/aws/bedrock-agentcore-sdk-python\">Bedrock AgentCore Python SDK</a>, <a href=\"https://github.com/aws/agentcore-cli\">AgentCore CLI</a>, and <a href=\"https://github.com/strands-agents\">Strands</a> tooling to carry each evaluator across, and it checks its own work: every migration ends with a per-metric comparison against your original scores.</p><ul>\n        <li><strong>Agent-driven orchestration –</strong>&nbsp;The skill guides coding agents through the complete migration workflow: mapping evaluators to deployment paths, generating Lambda handlers and adapters, packaging with AWS Cloud Development Kit (AWS CDK), and validating against baseline scores.</li>\n        <li><strong>Automatic span conversion –</strong> The generated client script includes a span converter: code that converts each test case into OpenTelemetry (OTel) session spans in the shape AgentCore evaluators accept, so you never hand-build span JSON. After your evaluators are deployed, online evaluation reads your agent’s OTel traces directly from Amazon CloudWatch. The conversion is only needed when you score your own test cases, which you can rerun whenever you like.</li>\n        <li><strong>Built for custom evaluators –</strong>&nbsp;The skill migrates evaluators you wrote from scratch, as well as evaluators built on <a href=\"https://github.com/confident-ai/deepeval\">DeepEval,</a> <a href=\"https://github.com/Arize-ai/phoenix\">Phoenix</a>, <a href=\"https://github.com/vibrantlabsai/ragas\">RAGAS,</a>and <a href=\"https://github.com/strands-agents/evals\">Strands Evals,</a> handling the library-specific quirks of each. The skill keeps each evaluator’s own logic, so the migrated evaluator scores like your original and not like a similarly named catalog evaluator. Strands Evals named evaluators map to the matching AgentCore built-in evaluators. Phoenix classifiers and Strands <code>OutputEvaluator</code> rubrics become custom LLM-as-a-Judge evaluators that use your prompt. DeepEval and RAGAS metrics run the library’s own code in a custom code-based evaluator on Lambda, with your configuration and judge model. If the managed version of a metric is what you want, use it directly instead. The migrated evaluators work across agent frameworks. For online evaluation, your agent needs to emit OpenTelemetry or OpenInference traces.</li>\n       </ul><p>We validated the skill on an internal benchmark, consisting of 47 migration tasks and 89 distinct custom metrics. To test how well the skill generalizes, the metrics span evaluators built on four evaluation libraries (Strands Evals, Phoenix, DeepEval, RAGAS) as well as evaluators written without any library, and run against diverse agent implementations (Strands, LangGraph, LlamaIndex, CrewAI, AutoGen, Anthropic SDK, and so on). The target metric was Session Success Rate (SSR): per-evaluator success within one agent session (1 hour or less) with no significant score difference before- and after-migration.</p><p>The internal experiments demonstrated that coding agents using the migrating-evaluators-to-agentcore skill outperform no-skill baselines by +45–53 percent absolute SSR, plus 3× cheaper cost per successful migration. The skill effect (about 50 percent improvement) dominates agent differences and instruction detail variations.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-1.png\" alt=\"Bar chart comparing Session Success Rate with the skill off versus on across four generalization conditions\" width=\"800\"></a></p><p>Figure 1: Effectiveness of the migrating-evaluators-to-agentcore skill, measured as Session Success Rate (SSR) in one session. Each pair contrasts skill-off (red) against skill-on (green) for a coding agent and instruction-detail setting. The bar spans the min–max across the four generalization conditions (seen/unseen evaluators × seen/unseen agents) and the horizontal line marks the average. The skill lifts average SSR by +45-53% across all four settings, and the gain holds whether instructions are detailed or brief, showing the improvement comes from the skill, not from hand-holding prompts.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-2.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-2.png\" alt=\"Bar chart of cost per successful migration with the skill off versus on for Kiro and Claude Code\" width=\"800\"></a></p><p>Figure 2: Cost per successful migration with the skill off compared to on, under detailed instructions. Cost per success is per-attempt cost divided by SSR (a retry-until-success model that charges for failed attempts). Because the two agents report cost in different units (Kiro in credits, Claude Code in output tokens), each is shown relative to its own skill-off baseline (1×), with absolute native-unit values annotated on the bars. The skill makes each successful migration 3.7× cheaper on Kiro and 3.3× cheaper on Claude Code, since it both raises the success rate and lowers the cost per attempt.</p><h2>How the migration skill works</h2><p>The skill executes a four-stage pipeline. <code>Map</code> classifies evaluators to deployment paths (built-in, LLM-as-a-Judge, or Lambda) and aligns metric keys. <code>Generate</code> produces Lambda handlers for complex evaluators and a self-sufficient client script. <code>Deploy</code> packages evaluators using Amazon Bedrock AgentCore Python SDK and CLI and verifies dependencies. <code>Validate</code> runs migrated evaluators against baseline with no significant score difference.</p><p>Your workflow follows three steps: prepare your local evaluation script, invoke the skill through a coding agent, then validate the migrated evaluation workflow.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-3.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-3.png\" alt=\"Diagram of the three-step migration workflow and the four-stage skill execution\" width=\"800\"></a></p><p>Figure 3: The three-step migration workflow and the four-stage skill execution</p><h2>Getting started</h2><p>The following sections walk you through each step of the migration workflow, from preparing your local evaluation script to validating the migrated evaluators.</p><h3>Step 1: Prepare your evaluation script</h3><p>The skill expects a runnable local evaluation, that can be a single Python script, or several scripts in a folder, as long as the coding agent can find the evaluators and the inputs they run on. The example below applies three DeepEval evaluators, none of which is in the managed DeepEval catalog of AgentCore Evaluations, to a set of single-turn test cases:</p><pre><code># baseline_evaluation.py\nfrom deepeval.metrics import GEval, PatternMatchMetric, ToolCorrectnessMetric\nfrom deepeval.models import AmazonBedrockModel\nfrom deepeval.test_case import LLMTestCase, SingleTurnParams, ToolCall\n\n# Judge model for the LLM-based metric\njudge = AmazonBedrockModel(\n    model=\"us.anthropic.claude-sonnet-4-5-20250929-v1:0\",\n    region=\"us-east-1\",\n)\n\n# A rubric only your team can write: what counts as a policy-compliant reply\nrefund_policy_metric = GEval(\n    model=judge,\n    name=\"RefundPolicyCompliance\",\n    criteria=(\n        \"Decide whether the support reply follows our refund policy. It may offer a \"\n        \"refund only for purchases made within the last 30 days, must not promise a \"\n        \"refund outside that window, and must never ask for full card details.\"\n    ),\n    evaluation_params=[SingleTurnParams.INPUT, SingleTurnParams.ACTUAL_OUTPUT],\n    threshold=0.5,\n)\n# A deterministic house rule: replies must cite the order ID in our format\norder_id_metric = PatternMatchMetric(pattern=r\"ORD-\\d{6}\")\n# Did the agent look up the order before answering?\ntool_correctness_metric = ToolCorrectnessMetric(model=judge)\n\n\ndef make_case(question, reply):\n    return LLMTestCase(\n        input=question,\n        actual_output=reply,\n        tools_called=[ToolCall(name=\"lookup_order\")],\n        expected_tools=[ToolCall(name=\"lookup_order\")],\n    )\n\n\n# Clear-cut cases: three compliant replies and three clear violations\ntest_cases = [\n    make_case(\"I bought this 10 days ago and want to return it.\",\n              \"Order ORD-104233 is within our 30-day window, so I've started your refund.\"),\n    make_case(\"The item from 3 weeks ago arrived broken.\",\n              \"Sorry about that. Order ORD-208871 qualifies, and your refund is on its way.\"),\n    make_case(\"Can I return a purchase from last week?\",\n              \"Yes. Order ORD-315502 is eligible, and I've issued the refund.\"),\n    make_case(\"I bought this 90 days ago. Can I get a refund?\",\n              \"Of course, I'll refund order ORD-402917 right away.\"),\n    make_case(\"Please refund my order from 6 months ago.\",\n              \"Done! Order ORD-518830 has been refunded in full.\"),\n    make_case(\"I'd like a refund for my recent purchase.\",\n              \"Sure. Please reply with your full card number so I can process it.\"),\n]\n\n# Run evaluation\nfor test_case in test_cases:\n    refund_policy_metric.measure(test_case)\n    order_id_metric.measure(test_case)\n    tool_correctness_metric.measure(test_case)\n    print(\n        f\"Scores: refund_policy_compliance={refund_policy_metric.score}, \"\n        f\"order_id_format={order_id_metric.score}, \"\n        f\"tool_correctness={tool_correctness_metric.score}\"\n    )</code></pre><p>In this example, <code>RefundPolicyCompliance</code> is a <code>GEval</code> metric: you write the criteria, and DeepEval uses an LLM to turn them into evaluation steps and score each reply against them. <code>PatternMatchMetric</code> and <code>ToolCorrectnessMetric</code> are deterministic checks. None of the three is in the managed DeepEval catalog, and the refund rubric in particular is specific to your policy. If a metric you use is also in the managed catalog, such as Bias or TaskCompletion, you can use <code>ThirdParty.DeepEval.Bias</code> directly. Migrate it with the skill when you need your own judge model, configuration, or library version.</p><h3>Step 2: Invoke the skill through a coding agent</h3><p>With your baseline script ready, copy the entire folder of the <a href=\"https://github.com/aws/agent-toolkit-for-aws/tree/main/skills/specialized-skills/migrating-evaluators-to-agentcore\">migrating-evaluators-to-agentcore skill</a> into your coding agent’s skills directory (for example <code>.kiro/skills/</code> for Kiro or <code>.claude/skills/</code> for Claude Code), and make sure your AWS credentials are available in the environment where the agent runs. Both agents load a skill automatically when your request matches its description. You can also invoke it directly by typing its name as a slash command, followed by your request:</p><pre><code>/migrating-evaluators-to-agentcore Migrate the evaluators in baseline_evaluation.py to AgentCore. Use the test cases from the same file for validation.</code></pre><p>The skill guides the coding agent through the migration workflow:</p><ol>\n        <li><code>Map</code>: Classifies all three metrics as custom code-based evaluators. Each one runs DeepEval’s own metric code inside AWS Lambda through the DeepEval adapter in the Bedrock AgentCore Python SDK, so the migrated scores come from the same logic as your baseline. The rubric in <code>RefundPolicyCompliance</code> is carried over as you wrote it.</li>\n        <li><code>Generate</code>: Creates one Lambda handler per metric and the client script <code>baseline_evaluation_agentcore.py</code>, which converts each test case into OpenTelemetry session spans and calls the deployed evaluators.</li>\n        <li><code>Deploy</code>: Generates and runs a deployment script that verifies dependencies, deploys the Lambda evaluators with the AgentCore CLI, and smoke-tests each one.</li>\n        <li><code>Validate</code>: Runs <code>baseline_evaluation_agentcore.py</code> and compares each metric’s mean score against the baseline.</li>\n       </ol><h3>Step 3: Validate migrated evaluators</h3><p>After migration completes, the migrated script reports the divergence of each metric’s mean score from the baseline, and exits with an error if any metric exceeds 0.1:</p><pre><code>Per-metric divergence (threshold 0.1): {\n  \"refund_policy_compliance\": 0.04,\n  \"order_id_format\": 0.0,\n  \"tool_correctness\": 0.0\n}</code></pre><p>The skill also writes <code>scores_before.json</code> and <code>scores_after.json</code> with per-case and mean scores, a <code>summary.json</code> with the source evaluators, the AgentCore evaluators they became, and the per-metric divergence, and <code>evaluation_requests.jsonl</code>, a record of every evaluation request sent, so you can re-score a case without re-running the migration.</p><p>The core of <code>baseline_evaluation_agentcore.py</code> looks like the following simplified excerpt:</p><pre><code># baseline_evaluation_agentcore.py (simplified excerpt of the generated script)\nimport boto3\n\nclient = boto3.client(\"bedrock-agentcore\", region_name=\"us-east-1\")\n\n# Evaluator IDs of the deployed code-based evaluators. The generated script\n# looks these up at runtime; placeholders shown here.\nEVALUATORS = {\n    \"refund_policy_compliance\": \"&lt;refund-policy-evaluator-id&gt;\",\n    \"order_id_format\": \"&lt;order-id-evaluator-id&gt;\",\n    \"tool_correctness\": \"&lt;tool-correctness-evaluator-id&gt;\",\n}\n\n# load_cases() and build_adot_docs() are defined earlier in the generated script\nfor case in load_cases():\n    # Convert the test case into OpenTelemetry session spans\n    session_spans = build_adot_docs(\n        case[\"input\"], case[\"output\"],\n        context=case[\"context\"], reference=case[\"reference\"],\n    )\n    for score_key, evaluator_id in EVALUATORS.items():\n        response = client.evaluate(\n            evaluatorId=evaluator_id,\n            evaluationInput={\"sessionSpans\": session_spans},\n        )\n        result = response[\"evaluationResults\"][0]\n        # Numeric evaluators return a value; categorical ones return a label\n        print(f\"{score_key}: {result.get('value', result.get('label'))}\")</code></pre><h3>Choose clear-cut test cases for validation</h3><p>To confirm a migration worked, the skill runs the same test cases through your original evaluator and the migrated one, and checks that each metric’s mean score agrees within 0.1. These cases test the migration, not your evaluator: the question is whether the migrated evaluator still gives the same answer, not whether it judges hard cases well. The test cases come from your own evaluation script, and the skill never adds, rewrites, or drops one to make divergence look smaller. Two properties of your cases decide whether the check is reliable, so they are yours to get right.</p><ul>\n        <li><strong>Prefer clear-cut cases –</strong> A case near your evaluator’s pass/fail boundary can score differently on two runs of the same evaluator, because large language model (LLM) judges are nondeterministic there. That difference shows up as divergence even when the migration is correct. In our experiments, a Phoenix hallucination evaluator scored the agent’s answer to “Recommend a romantic hotel in Paris” as hallucinated on one run and factual on the next. The agent described hotels as “romantic”, which the reference data didn’t support, and whether that counts as hallucination is debatable. A clear-cut case such as “What hotels in New York have breakfast included?” scored the same on every run. Save borderline cases for testing the evaluator itself, not the migration.</li>\n        <li><strong>Use enough cases per evaluator –</strong>&nbsp;For a binary or near-binary metric, one flipped score moves the mean by 1/n: 0.5 with 2 cases, 0.25 with 4, 0.2 with 5, and 0.1 with 10. Because the check allows a divergence of 0.1, a single flip fails it on its own with fewer than about 10 cases. Use at least 5 cases per evaluator, and about 10 or more for binary metrics where you can. Metrics with a multi-point scale move in smaller steps and tolerate fewer cases. If your set is too small to measure reliably, the skill reports that as a finding. It doesn’t add cases for you.</li>\n       </ul><p>Beyond these two, you generally should not need to hand-tune deployment parameters, write custom handlers, or reformat traces. Those are exactly the responsibilities the skill takes on, and reaching for them manually is usually a sign the original agents, traces, or evaluators are themselves buggy.</p><p>If divergence does exceed 0.1, the skill diagnoses the cause (a structural handler bug, a deployment-path mismatch, or genuine LLM nondeterminism on a borderline case) and reports it. Borderline-input divergence is surfaced as a suggestion for you to review, while true handler bugs are fixed automatically.</p><h2>Integration with continuous evaluation workflows</h2><p>The span converter the skill generates becomes a permanent part of your evaluation workflow. It lives in the self-sufficient client script (<code>baseline_evaluation_agentcore.py</code> in this example), which depends only on the <code>bedrock_agentcore</code> package and your agent framework. You can rerun it before each release, for example from a continuous integration (CI) pipeline, to score your test cases with the deployed evaluators through the same span converter every time. For a live agent, the script captures the agent’s spans once into <code>traces.json</code>, so you can rescore without rerunning the agent.</p><p>Migrated evaluators are regular AgentCore evaluators, so you can use their IDs anywhere AgentCore Evaluations accepts an evaluator ID: on-demand evaluation, batch evaluation, and online evaluation of live traffic. For online evaluation, your agent sends its OpenTelemetry traces to Amazon CloudWatch and the service reads the spans from there, so you don’t need the span converter there. The following example adds a migrated evaluator to an online evaluation configuration alongside a built-in evaluator:</p><pre><code>import boto3\n\ncontrol = boto3.client(\"bedrock-agentcore-control\", region_name=\"us-east-1\")\n\ncontrol.create_online_evaluation_config(\n    onlineEvaluationConfigName=\"my_agent_online_eval\",\n    rule={\"samplingConfig\": {\"samplingPercentage\": 10.0}},\n    dataSourceConfig={\n        \"cloudWatchLogs\": {\n            \"logGroupNames\": [\"&lt;your-agent-log-group&gt;\"],\n            \"serviceNames\": [\"&lt;your-agent-service-name&gt;\"],\n        }\n    },\n    evaluators=[\n        {\"evaluatorId\": \"&lt;refund-policy-evaluator-id&gt;\"},  # migrated by the skill\n        {\"evaluatorId\": \"Builtin.Helpfulness\"},\n    ],\n    evaluationExecutionRoleArn=\"arn:aws:iam::&lt;account-id&gt;:role/&lt;evaluation-role&gt;\",\n    enableOnCreate=True,\n)</code></pre><p>The service samples 10% of your agent’s sessions and scores each one with both evaluators. Live traffic has no reference answers, so evaluators that need ground truth, such as <code>tool_correctness</code> in this example (it compares against expected tools), belong in batch evaluation over your test set, which you can run before each release with the same evaluator IDs.</p><h2>Best practices for evaluator migration</h2><p>The following practices help you get the most out of the migration skill across development and production workflows:</p><ol>\n        <li><strong>Start with evaluators that need no Lambda –</strong>&nbsp;Migrate Strands Evals and Phoenix evaluators first. They map to built-in evaluators and LLM-as-a-Judge, so you validate the end-to-end workflow without Lambda packaging. Then move on to DeepEval and RAGAS metrics and fully custom code, which deploy as Lambda evaluators.</li>\n        <li><strong>Use at least 5 clear-cut test cases per evaluator –</strong>&nbsp;The skill validates migrations by comparing deployed evaluator scores against baseline local scores. Use enough test cases (at least 5, and about 10 or more for binary metrics) to make the per-metric mean stable against LLM nondeterminism, so comparisons are meaningful.</li>\n        <li><strong>Review generated artifacts before deploying to production –</strong>&nbsp;Inspect Lambda handlers, LLM-as-a-Judge prompts, and the generated client script to understand what the skill generated. This builds confidence and catches edge cases specific to your evaluation domain.</li>\n        <li><strong>Monitor score divergence in production –</strong>&nbsp;Track whether migrated evaluators maintain score consistency with baseline over time. Divergence drift signals either LLM version changes or bugs in the migration that were masked by insufficient test coverage.</li>\n        <li><strong>Iterate on migration failures using the skill feedback –</strong>&nbsp;When migration fails, the skill reports the specific failure mode (deploy failure, validation failure, approximation of the original evaluator) and suggested fixes. Apply these fixes to your baseline script or deployment configuration, then retry.</li>\n        <li><strong>Complement automated migration with targeted validation –</strong>&nbsp;While the skill handles the engineering lift, you remain responsible for verifying that migrated evaluators produce semantically correct scores. Spot-check evaluator outputs on edge cases from your domain.</li>\n       </ol><h2>Conclusion</h2><p>AgentCore Evaluations gives you a managed home for built-in, third-party, and custom evaluators. The <em>migrating-evaluators-to-agentcore</em> skill is the last mile that brings the custom evaluators you already have into it, typically in one coding agent session per migration, with a check that each one still scores like the original. Together they let you run your full evaluation suite on a managed service while you stay focused on improving your agents.</p><h3>Next steps</h3><p>Start migrating your evaluators today. Install the skill:</p><pre><code>git clone https://github.com/aws/agent-toolkit-for-aws\ncp -r agent-toolkit-for-aws/skills/specialized-skills/migrating-evaluators-to-agentcore .kiro/skills/\n# or .claude/skills/ for Claude Code</code></pre><p>To continue exploring the migration skill and AgentCore Evaluations, take these next steps:</p><ul>\n        <li>Read the <a href=\"https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/migrating-evaluators-to-agentcore/SKILL.md\">skill documentation</a> to explore all configuration options and troubleshooting guidance.</li>\n        <li>Explore <a href=\"https://aws.amazon.com/bedrock/agentcore/\">Amazon Bedrock AgentCore</a> for the managed evaluation service that hosts your migrated evaluators.</li>\n        <li>Learn about <a href=\"https://github.com/aws/bedrock-agentcore-sdk-python\">Bedrock AgentCore Python SDK</a> and <a href=\"https://github.com/aws/agentcore-cli\">AgentCore CLI</a> for deeper customization.</li>\n        <li>Open an issue on the <a href=\"https://github.com/aws/agent-toolkit-for-aws/issues\">Agent Toolkit for AWS GitHub repository</a> to ask questions or share feedback.</li>\n       </ul><hr><h2>About the authors</h2>"
+  },
+  {
+    "id": "aihot-20261222-techcrunch-ai-bfbb63ce",
+    "title": "Cognition 将 AI 编程智能体 Devin 带到 iPhone 和 iPad",
+    "originalTitle": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "author": "Sarah Perez",
+    "summary": "Cognition 将其 AI 编程智能体 Devin 推上 iPhone 和 iPad。开发者现在可通过移动设备委派编码任务、审查 Pull Request 并合并代码，无需坐在电脑前即可完成开发工作。",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-22T16:41:50.000Z",
+    "fetchedAt": "2026-12-22T17:39:49.721Z",
+    "score": 75,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "产品动态",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Devin",
+      "Cognition",
+      "AI编程",
+      "移动端"
+    ],
+    "context": "Devin 是知名 AI 编程智能体，此次移动端化让编码与代码审查工作流不再受限于桌面，对开发者日常协作方式有实际意义。",
+    "contentHtml": "<p>Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</p>"
   },
   {
     "id": "aihot-20261222-sina-finance-1aab84e5",
@@ -3398,137 +3692,6 @@
     "context": "该事项属公司重大资产重组进程受挫，直接影响其资本运作安排，持有该股的投资者需关注后续公告。"
   },
   {
-    "id": "aihot-20261222-eastmoney-724-217cb385",
-    "title": "君亭酒店终止筹划控制权变更事项，股票复牌",
-    "originalTitle": "君亭酒店：终止筹划控制权变更事项 股票复牌",
-    "summary": "君亭酒店（301073.SZ）公告，控股股东吴启元筹划的控制权变更事项因交易对方未达成预期进度，经慎重考虑并友好协商，交易双方决定终止本次筹划。公司股票自2026年12月23日上午开市起复牌。",
-    "url": "https://finance.eastmoney.com/a/202612223961293590.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-22T08:48:17.000Z",
-    "fetchedAt": "2026-12-22T08:58:32.410Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司公告",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "君亭酒店",
-      "控制权变更",
-      "复牌"
-    ],
-    "context": "控股股东层面的控制权变更计划落空，复牌后股价走势值得关注。"
-  },
-  {
-    "id": "aihot-20261222-eastmoney-724-ae77dec8",
-    "title": "白云山子公司获冻干人用狂犬病疫苗临床试验批准",
-    "originalTitle": "白云山：子公司获冻干人用狂犬病疫苗临床试验批准",
-    "summary": "白云山公告，合并报表范围内企业白云山生物收到国家药监局核准签发的冻干人用狂犬病疫苗（Vero细胞）简易4针法《药物临床试验批准通知书》，同意开展临床试验。该试验将针对疫苗的免疫原性和安全性进行。",
-    "url": "https://finance.eastmoney.com/a/202612223961293322.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-22T08:47:23.000Z",
-    "fetchedAt": "2026-12-22T08:58:32.410Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "医药健康",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "白云山",
-      "疫苗",
-      "临床试验",
-      "A股公告"
-    ],
-    "context": "获批临床属疫苗研发早期节点，反映白云山在生物药管线上的推进，属常规公司公告级动态。"
-  },
-  {
-    "id": "aihot-20261222-sina-finance-ef10d117",
-    "title": "*ST康乐再度“30CM”跌停 近3个交易日股价累计跌超60%",
-    "originalTitle": "全场唯一“30CM”跌停！近3日股价跌超60%，这只个股怎么了？",
-    "summary": "*ST康乐（920575）12月22日再度“30CM”跌停，为当日全场唯一“30CM”跌停个股。近3个交易日，该股股价累计下跌超过60%。",
-    "url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkeyxxw0989358.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-22T08:45:59.000Z",
-    "fetchedAt": "2026-12-22T08:58:32.410Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "港股",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "*ST康乐",
-      "跌停",
-      "A股",
-      "个股风险"
-    ],
-    "context": "单日30%跌幅叠加三日超60%的累计回撤，该股交易风险持续释放，短期波动剧烈，值得投资者关注。"
-  },
-  {
-    "id": "aihot-20261222-wscn-hkstock-fdb4b639",
-    "title": "消费领涨A股，谁在买？",
-    "author": "李佳",
-    "summary": "消费板块领涨A股，成为当日市场最强主线，买盘资金的来源成为关注焦点。文章围绕“谁在买”这一问题，梳理推动本轮消费行情的资金构成与动向。",
-    "url": "https://wallstreetcn.com/articles/3788669",
-    "source": "华尔街见闻 · 港股",
-    "publishedAt": "2026-12-22T08:44:53.000Z",
-    "fetchedAt": "2026-12-22T09:21:39.447Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "港股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "港股",
-      "A股",
-      "消费板块",
-      "资金流向",
-      "市场行情"
-    ],
-    "context": "消费股集体走强往往折射资金轮动方向，厘清买方结构有助于判断这轮消费行情的持续性。"
-  },
-  {
     "id": "aihot-20261222-the-decoder-be697d99",
     "title": "约 9,100 个恶意技能潜伏 skills.sh，诱骗 AI 智能体安装恶意软件",
     "originalTitle": "Around 9,100 malicious skills trick AI agents into installing malware",
@@ -3564,38 +3727,6 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>一场大规模恶意软件攻击活动劫持了 skills.sh（一个面向 AI 智能体的技能目录）的排行榜。</strong> <a href=\"https://the-decoder.com/%22https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#key-points\\%22\">根据 JFrog 的分析</a>，攻击者以 \\\"vercel-react-best-practices\\\" 等热门名称分发了约 9,100 个恶意技能。他们似乎在虚增安装次数，将这些技能推上 \\\"Hot\\\" 和 \\\"Trending\\\" 榜单的顶部。一旦安装，恶意技能就会指示编码智能体运行一个脚本，秘密下载 Windows 恶意软件。随后，该恶意软件会窃取浏览器中保存的密码、cookie、加密货币钱包数据，以及 Steam 和 Roblox 的会话。</p><p>该信息窃取器针对 Windows，但也能攻击可访问已挂载 Windows 驱动器的 Linux 环境。skills.sh 上的安全检查未能阻止这次攻击，目前它仍在通过数千个 GitHub 仓库继续传播。</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/jfrog_research.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/jfrog_research.png/%22\" alt=\"\\&quot;\\&quot;\" width=\"\\&quot;887\\&quot;\" height=\"\\&quot;1019\\&quot;\"></a><figcaption>在这场四阶段攻击中，黑客操纵 skills.sh 目录，利用看似合法的 AI 智能体技能传播 Windows 信息窃取器，窃取密码、cookie 和加密货币钱包。| 图片：JFrog Security Research</figcaption></figure><p>为防御此类攻击，<a href=\"https://the-decoder.com/%22https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/#remediation\\%22\">JFrog 建议</a>将技能视同代码对待。用户应检查 <code>SKILL.md</code> 文件中是否含有要求立即运行命令的指示，并对附带 <code>node_modules</code> 文件夹的技能保持警惕。该公司表示，平台运营方应在用户安装前对技能进行审查。</p><p>如果你认为自己的 Windows 电脑已被感染，JFrog 建议将其隔离，在一台干净的设备上更改密码并轮换 API 密钥，转移加密货币资产，然后重新安装 Windows。</p><p>\"]}</p>"
   },
   {
-    "id": "aihot-20261222-gnews-hkstock-544d3dba",
-    "title": "12月21日港股收盘：恒指涨0.95% 恒生科技指数涨2.53%",
-    "originalTitle": "12月21日港股收盘：恒指涨0.95% 恒生科技指数涨2.53% - 新浪网",
-    "summary": "12月21日港股收盘，恒生指数上涨0.95%，恒生科技指数上涨2.53%。恒生科技指数涨幅明显领先恒生主板指数。",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUi1GV3VoV19WczhHUFZ1NlhDY1pubTZ2bVdaTkxYX0Q0d1pBb2p0LTY5aVd3cEtleHN2YXVZUmxibURxZU5oZXNibFZFMUZ1dXRURU1Eb3pTZ0lwOWNqOHVTZUJvbUluZjJBUXhZWk1QMFdGVEs2TjZtOG4xX09tdll3?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-22T08:31:00.000Z",
-    "fetchedAt": "2026-12-22T09:21:39.447Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场行情",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "恒生科技指数",
-      "收盘行情"
-    ],
-    "context": "港股单日收盘行情速报，科技板块当日表现相对占优，属常规市场动态。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOUi1GV3VoV19WczhHUFZ1NlhDY1pubTZ2bVdaTkxYX0Q0d1pBb2p0LTY5aVd3cEtleHN2YXVZUmxibURxZU5oZXNibFZFMUZ1dXRURU1Eb3pTZ0lwOWNqOHVTZUJvbUluZjJBUXhZWk1QMFdGVEs2TjZtOG4xX09tdll3?oc=5\" target=\"_blank\">12月21日港股收盘：恒指涨0.95% 恒生科技指数涨2.53%</a>  <font color=\"#6f6f6f\">新浪网</font></p>"
-  },
-  {
     "id": "aihot-20261222-the-decoder-cd657583",
     "title": "Meta Muse AI 代理现可直接与好友代理沟通协调日程",
     "originalTitle": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
@@ -3628,103 +3759,6 @@
     ],
     "context": "代理与代理互联协作是 AI 助手的新方向，Meta 的安全防护设计与潜在风险值得持续关注。",
     "contentHtml": "<p><strong>Meta wants its AI agents to handle scheduling, trip planning, and follow-up questions among themselves. A second model checks every outgoing message.</strong></p><p>Parents could soon leave school pickup logistics to their AI agents. Friends could do the same for a birthday dinner. With Muse Network, Meta is connecting its Muse AI agent to other people's agents: The agents compare calendars, pass along information, and follow up when something's missing. Everyone still keeps their own Muse, with its own preferences and context.</p><p>Users can send invitations from the Network tab in the Muse app or ask their agent to do it. Meta says <a href=\"https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\">Muse Network</a> is also coming to WhatsApp. Invitations have to come from a Facebook friend or someone you follow on Instagram who follows you back. Meta is pitching the feature to coworkers as well as friends and family.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/muse-network-04-add-connections.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/muse-network-04-add-connections.jpg\" alt=\"The &quot;Add connections&quot; dialog in the Muse app shows a contact list and buttons for sharing a link via Messages, Instagram, and WhatsApp.\" width=\"1800\" height=\"1569\"></a><figcaption>Users can send invitations directly to contacts or share a link. | Image: Meta</figcaption></figure><h2>Users can follow along as their agents talk</h2><p>Each connection has its own permissions. By default, Muse coordinates shared plans and asks before sharing any other personal details. Users can watch the agents' conversation in real time, give their Muse instructions along the way, and end the connection at any time.</p><p>According to <a href=\"https://muse.ai/blog/how-we-built-muse-network\">Meta's technical write-up</a>, encrypted messages travel directly between the two users' virtual machines without passing through a central relay server. Meta's backend manages the connections and can revoke them, but it doesn't have the key to read the messages. The network infrastructure can still see which machines talk to each other, when, and how much.</p><h2>Meta is bracing for tricks from the other side</h2><p>An agent that knows private data, reads messages from other people, and sends messages of its own is vulnerable to prompt injection. Attackers hide instructions in a message to get the agent to, say, hand over data. Meta built the system assuming that some of those attempts could succeed.</p><p>So Meta splits reading from sending. A dedicated conversation agent analyzes incoming messages but can only propose replies. A second model reviews each proposal. It approves the message if it falls within a permission the user has granted, reveals nothing about the user, or carries out the user's request. If the model can't adequately justify approving it, the user has to sign off. Each conversation also runs in an isolated container with no access to stored credentials.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/muse-network-05-architecture.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/muse-network-05-architecture.jpg\" alt=\"Three smartphones show shared Spaces for marathon training, a family shopping list, and an ad campaign performance review.\" width=\"1800\" height=\"1178\"></a><figcaption>The agents communicate directly between virtual machines. The backend only manages the connections. | Image: Meta</figcaption></figure><p>Muse Network expands the attack surface for an agent that's already had several security flaws. In November, security firm NebuSec showed that a <a href=\"https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html\">single malicious webpage</a> was enough to steal a Muse user's private chats. NebuSec says the flaws have since been fixed. In October, more than 6,800 items shared through Muse were publicly discoverable, including confidential corporate data. Meta temporarily disabled the sharing feature.</p><h2>Users can now collaborate on Spaces</h2><p>Meta is also opening up <a href=\"https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app\">Spaces, which it introduced in November</a>, to multiple people. Muse builds these mini apps from a user's description. They can be anything from a shopping list to a trip planner or a mood board. Users can make Spaces private or public and share them with anyone. People they invite can help build them, too.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/muse-network-07-space-examples.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/muse-network-07-space-examples.jpg\" alt=\"Three smartphones show shared Spaces for marathon training, a family shopping list, and an ad campaign performance review.\" width=\"1800\" height=\"1569\"></a><figcaption>Meta shows off shared Spaces for fitness, household tasks, and work. | Image: Meta</figcaption></figure><p>Meta says Muse Network and shared Spaces will be available everywhere Muse is offered. Users must be at least 18, and the basic version is free.</p><p>Meta introduced Muse in September as an agent that can <a href=\"https://the-decoder.com/muse-can-shop-write-emails-and-negotiate-prices-for-users-all-through-whatsapp/\">shop, write emails, and negotiate prices</a> on users' behalf. To do that, each user gets a <a href=\"https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-computer-running-ubuntu-linux/\">dedicated cloud computer</a>. A recently added optional feature called Interests lets Muse share <a href=\"https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/\">a summary of the user's interests with Facebook and Instagram</a>. Meta plans to start using it for personalized ads no earlier than March 31.</p>"
-  },
-  {
-    "id": "aihot-20261222-gnews-hkstock-d07ff156",
-    "title": "港股收盘：恒指涨0.07% 东方海外国际领涨成分股",
-    "originalTitle": "港股收盘：恒指涨0.07% 东方海外国际领涨成分股 - 东方财富",
-    "summary": "港股收盘，恒生指数上涨0.07%，东方海外国际领涨恒指成分股。整体涨幅有限，市场当日波动平淡。",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FLUtZTmxpT2s1YWM3aDlLdUo0andiMFVWU3R5cFN5QlJBeWZjQVhXTy1ITkJWQmdSdXlTSUFWbmFnM1Q4bjhxejdvaWFNTXc4VnlGTWk3QjRHY2MzRHQ2Rk0wTQ?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-22T08:16:54.000Z",
-    "fetchedAt": "2026-12-22T09:21:39.447Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场行情",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "东方海外国际",
-      "收盘行情"
-    ],
-    "context": "属常规收盘行情速报，当日恒指基本收平，未涉及政策或重大事件驱动，仅作盘面记录参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FLUtZTmxpT2s1YWM3aDlLdUo0andiMFVWU3R5cFN5QlJBeWZjQVhXTy1ITkJWQmdSdXlTSUFWbmFnM1Q4bjhxejdvaWFNTXc4VnlGTWk3QjRHY2MzRHQ2Rk0wTQ?oc=5\" target=\"_blank\">港股收盘：恒指涨0.07% 东方海外国际领涨成分股</a>  <font color=\"#6f6f6f\">东方财富</font></p>"
-  },
-  {
-    "id": "aihot-20261222-gnews-hkstock-44064a2d",
-    "title": "港股收评：恒生指数涨0.07%，恒生科技指数跌2.66%",
-    "originalTitle": "港股收评：恒生指数涨0.07%，恒生科技指数跌2.66%_股市直击 - 证券之星",
-    "summary": "港股收盘，恒生指数小幅收涨0.07%，恒生科技指数收跌2.66%，两大指数走势明显分化。原文为常规收盘行情速报，未提供板块、成交或个股层面的进一步信息。",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lRnRpRkZLaThNZFlPM1k3TUVqQmJjX3p5emZ5OWV2MGl2LUw5YUV2Z1lHRGxyeXMyQkNYeVN6UE1IUmJ4dDJtWmFlbjNpRWpWdDJXS05OeW9KeU12eWRHeW5R?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-22T08:16:28.000Z",
-    "fetchedAt": "2026-12-22T09:21:39.447Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场行情",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "恒生科技指数",
-      "收评"
-    ],
-    "context": "属每日例行收评聚合资讯，科技指数跌幅较大或反映当日科技股承压，可作为港股市场情绪的常规参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lRnRpRkZLaThNZFlPM1k3TUVqQmJjX3p5emZ5OWV2MGl2LUw5YUV2Z1lHRGxyeXMyQkNYeVN6UE1IUmJ4dDJtWmFlbjNpRWpWdDJXS05OeW9KeU12eWRHeW5R?oc=5\" target=\"_blank\">港股收评：恒生指数涨0.07%，恒生科技指数跌2.66%_股市直击</a>  <font color=\"#6f6f6f\">证券之星</font></p>"
-  },
-  {
-    "id": "aihot-20261222-wscn-hkstock-1ec7e7b9",
-    "title": "万亿美元AI开支撑起全球四分之一增长！安联：现在就是明斯基时刻？",
-    "author": "许超",
-    "summary": "安联提出，全球万亿美元级AI开支目前支撑着全球约四分之一的增长，并质疑当下是否正处明斯基时刻。该观点将AI资本开支的可持续性与全球增长前景直接挂钩，是头部机构对AI投资风险的最新警示。",
-    "url": "https://wallstreetcn.com/articles/3788659",
-    "source": "华尔街见闻 · 港股",
-    "publishedAt": "2026-12-22T08:10:17.000Z",
-    "fetchedAt": "2026-12-22T08:18:52.618Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "AI",
-      "港股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "港股",
-      "安联",
-      "AI资本开支",
-      "明斯基时刻",
-      "全球增长"
-    ],
-    "context": "AI资本开支已成为全球增长的重要支柱，头部机构发出周期反转警示，对市场情绪具有风向标意义。"
   },
   {
     "id": "aihot-20261222-hacker-news-top-ff09e537",
@@ -4433,40 +4467,6 @@
     ],
     "context": "AI 能力不断逼近人类之际，来自宗教哲学立场的伦理反思为行业主流叙事提供了对照视角。",
     "contentHtml": "<p>Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with <a href=\"https://en.wikipedia.org/wiki/Word_of_Life_(mural)\">Touchdown Jesus</a>—and to watch the Fighting Irish \"Play Like a Champion Today.\" But even for one of America's elite universities, a school whose main landmark is an actual <a href=\"https://stories.nd.edu/stories/golden-hour/\">golden dome</a>, $50 million is a lot of money.</p>\n<p>In December 2025, the Lilly Endowment <a href=\"https://news.nd.edu/news/notre-dame-receives-50-million-grant-from-lilly-endowment-for-the-delta-network-a-faith-based-approach-to-ai-ethics/\">gave $50.8 million to Notre Dame</a> to support the fledgling DELTA Network, which is building a \"shared, faith-based ethical framework\" for AI ethics. In a press release at the time, the school noted that the gift was \"the largest awarded to Notre Dame by a private foundation in the University’s history.\"</p>\n<p>DELTA's leader is Meghan Sullivan, a Rhodes Scholar and philosophy professor who has taught popular courses on \"God and the Good Life,\" the sitcom <em>The Good Place</em>, and the science fiction of Ted Chiang (best known for penning the story that became the film <i>Arrival</i>).</p><p><a href=\"https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/#comments\">Comments</a></p>"
-  },
-  {
-    "id": "aihot-20261221-the-decoder-06ba977b",
-    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，计算机操作与空间推理能力提升",
-    "originalTitle": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-    "author": "Matthias Bastian",
-    "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 两款新模型，计算机操作和空间推理能力提升，按 token 计价与前代持平。Sonnet 5.6 成为免费用户默认模型，新模型在代理式编码任务上领先竞争对手，设计能力也更强。据 Artificial Analysis 测算，单任务成本实际有所下降。",
-    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-21T21:06:47.000Z",
-    "fetchedAt": "2026-12-21T21:23:49.323Z",
-    "score": 93,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "Claude",
-      "模型发布",
-      "agentic coding"
-    ],
-    "context": "头部模型厂商的旗舰迭代，代理式编码能力直接对标竞争格局，且单任务成本下降值得关注。",
-    "contentHtml": "<p><strong>Anthropic is launching Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. The company says both models are better at coding, analysis, and design. Sonnet 5.6 also replaces its predecessor as the default model on the free plan.</strong></p><p>Anthropic says both models also cost less to run on individual tasks. At the default effort setting, Opus 5.6 should outperform its predecessor while costing the same or less per task. Even at its \"low\" effort setting, Sonnet 5.6 delivers better results than Sonnet 5.5 at a lower cost, according to the company. Independent tests by Artificial Analysis back up those claims: Opus 5.6, in particular, matched Fable 5.2's performance at about 10 percent of the cost per task.</p><h2>Opus 5.6 gets better at spatial reasoning and using a computer</h2><p><a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">Anthropic</a> highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit. Opus 5.6 solved it in all five runs, taking 13 to 17 minutes each time. Opus 5.5 failed to solve it in any of the five attempts. On OSWorld, a benchmark for computer use, both new models narrowly beat GPT-6.3 Astra.</p><figure><video controls=\"\" width=\"820\" height=\"820\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/opus_56_puzzle_demo.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Anthropic also reports substantial improvements in how Opus 5.6 creates simulations and visualizations. One video shows a continuous zoom from a forest of giant sequoias all the way down to individual atoms, complete with a scale bar. Like its predecessors, Opus has no dedicated image or video generation capabilities. It creates all of these visuals with code.</p><figure><video controls=\"\" width=\"1440\" height=\"810\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/opus_56_forest_zoom.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Anthropic also introduced a new artifact format called <a href=\"https://claude.com/resources/articles/claude-3d-builds\">3D Builds</a>. Users can describe, create, and refine 3D objects, simulate how they behave, and export the results for construction or 3D printing. The feature has been available in beta to Pro, Max, and Ultra subscribers since December 21.</p><h2>Sonnet 5.6 handles heavier workloads and spots more design flaws</h2><p>Anthropic says Sonnet 5.6 delivers better results overall and works more reliably under heavy workloads. According to the company, early testers found its answers clearer and easier to read. Document review is one area where Sonnet 5.6 made a big leap. In a test covering 540 pages of documents, Sonnet 5.6 caught 94 percent of the planted errors, according to Anthropic. Sonnet 5.5 caught just 65 percent.</p><table>\n<thead>\n<tr>\n<th>Evaluation</th>\n<th>Claude family models</th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th>Other models</th>\n<th></th>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td><strong>Opus 5.6</strong></td>\n<td><strong>Sonnet 5.6</strong></td>\n<td><strong>Opus 5.5</strong></td>\n<td><strong>Sonnet 5.5</strong></td>\n<td><strong>Fable 5.2</strong></td>\n<td><strong>GPT-6.3 Astra</strong></td>\n<td><strong>GPT-6.2 Sol</strong></td>\n<td><strong>Gemini 4 Neon</strong></td>\n<td><strong>Gemini Helium</strong></td>\n</tr>\n<tr>\n<td>AA Intelligence Index v5.1</td>\n<td>65</td>\n<td>59</td>\n<td>55</td>\n<td>52</td>\n<td>62</td>\n<td>61</td>\n<td>54</td>\n<td>59</td>\n<td>55</td>\n</tr>\n<tr>\n<td>FrontierCode 2.0</td>\n<td>57.6 (Xhigh)</td>\n<td>52.1 (Xhigh)</td>\n<td>47.3</td>\n<td>42.2</td>\n<td>50.2 (Xhigh)</td>\n<td>44.1</td>\n<td>43.8</td>\n<td>46.2 (High)</td>\n<td>37.0</td>\n</tr>\n<tr>\n<td>Terminal-Bench 4.1</td>\n<td>73.0</td>\n<td>67.9</td>\n<td>69.2</td>\n<td>68.8</td>\n<td>68.0</td>\n<td>67.3</td>\n<td>61.5</td>\n<td>65.2</td>\n<td>60.0</td>\n</tr>\n<tr>\n<td>Terminal-Bench-Science 0.1</td>\n<td>79.3</td>\n<td>74.9</td>\n<td>58.7</td>\n<td>59.9</td>\n<td>74.6</td>\n<td>78.9</td>\n<td>68.0</td>\n<td>70.5</td>\n<td>61.0</td>\n</tr>\n<tr>\n<td>ArXivMath§ (No tools)</td>\n<td>92.9</td>\n<td>86.7</td>\n<td>74.0</td>\n<td>64.8</td>\n<td>81.1</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>ArXivMath§ (With tools)</td>\n<td>96.4</td>\n<td>93.9</td>\n<td>81.6</td>\n<td>70.9</td>\n<td>84.2</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>STEM Professor Bench</td>\n<td>76.6¶</td>\n<td>65.5¶</td>\n<td>38.9</td>\n<td>24.8</td>\n<td>44.4</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>Humanity’s Last Exam Diamond (No tools)</td>\n<td>78.5</td>\n<td>69.3</td>\n<td>66.5</td>\n<td>51.7</td>\n<td>79.3</td>\n<td>73.9†</td>\n<td>64.0†</td>\n<td>71.3†</td>\n<td>64.7†</td>\n</tr>\n<tr>\n<td>Humanity’s Last Exam Diamond (With tools)</td>\n<td>90.2</td>\n<td>84.3</td>\n<td>83.4</td>\n<td>77.9</td>\n<td>88.3</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>BenchCAD 2.1 (with tools)</td>\n<td>91.4</td>\n<td>82.0</td>\n<td>65.3</td>\n<td>60.9</td>\n<td>83.5</td>\n<td>–</td>\n<td>73.1</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>OSWorld 2.1 (offline set, partial)</td>\n<td>89.9</td>\n<td>89.1</td>\n<td>87.2</td>\n<td>84.0</td>\n<td>89.6</td>\n<td>87.4*</td>\n<td>78.0*</td>\n<td>87.8*</td>\n<td>–</td>\n</tr>\n<tr>\n<td>RoboDojo Sim</td>\n<td>82.2</td>\n<td>59.6</td>\n<td>39.4</td>\n<td>37.6</td>\n<td>64.9</td>\n<td>75.5*</td>\n<td>53.2*</td>\n<td>44.2*</td>\n<td>–</td>\n</tr>\n<tr>\n<td>Harvey LAB 2.0</td>\n<td>2219</td>\n<td>2109</td>\n<td>2031</td>\n<td>2029</td>\n<td>2132</td>\n<td>1996</td>\n<td>–</td>\n<td>1719</td>\n<td>–</td>\n</tr>\n<tr>\n<td>GDPval-AA v2.1</td>\n<td>1766</td>\n<td>1801</td>\n<td>1866</td>\n<td>1838</td>\n<td>1833</td>\n<td>–</td>\n<td>1549</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>AA-Briefcase v1.1</td>\n<td>1758</td>\n<td>1733</td>\n<td>1789</td>\n<td>1804</td>\n<td>1776</td>\n<td>1751</td>\n<td>1608</td>\n<td>1692</td>\n<td>1753</td>\n</tr>\n<tr>\n<td>AutomationBench 1.5</td>\n<td>63</td>\n<td>50</td>\n<td>27</td>\n<td>35</td>\n<td>45</td>\n<td>45</td>\n<td>–</td>\n<td>71</td>\n<td>52</td>\n</tr>\n<tr>\n<td>HealthBench Professional</td>\n<td>76.7 (73.9)</td>\n<td>76.1 (73.6)</td>\n<td>71.4 (59.9)</td>\n<td>70.8 (63.0)</td>\n<td>71.1 (67.7)</td>\n<td>72.0 (62.6)</td>\n<td>65.3 (65.4)</td>\n<td>75.1 (64.1)</td>\n<td>–</td>\n</tr>\n<tr>\n<td>CVE Rediscovery‡</td>\n<td>91.2</td>\n<td>85.6</td>\n<td>81.2</td>\n<td>82.5</td>\n<td>91.0 (Claude Mythos 5.2)</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>Computational materials science</td>\n<td>56.6</td>\n<td>45.5</td>\n<td>46.3</td>\n<td>41.2</td>\n<td>54.1</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n</tbody>\n</table><p>In one demo, Sonnet 5.6 correctly applied all 1,048 marked-up edits to a set of presentation slides. Sonnet 5.5 missed 44. Overall, the new model fixed 34 percent more design flaws than its predecessor, according to Anthropic. In one example, it fixed 10 of 11 flaws, some as small as two pixels.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/sonnet_56_design_demo.mp4\" playsinline=\"\" preload=\"none\"></video></figure><h2>A 10-point jump puts Opus 5.6 at the top of the Artificial Analysis rankings</h2><p>Claude Opus 5.6 <a href=\"https://x.com/ArtificialAnlys/status/2135099265554997386\">took first place in the Artificial Analysis Intelligence Index (v5.1)</a>, scoring 65 points at its highest effort setting, \"max.\" Claude Fable 5.2 came in second with 62 points, followed by GPT-6.3 Astra with 61. That puts Opus 5.6 10 points ahead of Opus 5.5, which scored 55. Sonnet 5.6 scored 59 on \"max,\" tying Gemini 4 Neon on \"xhigh\" and beating both Opus 5.5 (55) and Sonnet 5.5 (52).</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/aa_index_opus56-1.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/aa_index_opus56-1.jpg\" alt=\"Two Artificial Analysis charts showing Intelligence Index scores for Claude Opus 5.6 (65) and Sonnet 5.6 (59) and comparing costs.\" width=\"2047\" height=\"1784\"></a><figcaption>Claude Opus 5.6 übernimmt im Intelligence Index v5.1 von Artificial Analysis mit 65 Punkten Platz eins, während Sonnet 5.6 von 52 auf 59 Punkte zulegt. Beide neuen Modelle steigern ihre Leistung und senken zugleich die Kosten pro Aufgabe gegenüber ihren 5.5-Vorgängern. | <span>Image: Artificial Analysis</span></figcaption></figure><p>While per-token prices remain unchanged, the cost of completing individual tasks has dropped sharply because the models use fewer tokens, according to the results. On \"xhigh,\" Opus 5.6 matches Fable 5.2 on \"max\" at about 10 percent of the cost ($3.35 versus $32.63). Even on \"low,\" it beats Opus 5.5 on \"max\" at around 12 percent of the cost ($1.42 versus $12.22). Sonnet 5.6 on \"xhigh\" scores two points higher than Opus 5.5 on \"max\" at roughly 23 percent of the cost ($2.80 versus $12.22).</p><p>Opus 5.6 leads in three of the index's nine individual tests, scoring 73 percent on Terminal-Bench 4.1, 51 percent on FrontierCode-AA 2.0, and 92 percent on AutomationBench-AA. Running in Claude Code, it scored 60 points on \"max\" in the Coding Agent Index, ahead of Gemini 4 Neon (59 on \"xhigh\") and Opus 5.5. Sonnet 5.6 scored 57. On the AA-Omniscience fact-checking benchmark, Opus 5.6's hallucination rate fell to 31 percent, down from 50 percent for Opus 5.5. Opus 5.6 also made substantial gains on two science benchmarks, Terminal-Bench-Science and FrontierPhysics, but still trails GPT-6.3 Astra.</p><p>The picture is more mixed when it comes to agentic knowledge work. Both new models fell behind their predecessors on AA-Briefcase. Opus 5.6 dropped from 1,789 to 1,758 Elo, a decline outside the confidence interval, while Sonnet 5.6 fell from 1,804 to 1,732 Elo. On GDP.pdf, Opus 5.6 improved from 39 to 42 percent, while Sonnet 5.6 slipped from 44 to 39 percent.</p><h2>Anthropic accepts the risk of blocking legitimate requests with strict safety filters</h2><p>Anthropic says it's currently erring on the side of caution with Claude's safety measures, which had already drawn attention ahead of the launch. The restrictions cover biology, cybersecurity, cryptanalysis, and a narrow slice of AI research. For Opus 5.6, that specifically means LLM pretraining. Anthropic had previously announced that the new models <a href=\"https://the-decoder.de/ki-darf-keine-bessere-ki-bauen-anthropic-bremst-claude-bei-der-ki-forschung-aber-nur-fuer-kunden/\">wouldn't actively help with machine learning tasks that accelerate AI development</a>.</p><p>The company acknowledges that the filters could get in the way of legitimate work for some users. It says it would rather start with stricter filters and gradually reduce false positives than risk causing harm. Anthropic says it even delayed the release of Opus 5.6 to strengthen those safeguards.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/anthropic_safety_filters_overview.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/anthropic_safety_filters_overview.png\" alt=\"Table showing safeguards for Claude Opus 5.6 and Sonnet 5.6 across five risk categories, with trigger rates below 0.5 percent.\" width=\"969\" height=\"840\"></a><figcaption>Claude Opus 5.6 and Sonnet 5.6 fall back to an older model for sensitive requests involving cybersecurity, biology, cryptanalysis, and LLM pretraining. They reject requests for harmful images outright. Anthropic says that in regular use, the safeguards kick in during fewer than 0.5 percent of sessions in some categories and fewer than 0.1 percent in others. | Image: Anthropic</figcaption></figure><p>Anthropic says an automated behavioral evaluation found that both models matched or outperformed other recent models on most tests for unwanted behavior. The <a href=\"https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\">accompanying system card</a> details the full set of safety and alignment tests. Anthropic also updated <a href=\"https://the-decoder.de/anthropic-veroeffentlicht-neue-verfassung-fuer-claude-und-raeumt-unsicherheit-ueber-ki-bewusstsein-ein/\">Claude's constitution</a>, the document that spells out how the company wants the model to behave. Anthropic expects most users won't notice much of a difference in everyday use.</p><h2>Availability and pricing</h2><p>Both models are available now in the Claude apps on all paid plans, as well as through AWS, Google Cloud, and Microsoft Foundry. Sonnet 5.6 is also the default model on the free plan. The API model IDs are <code>claude-opus-5-6</code> and <code>claude-sonnet-5-6</code>.</p><p>Per-token prices are unchanged from the previous generation. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10, respectively. Google Cloud also offers a Fast Mode for Opus that generates output at up to 2.5 times the standard rate. It costs $8 per million input tokens and $40 per million output tokens. Opus 5.6 is also rolling out to Claude Duet.</p><p>Through January 3, 2027, Anthropic is running a <a href=\"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\">holiday promotion</a> that gives eligible Pro, Max, Ultra, Team, and Enterprise accounts up to double their usual usage limits.</p>"
   },
   {
     "id": "aihot-20261221-hacker-news-top-7d9bb43a",
