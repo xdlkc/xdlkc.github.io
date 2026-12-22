@@ -1310,6 +1310,12 @@ a.ecosystem-node:hover .ecosystem-node-name,
   max-width: none;
 }
 
+/* Posts without a TOC use the full-width single-column layout; let body text
+   span the same width as images instead of stopping at 52rem. */
+.article-layout.article-layout-single .article-content > :is(p, ul, ol, blockquote, h2, h3, h4, h5, h6) {
+  max-width: none;
+}
+
 .heading-anchor-host {
   position: relative;
 }
