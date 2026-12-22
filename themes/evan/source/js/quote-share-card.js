@@ -111,6 +111,8 @@
       copyImage: '复制图片',
       copyText: '复制文字',
       copyLink: '复制链接',
+      systemShareLink: '系统分享链接',
+      shareWeibo: '微博',
       longPressHint: '👆 长按上方卡片选「保存图片 / 存储到照片」可一步直存系统相册',
       desktopHint: '可切换卡片配色后保存高清 PNG、复制图片或复制链接',
       toastCopied: '已复制金句引用',
@@ -145,6 +147,8 @@
       copyImage: 'Copy Image',
       copyText: 'Copy Text',
       copyLink: 'Copy Link',
+      systemShareLink: 'Share Link',
+      shareWeibo: 'Weibo',
       longPressHint: '👆 Long-press the card image above and tap "Save Image" to save directly to Photos',
       desktopHint: 'Switch card themes above, then save PNG, copy image, or copy link',
       toastCopied: 'Quote copied to clipboard',
@@ -693,7 +697,7 @@
       .map((item) => String(item || '').trim())
       .filter(Boolean)
       .slice(0, 4);
-    const tagsLineText = tags.map((tag) => `#${tag}`).join('   ');
+    const tagsLineText = tags.map((tag) => `#${tag}`).join(' · ');
     ctx.font = `400 13.5px ${fontStack}`;
     const tagLines = tagsLineText
       ? wrapTextLines(ctx, tagsLineText, contentW, { maxLines: 1 })
@@ -1050,6 +1054,18 @@
       '      <span data-quote-label="copyText"></span>',
       '    </button>',
       '  </div>',
+      '  <div class="quote-card-quick-links" data-quote-modal-quick-links hidden>',
+      '    <button type="button" class="quote-card-quick-btn" data-quote-modal-action="native-link" hidden>',
+      '      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>',
+      '      <span data-quote-label="systemShareLink"></span>',
+      '    </button>',
+      '    <a class="quote-card-quick-btn" data-quote-modal-social="x" target="_blank" rel="noopener noreferrer" aria-label="Share on X" title="Share on X">',
+      '      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+      '    </a>',
+      '    <a class="quote-card-quick-btn" data-quote-modal-social="weibo" target="_blank" rel="noopener noreferrer">',
+      '      <span data-quote-label="shareWeibo"></span>',
+      '    </a>',
+      '  </div>',
       '</div>',
     ].join('');
 
@@ -1096,6 +1112,19 @@
     const copyImgBtn = modal.querySelector('[data-quote-modal-action="copy-image"]');
     const copyActionBtn = modal.querySelector('[data-quote-modal-action="copy"]');
     const copyActionLabelEl = copyActionBtn?.querySelector('[data-quote-label]');
+    const quickLinksEl = modal.querySelector('[data-quote-modal-quick-links]');
+    const modalNativeLinkBtn = modal.querySelector('[data-quote-modal-action="native-link"]');
+    const modalXLink = modal.querySelector('[data-quote-modal-social="x"]');
+    const modalWeiboLink = modal.querySelector('[data-quote-modal-social="weibo"]');
+
+    const encodedShareUrl = encodeURIComponent(meta.url || '');
+    const encodedShareTitle = encodeURIComponent(meta.title || '');
+    if (modalXLink && meta.url) {
+      modalXLink.href = `https://x.com/intent/tweet?text=${encodedShareTitle}&url=${encodedShareUrl}`;
+    }
+    if (modalWeiboLink && meta.url) {
+      modalWeiboLink.href = `https://service.weibo.com/share/share.php?title=${encodedShareTitle}&url=${encodedShareUrl}`;
+    }
 
     const FileCtor = window.File || globalThis.File;
     const ClipboardItemCtor = window.ClipboardItem || globalThis.ClipboardItem;
@@ -1124,8 +1153,9 @@
       }
     }
 
-    // Reveal native system share buttons on article share bars when Web Share API is available
+    // Reveal native system share buttons when Web Share API is available
     if (supportsNativeShare) {
+      if (modalNativeLinkBtn) modalNativeLinkBtn.removeAttribute('hidden');
       for (const btn of document.querySelectorAll('[data-article-share-action="native"]')) {
         btn.removeAttribute('hidden');
       }
@@ -1174,6 +1204,13 @@
       }
       if (copyActionLabelEl) {
         copyActionLabelEl.setAttribute('data-quote-label', modalMode === 'article' ? 'copyLink' : 'copyText');
+      }
+      if (quickLinksEl) {
+        if (modalMode === 'article') {
+          quickLinksEl.removeAttribute('hidden');
+        } else {
+          quickLinksEl.setAttribute('hidden', 'hidden');
+        }
       }
       if (previewImg) {
         previewImg.alt = modalMode === 'article' ? 'Article Share Card' : 'Quote Share Card';
@@ -1521,6 +1558,11 @@
       const lang = resolveLang(document);
       const baseSlug = meta.slug || (modalMode === 'article' ? 'article' : 'quote');
       const filename = `${baseSlug}-${currentTheme}.png`;
+
+      if (action === 'native-link') {
+        await nativeShareArticle();
+        return;
+      }
 
       if (action === 'copy') {
         if (modalMode === 'article') {

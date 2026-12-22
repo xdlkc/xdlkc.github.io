@@ -71,34 +71,16 @@
   </div>
 
   <header class="article-hero">
-    <p class="tag">
-      <% if (postOrigin.isRepost && primaryCategoryName !== '转载') { %>
-        <span class="post-kind-pill post-kind-pill--repost" data-i18n-key="post.kind.repost">Repost</span>
-        <span class="article-meta-sep" aria-hidden="true">·</span>
-      <% } %>
-      <% if (primaryCategoryUrl) { %>
-        <a class="tag-link" href="<%- primaryCategoryUrl %>"><%= primaryCategoryName || 'ARTICLES' %></a>
-      <% } else { %>
-        <%= primaryCategoryName || 'ARTICLES' %>
-      <% } %>
-    </p>
-    <h1><%= page.title %></h1>
-    <% const updatedLabelRaw = typeof updated_label === 'function' ? updated_label() : ''; %>
-    <% const updatedDateStr = updatedLabelRaw ? updatedLabelRaw.replace(/^更新于\s*/, '').trim() : ''; %>
-    <div class="article-meta-row">
-      <p class="article-meta">
-        <% if (postOrigin.hasExternalAuthor) { %>
-          <span class="article-meta-author"><span data-i18n-key="post.originalAuthor">Author</span> <%= postOrigin.rawAuthor %></span>
+    <div class="article-hero-eyebrow">
+      <p class="tag">
+        <% if (postOrigin.isRepost && primaryCategoryName !== '转载') { %>
+          <span class="post-kind-pill post-kind-pill--repost" data-i18n-key="post.kind.repost">Repost</span>
           <span class="article-meta-sep" aria-hidden="true">·</span>
         <% } %>
-        <span class="article-meta-published"><span data-i18n-key="post.published">Published</span> <time class="article-meta-date" datetime="<%= date(page.date, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= date(page.date, 'YYYY-MM-DD') %></time></span>
-        <span class="article-meta-sep" aria-hidden="true">·</span>
-        <span class="article-meta-word-count"><span data-i18n-key="post.words">Words</span> <%= shareWords %></span>
-        <span class="article-meta-sep" aria-hidden="true">·</span>
-        <span class="article-meta-reading-time"><span data-i18n-key="post.reading">Reading</span> <%= shareReadingMinutes %> <span data-i18n-key="post.min">min</span></span>
-        <% if (updatedDateStr) { %>
-          <span class="article-meta-sep" aria-hidden="true">·</span>
-          <span class="article-meta-updated"><span data-i18n-key="post.updated">Updated</span> <time class="article-meta-updated-date" datetime="<%= date(page.updated, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= updatedDateStr %></time></span>
+        <% if (primaryCategoryUrl) { %>
+          <a class="tag-link" href="<%- primaryCategoryUrl %>"><%= primaryCategoryName || 'ARTICLES' %></a>
+        <% } else { %>
+          <%= primaryCategoryName || 'ARTICLES' %>
         <% } %>
       </p>
       <div class="article-hero-share" data-article-share-bar="hero" aria-label="Share article">
@@ -108,20 +90,29 @@
           data-article-share-action="card"
           aria-label="Share article"
         >
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
           <span data-i18n-key="post.share">Share</span>
-        </button>
-        <button
-          type="button"
-          class="article-hero-share-btn"
-          data-article-share-action="copy-link"
-          aria-label="Copy article link"
-        >
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          <span data-i18n-key="post.copyLink">Copy Link</span>
         </button>
       </div>
     </div>
+    <h1><%= page.title %></h1>
+    <% const updatedLabelRaw = typeof updated_label === 'function' ? updated_label() : ''; %>
+    <% const updatedDateStr = updatedLabelRaw ? updatedLabelRaw.replace(/^更新于\s*/, '').trim() : ''; %>
+    <p class="article-meta">
+      <% if (postOrigin.hasExternalAuthor) { %>
+        <span class="article-meta-author"><span data-i18n-key="post.originalAuthor">Author</span> <%= postOrigin.rawAuthor %></span>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+      <% } %>
+      <span class="article-meta-published"><span data-i18n-key="post.published">Published</span> <time class="article-meta-date" datetime="<%= date(page.date, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= date(page.date, 'YYYY-MM-DD') %></time></span>
+      <span class="article-meta-sep" aria-hidden="true">·</span>
+      <span class="article-meta-word-count"><span data-i18n-key="post.words">Words</span> <%= shareWords %></span>
+      <span class="article-meta-sep" aria-hidden="true">·</span>
+      <span class="article-meta-reading-time"><span data-i18n-key="post.reading">Reading</span> <%= shareReadingMinutes %> <span data-i18n-key="post.min">min</span></span>
+      <% if (updatedDateStr) { %>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+        <span class="article-meta-updated"><span data-i18n-key="post.updated">Updated</span> <time class="article-meta-updated-date" datetime="<%= date(page.updated, 'YYYY-MM-DDTHH:mm:ssZ') %>"><%= updatedDateStr %></time></span>
+      <% } %>
+    </p>
     <%- partial('_partial/post-audio-player') %>
   </header>
 
@@ -230,15 +221,15 @@
             <span data-i18n-key="post.shareSystem">System Share</span>
           </button>
           <a
-            class="article-share-action-btn"
+            class="article-share-action-btn article-share-action-btn--icon"
             href="<%= shareXUrl %>"
             target="_blank"
             rel="noopener noreferrer"
             data-article-share-action="x"
             aria-label="Share on X"
+            title="Share on X"
           >
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            <span>X</span>
           </a>
           <a
             class="article-share-action-btn"
@@ -427,7 +418,7 @@
 <script src="<%- url_for('/js/article-title-double-click-copy.js') %>" defer></script>
 <script src="<%- url_for('/js/relative-time-display.js') %>" defer></script>
 <script src="<%- url_for('/js/post-audio-player.js?v=20261101c') %>" defer></script>
-<script src="<%- url_for('/js/quote-share-card.js?v=20261222e') %>" defer></script>
+<script src="<%- url_for('/js/quote-share-card.js?v=20261222f') %>" defer></script>
 <% if (page.deepseek_explorer) { %>
 <script src="<%- url_for('/js/deepseek-harness-explorer.js') %>" defer></script>
 <% } %>

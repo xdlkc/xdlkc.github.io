@@ -482,13 +482,15 @@ test('article hero and footer share bars open article card modal, copy link, and
   const nativeBtn = document.querySelector('[data-article-share-action="native"]');
   assert.equal(nativeBtn.hidden, false);
 
-  // Clicking hero "分享" opens modal in article mode
+  // Clicking hero "分享" opens modal in article mode with quick-links row visible
   document.querySelector('[data-article-share-bar="hero"] [data-article-share-action="card"]').click();
   const modal = document.querySelector('[data-quote-card-modal]');
   assert.equal(modal.hidden, false);
   assert.equal(controller.getModalMode(), 'article');
   assert.equal(modal.querySelector('.quote-card-sheet-title').textContent, '文章分享卡片');
   assert.equal(modal.querySelector('[data-quote-modal-action="copy"]').textContent.trim(), '复制链接');
+  assert.equal(modal.querySelector('[data-quote-modal-quick-links]').hidden, false);
+  assert.equal(modal.querySelector('[data-quote-modal-action="native-link"]').hidden, false);
 
   // Clicking modal "复制链接" copies article URL
   modal.querySelector('[data-quote-modal-action="copy"]').click();
@@ -507,18 +509,19 @@ test('article hero and footer share bars open article card modal, copy link, and
     url: 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/',
   });
 
-  // Clicking hero "复制链接" copies URL and applies .is-copied state
+  // Clicking footer "复制链接" copies URL and applies .is-copied state
   copiedText = '';
-  const heroCopyBtn = document.querySelector('[data-article-share-bar="hero"] [data-article-share-action="copy-link"]');
-  heroCopyBtn.click();
+  const footerCopyBtn = document.querySelector('[data-article-share-bar="footer"] [data-article-share-action="copy-link"]');
+  footerCopyBtn.click();
   await new Promise((r) => setTimeout(r, 10));
   assert.equal(copiedText, 'https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
-  assert.equal(heroCopyBtn.classList.contains('is-copied'), true);
+  assert.equal(footerCopyBtn.classList.contains('is-copied'), true);
 
-  // Opening a quote card afterward switches modal back to quote mode
+  // Opening a quote card afterward switches modal back to quote mode and hides article quick-links
   controller.openCardModal('生产力红利变成裁员还是假期取决于系统与时间归谁所有。');
   assert.equal(controller.getModalMode(), 'quote');
   assert.equal(modal.querySelector('.quote-card-sheet-title').textContent, '金句分享卡片');
   assert.equal(modal.querySelector('[data-quote-modal-action="copy"]').textContent.trim(), '复制文字');
+  assert.equal(modal.querySelector('[data-quote-modal-quick-links]').hidden, true);
 });
 

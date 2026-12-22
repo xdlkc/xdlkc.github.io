@@ -49,8 +49,8 @@
     <link rel="stylesheet" href="<%- url_for('/css/deepseek-harness.css') %>" />
   <% } %>
   <link rel="stylesheet" href="<%- url_for('/css/journal.css') %>" />
-  <link rel="stylesheet" href="<%- url_for('/css/journal-pages.css') %>" />
-  <link rel="stylesheet" href="<%- url_for('/css/print.css') %>" media="print" />
+  <link rel="stylesheet" href="<%- url_for('/css/journal-pages.css?v=20261222f') %>" />
+  <link rel="stylesheet" href="<%- url_for('/css/print.css?v=20261222f') %>" media="print" />
   <script>
     // Apply language as early as possible.
     // Modes: en | zh
@@ -119,7 +119,7 @@
   <% if (!is_home() || page.current > 1) { %>
     <div class="page-column journal-end"><%- partial('_partial/footer', { utilities: true }) %></div>
   <% } %>
-  <script src="<%- url_for('/js/lang-toggle.js') %>" defer></script>
+  <script src="<%- url_for('/js/lang-toggle.js?v=20261222f') %>" defer></script>
   <script src="<%- url_for('/js/theme-toggle.js') %>" defer></script>
   <script src="<%- url_for('/js/back-to-top.js') %>" defer></script>
   <script src="<%- url_for('/js/code-copy.js') %>" defer></script>

@@ -440,7 +440,7 @@
 
     document.querySelectorAll('[data-i18n-key]').forEach((el) => {
       const key = el.getAttribute('data-i18n-key');
-      if (!key) return;
+      if (!key || !Object.prototype.hasOwnProperty.call(DICT, key)) return;
       const value = t(key, mode);
       el.textContent = value;
     });
