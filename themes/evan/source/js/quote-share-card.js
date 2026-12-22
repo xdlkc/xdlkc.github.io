@@ -74,12 +74,13 @@
     minimal: {
       id: 'minimal',
       outerBg: '#ffffff',
-      outerPad: 0,
+      outerPad: 36,
+      frameless: true,
       cardBg: '#ffffff',
-      cardBorder: '#eaeaea',
+      cardBorder: 'transparent',
       topRule: '#111111',
       shortTopRule: true,
-      quoteMark: '#ececec',
+      quoteMark: '#ebebeb',
       kicker: '#8a8a8a',
       ink: '#111111',
       secondary: '#525252',
@@ -442,11 +443,11 @@
     const info = buildAttributionMeta(meta, clippedQuote);
 
     const logicalWidth = 720;
-    const outerPad = theme.outerPad;
+    const outerPad = 36;
     const cardX = outerPad;
     const cardY = outerPad;
     const cardW = logicalWidth - outerPad * 2;
-    const innerPadX = outerPad === 0 ? 56 : 48;
+    const innerPadX = 48;
     const contentX = cardX + innerPadX;
     const contentW = cardW - innerPadX * 2;
 
@@ -505,27 +506,24 @@
     ctx.fillRect(0, 0, logicalWidth, logicalHeight);
 
     // 2. Inner Journal card surface
-    if (outerPad > 0) {
+    if (!theme.frameless) {
       ctx.fillStyle = theme.cardBg;
       ctx.fillRect(cardX, cardY, cardW, cardH);
       ctx.lineWidth = 1;
       ctx.strokeStyle = theme.cardBorder;
       ctx.strokeRect(cardX + 0.5, cardY + 0.5, cardW - 1, cardH - 1);
-    } else {
-      ctx.fillStyle = theme.cardBg;
-      ctx.fillRect(0, 0, logicalWidth, logicalHeight);
     }
 
     // 3. Top editorial rule
     ctx.fillStyle = theme.topRule;
     if (theme.shortTopRule) {
-      ctx.fillRect(contentX, cardY + 42, 44, 3);
+      ctx.fillRect(contentX, cardY + 24, 44, 3);
     } else {
       ctx.fillRect(cardX, cardY, cardW, 4);
     }
 
     // 4. Kicker & decorative opening quote mark
-    const kickerY = theme.shortTopRule ? cardY + 72 : cardY + 52;
+    const kickerY = cardY + 52;
     ctx.font = `600 12px ${fontStack}`;
     ctx.fillStyle = theme.kicker;
     ctx.textBaseline = 'alphabetic';

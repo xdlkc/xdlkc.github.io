@@ -122,8 +122,9 @@ test('wrapTextLines keeps English tokens intact and avoids leading closing punct
   assert.ok(joined.includes('AlphaEvolve'));
 });
 
-test('renderQuoteCardCanvas renders 2x Retina poster across paper, ink, and minimal themes', () => {
+test('renderQuoteCardCanvas renders identical 2x Retina dimensions across paper, ink, and minimal themes', () => {
   const qr = encodeQrMatrix('https://xdlkc.github.io/2026/12/21/when-intelligence-is-no-longer-scarce/');
+  const sizes = [];
   for (const themeId of ['paper', 'ink', 'minimal']) {
     const mockCanvas = createMockCanvas();
     QuoteShareCard.renderQuoteCardCanvas({
@@ -142,12 +143,14 @@ test('renderQuoteCardCanvas renders 2x Retina poster across paper, ink, and mini
     });
 
     assert.equal(mockCanvas.width, 1440);
-    assert.ok(mockCanvas.height >= 750, `Expected height >= 750, got ${mockCanvas.height}`);
+    assert.ok(mockCanvas.height >= 900, `Expected height >= 900, got ${mockCanvas.height}`);
+    sizes.push(`${mockCanvas.width}x${mockCanvas.height}`);
     const fillTexts = mockCanvas.ops.filter((op) => op[0] === 'fillText').map((op) => op[1]);
     assert.ok(fillTexts.some((t) => t.includes('当智能不再稀缺')));
     assert.ok(fillTexts.some((t) => t.includes('Evan Zhang')));
     assert.ok(fillTexts.some((t) => t.includes('xdlkc.github.io')));
   }
+  assert.equal(new Set(sizes).size, 1, `All themes must share identical dimensions, got ${sizes.join(', ')}`);
 });
 
 test('mobile interaction docks toolbar as bottom pill and opens 3-theme switchable card modal', async () => {
