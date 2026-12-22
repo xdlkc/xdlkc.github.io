@@ -10,6 +10,9 @@ tags:
   - AI
 categories:
   - 翻译
+audio: /uploads/boris-cherny-software-singularity/audio.mp3
+audio_mode: podcast
+audio_duration: "06:21"
 ---
 
 中文翻译｜原作者 [Boris Cherny](https://borischerny.com/)
