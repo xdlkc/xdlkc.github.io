@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "usdToCny": 7.25,
   "priceSource": "OpenRouter Live API",
   "priceSourceUrl": "https://openrouter.ai/api/v1/models",
@@ -340,9 +340,9 @@
       "releaseDate": "2026-11-04",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.2298,
-        "output": 8.991,
-        "cacheRead": 0.1721
+        "input": 0.3,
+        "output": 8,
+        "cacheRead": 0.15
       },
       "aliases": [
         "kimi-k3.1-pro",
@@ -593,9 +593,9 @@
       "releaseDate": "2026-10-12",
       "contextLength": 1048576,
       "pricingUsd": {
-        "input": 0.11,
-        "output": 0.6,
-        "cacheRead": 0.02
+        "input": 0.075,
+        "output": 0.25,
+        "cacheRead": 0.015
       },
       "aliases": [
         "z-ai/glm-5.3-flash",
