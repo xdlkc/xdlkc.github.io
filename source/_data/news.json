@@ -35,6 +35,41 @@
     "contentHtml": "<p>A $2.1 trillion debt maturity wall is looming for the weakest borrowers.</p>"
   },
   {
+    "id": "aihot-20261223-simon-willison-7add076b",
+    "title": "Claude Code 团队创始人 Boris Cherny：Anthropic 近 100% 合并代码已由 Claude 编写",
+    "originalTitle": "Quoting Boris Cherny",
+    "summary": "Claude Code 团队创始人 Boris Cherny 表示，Anthropic 内部合并的代码如今近乎 100% 由 Claude 编写，他本人已超过一年没有手写过一行代码。他称 Claude Code 于 2025 年 2 月发布时，Claude 仅承担 Anthropic 低个位数百分比的代码，15 个月后这一比例已超过 80%。由于迭代不断提速，团队路线图的完成周期从最初的 4-6 个月缩至 1 个月，现已放弃长期路线图规划，转而专注改进迭代与决策流程。",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-23T10:29:47.000Z",
+    "fetchedAt": "2026-12-23T11:01:10.203Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 编程",
+      "行业动态",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Claude Code",
+      "Anthropic",
+      "AI 编程",
+      "Boris Cherny"
+    ],
+    "context": "该表态出自 Cherny《We are entering the software singularity》一文，由 Simon Willison 转引，是关于 AI 编程渗透速度的罕见一手数据。",
+    "contentHtml": "<p>23rd December 2026</p><blockquote><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>\n<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote><p>— <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Boris Cherny</a>, <span>We are entering the software singularity</span></p>",
+    "author": "Simon Willison",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>2026年12月23日</p><blockquote><p>当 Claude Code 于 2025 年 2 月发布时，Claude 编写的代码在 Anthropic 合并的代码中只占很低的个位数百分比。十五个月后，这一比例超过了 80%。如今已接近 <a href=\"https://simonwillison.net/%22https://www.youtube.com/watch?v=Ghu6Od2nCuA\\%22\">100%</a>，而我已经一年多没有手写过一行代码了。[...]</p>\\n<p>当我创立 Claude Code 团队时，我们会制定为期六个月的路线图，用来规划产品的发展方向。我们的第一份路线图花了 4-6 个月才完成；下一份用了 2-3 个月；再下一份只用了 1 个月；此后我们放弃了长期路线图规划，转而专注于改进迭代以及确定下一步该开发什么的<em>流程</em>。</p></blockquote><p>— <a href=\"https://simonwillison.net/%22https://borischerny.com/ai/2026/12/21/software-singularity.html/%22\">Boris Cherny</a>，《<span>我们正在进入软件奇点</span>》</p><p>\"]}</p>"
+  },
+  {
     "id": "aihot-20261223-sina-finance-2045d4a1",
     "title": "阿联酋王室在民主党调查前退出特朗普家族加密公司",
     "summary": "当地时间12月23日，阿联酋国家安全顾问塔农·本·扎耶德·阿勒纳哈扬旗下实体宣布，已出售所持特朗普家族加密货币公司World Liberty的股份。阿联酋王室资本此前入股该特朗普家族加密项目，此次退出发生在民主党相关调查之前。",
@@ -1185,6 +1220,39 @@
     ],
     "context": "中东局势与霍尔木兹海峡航运安全牵动欧洲天然气供应预期，气价短期波动加大。",
     "contentHtml": "<p>European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran. Meanwhile, concerns around disruptions to gas supplies continue as two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday. Bloomberg's Tom Mackenzie and Anna Edwards discuss.  (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "aihot-20261223-hacker-news-top-8591cbbf",
+    "title": "HN 用户吐槽 Claude 过度限制使用，宣布弃用并转向开源权重模型",
+    "originalTitle": "Tell HN: Claude Is Stopping My Everything",
+    "author": "cik",
+    "summary": "一位 Hacker News 用户发帖称，Claude 如今不允许他对自己开发的协议和板卡进行模糊测试，决定弃用 Claude 并开始探索开源权重模型。他自述作为用户和 past investor 对这一方向感到不满，并征集社区里类似的使用受挫经历。",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-23T08:07:08.000Z",
+    "fetchedAt": "2026-12-23T11:01:10.203Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "AI 工具",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Claude",
+      "Hacker News",
+      "开源权重模型",
+      "用户反馈"
+    ],
+    "context": "帖子反映部分重度用户对 Claude 限制策略的不满情绪，转向开源权重模型的动向值得关注。"
   },
   {
     "id": "aihot-20261223-latent-space-0fe68ac3",
@@ -4482,40 +4550,6 @@
     "contentHtml": "<p><img width=\"1344\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out.</p>\n<p>The article <a href=\"https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/\">Amazon opens its product catalog to AI assistant Instinct</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   },
   {
-    "id": "aihot-20261222-the-decoder-87314b1d",
-    "title": "月之暗面 Kimi K3.2 Flash 基准成绩追平 Pro 版，但 token 消耗高出许多",
-    "originalTitle": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-    "author": "Matthias Bastian",
-    "summary": "月之暗面的 Kimi K3.2 Flash 在 Intelligence Index 上得分 43，追平自家 Pro 版模型。其输入 token 定价为每百万 0.30 美元，价格十分低廉。但 Flash 每个任务平均生成 27.7 万个输出 token，高消耗抵消了大部分成本优势。",
-    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-22T14:12:59.000Z",
-    "fetchedAt": "2026-12-22T14:34:52.132Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "大模型",
-      "模型评测",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Kimi K3.2 Flash",
-      "月之暗面",
-      "基准测试",
-      "定价"
-    ],
-    "context": "低价输入与高输出 token 消耗的对比，为评估该模型实际使用成本提供了关键参考。",
-    "contentHtml": "<p><strong>Kimi K3.2 Flash is Moonshot's first small AI model designed to handle everyday tasks quickly and cheaply.</strong></p><p><a href=\"https://x.com/Kimi_Moonshot\">Moonshot</a> has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost. The Chinese company says users have been asking for a cheaper alternative since Kimi K3 launched.</p><p>Moonshot is tempering expectations about Flash's performance on the toughest tasks. The company says Kimi K3.1 Pro still has the edge on more demanding work, and Flash continues to trail other leading models. K3.2 Flash has a one-million-token context window and can process text, images, and video but responds only in text.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/kimi_k3_flash.webp\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/kimi_k3_flash.webp\" alt=\"Benchmark table comparing Kimi K3.2 Flash with four rival models on coding, agentic, and reasoning tests, with the top scores highlighted in color.\" width=\"1600\" height=\"2357\"></a><figcaption>Kimi K3.2 Flash goes head-to-head with Deepseek V4.1-Flash-1214, MiniMax M4, GPT 6.2 Sol, and Claude Opus 5.5 on coding, agentic, reasoning, and knowledge tests. Blue highlights mark wins for K3.2 Flash, while gray highlights mark wins for its rivals. | Image: Moonshot</figcaption></figure><h2>High benchmark scores come with higher token usage</h2><p><a href=\"https://x.com/ArtificialAnlys/status/2135204301094150176\">According to Artificial Analysis on X</a>, Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro. That puts it on par with MiniMax M4 (43 points at the Max setting) and five points ahead of Deepseek V4.1 Flash 1214 (38 points at Max). Flash and Pro earned identical scores, yet Moonshot still recommends Pro for demanding tasks. That probably says something about the limits of benchmarks.</p><p>Moonshot recommends K3.2 Flash for high-volume tasks like document processing, information extraction, and classification, as well as applications where speed matters, like real-time assistants and browser automation. For agentic workflows, the company envisions K3.1 Pro breaking tasks down, planning the work, and checking the results. Multiple instances of Flash would work in parallel as subagents, exploring codebases, making changes, or running tests.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/artificial_analysis_kimi_flash.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/artificial_analysis_kimi_flash.png\" alt=\"\" width=\"2048\" height=\"861\"></a><figcaption>Kimi K3.2 Flash scores 43 points on the Artificial Analysis Intelligence Index v5.1, tying Kimi K3.1 Pro and MiniMax-M4. An arrow points from the Pro model to the new Flash model. | <span>Image: Artificial Analysis</span></figcaption></figure><p>On AA-Briefcase's multistep office and research tasks, K3.2 Flash earned an Elo rating of 1,747, <a href=\"https://x.com/ArtificialAnlys/status/2135204303707246881\">according to Artificial Analysis</a>. That's just shy of GPT-6.3 Astra's 1,750. Flash also scored 49 percent on GDP.pdf and outperformed its predecessor on physics and coding benchmarks. Its FrontierPhysics score doubled to 10 percent, while its FrontierCode-AA 2.0 score climbed five percentage points to 30 percent.</p><p>The catch: K3.2 Flash generates <a href=\"https://x.com/ArtificialAnlys/status/2135204308128006382\">an average of 277,000 output tokens per task</a>. That's 3.4 times as many as K3.1 Pro and one of the highest averages of any model in the Intelligence Index v5.1.</p><p>That takes some of the shine off the low prices Moonshot announced for <a href=\"https://platform.kimi.ai/\">API access</a>. The company plans to charge $0.30 per million input tokens and $1.20 per million output tokens. Cached input will cost $0.006 per million tokens, 98 percent less than uncached input, according to Moonshot. On demanding tasks, Flash's appetite for tokens could eat into those savings considerably.</p><p><a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">Moonshot acknowledges</a> that the model tends to write longer answers than necessary. Ask for a sentence and you might get an essay. Moonshot recommends specifying the desired length or format in the prompt. At its highest reasoning setting, \"Max,\" the model also tends to overthink things. And there's another caveat: \"K3.2 Flash may occasionally explore files or directories outside the scope of a task.\"</p><p>Beyond setting clear rules in the prompt, Moonshot recommends safeguards like sandboxed environments, restricted directory permissions, or manual approvals. But no AI model follows instructions perfectly. If a model might access files it has no business reading, simply asking it not to is hardly an adequate safeguard, especially in a corporate environment.</p><h2>Availability</h2><p>K3.2 Flash is rolling out now on <a href=\"https://www.kimi.ai/\">Kimi.ai</a>, in the mobile apps for iOS, Android, and HarmonyOS, and in the <a href=\"https://www.kimi.ai/products/kimi-work\">Kimi Work</a> desktop app for Windows and macOS. It's also coming to the <a href=\"https://www.kimi.ai/code\">Kimi Code</a> development environment, where users can select it with the <code>/model</code> command. Moonshot says it could take up to 12 hours for everyone to get access.</p><p>Moonshot plans to offer access through the <a href=\"https://platform.kimi.ai/\">Kimi API platform</a> and release the model's weights in the coming weeks. The company says it will announce the license when it releases the weights.</p>"
-  },
-  {
     "id": "aihot-20261222-hacker-news-top-777378a4",
     "title": "子宫内膜异位症：一种类癌现象",
     "originalTitle": "Endometriosis: A Cancer-Like Phenomenon",
@@ -4917,37 +4951,5 @@
       "Hacker News"
     ],
     "context": "苹果官方出手容器领域，项目直接挂在其 GitHub 组织下，是观察苹果容器技术路线的直接入口。"
-  },
-  {
-    "id": "aihot-20261221-hacker-news-top-6b0d4a2d",
-    "title": "Opus 5.6 写不出 tokenizer",
-    "originalTitle": "Opus 5.6 can't write a tokenizer",
-    "author": "ubutler",
-    "summary": "有用户在 Hacker News 分享对话记录，称 Opus 5.6 无法写出 tokenizer，帖子获得 140 points 和 30 条评论。该说法附一条 claude.ai 对话分享链接，失败的具体细节未在帖子正文中给出。",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-21T23:34:20.000Z",
-    "fetchedAt": "2026-12-22T00:10:56.539Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "研发效能",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Opus 5.6",
-      "tokenizer",
-      "Hacker News",
-      "模型能力"
-    ],
-    "context": "该帖登上 Hacker News 热榜，引发社区对前沿模型基础编码能力的讨论。"
   }
 ]
