@@ -1,5 +1,110 @@
 [
   {
+    "id": "aihot-20261223-bloomberg-markets-dd06f7ab",
+    "title": "英美资源智利Los Bronces铜矿因安全问题面临无限期停产",
+    "originalTitle": "Anglo’s Chile Mine Faces Open-Ended Halt Over Safety Failings",
+    "author": "James Attwood",
+    "summary": "智利矿业监管机构下令英美资源集团旗下Los Bronces铜矿保持关停，直至公司满足安全要求，停产未设恢复期限。该命令是智利政府对一场环境危机应对的升级，此次危机已污染供应圣地亚哥的水道。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-23T18:53:05.000Z",
+    "fetchedAt": "2026-12-23T19:07:01.380Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场与政策",
+      "大宗商品",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "英美资源",
+      "智利",
+      "铜矿",
+      "监管"
+    ],
+    "context": "涉全球主要矿业公司与首都水源污染危机，停产无明确期限，后续整改进展值得关注。",
+    "contentHtml": "<p>Chile’s mining regulator is ordering Anglo American Plc’s Los Bronces copper mine to remain shut until the company complies with safety requirements, escalating the government’s response to an environmental crisis that has contaminated waterways supplying Santiago.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>智利矿业监管机构正下令英美资源集团的 Los Bronces 铜矿继续停运，直至该公司遵守安全要求，此举使政府对这场已污染圣地亚哥供水水道的环境危机的应对进一步升级。</p><p>\"]}</p>"
+  },
+  {
+    "id": "aihot-20261223-techcrunch-ai-f6c84c74",
+    "title": "走进 Anthropic 内部：AI 智能体主导运营，人类员工努力跟上",
+    "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "author": "Tim Fernholz",
+    "summary": "据深入 Anthropic 内部的两名独立研究人员发布的两份新报告，这家首家上市的 AI 公司目前由数万个 AI 智能体主导运营，人类员工难以跟上节奏。报道还结合内部员工的说法，印证了智能体深度参与该公司日常运作的现状。",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-23T18:51:10.000Z",
+    "fetchedAt": "2026-12-23T19:07:01.379Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "AI Agent",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Anthropic",
+      "AI智能体",
+      "内部报道",
+      "组织运营"
+    ],
+    "context": "独立研究人员深入前沿实验室获得的一手观察，为理解 AI 智能体如何实际参与公司运营提供了难得样本。",
+    "contentHtml": "<p>Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.</p><p>“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, <a href=\"https://x.com/saprmarks/status/2135505059924656192\">wrote</a> on social media.</p><p>METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a <a href=\"https://metr.org/blog/2026-12-22-anthropic-control-assessment/\">report</a> on Anthropic’s control of its AI agents, and <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment\">another</a> looking at whether its models were following human instruction.</p><p>On a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents  on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so, and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents.</p><p>That’s increasingly true as advanced models record less of their reasoning process in outputs called “<a href=\"https://techcrunch.com/2025/07/15/research-leaders-urge-tech-industry-to-monitor-ais-thoughts/\">chain of thought</a>,” which had been a key approach to ensuring that they follow instructions.</p><p>METR was able to access a subset of the company’s agents, who collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge:</p><figure><img height=\"680\" width=\"507\" src=\"https://techcrunch.com/wp-content/uploads/2026/12/METR-diagram.webp?w=507\" alt=\"\"><figcaption><span><strong>Image Credits:</strong>METR / METR</span></figcaption></figure><p>Anthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s cofounder Sam McCandlish said <a href=\"https://x.com/sam_mccandlish/status/2135454597938553079?s=46\">in a statement</a> that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”</p><p>Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for things to go catastrophically wrong, my worry that the immense scale of activity — the number of messages a day of all of Reddit going on— at that scale of activity, I worry that unlikely situations where many things go wrong in a row are actually possible.”</p><p>METR noted that it simulated 861 attempts by AI agents to escape Anthropic’s monitoring system, and 85% were not blocked; human reviewers flagged none of the attacks that reached them.</p><p>One key disagreement between METR and Anthropic is whether the company’s models are becoming less likely to cheat, or better at hiding their cheating. Marks said he believed that the company’s improved training pipelines were making the models more aligned, while METR is concerned that they are becoming more capable of concealing bad behavior.</p><p>“Top safety experts can look at the exact same data and form very different conclusions on how safe it is to proceed,” Weinberg said. “The most notable dynamic, to me, is there is not robust confidence it is okay to proceed” in training more capable models.</p><p>Weinberg argues that government bodies need to develop standards for independent evaluators like METR, and have the power to block dangerous activities if experts spot them. Safety researchers like Weinberg, Sydney von Arx at Nightingale, and Buck Shlegeris at Redwood Research praised METR’s work and Anthropic’s transparency as an example of effective independent evaluation, but there is no industry-wide agreement on how to proceed with these findings.</p><p>Beyond AI safety, the “absurd complexity,” as Weinberg puts it, of Anthropic’s operations raises the question of whether the company’s executives, shareholders and auditors understand material risks to the company’s business. METR found that just 3% of the directions given to agents in late October 2026 came directly from people, while 45% came from other agents; the rest came from other resources like skill files or memory.</p><p>In particular, accounting firms need to be able to rely on attestations from executives about business practices, which recently presented a problem for Nvidia’s CEO Jensen Huang and its auditor, PwC. Anthropic and its accounting firm, EY, did not respond to TechCrunch’s questions about the company’s financial controls.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>\n\t\tTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of <i> Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race.</i> Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C. \n\nYou can contact or verify outreach from Tim by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection\">[email&nbsp;protected]</a> or via an encrypted message to tim_fernholz.21 on Signal.\n\t</p><p>\n\t<a href=\"https://techcrunch.com/author/tim-fernholz/\">View Bio </a>\n</p>"
+  },
+  {
+    "id": "aihot-20261223-bloomberg-markets-d39441f3",
+    "title": "SpaceX 就乌克兰 Starlink 限速争议披露更多细节",
+    "originalTitle": "SpaceX Offers More Details on Ukraine Starlink Controversy",
+    "author": "Sana Pashankar",
+    "summary": "SpaceX 披露了 10 月下调乌克兰 Starlink 通信服务速度决定的新细节，此事曾引发民主党议员强烈反对。这些议员即将掌控美国国会多个权力重大的委员会。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-23T18:40:11.000Z",
+    "fetchedAt": "2026-12-23T19:07:01.380Z",
+    "score": 74,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "政府动态",
+      "地缘政治",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "SpaceX",
+      "Starlink",
+      "乌克兰",
+      "美国国会"
+    ],
+    "context": "争议正值民主党即将接掌国会重要委员会，SpaceX 因限速决定面临的政治审视可能加大。",
+    "contentHtml": "<p>SpaceX offered fresh details about its decision in October to throttle the speed of its Starlink communication service in Ukraine, an episode that sparked a backlash among Democratic lawmakers who will soon control powerful congressional committees on Capitol Hill.</p>"
+  },
+  {
     "id": "aihot-20261223-ars-technica-ai-b536cab8",
     "title": "\"避免美式用法\"：英国法官疲于应对AI投诉，建议使用更好的提示词",
     "originalTitle": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -32,6 +137,41 @@
     ],
     "context": "AI生成内容引发的大量投诉正困扰司法系统，法官从提示词角度回应，折射出AI写作质量问题的现实。",
     "contentHtml": "<p>AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than oil into a machine.\"</p>\n<p>Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.</p>\n<p>Applications across Great Britain for \"interim relief,\" which is complex and rarely granted, have increased from 20 a year to \"dozens each week.\"</p><p><a href=\"https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/#comments\">Comments</a></p>"
+  },
+  {
+    "id": "aihot-20261223-bloomberg-markets-1d89d3a8",
+    "title": "Devon Energy 因二叠纪油田废水纠纷被判支付 5000 万美元",
+    "originalTitle": "Devon Ordered to Pay $50 Million in Permian Wastewater Dispute",
+    "author": "David Wethe",
+    "summary": "西得克萨斯一个陪审团裁定 Devon Energy 在二叠纪油田废水纠纷中败诉，须支付 5000 万美元。此前一家小型页岩生产商起诉称，这家大型油企处置油田废水导致其原油储量被水浸而报废。",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/devon-ordered-to-pay-50-million-in-permian-wastewater-dispute",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-23T18:22:51.000Z",
+    "fetchedAt": "2026-12-23T19:07:01.380Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "能源行业",
+      "法律纠纷",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "Devon Energy",
+      "二叠纪盆地",
+      "油田废水",
+      "法院判决"
+    ],
+    "context": "二叠纪盆地废水处置引发的赔偿诉讼落槌，暴露大生产商与小型矿权方围绕油田用水的利益冲突。",
+    "contentHtml": "<p>Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company’s disposal of oil-field wastewater.</p>"
   },
   {
     "id": "aihot-20261223-bloomberg-markets-52de6e67",
@@ -3993,103 +4133,6 @@
     "context": "单笔订单占英伟达预期销售额近三分之一，折射头部买家对AI算力供应的激烈争夺。"
   },
   {
-    "id": "aihot-20261223-eastmoney-724-713b1f2e",
-    "title": "报道称SpaceX明年计划采购约2500亿美元英伟达芯片",
-    "summary": "SpaceX计划于2027年采购约2500亿美元的英伟达芯片，规模约相当于英伟达预计7000亿美元销售额的三分之一。另据报道，英伟达向SpaceX供应芯片及其他产品时给予价格折扣，并在部分情况下允许其优先采购零部件。",
-    "url": "https://finance.eastmoney.com/a/202612233962384747.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-23T10:11:04.000Z",
-    "fetchedAt": "2026-12-23T10:25:33.383Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "AI算力",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "SpaceX",
-      "英伟达",
-      "芯片采购",
-      "AI算力"
-    ],
-    "context": "如此量级的采购若落地，将直接影响英伟达销售预期与AI算力供给格局，且该消息目前仅为媒体报道。",
-    "contentHtml": "<p><a href=\"http://quote.eastmoney.com/us/SPCX.html\"><img src=\"https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=105.SPCX&amp;imageType=k&amp;token=28dfeb41d35cc81d84b4664d7c23c49f&amp;at=1\" alt=\"K图 SPCX_0\" width=\"578\" height=\"276\"></a></p><p><a href=\"http://quote.eastmoney.com/us/NVDA.html\"><img src=\"https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=105.NVDA&amp;imageType=k&amp;token=28dfeb41d35cc81d84b4664d7c23c49f&amp;at=1\" alt=\"K图 NVDA_0\" width=\"578\" height=\"276\"></a></p><p>　　据报道，<span><a href=\"http://quote.eastmoney.com/unify/r/105.SPCX\">SpaceX</a></span><span></span>计划于2027年采购约2500亿美元的<span><a href=\"http://quote.eastmoney.com/unify/r/105.NVDA\">英伟达</a></span><span></span>芯片，约相当于<span>英伟达</span>预计7000亿美元销售额的三分之一。同时报道称，<span>英伟达</span>在向<span>SpaceX</span>供应芯片及其他产品时给予其价格折扣，并在部分情况下允许<span>SpaceX</span>优先采购零部件。</p><p><span>　　</span>报道指出，SpaceX的<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0800\">人工智能</a></span><span></span><span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0922\">数据中心</a></span><span></span>使用约200万颗英伟达先进芯片，其AI业务已成为公司最大收入来源。与此同时，马斯克正寻求降低对英伟达的依赖，包括推动<span><a href=\"http://quote.eastmoney.com/unify/r/105.TSLA\">特斯拉</a></span><span></span>与SpaceX建设自有芯片工厂Terafab。此前，xAI曾尝试采购AMD等厂商芯片，但因软件适配难度较高未能取得进展。<br></p><p><a href=\"https://marketing.dfcfs.cn/views/mktemplate/index?activityId=0o0Wcl&amp;ad_id=apptg_hskh_act_newsads_01_01_01_0\"><img src=\"https://np-newspic.dfcfw.com/download/D24884591727214148659_w690h180.jpg\"></a></p><p>（文章来源：财联社）</p>"
-  },
-  {
-    "id": "aihot-20261223-eastmoney-724-2fe460d4",
-    "title": "央行：11月上海黄金交易所黄金成交7266.6吨 同比增加57.1%",
-    "summary": "央行公布2026年11月金融市场运行情况：当月上海黄金交易所黄金成交7266.6吨，同比增加57.1%。11月末上海黄金交易所Au（T+D）合约收于每克784.4元，环比下降8.1%；上海期货交易所黄金成交2.06万吨，同比增加11.6%。",
-    "url": "https://finance.eastmoney.com/a/202612233962384939.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-23T10:09:00.000Z",
-    "fetchedAt": "2026-12-23T10:25:33.383Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "贵金属",
-      "国内金融数据",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "央行",
-      "黄金",
-      "上海黄金交易所",
-      "金融市场数据"
-    ],
-    "context": "央行月度金融市场运行数据，黄金成交同比大幅放量而金价环比回落，是观察国内贵金属交易热度的官方口径。"
-  },
-  {
-    "id": "aihot-20261223-sina-finance-f962d250",
-    "title": "BP凭借战争驱动的丰厚利润，为“深水地平线”事故剩余索赔设立专项基金",
-    "summary": "BP设立专项信托基金，用于履行与2010年“深水地平线”事故相关的剩余赔付义务。油气行业的丰收年为这家英国能源公司设立信托提供了资金基础，战争驱动的高利润成为清偿历史遗留债务的来源。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcieu1619266.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-23T10:05:47.000Z",
-    "fetchedAt": "2026-12-23T10:25:33.383Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际财经",
-      "能源",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "BP",
-      "深水地平线",
-      "赔付基金",
-      "油气行业"
-    ],
-    "context": "“深水地平线”漏油事故已过去多年，BP在油气利润高企的周期设立信托加速清算剩余索赔，值得能源与市场投资者关注。"
-  },
-  {
     "id": "aihot-20261223-hacker-news-top-4009ba2b",
     "title": "Xena Project 博客发文《The Langlands Lab》，探讨数学博士培养体系",
     "originalTitle": "The PhD System in Mathematics",
@@ -4619,40 +4662,6 @@
     ],
     "context": "AWS 官方博客披露的落地案例，展示了生成式 AI 在阿拉伯语电商搜索场景中的实际工程路径。",
     "contentHtml": "<h2><a href=\"https://aws.amazon.com/blogs/machine-learning/\">Artificial Intelligence</a></h2><p>When a customer opens a beauty and personal care app, they type queries like “something for dry skin” or “a gift set for my sister.” They expect to find the right product in seconds. For Nice One, meeting this expectation at scale meant replacing keyword search with AI-powered semantic search on Amazon Bedrock.</p><p><a href=\"https://niceonesa.com/\">Nice One</a> is a leading beauty and personal care ecommerce platform in Saudi Arabia. Born in the cloud on AWS in 2017 with no legacy infrastructure to carry forward, it became one of the early ecommerce companies to list on the Saudi Exchange (Tadawul). Today the platform offers more than 20,000 products and serves more than one million daily visitors across the Kingdom and the wider Middle East and North Africa (MENA) region. Nice One also runs an AI-first culture, building on <a href=\"https://aws.amazon.com/sagemaker/\">Amazon SageMaker</a>, <a href=\"https://aws.amazon.com/personalize/\">Amazon Personalize</a>, <a href=\"https://aws.amazon.com/opensearch-service/\">Amazon OpenSearch Service</a>, and <a href=\"https://aws.amazon.com/bedrock/\">Amazon Bedrock</a>.</p><p>In this post, we walk through how Nice One moved from a traditional keyword search to AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. We also share the pragmatic engineering choices the team made, and the results it delivered for customers.</p><h2>Solution overview</h2><p>With a catalog of more than 20,000 products, traditional keyword search could not keep up. Nice One’s customers search in natural, everyday Arabic, and they rarely type exact product names. They search by benefit and by intent, describing what they want to achieve rather than naming a stock keeping unit (SKU).</p><p>Arabic makes this especially demanding. Dialects, colloquial expressions, slang, and common misspellings all broke standard keyword matching, which would return irrelevant results or nothing at all. The business impact was direct: When customers cannot find what they are looking for, they leave. Poor search was costing sales.</p><p>Nice One set out to change how search works on the platform. Instead of matching keywords, the goal was to understand what the customer means, even when they use colloquial Arabic, misspell a word, or describe a product by its benefit rather than its name.</p><p>The team used Amazon Bedrock to build a semantic understanding layer that interprets the intent behind each query. That enriched understanding is then passed to Amazon OpenSearch Service, which runs hybrid retrieval, combining traditional keyword matching with vector-based semantic search. Results are ranked by relevance, live inventory availability, and ratings, so shoppers see relevant, in-stock products first.</p><p>The design relies on fully managed services, with no machine learning infrastructure or AI model hosting to maintain, and it scales to over a million searches a day.</p><h2>Architecture</h2><p>The architecture is built almost entirely from managed services, so the small team did not need to build or host machine learning infrastructure. Figure 1 shows the components and how a search request flows between them.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22243-1.jpg\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22243-1.jpg\" alt=\"Nice One search request flow from Amazon CloudFront through the search API to Amazon Bedrock, Amazon OpenSearch Service, and Amazon ElastiCache\" width=\"800\"></a></p><p>Figure 1: Nice One’s AI-powered product search architecture</p><p>The request flows through the architecture as follows:</p><ol>\n        <li>A customer submits a search query from the frontend, delivered through <a href=\"https://aws.amazon.com/cloudfront/\">Amazon CloudFront</a>.</li>\n        <li>The query passes through the search API, running on <a href=\"https://aws.amazon.com/pm/ecs/\">Amazon Elastic Container Service (ECS)</a>, to Amazon Bedrock. Anthropic Claude Haiku on Amazon Bedrock rewrites the query. It interprets the customer’s intent, handles Arabic nuances, and normalizes misspellings to produce an enriched query.</li>\n        <li>The enriched query goes to Amazon OpenSearch Service, which performs hybrid retrieval, combining keyword matching with vector-based semantic search over embeddings generated by Amazon Titan Text Embeddings V2 on Amazon Bedrock.</li>\n        <li>The results are then reordered by relevance using the Cohere Rerank model on Amazon Bedrock.</li>\n        <li>Ranked results pass back through the API and the Valkey caching layer, running on <a href=\"https://aws.amazon.com/elasticache/\">Amazon ElastiCache</a>, to the customer.</li>\n       </ol><p>For model availability by Region, refer to <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-regions.html\">Supported models by AWS Region in Amazon Bedrock</a>.</p><h2>Pragmatic AI: Investing where it matters</h2><p>A key lesson from this project was about pragmatism. After semantic search was working, the team validated that its current model met the search quality bar for Arabic queries, using its own golden dataset and human evaluation. With that confirmed, Nice One kept what was already working and focused its investment on what makes measurable progress. They improved product catalog content, tuned the ranking algorithms, and optimized the caching layer for speed. This kept the team focused on customer outcomes.</p><h2>Results</h2><p>As of October 2026, the impact of the new search experience:</p><ul>\n        <li>Customer engagement increased by 10 percent compared with the previous keyword search, meaning more customers are clicking on products, adding to cart, and buying.</li>\n        <li>The platform now handles more than one million searches every day.</li>\n        <li>Nice One went from concept to production in a matter of weeks.</li>\n        <li>No additional operations staff were needed to run the new system.</li>\n        <li>Customers can now search in their own words, including misspellings, slang, and benefit-based queries, and still find what they are looking for.</li>\n        <li>The team continues to tune the experience.</li>\n       </ul><h2>Conclusion</h2><p>Nice One is a small, focused team without a large machine learning engineering department. AWS managed services let the team skip the undifferentiated heavy lifting. <a href=\"https://aws.amazon.com/bedrock/\">Amazon Bedrock</a> provided access to models from Anthropic, Amazon, and Cohere through a single API, for query rewriting, embeddings, and reranking, with no training pipelines to build or manage. <a href=\"https://aws.amazon.com/opensearch-service/\">Amazon OpenSearch Service</a> provided scalable built-in hybrid search. The result was production in weeks rather than months, with the team free to focus on the customer experience rather than infrastructure. On Arabic-first platforms, semantic search means customers can search the way they speak, so they don’t need to think like a search engine.</p><p>If you have a similar use case, or you want to achieve measurable outcomes for your business with AWS AI, contact us through <a href=\"https://aws.amazon.com/contact-us/\">Contact AWS</a>. You can also reach out to your AWS account team.</p><hr><h2>About the authors</h2>"
-  },
-  {
-    "id": "aihot-20261222-the-verge-ai-114990bd",
-    "title": "Grammarly 就 AI「专家评审」功能集体诉讼达成和解，同意支付 300 万至 350 万美元",
-    "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "author": "Stevie Bonifield",
-    "summary": "Grammarly 母公司 Superhuman 同意支付 300 万至 350 万美元，就其「Expert Review」AI 功能引发的集体诉讼达成和解。该功能被指未经许可使用 The Verge 员工及其他专家的真实姓名，记者 Julia Angwin 今年早些时候提起诉讼，指控 Superhuman 侵犯隐私与公开权。",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "source": "The Verge · AI",
-    "publishedAt": "2026-12-22T22:54:35.000Z",
-    "fetchedAt": "2026-12-23T01:14:25.574Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI监管与法律",
-      "行业动态",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Grammarly",
-      "诉讼和解",
-      "AI法律",
-      "Expert Review"
-    ],
-    "context": "AI 产品未经授权使用真人专家姓名做背书引发的法律纠纷以金钱和解收场，属 AI 领域少见的落地判例动态。",
-    "contentHtml": "<p><a href=\"https://www.theverge.com/authors/stevie-bonifield\"><img alt=\"Stevie Bonifield\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Stevie Bonifield</span></span></span></p><p><span>is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.</span></p><p>Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to <a href=\"https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html\">settle a lawsuit</a> over its “Expert Review” AI feature that <a href=\"https://www.theverge.com/ai-artificial-intelligence/890921/grammarly-ai-expert-reviews\">used the names of <em>Verge</em> staff members</a> and other experts without permission. Journalist Julia Angwin <a href=\"https://www.theverge.com/ai-artificial-intelligence/893451/grammarly-ai-lawsuit-julia-angwin\">filed the class-action lawsuit</a> earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly <a href=\"https://www.theverge.com/ai-artificial-intelligence/893270/grammarly-ai-expert-review-disabled\">disabled Expert Review</a> in March, following <em>The Verge</em>’s reporting.</p><p>Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to <em>The Verge</em>, saying:</p><blockquote><p>“We’ve agreed to settle the case, and we’re grateful to the experts who raised concerns about Expert Review. We took the feature down last March, before the lawsuit was filed, to rethink our approach and give experts meaningful control over whether and how they’re represented. This agreement formalizes that commitment: if we introduce a similar feature in the future, experts can opt in, and we’ll agree on compensation in advance. We’re also establishing an advisory panel of experts to help guide how we involve them in future products. Experts should have a say in how they’re represented, and we’ll hold ourselves to that.”</p></blockquote><p>Peter Romer-Friedman, a lawyer representing Angwin and the other plaintiffs, <a href=\"https://lnkd.in/p/g7JhmyNS\">said in a post on LinkedIn</a> that the settlement amount is over 4.5 times more than the revenue Superhuman earned from Expert Review while it was still available on Grammarly. Superhuman CEO Shishir Mehrotra <a href=\"https://www.theverge.com/podcast/898715/superhuman-grammarly-expert-review-shishir-mehrotra-interview-ai-impersonation\">said on <em>Decoder</em></a> earlier this year that Expert Review was a “bad feature” and “had very little usage.”</p><p>The settlement also requires Superhuman to “implement groundbreaking programmatic policies that address the lawsuit’s core concerns,” as Romer-Friedman notes:</p><blockquote><p>“For at least three years, (1) if Superhuman reinstates Expert Review or offers a commercial feature in which Superhuman’s product presents individuals by name as the experts, editors, or authors associated with editing, writing, suggestions, or feedback, Superhuman will obtain consent from the experts (or else it will not use their names), compensate the experts an agreed-upon amount, and disclose how their names will be used; (2) if an expert or author informs Superhuman that another person is presenting their name, image, likeness, or voice without their consent on any Superhuman platform, Superhuman will review the notice within 45 days and if there is a violation of the law or Superhuman’s policies Superhuman will take timely and appropriate action, which may include removing or disabling the offending content; and (3) Superhuman will establish an advisory panel of experts who will offer feedback to Superhuman on how to incorporate experts and their work into Superhuman’s products.”</p></blockquote><p><strong><em>Update, December 22nd:</em></strong> <em>Added comment from Superhuman CEO Shishir Mehrotra</em>.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Stevie Bonifield</span></span></span></li><li></li><li></li><li></li></ul>"
   },
   {
     "id": "aihot-20261222-hacker-news-top-75bbe1cf",
