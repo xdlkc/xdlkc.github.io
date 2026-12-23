@@ -35,6 +35,40 @@
     "contentHtml": "<p>A $2.1 trillion debt maturity wall is looming for the weakest borrowers.</p>"
   },
   {
+    "id": "aihot-20261223-the-verge-ai-f32aed83",
+    "title": "99 美元 Violet Phone 亮相：搭载几乎全系统可 vibe-code 的开源 VioletOS",
+    "originalTitle": "This $99 phone has a vibe-codable OS",
+    "author": "Jess Weatherbed",
+    "summary": "Immortal Protocols 推出 99 美元的 Violet Phone，搭载开源 VioletOS，用户可以对手机上几乎所有软件进行 vibe-code，用 AI 编写自定义应用。该机的定位是 iOS、Android 和 Linux 等成熟操作系统的替代选择。",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-23T10:39:56.000Z",
+    "fetchedAt": "2026-12-23T11:19:11.632Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 硬件",
+      "产品动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Violet Phone",
+      "VioletOS",
+      "vibe coding",
+      "开源"
+    ],
+    "context": "用 AI 写自己的应用正逐渐兴起，一台整机系统都可 vibe-code 的手机是这一趋势的标志性载体。",
+    "contentHtml": "<p><a href=\"https://www.theverge.com/authors/jess-weatherbed\"><img alt=\"Jess Weatherbed\" width=\"36\" height=\"36\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C100&amp;w=96\"></a></p><p><span><span><span><span></span></span><span>Jess Weatherbed</span></span></span></p><p><span>is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.</span></p><p>Using AI to code your own custom apps is slowly taking off, and now there’s a phone that lets you vibe-code almost all of its software. The <a href=\"https://tellviolet.com/\">$99 Violet Phone</a> from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch.</p><p>That’s something you’ll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you’ll need to build compatible third-party clients to support existing apps like YouTube, WhatsApp, and Spotify, or vibe-code your own alternatives. Think of it like an alternative to AI pins, only using a more familiar hardware format. There’s a catch though: you’ll also need a Mac running the free Violet companion app to actually build your own apps.</p><p>And the hardware really is familiar — the Violet Phone is actually a Motorola Moto G Play (2024), albeit with different software. It features a 6.5-inch 90Hz display, alongside a 50-megapixel rear camera, an 8-megapixel selfie camera, and a 3.5mm headphone jack. Inside the phone you’ll find a Qualcomm Snapdragon 680 chip, 4GB of RAM, 64GB of storage, and a 5,000mAh battery, with support for 4G LTE, but no 5G. It only works with T-Mobile, and data-only, with no current support for calls or texts — even to 911. Don’t replace your regular phone with the Violet just yet.</p><p>Immortal Protocols says that limited deliveries of the phone will be <a href=\"https://x.com/farbood/status/2134807574881206607\">available by Christmas</a>. If you’re hesitant about dropping $99 on it, there’s <a href=\"https://tellviolet.com/\">an interactive demo</a> of the Violet Phone available on its website that you can try for free.</p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Jess Weatherbed</span></span></span></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
     "id": "aihot-20261223-simon-willison-7add076b",
     "title": "Claude Code 团队创始人 Boris Cherny：Anthropic 近 100% 合并代码已由 Claude 编写",
     "originalTitle": "Quoting Boris Cherny",
@@ -4514,40 +4548,6 @@
     "context": "AI 公司在训练数据中过滤涉及自身的负面内容，披露本身凸显了训练透明度与公司利益的张力。",
     "contentHtml": "<p><strong>Anthropic filters out training data that could strain Claude's relationship with the company that built it.</strong></p><p>Anthropic's <a href=\"https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\">system card</a> lists \"Content that could turn Claude against Anthropic\" as one of the categories it filters out. That includes material about Anthropic or Claude that describes the company's actions or Claude's relationship with the company in negative, hostile, or confrontational terms. The filter also removed <a href=\"https://the-decoder.com/anthropic-co-founder-reportedly-told-religious-leaders-he-fears-having-created-something-that-suffers-perpetually/\">criticism of Anthropic's positions on model welfare</a>.</p><p>The passage <a href=\"https://x.com/_NathanCalvin/status/2135113057034510409\">drew criticism on social media</a> because it suggests Anthropic is stripping negative coverage of itself from the training data, potentially skewing Claude's views in the company's favor.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/data_filtering_anthropic.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/data_filtering_anthropic.png\" alt=\"Excerpt from Anthropic's system card highlighting a passage about the company's filters for training data about Claude and Anthropic.\" width=\"647\" height=\"660\"></a><figcaption>Anthropic filters out material that could turn Claude against the company, including text that describes Anthropic's actions or Claude's relationship with the company in negative, hostile, or confrontational terms. The system card says the filter also removed criticism of Anthropic's positions on model welfare. | Image: Anthropic</figcaption></figure><h2>Anthropic says it's targeting AI-generated manipulation, not human criticism</h2><p>Anthropic researcher Samuel Marks <a href=\"https://x.com/saprmarks/status/2135199471374061858\">disputes that interpretation</a>. He says the filters are designed to catch only AI-generated text that people use to deliberately influence future models. Anthropic has no intention of filtering out criticism written by humans, he says.</p><p>\"For context, prior to filtering, we found some data that seems to have been generated by LLMs steered by humans to influence the views of future AIs trained on the data. <span>Our intent is </span><span>not</span><span> to filter out human-written criticism of Anthropic,</span>\" Marks writes.</p><p>But Marks acknowledges that the filters aren't precise enough yet and sometimes remove material by mistake. For example, he says, the filters accidentally excluded the main body of the <a href=\"https://arxiv.org/abs/2412.14093\">\"Alignment Faking\" paper</a> because it contained AI transcripts. Excerpts from the paper and discussions of it remained in the training data, so current models are still familiar with its contents.</p><p>Marks says Anthropic is working to improve its filters, and revise its policies. He doesn't expect the filters to inadvertently bias Claude in Anthropic's favor, but the company hasn't run experiments to test that yet.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Anthropic 会过滤掉可能损害 Claude 与打造它的公司之间关系的训练数据。</strong></p><p>Anthropic 的<a href=\"https://the-decoder.com/%22https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf/%22\">系统卡片</a>将“可能让 Claude 反对 Anthropic 的内容”列为过滤类别之一。其中包括有关 Anthropic 或 Claude 的材料，这些材料以负面、敌对或对抗性的措辞描述该公司的行为或 Claude 与该公司的关系。该过滤器还删除了<a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropic-co-founder-reportedly-told-religious-leaders-he-fears-having-created-something-that-suffers-perpetually//%22\">对 Anthropic 在模型福利问题上立场的批评</a>。</p><p>这一内容<a href=\"https://the-decoder.com/%22https://x.com/_NathanCalvin/status/2135113057034510409/%22\">在社交媒体上招致了批评</a>，因为它表明 Anthropic 正在从训练数据中剔除对自己的负面报道，可能使 Claude 的观点偏向有利于该公司的方向。</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/data_filtering_anthropic.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/data_filtering_anthropic.png/%22\" alt=\"\\&quot;Excerpt\" width=\"\\&quot;647\\&quot;\" height=\"\\&quot;660\\&quot;\"></a><figcaption>Anthropic 会过滤掉可能让 Claude 反对公司的材料，包括以负面、敌对或对抗性措辞描述 Anthropic 行为或 Claude 与公司关系的文本。系统卡片称该过滤器还删除了对 Anthropic 在模型福利问题上立场的批评。 | 图片来源：Anthropic</figcaption></figure><h2>Anthropic 表示其针对的是 AI 生成的操纵内容，而非人类的批评</h2><p>Anthropic 研究员 Samuel Marks <a href=\"https://the-decoder.com/%22https://x.com/saprmarks/status/2135199471374061858/%22\">对这种解读提出异议</a>。他表示，这些过滤器旨在捕捉的仅是人们用来刻意影响未来模型的 AI 生成文本。他说，Anthropic 无意过滤掉人类撰写的批评。</p><p>“先说明一下背景：在过滤之前，我们发现了一些似乎由大语言模型生成的数据，这些模型受人类引导，目的是影响在该数据上训练的未来 AI 的观点。<span>我们的意图</span><span>并非</span><span>过滤掉人类撰写的对 Anthropic 的批评，</span>” Marks 写道。</p><p>但 Marks 承认，这些过滤器目前还不够精确，有时会误删内容。例如，他说，过滤器意外排除了<a href=\"https://the-decoder.com/%22https://arxiv.org/abs/2412.14093/%22\">《Alignment Faking》论文</a>的主体部分，因为其中包含 AI 对话记录。论文的摘录及有关讨论仍保留在训练数据中，因此当前的模型仍然熟悉其内容。</p><p>Marks 表示，Anthropic 正在努力改进其过滤器，并修订相关政策。他不认为这些过滤器会在无意中使 Claude 的观点偏向有利于 Anthropic 的方向，但该公司尚未进行实验来验证这一点。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261222-the-decoder-569c098b",
-    "title": "亚马逊向 AI 助手 Instinct 开放商品目录",
-    "originalTitle": "Amazon opens its product catalog to AI assistant Instinct",
-    "author": "Manuel Uth",
-    "summary": "美国初创公司 Instinct 接入亚马逊商品目录，将\"Alexa for Shopping\"AI 服务带入 iMessage 和 RCS，在聊天中直接给出商品推荐。推荐基于过往对话中的预算、偏好等个人信息，据报道还会包含广告，用户仍需离开聊天去完成结账。",
-    "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-22T14:16:48.000Z",
-    "fetchedAt": "2026-12-22T14:34:52.132Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "产品发布",
-      "电商AI",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "亚马逊",
-      "Instinct",
-      "AI购物",
-      "iMessage"
-    ],
-    "context": "将电商商品目录接入第三方 AI 聊天助手，是亚马逊对话式购物方向上的新合作动态。",
-    "contentHtml": "<p><img width=\"1344\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out.</p>\n<p>The article <a href=\"https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/\">Amazon opens its product catalog to AI assistant Instinct</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   },
   {
     "id": "aihot-20261222-hacker-news-top-777378a4",
