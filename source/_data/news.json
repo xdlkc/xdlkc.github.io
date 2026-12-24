@@ -1,5 +1,40 @@
 [
   {
+    "id": "aihot-20261223-aws-ml-24493014",
+    "title": "HPE 如何基于 AWS Quick 构建多云财务管理",
+    "originalTitle": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+    "author": "Ritesh Chaman",
+    "summary": "HPE FinOps 团队基于 AWS Quick 构建了 AI 驱动的语义层，让多云成本管理实现自助化。工程师和高管可以用自然语言查询 AWS 及其他云厂商的成本问题，几秒内获得可信答案，无需再提交工单等待 FinOps 团队处理。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+    "source": "AWS Machine Learning Blog",
+    "publishedAt": "2026-12-23T23:54:25.000Z",
+    "fetchedAt": "2026-12-24T00:26:15.348Z",
+    "score": 70,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "企业级AI应用",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "AWS Quick",
+      "FinOps",
+      "多云成本管理",
+      "AI语义层"
+    ],
+    "context": "AWS 官方博客披露的实现路径，可为企业用 AI 改造多云 FinOps 流程提供参考。",
+    "contentHtml": "<p><em>This is a guest post by Siddharth Thacker and Swatishree Sahu, with contributions from Renu Bhupati, Harika Palla and Jacob Guy of the Hewlett Packard Enterprise (HPE) Hybrid Cloud CTO Office, Cloud Strategy and Planning team.</em></p><p>At HPE, we made multicloud financial management self-service by building an AI-powered semantic layer on <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/what-is.html\">AWS Quick</a>. With it, anyone at HPE can ask natural language questions across AWS and other cloud service providers (CSPs) and get fast, trustworthy answers right away. To see why this matters, consider a routine request: “How much did we spend moving data between these two regions last month?” As our footprint grew across business units, answering that became complex, because billing data lived across CSPs with different schemas. Earlier, an executive or engineer would file a ticket in our queue and wait for our FinOps team to get the answer. Today, they can ask AWS Quick directly for the vast majority of these questions and get an answer in the same conversation, saving time and making quicker decisions.</p><h2>The platform today: Scale and complexity</h2><p>Before diving deep, it’s worth understanding the scale of the platform, which the Cloud Strategy and Planning team, under HPE CTO leadership, has built and run for the past six years.</p><p>Today, the platform manages 700+ Quick datasets, split across two access modes: ~60% on <a href=\"https://docs.aws.amazon.com/quick/latest/userguide/spice.html\">SPICE</a> (Super-fast, Parallel, In-memory Calculation Engine) for fast in-memory performance and ~40% on direct query for real-time access to the latest data. These datasets are powered by 80+ registered data sources, including <a href=\"https://aws.amazon.com/redshift/\">Amazon Redshift</a> connections, <a href=\"https://aws.amazon.com/athena/\">Amazon Athena</a> connections, and billing exports from other CSPs. We maintain multiple Redshift-backed materialized views (MVs) that serve as the primary analytics layer. We also maintain multiple Athena-backed views that provide direct access to raw AWS <a href=\"https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html\">CUR (Cost and Usage Report)</a> data through <a href=\"https://docs.aws.amazon.com/cur/latest/userguide/what-is-data-exports.html\">AWS Data Exports</a>. This is helpful when engineers need per-resource and usage granularity. The platform covers AWS extensively, with 40+ dedicated views. On top of these, 10+ Quick Topics provide the semantic layer for natural language interaction across the entire dataset. As our cloud footprint grew, so did the complexity of handling the cost and usage data. The original solution served a single payer account with data from AWS alone. Today, we manage 1.5K+ accounts across multiple CSPs, each with its own billing and usage.</p><p>Given the size and complexity of our data today, including tagging, billing schemas, and delivery schedules, the existing Quick dashboards were powerful but still required users to navigate multiple tabs, interpret filter combinations, and know which dashboard held the answer they needed. We needed a way to make cost data self-service through natural language, without sacrificing accuracy or security boundaries between business units.</p><h2>Solution overview</h2><p>The breadth of analytics and AI services from AWS, especially Quick, gave us a natural foundation for financial management across CSPs. The solution builds on the architecture described in our <a href=\"https://aws.amazon.com/blogs/big-data/how-aruba-networks-built-a-cost-analysis-solution-using-aws-glue-amazon-redshift-and-amazon-quicksight/\">previous post</a>, which covers how we centralized cost and usage data from AWS alone for a single payer account in Amazon Redshift and Quick. It adds three new layers:</p><ol>\n        <li>Materialized views for performance and isolation.</li>\n        <li>Topic-based semantic mapping for natural language understanding.</li>\n        <li>AWS Quick as the conversational interface.</li>\n       </ol><h3>Architecture flow</h3><p>The following diagram shows a high-level overview of the platform.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-1.jpg\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-1.jpg\" alt=\"High-level architecture of HPE’s multicloud cost intelligence platform on AWS Quick\" width=\"800\"></a></p><p>Figure 1: High-level overview of the multicloud cost intelligence platform</p><p>The following diagram shows the AWS ETL pipeline that feeds the platform.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-2.jpg\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-2.jpg\" alt=\"AWS ETL pipeline moving Cost and Usage Report data from Amazon S3 into Amazon Redshift\" width=\"732\"></a></p><p>Figure 2: AWS ETL pipeline loading Cost and Usage Report data into Amazon Redshift</p><h2>Step 1: Data consolidation in Amazon Redshift</h2><ol>\n        <li>Each CSP delivers its Cost and Usage Report to its own storage. For example, AWS delivers its CUR to Amazon S3, and CSP1 and CSP2 each land their billing exports in their own storage.</li>\n        <li>Each CSP has its own extract, transform, and load (ETL) pipeline that curates and normalizes the usage data and loads it into the Amazon Redshift cluster. For providers that cannot ingest directly into Amazon Redshift, the pipeline uses Amazon S3 as intermediary storage before loading into Redshift.</li>\n        <li>In Amazon Redshift, the curated data lands in a dedicated CUR table per provider (one each for AWS, CSP1, and CSP2).</li>\n       </ol><h2>Step 2: Building the materialized view layer</h2><p>The original architecture loaded data directly from Amazon Redshift tables into Quick. At our scale (several TBs per day) with multiple ETL pipelines running at the same time, this created two problems. First, dashboards went down while ETL pipelines updated the underlying tables, so users couldn’t reliably access cost data during those windows. Second, each CSP’s data lived in separate tables, so there was no unified view for multicloud analysis in a single dashboard.</p><p>We solved both problems with Amazon Redshift materialized views (MVs). We created two categories of views: cost views, which aggregate cost data across data sources and normalize it into a common schema, and purchase option views, which consolidate Savings Plans, Reserved Instances, and other committed use discounts from all CSPs.</p><p>Each materialized view is scoped to a specific business unit, providing both performance isolation and access control. When ETL pipelines refresh the underlying tables, the MVs continue serving the previous version, which minimizes dashboard downtime. The Redshift-backed views handle the bulk of analytics queries, while the Athena-backed views provide escape-hatch access to raw CUR line items when deep investigation is needed.</p><h2>Step 3: Creating the semantic layer with AWS Quick topics</h2><p>A key part of the solution was teaching Quick to understand natural language questions about cost data that span different billing schemas. We built 10+ Topics and approached this in three steps.</p><h3>Step 3.1: Multicloud field normalization</h3><p>Each dataset uses different terminology for the same concepts. HPE’s Cloud Strategy team mapped approximately 50 fields across all billing sources, including the China region variant, which uses a separate schema. For example, what AWS labels as <code>line_item_unblended_cost</code> may have a completely different column name in another CSP’s billing export. The same applies to fields such as region, service name, data transfer categories, and many others. In some cases, normalized fields must be derived by combining two or more source columns, particularly for networking costs where data transfer is categorized differently across providers.</p><table>\n        <tbody>\n         <tr>\n          <td><strong>Concept</strong></td>\n          <td><strong>AWS Field</strong></td>\n          <td><strong>Other CSP Fields</strong></td>\n          <td><strong>Normalized Name</strong></td>\n         </tr>\n         <tr>\n          <td><strong>Service cost</strong></td>\n          <td><code>line_item_unblended_cost</code></td>\n          <td>Varies by provider</td>\n          <td>Cost, billing cost, usage cost</td>\n         </tr>\n         <tr>\n          <td><strong>Region</strong></td>\n          <td><code>product_region</code></td>\n          <td>Varies by provider</td>\n          <td>Region, location</td>\n         </tr>\n         <tr>\n          <td><strong>Service</strong></td>\n          <td><code>product_product_name</code></td>\n          <td>Varies by provider</td>\n          <td>Service, service name</td>\n         </tr>\n         <tr>\n          <td><strong>Data transfer</strong></td>\n          <td><code>line_item_usage_type</code></td>\n          <td>Varies by provider</td>\n          <td>Networking, data transfer</td>\n         </tr>\n        </tbody>\n       </table><h3>Step 3.2: Topic creation with natural language synonyms</h3><p>For each materialized view dataset, we created a Quick Topic that maps technical field names to business-friendly terms. For example, internal column names such as <code>norm_svc_name</code> are mapped to synonyms such as “service” or “service type,” while <code>norm_ntwk_cost</code> is mapped to terms such as “networking cost” or “data transfer cost.” Users can ask questions like “What was our networking cost between region X and region Y?” and receive accurate results regardless of the underlying data structure.</p><p>Each business unit (BU) has its own topic that includes all CSP cost datasets. Within a BU, each CSP has a separate dataset with its own semantic layer. Synonyms were mapped and added at the dataset level to create a consistent semantic layer across CSPs.</p><h3>Step 3.3: Scoping with Quick Spaces</h3><p>To maintain data and response isolation between our business units, we deployed each Topic in its own dedicated <a href=\"https://aws.amazon.com/quick/spaces/\">Quick Space</a>, backed by that unit’s materialized view dataset. Because a Quick Space contains only that unit Topic, queries are scoped to that dataset when answering questions, and engineers in one business unit won’t cross-query another unit’s cost data through the conversational interface. It’s also a good strategy to configure Quick Spaces with only the Topic as a knowledge source. Including dashboards and analyses alongside Topics can reduce response accuracy.</p><h2>Additional steps taken</h2><p>Beyond creating the Topics, three practices were essential to making the semantic layer accurate and trusted.</p><h3>Verification and iterative refinement</h3><p>Before releasing the Topic to any business unit, we ran this verification cycle. Prepare a set of known questions with verified answers from the dashboards. Ask each question to Quick through the Topic. Compare the responses against the known values. Adjust topic-dataset field mappings or synonyms wherever mismatches occur. Repeat until accuracy consistently exceeds our target thresholds.</p><h3>Standardize resource tagging across cloud providers</h3><p>We standardized resource tagging across all cloud providers before exposing the data. The model can only answer tag-based questions such as cost by team, environment, or application when tags are applied uniformly in the source data. With consistent tagging in place, questions about tagged dimensions return more complete and trustworthy answers.</p><h3>Start with one business unit, then expand</h3><p>Rather than rolling out to everyone at once, we started with our most stable and extensive dataset. We verified accuracy, refined our Topics and synonyms until we were confident in the results, and only then expanded to the other business units. This gave us a proven pattern to repeat, and it built trust with each new team before they relied on the interface for their own cost decisions.</p><h2>Quick in action: Example queries</h2><p><strong>Note:</strong> All values in the screenshots that follow are representative sample data, used for illustrative purposes and not indicative of actual costs.</p><p>Once deployed, the conversational interface supports increasingly complex questions:</p><p><strong>“Show the networking costs across cloud providers for Mar 2026”</strong><br>\n         → Returns a filtered, sorted table across all cloud providers and key insights.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-3.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-3.png\" alt=\"AWS Quick returning a sorted table of networking costs across cloud providers for March 2026\" width=\"762\"></a></p><p>Figure 3: Networking costs across cloud providers for March 2026</p><p><strong>“How much did we spend on AWS compute in March 2026?”</strong><br>\n         → Returns the exact dollar amount for the specified time range and provides a further cost breakdown by service type.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-4.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-4.png\" alt=\"AWS Quick showing total AWS compute cost for March 2026 with a breakdown by service type\" width=\"800\"></a></p><p>Figure 4: AWS compute cost for March 2026 with a breakdown by service type</p><p><strong>“What was the compute cost on March 15th specifically?”</strong><br>\n         → Filters to a single day with verified accuracy.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-5.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-5.png\" alt=\"AWS Quick filtering compute cost to a single day, March 15\" width=\"800\"></a></p><p>Figure 5: Compute cost filtered to a single day, March 15</p><p><strong>“Show cost trend between Oregon and N. Virginia regions for the past 6 months”</strong><br>\n         → Generates a visualization (not a pre-built dashboard visual) and provides additional insights.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-6.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-6.png\" alt=\"AWS Quick visualizing the six-month cost trend between the Oregon and N. Virginia Regions\" width=\"697\"></a></p><p>Figure 6: Six-month cost trend between the Oregon and N. Virginia Regions</p><h2>User personas and use cases</h2><p>The platform serves three distinct user profiles. Financial analysts use it for forecasting inputs, asking questions like “What was the last 5 days of cost for this cluster versus the long-running average?” Engineering managers use it for back-of-envelope decisions without filing tickets, asking questions like “What did networking cost between these two regions?” Individual engineers use it to compare cluster infrastructure costs across cloud providers, such as “Compare K8s cost in cluster X versus cluster Y.” The solution also supports product teams with regional expansion plans, helping HPE make informed multicloud deployment decisions. For example, “given a list of resources, estimate the cost across all cloud providers in a new geography.”</p><h2>Integrating AWS Cost Optimization Hub</h2><p>Beyond cost visibility, we extended the platform to include optimization recommendations. Using cross-account replication from <a href=\"https://aws.amazon.com/aws-cost-management/cost-optimization-hub/\">AWS Cost Optimization Hub</a> (available at the management account level), we pull rightsizing and purchasing recommendations into our Amazon Redshift tables. Those recommendations are then surfaced through the same Quick dashboards. This means an engineer can ask Quick about their highest-cost clusters, navigate to the optimization dashboard, see if a rightsizing action is recommended, and act swiftly.</p><h2>What’s next?</h2><p>Our solution is built on AWS Quick, the AI-powered suite from AWS for analytics, automation, and research. As Quick expands its native capabilities, we see an opportunity to adopt them to extend our cost intelligence layer, while continuing to build on the Quick foundation we already rely on. We have also built large language model (LLM) token-usage dashboards that provide unit-economics insights, and we’re exploring adding Quick on top to simplify querying and tracking changes in token costs.</p><h2>Conclusion</h2><p>In this post, we described how we extended the AWS cost analysis solution from our previous post into a multicloud, AI-powered cost intelligence platform. We layered additional capabilities on our existing foundation. First, Amazon Redshift materialized views for performance. Second, Quick Topics for semantic understanding and natural language interaction. Together, they delivered self-service cost analysis to hundreds of engineers across multiple BUs, without sacrificing accuracy or data isolation.</p><p>If you want to build something similar, start small. Pick your most stable dataset, create a single Quick Topic over it, and validate the answers against known values before expanding to more teams. With AWS Quick, you can build interactive dashboards, ask questions about your data in natural language, and share insights across your organization, whether you’re building your first dashboard or scaling AI-driven analytics. Use the following resources to get started:</p><p><a href=\"https://aws.amazon.com/quick/\">AWS Quick overview</a></p><p><a href=\"https://docs.aws.amazon.com/quick/latest/userguide/getting-started.html\">Get ready with AWS Quick</a></p><p><a href=\"https://catalog.workshops.aws/amazon-quick-suite-workshop/en-US\">Complete guide to AWS Quick</a></p><hr><h2>About the authors</h2>"
+  },
+  {
     "id": "aihot-20261223-sina-finance-f6648bae",
     "title": "天津创业环保股份获宁波宁电投资增持48万股 每股作价约4.03港元",
     "originalTitle": "天津创业环保股份获宁波宁电投资发展有限公司增持48万股 每股作价约4.03港元",
@@ -860,6 +895,40 @@
     ],
     "context": "争议性联邦教育政策获得蓝州参与，其延迟入局的时间安排值得关注。",
     "contentHtml": "<p>Massachusetts Gov. Maura Healey agreed to participate in President Donald Trump’s divisive federal school choice program but will delay her state’s entry until 2028.</p>"
+  },
+  {
+    "id": "aihot-20261223-hacker-news-top-9ad91773",
+    "title": "美国 DEA 新规永久允许经远程医疗开具受管制物质处方",
+    "originalTitle": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "author": "pavel_lishin",
+    "summary": "美国缉毒局（DEA）出台新规，永久允许通过远程医疗开具受管制物质处方。该消息在 Hacker News 引发关注与讨论，获得 70 分及 28 条评论。",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-23T21:18:15.000Z",
+    "fetchedAt": "2026-12-24T00:26:15.349Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "政策监管",
+      "行业动态",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "DEA",
+      "远程医疗",
+      "监管政策",
+      "处方药"
+    ],
+    "context": "受管制药物的远程开具获得永久性监管许可，是对美国远程医疗行业格局影响深远的政策动态。"
   },
   {
     "id": "aihot-20261223-sina-finance-4abfc54a",
@@ -4827,39 +4896,6 @@
     "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>"
   },
   {
-    "id": "aihot-20261222-simon-willison-f6f2dfef",
-    "title": "llm-anthropic 0.32 发布：新增 claude-opus-5.6 与 claude-sonnet-5.6 模型支持",
-    "originalTitle": "llm-anthropic 0.32",
-    "summary": "llm-anthropic 0.32 版本发布，新增对 claude-opus-5.6 和 claude-sonnet-5.6 两个模型的支持（对应 issue #110）。该插件来自 Simon Willison 的 LLM 工具生态，用户升级后即可调用这两个 Anthropic 模型。",
-    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-22T23:53:09.000Z",
-    "fetchedAt": "2026-12-23T01:14:25.575Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI 工具",
-      "模型更新",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "llm-anthropic",
-      "Claude",
-      "版本更新",
-      "插件"
-    ],
-    "context": "llm-anthropic 是让 LLM 命令行工具接入 Anthropic 模型的插件，模型列表更新通常意味着对应的 Claude 新模型已可用。",
-    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p>\n        <blockquote>\n<ul>\n<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>"
-  },
-  {
     "id": "aihot-20261222-hacker-news-top-75bbe1cf",
     "title": "Mistral 推出新 Max-Tier 档位：含 1800 美元 Vibe 用量",
     "originalTitle": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
@@ -4957,38 +4993,5 @@
       "Hacker News"
     ],
     "context": "该项目在 Hacker News 社区引发关注与讨论，对编程语言实现感兴趣的读者可查看原帖和仓库。"
-  },
-  {
-    "id": "aihot-20261222-hacker-news-top-c76a81f3",
-    "title": "OpenRouter 推出 \"Verified ZDR\"",
-    "originalTitle": "OpenRouter Introduces \"Verified ZDR\"",
-    "author": "Seattle3503",
-    "summary": "OpenRouter 官方宣布推出 \"Verified ZDR\"，公告已发布在其官方博客。该消息在 Hacker News 获得 111 分并引发 33 条评论讨论。",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-22T20:33:31.000Z",
-    "fetchedAt": "2026-12-22T21:28:37.488Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "云原生",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "OpenRouter",
-      "Verified ZDR",
-      "AI基础设施",
-      "隐私合规"
-    ],
-    "context": "数据留存与隐私合规是企业选用模型服务的关键考量，此类官方认证能力值得关注。"
   }
 ]
