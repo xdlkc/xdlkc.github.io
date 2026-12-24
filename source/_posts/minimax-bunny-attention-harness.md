@@ -16,6 +16,9 @@ original_url: https://x.com/Shijie_MiniMax/status/2135958034560291222
 original_title: "面向人类注意力的 Harness 工程：拆解 MiniMax Bunny 的核心机制"
 canonical_original: true
 cover: /uploads/minimax-bunny-attention-harness/cover-00-3_2135949982511607808.jpg
+audio: /uploads/minimax-bunny-attention-harness/audio.mp3
+audio_mode: podcast
+audio_duration: "07:12"
 ---
 
 ![](/uploads/minimax-bunny-attention-harness/cover-00-3_2135949982511607808.jpg)
