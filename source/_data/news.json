@@ -64,6 +64,39 @@
     "context": "VIX被视为衡量市场恐慌情绪的风向标，其走低显示投资者对美股短期波动的担忧减轻。"
   },
   {
+    "id": "aihot-20261224-hacker-news-top-c8c5dd7c",
+    "title": "HN 讨论：租 Apple Studio M5 Ultra（256GB 内存）是不是最好的 AI 订阅？",
+    "originalTitle": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "author": "tabs_and_coffee",
+    "summary": "一位 Hacker News 用户发帖询问：以每月 224.16 美元、36 个月租约（总价 10799 美元，相当于 0% 分期）租下 Apple Studio M5 Ultra 256GB，是否比订阅 AI 服务更划算。帖主称该配置可同时运行 4-7 个 1M 上下文的 Muse Spark Glimmer 模型以支撑成群的 agent，还提到 Mount Thor 等公司搭建 Apple Silicon 云基础设施的趋势可能让这类机器贬值更慢。",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-24T15:58:39.000Z",
+    "fetchedAt": "2026-12-24T17:08:07.167Z",
+    "score": 53,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "AI 基础设施",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Hacker News",
+      "Apple Silicon",
+      "本地推理",
+      "AI 订阅"
+    ],
+    "context": "在芯片短缺与 Apple Silicon 云基础设施兴起的背景下，用本地硬件替代 AI 订阅的成本账正引发社区讨论。"
+  },
+  {
     "id": "aihot-20261224-sina-finance-05e4f116",
     "title": "俄乌基本遵守节日停火协议",
     "summary": "由美国总统特朗普斡旋的为期两天圣诞节停火生效后，俄乌冲突烈度有所下降，双方基本遵守停火协议。但俄乌双方均报告存在违反停火的行为。",
@@ -413,6 +446,39 @@
       "网络安全"
     ],
     "context": "美国官方战略文件明确将AI列为加剧网络威胁的因素，对科技与安全政策走向具有信号意义。"
+  },
+  {
+    "id": "aihot-20261224-hacker-news-top-d6359261",
+    "title": "黑苹果回归：Jeff Geerling 打造 Thelio Astra + AMD GPU 的 Hackintosh 方案",
+    "originalTitle": "The Hackintosh Is Back",
+    "author": "trollied",
+    "summary": "Jeff Geerling 发文宣布 Hackintosh（黑苹果）回归，展示了在 Thelio Astra 上搭配 AMD GPU 的黑苹果工程实践。该文登上 Hacker News 热榜，目前获得 125 points 和 55 条评论。",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-24T15:42:51.000Z",
+    "fetchedAt": "2026-12-24T17:08:07.167Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Hackintosh",
+      "黑苹果",
+      "硬件DIY",
+      "Jeff Geerling"
+    ],
+    "context": "非苹果硬件运行 macOS 的工程探索，对 Hackintosh 社区和 DIY 玩家有直接参考价值。"
   },
   {
     "id": "aihot-20261224-bloomberg-markets-d8ddd27b",
@@ -4918,72 +4984,5 @@
       "数字保存"
     ],
     "context": "网页存档关乎网络内容的长期保存，这篇幕后动态让外界得以了解该项目的工作仍在正常运转。"
-  },
-  {
-    "id": "aihot-20261223-cncf-blog-e079452c",
-    "title": "CNCF 博客：如何跨技术栈修复 Kubernetes 环境中的 CVE",
-    "originalTitle": "Remediating CVEs across the stack",
-    "author": "Munib Ali, Director of Engineering - SRE, Fairwinds",
-    "summary": "CNCF 博客刊文讲解跨技术栈修复 CVE 的完整流程：识别受影响组件、测试修复、跟踪上游版本并将补丁部署到生产。文章重点覆盖漏洞影响 Kubernetes 环境不同层的场景，指出每次更新都伴随额外的协调工作。",
-    "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
-    "source": "CNCF Blog",
-    "publishedAt": "2026-12-23T12:00:00.000Z",
-    "fetchedAt": "2026-12-23T13:55:27.739Z",
-    "score": 68,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "云原生",
-      "安全",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "云原生",
-      "CNCF",
-      "Kubernetes",
-      "CVE",
-      "漏洞修复"
-    ],
-    "context": "连续的 CVE 通报是云原生团队的日常负担，这篇来自 CNCF 官方的实操指南可作为漏洞修复流程的参考。",
-    "contentHtml": "<p>CNCF projects highlighted in this post</p><p><a title=\"Go to Kubernetes\" href=\"https://www.cncf.io/projects/kubernetes\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/e0303fdc381c96c1b4461ad1a2437c8f050cfb856fcb8710c9104367ca60f316.svg\" alt=\"Kubernetes logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><p>Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with its own dependencies and rollout decisions.</p><p>In late October, we handled that work for our clients, coordinating responses to <a href=\"https://www.techradar.com/pro/security/microsoft-and-others-scramble-to-patch-http2shell-flaw-which-could-be-the-next-php-level-issue-node-js-problem-may-also-affect-millions-of-sites\">http2shell</a> and the <a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=2083449\">eMudhra certificate authority vulnerability</a>. The response spanned <code>kgateway, cert-manager, metrics-server,</code> and <code>cluster</code> node operating systems.</p><p>Those two were part of broader remediation efforts. We recently completed 21 CVE fixes across the managed fleet, and 17 of those fixes reached more than 80% of our clusters. The largest single event was one Envoy security release containing 13 CVEs, which we patched across all affected clusters.</p><h2><strong>CVEs Covered by the Response</strong></h2><figure><table><tbody><tr><td><strong>Component</strong></td><td><strong>CVE Identifiers</strong></td></tr><tr><td>Envoy</td><td>CVE-2026-73511, CVE-2026-73512, CVE-2026-73513, CVE-2026-73546, CVE-2026-73547, CVE-2026-73548, CVE-2026-73549, CVE-2026-73550, CVE-2026-73551, CVE-2026-73552, CVE-2026-73553, CVE-2026-50572, CVE-2026-48521</td></tr><tr><td>Amazon EFS CSI Driver</td><td>CVE-2026-85781</td></tr><tr><td>AWS Systems Manager Agent</td><td>CVE-2026-89049</td></tr><tr><td>AWS SDK for Go v2</td><td>CVE-2026-89090</td></tr><tr><td>Amazon EKS network policy agent</td><td>CVE-2026-86831</td></tr><tr><td>GitLab CE/EE</td><td>CVE-2026-110264, CVE-2026-15723</td></tr><tr><td>Go certificate verification associated with the eMudhra trust issue</td><td>CVE-2026-111943</td></tr><tr><td>AWS Private CA Connector for Kubernetes</td><td>CVE-2026-119115</td></tr><tr><td>Linux kernel</td><td>CVE-2026-98432</td></tr><tr><td>Brotli decompressor</td><td>CVE-2026-111497</td></tr><tr><td>Multi-tenancy controls</td><td>CVE-2026-122313</td></tr><tr><td>Argo CD</td><td>CVE-2026-55797</td></tr></tbody></table></figure><h2><strong>One Envoy Release, 13 CVEs</strong></h2><p>The release addressed vulnerabilities in HTTP handling, authorization, and URL normalization, among other areas, detailed in <a href=\"https://github.com/envoyproxy/envoy/security/advisories\">Envoy’s security advisories</a>. The bugs included an HTTP/3 use-after-free issue, request smuggling through a shared upstream connection, and an RBAC authorization bypass involving appended path parameters.</p><p>Other fixes addressed process termination in HTTP/2 and HTTP/3, crashes involving scoped IPv6 addresses, and how dropped Host headers counted toward request-header limits. The release also corrected character-set handling in regular expressions used for HTTP headers.</p><p>We deployed the release across our clients’ clusters, covering 92% of the managed fleet. Those 13 CVEs accounted for more than half of the 21 completed fixes in the broader response.</p><p>That work was followed by a separate Envoy-related response when the Brotli decompressor vulnerability required updates to <code>kgateway</code>.</p><h2><strong>Patching</strong> <strong><code>kgateway</code></strong> <strong>for http2shell</strong></h2><p>http2shell, CVE-2026-111497, involves an out-of-bounds write in the Brotli decompressor and affects Envoy and other HTTP-handling packages.</p><p>For our clients, that response included deploying patched versions of <code>kgateway</code>. The team began rolling out updates to non-production environments on the morning of October 26 and completed the rollout that afternoon.</p><p>Production updates followed. By the evening of October 27, all production <code>kgateway</code> installations had been patched. Additional checks and remediation followed that rollout.</p><h2><strong>Updating Certificate Trust After the eMudhra Vulnerability</strong></h2><p>At the same time, the team was coordinating certificate trust updates for the eMudhra intermediate CA key issue. The response covered software components and node operating systems, each with its own update requirements.</p><ul>\n<li><strong>GKE nodes:</strong> Deploying updated Container-Optimized OS images.</li>\n\n\n\n<li><strong>cert-manager</strong><strong>:</strong> Rolling out patched versions across non-production and production environments.</li>\n\n\n\n<li><strong>metrics-server</strong><strong>:</strong> Updating its image to remove eMudhra roots from its CA bundle.</li>\n\n\n\n<li><strong>Bottlerocket nodes:</strong> Tracking release availability and testing updates for Karpenter nodes and EKS managed node groups.</li>\n\n\n\n<li><strong>Ubuntu nodes:</strong> Testing an updated OS trust store internally and including the update where applicable.</li>\n</ul><p>The team began deploying cert-manager patches and updated GKE node images to non-production environments on October 26. Production updates followed.</p><p>The Bottlerocket update wasn’t initially available to every node configuration. During internal testing, the updated version was available for Karpenter nodes before an EKS managed node group could successfully use it. The team tracked the release and subsequently confirmed that a managed node group could pull the official version.</p><p>We quickly completed the eMudhra-related certificate trust updates across all managed clusters.</p><h2><strong>Different Components, Different Deployment Scopes</strong></h2><p>Deployment scope varied across the other components, too. We completed fixes across all affected clusters for the EKS network policy agent, SSM Agent, EFS CSI Driver, and AWS Private CA Connector for Kubernetes.</p><p>Other fixes only required remediation on a few clients’ clusters: an AWS SDK for Go v2 denial-of-service issue and two GitLab vulnerabilities.</p><p>Learn more about about <a href=\"https://www.fairwinds.com/managed-kubernetes\">Fairwinds Managed Kubernetes-as-a-Service</a>.</p>"
-  },
-  {
-    "id": "aihot-20261223-hacker-news-top-3a7598c2",
-    "title": "Ask HN：你对 DeepSeek harness 的使用体验如何？",
-    "originalTitle": "Ask HN: What is your experience with DeepSeek harness?",
-    "author": "SweetSoftPillow",
-    "summary": "一位 Hacker News 用户发帖询问 DeepSeek harness 的长期使用体验，称其公布时引发大量关注，但此后鲜有人提及或讨论。发帖者希望有长期使用经验的开发者分享真实感受。",
-    "url": "https://news.ycombinator.com/item?id=51021542",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-23T11:29:39.000Z",
-    "fetchedAt": "2026-12-23T13:20:45.775Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "AI",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "DeepSeek",
-      "Hacker News",
-      "社区讨论",
-      "开发者体验"
-    ],
-    "context": "公布时热度颇高但后续讨论稀少，社区一手反馈有助于判断其实际使用情况。"
   }
 ]
