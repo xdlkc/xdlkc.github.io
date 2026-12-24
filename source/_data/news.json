@@ -359,6 +359,41 @@
     "context": "消费板块领涨能否持续、是否依赖“类红利”防御属性，是判断后续市场风格切换的关键。"
   },
   {
+    "id": "aihot-20261223-simon-willison-a2976fc9",
+    "title": "Datasette Edit 发布：在浏览器中创建、修改和清理 SQLite 数据库",
+    "originalTitle": "Datasette Edit (Datasette Advent Day 23)",
+    "summary": "Simon Willison 推出 Datasette Edit（edit.datasette.io），提供在浏览器中创建、修改和清理 SQLite 数据库文件的新方式。该工具由 Datasette Lite 演化而来，基于 WebAssembly 和 Pyodide 完全在浏览器内运行，支持私密文件操作；还可通过用户已有的 OpenRouter 账户接入 Datasette Agent，提供 AI 辅助的数据探索与清理。",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-23T23:55:15.000Z",
+    "fetchedAt": "2026-12-24T01:40:57.158Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "开源项目",
+      "开发者工具",
+      "AI 应用",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Datasette",
+      "SQLite",
+      "WebAssembly",
+      "AI Agent"
+    ],
+    "context": "这是 Datasette 圣诞倒数日系列第 23 天的更新，延续了其纯浏览器端数据工具路线。",
+    "contentHtml": "<p>23rd December 2026 - Link Blog</p><p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong>. Datasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p><p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p><p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href=\"https://agent.datasette.io/\">Datasette Agent</a> backend that runs against your existing <a href=\"https://openrouter.ai/\">OpenRouter</a> account.</p>",
+    "author": "Simon Willison",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>2026年12月23日 - 链接博客</p><p>\", \"</p><p><strong><a href=\"https://simonwillison.net/%22https://datasette.io/videos/day-23-datasette-edit/%22\">Datasette Edit（Datasette Advent 第 23 天）</a></strong>。Datasette Edit（位于 <a href=\"https://simonwillison.net/%22https://edit.datasette.io//%22\">edit.datasette.io</a>）提供了一种使用 Datasette 的新方式，旨在帮助创建、修改和清理 SQLite 数据库文件。</p><p>\", \"</p><p>Datasette Edit 由 <a href=\"https://simonwillison.net/%22https://lite.datasette.io//%22\">Datasette Lite</a> 演化而来——即使用 WebAssembly 和 Pyodide 在浏览器中运行 Datasette——但有了新的目标：支持使用完全在浏览器中运行的编辑工具进行私密文件操作。</p><p>\", \"</p><p>Datasette Edit 还可以选配 AI 驱动的数据探索和清理操作，它使用 <a href=\"https://simonwillison.net/%22https://agent.datasette.io//%22\">Datasette Agent</a> 后端，基于你现有的 <a href=\"https://simonwillison.net/%22https://openrouter.ai//%22\">OpenRouter</a> 账户运行。</p><p>\"]}</p>"
+  },
+  {
     "id": "aihot-20261223-aws-ml-24493014",
     "title": "HPE 如何基于 AWS Quick 构建多云财务管理",
     "originalTitle": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
@@ -4892,39 +4927,6 @@
     ],
     "context": "Datasette Advent 系列第 22 天更新，展示了从分布式追踪到加索引的完整 SQL 调优流程，对数据工具开发者有实操参考价值。",
     "contentHtml": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>\n<p>The video features these plugins, all created by Alex:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li>\n</ul>\n<p><lite-youtube videoid=\"37mhB09h6E4\" js-api=\"js-api\"\n  title=\"Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n  playlabel=\"Play: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/opentelemetry\">opentelemetry</a></p>"
-  },
-  {
-    "id": "aihot-20261222-simon-willison-0dd1cd3e",
-    "title": "datasette-export-database 0.3a3 发布：修复恶意文件名可触发代码执行的漏洞",
-    "originalTitle": "datasette-export-database 0.3a3",
-    "summary": "Simon Willison 发布 datasette-export-database 0.3a3，修复了导出带恶意文件名的数据库时可能触发代码执行的安全漏洞。该漏洞由 Claude Opus 5.6 在将此插件集成到另一项目时发现。",
-    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-22T23:57:20.000Z",
-    "fetchedAt": "2026-12-23T01:14:25.575Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "开源工具",
-      "AI安全",
-      "版本更新",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Datasette",
-      "安全漏洞",
-      "Claude",
-      "版本发布"
-    ],
-    "context": "安全修复类小版本更新，漏洞由 Claude Opus 5.6 发现，展示了 AI 参与代码安全审查的场景。",
-    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>"
   },
   {
     "id": "aihot-20261222-hacker-news-top-75bbe1cf",
