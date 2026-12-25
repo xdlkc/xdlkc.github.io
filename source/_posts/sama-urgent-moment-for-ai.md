@@ -11,6 +11,9 @@ tags:
   - "Sam Altman"
 categories:
   - 翻译
+audio: /uploads/sama-urgent-moment-for-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "06:22"
 ---
 中文翻译｜原作者 [Sam Altman](https://x.com/sama)
 
