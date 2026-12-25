@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/addy-osmani-testing-for-coding-agents/cover.jpg
+audio: /uploads/addy-osmani-testing-for-coding-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:05"
 ---
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
 

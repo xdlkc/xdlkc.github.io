@@ -1,0 +1,20 @@
+{
+  "slug": "addy-osmani-testing-for-coding-agents",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2129,
+  "chunks": 1,
+  "duration_ms": 425016,
+  "duration": "07:05",
+  "cache_hash": "ae83bdd2b939267d",
+  "highlights": [
+    "验证闭环扩容：自动验证让 Agent 读取失败信息并自主重试；Claude Code 约 90% 的代码由 Claude 编写，有闭环后可并行处理几十个任务，无闭环通常只能并行一两个。",
+    "分层验证契约：先开启确定、快速且结果明确的一键类型检查、Linter 与构建；单元测试用明确输入输出先见失败，集成测试用容器化 Postgres 捕获迁移等错误，不可控外部有测试模式则用，否则 Mock。",
+    "端到端抗作弊：把核心用户旅程定义为不可修改的外部契约，允许 Agent 重写购物车、状态库或 API；多节点核验金额与订单列表以缓解硬编码；种子数据、文本选择器、隔离环境和信号等待用于消除 Flaky。",
+    "属性与模型补盲：fast-check/Hypothesis 自动生成边界输入并缩减最简反例，覆盖非负、幂等性等不变量；TLA+ 穷举时序，找出租约过期后旧 Worker 重复扣款的路径，以认领编号拒绝旧请求。",
+    "委派边界工程化：先以结账旅程建立单命令套件，用 Hook 拦截编辑工具改测，每轮只跑核心流程、其余留给 CI；e2e 目录 PR 强制人工审查。测试决定委派规模，但业务价值、UX、安全与可维护性须人工判断。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
