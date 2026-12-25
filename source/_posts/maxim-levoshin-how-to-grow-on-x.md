@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/maxim-levoshin-how-to-grow-on-x/cover-2134109312200884224.jpg
+audio: /uploads/maxim-levoshin-how-to-grow-on-x/audio.mp3
+audio_mode: podcast
+audio_duration: "06:33"
 ---
 中文翻译｜原作者 [Max | Lifemaxxing](https://x.com/MaximLevoshin)
 
