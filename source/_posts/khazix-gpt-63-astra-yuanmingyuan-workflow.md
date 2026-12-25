@@ -14,6 +14,9 @@ original_url: https://x.com/Khazix0918/status/2133770464149623120
 original_title: "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。"
 canonical_original: true
 cover: /uploads/khazix-gpt-63-astra-yuanmingyuan-workflow/cover-2133769372221292544.jpg
+audio: /uploads/khazix-gpt-63-astra-yuanmingyuan-workflow/audio.mp3
+audio_mode: podcast
+audio_duration: "08:25"
 ---
 ![](/uploads/khazix-gpt-63-astra-yuanmingyuan-workflow/cover-2133769372221292544.jpg)
 
