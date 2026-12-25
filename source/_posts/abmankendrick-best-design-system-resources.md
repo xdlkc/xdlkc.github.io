@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/abmankendrick-best-design-system-resources/media-01.jpg
+audio: /uploads/abmankendrick-best-design-system-resources/audio.mp3
+audio_mode: podcast
+audio_duration: "07:48"
 ---
 中文翻译｜原作者 [Abraham John 🦄🦓](https://x.com/Abmankendrick)
 
