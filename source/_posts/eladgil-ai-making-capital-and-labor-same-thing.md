@@ -11,6 +11,9 @@ tags:
   - "Elad Gil"
 categories:
   - 翻译
+audio: /uploads/eladgil-ai-making-capital-and-labor-same-thing/audio.mp3
+audio_mode: podcast
+audio_duration: "07:42"
 ---
 中文翻译｜原作者 [Elad Gil](https://x.com/eladgil)
 
