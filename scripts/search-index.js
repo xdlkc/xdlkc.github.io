@@ -1,3 +1,4 @@
+const { load } = require('cheerio');
 const { resolvePostOrigin } = require('./helpers/post-origin');
 
 function toDateString(value) {
@@ -29,6 +30,14 @@ function normalizeTags(tags) {
   return names;
 }
 
+// Keep the existing HTML-string contract for clients with a cached search script,
+// but retain only searchable text, not markup or large inline attributes.
+function compactSearchText(html) {
+  if (typeof html !== 'string' || !html) return '';
+  return load(html, {}, false).root().text().replace(/\s+/g, ' ').trim()
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
 function normalizePost(post, siteConfig = {}) {
   if (!post) return null;
   const title = typeof post.title === 'string' ? post.title : '';
@@ -43,8 +52,8 @@ function normalizePost(post, siteConfig = {}) {
     tags: normalizeTags(post.tags),
     categories: normalizeTags(post.categories),
     date: toDateString(post.date || post.updated),
-    excerpt: typeof post.excerpt === 'string' ? post.excerpt : '',
-    content: typeof post.content === 'string' ? post.content : ''
+    excerpt: compactSearchText(post.excerpt),
+    content: compactSearchText(post.content)
   };
 
   if (origin.hasExternalAuthor && origin.rawAuthor) {

@@ -451,8 +451,8 @@
       : post.kind === 'translate'
         ? ['译文', '翻译', 'translate', 'translation']
         : [];
-    const content = stripHtmlToText(post.content || '', {}).toLowerCase();
-    const excerpt = stripHtmlToText(post.excerpt || '', {}).toLowerCase();
+    const content = (post.searchContent ?? stripHtmlToText(post.content || '', {})).toLowerCase();
+    const excerpt = (post.searchExcerpt ?? stripHtmlToText(post.excerpt || '', {})).toLowerCase();
 
     const tokens = Array.isArray(queryTokensLower)
       ? queryTokensLower.filter(Boolean)
@@ -792,14 +792,20 @@
       .map((r) => r.tag);
   }
 
-  function searchPosts(posts, query) {
+  function preparePosts(posts, document) {
+    return (posts || []).map(normalizePost).filter(Boolean).map(post => ({
+      ...post,
+      searchContent: stripHtmlToText(post.content, { document }),
+      searchExcerpt: stripHtmlToText(post.excerpt, { document }),
+    }));
+  }
+
+  function searchPosts(posts, query, { prepared = false } = {}) {
     const parsed = parseQuery(query);
     const tokensLower = parsed.tokensLower;
     if (tokensLower.length === 0) return [];
 
-    const normalized = (posts || [])
-      .map(normalizePost)
-      .filter(Boolean);
+    const normalized = prepared ? posts : (posts || []).map(normalizePost).filter(Boolean);
 
     const scored = normalized
       .map((post) => ({ post, score: scorePost(post, tokensLower, { mode: parsed.mode }) }))
@@ -837,7 +843,7 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
             <circle cx="11" cy="11" r="7"/><path d="m16.2 16.2 3.8 3.8"/>
           </svg>
-          <input class="site-search-input search-input" data-site-search-input type="search" placeholder="${i18n.placeholder}" autocomplete="off" />
+          <input class="site-search-input search-input" data-site-search-input type="search" enterkeyhint="search" placeholder="${i18n.placeholder}" autocomplete="off" />
           <button class="site-search-close" data-site-search-close type="button" aria-label="${i18n.close}">${i18n.close}</button>
         </div>
         <div class="site-search-body search-results" data-site-search-scroll>
@@ -1439,20 +1445,35 @@
     });
   }
 
-  async function fetchDbJson(view) {
+  async function fetchDbJson(view, timeoutMs = 12000) {
     let lastStatus = null;
     const fetchFromView = view.fetch?.bind(view) || globalThis.fetch;
-
     for (const url of DB_URLS) {
+      const controller = new AbortController();
+      let timer;
       try {
-        const res = await fetchFromView(url, { credentials: 'same-origin' });
-        lastStatus = res.status;
-        if (res.ok) return await res.json();
+        const timeout = new Promise((_, reject) => {
+          timer = view.setTimeout(() => {
+            controller.abort();
+            reject(new Error('search index timeout'));
+          }, timeoutMs);
+        });
+        const download = (async () => {
+          const res = await fetchFromView(url, { credentials: 'same-origin', signal: controller.signal });
+          lastStatus = res.status;
+          if (!res.ok) throw new Error('search index HTTP ' + res.status);
+          const db = await res.json();
+          if (!Array.isArray(db) && !Array.isArray(db?.posts) && !Array.isArray(db?.data)
+            && !Array.isArray(db?.models?.Post)) throw new Error('invalid search index');
+          return db;
+        })();
+        return await Promise.race([download, timeout]);
       } catch {
-        // try next source
+        // Try the next source, including on timeout or malformed JSON.
+      } finally {
+        view.clearTimeout(timer);
       }
     }
-
     throw new Error(`db fetch failed: ${lastStatus || 'network'}`);
   }
 
@@ -1516,7 +1537,7 @@
     return true;
   }
 
-  function initSiteSearch({ root = document, location = globalThis.location, storage } = {}) {
+  function initSiteSearch({ root = document, location = globalThis.location, storage, indexTimeoutMs = 12000 } = {}) {
     if (!root?.querySelectorAll) return;
     if (root.__siteSearchBound) return;
     root.__siteSearchBound = true;
@@ -1555,6 +1576,7 @@
     bindCopyLinkButtons({ root, document: root, window: win, navigator: win?.navigator, location });
 
     let cachedDb = null;
+    let cachedPosts = [];
     let dbLoading = null;
     let cachedTopTags = null;
     let cachedAllTags = null;
@@ -1567,11 +1589,12 @@
     async function ensureDb() {
       if (cachedDb) return cachedDb;
       if (dbLoading) return dbLoading;
-      dbLoading = fetchDbJson(win)
+      dbLoading = fetchDbJson(win, indexTimeoutMs)
         .then((db) => {
+          const posts = extractPostsFromDb(db);
+          cachedPosts = preparePosts(posts, root);
           cachedDb = db;
           try {
-            const posts = extractPostsFromDb(db);
             previews = posts.filter(post => post.date && post.path).sort((a, b) =>
               String(b.date).localeCompare(String(a.date))
             ).slice(0, 6);
@@ -1589,34 +1612,80 @@
       return dbLoading;
     }
 
-    function handleOpen() {
-      openDialog(dialog);
+    let debounce = null;
+    let searchRevision = 0;
+    let composing = false;
 
-      const lastQuery = loadLastQuery(storageRef);
-      input.value = lastQuery || '';
-
-      renderResults({
-        root,
-        query: input.value,
-        results: [],
-        suggestions: defaultSuggestions(),
-        storage: storageRef
-      });
-      resetSelection();
-
-      // If we have a persisted query, trigger a best-effort search render.
-      // This reuses the existing input handler (incl. ensureDb).
-      if (input.value) {
-        try {
-          input.dispatchEvent(new win.Event('input', { bubbles: true }));
-        } catch {
-
-          // ignore
-        }
+    function renderStatus(state) {
+      const zh = root.documentElement?.dataset?.langMode === 'zh';
+      const hint = dialog.querySelector('[data-site-search-hint]');
+      if (hint) {
+        hint.hidden = true;
+        hint.style.display = 'none';
       }
+      const container = dialog.querySelector('[data-site-search-results]');
+      if (!container) return;
+      container.replaceChildren();
+      const status = root.createElement('div');
+      status.className = 'site-search-empty';
+      status.setAttribute('role', 'status');
+      status.setAttribute('data-site-search-state', state);
+      const message = root.createElement('p');
+      message.textContent = state === 'error'
+        ? (zh ? '搜索索引加载失败，请重试。' : 'Failed to load search index. Please retry.')
+        : state === 'searching'
+          ? (zh ? '正在搜索…' : 'Searching…')
+          : (zh ? '正在加载搜索索引…' : 'Loading search index…');
+      status.append(message);
+      if (state === 'error') {
+        const retry = root.createElement('button');
+        retry.type = 'button';
+        retry.className = 'site-search-suggest-chip';
+        retry.setAttribute('data-site-search-retry', '');
+        retry.textContent = zh ? '重试' : 'Retry';
+        const archives = root.createElement('a');
+        archives.href = '/archives/';
+        archives.textContent = zh ? '浏览归档' : 'Browse archives';
+        status.append(retry, root.createTextNode(' '), archives);
+      }
+      container.append(status);
+      resetSelection();
+    }
+
+    function cancelSearch() {
+      win.clearTimeout?.(debounce);
+      searchRevision++;
+    }
+
+    function requestSearch({ immediate = false } = {}) {
+      cancelSearch();
+      const rev = searchRevision;
+      const q = String(input.value || '').trim();
+      const current = () => rev === searchRevision && input.value.trim() === q && isDialogOpen();
+      if (q || !cachedDb) renderStatus(cachedDb ? 'searching' : 'loading');
+      else {
+        renderResults({ root, query: '', results: [], suggestions: defaultSuggestions(), storage: storageRef });
+        resetSelection();
+        return;
+      }
+      const run = async () => {
+        try {
+          await ensureDb();
+          if (!current()) return;
+          const results = q ? searchPosts(cachedPosts, q, { prepared: true }) : [];
+          if (q) addSearchHistory(storageRef, q);
+          renderResults({ root, query: q, results, suggestions: defaultSuggestions(), storage: storageRef });
+          resetSelection();
+        } catch {
+          if (current()) renderStatus('error');
+        }
+      };
+      if (immediate) run();
+      else debounce = win.setTimeout(run, 120);
     }
 
     function handleClose() {
+      cancelSearch();
       try {
         saveLastQuery(storageRef, input?.value || '');
       } catch {
@@ -1625,39 +1694,10 @@
       closeDialog(dialog);
     }
 
-    async function openWithIndex() {
-      handleOpen();
-      try {
-        await ensureDb();
-        if (!String(input?.value || '').trim()) {
-          renderResults({ root, query: '', results: [], suggestions: defaultSuggestions(), storage: storageRef });
-        }
-      } catch (err) {
-        const outerHint = dialog.querySelector('[data-site-search-hint]')
-          || dialog.querySelector('[data-site-search-scroll] > .site-search-hint');
-        if (outerHint) {
-          outerHint.hidden = true;
-          if (outerHint.style) outerHint.style.display = 'none';
-        }
-        const container = dialog.querySelector('[data-site-search-results]');
-        if (container) {
-          const langMode = root?.documentElement?.dataset?.langMode === 'zh' ? 'zh' : 'en';
-          const loadFail = langMode === 'zh' ? '搜索索引加载失败' : 'Failed to load search index';
-          const retryLater = langMode === 'zh' ? '你可以稍后重试' : 'You can retry later';
-          const archivesHint = langMode === 'zh'
-            ? '或直接去 <a href="/archives/">文章</a>'
-            : 'Or jump to <a href="/archives/">Archives</a>';
-          container.innerHTML = `
-            <div class="site-search-empty" data-site-search-empty>
-              <p>${loadFail}</p>
-              <ul>
-                <li>${retryLater}</li>
-                <li>${archivesHint}</li>
-              </ul>
-            </div>
-          `.trim();
-        }
-      }
+    function openWithIndex() {
+      openDialog(dialog);
+      input.value = loadLastQuery(storageRef);
+      requestSearch({ immediate: true });
     }
 
     root.querySelectorAll('[data-site-search-trigger]').forEach(btn => {
@@ -1710,9 +1750,16 @@
         return;
       }
 
+      const retry = event.target?.closest?.('[data-site-search-retry]');
+      if (retry) {
+        requestSearch({ immediate: true });
+        return;
+      }
+
       // Clear recent searches.
       const clearRecent = event.target?.closest?.('[data-site-search-clear-recent]');
       if (clearRecent) {
+        cancelSearch();
         saveRecentQueries(storageRef, []);
         if (input) input.value = '';
         renderResults({
@@ -1732,6 +1779,7 @@
       // Clear search history.
       const clearHistory = event.target?.closest?.('[data-site-search-history-clear]');
       if (clearHistory) {
+        cancelSearch();
         clearSearchHistory(storageRef);
         if (input) input.value = '';
         renderResults({
@@ -1847,6 +1895,7 @@
     if (win?.addEventListener) {
       win.addEventListener('xdlkc:lang-change', () => {
         applyDialogI18n();
+        if (isDialogOpen()) requestSearch({ immediate: true });
       });
     }
 
@@ -2025,32 +2074,18 @@
       }
     });
 
-    let debounce = null;
-    input?.addEventListener('input', () => {
-      win.clearTimeout?.(debounce);
-      debounce = win.setTimeout(async () => {
-        const q = String(input.value || '').trim();
-        if (!q) {
-          renderResults({ root, query: '', results: [], suggestions: defaultSuggestions(), storage: storageRef });
-          resetSelection();
-          return;
-        }
-
-        try {
-          const db = await ensureDb();
-          if (input.value.trim() !== q) return;
-          const posts = extractPostsFromDb(db);
-          const results = searchPosts(posts, q);
-          // Save to search history whenever a search is executed
-          addSearchHistory(storageRef, q);
-          renderResults({ root, query: q, results, suggestions: { topTags: cachedTopTags || [], allTags: cachedAllTags || [] }, storage: storageRef });
-          resetSelection();
-        } catch (err) {
-          renderResults({ root, query: q, results: [], suggestions: { topTags: cachedTopTags || [], allTags: cachedAllTags || [] }, storage: storageRef });
-          resetSelection();
-        }
-      }, 120);
+    input?.addEventListener('compositionstart', () => {
+      composing = true;
+      cancelSearch();
     });
+    input?.addEventListener('compositionend', () => {
+      composing = false;
+      requestSearch();
+    });
+    input?.addEventListener('input', (event) => {
+      if (!composing && !event.isComposing) requestSearch();
+    });
+
   }
 
   return {
