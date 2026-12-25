@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/levelsio-cancelled-whoop-for-free-noop/media-01.jpg
+audio: /uploads/levelsio-cancelled-whoop-for-free-noop/audio.mp3
+audio_mode: podcast
+audio_duration: "05:07"
 ---
 中文翻译｜原作者 [@levelsio](https://x.com/levelsio)
 

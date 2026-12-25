@@ -1,0 +1,20 @@
+{
+  "slug": "levelsio-cancelled-whoop-for-free-noop",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1614,
+  "chunks": 1,
+  "duration_ms": 306936,
+  "duration": "05:07",
+  "cache_hash": "78957be57433a6d3",
+  "highlights": [
+    "订阅溢价可被绕过：同一条 WHOOP 手环可改由开源 NOOP 免费读取全部指标，说明年付 359 美元并非获取数据的必要条件；竞品普遍免订阅，进一步暴露其定价失衡。",
+    "本地同步解耦采集：NOOP 在笔记本侧与手环同步，避开受限云端 API，将健康数据先落到可控本地，再开放给上层应用使用。",
+    "代理机器人自动入流：Claude 机器人自动把同步数据 POST 到 VPS 态势监控应用，把一次性设备采集转化为持续数据流，并可与收入、服务在线率统一追踪。",
+    "开放接口优先体验：NOOP 允许获取全部指标，省去 WHOOP API 的严格限制与繁琐调用；相较持续出 Bug 且操作复杂的 iOS 界面，后端可编程性构成更实际的产品价值。",
+    "定价不等于价值认同：Apple Watch、Garmin、Polar、Amazfit 均无订阅费时，手环每月 29 美元难获普通用户支持；营销押注 C 罗等传统明星，未触达更广泛人群。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
