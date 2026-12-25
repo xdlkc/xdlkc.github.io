@@ -1,0 +1,20 @@
+{
+  "slug": "0xburdete-garry-tan-gstack-claude-code-setup",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2382,
+  "chunks": 1,
+  "duration_ms": 441432,
+  "duration": "07:21",
+  "cache_hash": "52ac46eb9ffe7d94",
+  "highlights": [
+    "三周重构降本验证：Garry Tan 称，借助 GStack，他在三周内基本重建 Posterous；原项目耗费两年、1000 万美元和十名工程师，说明瓶颈可能在协作脚手架，而非模型智力。",
+    "轻框架重技能范式：外层 Harness 只做轻量调度与约束，把产品知识、角色职责和执行方法沉淀为专业 Skills；复杂度落在可复用能力，而非脆弱的临时提示词链路。",
+    "结构化团队替代单体：把单个编程 Agent 组织成有角色分工、流程规范和审查闭环的工程团队，以阶段性验收抑制模型在长任务中代码跑偏。",
+    "工具链形成执行闭环：Conductor 并行编排 Claude Code/GStack Agent，E2B 提供沙箱；Playwright MCP 负责浏览器 QA，MCP 再连接 GitHub、Gmail。",
+    "从提示词到技能资产：把领域知识、角色分工、流程与审查固化为可复用 Skills，才能在增加 Agent 时保持行为一致；“全免费”仅指工具获取成本，不代表生产部署没有集成、测试与运维代价。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

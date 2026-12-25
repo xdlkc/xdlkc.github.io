@@ -11,6 +11,9 @@ tags:
   - "开源工具"
 categories:
   - 翻译
+audio: /uploads/0xburdete-garry-tan-gstack-claude-code-setup/audio.mp3
+audio_mode: podcast
+audio_duration: "07:21"
 ---
 中文翻译｜原作者 [Burdete](https://x.com/0xBurdete)
 
