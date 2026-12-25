@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/finn-ardley-3d-animations-claude-blender/cover-2129479157524402176.jpg
+audio: /uploads/finn-ardley-3d-animations-claude-blender/audio.mp3
+audio_mode: podcast
+audio_duration: "06:28"
 ---
 
 中文翻译｜原作者 [Finn](https://x.com/finnardley)

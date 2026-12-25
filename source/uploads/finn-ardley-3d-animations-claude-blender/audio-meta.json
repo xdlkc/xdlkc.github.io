@@ -1,0 +1,20 @@
+{
+  "slug": "finn-ardley-3d-animations-claude-blender",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2011,
+  "chunks": 1,
+  "duration_ms": 387792,
+  "duration": "06:28",
+  "cache_hash": "ff2f7251c773d2b0",
+  "highlights": [
+    "扁平渲染同质化：Claude 驱动 HTML/Three.js 已出现约 500 个同质账号；AI 视频自动化又受重抽成本、文字扭曲和爆发运镜不稳定制约，工程上应转向可编辑的真实 3D 场景。",
+    "本地控制闭环：Claude 通过 Blender MCP 插件直接操纵本地 Blender，把几何、材质、灯光和镜头变成可复现编辑对象；两周投入超 2000 美元额度，沉淀出可复用 Skill。",
+    "模板与引擎复用：50 个模板集中覆盖 X 光、爆炸拆解、地图、图表和 UI；同一 Skill 自动路由 Blender、Three.js/Remotion 及代码动画等引擎，兼顾镜头预设复用与主体替换。",
+    "镜头规范资产化：Ricks Clips 工作室把 20 个绑定骨骼角色、1930 年代街区、镜头规范、自动构图检查和 Lite/Full 灯光档打包为预设资产，把剪辑经验固化为可复用约束。",
+    "人机协作边界：配置仅需 7 分钟，但 Blender 必须常开且插件须 Allow 授权，图像模型只提供参考静帧；Claude 执行场景操作，人工仍要控制首帧动作、三秒钩子、构图与节奏，审美验收不可省略。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
