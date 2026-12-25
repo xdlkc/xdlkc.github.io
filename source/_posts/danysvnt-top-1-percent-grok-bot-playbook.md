@@ -11,6 +11,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/danysvnt-top-1-percent-grok-bot-playbook/cover.jpg
+audio: /uploads/danysvnt-top-1-percent-grok-bot-playbook/audio.mp3
+audio_mode: podcast
+audio_duration: "08:48"
 ---
 
 中文翻译｜原作者 [Dany](https://x.com/danysvnt)
