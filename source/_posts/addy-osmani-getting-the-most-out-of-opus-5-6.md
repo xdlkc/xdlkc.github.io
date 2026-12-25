@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/addy-osmani-getting-the-most-out-of-opus-5-6/cover.jpg
+audio: /uploads/addy-osmani-getting-the-most-out-of-opus-5-6/audio.mp3
+audio_mode: podcast
+audio_duration: "06:58"
 ---
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
 

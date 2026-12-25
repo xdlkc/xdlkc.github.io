@@ -1,0 +1,20 @@
+{
+  "slug": "addy-osmani-getting-the-most-out-of-opus-5-6",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2047,
+  "chunks": 1,
+  "duration_ms": 418464,
+  "duration": "06:58",
+  "cache_hash": "6c752c7791844ef4",
+  "highlights": [
+    "开放式目标驱动：只给结果、评分与环境，让模型自定路径并靠失败测试迭代，预设步骤可能抑制方案探索；棋类引擎自发训练轻量网络，对弈100局胜98局，港口预判集卡位置避堵，卸完360箱而Opus 5.5仅89箱。",
+    "视觉证据闭环：直接附上图纸、照片与截图，要求交叉核对尺寸、冲突项和生成结果；12页修缮图中的31项工程量与门窗数据五次全对，并生成可点击的三维报价应用。",
+    "变更式增量开发：将新约束标在现有方案图上，明确未标注区域不可变并复用验收清单；最高推理强度下，修改后PCB在5次中3次通过全部70项检查，补一轮反馈后达4/5，Opus 5.5两轮均为0。",
+    "审查与模型选型：Opus 5.6强自检换来可靠性但更耗时；发布级成果交全新子智能体盲审并迭代，小修则在CLAUDE.md禁止额外基准、重复测试与越界修改；多Agent长周期无人值守优先Fable5.2。",
+    "工程配置边界：max_tokens设128000并流式，思考也计配额；压缩额度16000 token，xhigh/max用64000 token；改历史即400，结构化输出查stop_reason。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
