@@ -14,6 +14,9 @@ original_url: https://x.com/XiangFuTV/status/2134155289607684320
 original_title: "别再只会拿 Grok 分析行情了：GitHub 开源工具搭建 24 小时自动运行的 AI 交易助手"
 canonical_original: true
 cover: /uploads/xiangfutv-grok-open-source-24h-ai-trading/body-01.jpg
+audio: /uploads/xiangfutv-grok-open-source-24h-ai-trading/audio.mp3
+audio_mode: podcast
+audio_duration: "07:03"
 ---
 别再只会拿 Grok 分析行情了，GitHub 上已经有一整套成熟的开源工具，可以用来搭建 24 小时自动运行的 AI 量化交易系统
 

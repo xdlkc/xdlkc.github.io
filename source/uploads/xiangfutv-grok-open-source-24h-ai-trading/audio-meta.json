@@ -1,0 +1,20 @@
+{
+  "slug": "xiangfutv-grok-open-source-24h-ai-trading",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2111,
+  "chunks": 1,
+  "duration_ms": 422568,
+  "duration": "07:03",
+  "cache_hash": "f1f4c0cd1e8bc002",
+  "highlights": [
+    "工具链定义能力边界：提示词仅描述交易意图，真正决定智能体可观测性、策略验证深度与执行闭环的是行情、回测、组合、订单簿和成交接口。",
+    "跨市场延迟套利：以外部交易所 BTC 价格为领先信号、Polymarket CLOB 深度为跟随端，量化响应时延，并以手续费、滑点和成交失败后的净收益验证优势。",
+    "跨源数据时间对齐：Cryptofeed 同步逐笔成交与订单簿，Polymarket CLOB 补充深度，DuckDB 统一记录时间戳与市场状态，为延迟测量和交易复盘建立可重放底座。",
+    "回测与绩效双层筛选：VectorBT 批量测试入场、退出参数并比较收益、频率和回撤，QuantStats 复核夏普、胜率与波动，skfolio 再纳入成本、换手、相关性和仓位上限。",
+    "分层执行与风控闭环：AI 负责分析和任务协调，程序严格执行信号、仓位与订单；APScheduler 驱动定时研究，实盘前必须依次通过历史回测和模拟成交验证。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
