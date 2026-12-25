@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/addy-osmani-how-i-use-claude-code/cover-2132674634822946816.png
+audio: /uploads/addy-osmani-how-i-use-claude-code/audio.mp3
+audio_mode: podcast
+audio_duration: "06:46"
 ---
 
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)

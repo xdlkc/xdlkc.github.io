@@ -1,0 +1,20 @@
+{
+  "slug": "addy-osmani-how-i-use-claude-code",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2039,
+  "chunks": 1,
+  "duration_ms": 406404,
+  "duration": "06:46",
+  "cache_hash": "fad036731a7c03c8",
+  "highlights": [
+    "野心驱动整成品：以体验目标而非框架约束，要求一次交付完整成品，让 Claude 自主补齐物理、镜头与音效细节并实机录屏；把五分钟一次介入降到每日两三次，才可从并行两三个会话扩展到几十个。",
+    "协调者调度线程：Claude Project 以协调对话拆分子线程，独立云端机并行执行；同文件归同线程，可逆改动自主决策，存档格式或合并需审批。支线给完整上下文，审查 Agent 不给背景，避免顺从假设。",
+    "应用内可验证闭环：内置固定种子、单步时钟和自动驾驶，让 Claude 无渲染跑完36趟并遍历角色、模式与操作组合；verify Skill 固化启动，外部目标模型须依据打印证据复核，且测试不可修改。",
+    "形式化状态机验证：用 TLA+ 穷举事件顺序、Lean 证明全输入不变量，18行模型四步反例定位“完赛后三秒暂停重启”丢分；反例须在真实实现复现，抽象模型仍需人工审阅，属性测试可批量证伪。",
+    "异步演进与人工边界：Artifact 供人裁决镜头手感，云线程合盖续跑；本地 worktree 隔离端口与数据库，主分支保护、CI 和 deny rules 控制自动化风险，NOTES.md 留存决策及原因。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
