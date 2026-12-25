@@ -16,39 +16,7 @@ categories:
 
 原文：<https://x.com/0x_rody/status/2129165674765295713>
 
-![封面图](/uploads/0x-rody-motion-engineering-with-grok-bot/img-01.jpg)
-
-**图中文字译文**
-
-## 图片 1 — 封面
-
-基于 Grok Bot 的动效工程
-
-完整配置：机器人团队、渲染循环，以及用于 3D 的 Blender
-
-导演 · 建模师 · 动画师 · 渲染师
-render(t) · ffmpeg · Blender · OpenCV
-
-scan.html
-
-```js
-window.render = function (t) {
-  const p = Math.min(t / 2.5, 1);
-  const ease = 1 - (1 - p) ** 3;
-  grid.style.opacity = ease;
-  label.textContent =
-    "C3-C6".slice(0, t * 4);
-  hud.track(frame(t));
-};
-// 输入相同的 t，输出相同的帧
-```
-
-```bash
-$ python render.py --fps 30 --sec 15
-450 帧 → scene.mp4
-```
-
-@0x_rody
+![封面图（译图）](/uploads/0x-rody-motion-engineering-with-grok-bot/img-01.jpg)
 
 我账号上的每一条 HUD 视频，本质上都是一个只包含单一函数的网页。Grok Bot 负责编写网页，ffmpeg 负责将其转为视频。
 
@@ -174,86 +142,8 @@ HUD 视频会追踪画面中真实的手部和面部。Animator 使用 OpenCV �
 
 ![原文配图 2](/uploads/0x-rody-motion-engineering-with-grok-bot/img-02.jpg)
 
-![原文配图 3](/uploads/0x-rody-motion-engineering-with-grok-bot/img-03.jpg)
+![原文配图 3（译图）](/uploads/0x-rody-motion-engineering-with-grok-bot/img-03.jpg)
 
-**图中文字译文**
-
-## 图片 3 — 动效团队
-
-动效团队
-
-每个机器人专司一职，彼此间通过文件衔接
-
-导演负责规划，动画师编写场景，建模师构建 3D，渲染师交付 mp4。谁也不转发聊天消息。
-
-01 · 导演
-编写分镜表
-时间节点、顺序，以及每秒画面上的内容。
-
-02 · 动画师
-每个镜头一个页面
-每个场景暴露 window.render(t)，并读取 tracks.json 用于锚定标签。
-
-03 · 建模师
-在 Blender 中制作 3D
-无头渲染输出至 /assets。
-
-04 · 渲染师
-帧 → mp4 → 音乐
-无头 Chrome 按时间步进，JPEG 帧直接输入 ffmpeg，最后加上音轨。
-
-shots.md
-
-```text
-# 由导演编写
-0.0–2.5   手部入画，网格锁定
-2.5–6.0   推进至关节，"C3–C6"
-6.0–9.5   线框随节拍脉动
-9.5–15.0  镜头拉远，面板数字递增
-
-音乐：氛围音乐，6.0 秒处切入重拍
-格式：1080x1920，30 fps
-✓ 动画师已接手 4 个镜头
-```
-
-文件：shots.md · /scenes · /assets · /out/final.mp4
-
-规则 每个机器人拥有一个文件夹
-
-@0x_rody
-
-![原文配图 4](/uploads/0x-rody-motion-engineering-with-grok-bot/img-04.jpg)
-
-**图中文字译文**
-
-## 图片 4 — 渲染循环
-
-渲染循环
-
-每一帧都是 render(t)
-
-跳转到任意一秒，检查确认，修改一个数字，重新渲染一个场景。
-
-render(t) → 无头 Chrome → JPEG q92 → ffmpeg x264 → mp4
-
-```python
-for i in range(FPS * SECONDS):
-    page.evaluate(f"render({i / FPS})")
-    ff.stdin.write(page.screenshot(
-        type="jpeg", quality=92))
-
-# 帧率 × 秒数 × 单帧耗时
-# 30 × 15 × 0.15 s = 67.5 s
-```
-
-关键帧：t = 1.0 · t = 4.0 · t = 6.5 · t = 9.0 · t = 12.5
-
-先做检查
-在完整渲染前先对 3 个关键帧截图
-
-设定种子的随机
-每次渲染，第 212 帧始终还是第 212 帧
-
-@0x_rody
+![原文配图 4（译图）](/uploads/0x-rody-motion-engineering-with-grok-bot/img-04.jpg)
 
 ![原文配图 5](/uploads/0x-rody-motion-engineering-with-grok-bot/img-05.jpg)
