@@ -11,6 +11,9 @@ tags:
   - "Agent研究"
 categories:
   - 翻译
+audio: /uploads/kaicathyc-surprising-agent-behavior-in-eim1/audio.mp3
+audio_mode: podcast
+audio_duration: "06:49"
 ---
 中文翻译｜原作者 [Kai](https://x.com/kaicathyc)
 
