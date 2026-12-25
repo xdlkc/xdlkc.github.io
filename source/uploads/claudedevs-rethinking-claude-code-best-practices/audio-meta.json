@@ -1,0 +1,20 @@
+{
+  "slug": "claudedevs-rethinking-claude-code-best-practices",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2057,
+  "chunks": 1,
+  "duration_ms": 387108,
+  "duration": "06:27",
+  "cache_hash": "d338e2545d378f0a",
+  "highlights": [
+    "职责交棒式最佳实践：重心从 Prompt 转向工程配置，引导交模型、审批交自动模式、拒绝交 deny 与沙箱；对新模型继续堆 IMPORTANT/NEVER 反而跑偏。",
+    "自动模式的分类器边界：分类器本质是第二个模型，1053 人实验中仅 14% 人工识破植入的危险命令、自动模式拦下 89%，旧 allow 规则却能直接绕过它。",
+    "deny 规则与沙箱分层：deny 命中即拦截、分类器看不到请求，Bash 只匹配字面文本，git checkout . 与 sh -c 均可绕过；沙箱把边界下沉到 OS 内核，依赖偷读 .env 也被拦。",
+    "验收与审查闭环：验收测试目录用 Edit deny 锁住，Stop Hook 返回 0 放行、2 退回修复、1 被判脚本故障而收工；写码与审查须由不同会话承担，规则决定能否合并。",
+    "云端会话与编排失效面：密钥以 network secret 代理注入、模型看不到明文；Project 云端线程不读仓库 settings.json，deny 与 Hook 失效，只能靠 CI 与分支保护兜底。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -13,6 +13,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/claudedevs-rethinking-claude-code-best-practices/cover-og.png
+audio: /uploads/claudedevs-rethinking-claude-code-best-practices/audio.mp3
+audio_mode: podcast
+audio_duration: "06:27"
 ---
 中文翻译｜原作者 [ClaudeDevs](https://x.com/ClaudeDevs)
 
