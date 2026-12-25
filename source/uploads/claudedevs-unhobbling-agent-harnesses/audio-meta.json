@@ -1,0 +1,20 @@
+{
+  "slug": "claudedevs-unhobbling-agent-harnesses",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2148,
+  "chunks": 1,
+  "duration_ms": 414216,
+  "duration": "06:54",
+  "cache_hash": "33e0b1555f78e37d",
+  "highlights": [
+    "结构黄金区间：Harness 应随模型能力动态增删结构；显式推理、固定步骤和仪式复查曾是弱模型补丁，如今会抬高成本或封死路径，完成标准比固定解题步骤更重要。",
+    "验证下沉到终态：前沿模型已能自检，仪式化复查和逐次工具审查应退出主循环；仅按明确完成标准验收终态并回传失败，客服基准中分别徒增约23%与89%成本，准确率均无提升。",
+    "通用工具释放策略：功能单一且重叠的窄工具、强制专家子 Agent 会封死行动空间；提供简洁的 SQL、Git 接口，让模型自建公告、任务、笔记和完成表，FLT 协作复用部分证明后仅耗原三分之一输出 Token。",
+    "资源信号必须可见：显式展示真实 Token 与时间预算，避免过小倒计时诱导提前收尾；6,000 Token 时班次末5单仅解41%，40,000 Token 时全解，effort 应取代 IMPORTANT 等强化词。",
+    "审计驱动结构演进：运行 prompt-audit、harness-audit 扫描 Prompt 与代码，以 Evals 验证改动；人工注入八类反模式时单均成本降约23%、准确率升约0.8个百分点，指南随模型更新。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

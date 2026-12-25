@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/claudedevs-unhobbling-agent-harnesses/cover-og.png
+audio: /uploads/claudedevs-unhobbling-agent-harnesses/audio.mp3
+audio_mode: podcast
+audio_duration: "06:54"
 ---
 中文翻译｜原作者 [ClaudeDevs](https://x.com/ClaudeDevs)
 
