@@ -1,0 +1,20 @@
+{
+  "slug": "mitchellh-first-non-terminal-blocks-in-rex",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2078,
+  "chunks": 1,
+  "duration_ms": 407844,
+  "duration": "06:48",
+  "cache_hash": "331d4d42fe8fba08",
+  "highlights": [
+    "运行时协议注册：Rex 的服务端与客户端无需预知 Block，全部能力在运行时注册并按协议装配，打破传统终端应用必须绑定宿主环境的预设边界。",
+    "非终端执行模型：Rex Block 不依赖 pty、shell 或子进程，终端风格仅是可选 UI 范式，而非执行底座，因此可原生承载图形界面与结构化交互。",
+    "SDK 原生能力边界：Block SDK 除渲染界面外，还能打开原生窗口、跨主机拖放并暴露结构化 API，使文件系统浏览器等工具摆脱纯文本终端限制。",
+    "多范式可移植设计：同一自定义 Block 可声明终端或图形 UI，客户端或用户按需选择；既有 TUI 可借此渐进迁移，且原生上下文菜单不受终端范式约束。",
+    "交互协议持续扩张：自定义 Block 后续将支持上下文菜单、多窗口、音视频流及更多原生能力，Rex 的演进重点由终端仿真转向可组合的交互协议。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

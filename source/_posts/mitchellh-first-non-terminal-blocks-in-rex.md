@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/mitchellh-first-non-terminal-blocks-in-rex/media-01.jpg
+audio: /uploads/mitchellh-first-non-terminal-blocks-in-rex/audio.mp3
+audio_mode: podcast
+audio_duration: "06:48"
 ---
 中文翻译｜原作者 [Mitchell Hashimoto](https://x.com/mitchellh)
 
