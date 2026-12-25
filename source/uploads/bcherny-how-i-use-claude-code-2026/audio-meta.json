@@ -1,0 +1,20 @@
+{
+  "slug": "bcherny-how-i-use-claude-code-2026",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2470,
+  "chunks": 1,
+  "duration_ms": 446292,
+  "duration": "07:26",
+  "cache_hash": "ea218fd50243f44d",
+  "highlights": [
+    "云端自治编排：95%的任务在Projects推进、5%用Tag；全量迁云后由主代理调度子Agent，自动模式再调用第二Claude审批工具，仅纯本机诊断留在本地。",
+    "闭环验证机制：用verify Skill固化端到端验收路径，并接入iOS模拟器、Chrome扩展或Docker服务，使代理能自行发现缺陷、覆盖边界并迭代修复。",
+    "上下文工程：以高层目标替代逐步指令，并用GitHub、Datadog、Slack等MCP补足运行事实，再将产品、设计与威胁模型写入docs，避免缺上下文导致误判。",
+    "例程化持续优化：用Routines按周自动执行死代码清理、模糊测试、Flaky修复、CI提速和文档同步；以P90低于5分钟、页面加载低于500ms作为可验证目标。",
+    "自动化审查闭环：把代码审查、构建修复、审查意见处理与PR审批交给Claude，按low到高推理力度分层运行；任务粒度随模型季度升级，从单测、单Bug扩展到完整系统。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

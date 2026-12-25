@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/bcherny-how-i-use-claude-code-2026/cover-1.jpg
+audio: /uploads/bcherny-how-i-use-claude-code-2026/audio.mp3
+audio_mode: podcast
+audio_duration: "07:26"
 ---
 中文翻译｜原作者 [Boris Cherny](https://x.com/bcherny)
 
