@@ -1,0 +1,20 @@
+{
+  "slug": "hamelhusain-lies-damned-lies-and-ai-benchmarks",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2601,
+  "chunks": 1,
+  "duration_ms": 521064,
+  "duration": "08:41",
+  "cache_hash": "0150d0087e0478a4",
+  "highlights": [
+    "公开基准失真风险：公开基准只适合粗筛模型，不应单独决定采购；创建者出售数据、服务与失分分析形成利益闭环，评分器、运行框架和标准答案缺陷可被商业包装为权威排名，最终仍需以真实业务构建产品级评测。",
+    "轨迹审计采样策略：至少用一小时抽看失败、高方差、超时及脚手架异常轨迹；Terminal-Bench 4补全隐含要求后由63%升至89%，LiveMCPBench重复23次竟在58%至77%间波动。",
+    "提示词可判性两难：DeepSWE用4561字符、122项规范追求确定性评分，却违背其“简短、贴近真实交互”的声明；自然提示难稳定判分，详尽契约又制造脱离真实工作流的偏置。",
+    "数据与评分器污染：RTEB的1998篇文档含1856个重复副本，合并后总分由0.678升至0.855；OSWorld任务还可从GitHub读取infeasible标记或Gold工作簿直接得分。",
+    "高方差须保留分布：GDPx三次得分0、1.0、0.034，均值0.345掩盖“满分、其余近零”；8小时运行以harness_exit结束却标记timedOut:false，评测应披露分布、超时与退出原因。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

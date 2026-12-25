@@ -1,0 +1,20 @@
+{
+  "slug": "0x-rody-motion-engineering-with-grok-bot",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2049,
+  "chunks": 1,
+  "duration_ms": 364464,
+  "duration": "06:04",
+  "cache_hash": "da2a10c774aaac11",
+  "highlights": [
+    "时间函数化动效：让 Grok Bot 不拖拽时间轴，而是编写由秒数 t 决定全部属性的纯函数 render(t)，支持任意帧抽查、局部重渲染与确定性版本派生。",
+    "四机器人文件协作：Director 生成 shots.md，Animator 读取分镜，Renderer 扫描 scenes，Modeler 按需处理三维；以文件契约交接，避免转发聊天记录造成职责失焦。",
+    "确定性逐帧渲染：无头 Chrome 按时间步进截图，以管道送入 ffmpeg；JPEG 质量 92 提速，禁用 CSS transition 与 Math.random，改用种子随机，确保任意帧可复现。",
+    "预检卡点与增量返工：全量前拼接高变化帧为 contact sheet 拦截错字、越界，并定位音乐响度跃升最大的 Drop 对齐主切点；十轮反馈纯渲染约 11 分钟，单场景微调仅数秒。",
+    "渐进扩展三维链路：纯 HTML 不足时再引入代码动画框架；Blender 无头导出 PNG 序列并等待解码，OpenCV 光流生成 tracks.json，使 3D、HUD 与实拍标注共同服从 render(t)。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

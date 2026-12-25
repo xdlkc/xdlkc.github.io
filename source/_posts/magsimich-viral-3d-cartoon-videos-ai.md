@@ -11,6 +11,9 @@ tags:
   - "教程"
 categories:
   - 翻译
+audio: /uploads/magsimich-viral-3d-cartoon-videos-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "07:18"
 ---
 中文翻译｜原作者 [magsimich](https://x.com/magsimich)
 

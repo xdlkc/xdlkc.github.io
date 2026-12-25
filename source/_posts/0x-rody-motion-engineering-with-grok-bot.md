@@ -11,6 +11,9 @@ tags:
   - "Grok Bot"
 categories:
   - 翻译
+audio: /uploads/0x-rody-motion-engineering-with-grok-bot/audio.mp3
+audio_mode: podcast
+audio_duration: "06:04"
 ---
 中文翻译｜原作者 [rody](https://x.com/0x_rody)
 

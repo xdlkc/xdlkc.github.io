@@ -11,6 +11,9 @@ tags:
   - "创业思考"
 categories:
   - 翻译
+audio: /uploads/greg-isenberg-reverse-engineer-anything-ai-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "06:59"
 ---
 中文翻译｜原作者 [GREG ISENBERG](https://x.com/gregisenberg)
 

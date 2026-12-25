@@ -11,6 +11,9 @@ tags:
   - "Evals"
 categories:
   - 翻译
+audio: /uploads/hamelhusain-lies-damned-lies-and-ai-benchmarks/audio.mp3
+audio_mode: podcast
+audio_duration: "08:41"
 ---
 中文翻译｜原作者 [Hamel Husain](https://x.com/HamelHusain)
 
