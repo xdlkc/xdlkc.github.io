@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/openai-animating-worlds/cover-og.jpg
+audio: /uploads/openai-animating-worlds/audio.mp3
+audio_mode: podcast
+audio_duration: "06:36"
 ---
 中文翻译｜原作者 [OpenAI](https://x.com/OpenAI)
 
