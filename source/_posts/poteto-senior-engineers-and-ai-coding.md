@@ -11,6 +11,9 @@ tags:
   - "研发效率"
 categories:
   - 翻译
+audio: /uploads/poteto-senior-engineers-and-ai-coding/audio.mp3
+audio_mode: podcast
+audio_duration: "06:35"
 ---
 中文翻译｜原作者 [lauren](https://x.com/poteto)
 
