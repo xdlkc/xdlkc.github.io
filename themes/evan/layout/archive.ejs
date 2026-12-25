@@ -11,18 +11,28 @@ const resolveKind = post => {
   if (cats.some(c => ['翻译', '译文', 'Translation'].includes(c)) || tags.some(t => ['中文翻译', '翻译', '译文', 'Translate', 'Translation'].includes(t))) return 'translate';
   return 'original';
 };
-const kindCounts = { all: posts.length, original: 0, translate: 0, repost: 0 };
+// The generator wrapper attaches the exact unpaginated collection for this route.
+const period = [page.year, page.month && String(page.month).padStart(2, '0'), page.day && String(page.day).padStart(2, '0')].filter(Boolean).join('-');
+const section = page.tag || page.category || period;
+const scopePosts = page.archiveScopePosts || posts;
+const records = scopePosts.map(post => ({
+  title: post.title,
+  href: url_for(post.path),
+  kind: resolveKind(post),
+  day: date(post.date, 'YYYY-MM-DD'),
+  datetime: date_xml(post.date)
+}));
+const kindCounts = { all: records.length, original: 0, translate: 0, repost: 0 };
+records.forEach(({kind}) => { if (kind in kindCounts) kindCounts[kind]++; });
+const perPage = page.archiveScopePageSize || Math.max(1, posts.length);
+const archiveData = JSON.stringify({ records, perPage, current: page.current || 1 }).replace(/</g, '\\u003c');
 const groups = new Map();
 posts.forEach(post => {
   const kind = resolveKind(post);
-  if (kindCounts[kind] !== undefined) kindCounts[kind] += 1;
   const year = date(post.date, 'YYYY');
   if (!groups.has(year)) groups.set(year, []);
   groups.get(year).push({ post, kind });
 });
-const period = [page.year, page.month && String(page.month).padStart(2, '0'), page.day && String(page.day).padStart(2, '0')].filter(Boolean).join('-');
-const section = page.tag || page.category || period;
-const showKindFilter = !section && (kindCounts.repost > 0 || kindCounts.translate > 0);
 %>
 <%- partial('_partial/header') %>
 <div class="archive-shell container page-column journal-interior">
@@ -33,8 +43,8 @@ const showKindFilter = !section && (kindCounts.repost > 0 || kindCounts.translat
     <% } else { %>
       <h1 data-en="Archive" data-zh="文章归档">Archive</h1>
     <% } %>
-    <% if (showKindFilter) { %>
-      <div class="archive-kind-filter" role="toolbar" aria-label="Filter posts by type" data-archive-kind-filter>
+    <div data-archive-controls hidden>
+      <div class="archive-kind-filter" role="group" aria-label="Filter posts by type" data-i18n-aria-label-key="archive.filter.type" data-archive-kind-filter>
         <button type="button" class="archive-kind-btn is-active" data-archive-kind="all" aria-pressed="true">
           <span data-i18n-key="archive.filter.all">All</span>
           <span class="archive-kind-count"><%= kindCounts.all %></span>
@@ -43,20 +53,28 @@ const showKindFilter = !section && (kindCounts.repost > 0 || kindCounts.translat
           <span data-i18n-key="archive.filter.original">Original</span>
           <span class="archive-kind-count"><%= kindCounts.original %></span>
         </button>
-        <% if (kindCounts.translate > 0) { %>
-          <button type="button" class="archive-kind-btn" data-archive-kind="translate" aria-pressed="false">
+        <button type="button" class="archive-kind-btn" data-archive-kind="translate" aria-pressed="false">
             <span data-i18n-key="archive.filter.translate">Translation</span>
             <span class="archive-kind-count"><%= kindCounts.translate %></span>
           </button>
-        <% } %>
-        <% if (kindCounts.repost > 0) { %>
-          <button type="button" class="archive-kind-btn" data-archive-kind="repost" aria-pressed="false">
+        <button type="button" class="archive-kind-btn" data-archive-kind="repost" aria-pressed="false">
             <span data-i18n-key="archive.filter.repost">Repost</span>
             <span class="archive-kind-count"><%= kindCounts.repost %></span>
           </button>
-        <% } %>
       </div>
-    <% } %>
+      <div class="archive-refine">
+        <label><span data-i18n-key="archive.filter.from">From</span> <input type="date" data-archive-from></label>
+        <label><span data-i18n-key="archive.filter.to">To</span> <input type="date" data-archive-to></label>
+        <label><span data-i18n-key="archive.filter.sort">Sort</span>
+          <select data-archive-sort>
+            <option value="newest" data-i18n-key="archive.filter.newest">Newest first</option>
+            <option value="oldest" data-i18n-key="archive.filter.oldest">Oldest first</option>
+          </select>
+        </label>
+        <button type="button" class="archive-kind-btn" data-archive-reset data-i18n-key="archive.filter.reset">Reset</button>
+      </div>
+      <p class="archive-result-status timeline-date" data-archive-status role="status" aria-live="polite"></p>
+    </div>
   </header>
   <main id="main-content" class="archive-card" tabindex="-1">
     <% groups.forEach((items, year) => { %>
@@ -86,7 +104,13 @@ const showKindFilter = !section && (kindCounts.repost > 0 || kindCounts.translat
         <% if (page.next) { %><a rel="next" class="read-more" href="<%- url_for(page.next_link) %>"><span class="read-more-text" data-en="Next page" data-zh="下一页">Next page</span></a><% } %>
       </nav>
     <% } %>
+    <nav class="archive-pages archive-filter-pages" data-archive-pages hidden aria-label="Archive pages">
+      <button type="button" class="archive-kind-btn" data-archive-prev data-i18n-key="archive.filter.previous">Previous page</button>
+      <span class="timeline-date" data-archive-page-number></span>
+      <button type="button" class="archive-kind-btn" data-archive-next data-i18n-key="archive.filter.next">Next page</button>
+    </nav>
     <div id="tags"><%- partial('_partial/hot-tags-cloud') %></div>
   </main>
-  <script src="<%- url_for('/js/archive-year-collapsible.js') %>" defer></script>
+  <script type="application/json" data-archive-index><%- archiveData %></script>
+  <script src="<%- url_for('/js/archive-year-collapsible.js?v=20261225b') %>" defer></script>
 </div>

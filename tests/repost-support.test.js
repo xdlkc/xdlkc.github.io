@@ -220,7 +220,7 @@ test('post.ejs renders origin attribution card, editor note, and copyright foote
   assert.match(copyrightFooter.textContent, /本文为转载文章/);
 });
 
-test('archive.ejs renders repost badges and interactive kind filter hides unmatched items and empty years', () => {
+test('archive.ejs renders repost badges and interactive kind filter renders matching posts and years only', () => {
   const posts = [
     {
       title: 'Repost Essay 2026',
@@ -246,7 +246,7 @@ test('archive.ejs renders repost badges and interactive kind filter hides unmatc
     post_origin: (p) => resolvePostOrigin(p, { author: 'Evan Zhang' }),
     partial: () => '',
     url_for: (p) => '/' + String(p).replace(/^\/+/, ''),
-    date: (d, fmt) => (fmt === 'YYYY' ? String(d.getUTCFullYear()) : '12-20'),
+    date: (d, fmt) => (fmt === 'YYYY' ? d.toISOString().slice(0, 4) : fmt === 'YYYY-MM-DD' ? d.toISOString().slice(0, 10) : d.toISOString().slice(5, 10)),
     date_xml: (d) => d.toISOString()
   });
 
@@ -258,12 +258,12 @@ test('archive.ejs renders repost badges and interactive kind filter hides unmatc
 
   ArchiveCollapsible.initArchiveKindFilter({ root: doc, locationSearch: '?kind=repost' });
   const items = [...doc.querySelectorAll('.archive-item')];
-  assert.equal(items[0].hidden, false);
-  assert.equal(items[1].hidden, true);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].dataset.postKind, 'repost');
 
   const years = [...doc.querySelectorAll('.archive-year')];
-  assert.equal(years[0].hidden, false);
-  assert.equal(years[1].hidden, true);
+  assert.equal(years.length, 1);
+  assert.equal(years[0].querySelector('h2').textContent.slice(-4), '2026');
 });
 
 test('search-index and SiteSearch index and display repost badge and original author', () => {
