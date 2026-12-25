@@ -1,5 +1,37 @@
 [
   {
+    "id": "aihot-20261224-cncf-blog-3c22247b",
+    "title": "CNCF 博客：如何构建自己的 DBaaS",
+    "originalTitle": "How to build your own DBaaS",
+    "author": "Diogo Recharte, Founding Engineer, Solanica and Marcin Gwozdz Head of GTM, Solan",
+    "summary": "CNCF 博客发布教程，讲解如何自建 DBaaS（数据库即服务）。文章首先分析用户选用超大规模云厂商或托管服务商全托管数据库的原因，包括降低运维开销、自动备份等优势。",
+    "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+    "source": "CNCF Blog",
+    "publishedAt": "2026-12-24T20:24:41.000Z",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 68,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "开源生态"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "云原生",
+      "DBaaS",
+      "数据库",
+      "工程实践"
+    ],
+    "context": "CNCF 官方博客的工程实践分享，面向希望在自有环境中搭建数据库即服务能力的团队。",
+    "contentHtml": "<p>Posted on December 24, 2026\n\t\t\n\t\t</p><p>CNCF projects highlighted in this post</p><p><a title=\"Go to Kubernetes\" href=\"https://www.cncf.io/projects/kubernetes\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/e0303fdc381c96c1b4461ad1a2437c8f050cfb856fcb8710c9104367ca60f316.svg\" alt=\"Kubernetes logo\">\n\t\t\t</a>\n\t\t\t\t\t\n\t\t\t<a title=\"Go to OpenEverest\" href=\"https://www.cncf.io/projects/openeverest\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/676b57388cb912a08ae638796747d228adc59f342980a854e1c30cd877c586d5.svg\" alt=\"OpenEverest logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><p>First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high availability, simplified scalability, optimized performance, enhanced security, and, most importantly, the fact that you can focus on adding business value instead of managing every DB instance on your own. But at the same time, you need to consider the disadvantages inherent in choosing a predefined offering: higher costs, loss of control, vendor lock-in, inconvenient maintenance windows, or noisy neighbors on shared cloud infrastructure.</p><p>Considering the above, building your own solution is tempting. However, if you’d like to build everything from scratch, it’s a super complex task — and even when it’s done, you need to spend hours maintaining it and managing all the moving parts.</p><p>The easiest way is to use some battle-tested components. Kubernetes, with its automation capabilities and reliability, sounds good, but how do you run stateful workloads in an environment traditionally associated with stateless applications? Fortunately, there are database operators available that can leverage these capabilities and help you orchestrate containers by automating deployment, scaling, and other operations, as well as reconciling the cluster to its desired state. All you need to do is define it in a Custom Resource (CR). However, even if database operators share common features, they still differ in their custom configurations. Scaling, configuring database engine parameters (e.g., postgresql.conf, mysqld), external access configuration (e.g., pooling, load balancers), backups, restores, and monitoring can differ in each case. This is a huge problem, especially when we want to use more than one database engine.</p><p>So what can be done? Recently, the <a href=\"https://openeverest.io/\">OpenEverest</a> project was donated to CNCF and achieved Sandbox status. It’s fully open source software designed for database management and provisioning on any Kubernetes cluster. It abstracts the complexity of database operators, unifies configurations of common features, and introduces common OpenEverest CRs instead of operator-specific ones. All under the Apache License 2.0.</p><p><strong>Challenges we faced during OpenEverest development: some history</strong></p><p>OpenEverest started as Percona Everest, a DBaaS layer on top of the Percona operators for MySQL, PostgreSQL, and MongoDB. To give users a consistent experience across all three, we introduced a single common custom resource in v1, <em>DatabaseCluster</em>, which the OpenEverest operator translated into each engine’s own CR.</p><p>The unified experience was the right goal, and so was a shared CR. But <em>DatabaseCluster</em> was simple and opinionated by design, which made it easy to use but hard to extend. We designed it around what the engines had in common, so we could only accommodate engine-specific features by hacking engine-specific sections into the shared CRD. Even a single new feature meant changing the CRD, the operator, the API, and the UI, and adding a whole new technology took weeks or even months. And because all engine-specific logic lived in the core, shipping any of it — even a security fix for a single engine — meant a new OpenEverest release.</p><p>Upgrades made this coupling especially painful. Each OpenEverest release supported a fixed set of operator versions, so a new operator version only reached users with the next OpenEverest release. Before upgrading OpenEverest, one minor version at a time, users had to upgrade the operators in every namespace to the versions required by the new release, and then migrate each database cluster to the new operator’s CR version, which restarted the databases. Upgrading for a MongoDB fix could therefore mean restarting your PostgreSQL clusters too.</p><p><strong>Lessons learned</strong></p><p>We learned four lessons from v1:</p><ul>\n<li>Unify the experience by sharing the building blocks, not every field. Every database needs replicas, storage, and resources, but each engine also has unique features and configurations that no shared schema can anticipate.</li>\n\n\n\n<li>Keep engine-specific logic out of the core, so each engine can ship features and fixes at its own pace.</li>\n\n\n\n<li>A project is only as vendor-neutral as its architecture. <em>DatabaseCluster</em> was shaped around Percona’s operators, so others had no natural place in its API.</li>\n\n\n\n<li>Extending the platform shouldn’t mean learning all of it. In v1, adding an engine meant learning everything from the Go operator to the React UI, so only the core team did it.</li>\n</ul><p><strong>Differences between v1 and v2</strong></p><p>In v2, we kept the unified experience but changed how it is built. A common <em>Instance</em> describes every database using the same building blocks, such as topology, components, storage, and resources, while everything engine-specific moves out of the core into a provider — one per technology — which ships on its own schedule. Operators are battle-tested and already automate failover, upgrades, and backups, so providers build on them instead of replacing them. Each provider also describes its create and edit forms in a UI schema — a YAML file that the OpenEverest UI renders — so adding an engine requires no frontend code at all.</p><p>Each provider decides which topologies and components it offers and defines custom parameters for each of them. Sharding in MongoDB is a good example. Besides the shards themselves, a sharded cluster needs config servers, which store the cluster’s metadata, and mongos routers, which route queries to the appropriate shards. The other v1 engines had no such components, which is why sharding was one of those MongoDB-only sections in <em>DatabaseCluster</em>. In v2, the MongoDB provider simply offers a <em>sharded</em> topology built from generic components: shard members, config servers, and routers are all described using the same fields, such as replicas, storage, and resources.</p><p>Here is a sharded MongoDB <em>Instance</em>:</p><pre><code>apiVersion: core.openeverest.io/v1alpha1\nkind: Instance\nmetadata:\n  name: orders\nspec:\n  providerRef:\n    name: percona-server-mongodb\n  topology:\n    type: sharded\n    parameters: # defined by the MongoDB provider\n      numShards: 2\n  components:\n    engine: # the members of each shard\n      type: mongod\n      replicas: 3\n      storage: {size: 10Gi}\n      resources:\n        limits: {cpu: \"1\", memory: 2G}\n    configServer: # the cluster's metadata\n      type: mongod\n      replicas: 3\n      storage: {size: 10Gi}\n    proxy: # the mongos routers\n      type: mongod\n      replicas: 2\n</code></pre><p>We built the Provider SDK to do the heavy lifting, so writing a provider is mostly mapping an <em>Instance</em> to the operator’s own CR. v1 supported three databases, while the [Extension Hub](https://openeverest.io/extensions/) already lists 16 providers, some of them built with community contributors, such as CloudNativePG and KServe. Next to them, generic plugins add new features to the UI and API, such as an audit log.</p><p><strong>High level architecture:</strong></p><figure><img width=\"2048\" height=\"1152\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-74af3b43.jpg\" alt=\"OpenEverest v2 architecture \"></figure><p>OpenEverest v2 has two kinds of building blocks. The core installs the common CRDs, such as <em>Instance</em>, and runs the UI and the API server; it has no engine-specific logic. Each provider adds one technology and bundles:</p><p>– The upstream operator, for example the Percona Operator for MongoDB, which runs the database.</p><p>– A translation layer that turns an <em>Instance</em> into the operator’s own CR.</p><p>– The schema of its engine-specific parameters.</p><p>– A UI schema describing the create and edit forms for each of its topologies, from sections and fields to defaults and validation, which the OpenEverest UI renders.</p><p>Users install each provider with its own Helm chart, next to the core.</p><p>Creating a database then works like this:</p><p>1. An <em>Instance</em> is created through the OpenEverest UI or API, or applied directly, for example with Argo CD, Flux or <em>kubectl</em>. Either way, the result is the same Kubernetes object.</p><p>2. The provider watches for <em>Instance</em> changes and reconciles them: it validates the spec, turns it into its operator’s CR and reports the status back on the <em>Instance</em>. An invalid spec is rejected as soon as it is submitted, from the UI or from Git.</p><p>3. The operator runs the database.</p><p>Backups, restores and monitoring follow the same approach, even though they differ a lot between operators. Each provider ships the backup tool for its engine. Backup storages, such as S3, and monitoring backends, such as Prometheus, are described by classes, so new ones can be added without a core release. On the <em>Instance</em>, you then set up backups and monitoring the same way for every engine: pick a backup storage and its schedules, and choose where to send monitoring data.</p><p>So the modular design goes beyond engines: backup tools, backup storages and monitoring backends plug in the same way, while the core only defines what they have in common.</p><p><strong>Plugins – extend your possibilities:</strong></p><p>OpenEverest architecture allows you to tailor the solution to your needs. Extensibility allows you to choose from available plugins published on <a href=\"https://openeverest.io/extensions/\">Extension Hub</a>, or build your own desired feature. For example, if you’re using a monitoring tool that is not supported yet, you can easily add it through a plugin.</p><p>You can create three different type of extensions:</p><ul>\n<li>Provider: An extension that integrates a database technology with OpenEverest. It defines supported versions, topologies, components and UI forms, and translates OpenEverest Instance resources into the database operator’s resources. See the <a href=\"https://github.com/openeverest/provider-sdk/blob/main/PROVIDER_DEVELOPMENT.md\">Provider Development Guide</a>.</li>\n\n\n\n<li>Plugin: A UI / backend extension of OpenEverest itself. Start with the <a href=\"https://github.com/openeverest/generic-plugin-template\">Generic Plugin Template</a>.</li>\n\n\n\n<li>Integration: A connection between OpenEverest and an external system.</li>\n</ul><p>For instructions on publishing an extension to the Extension Hub, see the <a href=\"https://github.com/openeverest/hub/blob/main/docs/PUBLISHING.md\">Publishing Guide</a>.</p><p><strong>How to build your DBaaS?</strong></p><p>Everything depends on you.</p><p>There are several possible options:</p><ul>\n<li>You can install OpenEverest on any Kubernetes cluster and provide a UI to your developers or end customers</li>\n\n\n\n<li>Integrate through API and build your own UI: here OpenEverest acts like a backend. That might be useful for Public DBaaS, where UIs are usually set in stone already.</li>\n\n\n\n<li>Gitops approach for skilled developers and teams, who already standardize on k8s.</li>\n</ul><p>So you can give developers a portal, plug provisioning into the tools you already have, or manage everything as code. Depending on your needs, you can mix them, as software is working on the same instances.</p><p>Creating a PostgreSQL database in the web UI:</p><figure><img width=\"1600\" height=\"861\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-8918a2a2.jpg\" alt=\"Basic information panel when creating a PostgreSQL database in the web UI\"></figure><p>The same resource kind for every technology, ready for Git.</p><pre><code>apiVersion: core.openeverest.io/v1alpha1\nkind: Instance\nmetadata:\n  name: orders-db\nspec:\n  providerRef:\n    name: provider-percona-postgresql\n  topology:\n    type: cluster\n  components:\n    engine:\n      type: postgresql\n      replicas: 3\n</code></pre><p><a href=\"https://openeverest.io/docs/next/quick-install/\">Quickstart guide for OpenEverest</a></p><p><strong>Long term goals</strong></p><p>We want OpenEverest to run more than databases. The provider model fits any data technology that has an operator, and the Extension Hub already lists object storage with SeaweedFS and serving models, including large language models, with KServe. Message queues such as Kafka are a natural next step. Plugins will keep adding features on top, such as data explorers, migration tools or an AI copilot for your data. And we want this ecosystem to be built by the community, not only by the core team. The full roadmap can be found <a href=\"https://github.com/openeverest/roadmap\">here</a>.</p><p><strong>Conclusion:</strong></p><p>Do you want to spin up your own DBaaS? All you need is Kubernetes cluster up and running, then install OpenEverest on top. That’s all. One command and your DBaaS is up and running in the environment of your choice. No vendor lock-in, full control, growing community and capabilities. Give it a try!</p><p>Do you want to learn more about the project?</p><ul>\n<li>Check website: <a href=\"http://openeverest.io/\">www.openeverest.io</a></li>\n\n\n\n<li>Contribute: dive into our <a href=\"https://github.com/openeverest/openeverest/issues?q=is%3Aissue+state%3Aopen+label%3A%22good+first+issue%22\">Good First Issues</a> and repositories.</li>\n\n\n\n<li>Chat: join the conversation in the CNCF Slack (channel: #openeverest-users).</li>\n</ul>"
+  },
+  {
     "id": "aihot-20261224-sina-finance-d6a0df44",
     "title": "俄乌基本遵守圣诞节停火协议，普京称未收到不间断停火提议",
     "originalTitle": "俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
@@ -453,6 +485,71 @@
       "市场快讯"
     ],
     "context": "VIX被视为衡量市场恐慌情绪的风向标，其走低显示投资者对美股短期波动的担忧减轻。"
+  },
+  {
+    "id": "aihot-20261225-stats-gov-cn-8c32be3b",
+    "title": "国家统计局发布2026年棉花产量公告",
+    "originalTitle": "国家统计局关于2026年棉花产量的公告",
+    "summary": "国家统计局发布公告，公布2026年全国棉花产量统计结果。该数据为官方权威农业统计，可据此跟踪全国棉花生产变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "棉花产量",
+      "农业统计"
+    ],
+    "context": "年度全国棉花产量官方统计例行发布，是研判农业供给与纺织原料市场的重要数据参考。",
+    "contentHtml": "<p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p><p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p>"
+  },
+  {
+    "id": "aihot-20261225-mof-news-df255a9c",
+    "title": "全国财政工作会议在北京召开",
+    "summary": "全国财政工作会议在北京召开，财政部发布会议消息。会议具体部署内容以财政部后续公开信息为准。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策动态",
+      "宏观经济",
+      "政府动态",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "财政政策",
+      "宏观政策"
+    ],
+    "context": "全国财政工作会议通常于年末召开并部署来年财政工作，是观察财政政策取向的重要窗口。",
+    "contentHtml": "<p><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日&nbsp;</span>来源：财政部新闻办公室&nbsp;</p><p>　　<span>12</span><span>月</span><span>24</span><span>日至</span><span>25</span><span>日，全国财政工作会议在北京召开。会议以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结</span><span>2026</span><span>年财政工作，布置</span><span>2027</span><span>年重点任务。财政部党组书记、部长蓝佛安作工作报告。</span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2026</span><span>年，在以习近平同志为核心的党中央坚强领导下，财政部门认真贯彻党中央、国务院决策部署，全力以赴服务保障党中央治国理政、当家理财，实施更加积极的财政政策，财政改革发展实现新突破、取得新成效，</span></span><span>有力推动实现“十五五”良好开局。</span><b><span>一是</span></b><span>有力促进高质量发展。创设并优化实施财政金融协同促内需政策，</span><span>合理</span><span>加快超长期特别国债、专项债券</span><span>发行使用</span><span>，</span><span>加大</span><span>对</span><span>基础研究和关键核心技术攻关、现代化产业体系建设等倾斜支持</span><span>，保持常态化帮扶资金投入力度不减</span><span>。</span><b><span>二是</span></b><span>持续增进民生福祉。</span><span>延续实施稳岗返还等措施，实施</span><span>学前一年免保育教育费政策，</span><span>下达近千亿元育儿补贴，</span><span>向中度以上失能老年人发放养老服务消费补贴，向几类困难群众发放一次性生活补助，</span><span>及时启动</span><span>救灾资金快速核拨机制。</span><b><span>三是</span></b><span>扎实推进化债工作。</span><span>加强隐性债务置换全流程全链条监管，</span><span><span>6</span><span>万亿置换债券额度已基本发行完毕，平均利率下降超</span><span>2.5</span><span>个百分点。</span></span><span>强化违规新增隐性债务问责力度，指导督促融资平台有序退出。</span><b><span>四是</span></b><span>着力深化改革管理。</span><span>推动中央部门零基预算改革试点扩围。</span><span>规范税收优惠和地方财政补贴政策，支持全国统一大市场建设。</span><span>建立地方政府债务合并监管长效机制。开展征收挥发性有机物环境保护税试点，加快消费税、地方附加税等改革。注册会计师法完成修改。</span><b><span>五是</span></b><span>积极服务外交大局。</span><span>成功举办<span>APEC</span><span>财长会等系列活动，首次在香港和北美地区发行人民币绿色主权债券。</span></span><b><span>六是</span></b><span>纵深推进全面从严治党。</span><span></span>&nbsp;</p><p>　　<span>会议强调，中央经济工作会议系统部署</span><span><span>2027</span><span>年经济工作，各级财政部门要切实把思想和行动统一到党中央决策部署上来，</span></span><span><span>坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策，</span></span><span>加</span><span><span>力稳就业、稳企业、稳市场、稳预期，</span></span><span>进一步</span><span><span>强管理、严监督、提效益、防风险，为经济持续向新向优向好发展和社会和谐稳定提供有力保障，以优异成绩迎接党的二十一大胜利召开。</span></span><span></span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2027</span></span><span>年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。</span><span>合理分配新增地方政府债务限额</span><span>，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。</span><span></span>&nbsp;</p><p>　　<span>会议要求，</span><span><span>2027</span><span>年重点抓好十方面工作。</span></span><b><span>一是</span></b><span>加强财政宏</span><span>观调控，支持扩大内需、畅通循环。</span><span>大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。</span><b><span>二是</span></b><span>精准强化重点领域支持，加力推动高质量发展。</span><span>支持科技创新和产业创新深度融合，扎实推进乡村全面振兴，着力促进区域协调发展，加快建设美丽中国。</span><b><span>三是</span></b><span>抓实化解地方政府隐性债务。</span><span>既立足当前，坚决完成化债任务，又着眼长远，加快构建与高质量发展相适应的政府债务管理长效机制。</span><b><span>四是</span></b><span>兜牢兜实“三保”底线，健全增收节支机制，把更多资金向基层、急需处倾斜，推动基层财政平稳运行。</span><b><span>五是</span></b><span>更加注重投资于人，着力保障和改善民生。</span><span>促进高质量充分就业，持续优化教育支出结构，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金，支持加快建立长期护理保险制度，优化基本公共卫生服务，全力保障防灾减灾救灾。</span><b><span>六是</span></b><span>纵深推进财政科学管理，</span><span>夯实横向到边、纵向到底的工作格局，将科学管理理念</span><span>贯穿政策制定和预算编制、执行、绩效、监督等各环节。</span><span>落实党政机关习惯过紧日子要求，将宝贵的财政资金用在刀刃上。</span><b><span>七是</span></b><span>坚持全面推进与重点突破相结合，持续深化财税体制改革。</span><span>深化预算制度改革，优化资源配置，提高资金效益。完善税收制度和转移支付体系。</span><b><span>八是</span></b><span>进一步提升财会监督质效，守牢“钱袋子”、看好“账本子”。</span><b><span>九是</span></b><span>坚持做优增量、盘活存量，全面加强国有资产管理。</span><b><span>十是</span></b><span>积极参与全球经济治理，推进高水平对外开放。</span><span></span>&nbsp;</p><p>　　<span>会议强调，财政部门要更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，持之以恒推进全面从严治党，不折不扣落实好党中央、国务院决策部署，凝心聚力、拼搏奋发，推动财政改革发展再上新台阶，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span><span></span>&nbsp;</p><p><span>　　</span><span>财政部党组成员，全国人大常委会预算工委</span><span>副主任钱夫中</span><span>，特邀部门代表、部分中央部门财务司局主要负责同志出席会议。驻部纪检监察组有关负责同志，各省、自治区、直辖市和计划单列市、新疆生产建设兵团财政厅（局）长，财政部各地监管局、机关各司局、部属各单位以及全国社会保障基金理事会有关部门主要负责同志参加会议。</span>&nbsp;</p>"
   },
   {
     "id": "aihot-20261224-hacker-news-top-c8c5dd7c",
@@ -3034,6 +3131,40 @@
     "context": "用数字化方式保存这面已消失的冷战历史记忆，兼具工程技术与历史文献价值。"
   },
   {
+    "id": "aihot-20261224-gnews-policy-7a618496",
+    "title": "中国人民银行与证监会会谈：优化汇金公司功能，完善资本市场稳市机制",
+    "originalTitle": "央行与证监会会谈：优化汇金公司功能，完善资本市场稳市机制|中国人民银行 - 新浪网",
+    "summary": "中国人民银行与证监会举行会谈，议题聚焦优化汇金公司功能和完善资本市场稳市机制。此次会谈涉及央行与证券监管部门在维护资本市场稳定方面的协同安排。",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80UGQzYXhtTEsteEFLMHBhNUROa2F2NWQ2Qzh4WjVnM1JtMi0xWGZtQU9sVUZEVFA1ZXdtNHFVYzFuVWFneHl3LUtLdVlrQUVmZU5yUGdoSmlqREN2dnFtSGlkbw?oc=5",
+    "source": "Google News · 市场政策与政府动态",
+    "publishedAt": "2026-12-24T11:07:00.000Z",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "官方动态",
+      "资本市场",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "政策"
+    ],
+    "tags": [
+      "政策",
+      "官方动态",
+      "央行",
+      "证监会",
+      "汇金公司",
+      "稳市机制"
+    ],
+    "context": "汇金公司是资本市场稳市机制的重要参与方，央行与证监会就其功能进行协调，政策动向备受市场关注。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE80UGQzYXhtTEsteEFLMHBhNUROa2F2NWQ2Qzh4WjVnM1JtMi0xWGZtQU9sVUZEVFA1ZXdtNHFVYzFuVWFneHl3LUtLdVlrQUVmZU5yUGdoSmlqREN2dnFtSGlkbw?oc=5\">央行与证监会会谈：优化汇金公司功能，完善资本市场稳市机制|中国人民银行</a>  新浪网</p>"
+  },
+  {
     "id": "aihot-20261224-wscn-ashare-a62b812e",
     "title": "“大空头”Michael Burry做多英国住宅建筑商Barratt Redrow，自称仓位较小",
     "originalTitle": "“大空头”Michael Burry看好一只英国住宅建筑商股票，已小规模建仓",
@@ -3301,108 +3432,6 @@
     ],
     "context": "财经播客与体育调查报道的跨界对谈，普利策级快船队财务调查对关注体育金融的读者有参考价值。",
     "contentHtml": "<p>Why are sports fans asking Pablo Torre to leave their team alone?</p>\n<p>The host of the Pablo Torre Finds Out vodcast joins Joe Weisenthal and Tracy Alloway to discuss his Pulitzer Prize-winning investigation into financial malfeasance committed by the NBA’s Los Angeles Clippers. They spoke at a live recording of the Odd Lots podcast at New York’s City Winery. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261224-sina-finance-e7bef30c",
-    "title": "帝国品牌同意以310亿英镑被美国竞争对手收购，将退出伦敦市场",
-    "originalTitle": "帝国品牌同意310亿英镑美国收购，将退出伦敦市场",
-    "summary": "帝国品牌已同意被一家美国竞争对手以310亿英镑收购，交易完成后将从伦敦证券交易所退市，结束其长达30年的伦交所上市历史。帝国品牌旗下拥有Boss、大卫杜夫等香烟产品。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsnf6994026.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-24T10:21:29.000Z",
-    "fetchedAt": "2026-12-24T10:22:43.940Z",
-    "score": 87,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "海外市场",
-      "并购交易",
-      "公司动态",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "帝国品牌",
-      "并购",
-      "退市",
-      "烟草"
-    ],
-    "context": "310亿英镑大型并购叠加上市30年的老牌公司退市，对烟草行业格局与伦敦资本市场均有标志意义。",
-    "contentHtml": "<p>　　帝国品牌拥有 Boss、大卫杜夫等香烟产品。</p><p>　　帝国品牌已同意被一家美国竞争对手以 <strong>310 亿英镑</strong>收购。交易完成后，这家烟草巨头将在伦敦证券交易所上市 30 年后退市。</p><p>　　兰伯特与巴特勒香烟生产商周四表示，董事会倾向于支持<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/MO.html\">奥驰亚</a></span><span></span>（万宝路生产商）与日本烟草提出的第五次收购方案。</p><p>　　公告发布后，公司股价早盘上涨近 5%，至每股 <strong>38.38 英镑</strong>。</p><p>　　两家买方提议以每股 <strong>40 英镑现金</strong>收购这家总部位于布里斯托尔的公司。若达成交易，这将是自 2018 年以来规模最大的伦敦上市公司收购案。</p><p>　　根据奥驰亚和日本烟草的方案，如果交易在明年 9 月 30 日至 12 月 30 日之间完成，股东每股最高可获得 <strong>41.70 英镑</strong>，其中包括 40 英镑现金和 1.70 英镑股息。</p><p>　　帝国品牌周四上午向投资者发布公告称，如果双方能够就剩余条款达成一致，董事会将 “一致倾向于” 建议股东接受每股 40 英镑的正式报价。</p><p>　　在不到两周内，帝国品牌此前已拒绝四份收购方案。目前，董事们希望获得以下保证：买方计划如何通过竞争监管审查，以及如果交易失败，相关成本由谁承担。</p><p>　　奥驰亚和日本烟草原本须在圣诞节前夕下午 5 点前提出正式报价或放弃收购。应帝国品牌要求，伦敦收购监管机构 “收购委员会” 已将截止日期延长至 <strong>1 月 15 日</strong>。</p><p>　　这一突破发生在买方直接向帝国品牌股东呼吁的次日。</p><p>　　买方自 12 月 12 日首次提出收购意向以来，已将报价提高每股 3.60 英镑。他们敦促投资者向董事会施压，争取更多时间完成交易。</p><p>　　帝国品牌首席执行官卢卡斯・帕拉维奇尼表示：“最优且最终方案的财务条款，体现了帝国品牌作为一家持续增长、现金生成能力强的企业所具备的实力。”</p><p>　　这笔交易可能加剧市场对伦敦证券交易所流失的担忧。今年，基金管理公司施罗德和保险商比兹利已因海外收购离开伦敦市场。</p><p>　　Paddy Power 和 Betfair 的母公司 Flutter 于 8 月宣布，将仅在纽约交易。</p><p>　　伦敦证券交易所集团数据显示，今年英国上市公司共收到 <strong>13 笔单笔价值超过 50 亿美元（约 39 亿英镑）</strong>的收购要约，为 25 年来最高数量。</p><p>　　Shore Capital 分析师罗伯特・桑德斯本周警告称，如果 2026 年的趋势延续，英国 “将不再拥有具有实质意义的股票市场”。</p><p>　　若交易完成，帝国品牌旗下的大卫杜夫、高卢烟等香烟品牌将落入其两大竞争对手手中。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-4334708c",
-    "title": "科伦药业子公司RET抑制剂仑博替尼获批上市",
-    "originalTitle": "科伦药业：子公司RET抑制剂仑博替尼获批上市",
-    "summary": "科伦药业控股子公司科伦博泰的高选择性RET抑制剂富马酸仑博替尼胶囊获国家药监局批准上市，用于治疗RET融合阳性局部晚期或转移性非小细胞肺癌成人患者。仑博替尼是首款获批上市的国产高选择性RET抑制剂。",
-    "url": "https://finance.eastmoney.com/a/202612243963445987.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T10:19:07.000Z",
-    "fetchedAt": "2026-12-24T10:22:43.940Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "医药",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "科伦药业",
-      "仑博替尼",
-      "新药获批",
-      "A股公告"
-    ],
-    "context": "国产高选择性RET抑制剂实现首次获批，对科伦药业及科伦博泰创新药业务具标志性意义。"
-  },
-  {
-    "id": "aihot-20261224-sina-finance-352ecf1b",
-    "title": "帝国品牌跻身富时100涨幅榜首，奥驰亚与日本烟草收购接近落地",
-    "summary": "帝国品牌表示，若奥驰亚与日本烟草提出正式报价，公司将建议股东接受这笔价值384.6亿美元的收购方案，正式报价截止日已延长至1月15日。受收购接近落地推动，帝国品牌股价当日领跑富时100涨幅榜。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsmy7416918.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-24T10:17:42.000Z",
-    "fetchedAt": "2026-12-24T10:22:43.940Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "海外市场",
-      "并购",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "帝国品牌",
-      "奥驰亚",
-      "日本烟草",
-      "并购"
-    ],
-    "context": "奥驰亚与日本烟草的收购进入报价关键期，384.6亿美元的交易规模对全球烟草行业格局影响重大。",
-    "contentHtml": "<p>　　<strong>正式报价截止日已延长至 1 月 15 日</strong></p><p>　　<strong>快速摘要</strong></p><p>　　帝国品牌表示，若<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/MO.html\">奥驰亚</a></span><span></span>和日本烟草提出正式报价，公司将建议股东接受这笔价值 384.6 亿美元的收购方案。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/117/w550h367/20261224/85c8-93de63e54ba91428320d88f0c2251449.png\" alt=\"\"><span></span></p><p>　　在万宝路生产商奥驰亚（Altria）与日本烟草（Japan Tobacco）提出最新一笔 384.6 亿美元收购方案后，帝国品牌（Imperial Brands）股价跃居富时 100 指数涨幅榜首位。</p><p>　　欧洲早盘交易中，帝国品牌股价上涨 180 便士，涨幅 <strong>4.9%</strong>，报 <strong>38.37 英镑</strong>，创 2017 年 4 月以来最高水平。过去三个月，该股累计上涨约 <strong>55%</strong>。</p><p>　　旗下拥有大卫杜夫（Davidoff）和高卢烟（Gauloises）品牌的帝国品牌周四表示，如果对方提出正式报价，公司准备推荐最新方案。公司将继续与两家潜在买方沟通，推进谈判。</p><p>　　帝国品牌称：“董事会特别将价值和可执行性视为评估最优且最终方案的核心，并计划继续与奥驰亚和日本烟草接触。”</p><p>　　不过，公司同时表示，董事会对其独立发展前景仍有信心。</p><p>　　帝国品牌此前已拒绝双方提出的四份报价。目前，公司同意将买方提出正式报价或放弃收购的截止日期延长至 <strong>1 月 15 日</strong>。原截止时间为周四格林尼治标准时间 17：00。</p><p>　　周三，收购财团将报价提高至每股 <strong>40 英镑</strong>，并宣布这是 “最优且最终方案”。该价格对这家伦敦上市公司的估值为 <strong>301.5 亿英镑（约 384.6 亿美元）</strong>。</p><p>　　财团表示，除现金对价外，接受收购的股东还将获得交易完成前宣告或应付的任何股息，股息价值最高为 <strong>170.06 便士</strong>。</p><p>　　周一公布的上一版方案为每股 <strong>38.50 英镑</strong>；计入股息后为 <strong>39.77 英镑</strong>。</p><p>　　奥驰亚和日本烟草周三表示，最新报价较帝国品牌收购意向公开前的最后收盘价溢价 <strong>32%</strong>，较此前三个月平均股价溢价 <strong>47.5%</strong>。</p><p>　　奥驰亚首席执行官萨尔・曼库索表示：“我们听取了股东意见，并认为这一改进后的方案在为帝国品牌股东提供可观且确定的价值，与保持纪律、为自身投资者创造价值之间取得了恰当平衡。”</p><p>　　若交易成功，将成为伦敦证券交易所近期并购潮的又一案例。近期，伦交所同时出现大量收购交易，以及企业为追求更高估值而将上市地迁往美国的现象。</p><p>　　近期案例包括：印度航空集团以 57 亿英镑收购廉价航空公司易捷航空（easyJet），以及汇款公司 Wise 将上市地迁往纽约。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
-    "author": "环球市场播报"
   },
   {
     "id": "aihot-20261224-mit-tech-review-ai-d0682522",
@@ -4953,37 +4982,5 @@
       "硬件工程"
     ],
     "context": "人工耳蜗若实现完全植入，听障用户无需佩戴体外部件，隐形化正成为新的工程与体验目标。"
-  },
-  {
-    "id": "aihot-20261223-hacker-news-top-2cdd072c",
-    "title": "英国网页档案馆（UK Web Archive）：幕后存档工作仍在继续",
-    "originalTitle": "The UK Web Archive: continuing our work behind the scenes",
-    "author": "latein",
-    "summary": "英国网页档案馆（UK Web Archive）发布博文，介绍其网页存档的幕后工作仍在持续推进。该文在 Hacker News 上获得 52 分和 2 条评论。",
-    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-23T12:33:51.000Z",
-    "fetchedAt": "2026-12-23T15:52:32.816Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "数字保存",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "网页存档",
-      "UK Web Archive",
-      "数字保存"
-    ],
-    "context": "网页存档关乎网络内容的长期保存，这篇幕后动态让外界得以了解该项目的工作仍在正常运转。"
   }
 ]
