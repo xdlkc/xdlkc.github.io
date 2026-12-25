@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/yusen/status/2135264449074450534
 original_title: "The Unscalable：那些无法被 AI 加速的东西"
 canonical_original: true
+audio: /uploads/yusen-the-unscalable/audio.mp3
+audio_mode: podcast
+audio_duration: "06:36"
 ---
 最近花了一百多个小时通关 GTA 6，带来的体验无与伦比，冲击非常震撼。
 
