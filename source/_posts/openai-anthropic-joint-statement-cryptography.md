@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/openai-anthropic-joint-statement-cryptography/cover-og.png
+audio: /uploads/openai-anthropic-joint-statement-cryptography/audio.mp3
+audio_mode: podcast
+audio_duration: "07:48"
 ---
 中文翻译｜原作者 [OpenAI](https://x.com/OpenAI)
 

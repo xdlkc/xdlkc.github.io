@@ -1,0 +1,20 @@
+{
+  "slug": "openai-anthropic-joint-statement-cryptography",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2343,
+  "chunks": 1,
+  "duration_ms": 467568,
+  "duration": "07:48",
+  "cache_hash": "571d440aab336676",
+  "highlights": [
+    "预发布红队测试：在模型上线前反复验证其密码学破解能力，可提前暴露长期潜伏于底层数学的弱点，为防御者争取修补时间，而非等到真实攻击发生。",
+    "风险边界清晰：缺陷仅涉及部分互联网密码学机制，既不影响采用不同数学原理的 NIST 后量子标准，也与 Anthropic 格密码论文无关，当前不构成公众即时威胁。",
+    "受控披露协同：发现后立即通报美国政府，并共同敲定披露内容与时机；同步限制访问、隐去方法和时间线，降低弱点被武器化及补丁未就绪时的暴露风险。",
+    "后量子迁移提速：新标准因数学基础不同而避开同类弱点，OpenAI 与 Anthropic 将迁移窗口由数年以后提前至 2027 年上半年，关键系统再行前置。",
+    "双用途治理取舍：放缓合法研究无法阻止其他实验室复现，AI 扩散要求一边开展发布前能力测试，一边强化商用与内部模型护栏，阻止其辅助开发针对通用密码技术的新攻击。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
