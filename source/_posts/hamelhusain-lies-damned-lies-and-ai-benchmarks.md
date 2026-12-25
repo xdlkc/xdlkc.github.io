@@ -176,6 +176,27 @@ GDPx 是 SemiAnalysis 推出的一项基准测试，通过横跨 11 个领域的
 
 ![原文配图 2](/uploads/hamelhusain-lies-damned-lies-and-ai-benchmarks/img-02.jpg)
 
+**图中文字译文**
+
+# 图中所示表格
+
+| 基准测试 | 结论 | 评审日期 |
+| --- | --- | --- |
+| ARC-AGI-3 | 存在缺陷 | 2026年10月30日 |
+| Vending-Bench 2 | 存在缺陷 | 2026年10月21日 |
+| Agents' Last Exam v1.1 | 存在缺陷 | 2026年10月18日 |
+| CritPt v1 | 存在缺陷 | 2026年10月13日 |
+| OSWorld 2.1 | 存在缺陷 | 2026年9月28日 |
+| Berkeley Function Calling Leaderboard (BFCL) v4 | 存在缺陷 | 2026年9月10日 |
+| HealthBench Professional | 存在缺陷 | 2026年9月10日 |
+| DeepSWE v1.1 | 存在缺陷 | 2026年9月7日 |
+| Terminal-Bench 4.0.0 | 存在缺陷 | 2026年9月4日 |
+| SWE-bench Verified | 存在缺陷 | 2026年9月3日 |
+| SWE-Bench Pro | 存在缺陷 | 2026年9月1日 |
+| Humanity's Last Exam | 存在缺陷 | 2026年8月11日 |
+
+来源：Epoch AI 基准测试评审（2026年11月27日；方法论）。不包括标记为“信息不足”的条目。
+
 ![原文配图 3](/uploads/hamelhusain-lies-damned-lies-and-ai-benchmarks/img-03.png)
 
 ![原文配图 4](/uploads/hamelhusain-lies-damned-lies-and-ai-benchmarks/img-04.jpg)
