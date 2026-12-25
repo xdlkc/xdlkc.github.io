@@ -1,0 +1,20 @@
+{
+  "slug": "hwchase17-ticketing-systems-for-agents",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2290,
+  "chunks": 1,
+  "duration_ms": 439092,
+  "duration": "07:19",
+  "cache_hash": "91c8fb38a74590fb",
+  "highlights": [
+    "工单作为Agent接口：把工单当作Agent协作协议，而非后台管理工具，可统一承载任务分派、阻塞反馈与完成状态，外部化评测规范、长程状态和异步人在回路三类难题。",
+    "任务验收闭环：人类创建工单、Agent处理，最适合大量相似、独立且易列举验证的任务，且无需依赖既有系统；关闭工单即定义完成，使ROI可归因，并成为评测与优化的明确指标。",
+    "异步审批看板：Agent创建工单、人类处理，适合主动型常驻Agent在敏感操作前请求协助或审批；看板集中暴露阻塞任务，避免同步等待，并保留关键决策的人类控制权。",
+    "外部化长程状态：Agent创建工单、Agent处理，适合自主长程目标及子Agent协同；工单用于拆解任务、追踪各部分进展，避免将工作负载塞入上下文，同时承担Agent间通信。",
+    "人机边界演进：工单流向可随能力成熟而调整，Agent先由人类代办少量任务并积累反馈，再逐步自行创建与关闭工单，最终进入Agent到Agent协作；适用性取决于任务相似性、可验证性与自治程度。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

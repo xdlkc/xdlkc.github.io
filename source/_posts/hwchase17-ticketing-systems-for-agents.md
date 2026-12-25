@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/hwchase17-ticketing-systems-for-agents/cover.jpg
+audio: /uploads/hwchase17-ticketing-systems-for-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:19"
 ---
 中文翻译｜原作者 [Harrison Chase](https://x.com/hwchase17)
 
