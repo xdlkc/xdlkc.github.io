@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/qwen-qwen4-35b-a3b-open-weight-moe/media-01.jpg
+audio: /uploads/qwen-qwen4-35b-a3b-open-weight-moe/audio.mp3
+audio_mode: podcast
+audio_duration: "07:33"
 ---
 中文翻译｜原作者 [Qwen](https://x.com/Alibaba_Qwen)
 

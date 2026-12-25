@@ -1,0 +1,20 @@
+{
+  "slug": "qwen-qwen4-35b-a3b-open-weight-moe",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2293,
+  "chunks": 1,
+  "duration_ms": 452844,
+  "duration": "07:33",
+  "cache_hash": "f074d4cc265fb1be",
+  "highlights": [
+    "稀疏激活降本：总参数35B、单次仅激活3B，以约1/3模型规模媲美Qwen3.8-Flash-Next，并超越稠密Qwen3.8-27B，验证按需激活专家可解耦容量与推理算力。",
+    "原生多模态融合：模型在统一MoE架构内原生处理多模态任务，以3B激活参数承载感知、推理与Agent能力，减少多模型协同带来的编排和部署复杂度。",
+    "百万上下文原生：支持1M token原生上下文，可直接覆盖长文档分析与企业知识库任务，保留跨段信息，减少依赖外接检索或摘要造成的上下文断裂。",
+    "专业Agent增强：围绕长文档、企业知识库和边缘部署强化专业任务能力，释放稀疏专家容量而非盲目扩大稠密参数，优先优化任务完成质量与推理成本。",
+    "量化单卡落地：权重开放并采用Apache 2.0协议，量化后可运行于单张GPU，使高容量模型能够进入私有化部署与边缘推理场景，降低基础设施门槛。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
