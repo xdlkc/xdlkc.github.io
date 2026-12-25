@@ -1,0 +1,20 @@
+{
+  "slug": "claudedevs-getting-the-most-out-of-opus-5-6",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2180,
+  "chunks": 1,
+  "duration_ms": 437184,
+  "duration": "07:17",
+  "cache_hash": "e0c9cf392140d85f",
+  "highlights": [
+    "开放式目标驱动：提供完整问题、验收标准与可运行环境，但预先不限定实现路径；Opus 5.6因而自主训练轻量神经网络，100局胜98局，港口调度又以360比89个集装箱完胜5.5。",
+    "视觉参照闭环：直接提供图纸、截图、草图或带批注现状图，并要求跨页一致性核验；Opus 5.6据12张修缮图生成可报价应用，31项工程量与门窗数据5次全对，而5.5误将25英尺檐口读成15英尺。",
+    "变更验收闭环：中央孔从12毫米扩至22毫米后，在max effort下，Opus 5.6首轮70项检查3/5通过、补审后4/5通过；固定验收清单与现状标记可约束局部返工，避免破坏其余设计。",
+    "审查投入分级：Opus 5.6默认扩大自查，第二轮审查与独立子Agent盲评适合公开产物；但文案微调应禁止基准、重复测试和新旧对比，以免额外严谨性转化为时延与成本。",
+    "选型调用边界：视觉与开放破分选Opus 5.6，多日Agent统筹选Fable 5.2；API须max_tokens=128000，高推理时压缩预留64000 Token，并检查stop_reason。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

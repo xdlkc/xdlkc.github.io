@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/claudedevs-getting-the-most-out-of-opus-5-6/cover-og.png
+audio: /uploads/claudedevs-getting-the-most-out-of-opus-5-6/audio.mp3
+audio_mode: podcast
+audio_duration: "07:17"
 ---
 中文翻译｜原作者 [ClaudeDevs](https://x.com/ClaudeDevs)
 
