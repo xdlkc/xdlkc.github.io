@@ -1,0 +1,20 @@
+{
+  "slug": "openai-mazda-automotive-design-astra",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2137,
+  "chunks": 1,
+  "duration_ms": 431820,
+  "duration": "07:12",
+  "cache_hash": "b53cef526da5b976",
+  "highlights": [
+    "局部最优反噬整车：OpenFOAM局部压力亏损降12.8%的方案，经STAR-CCM+整车高保真仿真却抬升总风阻，因气流在车尾卷绕扰动尾流，证明零件指标不能替代系统级目标。",
+    "自主仿真设计闭环：Astra将马自达规范写入Codex技能，在Siemens NX生成几何、HyperMesh划分网格并迭代碰撞仿真，数十轮后吸能近矩形坯件两倍且更轻、峰值力不变。",
+    "多智能体并行协同：四支各含四Agent的团队由主Agent协调三个区域Agent，并通过共享消息板复用方案；组合扰流板、车尾转角、车头与车轮改动后，预估CX-5风阻降低9.3%。",
+    "代理模型突破仿真瓶颈：基于500个高保真CFD样本，风阻预测误差由零样本5.7%降至67车数据1.14%、400车0.95%，优于专用DoMINO；4小时搜索逾1200次，找到预计降阻8%的方案。",
+    "仿真任务反哺模型：将流体力学、结构力学和机器人学优化任务纳入训练，未见任务上增加推理时间使内部模型均值由0.26升至0.52，Astra为0.21至0.25；后续须让Agent识别代理误差并回退高保真仿真。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

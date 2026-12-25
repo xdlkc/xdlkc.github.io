@@ -11,6 +11,9 @@ tags:
   - "工程应用"
 categories:
   - 翻译
+audio: /uploads/openai-mazda-automotive-design-astra/audio.mp3
+audio_mode: podcast
+audio_duration: "07:12"
 ---
 中文翻译｜原作者 [OpenAI](https://x.com/OpenAI)
 
