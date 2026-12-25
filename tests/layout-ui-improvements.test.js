@@ -9,7 +9,7 @@ function read(relativePath) {
 
 test('the shared masthead links to the site sections and provides search, theme and language controls', () => {
   const header = read('themes/evan/layout/_partial/header.ejs');
-  for (const destination of ['/archives/', '/#projects', '/news/', '/about/']) {
+  for (const destination of ['/archives/', '/#projects', '/news/', '/models/', '/about/']) {
     assert.ok(header.includes(`url_for('${destination}')`));
   }
   assert.match(header, /data-site-search-trigger/);
@@ -19,6 +19,21 @@ test('the shared masthead links to the site sections and provides search, theme 
   for (const page of ['index', 'post', 'archive', 'page', 'news', 'news-detail', 'models', 'model-detail', '404']) {
     assert.ok(read(`themes/evan/layout/${page}.ejs`).includes("partial('_partial/header'"));
   }
+});
+
+test('the header restores model leaderboard navigation in both languages and identifies model detail pages', () => {
+  const ejs = require('ejs');
+  const { JSDOM } = require('jsdom');
+  const html = ejs.render(read('themes/evan/layout/_partial/header.ejs'), {
+    page: {path:'models/gpt-test/'}, config:{title:'Blog'}, url_for:p=>p, partial:()=>''
+  });
+  const doc = new JSDOM(html).window.document;
+  assert.deepEqual([...doc.querySelectorAll('.main-nav a')].map(a=>a.dataset.nav), ['archive','projects','news','models','about']);
+  const model = doc.querySelector('[data-nav="models"]');
+  assert.equal(model.getAttribute('href'),'/models/');
+  assert.equal(model.getAttribute('aria-current'),'page');
+  assert.equal(model.dataset.zh,'模型榜');
+  assert.equal(model.dataset.en,'Models');
 });
 
 test('the homepage links its featured essay, timeline, latest news and ranked models to real routes', () => {
