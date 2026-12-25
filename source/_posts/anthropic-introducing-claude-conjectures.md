@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/anthropic-introducing-claude-conjectures/cover-og.jpg
+audio: /uploads/anthropic-introducing-claude-conjectures/audio.mp3
+audio_mode: podcast
+audio_duration: "07:42"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
