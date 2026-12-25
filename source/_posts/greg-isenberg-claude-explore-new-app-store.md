@@ -11,6 +11,9 @@ tags:
   - "商业机会"
 categories:
   - 翻译
+audio: /uploads/greg-isenberg-claude-explore-new-app-store/audio.mp3
+audio_mode: podcast
+audio_duration: "06:08"
 ---
 中文翻译｜原作者 [GREG ISENBERG](https://x.com/gregisenberg)
 
