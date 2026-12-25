@@ -14,6 +14,9 @@ original_url: https://x.com/Khazix0918/status/2135563695250092493
 original_title: "分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。"
 canonical_original: true
 cover: /uploads/khazix-20-day-blindspot-prompt/cover-2135562329593163776.jpg
+audio: /uploads/khazix-20-day-blindspot-prompt/audio.mp3
+audio_mode: podcast
+audio_duration: "07:49"
 ---
 ![](/uploads/khazix-20-day-blindspot-prompt/cover-2135562329593163776.jpg)
 

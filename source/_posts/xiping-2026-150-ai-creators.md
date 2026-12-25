@@ -14,6 +14,9 @@ original_url: https://x.com/xiping_ai/status/2131948044471935445
 original_title: "2026年值得关注的150位用AI赚钱的博主合集"
 canonical_original: true
 cover: /uploads/xiping-2026-150-ai-creators/cover-2128859024900898816.jpg
+audio: /uploads/xiping-2026-150-ai-creators/audio.mp3
+audio_mode: podcast
+audio_duration: "07:44"
 ---
 ![](/uploads/xiping-2026-150-ai-creators/cover-2128859024900898816.jpg)
 

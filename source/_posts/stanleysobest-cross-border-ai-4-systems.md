@@ -14,6 +14,9 @@ original_url: https://x.com/Stanleysobest/status/2132313837022118038
 original_title: "为什么跨境独立站是 AI 落地最暴利的生意？一个人用 AI 干完整个出海团队的 4 大作战系统"
 canonical_original: true
 cover: /uploads/stanleysobest-cross-border-ai-4-systems/cover-2132313168630452224.jpg
+audio: /uploads/stanleysobest-cross-border-ai-4-systems/audio.mp3
+audio_mode: podcast
+audio_duration: "07:18"
 ---
 ![](/uploads/stanleysobest-cross-border-ai-4-systems/cover-2132313168630452224.jpg)
 

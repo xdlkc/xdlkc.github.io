@@ -14,6 +14,9 @@ original_url: https://x.com/Khazix0918/status/2130126462825243134
 original_title: "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。"
 canonical_original: true
 cover: /uploads/khazix-100x-optimization-prompt/cover-2130124737280172032.jpg
+audio: /uploads/khazix-100x-optimization-prompt/audio.mp3
+audio_mode: podcast
+audio_duration: "07:37"
 ---
 ![](/uploads/khazix-100x-optimization-prompt/cover-2130124737280172032.jpg)
 

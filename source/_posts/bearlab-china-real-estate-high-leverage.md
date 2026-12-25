@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/BearLabCN/status/2131024034062368962
 original_title: "鲁社长谈中国房地产悲剧的底层原因：为什么整个行业最终走向高杠杆？"
 canonical_original: true
+audio: /uploads/bearlab-china-real-estate-high-leverage/audio.mp3
+audio_mode: podcast
+audio_duration: "08:09"
 ---
 中国的房地产制度，为什么会不断鼓励开发商借钱、拿地、扩张？
 

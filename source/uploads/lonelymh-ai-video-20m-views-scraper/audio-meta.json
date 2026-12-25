@@ -1,0 +1,20 @@
+{
+  "slug": "lonelymh-ai-video-20m-views-scraper",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2326,
+  "chunks": 1,
+  "duration_ms": 450396,
+  "duration": "07:30",
+  "cache_hash": "899e87c528546ca2",
+  "highlights": [
+    "短视频优先反直觉：同一20.4万粉频道中，2—5分钟短片仅4条却以35.7万播放中位数压过长视频6.1万，差近6倍，说明AI视频起量优先验证短内容而非加长讲解。",
+    "平台语义差异：YouTube前排集中Best、Top、Free榜单；TikTok前40条有15条水果短剧，最高2023万播放且首句直接抛冲突，不能把同一标题与开头模板跨平台复制。",
+    "证据链选题闭环：工作台依次抓取榜单、频道视频、字幕首句与高赞评论，Agent再为10个选题附可回溯数据依据，把需求发现约束为可核验结论而非凭空生成。",
+    "统一接口降采集成本：Monid以一个Key封装4200多个接口，Agent可先查价再调用；实测63次覆盖五平台仅约0.3元，其中YouTube、TikTok、Reddit免费，X、小红书、抖音按次付费。",
+    "落地边界与复核：三平台免费但合计每小时50次、每天200次，8点重置；整套约50—60次调用，X等按次扣费。短片仅4条，6倍差异应扩样本复核，不能直接当因果。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

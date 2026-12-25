@@ -14,6 +14,9 @@ original_url: https://x.com/Lonely__MH/status/2131235730576060745
 original_title: "AI 视频流量密码：2023 万播放怎么来的？YouTube、TikTok、Reddit 通通免费扒，一键出选题「开源！开源！」"
 canonical_original: true
 cover: /uploads/lonelymh-ai-video-20m-views-scraper/cover-2131233896872468480.jpg
+audio: /uploads/lonelymh-ai-video-20m-views-scraper/audio.mp3
+audio_mode: podcast
+audio_duration: "07:30"
 ---
 ![](/uploads/lonelymh-ai-video-20m-views-scraper/cover-2131233896872468480.jpg)
 

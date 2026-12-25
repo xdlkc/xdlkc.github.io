@@ -14,6 +14,9 @@ original_url: https://x.com/Lonely__MH/status/2133494875073257964
 original_title: "AI 爆款复刻 + 自媒体矩阵分发保姆级教程：一个开源工具全搞定「开源！免费！」"
 canonical_original: true
 cover: /uploads/lonelymh-ai-viral-clone-matrix-distribution/cover-2132027391430242304.jpg
+audio: /uploads/lonelymh-ai-viral-clone-matrix-distribution/audio.mp3
+audio_mode: podcast
+audio_duration: "09:53"
 ---
 ![](/uploads/lonelymh-ai-viral-clone-matrix-distribution/cover-2132027391430242304.jpg)
 
