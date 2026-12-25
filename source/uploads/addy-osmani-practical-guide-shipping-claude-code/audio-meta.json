@@ -1,0 +1,21 @@
+{
+  "slug": "addy-osmani-practical-guide-shipping-claude-code",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2283,
+  "chunks": 1,
+  "duration_ms": 405324,
+  "duration": "06:45",
+  "cache_hash": "b8e3c5967893b29c",
+  "highlights": [
+    "上下文切换最小化：把 CI 失败、审查评论、合并冲突等 PR 尾随工作交给 Agent 持续跟进，作者只保留架构决策与合并准入；价值不止提效，更在于消除上下文切换、维持心流，而最终责任仍由调用者承担，如同亲手敲的代码。",
+    "三Agent职责隔离：Code Review 多视角对照代码库审查并对抗性验证后发布评论；PR Steward 只让检查项保持绿灯且绝不批准或合并；Claude Approvals 按仓库策略文件裁决审批席位。",
+    "/ship 提交流水线：以 git add -A 提交未决改动，跳过疑似密钥与 CLAUDE.md、REVIEW.md 等规则文件；推送建 PR 后跑 code-review，自动修复有效问题，并持续监控七天处理失败检查与冲突。",
+    "本地监控的信任边界：监控会把 base branch 合入分支并跑测试，凡能合入 base 的人都能在你机器上执行命令；agent 提交不受本地 git hooks 约束，手动发消息即可解除当轮限制，auto-merge 可能让修复直接触发合并。",
+    "规则落盘的读取边界：本地 /code-review 只读 CLAUDE.md 不读 REVIEW.md，云端 Code Review 仅从受保护的默认分支取 REVIEW.md；同一审查模式至少在 2 个 PR 重复出现才值得提炼成规则。",
+    "审批策略的观察式演进：审批策略先以 observe 模式记录裁决，复盘误报再收紧为强制；多规则命中取最严格一条，override 在 Claude 通过时降为一席，但 PR 正文可能左右审查结论，放宽门槛前须核对分支保护。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

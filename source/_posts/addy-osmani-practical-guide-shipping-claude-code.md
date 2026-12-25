@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/addy-osmani-practical-guide-shipping-claude-code/cover.jpg
+audio: /uploads/addy-osmani-practical-guide-shipping-claude-code/audio.mp3
+audio_mode: podcast
+audio_duration: "06:45"
 ---
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
 
