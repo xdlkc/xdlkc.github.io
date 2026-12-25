@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/anthropic-migrating-messages-api-to-rust/cover-og.jpg
+audio: /uploads/anthropic-migrating-messages-api-to-rust/audio.mp3
+audio_mode: podcast
+audio_duration: "07:24"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
