@@ -15,6 +15,9 @@ original_url: https://x.com/Dawang6696/status/2129221315605488048
 original_title: "抖音、小红书、抖店、闲鱼，19 篇保姆级教程全收齐了"
 canonical_original: true
 cover: /uploads/dawang6696-douyin-xhs-19-tutorials/cover-2129221060004597761.jpg
+audio: /uploads/dawang6696-douyin-xhs-19-tutorials/audio.mp3
+audio_mode: podcast
+audio_duration: "06:21"
 ---
 ![](/uploads/dawang6696-douyin-xhs-19-tutorials/cover-2129221060004597761.jpg)
 

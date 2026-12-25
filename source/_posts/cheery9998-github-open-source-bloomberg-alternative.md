@@ -15,6 +15,9 @@ original_url: https://x.com/cheery9998/status/2127346650326958247
 original_title: "GitHub 开源免费彭博终端替代工具：散户也能用上的金融数据神器"
 canonical_original: true
 cover: /uploads/cheery9998-github-open-source-bloomberg-alternative/cover-1.jpg
+audio: /uploads/cheery9998-github-open-source-bloomberg-alternative/audio.mp3
+audio_mode: podcast
+audio_duration: "08:21"
 ---
 以前华尔街一年花 2 万多美元买彭博终端，普通散户和财经博主只能靠自己翻公告、拼 Excel。
 

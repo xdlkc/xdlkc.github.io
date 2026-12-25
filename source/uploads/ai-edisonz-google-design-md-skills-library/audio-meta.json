@@ -1,0 +1,20 @@
+{
+  "slug": "ai-edisonz-google-design-md-skills-library",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2292,
+  "chunks": 1,
+  "duration_ms": 434268,
+  "duration": "07:14",
+  "cache_hash": "96b4f34cbf70c6b2",
+  "highlights": [
+    "设计规范外置：DESIGN.md 把品牌配色、字体、间距和组件标准固化为 AI 可读取的项目约束，用显式设计系统替代临场审美猜测，抑制界面风格漂移。",
+    "设计逆向提取：/extract-design-md 可从网站链接或现有代码反推 DESIGN.md，并以 Atmospheric Glass 官方样例作模板，缩短项目冷启动；落地仍需替换品牌资产。",
+    "前端技能评测：/gemini-frontend-design 以官方盲测 75% 胜率作为选型依据，/enhance-prompt 将模糊描述扩成专业提示词；该指标仍须按项目复测，不能视为通用保证。",
+    "质量门禁自动化：/a11y-debugging 借 Chrome DevTools 检查对比度、触控热区和键盘焦点；现代 Web 指南、响应式课程与生图视频公式共同覆盖实现、验收和素材生产。",
+    "分层代理编排：日常用 Orchestrator 让大小模型接力以节省配额，大任务用 /swarm 并行执行并加入异构质检，再由 Subagent 调用本地 Codex，扩展复杂工程交付能力。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

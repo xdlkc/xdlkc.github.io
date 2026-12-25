@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/ai_edisonZ/status/2128647170140336174
 original_title: "Google 设计团队开源 DESIGN.md 与整套设计技能库"
 canonical_original: true
+audio: /uploads/ai-edisonz-google-design-md-skills-library/audio.mp3
+audio_mode: podcast
+audio_duration: "07:14"
 ---
 卧槽……Google 设计团队居然把这套压箱底的 DESIGN.md 和整套设计技能库全放出来了
 

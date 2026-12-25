@@ -1,0 +1,20 @@
+{
+  "slug": "cheery9998-github-open-source-bloomberg-alternative",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2430,
+  "chunks": 1,
+  "duration_ms": 500868,
+  "duration": "08:21",
+  "cache_hash": "3bdde58ab079e8b5",
+  "highlights": [
+    "本地开源替代：MIT 许可的 Vibe Research 以近 4,000 星、168 个真实金融端点覆盖 A 股、美股与港股，将原先依赖两万美元级终端的投研流程下沉到个人电脑。",
+    "多源数据聚合：K 线、财报、南向资金、AH 溢价、龙虎榜、增减持、回购、可转债及 SEC 文件统一接入，并在开盘时自动刷新自选与持仓盈亏。",
+    "证据链约束推理：公司画像、财务、盈利预期、估值、风险、研报六阶段串联；原始数据保留出处、派生指标保留计算过程，以可审计链路抑制大模型编数。",
+    "交易假设闭环：自然语言描述交易想法后执行历史回测，输出累计收益、最大回撤及月度、年度四张对照图；再按交易流水检查持仓集中度与行业风险暴露。",
+    "私有研报模型复用：本地导入 PDF、Word 并溯源问答，可接 WorkBuddy、Claude Code、Codex 订阅或任意模型 API；但外接 API 仍可能传出上下文，本地存储不等于完全离线。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
