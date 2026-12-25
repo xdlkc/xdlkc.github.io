@@ -11,6 +11,9 @@ tags:
   - "独立开发"
 categories:
   - 翻译
+audio: /uploads/mengto-3d-mac-app-threejs-opus-5-5/audio.mp3
+audio_mode: podcast
+audio_duration: "06:41"
 ---
 中文翻译｜原作者 [Meng To](https://x.com/MengTo)
 

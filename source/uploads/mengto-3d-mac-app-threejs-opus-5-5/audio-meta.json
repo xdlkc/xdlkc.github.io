@@ -1,0 +1,20 @@
+{
+  "slug": "mengto-3d-mac-app-threejs-opus-5-5",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2108,
+  "chunks": 1,
+  "duration_ms": 401148,
+  "duration": "06:41",
+  "cache_hash": "153a76ec2d0d46d0",
+  "highlights": [
+    "实体设备软件化：借助一个 REA Skill 和几条提示词，可逆向分析家中灯具、门、空调乃至机器人助手的外观、结构和交互，再围绕其能力构建 Mac 应用，把硬件控制入口抽象为可扩展的软件产品。",
+    "技能链式生成：让 Opus 5.5 调度 REA、Mobbin、DesignCode、3D 与 Blender Skills，用提示词串起逆向、设计参考、场景开发和资产制作，使代理产出从单段代码升级为可运行应用。",
+    "空间化控制界面：Three.js 以实时场景承载设备外形、材质、灯光和动画，让状态与操作直接落在三维空间；相比二维面板，更能表达部件关系、空间方位和操作反馈。",
+    "渲染反馈闭环：Dream loop 让代理依据实际渲染画面反复修正代码与场景参数，Blender Skills 则负责补齐模型和材质；这把 3D 开发从一次生成转为可观测、可回改的迭代过程。",
+    "落地仍需实机闭环：提示词和 Skills 主要压缩原型构建时间，设备协议、几何误差、异常状态与控制安全仍须实机验证；向机器人助手演进时还需稳定双向通信和故障回退机制。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
