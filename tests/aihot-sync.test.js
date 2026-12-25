@@ -625,12 +625,12 @@ test('early maxNew cutoff in runSync still admits stories from all active indust
 test('retention protects the most recent 30 per industry, fills spare capacity by recency, and deduplicates first', () => {
   const ai = wireItems('AI', 34, '2026-11-20T10:00Z');
   const engineering = wireItems('工程与开源', 38, '2026-11-22T10:00Z');
-  const finance = wireItems('金融与政策', 160, '2026-11-30T10:00Z');
+  const finance = wireItems('金融与政策', 510, '2026-11-30T10:00Z');
   const updated = { ...ai[1], summary: 'New summary' };
   const result = mergeNewsLists([...ai, ...engineering], [...finance, updated]);
-  assert.equal(result.length, 150);
-  assert.deepEqual(result, [...finance.slice(0, 90), ...engineering.slice(0, 30), ...[ai[0], updated, ...ai.slice(2, 30)]]);
-  assert.deepEqual(mergeNewsLists(ai.slice(0, 2), finance), [...finance.slice(0, 148), ...ai.slice(0, 2)]);
+  assert.equal(result.length, 500);
+  assert.deepEqual(result, [...finance.slice(0, 440), ...engineering.slice(0, 30), ...[ai[0], updated, ...ai.slice(2, 30)]]);
+  assert.deepEqual(mergeNewsLists(ai.slice(0, 2), finance), [...finance.slice(0, 498), ...ai.slice(0, 2)]);
   assert.deepEqual(mergeNewsLists([...ai, ...engineering], finance, 5), [...finance.slice(0, 3), engineering[0], ai[0]]);
   assert.equal(mergeNewsLists(ai, [], 0).length, 0);
 });

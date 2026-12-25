@@ -13,7 +13,7 @@
  * Usage:
  *   node tools/aihot-sync.js [--dry-run] [--no-llm] [--allow-raw] [--rebuild-hot]
  *     [--industry=AI,金融与政策] [--kind=rss,atom,json,web]
- *     [--hours=72] [--per-source=6] [--max-candidates=30] [--max-new=15] [--max-total=150]
+ *     [--hours=72] [--per-source=6] [--max-candidates=30] [--max-new=15] [--max-total=500]
  *
  * Environment variables:
  *   AIHOT_LLM_API_KEY   API key for OpenAI-compatible chat completions (fallbacks: GLM_API_KEY, ZHIPU_API_KEY, OPENAI_API_KEY)
@@ -721,7 +721,7 @@ function selectCandidates(candidates, limit) {
   return selected;
 }
 
-function mergeNewsLists(existingItems, newItems, maxTotal = 150) {
+function mergeNewsLists(existingItems, newItems, maxTotal = 500) {
   const seenUrls = new Set();
   const seenTitles = new Set();
   const combined = [];
@@ -1138,7 +1138,7 @@ function parseCliArgs(argv) {
     perSource: Number(process.env.AIHOT_PER_SOURCE || 6),
     maxCandidates: Number(process.env.AIHOT_MAX_CANDIDATES || 30),
     maxNew: Number(process.env.AIHOT_MAX_NEW || 15),
-    maxTotal: Number(process.env.AIHOT_MAX_TOTAL || 150),
+    maxTotal: Number(process.env.AIHOT_MAX_TOTAL || 500),
     sourcesPath: DEFAULT_SOURCES_PATH,
     newsPath: DEFAULT_NEWS_PATH,
     hotPath: DEFAULT_HOT_PATH,
