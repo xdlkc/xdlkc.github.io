@@ -1,0 +1,20 @@
+{
+  "slug": "claudedevs-how-claude-code-team-uses-artifacts",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2029,
+  "chunks": 1,
+  "duration_ms": 381060,
+  "duration": "06:21",
+  "cache_hash": "c05b07231c8cb0be",
+  "highlights": [
+    "双生命周期分类：按实用价值持续时间区分临时与常青 Artifact；前者以快照服务单次会议或评审，行动后即弃，后者必须有负责人、持续维护，并随所支持专项结束而终止。",
+    "同链接版本演进：每次发布都在同一 URL 生成新版本，新会话可直接更新既有 Artifact；常青追踪器因此可作为稳定引用入口，并通过变更记录保留事态演进历史。",
+    "双通道保鲜机制：连接器在访问时按访问者连接器上下文拉取实时数据，定时任务则让 Claude 在云端按周期刷新，即使负责人合上笔记本也能持续运行，并展示最后刷新时间。",
+    "百兆存储边界：Artifact 可跨访问保存个人或团队共享数据，但默认上限为 100MB；需要更大空间时，应改用独立后端服务存储，再通过连接器向 Artifact 暴露数据。",
+    "中间产物资产化：临时 Artifact 完成后并非只能丢弃，提示词、布局、决策清单、主题与筛选器可迁移为可复用 Skill 或常驻研究工具；Midput 由此转为可重复执行的工程资产。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

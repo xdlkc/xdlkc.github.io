@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/claudedevs-how-claude-code-team-uses-artifacts/cover-og.jpg
+audio: /uploads/claudedevs-how-claude-code-team-uses-artifacts/audio.mp3
+audio_mode: podcast
+audio_duration: "06:21"
 ---
 中文翻译｜原作者 [ClaudeDevs](https://x.com/ClaudeDevs)
 
