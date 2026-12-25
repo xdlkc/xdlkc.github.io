@@ -1,0 +1,21 @@
+{
+  "slug": "google-70-most-helpful-tips-prompts-2026",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2286,
+  "chunks": 1,
+  "duration_ms": 435132,
+  "duration": "07:15",
+  "cache_hash": "4d21e6b0529f0a8e",
+  "highlights": [
+    "AI工具从回答转向代办：Gemini 笔记本、Canvas、Live 与 Agent 将检索、生成和跨应用执行接入持续上下文；Sheets 单次可填充3,000个带网页引用的单元格，能力边界由回答问题扩展到可核验交付。",
+    "MCP与技能联动提升编程可靠性：将编程 Agent 接入实时 Gemini API 文档并叠加最新 SDK 最佳实践技能，2026年4月评测通过率达96.3%，每个正确答案的 Token 消耗降低63%。",
+    "文件切片控制上下文成本：Gemini API 可按页码、工作表、单元格范围、媒体时间片段及内容层读取，既聚焦相关证据，也只对实际检阅部分计费 Token。",
+    "开放模型走向端侧：Gemma 4 以 Apache 2.0 许可覆盖 E2B、E4B、12B、26B MoE 与31B；前两者可在手机和树莓派运行，12B 需16GB 显存或统一内存，量化大模型可下沉消费级 GPU。",
+    "Agent执行保留确认闸门：浏览器自动浏览与 Gemini Agent 在敏感步骤前请求确认，并用活动记录和审批暴露轨迹；第三方授权仍需审计，最多10名恢复联系人可协助验证但无账号访问权。",
+    "水印检测存在盲区：SynthID Detector 仅识别 Google 或合作伙伴 AI 工具嵌入的 SynthID 水印；未检出不能证明内容未被生成或篡改，也覆盖不了无水印素材，真伪仍须结合来源核验。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

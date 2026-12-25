@@ -12,6 +12,9 @@ tags:
   - "Prompt"
 categories:
   - 翻译
+audio: /uploads/google-70-most-helpful-tips-prompts-2026/audio.mp3
+audio_mode: podcast
+audio_duration: "07:15"
 ---
 中文翻译｜原作者 [News from Google](https://x.com/NewsFromGoogle)
 
