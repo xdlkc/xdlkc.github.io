@@ -39,17 +39,21 @@ function buildNavDom() {
   </html>`, { url: 'https://example.com/' });
 }
 
-test('the compact header keeps archive, profile, search, theme and language within reach', () => {
+test('the compact header keeps every primary section and the search/theme/language controls within reach', () => {
   const header = read('themes/evan/layout/_partial/header.ejs');
   const css = read('themes/evan/source/css/journal.css');
   assert.match(header, /aria-label="Primary"/);
   assert.match(header, /data-nav="archive"/);
   assert.match(header, /data-nav="about"/);
+  for (const key of ['projects', 'news', 'models']) {
+    assert.ok(header.includes('data-nav="' + key + '"'));
+  }
   assert.match(header, /data-site-search-trigger/);
   assert.match(header, /data-theme-toggle/);
   assert.match(header, /_partial\/language-switch/);
   assert.match(css, /@media \(max-width: 600px\)/);
-  assert.doesNotMatch(css, /\.nav-link\[data-nav="(?:archive|about)"\][^{]*\{\s*display: none/);
+  assert.match(css, /\.main-nav\s*\{[^}]*grid-column:\s*1 \/ -1/);
+  assert.doesNotMatch(css, /\.nav-link\[data-nav="(?:archive|projects|news|models|about)"\][^{]*\{\s*display: none/);
 });
 
 test('P2-1: MobileNav toggles open/closed and closes on Escape, outside click, nav link, search, and resize', () => {
