@@ -62,25 +62,20 @@
     writeCollapsedYears(storage, collapsedSet);
   }
 
-  function initArchiveYearCollapsible({
-    root = document,
-    storage = globalThis.localStorage,
-  } = {}) {
-    if (!root?.querySelector) return;
+  function storageFor(root) {
+    try { return root.defaultView?.localStorage || globalThis.localStorage; }
+    catch { return undefined; }
+  }
 
+  function bindYearSections(root, storage) {
     const archiveCard = root.querySelector('.archive-card');
     if (!archiveCard) return;
-
-    // Idempotent: avoid binding multiple times.
-    if (archiveCard.dataset?.archiveCollapsibleBound === '1') return;
-    archiveCard.dataset.archiveCollapsibleBound = '1';
-
     const collapsedYears = readCollapsedYears(storage);
 
     const yearDivs = Array.from(archiveCard.querySelectorAll('.archive-year'));
     yearDivs.forEach(yearDiv => {
       const yearHeader = yearDiv.querySelector('h2');
-      if (!yearHeader) return;
+      if (!yearHeader || yearHeader.querySelector('.archive-year-collapse-btn')) return;
 
       const year = yearHeader.textContent.trim();
       if (!year) return;
@@ -89,7 +84,8 @@
       const btn = root.createElement('button');
       btn.className = 'archive-year-collapse-btn';
       btn.type = 'button';
-      btn.setAttribute('aria-label', `Toggle visibility for year ${year}`);
+      btn.setAttribute('aria-label', root.documentElement?.dataset.langMode === 'zh' ? `展开或折叠 ${year} 年` : `Toggle visibility for year ${year}`);
+      btn.dataset.archiveYear = year;
 
       // Initially expanded
       let isCollapsed = false;
@@ -109,7 +105,12 @@
       });
     });
 
-    initArchiveKindFilter({ root });
+  }
+
+  function initArchiveYearCollapsible({ root = document, storage = storageFor(root) } = {}) {
+    if (!root?.querySelector) return;
+    bindYearSections(root, storage);
+    initArchiveKindFilter({ root, storage });
   }
 
   function applyArchiveKindFilter(root, kind) {
@@ -135,12 +136,152 @@
     });
   }
 
-  function initArchiveKindFilter({ root = document, locationSearch = globalThis.location?.search } = {}) {
+  const KINDS = ['all', 'original', 'translate', 'repost'];
+
+  // Filter first, then sort and paginate. Dates are blog-local publication dates.
+  function archivePage(records, { kind = 'all', from = '', to = '', sort = 'newest', page = 1, perPage = 10 } = {}) {
+    const invalidRange = Boolean(from && to && from > to);
+    const dated = invalidRange ? [] : records.filter(post =>
+      (!from || post.day >= from) && (!to || post.day <= to));
+    const counts = { all: dated.length, original: 0, translate: 0, repost: 0 };
+    dated.forEach(post => { counts[post.kind]++; });
+    const matching = dated.filter(post => kind === 'all' || post.kind === kind);
+    const direction = sort === 'oldest' ? 1 : -1;
+    matching.sort((a, b) => direction * (Date.parse(a.datetime) - Date.parse(b.datetime)));
+    const total = matching.length;
+    const pages = Math.max(1, Math.ceil(total / perPage));
+    const current = Math.min(pages, Math.max(1, page));
+    return { counts, total, pages, current, invalidRange, rows: matching.slice((current - 1) * perPage, current * perPage) };
+  }
+
+  function appendArchiveRows(root, rows, anchor, storage) {
+    const card = anchor.parentNode;
+    card.querySelectorAll('.archive-year').forEach(year => year.remove());
+    const zh = root.documentElement?.dataset.langMode === 'zh';
+    const groups = new Map();
+    rows.forEach(post => {
+      const year = post.day.slice(0, 4);
+      if (!groups.has(year)) {
+        const section = root.createElement('section');
+        section.className = 'archive-year';
+        const heading = root.createElement('h2');
+        heading.textContent = year;
+        const list = root.createElement('div');
+        list.className = 'archive-items-list';
+        section.append(heading, list);
+        card.insertBefore(section, anchor);
+        groups.set(year, list);
+      }
+      const item = root.createElement('article');
+      item.className = 'archive-item';
+      item.dataset.postKind = post.kind;
+      const time = root.createElement('time');
+      time.className = 'timeline-date';
+      time.dateTime = post.datetime;
+      time.textContent = post.day.slice(5);
+      const main = root.createElement('div');
+      main.className = 'archive-item-main';
+      if (post.kind !== 'original') {
+        const badge = root.createElement('span');
+        badge.className = 'post-kind-badge post-kind-badge--' + post.kind;
+        const isRepost = post.kind === 'repost';
+        badge.dataset.i18nKey = isRepost ? 'post.kind.repost' : 'post.kind.translateShort';
+        badge.textContent = isRepost ? (zh ? '转载' : 'Repost') : (zh ? '译' : 'Trans');
+        main.append(badge);
+      }
+      const link = root.createElement('a');
+      link.className = 'timeline-title';
+      link.href = post.href;
+      link.textContent = post.title;
+      main.append(link);
+      item.append(time, main);
+      groups.get(year).append(item);
+    });
+    bindYearSections(root, storage);
+  }
+
+  function initArchiveScopeFilter({ root, toolbar, storage, locationSearch }) {
+    const dataEl = root.querySelector('[data-archive-index]');
+    if (!dataEl) return false;
+    const data = safeJsonParse(dataEl.textContent, null);
+    const controls = root.querySelector('[data-archive-controls]');
+    const pager = root.querySelector('[data-archive-pages]');
+    const status = root.querySelector('[data-archive-status]');
+    if (!data || !Array.isArray(data.records) || !Number.isInteger(data.perPage) || data.perPage < 1 ||
+        !controls || !pager || !status) return false;
+    const from = controls.querySelector('[data-archive-from]');
+    const to = controls.querySelector('[data-archive-to]');
+    const sort = controls.querySelector('[data-archive-sort]');
+    const prev = pager.querySelector('[data-archive-prev]');
+    const next = pager.querySelector('[data-archive-next]');
+    const pageNumber = pager.querySelector('[data-archive-page-number]');
+    const staticPager = root.querySelector('.archive-pages:not([data-archive-pages])');
+    const params = new URLSearchParams(locationSearch || '');
+    const kindParam = params.get('kind');
+    let kind = KINDS.includes(kindParam) ? kindParam : 'all';
+    let page = kind === 'all' ? (data.current || 1) : 1;
+    let result;
+
+    function updateStatus() {
+      const zh = root.documentElement?.dataset.langMode === 'zh';
+      status.textContent = result.invalidRange ? (zh ? '开始日期不能晚于结束日期。' : 'Start date must not be after end date.')
+        : result.total === 0 ? (zh ? '没有符合条件的文章。' : 'No matching articles.')
+        : (zh ? `共 ${result.total} 篇 · 第 ${(result.current - 1) * data.perPage + 1}–${Math.min(result.current * data.perPage, result.total)} 篇`
+          : `${result.total} articles · ${(result.current - 1) * data.perPage + 1}–${Math.min(result.current * data.perPage, result.total)}`);
+      root.querySelectorAll('[data-archive-year]').forEach(btn => {
+        const year = btn.dataset.archiveYear;
+        btn.setAttribute('aria-label', zh ? `展开或折叠 ${year} 年` : `Toggle visibility for year ${year}`);
+      });
+    }
+
+    function render() {
+      result = archivePage(data.records, { kind, from: from.value, to: to.value, sort: sort.value, page, perPage: data.perPage });
+      page = result.current;
+      toolbar.querySelectorAll('[data-archive-kind]').forEach(btn => {
+        const value = btn.dataset.archiveKind;
+        const active = value === kind;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+        btn.querySelector('.archive-kind-count').textContent = result.counts[value];
+      });
+      from.setAttribute('aria-invalid', String(result.invalidRange));
+      to.setAttribute('aria-invalid', String(result.invalidRange));
+      appendArchiveRows(root, result.rows, staticPager || pager, storage);
+      pager.hidden = result.pages === 1;
+      prev.disabled = page === 1;
+      next.disabled = page === result.pages;
+      pageNumber.textContent = `${page} / ${result.pages}`;
+      updateStatus();
+    }
+
+    toolbar.querySelectorAll('[data-archive-kind]').forEach(btn => btn.addEventListener('click', () => {
+      kind = btn.dataset.archiveKind;
+      page = 1;
+      render();
+    }));
+    [from, to, sort].forEach(control => control.addEventListener('change', () => { page = 1; render(); }));
+    controls.querySelector('[data-archive-reset]').addEventListener('click', () => {
+      kind = 'all'; from.value = ''; to.value = ''; sort.value = 'newest'; page = 1; render();
+    });
+    prev.addEventListener('click', () => { page--; render(); });
+    next.addEventListener('click', () => { page++; render(); });
+    root.defaultView?.addEventListener('xdlkc:lang-change', updateStatus);
+    render();
+    if (staticPager) staticPager.hidden = true;
+    controls.hidden = false;
+    return true;
+  }
+
+  function initArchiveKindFilter({ root = document, locationSearch = root.defaultView?.location?.search || globalThis.location?.search, storage = storageFor(root) } = {}) {
     if (!root?.querySelector) return;
     const toolbar = root.querySelector('[data-archive-kind-filter]');
     if (!toolbar) return;
     if (toolbar.dataset?.archiveKindBound === '1') return;
     toolbar.dataset.archiveKindBound = '1';
+    if (root.querySelector('[data-archive-index]')) {
+      initArchiveScopeFilter({ root, toolbar, storage, locationSearch });
+      return; // Keep the static listing if the full-scope data cannot be read.
+    }
 
     toolbar.querySelectorAll('[data-archive-kind]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -168,9 +309,10 @@
     window.ArchiveYearCollapsible.initArchiveYearCollapsible = initArchiveYearCollapsible;
     window.ArchiveYearCollapsible.initArchiveKindFilter = initArchiveKindFilter;
     window.ArchiveYearCollapsible.applyArchiveKindFilter = applyArchiveKindFilter;
+    const doc = document;
     window.addEventListener('DOMContentLoaded', () => {
-      if (document.querySelector('.archive-card')) {
-        initArchiveYearCollapsible();
+      if (doc.querySelector('.archive-card')) {
+        initArchiveYearCollapsible({ root: doc });
       }
     });
   }
@@ -184,5 +326,6 @@
     initArchiveYearCollapsible,
     initArchiveKindFilter,
     applyArchiveKindFilter,
+    archivePage,
   };
 });
