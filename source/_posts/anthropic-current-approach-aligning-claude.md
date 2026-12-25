@@ -11,6 +11,9 @@ tags:
   - "AI对齐"
 categories:
   - 翻译
+audio: /uploads/anthropic-current-approach-aligning-claude/audio.mp3
+audio_mode: podcast
+audio_duration: "07:02"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
