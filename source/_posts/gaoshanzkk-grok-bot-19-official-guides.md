@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/GaoShanZkk/status/2126564203913974083
 original_title: "马斯克团队公开 19 份 Grok Bot 官方 AI Agent 实战指南"
 canonical_original: true
+audio: /uploads/gaoshanzkk-grok-bot-19-official-guides/audio.mp3
+audio_mode: podcast
+audio_duration: "07:10"
 ---
 卧槽！马斯克团队把自家的 AI Agent 实战手册公开了！！😳
 
