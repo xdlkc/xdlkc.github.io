@@ -1,0 +1,20 @@
+{
+  "slug": "openai-introducing-gpt-live-1-2-full-duplex-video",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2074,
+  "chunks": 1,
+  "duration_ms": 405180,
+  "duration": "06:45",
+  "cache_hash": "8dccedae17b86a70",
+  "highlights": [
+    "全双工音视频融合：模型持续处理摄像头或共享屏幕的音频与视频帧，在同一会话中同步聆听、说话和观看，并把复杂推理委派给前沿模型，突破轮次式语音交互的时序限制。",
+    "时序决策机制：模型依据连续音视频判断何时开口或保持沉默，并把复杂推理委派给前沿模型；speech_eagerness再调节抢答与留白，权衡响应速度、插话自然度与用户思考时间。",
+    "双通道评测领先：五项视频基准中四项得分高于或持平于全部对比模型，五项语音基准中四项高于全部对比模型；ProactiveVideoQA的WEB+EGO子集得分为50.6%，但部分竞品仅报告指定子集。",
+    "代理执行闭环：API开放全双工视频后，HubSpot测试中80个口头请求有79个成功委派至CRM，Sable点击时机准确率达94%；Fin称语音幻觉降低一个数量级、回答可靠性提升约20%。",
+    "隐私安全边界：摄像头仅在用户主动开启并围绕环境提问时启用；视频侧新增输入安全训练及实拍、合成素材评测，但模型仍可能漏看快速动作、误读小字或误报已完成步骤。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

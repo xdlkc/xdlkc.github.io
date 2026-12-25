@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/openai-introducing-gpt-live-1-2-full-duplex-video/cover-og.png
+audio: /uploads/openai-introducing-gpt-live-1-2-full-duplex-video/audio.mp3
+audio_mode: podcast
+audio_duration: "06:45"
 ---
 中文翻译｜原作者 [OpenAI](https://x.com/OpenAI)
 
