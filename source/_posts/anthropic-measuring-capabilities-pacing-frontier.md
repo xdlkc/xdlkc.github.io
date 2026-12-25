@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/anthropic-measuring-capabilities-pacing-frontier/cover-og.png
+audio: /uploads/anthropic-measuring-capabilities-pacing-frontier/audio.mp3
+audio_mode: podcast
+audio_duration: "06:45"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
