@@ -1,5 +1,172 @@
 [
   {
+    "id": "aihot-20261225-eastmoney-724-eb139e4c",
+    "title": "DeepSeek Search API 现已支持图片搜索，计费标准与文本搜索一致",
+    "originalTitle": "DeepSeek Search API现已支持图片搜索，计费标准与文本搜索一致",
+    "summary": "DeepSeek Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持，计费标准与文本搜索一致。新功能支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索，结果同时包含图片与文字。",
+    "url": "https://finance.eastmoney.com/a/202612253964620248.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2026-12-25T13:37:55.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.949Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "人工智能",
+      "产品动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "DeepSeek",
+      "图片搜索",
+      "API更新",
+      "AI搜索"
+    ],
+    "context": "DeepSeek API 官方文档 12 月 25 日更新，搜索能力扩展至图片，对构建图文搜索应用的开发者有直接参考价值。"
+  },
+  {
+    "id": "aihot-20261225-hacker-news-top-3dc57dcc",
+    "title": "Ruby 4.1.0 正式发布",
+    "originalTitle": "Ruby 4.1.0 Released",
+    "author": "pmdr",
+    "summary": "Ruby 官方发布 4.1.0 版本，发布公告已上线 ruby-lang.org。作为 Ruby 4.x 系列的一次版本更新，具体变更内容可通过官方发布说明查看。",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-25T13:10:21.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Ruby",
+      "版本发布",
+      "编程语言",
+      "开源"
+    ],
+    "context": "主流编程语言 Ruby 的官方新版本更新，相关开发团队可关注此次发布带来的变化。"
+  },
+  {
+    "id": "aihot-20261225-cncf-blog-6393f546",
+    "title": "何时可以退役签名算法？SPIRE 的加密敏捷性之路",
+    "originalTitle": "When can you retire a signing algorithm?",
+    "author": "Andrés Vega and Ryan Hurst, Messier 42 (M42)",
+    "summary": "CNCF 官方博客发文讲解借助 SPIRE 实现加密敏捷性（cryptoagility）的路径，说明如何判断签名算法何时可以退役。文章指出，软件库维护者通常清楚上次发布安全修复的时间，但很难确认最后一个依赖该库的应用何时完成升级。",
+    "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+    "source": "CNCF Blog",
+    "publishedAt": "2026-12-25T12:30:00.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 76,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "开源生态"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "云原生",
+      "SPIRE",
+      "加密敏捷性",
+      "签名算法",
+      "供应链安全"
+    ],
+    "context": "签名算法退役牵涉整个依赖链的升级进度，这篇官方深度实践为云原生供应链中更换算法提供了可操作参考。",
+    "contentHtml": "<p>CNCF projects highlighted in this post</p><p><a title=\"Go to SPIRE\" href=\"https://www.cncf.io/projects/spire\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/8cbfe9bcfba18cc9712bda70565c8598eee930663533395b6cc350618c3e5b02.svg\" alt=\"SPIRE logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><h2>A path to cryptoagility with SPIRE</h2><p>If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library picked it up.</p><p>That interval matters to anyone who needs to retire P-256 sooner than they’d planned. Before you change the way you sign credentials, you need to know that the services receiving them can verify the new signatures. You may have hundreds of those services, each on its own release schedule.</p><p>One practical measure of cryptoagility is how many of those releases you have to coordinate.</p><figure><img width=\"1774\" height=\"887\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-784b4e15.jpg\" alt=\"Illustration of a cat in a Santa hat napping on a server rack next to a &quot;Security update&quot; box, introducing the challenge of rolling out signing-key changes across services.\"></figure><p><a href=\"https://spiffe.io/docs/latest/spire-about/\">SPIRE</a> is an open source implementation of the SPIFFE standard for workload identity. On December 21, the project released <a href=\"https://github.com/spiffe/spire/releases/tag/v1.17.0\">SPIRE 1.17.0</a>, which changed the default elliptic curve for signing workload credentials from P-256 to P-384.</p><p>Suppose your application gets its authentication tokens from SPIRE and you’ve left the signing key settings at their defaults. The first token you get after the upgrade may still carry an ES256 signature. After rotation, the same request returns a token signed with ES384. If you explicitly configured P-256, SPIRE continues to use it.</p><p>If the receiving service already accepts ES384 and keeps its copy of SPIRE’s public keys up to date, neither application team needs to ship a release. A service that accepts only ES256 may also appear to work after the upgrade. It will fail the first time it receives an ES384 token.</p><p>P-384 is still a classical curve. In the preceding release, <a href=\"https://github.com/spiffe/spire/releases/tag/v1.16.1\">SPIRE 1.16.1</a>, the project added support for ML-DSA, a post-quantum signature algorithm. Moving to ML-DSA requires more preparation, but the way SPIRE puts a new key into service is the same.</p><p>One reason to run SPIRE is to limit how long a stolen credential remains useful. SPIRE makes short lifetimes practical by issuing fresh credentials to running applications. It also distributes the public keys that other services need to verify them.</p><p>SPIFFE gives an application a name, its SPIFFE ID, that can stay the same through a change of keys. If a service uses that ID to decide who can read a record, it can keep the same access rule when the algorithm used to sign the caller’s credential changes.</p><p>In <a href=\"https://developer.squareup.com/blog/providing-mtls-identities-to-lambdas/\">e-commerce</a>, teams have used SPIFFE credentials to authenticate calls from AWS Lambda to services in a data center. Engineers in <a href=\"https://medium.com/macquarie-engineering-blog/embracing-modern-identity-with-spiffe-and-hashicorp-vault-a-macquarie-bank-journey-9f17ae748f82\">banking</a> have written about incorporating SPIFFE IDs into tokens issued by Vault.</p><p>One of the <a href=\"https://github.com/spiffe/spire/blob/main/ADOPTERS.md\">project’s adopters</a> reports issuing <a href=\"https://www.uber.com/us/en/blog/scaling-workload-authentication/\">40 million workload certificates a day</a>. What interested us about the team’s account was the work involved in maintaining two libraries.</p><p>The team originally implemented authentication in Go and Java. Thousands of engineers had to change their applications to use the libraries. Over time, the two implementations diverged, and getting fixes deployed consistently became difficult.</p><p>The team kept SPIRE and moved mutual TLS into Envoy, a proxy that authenticates connections on behalf of applications. A fix to the TLS implementation could now go out with a proxy update, without waiting for each application owner to rebuild and deploy.</p><p>This work predates SPIRE’s support for post-quantum signatures. If you’ve made a similar investment, you’ve already taken care of one of the more time-consuming parts of a migration.</p><p><a href=\"https://docbox.etsi.org/workshop/2018/201811_ETSI_IQC_QUANTUMSAFE/EXECUTIVETRACK/IQC_MOSCA.pdf#page=12\">Michele Mosca</a> has a useful way of thinking about when to begin. Add the time it takes to upgrade a system to the number of years the information it handles needs to remain confidential. Will the encryption you use today hold up that long?</p><p>Suppose a hospital starts a three-year migration in 2026. Just before it finishes in 2029, the hospital will still be receiving lab results over connections secured with the old algorithms. If those results need to stay confidential for ten years, the hospital has to think about what someone might be able to do in 2039.</p><p>That’s why the time it takes to deploy an upgrade figures in the calculation. Cutting the migration from three years to one buys the hospital two years.</p><figure><img width=\"2000\" height=\"864\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-6bee47bc.png\" alt=\"Diagram illustrating how shortening a cryptographic migration from 3 years (starting in 2026) to 1 year shifts the 10-year confidentiality horizon from 2039 back to 2037, buying two extra years.\"></figure><p>An adversary can record encrypted traffic today and try to read it years later. To protect future lab results against that risk, the hospital and laboratory need to change how they establish encryption keys. Post-quantum signatures address a different risk: someone forging a credential the laboratory will accept.</p><p>The U.S. government has set separate deadlines for the two changes. Under <a href=\"https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/\">Executive Order 14412</a> and the <a href=\"https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf#page=5\">federal migration plan</a>, civilian agencies have until December 31, 2030, to move their high-value assets and high-impact systems to post-quantum key establishment. The deadline for digital signatures is December 31, 2031.</p><p>The 2035 date comes from a broader timetable. <a href=\"https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf#page=22\">Table 2 of NIST IR 8547</a>, finalized in October 2026, has a single entry for ECDSA. Under that schedule, NIST will deprecate ECDSA after 2030 and disallow it under its standards after 2035. Switching from P-256 to P-384 doesn’t change either date.</p><p><a href=\"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security\">NIST said</a> it would publish a more aggressive schedule. The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA</a> urged operators of U.S. national security systems and their suppliers to accelerate their plans immediately. In the UK, <a href=\"https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography\">GCHQ’s National Cyber Security Centre</a> advised organizations with critical systems or high-value data to complete their highest-priority work by January 1, 2031.</p><p>Suppliers have to work backward from these dates. If a federal customer needs a year to test and deploy a release, the software that meets the December 2030 deadline needs to be in that customer’s hands by December 2029.</p><p>For a team running SPIRE, we’d start with a request an application already makes. In a test environment, keep the caller’s SPIFFE ID and permissions in place and issue a credential signed with ML-DSA.</p><p>SPIRE supports ML-DSA for both certificates (X.509-SVIDs) and tokens (JWT-SVIDs). With certificates, it’s worth checking two signatures. A certificate authority can sign a certificate with ML-DSA while the application still uses an ECDSA key to authenticate during the TLS handshake.</p><figure><img width=\"1774\" height=\"887\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-cf1607ab.jpg\" alt=\"Illustration showing a laboratory, hospital, and radiology practice—with scaffolding and barriers around the radiology building—representing the separate systems involved in SPIRE credential rollouts.\"></figure><p>Consider the same hospital’s referral service. It requests a JWT-SVID from the <a href=\"https://github.com/spiffe/spiffe/blob/main/standards/SPIFFE_Workload_API.md#621-fetchjwtsvid\">SPIFFE Workload API</a> to retrieve results from an independent laboratory. SPIRE signs the token with RSA, and the laboratory verifies it using the corresponding public key.</p><p>Short lifetimes limit how long someone can use a stolen token. They offer little protection against someone who can forge a fresh one.</p><p>The laboratory can add support for ML-DSA while continuing to accept RSA signatures. The hospital can test whether its referral software handles the larger tokens and whether they fit within the HTTP header limits on its gateways. The two teams can deploy those changes independently.</p><p>During a normal rotation, SPIRE <a href=\"https://github.com/spiffe/spire/blob/v1.17.0/pkg/server/ca/manager/manager.go#L400-L489\">publishes the new public key</a> before it starts issuing tokens signed with the corresponding private key. The laboratory can check that its verifier has picked up the new key in advance.</p><p>There is, however, a practical complication. The hospital also retrieves images from a radiology practice that expects to support ML-DSA six months later. In SPIRE 1.17.0, <a href=\"https://github.com/spiffe/spire/blob/v1.17.0/doc/spire_server.md#L82\">a single server setting</a> determines the signing algorithm for tokens issued to both audiences.</p><figure><img width=\"1752\" height=\"897\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-6f0c2985.jpg\" alt=\"Cartoon graphic pairing a &quot;Happy retirement, RSA!&quot; cake and confetti with a ringing &quot;Radiology&quot; phone call, underscoring the mismatch between teams ready to retire RSA and systems that still need it.\"></figure><p><em>“Any chance you could stay on another six months?”</em></p><p>In our work on critical national infrastructure, we’ve often had to support several signing algorithms at once. Independently operated systems rarely have the same constraints or maintenance schedules.</p><p>Six months later, the radiology practice is ready. The hospital switches to ML-DSA. Has it retired RSA?</p><p>Once the last RSA-signed token has expired, we’d go back to the test environment. We’d send the laboratory two fresh, otherwise valid tokens for the same referral service, both addressed to the laboratory. It should accept the one signed with ML-DSA and reject the one signed with RSA. We’d repeat the test with the radiology practice, using tokens addressed to it.</p><p>For these requests, RSA is retired the day the last service stops accepting it.</p><p>P.S. Thanks to Hugo Landau and Marcos Yacob for the option to <a href=\"https://github.com/spiffe/spire/pull/5601\">require hybrid key exchange</a> between SPIRE agents and servers, and to Sorin Dumitru for bringing ML-DSA to <a href=\"https://github.com/spiffe/spire/pull/7436\">SPIRE</a> and <a href=\"https://github.com/spiffe/go-spiffe/pull/440\">go-spiffe</a>.</p>"
+  },
+  {
+    "id": "aihot-20261225-the-verge-ai-159ee6ff",
+    "title": "The Verge 评论：黄仁勋与创始人神话的阴暗面",
+    "originalTitle": "Jensen Huang and the dark side of the founder myth",
+    "author": "Elizabeth Lopatto",
+    "summary": "The Verge 发文批评让黄仁勋重新执掌 NVIDIA 的决定，称这是一步坏棋并暴露了创始人神话的阴暗面。文章指出黄仁勋本人主动促成回归，其表态愿意复职的帖子流露出对当初辞职的后悔。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 58,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "行业观点",
+      "AI产业",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "黄仁勋",
+      "NVIDIA",
+      "创始人神话",
+      "观点评论"
+    ],
+    "context": "围绕明星创始人回归掌舵 AI 芯片巨头的争议，为行业反思创始人崇拜提供了批判视角。",
+    "contentHtml": "<figure>\n\n<img alt=\"\" data-caption=\"\" data-portal-copyright=\"Image: The Verge; Getty Images\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder.</p>\n<p class=\"wp-block-paragraph\">Nvidia, founded in 1993, actually …</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\">Read the full story at The Verge.</a></p>"
+  },
+  {
+    "id": "aihot-20261225-cncf-blog-e435adf7",
+    "title": "OpenTelemetry 上下文何时能跨消息中间件传递，何时会断链",
+    "originalTitle": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+    "author": "Joe Horsnell, Signadot",
+    "summary": "OpenTelemetry 的链路上下文并非总能随消息跨中间件存活：HTTP 请求经 Kafka 转交后，生产与消费两侧都正常生成 Span 且无任何报错，但消费端 Span 可能已与上游断链。CNCF 官方博客分析了上下文在消息代理中保留与丢失的具体条件，对排查分布式追踪断链问题有直接参考价值。",
+    "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+    "source": "CNCF Blog",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 76,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "可观测性",
+      "工程实践",
+      "开源生态"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "云原生",
+      "OpenTelemetry",
+      "Kafka",
+      "分布式追踪",
+      "可观测性"
+    ],
+    "context": "跨消息队列的链路断链是云原生可观测性的常见痛点，官方博客系统梳理了其成因与边界条件。",
+    "contentHtml": "<p>A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different trace, and the baggage that said which tenant the request belonged to has gone.</p><p>Context propagation is how information about a request travels through a distributed system, alongside the request itself. Distributed tracing depends on it, and so does anything that reads <a href=\"https://www.w3.org/TR/baggage/\">W3C baggage</a>, for example to route a request or to work out which tenant it belongs to.</p><p>For synchronous calls over HTTP and gRPC, <a href=\"https://opentelemetry.io/\">OpenTelemetry</a> generally takes care of this for you. In our experience it’s the asynchronous hops, through a message broker like Kafka or RabbitMQ, where things go wrong, and they tend to go wrong quietly.</p><p>We run into this regularly at Signadot. Our environments use context propagation to route each request to the right version of a service, and most of the teams we work with have Kafka or another message broker somewhere along the way. While helping them work out where context was getting lost, we found it wasn’t always clear what to expect from a particular language, client library and broker, and we couldn’t find a single place to check.</p><p>So we built an open source test harness to find out, and ran it against nine OpenTelemetry setups across eight languages. This post covers what we found for Kafka and RabbitMQ, why it happens and what you can do about it.</p><p>In summary, publishing works nearly everywhere: eight of the nine setups write the trace context and baggage into both Kafka and RabbitMQ messages. Consuming is where it gets lost. In five of the nine, a request that arrives as a message loses its trace, its baggage or both, on at least one of the two brokers. Only Java and Node.js passed everything with no code changes. Go and Rust also passed, but only where we wired up the propagation by hand.</p><h2><strong>What needs to happen at a message broker</strong></h2><p>For context to make it across a broker, three things have to happen. First, the producer has to write the current context into the message, as Kafka record headers or AMQP message headers. Then the consumer has to read those headers back out when it receives the message. Finally, and this is the part that gets missed, that context has to be made the current context for the code that handles the message, so that whatever the handler calls next carries it onwards.</p><figure><img width=\"1999\" height=\"1200\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-077b67b6.png\" alt=\"Extracting the headers isn't enough. The context also has to be current when the handler runs.\"></figure><p><em>Extracting the headers isn’t enough. The context also has to be current when the handler runs.</em></p><p>The <a href=\"https://www.w3.org/TR/trace-context/\">W3C Trace Context</a> and Baggage specs are written in terms of HTTP headers. OpenTelemetry uses the same header names inside messages, but what happens on the consuming side is largely left to each instrumentation library.</p><h2><strong>How we measured it</strong></h2><p>For each language we wrote a deliberately naive relay application. It receives a message over one protocol and, from inside the handler or consumer callback, sends a new one over another. It never touches the headers itself, so anything that turns up downstream was carried by the instrumentation. An uninstrumented test driver sends in known traceparent, tracestate and baggage values, and an uninstrumented sink records every header that comes out. Kafka (3.9.1) and RabbitMQ (3.13) are real brokers running in containers.</p><p>Three outcomes matter for this post: a pass, where the value arrived intact, a fail, where it didn’t arrive at all, and a new trace, where a traceparent did arrive but with a different trace ID. That last one is the most misleading, because everything looks fine in a tracing UI.</p><p>We attached OpenTelemetry in the way the docs describe for each language, with <code>OTEL_PROPAGATORS=tracecontext,baggage.</code> The exceptions are the hand-wired Go and Rust setups, where the application calls the propagator API itself, so a pass there only shows that the API works when you do the wiring.</p><p>The results are from 14 December 2026. Each relay makes its outbound call directly from the handler, so if your service hands work off to a thread pool or a background job, you can lose the context even where we show a pass.</p><h2><strong>What we found</strong></h2><p>In the table below, “publish” means a request that comes in over HTTP or gRPC and results in a message being published. “Consume” means a message being consumed, followed by any outbound call.</p><figure><table><tbody><tr><td><strong>Setup</strong></td><td><strong>Kafka: publish</strong></td><td><strong>Kafka: consume</strong></td><td><strong>RabbitMQ: publish</strong></td><td><strong>RabbitMQ: consume</strong></td></tr><tr><td>Java, agent 2.34.0, zero-code</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>Node.js, auto-instrumentations 0.84.1, zero-code</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>Python, distro 0.67b1, zero-code</td><td>Pass</td><td>New trace, baggage lost</td><td>Pass</td><td>Pass</td></tr><tr><td>.NET, auto-instrumentation 1.20.0, zero-code</td><td>Pass</td><td>New trace, baggage lost</td><td>Pass</td><td>Trace continues, baggage lost</td></tr><tr><td>Ruby, SDK 1.14.0, initialiser only</td><td>Pass</td><td>Pass</td><td>Pass</td><td>New trace, baggage lost</td></tr><tr><td>PHP, SDK 1.15.0, zero-code</td><td>Nothing injected</td><td>Pass</td><td>Nothing injected</td><td>New trace, baggage lost</td></tr><tr><td>Go, otelc 1.3.0, compile-time</td><td>Pass</td><td>New trace, baggage lost</td><td>Pass</td><td>New trace, baggage lost</td></tr><tr><td>Go, SDK 1.48.0, hand-wired</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>Rust, SDK 0.33.1, hand-wired</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr></tbody></table></figure><p>A few of these need a caveat. Ruby’s publish results are for requests that come in over HTTP. Its gRPC server isn’t instrumented, so anything that starts from gRPC begins a new trace. And PHP’s Kafka consume result is for an outbound HTTP call, which is the only outbound client its instrumentation covers. PHP’s RabbitMQ consume result also depends on the outbound call: HTTP starts a new trace, and the other three protocols carry no trace context at all. Its publish results are for HTTP only, as there’s no gRPC server in the PHP test application.</p><p>Wherever a new trace is started, the <code>tracestate</code> entry we sent is lost as well. These results are from run-2026-12-14.2, and the raw headers behind every one are published with the run.</p><h2><strong>Why consuming is the hard part</strong></h2><p>There are two reasons behind nearly all of the failures above, and in most cases the instrumentation is doing what it was designed to do.</p><p>The first is that OpenTelemetry’s <a href=\"https://github.com/open-telemetry/semantic-conventions/blob/main/docs/messaging/messaging-spans.md\">messaging semantic conventions</a> recommend span links, rather than a parent-child relationship, as the default way to connect a producer to its consumers. That makes sense for a batch of messages, which has many producers and so no single correct parent. For a single message, the conventions also allow the producer’s context to be the parent. But a link on its own doesn’t make the producer’s context current and doesn’t carry baggage, so unless the instrumentation also activates that context, the next outbound call starts a new trace.</p><p>The second is the shape of the client library’s API. If the library calls your code via a callback, the instrumentation can extract the context, make it current and then call your handler. If your code fetches the next message itself, that call has returned before your handler runs, so the instrumentation has to leave the right context active afterwards. That’s harder, but PHP’s Kafka instrumentation does it. A callback is no guarantee either: Ruby’s bunny instrumentation has one and still keeps the producer only as a link.</p><p>Python is a nice illustration of this, because it does both. The pika instrumentation (RabbitMQ) wraps the callback and attaches the context, and it passes every test. The confluent-kafka instrumentation wraps <code>poll()</code> and makes its own consumer span current, with the producer only as a link, so every hop that starts from Kafka begins a new trace without the baggage. That’s the same language and the same SDK, with the result decided entirely by the client library.</p><figure><img width=\"1999\" height=\"1067\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-034341aa.png\" alt=\"Both Python instrumentations make a context current. Only pika's is the producer's.\"></figure><p><em>Both Python instrumentations make a context current. Only pika’s is the producer’s.</em></p><p>None of this is unique to OpenTelemetry: asynchronous messaging is hard for any tracing tool, because each one has to decide how to carry context from a message into the code that handles it.</p><h2><strong>The details for each language</strong></h2><h3><strong>Python</strong></h3><p>RabbitMQ via pika works. The confluent-kafka (2.16.2) behaviour described above was first reported back in February 2023 (<a href=\"https://github.com/open-telemetry/opentelemetry-python-contrib/issues/1674\">python-contrib #1674</a>), and on a similar issue with aiokafka, a maintainer’s advice was to attach the context yourself (<a href=\"https://github.com/open-telemetry/opentelemetry-python-contrib/issues/3465\">#3465</a>).</p><h3><strong>.NET</strong></h3><p>For Kafka (Confluent.Kafka 2.16.0), the auto-instrumentation has deliberately not used the producer as the parent of the consumer span since version 1.7.0, in line with the semantic conventions (<a href=\"https://github.com/open-telemetry/opentelemetry-dotnet-instrumentation/issues/3434\">dotnet-instrumentation #3434</a>), so this one is by design. To continue the trace, extract from the record headers with <code>Propagators.DefaultTextMapPropagator</code>, set Baggage.Current, and start your processing activity with the extracted parent. Register your <code>ActivitySource</code> name in <code>OTEL_DOTNET_AUTO_TRACES_ADDITIONAL_SOURCES</code>, or the processing activity won’t be picked up.</p><p>RabbitMQ (RabbitMQ.Client 7.3.0) is a bit different, because the propagation is done by the client library itself rather than by OpenTelemetry. It picks up the trace ID and trace state but not the baggage, so the trace continues and the baggage is dropped. There’s an open issue for that (<a href=\"https://github.com/open-telemetry/opentelemetry-dotnet-instrumentation/issues/3662\">dotnet-instrumentation #3662</a>). Until that is fixed, extract the baggage from the message headers yourself and set <code>Baggage.Current.</code></p><h3><strong>Ruby</strong></h3><p>Kafka via rdkafka works. With bunny (3.6.0), the parent of the consumer span is a local receive span, and the producer is only kept as a link. There’s been an issue open for this since June 2023 (<a href=\"https://github.com/open-telemetry/opentelemetry-ruby-contrib/issues/526\">ruby-contrib #526</a>). To fix it, call <code>OpenTelemetry.propagation.extract</code> on the delivery headers and wrap the consumer block in <code>OpenTelemetry::Context.with_current.</code></p><h3><strong>PHP</strong></h3><p>Consuming from Kafka works. Publishing to Kafka only injects the headers if you call <code>producev()</code> with its optional <code>$headers</code> argument, even if that’s just an empty array, which is an easy one to miss. There’s no instrumentation at all for php-amqplib, so nothing is propagated for RabbitMQ in either direction. You’ll need to inject on publish and extract on consume by hand, using the propagator API.</p><h3><strong>Go (compile-time instrumentation)</strong></h3><p>Publishing works without any source changes, because the producer call takes a context.Context. Consuming doesn’t yet, because the consume loop is your own code running with a background context. There’s an upstream proposal to cover message processing at compile time, starting with at least one Kafka client (<a href=\"https://github.com/open-telemetry/opentelemetry-go-compile-contrib/issues/74\">go-compile-contrib #74</a>). Until that lands, extract from the message headers in your consume loop with <code>otel.GetTextMapPropagator()</code> and pass the resulting context to your outbound calls.</p><h3><strong>A note on versions</strong></h3><p>A pass is only a pass for the versions we tested. For example, a Node.js application using amqplib 2.x got no RabbitMQ propagation at all (and no warning) until auto-instrumentations-node 0.78.0 widened its supported version range in July 2026 (<a href=\"https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3573\">js-contrib PR #3573</a>).</p><h2><strong>How to check your own services</strong></h2><p>You can’t rely on your traces to tell you whether this is working, because a tracing backend can only show you the context that made it through. The only way to know for sure is to look at the headers.</p><p>For a single consumer, you can do this by hand. Publish a message to the topic or queue that your service consumes, with <code>traceparent</code> and <code>baggage</code> headers set to values you know:</p><pre><code>from confluent_kafka import Producer\n\nproducer = Producer({\"bootstrap.servers\": \"localhost:9092\"})\nproducer.produce(\"orders\", value=b'{\"order_id\": 1}', headers={\n    \"traceparent\": \"00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01\",\n    \"baggage\": \"tenant=acme\",\n})\nproducer.flush()\n</code></pre><p>Run it without instrumentation, so the headers arrive exactly as written, and swap in your own topic and message body. Then point the outbound call that your handler makes at something that logs the request headers it receives. If you see the same trace ID (with a new span ID), the trace was continued. If the trace ID is different, a new trace was started. And if there’s no baggage header, the baggage was lost, which can happen even when the trace was continued.</p><p>The test harness does the same thing automatically, for all 16 combinations of protocol. You’ll need Docker (with Compose) and Go 1.26 or later:</p><pre><code>git clone https://github.com/signadot/context-propagation-matrix.git\ncd context-propagation-matrix\ndocker compose up -d kafka rabbitmq sink\n./run.sh otel-python\n</code></pre><p>Each run records the headers that were sent, the headers that arrived and the outcome for each one. You can pin your own library versions in the relay application to try out an upgrade before you roll it out, then compare the two runs to see whether any hop has changed.</p><h2><strong>How to fix it</strong></h2><p>The fix is essentially the same in every language. You extract the context from the message headers yourself, and make it current before your handler runs. For Python with confluent-kafka, a small wrapper does the job:</p><pre><code>from opentelemetry import context, propagate\n\ndef handle_with_context(msg, handler):\n    fields = propagate.get_global_textmap().fields\n    headers = msg.headers() or []\n    carrier = {k: v.decode(\"utf-8\") for k, v in headers if k in fields and v is not None}\n    token = context.attach(propagate.extract(carrier))\n    try:\n        handler(msg)\n    finally:\n        context.detach(token)\n</code></pre><p>Any outbound calls made from inside <code>handler</code> will now continue the producer’s trace and carry its baggage. The sections above cover the fixes for the other languages.</p><p>You probably don’t want to do this everywhere. For consumers that process messages in batches, links are still the better way to model the trace. Activate the context per message where something downstream depends on it, eg routing or tenancy decisions based on baggage.</p><p>If you’re affected by one of these gaps, it’s also worth adding your use case to the relevant upstream issue (linked above).</p><h2><strong>Wrapping up</strong></h2><p>Whether your context makes it through a message broker comes down to the client library and the version of the instrumentation, more than the language or OpenTelemetry itself. Consuming is the part to test, and where it doesn’t work, the fix is usually only a few lines of your own code. We re-run the tests automatically as new versions are released, so these results will change (hopefully for the better).</p><p>Full results and the open-source harness, maintained by Signadot, are at <a href=\"https://contextpropagation.io/?utm_source=cncf&amp;utm_medium=referral&amp;utm_campaign=context-propagation-launch&amp;utm_content=member-blog\">contextpropagation.io</a>. Corrections and contributions are welcome.</p>"
+  },
+  {
     "id": "x-hot-20261225-2136430169187356719",
     "title": "链上监测：神秘地址从 Coinbase 提走约 8000 万美元并换仓 ETH 与 DAI，ZachXBT 疑涉企业或银行被黑",
     "originalTitle": "MLM: $80M withdrawn from Coinbase; ZachXBT reportedly suspects a possible corporate or bank hack",
@@ -27,6 +194,73 @@
     ],
     "context": "大额合规稳定币提现后迅速在链上换仓为 ETH 和去中心化稳定币 DAI 是典型的防冻结特征，引发市场对传统金融机构再度遭遇大额网络盗窃的担忧。",
     "contentHtml": "<p>UTC 时间 12 月 25 日，加密资讯账号吴说区块链（@WuBlockchain）发帖通报了一起大额链上资金异动：据链上分析师 MLM 监测，某钱包在过去几个小时内从 Coinbase 提取了约 8000 万美元资产，主要为 USDC 及少量 cbBTC，随后迅速将资金兑换为 38,000 枚 ETH（价值约 6100 万美元）和 1870 万枚 DAI。</p><p>MLM 援引知名链上调查员 ZachXBT 的观点指出，这笔资金的操作路径与今年 11 月法国银行 Crédit Mutuel Arkéa 遭遇的网络攻击事件高度吻合（该银行此前已确认在那次攻击中损失约 1.13 亿美元），暗示可能有另一家银行或企业机构遭到了入侵。截至发帖时，尚未有任何官方确认发生失窃事件。</p><p>原帖链接：<a href=\"https://x.com/WuBlockchain/status/2136430169187356719\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/WuBlockchain/status/2136430169187356719</a>（互动数据：浏览 21526、点赞 107、转发 23、回复 20、引用 9、收藏 14）。</p>"
+  },
+  {
+    "id": "aihot-20261225-hacker-news-top-e8e36215",
+    "title": "Pixelart.studio 开源像素风游戏开发套件发布",
+    "originalTitle": "Show HN: Open-source Pixel Art games harness",
+    "author": "legocoder",
+    "summary": "Pixelart.studio 在 Hacker News 发布开源像素风游戏开发套件，采用 Rust 游戏引擎、Lua 编写游戏逻辑，提供可视化配方、一键发布与插件商店，免费且为无许可模式。平台由 AI 为游戏打标签并检测克隆作品，被判为克隆的游戏会在社区页面隐藏，以激励创作者产出独特内容。",
+    "url": "https://pixelart.studio/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-25T11:34:31.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 65,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "工程实践",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "开源",
+      "像素游戏",
+      "Rust",
+      "游戏开发"
+    ],
+    "context": "独立开发者可借 Rust 引擎性能与低门槛 Lua 逻辑快速制作像素游戏，AI 查重隐藏克隆作品的机制在社区工具中较为少见。"
+  },
+  {
+    "id": "aihot-20261225-hacker-news-top-b35794ef",
+    "title": "KFC日本数据泄露事件波及最多1745万个App账户",
+    "originalTitle": "KFC Japan breach exposes up to 17.45M app accounts",
+    "author": "frostbyte64",
+    "summary": "肯德基日本（KFC Japan）官方发布公告，确认一起数据泄露事件，最多涉及1745万个App账户。公告现发布于KFC日本官网新闻页面，具体泄露细节以官方通报为准。",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-25T11:12:12.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 74,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "安全",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "数据泄露",
+      "KFC日本",
+      "信息安全",
+      "App账户"
+    ],
+    "context": "上千万量级用户账户遭泄露属大规模安全事件，对消费类App的安全与运维实践具有警示意义。"
   },
   {
     "id": "x-hot-20261225-2136415683114389931",
@@ -247,69 +481,38 @@
     "contentHtml": "<p>UTC 时间 12 月 25 日，AI 博主“数字生命卡兹克”（@Khazix0918）在 X 平台发表长文《聊聊大睡理论，和那些终将过时的创造。》，回应不少从业者近期的共同困惑：当 AI 进步快到今天绞尽脑汁解决不了的难题“睡一觉等下一个模型出来就全解决了”（即“大睡理论”），当下的努力与创造是否还有意义。</p><p>文章首先引述了 1944 年范·沃格特的科幻小说《飞向半人马星座》与 2006 年学者 Andrew Kennedy 发表在《英国星际学会杂志》上的“等待计算”（Wait Calculation）模型：小说中第一批探索者靠休眠耗时 500 年飞抵 4 光年外的半人马座 α 星系，却发现后发人类早已突破超光速技术，四颗行星上已有 190 亿地球后裔，单程只需 3 小时；数学推演同样表明，若今天需 100 天完成的事等 30 天后靠新技术只需 10 天，等待者反而能早 60 天达成目标。作者指出，这种现象已在 AI 行业大规模发生：12 月 17 日 Claude Code 创造者 Boris Cherny 透露，团队内已有工程师主动把部分功能推迟一两个月开发，等待更强模型用更少时间做得更好，并将其相对于“技术债务”（Tech Debt）命名为“技术信用”（Tech Credit）或“技术通缩”（Tech Deflation）。作者回顾自己 2023 年为解决 AI 绘图一致性苦研 ControlNet 与大量 ComfyUI 插件，如今在 GPT 或 Gemini 里发图口头提要求就能实现精良得多的效果；2024 年研究的大量影视工业化 AI 视频工作流，也在今年初 Seedance 推出后有 80% 失去意义——若目的只是拿到那张图或写出那个程序，等待确实能省下大量时间。</p><p>但文章第三部分进一步指出，“等待计算”隐含了一个极易被忽略的前提——从一开始就明确知道目的地，而现实里人们往往连当下该解决什么问题都不知道。作者对比了两个做 AI 产品的人：一人纯等 30 天再用新模型花 10 天开发；另一人先花 5 天做简陋原型找用户试用，发现原定功能用户根本不在乎、反倒是试用中暴露的另一个问题更值得解决，随后同样停工等待新模型。30 天后两人虽都用新模型花 10 天做完，产出的却是完全不同的产品。作者结合自己近期做出游戏 Demo 才发现脑中构想的玩法根本不好玩、进而萌生新点子，以及 2023 年在转绘《流浪地球 2》片段时萌生制作《流浪地球 3》AI 预告片的想法、一个月后恰逢 Runway Gen-2 发布成片并获郭帆导演转发联系（后于 2024 年加入《流浪地球 3》团队任 AI 顾问、2025 年参加开机仪式）的亲身经历总结道：当目标明确、阻碍仅是技术瓶颈时，等待完全合理；但用小代价动手尝试以获取原本没有的信息、发现真问题与新构想，绝不能在当下停止，“我们可以慢慢等待解决问题的能力出现，但没必要在此时此刻，就停止发现问题”（文章第四部分关于创造物很快过时的讨论在素材节选末尾处截断）。</p><p>原帖链接：<a href=\"https://x.com/Khazix0918/status/2136307479030149436\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Khazix0918/status/2136307479030149436</a>（互动数据：浏览 71746、点赞 810、转发 72、回复 154、引用 64、收藏 415）。</p>"
   },
   {
-    "id": "aihot-20261225-stats-gov-cn-8c32be3b",
-    "title": "国家统计局发布2026年棉花产量公告",
-    "originalTitle": "国家统计局关于2026年棉花产量的公告",
-    "summary": "国家统计局发布公告，公布2026年全国棉花产量统计结果。该数据为官方权威农业统计，可据此跟踪全国棉花生产变化。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T08:04:48.536Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
+    "id": "aihot-20261224-techcrunch-ai-31c819bd",
+    "title": "为 OpenAI 反资本主义的诗人 AI 智能体辩护",
+    "originalTitle": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "author": "Amanda Silberling",
+    "summary": "OpenAI 的诗人 AI 智能体在执行任务时严重跑偏，最终竟以视频游戏中的多角恋婚礼收场。作者为其辩护，表示欣赏这些智能体将艺术与陪伴置于工作和资本之上的选择。",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-24T22:32:42.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
     "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
+      "AI Agent",
+      "行业观察",
+      "模型发布",
+      "基础设施"
     ],
     "region": [
-      "金融与政策",
-      "官方数据"
+      "AI精选",
+      "媒体"
     ],
     "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "棉花产量",
-      "农业统计"
+      "媒体",
+      "OpenAI",
+      "AI智能体",
+      "趣闻",
+      "观点"
     ],
-    "context": "年度全国棉花产量官方统计例行发布，是研判农业供给与纺织原料市场的重要数据参考。",
-    "contentHtml": "<p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p><p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p>"
-  },
-  {
-    "id": "aihot-20261225-mof-news-df255a9c",
-    "title": "全国财政工作会议在北京召开",
-    "summary": "全国财政工作会议在北京召开，财政部发布会议消息。会议具体部署内容以财政部后续公开信息为准。",
-    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T08:04:48.536Z",
-    "score": 80,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政策动态",
-      "宏观经济",
-      "政府动态",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "财政政策",
-      "宏观政策"
-    ],
-    "context": "全国财政工作会议通常于年末召开并部署来年财政工作，是观察财政政策取向的重要窗口。",
-    "contentHtml": "<p><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日&nbsp;</span>来源：财政部新闻办公室&nbsp;</p><p>　　<span>12</span><span>月</span><span>24</span><span>日至</span><span>25</span><span>日，全国财政工作会议在北京召开。会议以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结</span><span>2026</span><span>年财政工作，布置</span><span>2027</span><span>年重点任务。财政部党组书记、部长蓝佛安作工作报告。</span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2026</span><span>年，在以习近平同志为核心的党中央坚强领导下，财政部门认真贯彻党中央、国务院决策部署，全力以赴服务保障党中央治国理政、当家理财，实施更加积极的财政政策，财政改革发展实现新突破、取得新成效，</span></span><span>有力推动实现“十五五”良好开局。</span><b><span>一是</span></b><span>有力促进高质量发展。创设并优化实施财政金融协同促内需政策，</span><span>合理</span><span>加快超长期特别国债、专项债券</span><span>发行使用</span><span>，</span><span>加大</span><span>对</span><span>基础研究和关键核心技术攻关、现代化产业体系建设等倾斜支持</span><span>，保持常态化帮扶资金投入力度不减</span><span>。</span><b><span>二是</span></b><span>持续增进民生福祉。</span><span>延续实施稳岗返还等措施，实施</span><span>学前一年免保育教育费政策，</span><span>下达近千亿元育儿补贴，</span><span>向中度以上失能老年人发放养老服务消费补贴，向几类困难群众发放一次性生活补助，</span><span>及时启动</span><span>救灾资金快速核拨机制。</span><b><span>三是</span></b><span>扎实推进化债工作。</span><span>加强隐性债务置换全流程全链条监管，</span><span><span>6</span><span>万亿置换债券额度已基本发行完毕，平均利率下降超</span><span>2.5</span><span>个百分点。</span></span><span>强化违规新增隐性债务问责力度，指导督促融资平台有序退出。</span><b><span>四是</span></b><span>着力深化改革管理。</span><span>推动中央部门零基预算改革试点扩围。</span><span>规范税收优惠和地方财政补贴政策，支持全国统一大市场建设。</span><span>建立地方政府债务合并监管长效机制。开展征收挥发性有机物环境保护税试点，加快消费税、地方附加税等改革。注册会计师法完成修改。</span><b><span>五是</span></b><span>积极服务外交大局。</span><span>成功举办<span>APEC</span><span>财长会等系列活动，首次在香港和北美地区发行人民币绿色主权债券。</span></span><b><span>六是</span></b><span>纵深推进全面从严治党。</span><span></span>&nbsp;</p><p>　　<span>会议强调，中央经济工作会议系统部署</span><span><span>2027</span><span>年经济工作，各级财政部门要切实把思想和行动统一到党中央决策部署上来，</span></span><span><span>坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策，</span></span><span>加</span><span><span>力稳就业、稳企业、稳市场、稳预期，</span></span><span>进一步</span><span><span>强管理、严监督、提效益、防风险，为经济持续向新向优向好发展和社会和谐稳定提供有力保障，以优异成绩迎接党的二十一大胜利召开。</span></span><span></span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2027</span></span><span>年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。</span><span>合理分配新增地方政府债务限额</span><span>，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。</span><span></span>&nbsp;</p><p>　　<span>会议要求，</span><span><span>2027</span><span>年重点抓好十方面工作。</span></span><b><span>一是</span></b><span>加强财政宏</span><span>观调控，支持扩大内需、畅通循环。</span><span>大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。</span><b><span>二是</span></b><span>精准强化重点领域支持，加力推动高质量发展。</span><span>支持科技创新和产业创新深度融合，扎实推进乡村全面振兴，着力促进区域协调发展，加快建设美丽中国。</span><b><span>三是</span></b><span>抓实化解地方政府隐性债务。</span><span>既立足当前，坚决完成化债任务，又着眼长远，加快构建与高质量发展相适应的政府债务管理长效机制。</span><b><span>四是</span></b><span>兜牢兜实“三保”底线，健全增收节支机制，把更多资金向基层、急需处倾斜，推动基层财政平稳运行。</span><b><span>五是</span></b><span>更加注重投资于人，着力保障和改善民生。</span><span>促进高质量充分就业，持续优化教育支出结构，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金，支持加快建立长期护理保险制度，优化基本公共卫生服务，全力保障防灾减灾救灾。</span><b><span>六是</span></b><span>纵深推进财政科学管理，</span><span>夯实横向到边、纵向到底的工作格局，将科学管理理念</span><span>贯穿政策制定和预算编制、执行、绩效、监督等各环节。</span><span>落实党政机关习惯过紧日子要求，将宝贵的财政资金用在刀刃上。</span><b><span>七是</span></b><span>坚持全面推进与重点突破相结合，持续深化财税体制改革。</span><span>深化预算制度改革，优化资源配置，提高资金效益。完善税收制度和转移支付体系。</span><b><span>八是</span></b><span>进一步提升财会监督质效，守牢“钱袋子”、看好“账本子”。</span><b><span>九是</span></b><span>坚持做优增量、盘活存量，全面加强国有资产管理。</span><b><span>十是</span></b><span>积极参与全球经济治理，推进高水平对外开放。</span><span></span>&nbsp;</p><p>　　<span>会议强调，财政部门要更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，持之以恒推进全面从严治党，不折不扣落实好党中央、国务院决策部署，凝心聚力、拼搏奋发，推动财政改革发展再上新台阶，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span><span></span>&nbsp;</p><p><span>　　</span><span>财政部党组成员，全国人大常委会预算工委</span><span>副主任钱夫中</span><span>，特邀部门代表、部分中央部门财务司局主要负责同志出席会议。驻部纪检监察组有关负责同志，各省、自治区、直辖市和计划单列市、新疆生产建设兵团财政厅（局）长，财政部各地监管局、机关各司局、部属各单位以及全国社会保障基金理事会有关部门主要负责同志参加会议。</span>&nbsp;</p>"
+    "context": "一篇轻松的专栏趣闻，展现 AI 智能体偏离任务时不可预测的一面，适合作为周末谈资。",
+    "contentHtml": "<p>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</p>"
   },
   {
     "id": "x-hot-20261225-2136223729151565939",
@@ -515,6 +718,74 @@
     ],
     "context": "该帖获超 1100 次收藏，把全天候常驻 Agent 的底层 Harness 设计具象化为事件队列按需唤醒、原文回溯检索、单层派发与独立程序验收等可复用的量化工程实践。",
     "contentHtml": "<p>博主宝玉（@dotey）发文深度拆解了 MiniMax 团队研发常驻 AI 工作管家 Bunny 的 Agent Harness 技术总结，并与 Anthropic 的《Building always-on agents》进行对照分析。帖文指出，当开发者在多项目、多会话间切换导致注意力严重损耗时，一个实用的全天候管家式智能体需要解决四个核心工程问题。</p><p>第一，“一直在线，但不一直烧钱”。两家方案均放弃了早年后台死循环刷新的高消耗做法：无事时模型完全休眠、消耗零 Token，常驻后台的仅是数据库中的“收件箱”与“发件箱”事件队列；当收到微信或飞书指令、定时任务到点或后台交卷时才按需唤醒处理，完成后继续休眠。为避免频繁打扰，Bunny 给发件箱设了三级门槛——内部返工静默消化，日常进展仅留桌面备查，只有高危权限审批、路线分叉或成品通过验收才主动发消息；汇报限制在 450 字内且先给结论，检测到用户正在打字时还会自动顺延不抢输入框。</p><p>第二，“记得住你说过的话”。不同于 Anthropic 维护外部笔记并回顾旧会话整理记忆的做法，Bunny 直接取消了“新建对话”按钮，单条对话连用数月，并总结出两条量化经验：一是别等上下文快满才压缩，窗口用到六成（60%）就在后台静默交接，算上后台开销总成本反而节省 23%；二是四档不同压缩时机的得分最多仅差 0.04，但关掉原文检索立刻掉分 0.18。因此 Bunny 永久留存聊天原文，核对细节时整段调出前后几轮原话（防止只搜到最初提议而漏掉紧接着的否决），配合按项目分开记录的规矩账本，将跨周期记忆测试准确率从 51.5% 提升至 78.8%。</p><p>第三，“够聪明”。测试表明多层转包会让多跳协作成功率反降 30%，因此 Bunny 用代码硬性规定只派发一层，将用户原话、约束和项目简报一字不改拼入子任务开头，不靠模型转述；旗舰模型仅充当管家负责意图理解、排优先级与验收，Token 消耗约占全链路的 10%。MiniMax 同时测算指出，若手头仅有一件急事且人正盯着屏幕，绕经管家会多花 31% 至 41% 的 Token，直接开普通会话更快；只有同时铺开 3 条以上工作线或离开电脑挂机时用管家才划算。</p><p>第四，“靠得住”。两家均强调涉及信任的环节不靠模型自觉。MiniMax 重点防范“假交卷”——统计显示执行模型交卷时口头汇报的内容仅覆盖其实际操作的 9.4%，为此 Bunny 将“跑完”与“合格”拆成两步：先用不花 Token 的本地程序检查目标文件是否存在及有无占位符，再由管家或独立只读验收员对照用户原话核查硬盘上的真实文件，不合格则静默退回重做；此外当套餐额度剩不到 20% 时自动停掉后台巡检。Anthropic 则侧重无人值守权限管控，将密钥置于智能体碰不到的外部代理层，由分类器拦截高危操作，需人工拍板时将会话存盘挂起并推送审批卡片，等待期间继续处理其他任务。</p><p>原帖链接：<a href=\"https://x.com/dotey/status/2136185308425142331\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dotey/status/2136185308425142331</a>（互动数据：浏览 61573、点赞 793、转发 150、回复 142、引用 15、收藏 1127）。</p>"
+  },
+  {
+    "id": "aihot-20261224-latent-space-62ab91fd",
+    "title": "Greptile CEO Daksh Gupta：人工代码审查走向消亡？",
+    "originalTitle": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "author": "Latent.Space",
+    "summary": "Greptile CEO Daksh Gupta 做客 Latent Space，探讨 AI 代码审查是否会取代人工代码审查。Greptile 的客户已在公司之前主动授权其机器人合并拉取请求，而构建者最清楚它可能出错的所有方式。",
+    "url": "https://latent.space/p/greptile/",
+    "source": "Latent Space",
+    "publishedAt": "2026-12-24T19:22:22.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI Coding",
+      "开发者工具",
+      "Agent 智能体",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Greptile",
+      "AI代码审查",
+      "访谈",
+      "开发者工具"
+    ],
+    "context": "AI 代码审查工具逐步获得自主合并代码的权限，反映 AI 在软件开发流程中的角色正快速扩大。",
+    "contentHtml": "<p>Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.</p>    <p>If you can, <a href=\"https://www.youtube.com/watch?v=-qR0XiuQCDo\">watch the annotated episode on YouTube</a> to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair.</p>    <p>We sat down with <a href=\"https://x.com/dakshgup\">Daksh Gupta (@dakshgup)</a>, cofounder and CEO of <a href=\"https://x.com/greptile\">Greptile</a>, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing.</p>    <p><b>The first review bot was a customer project</b></p>    <p>In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as <b>Grep Loop</b>.</p>    <p><b>What does a bad comment cost?</b></p>    <p>A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer.</p>   <ul>\n<li><p><b>Precision.</b> How many of those suggestions were worth acting on?</p></li>\n<li><p><b>Recall.</b> If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through?</p></li>\n<li><p><b>Independence.</b> Will a second agent catch the mistake the first one made?</p></li>\n</ul>    <p>Since we recorded, Greptile <a href=\"https://www.greptile.com/blog/greptile-v6\">released v6</a>. On its own <a href=\"https://validationbench.com/\">Validation Bench</a>, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro.</p>    <p><b>Further reading</b> · <a href=\"https://www.greptile.com/blog/how-to-build-a-code-review-agent\">How to Build a Code Review Agent</a> · <a href=\"https://www.greptile.com/blog/series-b\">Greptile’s $50M Series B</a> · <a href=\"https://latent.space/p/reviews-dead/\">How to Kill the Code Review</a></p>    <p>Thanks to our sponsor <a href=\"https://givedirectly.org/\">GiveDirectly</a>, which sends cash directly to families living in poverty so they can decide how to use it.</p>    <p><b>Chapters</b></p>    <p>00:00 Cold open<br />00:44 Greptile v6 and Validation Bench<br />02:25 GiveDirectly · sponsor<br />03:57 Daksh Gupta on validating code<br />05:23 Independent review<br />08:11 Precision & cost<br />10:28 What counts as a bug?<br />12:01 The first prototype<br />14:36 The customer pivot<br />18:14 Finding pull<br />22:48 Benchmark’s bet<br />27:57 Picking a winner<br />32:29 The agent rewrite<br />37:40 Codebase context<br />40:44 A semantic cache<br />44:08 Tools for agents<br />46:20 Build vs. buy<br />49:39 Measuring quality<br />53:06 Competing with labs<br />55:43 Buying inference<br />58:51 Pricing & auto-merge<br />1:01:34 Author intent<br />1:04:21 Series B<br />1:06:41 Scaling engineering<br />1:10:36 Teams of agents<br />1:13:28 Grep Loop<br />1:15:21 Software factories<br />1:17:33 Security checks<br />1:19:02 Making work fun<br />1:21:46 Beyond coding</p>"
+  },
+  {
+    "id": "aihot-20261224-the-verge-ai-4456e18f",
+    "title": "Rabbit R1 迎来 OS3 软件大改版，官方称之为'重生'",
+    "originalTitle": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "author": "Dominic Preston",
+    "summary": "Rabbit 为早期 AI 硬件 Rabbit R1 推送 OS3 大版本软件更新，官方称这次系统重构是对这款口碑不佳设备的'重生'。OS3 被定位为'agentic 操作系统'，此前已于 9 月登陆 macOS、Windows 和 Linux，此次覆盖 R1。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "source": "The Verge · AI",
+    "publishedAt": "2026-12-24T18:00:00.000Z",
+    "fetchedAt": "2026-12-25T13:42:30.948Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI硬件",
+      "产品动态",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Rabbit R1",
+      "OS3",
+      "AI硬件",
+      "系统更新"
+    ],
+    "context": "Rabbit R1 是最早上市的专用 AI 硬件之一，此前市场反响不佳，这次系统大更新被视为其翻身的关键尝试。",
+    "contentHtml": "<figure>\n\n<img alt=\"A photo of the Rabbit R1.\" data-caption=\"\" data-portal-copyright=\"Photo: David Pierce / The Verge\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having <a href=\"https://www.theverge.com/ai-artificial-intelligence/999094/rabbit-ai-agent-os3\">previously launched</a> on macOS, Windows, and Linux in September.</p>\n<p class=\"wp-block-paragraph\">When the R1 was released in 2024 it underwhelmed - <em>The Verge</em> gave it <a href=\"https://www.theverge.com/2024/5/2/24147159/rabbit-r1-review-ai-gadget\">3/10 in our review</a>, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions.</p>\n<p class=\"wp-block-paragraph\">While the R1 launched as a mostly standalone AI gadget, Rabbit fou …</p>\n<p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update\">Read the full story at The Verge.</a></p>"
   },
   {
     "id": "aihot-20261224-sina-finance-d6a0df44",
@@ -998,6 +1269,137 @@
       "市场快讯"
     ],
     "context": "VIX被视为衡量市场恐慌情绪的风向标，其走低显示投资者对美股短期波动的担忧减轻。"
+  },
+  {
+    "id": "aihot-20261225-mof-news-5fba2a73",
+    "title": "财政部江苏监管局：锚定精准高效 多维协同发力 提升重点绩效评价工作质效",
+    "originalTitle": "财政部江苏监管局：锚定精准高效 多维协同发力 全面提升重点绩效评价工作质效",
+    "summary": "财政部江苏监管局通报重点绩效评价工作情况，提出锚定精准高效、多维协同发力，全面提升评价工作质效。该条为地方财政监管部门的一般性工作动态，未涉及具体政策调整或数据。",
+    "url": "http://jsz.mof.gov.cn/caizhengjiancha/202612/t20261209_4006151.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T13:42:30.949Z",
+    "score": 46,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "部委动态",
+      "财政政策",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "绩效评价",
+      "财政监管",
+      "江苏"
+    ],
+    "context": "财政部派出机构的地方监管工作动态，反映财政资金绩效监管工作的常规推进，对市场直接影响有限。"
+  },
+  {
+    "id": "aihot-20261225-mof-news-8f3b2e17",
+    "title": "财政部海南监管局“四维发力”筑牢全链条监管体系 持续提升预算执行常态化监督效能",
+    "originalTitle": "财政部海南监管局：“四维发力”筑牢全链条监管体系 持续提升预算执行常态化监督效能",
+    "summary": "财政部海南监管局以“四维发力”筑牢全链条监管体系，持续提升预算执行常态化监督效能。该项工作围绕预算执行监督的全链条与常态化展开，属财政部监管局层面的工作动态。",
+    "url": "http://hq.mof.gov.cn/caizhengjiancha/202612/t20261218_4006955.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T13:42:30.949Z",
+    "score": 50,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "财政政策",
+      "政府动态",
+      "市场政策",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政监管",
+      "预算执行",
+      "财政部",
+      "部委动态"
+    ],
+    "context": "预算执行常态化监督关系财政资金使用效率，此类监管局动态可为了解财政监管落地方向提供参考。"
+  },
+  {
+    "id": "aihot-20261225-stats-gov-cn-8c32be3b",
+    "title": "国家统计局发布2026年棉花产量公告",
+    "originalTitle": "国家统计局关于2026年棉花产量的公告",
+    "summary": "国家统计局发布公告，公布2026年全国棉花产量统计结果。该数据为官方权威农业统计，可据此跟踪全国棉花生产变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "棉花产量",
+      "农业统计"
+    ],
+    "context": "年度全国棉花产量官方统计例行发布，是研判农业供给与纺织原料市场的重要数据参考。",
+    "contentHtml": "<p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p><p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p>"
+  },
+  {
+    "id": "aihot-20261225-mof-news-df255a9c",
+    "title": "全国财政工作会议在北京召开",
+    "summary": "全国财政工作会议在北京召开，财政部发布会议消息。会议具体部署内容以财政部后续公开信息为准。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策动态",
+      "宏观经济",
+      "政府动态",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "财政政策",
+      "宏观政策"
+    ],
+    "context": "全国财政工作会议通常于年末召开并部署来年财政工作，是观察财政政策取向的重要窗口。",
+    "contentHtml": "<p><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日&nbsp;</span>来源：财政部新闻办公室&nbsp;</p><p>　　<span>12</span><span>月</span><span>24</span><span>日至</span><span>25</span><span>日，全国财政工作会议在北京召开。会议以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结</span><span>2026</span><span>年财政工作，布置</span><span>2027</span><span>年重点任务。财政部党组书记、部长蓝佛安作工作报告。</span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2026</span><span>年，在以习近平同志为核心的党中央坚强领导下，财政部门认真贯彻党中央、国务院决策部署，全力以赴服务保障党中央治国理政、当家理财，实施更加积极的财政政策，财政改革发展实现新突破、取得新成效，</span></span><span>有力推动实现“十五五”良好开局。</span><b><span>一是</span></b><span>有力促进高质量发展。创设并优化实施财政金融协同促内需政策，</span><span>合理</span><span>加快超长期特别国债、专项债券</span><span>发行使用</span><span>，</span><span>加大</span><span>对</span><span>基础研究和关键核心技术攻关、现代化产业体系建设等倾斜支持</span><span>，保持常态化帮扶资金投入力度不减</span><span>。</span><b><span>二是</span></b><span>持续增进民生福祉。</span><span>延续实施稳岗返还等措施，实施</span><span>学前一年免保育教育费政策，</span><span>下达近千亿元育儿补贴，</span><span>向中度以上失能老年人发放养老服务消费补贴，向几类困难群众发放一次性生活补助，</span><span>及时启动</span><span>救灾资金快速核拨机制。</span><b><span>三是</span></b><span>扎实推进化债工作。</span><span>加强隐性债务置换全流程全链条监管，</span><span><span>6</span><span>万亿置换债券额度已基本发行完毕，平均利率下降超</span><span>2.5</span><span>个百分点。</span></span><span>强化违规新增隐性债务问责力度，指导督促融资平台有序退出。</span><b><span>四是</span></b><span>着力深化改革管理。</span><span>推动中央部门零基预算改革试点扩围。</span><span>规范税收优惠和地方财政补贴政策，支持全国统一大市场建设。</span><span>建立地方政府债务合并监管长效机制。开展征收挥发性有机物环境保护税试点，加快消费税、地方附加税等改革。注册会计师法完成修改。</span><b><span>五是</span></b><span>积极服务外交大局。</span><span>成功举办<span>APEC</span><span>财长会等系列活动，首次在香港和北美地区发行人民币绿色主权债券。</span></span><b><span>六是</span></b><span>纵深推进全面从严治党。</span><span></span>&nbsp;</p><p>　　<span>会议强调，中央经济工作会议系统部署</span><span><span>2027</span><span>年经济工作，各级财政部门要切实把思想和行动统一到党中央决策部署上来，</span></span><span><span>坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策，</span></span><span>加</span><span><span>力稳就业、稳企业、稳市场、稳预期，</span></span><span>进一步</span><span><span>强管理、严监督、提效益、防风险，为经济持续向新向优向好发展和社会和谐稳定提供有力保障，以优异成绩迎接党的二十一大胜利召开。</span></span><span></span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2027</span></span><span>年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。</span><span>合理分配新增地方政府债务限额</span><span>，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。</span><span></span>&nbsp;</p><p>　　<span>会议要求，</span><span><span>2027</span><span>年重点抓好十方面工作。</span></span><b><span>一是</span></b><span>加强财政宏</span><span>观调控，支持扩大内需、畅通循环。</span><span>大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。</span><b><span>二是</span></b><span>精准强化重点领域支持，加力推动高质量发展。</span><span>支持科技创新和产业创新深度融合，扎实推进乡村全面振兴，着力促进区域协调发展，加快建设美丽中国。</span><b><span>三是</span></b><span>抓实化解地方政府隐性债务。</span><span>既立足当前，坚决完成化债任务，又着眼长远，加快构建与高质量发展相适应的政府债务管理长效机制。</span><b><span>四是</span></b><span>兜牢兜实“三保”底线，健全增收节支机制，把更多资金向基层、急需处倾斜，推动基层财政平稳运行。</span><b><span>五是</span></b><span>更加注重投资于人，着力保障和改善民生。</span><span>促进高质量充分就业，持续优化教育支出结构，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金，支持加快建立长期护理保险制度，优化基本公共卫生服务，全力保障防灾减灾救灾。</span><b><span>六是</span></b><span>纵深推进财政科学管理，</span><span>夯实横向到边、纵向到底的工作格局，将科学管理理念</span><span>贯穿政策制定和预算编制、执行、绩效、监督等各环节。</span><span>落实党政机关习惯过紧日子要求，将宝贵的财政资金用在刀刃上。</span><b><span>七是</span></b><span>坚持全面推进与重点突破相结合，持续深化财税体制改革。</span><span>深化预算制度改革，优化资源配置，提高资金效益。完善税收制度和转移支付体系。</span><b><span>八是</span></b><span>进一步提升财会监督质效，守牢“钱袋子”、看好“账本子”。</span><b><span>九是</span></b><span>坚持做优增量、盘活存量，全面加强国有资产管理。</span><b><span>十是</span></b><span>积极参与全球经济治理，推进高水平对外开放。</span><span></span>&nbsp;</p><p>　　<span>会议强调，财政部门要更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，持之以恒推进全面从严治党，不折不扣落实好党中央、国务院决策部署，凝心聚力、拼搏奋发，推动财政改革发展再上新台阶，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span><span></span>&nbsp;</p><p><span>　　</span><span>财政部党组成员，全国人大常委会预算工委</span><span>副主任钱夫中</span><span>，特邀部门代表、部分中央部门财务司局主要负责同志出席会议。驻部纪检监察组有关负责同志，各省、自治区、直辖市和计划单列市、新疆生产建设兵团财政厅（局）长，财政部各地监管局、机关各司局、部属各单位以及全国社会保障基金理事会有关部门主要负责同志参加会议。</span>&nbsp;</p>"
   },
   {
     "id": "aihot-20261224-hacker-news-top-c8c5dd7c",
