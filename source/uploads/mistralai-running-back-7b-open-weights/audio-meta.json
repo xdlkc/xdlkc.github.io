@@ -1,0 +1,20 @@
+{
+  "slug": "mistralai-running-back-7b-open-weights",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2472,
+  "chunks": 1,
+  "duration_ms": 471780,
+  "duration": "07:52",
+  "cache_hash": "16db9964e2f89d58",
+  "highlights": [
+    "评价轴心迁移：将模型价值从参数总量切换为单位权重与单位成本的智能产出，NemoChonks 因而可能在开放与闭源阵营间同时成为同量级最强。",
+    "稀疏激活架构：Nano 采用 95B 总参数、7B 激活参数配置，使推理计算集中于小比例激活路径，并以约前沿模型十分之一的体量维持前沿级智能。",
+    "单位成本基准：Nano 的每美元智能产出高于当今任何模型，且覆盖开放与闭源阵营，表明开放权重不必在能力或经济性上向专有模型让步。",
+    "错位规模竞争：Flash 以 422B 总参数、24B 激活参数运行，体量比相关竞品小约 33%，性能仍比肩 DeepSeek、GLM、Qwen 最新模型，并胜过所有美国开放模型。",
+    "联盟共训机制：NemoChonks 由 Mistral 与 NVIDIA 依托 Nemotron 联盟联合预训练，开放前沿的持续推进将依赖欧洲与美国生态协同，而非单一厂商闭源路线。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/mistralai-running-back-7b-open-weights/media-01.jpg
+audio: /uploads/mistralai-running-back-7b-open-weights/audio.mp3
+audio_mode: podcast
+audio_duration: "07:52"
 ---
 中文翻译｜原作者 [Mistral](https://x.com/MistralAI)
 
