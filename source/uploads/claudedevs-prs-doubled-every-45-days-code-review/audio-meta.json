@@ -1,0 +1,20 @@
+{
+  "slug": "claudedevs-prs-doubled-every-45-days-code-review",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2369,
+  "chunks": 1,
+  "duration_ms": 465048,
+  "duration": "07:45",
+  "cache_hash": "611257175fb2de46",
+  "highlights": [
+    "审批瓶颈转移：当 PR 约每45天翻倍时，逐项人工批准必成瓶颈；体系改造后，96%变更至多一人参与，约三分之一零人工，合并量增至七倍以上、回滚率降约三分之二，审批等待由5小时降至2小时。",
+    "确定性审批策略：Claude Approvals 为每项变更运行指定检查并明确审批主体，按文件允许的修改类型分类；仅当意图、整体结构或风险边界实质变化时才重新审批，避免每次 push 重复批准。",
+    "结果导向评测：不依赖主观且不一致的审查评论，汇总过去12个月线上故障、公开 Issue、回滚、前向修复及金丝雀晋升失败，以真实用户结果构建 eval；Code Review 至9月捕获近80%隐患。",
+    "分层人机审批：多维决策树召回高却误判安全变更、准确率低；经历史数据调优并留 holdout 的分类器将低风险降至零至一人，高风险仍需两人；合规路径仍需人工，但可用最小启动路径重构缩小固有风险面。",
+    "外环质量闭环：每日用故障、回滚与 Bug 更新 eval 和分类器；联邦策略允许按目录覆盖风险与 break-glass；PR Steward 解冲突、处理测试失败、协调 main，不批准或合并。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/claudedevs-prs-doubled-every-45-days-code-review/cover-og.png
+audio: /uploads/claudedevs-prs-doubled-every-45-days-code-review/audio.mp3
+audio_mode: podcast
+audio_duration: "07:45"
 ---
 中文翻译｜原作者 [ClaudeDevs](https://x.com/ClaudeDevs)
 
