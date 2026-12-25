@@ -1,0 +1,20 @@
+{
+  "slug": "51bodila-open-source-ai-trading-agent-repos",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2012,
+  "chunks": 1,
+  "duration_ms": 378108,
+  "duration": "06:18",
+  "cache_hash": "f48c08fe7b6c9f45",
+  "highlights": [
+    "裸奔式交易不可取：模型推理不能替代数据、回测和执行闭环；20个仓库的价值不在扩充Prompt，而在把研究、验证与下单拆成可审计的工程链路。",
+    "决策层分层复用：Vibe-Trading负责终端投研与回测，ai-hedge-fund以多Agent模拟投资团队，RD-Agent研究量化因子；agent_skills、gs-quant注入机构方法。",
+    "数据供给分层：ArcticDB承载DataFrame，OpenBB提供开放数据，yfinance免费取数，ccxt接入100多家交易所；Kronos以45家以上交易所数据训练K线基座。",
+    "验证层批量化：qlib面向AI投研，vectorbt跨资产与周期比较成千上万策略；nautilus_trader、Lean复用回测实盘代码，imc-prosperity-3是12,000余队亚军方案。",
+    "执行层要受控：alpaca-mcp-server以MCP让Agent交易股票、期权与加密资产，hummingbot覆盖140多个平台、累计成交超340亿美元；仍须先回测仿真，再以小额实盘逐级放量。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

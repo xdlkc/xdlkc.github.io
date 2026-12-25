@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/51bodila-open-source-ai-trading-agent-repos/media-01.jpg
+audio: /uploads/51bodila-open-source-ai-trading-agent-repos/audio.mp3
+audio_mode: podcast
+audio_duration: "06:18"
 ---
 中文翻译｜原作者 [bodila](https://x.com/51bodila)
 
