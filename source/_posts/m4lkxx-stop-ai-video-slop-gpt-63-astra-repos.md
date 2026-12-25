@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/m4lkxx-stop-ai-video-slop-gpt-63-astra-repos/media-01.jpg
+audio: /uploads/m4lkxx-stop-ai-video-slop-gpt-63-astra-repos/audio.mp3
+audio_mode: podcast
+audio_duration: "06:54"
 ---
 中文翻译｜原作者 [m4lka](https://x.com/m4lkxx)
 

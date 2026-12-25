@@ -1,0 +1,20 @@
+{
+  "slug": "m4lkxx-stop-ai-video-slop-gpt-63-astra-repos",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2185,
+  "chunks": 1,
+  "duration_ms": 414216,
+  "duration": "06:54",
+  "cache_hash": "8e57b74297409062",
+  "highlights": [
+    "工具链决定交付上限：缺少动效引擎、Blender MCP 与真实音频链路时，Astra 仅能发挥约 15% 的视频交付能力，专业补链比继续提示生成更重要。",
+    "代码化视频渲染：HyperFrames 提供 450+ HTML 转 MP4 特效，Remotion 以 React 渲染 60fps 程序化视频，Manim 负责动态图表，兼顾精度与可复现性。",
+    "本地生成工作流：ComfyUI 节点管线编排 AI 视频与 VFX，Wan2.2 在本地生成视频，Three.js 与 Blender MCP 承担 3D 镜头、建模和渲染。",
+    "后期音频闭环：FFmpeg 统一剪切、调色、混音与 60fps 导出，whisper.cpp 生成词级字幕；Fish Speech、AudioCraft、Demucs 分别补齐本地配音、音乐音效与人声分轨。",
+    "渐进式落地边界：20 个仓库累计超 122 万 Star，首轮仅选 HyperFrames、Remotion、FFmpeg，先打通动效、渲染与导出，再扩展 3D、字幕和音频能力。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
