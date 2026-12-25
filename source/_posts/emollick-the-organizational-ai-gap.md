@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/emollick-the-organizational-ai-gap/cover-og.png
+audio: /uploads/emollick-the-organizational-ai-gap/audio.mp3
+audio_mode: podcast
+audio_duration: "11:22"
 ---
 中文翻译｜原作者 [Ethan Mollick](https://x.com/emollick)
 
