@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/greg-isenberg-1-person-80m-ios-app-agents/cover-2134009310090870784.jpg
+audio: /uploads/greg-isenberg-1-person-80m-ios-app-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:37"
 ---
 
 中文翻译｜原作者 [GREG ISENBERG](https://x.com/gregisenberg)

@@ -11,6 +11,9 @@ tags:
   - "Nicolas Bustamante"
 categories:
   - 翻译
+audio: /uploads/nicbstme-agi-nihilism/audio.mp3
+audio_mode: podcast
+audio_duration: "05:55"
 ---
 
 中文翻译｜原作者 [Nicolas Bustamante](https://x.com/nicbstme)

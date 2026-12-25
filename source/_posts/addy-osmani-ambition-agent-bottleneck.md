@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/addy-osmani-ambition-agent-bottleneck/cover-2127987112461107200.jpg
+audio: /uploads/addy-osmani-ambition-agent-bottleneck/audio.mp3
+audio_mode: podcast
+audio_duration: "07:19"
 ---
 
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
