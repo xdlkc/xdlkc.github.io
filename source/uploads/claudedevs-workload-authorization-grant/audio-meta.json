@@ -1,0 +1,20 @@
+{
+  "slug": "claudedevs-workload-authorization-grant",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2362,
+  "chunks": 1,
+  "duration_ms": 420624,
+  "duration": "07:01",
+  "cache_hash": "2003a67b31df4187",
+  "highlights": [
+    "专属身份替代共享密钥：当 Agent 代表组织执行任务，共享 API 密钥或服务账号无法识别主体，易造成权限过宽；撤销单个 Agent 权限需轮换全部密钥。WAG 以专属短期凭证实现可追踪性、最小权限和独立撤销。",
+    "凭证提交与令牌换取：Agent 平台签发 WAG，Agent 将其提交目标授权服务器；服务器验证凭证来自受信任平台后返回访问令牌，使后续调用获得限定范围且可独立撤销的访问权限。",
+    "三方信任边界拆分：Agent 平台负责签发并控制 WAG，MCP 服务器接受后把每次请求绑定具体 Agent，身份提供商统一承担信任锚点；服务端因此只信任企业 IdP，无需逐一信任各 Agent 平台。",
+    "凭证保险库支撑长任务：Claude Managed Agents 由凭证保险库签发 WAG，长运行 Agent 无需预存 API 密钥；CVS 方案纳入参考架构，团队可自助构建 Agent，免去逐项配置。",
+    "开放标准推动生态互操作：WAG 复用 OAuth，由跨厂商五方共拟为 IETF 草案；Claude Tag 公测并以联邦机制限定可访问系统的 Slack 频道，Managed Agents 托管及自托管版仍处内测。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

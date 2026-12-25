@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/claudedevs-workload-authorization-grant/cover-og.jpg
+audio: /uploads/claudedevs-workload-authorization-grant/audio.mp3
+audio_mode: podcast
+audio_duration: "07:01"
 ---
 中文翻译｜原作者 [ClaudeDevs](https://x.com/ClaudeDevs)
 
