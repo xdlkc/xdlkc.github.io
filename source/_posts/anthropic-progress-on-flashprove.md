@@ -11,6 +11,9 @@ tags:
   - "可验证推理"
 categories:
   - 翻译
+audio: /uploads/anthropic-progress-on-flashprove/audio.mp3
+audio_mode: podcast
+audio_duration: "07:36"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
