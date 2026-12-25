@@ -1,0 +1,20 @@
+{
+  "slug": "qwen-introducing-qwen-svg-code-multimodal",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2032,
+  "chunks": 1,
+  "duration_ms": 411192,
+  "duration": "06:51",
+  "cache_hash": "472a13197a0e4f8a",
+  "highlights": [
+    "统一代码表征：像素与波形长期是隐式且难解读的模态；Qwen-SVG将图像、视频与语音统一写成代码，使生成从黑盒采样转向可解析、可控的语义创作。",
+    "矢量元素建模：图形由<path>描述，文本由<text>描述，运动由<transform>表达；视觉产物因此具备可读、可编辑与可执行性，而非仅输出不可干预的像素。",
+    "音频余弦编码：声音被转换为<cosine>系数，并可直接在浏览器中解码；语音由此摆脱隐式波形层，与图形元素共享代码级表示和编辑方式。",
+    "跨模态同构：图像、视频与语音采用同一代码体系后，模型输出可由程序逐项读取与修改，控制对象从抽象感知特征下沉为路径、文本、变换及声音系数。",
+    "开放验证边界：Qwen-SVG被定位为统一代码表征的首次尝试与起点，技术材料通过主页、技术报告、论文和GitHub开放；原文未披露基准成绩或规模数据，工程收益仍需实测。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -12,6 +12,9 @@ tags:
 categories:
   - 翻译
 cover: /uploads/qwen-introducing-qwen-svg-code-multimodal/media-01.jpg
+audio: /uploads/qwen-introducing-qwen-svg-code-multimodal/audio.mp3
+audio_mode: podcast
+audio_duration: "06:51"
 ---
 中文翻译｜原作者 [Qwen](https://x.com/Alibaba_Qwen)
 
