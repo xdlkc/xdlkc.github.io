@@ -11,6 +11,9 @@ tags:
   - "模型架构"
 categories:
   - 翻译
+audio: /uploads/rasbt-mistral-5-architecture-notes/audio.mp3
+audio_mode: podcast
+audio_duration: "07:26"
 ---
 中文翻译｜原作者 [Sebastian Raschka](https://x.com/rasbt)
 

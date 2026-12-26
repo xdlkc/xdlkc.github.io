@@ -1,0 +1,20 @@
+{
+  "slug": "rasbt-mistral-5-architecture-notes",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2454,
+  "chunks": 1,
+  "duration_ms": 445572,
+  "duration": "07:26",
+  "cache_hash": "b6b479ee773644c0",
+  "highlights": [
+    "混合架构按层分工：Flash 422B参数每token仅激活24B；52块含36个MoE、4个稠密FF与12个无FF块，计52+36+4=92子层；Nano总95B、激活7B，40+28+4=72子层。",
+    "稀疏计算不等于稀疏存储：Nano的8个MQA Softmax层每个新token由索引器选出最多2048位置供16个查询头共享，满1M时每头仅看约0.2%，但其余KV仍须保留；另32块用线性注意力。",
+    "门控状态与捷径MoE：Gated DeltaProduct以不同键值和强度改写固定矩阵3次再读；Shortcut Latent MoE每token选512中的10个专家并与注意力并行，Flash路由空间1536维。",
+    "榜单差值不可直译模型：AA智能指数Mistral Flash 40.38对DeepSeek V4.1 Flash 40.64；编程Agent指数为43.07对48.99，但Harness与题集变更令差值难归因框架。",
+    "演进不能只省注意力：1M上下文占77.5 GiB而8192仅56.2 GiB，增量约一半来自KV Cache、一半来自计算缓冲区；4-bit MXFP4专家权重在DGX Spark约达22 token/s。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
