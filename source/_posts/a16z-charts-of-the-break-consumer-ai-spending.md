@@ -11,6 +11,9 @@ tags:
   - "行业数据"
 categories:
   - 翻译
+audio: /uploads/a16z-charts-of-the-break-consumer-ai-spending/audio.mp3
+audio_mode: podcast
+audio_duration: "07:16"
 ---
 中文翻译｜原作者 [a16z](https://x.com/a16z)
 
