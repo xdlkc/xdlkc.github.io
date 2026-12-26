@@ -15,6 +15,9 @@ original_url: https://x.com/GaoShanZkk/status/2126646723661738237
 original_title: "Anthropic GitHub 公开团队实战 Claude 配置、Skills 与插件汇总"
 canonical_original: true
 cover: /uploads/gaoshanzkk-anthropic-claude-configs-skills-plugins/cover-1.jpg
+audio: /uploads/gaoshanzkk-anthropic-claude-configs-skills-plugins/audio.mp3
+audio_mode: podcast
+audio_duration: "06:00"
 ---
 这简直是一座金矿！！
 

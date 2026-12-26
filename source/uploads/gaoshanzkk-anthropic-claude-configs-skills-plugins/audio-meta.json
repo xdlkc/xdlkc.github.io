@@ -1,0 +1,20 @@
+{
+  "slug": "gaoshanzkk-anthropic-claude-configs-skills-plugins",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1986,
+  "chunks": 1,
+  "duration_ms": 359784,
+  "duration": "06:00",
+  "cache_hash": "ef9d99e101ea2545",
+  "highlights": [
+    "官方资产复用：Anthropic 公开 7 个仓库、累计超 35 万 Star，覆盖配置、Skills、插件、智能体案例与提示词课程，把重复造轮子改造成按场景选型、组合和二次开发。",
+    "能力插件化：官方插件库以 48.4K Star 汇聚开发工具，Telegram 插件支持手机远程交互；Skills 仓库以 201K Star 补齐 Word、PDF、PPT、Excel 与前端设计流程。",
+    "配置分层治理：团队 Playground 并置 Hooks、CLAUDE.md、settings.json 与个人工作流，分别承载事件触发、上下文约束、运行参数和经验沉淀，避免把控制逻辑全塞进单次提示词。",
+    "智能体闭环：launch-your-agent 先以提问澄清需求，再串接构建、部署、测试、迭代与定时运行；quickstarts 再提供客服、金融分析、浏览器自动化、电脑操控与自主编程样例。",
+    "岗位知识插件：knowledge-work-plugins 将销售、营销、财务、法律、数据分析与产品管理的 Skills、连接器和工作流打包；9 章提示词课补齐幻觉控制，但上线仍需适配权限和业务系统。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
