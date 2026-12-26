@@ -11,6 +11,9 @@ tags:
   - "行业思考"
 categories:
   - 翻译
+audio: /uploads/rauchg-intelligence-abundance-and-humanity-change/audio.mp3
+audio_mode: podcast
+audio_duration: "06:26"
 ---
 中文翻译｜原作者 [Guillermo Rauch](https://x.com/rauchg)
 
