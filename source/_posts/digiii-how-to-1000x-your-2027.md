@@ -14,6 +14,9 @@ original_url: https://x.com/digiii/status/2135354696713773264
 original_title: "HOW TO 1000x YOUR 2027"
 canonical_original: true
 cover: /uploads/digiii-how-to-1000x-your-2027/cover.jpg
+audio: /uploads/digiii-how-to-1000x-your-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "06:07"
 ---
 
 > 中文翻译｜原作者：Digi（@digiii）｜原文：<https://x.com/digiii/status/2135354696713773264>｜发布时间：2026-12-22 20:40（北京时间）
