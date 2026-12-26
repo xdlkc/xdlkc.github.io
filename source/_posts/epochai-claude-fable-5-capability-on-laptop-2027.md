@@ -11,6 +11,9 @@ tags:
   - "Epoch AI"
 categories:
   - 翻译
+audio: /uploads/epochai-claude-fable-5-capability-on-laptop-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "05:48"
 ---
 中文翻译｜原作者 [Epoch AI](https://x.com/EpochAIResearch)
 
