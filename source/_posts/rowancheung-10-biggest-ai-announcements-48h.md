@@ -11,6 +11,9 @@ tags:
   - "行业动态"
 categories:
   - 翻译
+audio: /uploads/rowancheung-10-biggest-ai-announcements-48h/audio.mp3
+audio_mode: podcast
+audio_duration: "08:14"
 ---
 中文翻译｜原作者 [Rowan Cheung](https://x.com/rowancheung)
 
