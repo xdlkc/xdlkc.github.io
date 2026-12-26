@@ -11,6 +11,9 @@ tags:
   - "Michael Burry"
 categories:
   - 翻译
+audio: /uploads/michaeljburry-hong-kong-stocks-part-3/audio.mp3
+audio_mode: podcast
+audio_duration: "07:13"
 ---
 中文翻译｜原作者 [Cassandra Unchained](https://x.com/michaeljburry)
 
