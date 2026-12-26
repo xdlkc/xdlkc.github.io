@@ -11,6 +11,9 @@ tags:
   - "Mitchell Hashimoto"
 categories:
   - 翻译
+audio: /uploads/mitchellh-custom-blocks-in-pure-lua/audio.mp3
+audio_mode: podcast
+audio_duration: "06:51"
 ---
 中文翻译｜原作者 [Mitchell Hashimoto](https://x.com/mitchellh)
 
