@@ -11,6 +11,9 @@ tags:
   - "观点"
 categories:
   - 翻译
+audio: /uploads/mattshumer-thoughts-on-local-models-and-harnesses/audio.mp3
+audio_mode: podcast
+audio_duration: "06:22"
 ---
 中文翻译｜原作者 [Matt Shumer](https://x.com/mattshumer_)
 

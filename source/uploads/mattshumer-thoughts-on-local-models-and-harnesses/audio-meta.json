@@ -1,0 +1,20 @@
+{
+  "slug": "mattshumer-thoughts-on-local-models-and-harnesses",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1880,
+  "chunks": 1,
+  "duration_ms": 381852,
+  "duration": "06:22",
+  "cache_hash": "4740dbd4e2342dc0",
+  "highlights": [
+    "模型能力吞噬中间层：作者将本地模型与自建 Agent Harness 视为将被基础模型覆盖的中间层；当规划、工具调用和执行能力内化，99% 的定制折腾会在 12 个月内被模型直接吸收。",
+    "原生多模态模型退场：视频与图像生成不再作为独立模型品类长期存在，而会被更强的通用基础模型统一封装；竞争重点随之从专用生成器转向单模型内的任务路由与接口复用。",
+    "百倍Token算力潮：预计明年所有人的 Token 用量将达到今年的 100 倍，个人侧内存、CPU 与存储需求随之激增，价格甚至可能高于预期；瓶颈因此从模型效果转向可持续算力供给。",
+    "Token池化与数字超级工程：在百倍 Token 消耗与高昂硬件成本下，Token 池化将成为常态，通过跨用户、跨设备弹性复用算力；这一资源抽象可能在 2027 年支撑数字超级工程连续出现。",
+    "闭源模型囤积边界：发布会将持续加密直至停止，实验室最终把最强模型留作自用，外部开发者将面对更强能力封锁；落地应避免重造完整 Harness，而把差异化放在数据、评测与流程集成。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
