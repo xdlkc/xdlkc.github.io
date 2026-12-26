@@ -11,6 +11,9 @@ tags:
   - "模型评测"
 categories:
   - 翻译
+audio: /uploads/theo-random-observations-opus-5-6/audio.mp3
+audio_mode: podcast
+audio_duration: "07:30"
 ---
 中文翻译｜原作者 [Theo - t3.gg](https://x.com/theo)
 
