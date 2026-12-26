@@ -1,0 +1,20 @@
+{
+  "slug": "hewarsaber-how-i-unslop-design",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1838,
+  "chunks": 1,
+  "duration_ms": 382824,
+  "duration": "06:23",
+  "cache_hash": "b8fd191ee7417d0e",
+  "highlights": [
+    "减法优先原则：首轮反馈固定为删减：移除眉题、辅助文案、重复解释与装饰符号，并把禁令写入 DESIGN.md 和 Skills，从源头阻止 Agent 再生成，而非依赖事后清理。",
+    "约束驱动排版：产品界面仅用 Inter，字号压至 20px 主标题、16px 标题与表格、14px 其余小字；语义 Token 按用途命名，如 Button hover，避免 quiet 式含混。",
+    "标尺化空间系统：建立离散间距标尺，任何非标尺值都强制替换，并以亲密性原则组织分组；嵌套圆角遵循外层半径＝内层半径＋两者间距，消除满屏近似值累积出的廉价感。",
+    "视觉语义统一：强调色必须稀缺并对应明确行为，中性色建立连续层级，按突出程度升降一档；图标全产品只用一套库，文字旁不高于文字、纯图标按钮则放大到可点击尺寸。",
+    "真实约束闭环：数十个 Agent 并行起草变体，以 DESIGN.md、Skills 与删减规则筛选，再依据 Schema、代码约束及真实数据校验，并仅在状态变化处加入动效；自动化扩大探索面，不替代品味判断。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
