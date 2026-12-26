@@ -14,6 +14,9 @@ tags:
   - "科研决策"
 cover: /uploads/big-sleep-theory-when-to-sleep-in-the-era-of-ai/fig_bigsleep.png
 math: true
+audio: /uploads/big-sleep-theory-when-to-sleep-in-the-era-of-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "06:52"
 ---
 
 中文翻译｜原作者 Zhiyang Liu（新加坡国立大学，NUS）、Rui Zheng（新加坡科技设计大学，SUTD）
