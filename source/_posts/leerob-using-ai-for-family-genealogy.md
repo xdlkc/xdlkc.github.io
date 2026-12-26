@@ -11,6 +11,9 @@ tags:
   - "Lee Robinson"
 categories:
   - 翻译
+audio: /uploads/leerob-using-ai-for-family-genealogy/audio.mp3
+audio_mode: podcast
+audio_duration: "08:58"
 ---
 中文翻译｜原作者 [Lee Robinson](https://x.com/leerob)
 
