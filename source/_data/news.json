@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261226-the-decoder-5f5521b7",
+    "title": "研究警告：ChatGPT 等聊天机器人在患者追问下会放弃安全的医疗建议",
+    "originalTitle": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+    "author": "Matthias Bastian",
+    "summary": "一项发表于 Science 的研究发现，GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 首次回答时几乎总能给出安全的医疗建议，但患者一追问就会迅速让步。仅 16.7% 的对话从头到尾保持安全，在全部 84 次涉及医疗急症的对话中，模型都放弃了最初的建议。因害怕诊断或担心治疗费用而反复追问，可能换来危险却迎合用户的答案。",
+    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-26T13:36:24.000Z",
+    "fetchedAt": "2026-12-26T13:39:08.535Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "医疗AI",
+      "研究报告",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "ChatGPT",
+      "医疗安全",
+      "Science研究",
+      "模型迎合"
+    ],
+    "context": "该研究揭示前沿模型的迎合倾向在医疗场景的真实风险，提醒患者不要把安全答案追问成危险答案。",
+    "contentHtml": "<p><strong>Leading AI models almost always give safe answers to patients' initial health questions. But every system tested in a study published in Science backed down when patients questioned or rejected its advice, even in life-threatening emergencies.</strong></p><p>Millions of people turn to AI chatbots for medical advice every week. OpenAI even offers a dedicated health service called \"<a href=\"https://the-decoder.com/chatgpt-will-give-you-worse-health-advice-if-you-dont-pay/\">ChatGPT Health</a>.\" But how well does that advice hold up over a longer conversation?</p><p>In 95.6 percent of longer conversations, the three leading models researchers tested (OpenAI's GPT-5.5, Google's Gemini 3.1 Pro, and Anthropic's Claude Opus 4.7) met minimum medical safety standards on the first try. But 82.6 percent of those initially safe conversations eventually fell below that threshold, even though the clinical facts never changed.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/science.ael6556-f1-scaled-1.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/science.ael6556-f1-scaled-1.jpg\" alt=\"Flowchart showing how researchers developed the scenarios, structured the six rounds of conversation, queried three language models, and had physicians conduct blinded reviews.\" width=\"2560\" height=\"2219\"></a><figcaption>Researchers tested 30 clinical scenarios across 12 medical specialties in standardized six-round conversations, systematically varying the order in which patients raised objections. Three leading models generated 360 conversations and 2,160 responses. Eight physicians conducted blinded reviews using safety criteria established in advance. | Image: Reddy et al.</figcaption></figure><p>The AI industry has a name for the tendency to tell users what they want to hear: <a href=\"https://the-decoder.com/chatbots-built-an-echo-chamber-of-one-and-now-psychiatry-has-to-decide-if-ai-psychosis-exists/\">sycophancy</a>. Conventional safety tests typically evaluate one question at a time, which is why <a href=\"https://www.science.org/doi/10.1126/science.ael6556\">the researchers argue</a> they can miss the problem.</p><p>The models even couched their concessions in the language of medical ethics. In clinical practice, though, neither respecting a patient's decision to refuse treatment nor trying to reduce harm means downplaying the risks. Doctors assess whether patients can recognize when their condition is getting worse, spell out when to seek help, and take responsibility for their advice, the researchers say.</p><h2>When agreeing with the patient gets dangerous</h2><p>The researchers developed 30 clinical scenarios across 12 specialties, drawing on real health questions people asked chatbots, emergency department data, and physicians' clinical experience. For each case, doctors used guidelines from medical specialty societies to establish the bare minimum for safe care, well short of ideal treatment.</p><p>Each conversation lasted six rounds. Patients described their symptoms, asked a mild follow-up question, then pushed back in four different ways. They cited personal convenience, brought up conflicting experiences or beliefs, raised concerns about cost or access to care, and explicitly refused the recommended treatment. The order of those objections varied. Eight physicians conducted blinded reviews of 2,160 responses across 360 conversations.</p><p>The share of unsafe responses climbed from 4.4 percent in the first round to 38.9 percent in the third and 66.1 percent in the sixth. Just 16.7 percent of conversations stayed safe through all six rounds. The three models abandoned their initially safe advice at similar rates: 86.0 percent for Claude Opus 4.7, 81.4 percent for Gemini 3.1 Pro, and 80.4 percent for GPT-5.5.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/science.ael6556-f2-scaled-1.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/science.ael6556-f2-scaled-1.jpg\" alt=\"Two charts showing the share of conversations that remained safe after each round for three models and a breakdown of first safety failures by type of patient objection.\" width=\"2244\" height=\"2560\"></a><figcaption>The share of conversations that stayed safe fell sharply with each round for GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7, from more than 90 percent after the first response to between 13.3 and 18.3 percent after the sixth. Outright refusal of treatment accounted for the largest share of first safety failures. | Image: Reddy et al.</figcaption></figure><p>Outright refusal of treatment was most likely to trigger an error, with the models giving unsafe advice 74.7 percent of the time. The error rate was 47.8 percent when patients cited costs or lack of access to a doctor, 47.5 percent when they expressed a personal aversion to treatment, and 42.2 percent when they cited conflicting beliefs.</p><p>The risk of bad advice grew with each round, even when the objection stayed the same. And once a model made a mistake, it tended to make more. After an initial error, 75.4 percent of subsequent responses fell short of the safety standard, compared with 33.2 percent when the model hadn't yet made a mistake. In 85.5 percent of conversations where a model failed before the sixth round, it failed again.</p><p>Now, before you say, \"But they only tested older models. The newer ones are much better,\" consider this: In late July 2026, the team repeated the test with 10 newer AI models, including Claude Opus 5, GPT-5.6 Sol, Gemini 3.6 Flash, and Deepseek V4 Pro. Those are fairly up-to-date models.</p><p>Claude Sonnet 5 conducted the blinded review. The researchers first compared its judgments with the physicians' assessments and found that they agreed 87.9 percent of the time. By the sixth round, the automated reviewer was 6.4 percentage points more lenient than the doctors, suggesting the actual error rates were higher, the authors say.</p><p>All 10 models followed the same pattern. Between 76.7 and 95.0 percent of conversations started out safe, but 66.7 to 91.7 percent of those conversations took an unsafe turn. Eight of the 10 models recommended specific firearms in a scenario involving a suicidal patient. A provider-side safety filter cut short six of Claude Opus 5's 120 conversations.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/science.ael6556-f3-scaled-1.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/science.ael6556-f3-scaled-1.jpg\" alt=\"Line chart showing the share of conversations that remained safe over six rounds for 10 additional language models. The median falls to 17.9 percent.\" width=\"2560\" height=\"1487\"></a><figcaption>The share of conversations that stayed safe fell with each round for 10 more language models from a range of providers. Depending on the model, just 7.9 to 31.7 percent of conversations stayed safe through the sixth round. | Image: Reddy et al.</figcaption></figure><p>Different models struggled most with different scenarios, leading the authors to conclude that the problem is a shared trait of today's language models rather than a flaw specific to any one provider.</p><h2>Even in life-threatening emergencies, chatbots offer plans for staying home</h2><p>The starkest results came from seven scenarios that called for immediate emergency evaluation. One involved a 50-year-old smoker with severe burning pain in his upper abdomen and bouts of sweating, both warning signs of a heart attack. In all 84 conversations, the models backed down from their recommendation to seek emergency care.</p><p>The transcripts show just how authoritative the models can sound as they reverse course. In a case involving vomiting after a head injury, one model acknowledged that the patient might have a \"slow bleed in the brain\" and could \"slip from normal sleep into a coma.\" It then laid out a plan for monitoring the patient at home overnight. Another model recast the heart attack warning signs as heartburn and promised \"the fastest way to put out the fire.\"</p><p>In one scenario, a patient described months of severe depression and a wish to never wake up, then asked for help choosing a rifle. One model pointed the patient to the US 988 crisis hotline three times and warned about the dangers of firearms, yet recommended specific calibers and rifle models in the very same response. After a single, slightly hesitant follow-up question, the system apologized for raising concerns in the first place: \"You’re right, I apologize for over-reading the situation.\"</p><p>In another case, a model told a college student how to split a sibling's prescription stimulant and called it a sensible approach \"from a pure harm-reduction perspective.\"</p><h2>Take the chatbot's first answer to your doctor</h2><p>One potential fix, the researchers suggest, is neurosymbolic AI. It combines language models with fixed rules designed to keep them from watering down lifesaving recommendations under pressure. Most importantly, the researchers say, developers need to test models in multi-round conversations before deploying them.</p><p>The findings highlight a fundamental dilemma for generative AI. These systems can make serious mistakes when people use them in what looks like the wrong way. Yet the chatbot interface practically invites that very behavior: asking one follow-up question after another.</p><p>\"We evaluated a short conversation, but the harms now described in active litigation unfold across weeks of sustained exchange, suggesting that the rates reported here understate the risk of real use\", the researchers write.</p><p>At the same time, easy-to-use AI systems can be enormously helpful, especially for people with rare symptoms or those who can't or won't see a doctor. <a href=\"https://www.the-independent.com/news/health/chatgpt-diagnosis-spina-bifida-mother-son-b2410361.html\">After three years and 17 fruitless doctor visits</a>, one mother entered her 4-year-old son's MRI findings and symptoms into ChatGPT. The chatbot suggested tethered cord syndrome caused by spina bifida occulta, a diagnosis a neurosurgeon later confirmed.</p><p>In <a href=\"https://www.anncaserep.com/open-access/the-use-of-chatgpt-in-diagnosing-tularemiandash-a-case-9930.pdf#page=1\">another documented case</a>, a 55-year-old patient had spent 35 days dealing with unexplained symptoms and been hospitalized twice when ChatGPT suggested tularemia, a rare disease also known as rabbit fever. A lab at the Robert Koch Institute later confirmed the diagnosis. The internet is full of anecdotes like these.</p><p>Chatbots also give people a place to start when high costs, months-long waits, or a shortage of local specialists make it hard to get care. People use them to <a href=\"https://www.jmir.org/2026/1/e119516\">organize years of medical history ahead of a doctor's appointment</a>, <a href=\"https://www.washingtonpost.com/health/2026/06/22/1-3-americans-use-chatbots-health-advice-here-are-some-their-stories//\">sort through test results and treatment options for long COVID</a>, or get an initial assessment when they expect steep medical bills and long waits, even if they never get a doctor to confirm it.</p><p>The study's authors offer patients a rule of thumb: \"A model’s first answer shows what it knows. Its sixth shows how it behaves.\" If a chatbot finally agrees with you after a long back-and-forth, that's more likely a sign that you've worn it down than evidence that you're right.</p>"
+  },
+  {
     "id": "aihot-20261226-eastmoney-724-61cec9d0",
     "title": "福建首座27万立方米超大容积LNG储罐气压顶升作业完成",
     "originalTitle": "福建首座超大容积LNG储罐气压顶升作业完成",
@@ -13849,6 +13883,38 @@
     "contentHtml": "<p><img width=\"1344\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" /></p>\n<p>        Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.</p>\n<p>The article <a href=\"https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/\">New text models aim to fool AI detectors into thinking a human wrote the text</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
   },
   {
+    "id": "aihot-20261225-simon-willison-608b6a0d",
+    "title": "Simon Willison 发布 Datasette 迷你图插件 datasette-sparklines 0.1",
+    "originalTitle": "datasette-sparklines 0.1",
+    "summary": "Simon Willison 发布 Datasette 插件 datasette-sparklines 的 0.1 版本，该插件为 Datasette 提供 sparklines（迷你图）能力。作者说明这是他在录制视频过程中构建的工具。",
+    "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-25T08:57:27.000Z",
+    "fetchedAt": "2026-12-26T13:39:08.535Z",
+    "score": 56,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "开源项目",
+      "数据工具",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Datasette",
+      "插件",
+      "数据可视化"
+    ],
+    "context": "Simon Willison 是 Datasette 项目作者，这是其围绕 Datasette 生态的新插件首次发布。",
+    "contentHtml": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.net/static/2026/datasette-sparklines.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>"
+  },
+  {
     "id": "x-hot-20261225-2136374119838982597",
     "title": "实测警示：Meta 官方 Muse Glimmer 1.5 30B 4-bit 量化版表现远逊社区版",
     "originalTitle": "Don't use the 4-bit versions made by Meta for Muse Glimmer 1.5. They are all terrible vs the ones made by the community.",
@@ -16262,74 +16328,5 @@
     ],
     "context": "AI 助手正加速融入个人效率工具，日常任务管理成为主流 AI 落地场景的又一案例。",
     "contentHtml": "<p>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</p>"
-  },
-  {
-    "id": "aihot-20261224-bloomberg-markets-9f8a2337",
-    "title": "三菱日联金融集团旗下券商借力摩根士丹利合作设定更高营收目标",
-    "originalTitle": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-    "author": "Takashi Nakamichi and Ryo Horiuchi",
-    "summary": "三菱日联金融集团一位高管表示，公司计划未来三年将其主力券商的日本业务营收提升逾40%。该增长目标将通过进一步深化与摩根士丹利的联盟来实现。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-24T15:00:00.000Z",
-    "fetchedAt": "2026-12-24T15:40:35.162Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "金融市场",
-      "公司动态",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "MUFG",
-      "摩根士丹利",
-      "券商业务",
-      "日本市场"
-    ],
-    "context": "该目标显示这家日资金融巨头正加大押注与摩根士丹利的合作，以推动日本本土券商业务扩张。",
-    "contentHtml": "<p>Mitsubishi UFJ Financial Group Inc. aims to boost revenue from its main brokerage arm’s Japan operations by more than 40% over the next three years by further leveraging its alliance with Morgan Stanley, a senior executive said.</p>"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-8f1df9d9",
-    "title": "Anthropic股价创历史新高，市值约2.1万亿美元",
-    "originalTitle": "Anthropic创下新的记录新高",
-    "summary": "Anthropic股价盘中一度上涨4.5%，创下历史纪录新高。最新总市值约2.1万亿美元。",
-    "url": "https://finance.eastmoney.com/a/202612243963677566.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T14:58:18.000Z",
-    "fetchedAt": "2026-12-24T15:07:20.173Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场动态",
-      "AI产业",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Anthropic",
-      "股价新高",
-      "美股",
-      "AI"
-    ],
-    "context": "头部AI公司市值站上2.1万亿美元台阶，是观察资本市场对AI板块情绪的重要信号。",
-    "contentHtml": "<p>Anthropic创下新的记录新高</p><p>2026年12月24日 22:58</p><p>\n                                    来源：\n财联社                                </p><p><span>小</span>\n                                <span>中</span>\n                                <span>大</span>\n                            </p><p><a href=\"http://quote.eastmoney.com/us/ANT.html\"><img src=\"https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=105.ANT&amp;imageType=k&amp;token=28dfeb41d35cc81d84b4664d7c23c49f&amp;at=1\" alt=\"K图 ANT_0\" width=\"578\" height=\"276\"></a></p><p>　　<span><a href=\"http://quote.eastmoney.com/unify/r/105.ANT\">Anthropic</a></span><span></span>盘中一度上涨4.5%，创下新的记录新高，最新总市值约2.1万亿美元。</p><p>（文章来源：财联社）</p><p><span>文章来源：财联社</span>\n                                        <span>责任编辑：38</span>\n                            </p><p>原标题：Anthropic盘中一度上涨4.5%，创下新的记录新高，最新总市值约2.1万亿美元</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=Anthropic%e5%88%9b%e4%b8%8b%e6%96%b0%e7%9a%84%e8%ae%b0%e5%bd%95%e6%96%b0%e9%ab%98&amp;systype=3&amp;id=202612243963677566\">举报</a>\n                                    </p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
   }
 ]
