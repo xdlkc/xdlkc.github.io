@@ -15,6 +15,9 @@ original_url: https://x.com/PrismChemAI/status/2131980501313532336
 original_title: "视频号自动化运营全流程：1个月回本，手把手带你获得第一笔被动收入"
 canonical_original: true
 cover: /uploads/prismchemai-wechat-channels-automation-guide/cover-2131979764428951553.jpg
+audio: /uploads/prismchemai-wechat-channels-automation-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "07:01"
 ---
 ![](/uploads/prismchemai-wechat-channels-automation-guide/cover-2131979764428951553.jpg)
 
