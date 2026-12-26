@@ -11,6 +11,9 @@ tags:
   - "行业趋势"
 categories:
   - 翻译
+audio: /uploads/a16z-charts-of-the-week-situation-monitoring/audio.mp3
+audio_mode: podcast
+audio_duration: "06:17"
 ---
 中文翻译｜原作者 [a16z](https://x.com/a16z)
 
