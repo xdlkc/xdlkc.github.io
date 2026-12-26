@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-defending-ai-powered-cyber-attacks",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2269,
+  "chunks": 1,
+  "duration_ms": 450180,
+  "duration": "07:30",
+  "cache_hash": "cf9f0daafcbfc927",
+  "highlights": [
+    "攻击面从生产转向外围：智能体攻击框架（AOF）令REACT应急响应求助量自12月1日激增3,000%，攻击可借泄露凭据与业务逻辑缺陷秒级接管资源，静态签名和仅看SQL注入的防线已失效。",
+    "影子资产成为入口：PR预览URL经3,000次枚举命中800个，平台默认地址绕开自定义域名防护，两分钟取得200个会话、100MB且无需认证；UAT、QA与遗留API同样需要生产级边缘控制。",
+    "错误反馈成为攻击协议：AOF依据415、400、500提示跨35个Tor出口迭代载荷，22分钟内持续优化特权身份API请求；Autonomous WAF每10分钟按站点基线识别状态型异常，不依赖固定签名。",
+    "凭据与逻辑链取代SQL注入：单个只读令牌10小时外泄28GB；攻击者又把CSRF、半认证流程和可预测单据ID串成BOLA/IDOR链，24小时枚举7,156份文档，需校验对象授权与认证状态。",
+    "分层防御以时间换空间：全量资产将托管规则设为Default并主动拦截，内部应用用Access、Tunnel与JWT校验封死源站旁路，再按令牌而非IP限流，60次/60秒封禁10分钟，阈值先用生产p99校准。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

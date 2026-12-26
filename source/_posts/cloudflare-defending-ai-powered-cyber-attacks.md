@@ -11,6 +11,9 @@ tags:
   - "Cloudflare"
 categories:
   - 翻译
+audio: /uploads/cloudflare-defending-ai-powered-cyber-attacks/audio.mp3
+audio_mode: podcast
+audio_duration: "07:30"
 ---
 中文翻译｜原作者 [Cloudflare](https://x.com/Cloudflare)
 
