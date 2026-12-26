@@ -100,3 +100,27 @@ test('index compaction preserves visible text and full article search', () => {
   assert.equal(post.content,'MiniMax &amp; &lt;API&gt;模型全文末尾');
   assert.equal(SiteSearch.searchPosts([post],'模型全文末尾').length,1);
 });
+
+test('a keyboard search can reach results beyond the first 12 and resets on new input', async () => {
+  const many = Array.from({length: 25}, (_, i) => ({title: 'Agent ' + String(i + 1).padStart(2, '0'), path: i + '/'}));
+  const {dom, doc, input, type} = setup(async () => ok(many));
+  try {
+    type('agent');
+    await sleep(220);
+    const items = () => doc.querySelectorAll('.site-search-item');
+    assert.equal(items().length, 12);
+    for (let i = 0; i < 13; i++) {
+      input.dispatchEvent(new dom.window.KeyboardEvent('keydown', {key: 'ArrowDown', bubbles: true}));
+    }
+    assert.equal(items().length, 24);
+    assert.ok(items()[12].classList.contains('is-selected'));
+    assert.equal(doc.activeElement, input);
+    doc.querySelector('.site-search-more').click();
+    assert.equal(items().length, 25);
+    assert.equal(doc.activeElement, items()[24].querySelector('a'));
+    assert.equal(doc.querySelector('.site-search-more'), null);
+    type('01');
+    await sleep(220);
+    assert.equal(items().length, 1);
+  } finally { dom.window.close(); }
+});

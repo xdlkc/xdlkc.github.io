@@ -175,10 +175,20 @@ print(json.dumps(envelope, ensure_ascii=False))
 
 test('all live audio posts in source/uploads/*/audio-meta.json have high-density structured highlights', () => {
   const uploadsRoot = path.join(REPO_ROOT, 'source', 'uploads');
-  const slugs = fs
-    .readdirSync(uploadsRoot)
-    .filter((d) => fs.existsSync(path.join(uploadsRoot, d, 'audio.mp3')))
-    .sort();
+  const live = new Set(fs.readdirSync(uploadsRoot)
+    .filter((d) => fs.existsSync(path.join(uploadsRoot, d, 'audio.mp3'))));
+
+  // Sparse checkouts can omit large MP3s. Include those tracked paths as well
+  // so the same metadata assertions cover every published narration.
+  if (fs.existsSync(path.join(REPO_ROOT, '.git'))) {
+    const tracked = execFileSync('git', ['ls-files', '-t', '-z', '--', 'source/uploads/*/audio.mp3'],
+      { cwd: REPO_ROOT, encoding: 'utf8' });
+    for (const entry of tracked.split('\0')) {
+      const skipped = /^S source\/uploads\/([^/]+)\/audio\.mp3$/.exec(entry);
+      if (skipped) live.add(skipped[1]);
+    }
+  }
+  const slugs = [...live].sort();
 
   assert.ok(slugs.length >= 10, `expected at least 10 audio posts, found ${slugs.length}`);
 

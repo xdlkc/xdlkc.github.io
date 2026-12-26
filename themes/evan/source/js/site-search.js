@@ -232,34 +232,19 @@
     const q = String(query || '').trim();
     const keywords = splitKeywords(q).map((t) => String(t).toLowerCase());
 
-    // Try content first, then excerpt, then raw
-    const sources = [
-      post?.content || '',
-      post?.excerpt || '',
-      post?.raw || ''
-    ];
-
+    // Prepared posts already contain plain text. Avoid re-parsing the same HTML per keystroke.
     let text = '';
-    let sourceIndex = -1;
-
-    // Find the first source that contains any keyword
-    for (let i = 0; i < sources.length; i++) {
-      const source = sources[i];
-      const sourceText = stripHtmlToText(source, { document });
+    for (const field of ['content', 'excerpt', 'raw']) {
+      const prepared = field === 'content' ? post?.searchContent :
+        field === 'excerpt' ? post?.searchExcerpt : undefined;
+      const sourceText = prepared ?? stripHtmlToText(post?.[field], { document });
       if (!sourceText) continue;
-
+      if (!text) text = sourceText;
       const lower = sourceText.toLowerCase();
-      const hasMatch = keywords.some((kw) => kw && lower.includes(kw));
-      if (hasMatch) {
+      if (keywords.some(kw => lower.includes(kw))) {
         text = sourceText;
-        sourceIndex = i;
         break;
       }
-    }
-
-    // If no match found, use the first available source
-    if (!text && sources.length > 0) {
-      text = stripHtmlToText(sources[0], { document });
     }
 
     if (!text) return '';
@@ -440,6 +425,19 @@
     };
   }
 
+  // Scoring caps frequency bonuses. Stop once further hits cannot change the rank.
+  function countHits(text, token, cap) {
+    let count = 0;
+    let start = 0;
+    while (count < cap) {
+      const hit = text.indexOf(token, start);
+      if (hit < 0) break;
+      start = hit + token.length;
+      count++;
+    }
+    return count;
+  }
+
   function scorePost(post, queryTokensLower, { mode = 'all' } = {}) {
     const title = (post.title || '').toLowerCase();
     const tags = (post.tags || []).map((t) => String(t).toLowerCase());
@@ -451,8 +449,6 @@
       : post.kind === 'translate'
         ? ['译文', '翻译', 'translate', 'translation']
         : [];
-    const content = (post.searchContent ?? stripHtmlToText(post.content || '', {})).toLowerCase();
-    const excerpt = (post.searchExcerpt ?? stripHtmlToText(post.excerpt || '', {})).toLowerCase();
 
     const tokens = Array.isArray(queryTokensLower)
       ? queryTokensLower.filter(Boolean)
@@ -463,6 +459,9 @@
     const modeName = String(mode || 'all');
     const isTagOnly = modeName === 'tag';
     const isCategoryOnly = modeName === 'category';
+    const searchBody = !isCategoryOnly && !isTagOnly;
+    const content = searchBody ? post.contentLower ?? (post.searchContent ?? stripHtmlToText(post.content)).toLowerCase() : '';
+    const excerpt = searchBody ? post.excerptLower ?? (post.searchExcerpt ?? stripHtmlToText(post.excerpt)).toLowerCase() : '';
 
     let score = 0;
     let matchedTokens = 0;
@@ -482,8 +481,7 @@
         titleMatchedTokens.add(token);
 
         // More occurrences in title gets slightly higher.
-        const titleMatches = title.split(token).length - 1;
-        score += Math.min(5, titleMatches);
+        score += countHits(title, token, 5);
       }
       if (!isCategoryOnly) {
         tags.forEach((t) => {
@@ -496,7 +494,7 @@
         });
       }
 
-      categories.forEach((c) => {
+      if (!isTagOnly) categories.forEach((c) => {
         if (c.includes(token)) {
           // Category match: between title and tag.
           score += isCategoryOnly ? 8 : 4;
@@ -523,20 +521,12 @@
         }
       }
 
-      // Content search: lower priority than title/tags/categories
-      // Only count content matches for tokens NOT already matched in title
-      if (!isTagOnly && !isCategoryOnly && !titleMatchedTokens.has(token) && content.includes(token)) {
-        const contentMatches = content.split(token).length - 1;
-        contentScore += Math.min(4, Math.max(2, contentMatches));
-        matchedThis = true;
-      }
-
-      // Excerpt search: lowest priority, but still useful
-      // Only count excerpt matches for tokens NOT already matched in title
-      if (!isTagOnly && !isCategoryOnly && !titleMatchedTokens.has(token) && excerpt.includes(token)) {
-        const excerptMatches = excerpt.split(token).length - 1;
-        excerptScore += Math.min(2, Math.max(1, excerptMatches));
-        matchedThis = true;
+      if (searchBody && !titleMatchedTokens.has(token)) {
+        const contentMatches = countHits(content, token, 4);
+        const excerptMatches = countHits(excerpt, token, 2);
+        if (contentMatches) contentScore += Math.max(2, contentMatches);
+        excerptScore += excerptMatches;
+        if (contentMatches || excerptMatches) matchedThis = true;
       }
 
       if (matchedThis) matchedTokens += 1;
@@ -621,7 +611,7 @@
       }
     }
 
-    const matchedCategory = findFirstContaining(post.categories, tokensLower);
+    const matchedCategory = mode !== 'tag' && findFirstContaining(post.categories, tokensLower);
     if (matchedCategory) {
       badges.push({
         kind: 'category',
@@ -793,11 +783,15 @@
   }
 
   function preparePosts(posts, document) {
-    return (posts || []).map(normalizePost).filter(Boolean).map(post => ({
-      ...post,
-      searchContent: stripHtmlToText(post.content, { document }),
-      searchExcerpt: stripHtmlToText(post.excerpt, { document }),
-    }));
+    return (posts || []).map(normalizePost).filter(Boolean).map(post => {
+      const searchContent = stripHtmlToText(post.content, { document });
+      const searchExcerpt = stripHtmlToText(post.excerpt, { document });
+      return {
+        ...post, searchContent, searchExcerpt,
+        contentLower: searchContent.toLowerCase(),
+        excerptLower: searchExcerpt.toLowerCase(),
+      };
+    });
   }
 
   function searchPosts(posts, query, { prepared = false } = {}) {
@@ -1247,7 +1241,7 @@
     list.className = 'site-search-list';
     list.setAttribute('role', 'list');
 
-    results.slice(0, 12).forEach((post) => {
+    function createResult(post) {
       const item = root.createElement('li');
       item.className = 'site-search-item';
       item.setAttribute('data-site-search-item', '');
@@ -1321,10 +1315,31 @@
         ${tagHtml}
       `.trim();
 
-      list.appendChild(item);
-    });
+      return item;
+    }
 
-    container.appendChild(list);
+    const more = root.createElement('button');
+    more.type = 'button';
+    more.className = 'site-search-more';
+    const pageSize = 12;
+    let shown = 0;
+    function appendPage(focusFirst) {
+      const batch = results.slice(shown, shown + pageSize).map(createResult);
+      list.append(...batch);
+      shown += batch.length;
+      const remaining = results.length - shown;
+      if (remaining) {
+        more.textContent = langMode === 'zh'
+          ? `加载更多（还有 ${remaining} 篇）`
+          : `Show more (${remaining} remaining)`;
+      } else {
+        more.remove();
+      }
+      if (focusFirst) batch[0]?.querySelector('.site-search-link')?.focus();
+    }
+    container.append(list, more);
+    more.addEventListener('click', () => appendPage(true));
+    appendPage(false);
   }
 
   function resolveLangMode(document = globalThis.document) {
@@ -2014,6 +2029,13 @@
         event.preventDefault();
 
         if (event.key === 'ArrowDown') {
+          if (selectedIndex === items.length - 1) {
+            const more = dialog.querySelector('.site-search-more');
+            if (more) {
+              more.click();
+              input.focus({ preventScroll: true });
+            }
+          }
           applySelection(selectedIndex + 1);
         } else {
           applySelection(selectedIndex <= 0 ? 0 : selectedIndex - 1);
@@ -2099,6 +2121,7 @@
     getAllTags,
     suggestSimilarTags,
     scorePost,
+    preparePosts,
     searchPosts,
     ensureDialog,
     renderResults,

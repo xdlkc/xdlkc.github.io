@@ -35,3 +35,16 @@ test('site-search: edge cases for #tag query return empty without throwing', () 
   assert.deepEqual(SiteSearch.searchPosts(posts, '#   '), []);
   assert.deepEqual(SiteSearch.searchPosts(posts, '   #   '), []);
 });
+
+test('tag filters cannot be satisfied by categories, and vice versa', () => {
+  const posts = [
+    { title: 'One', path: 'one', tags: ['rust'], categories: ['other'] },
+    { title: 'Two', path: 'two', tags: ['other'], categories: ['rust'] },
+  ];
+  for (const query of ['#rust', 'tags:rust', 'cat:rust', 'rust']) {
+    const expected = query.startsWith('cat:') ? ['two'] : query === 'rust' ? ['two', 'one'] : ['one'];
+    const prepared = SiteSearch.preparePosts(posts);
+    assert.deepEqual(SiteSearch.searchPosts(posts, query).map(p => p.path), expected);
+    assert.deepEqual(SiteSearch.searchPosts(prepared, query, {prepared: true}).map(p => p.path), expected);
+  }
+});
