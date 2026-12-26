@@ -11,6 +11,9 @@ tags:
   - "Evals"
 categories:
   - 翻译
+audio: /uploads/bibryam-ultimate-ai-agent-evals-resource-collection/audio.mp3
+audio_mode: podcast
+audio_duration: "07:18"
 ---
 中文翻译｜原作者 [Bilgin Ibryam](https://x.com/bibryam)
 
