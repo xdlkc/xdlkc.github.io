@@ -1,0 +1,20 @@
+{
+  "slug": "gaoshanzkk-xai-grok-open-source-dev-toolkit",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2272,
+  "chunks": 1,
+  "duration_ms": 426420,
+  "duration": "07:06",
+  "cache_hash": "7b7496c7698c6fb9",
+  "highlights": [
+    "开发栈而非聊天壳：核心破题是把 Grok 从聊天助手升级为可组合的软件工程栈，14 个仓库覆盖编程智能体、SDK、插件、多智能体协作与模型网关；超46万星标体现关注度，不能替代生产成熟度评估。",
+    "分层插件开发框架：grok-build以终端交互、代码开发和插件扩展承担执行，plugin-marketplace封装Skills、MCP、Hooks与子智能体；27.9K Star凸显其扩展入口地位。",
+    "自主执行与隔离：OpenHands能编写代码、执行终端命令、运行测试、排查Bug并按反馈迭代；OpenMausBot为每个Agent配置独立计算机、模型和应用连接，使“行动—观测—修正”具备隔离执行面。",
+    "多智能体协作：MetaGPT设产品、架构、开发、测试岗位；orca并发复用Claude Code、Codex、Grok，CC插件让Claude开发、Grok审查，suparagent以隔离和审批约束角色。",
+    "统一接口与治理边界：Python/TS SDK覆盖模型调用、结构化输出与工具调用，Cookbook提供语音智能体样例；LiteLLM单接口接入100多种LLM API并提供成本、负载与日志，权限和审批仍须补齐。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

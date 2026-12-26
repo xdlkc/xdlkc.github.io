@@ -15,6 +15,9 @@ original_url: https://x.com/GaoShanZkk/status/2127021549924593738
 original_title: "马斯克团队在 GitHub 开源的 12 个 Grok 核心开发工具包"
 canonical_original: true
 cover: /uploads/gaoshanzkk-xai-grok-open-source-dev-toolkit/cover-1.jpg
+audio: /uploads/gaoshanzkk-xai-grok-open-source-dev-toolkit/audio.mp3
+audio_mode: podcast
+audio_duration: "07:06"
 ---
 简直牛逼克拉斯！！
 
