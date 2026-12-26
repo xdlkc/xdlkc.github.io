@@ -1,0 +1,20 @@
+{
+  "slug": "semianalysis-gpt-ada-amd-mi355x-beats-nvidia",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2809,
+  "chunks": 1,
+  "duration_ms": 538884,
+  "duration": "08:59",
+  "cache_hash": "ff2581c937ea19eb",
+  "highlights": [
+    "模型优化改写硬件经济性：GPT-Ada 把 MI355X 的内核优化纳入模型能力，使硬件效率可由软件栈二次塑造，挑战“GPU 架构决定性价比”的静态判断。",
+    "固定速率拉开单卡差距：在 500 tok/s/user 约束下，MI355X 单 GPU 吞吐量达到公开最优 GB300 实现的 4.64 倍，说明比较关键不只是峰值算力，还包括面向目标码率的内核效率。",
+    "每美元产出跨代领先：MI355X 的 tokens/$ 相对公开最优 GB300 NVL72 最高领先 2.09 倍，对公开 Vera Rubin NVL72 技术栈优势达 2.14 倍；该结论绑定具体公开实现。",
+    "硬件账单可显著下探：OpenAI 估算，同等流量下 1 亿美元硬件账单最低可降至 2800 万美元，但结果取决于目标生成速度；这是硬件成本测算，不等同于完整 TCO。",
+    "跨厂商闭环成为演进方向：GPT-Ada 同样能优化 NVIDIA，表明内核智能可能跨硬件迁移；Voyager 的伙伴共研与持续部署可形成“模型—内核—硬件”反馈环，而非 AMD 独占优势。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
