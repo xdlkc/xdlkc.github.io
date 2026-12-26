@@ -15,6 +15,9 @@ source_name: "contra.io"
 original_url: https://contra.io/blog/agent-sandboxing-network-first/
 original_title: "Everyone Is Sandboxing Agents Backwards"
 cover: /uploads/contra-agent-sandboxing-network-first/egress-pipeline.png
+audio: /uploads/contra-agent-sandboxing-network-first/audio.mp3
+audio_mode: podcast
+audio_duration: "07:38"
 ---
 
 > 中文翻译｜原作者：contra（[@contrahacks](https://x.com/contrahacks/status/2135909406386860464)）｜原文：<https://contra.io/blog/agent-sandboxing-network-first/>（2026-12-23）｜文中 3 张架构图均已原地汉化。

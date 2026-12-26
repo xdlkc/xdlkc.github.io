@@ -1,0 +1,20 @@
+{
+  "slug": "cuvii-notes-zh-typography",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 3462,
+  "chunks": 1,
+  "duration_ms": 659160,
+  "duration": "10:59",
+  "cache_hash": "d3869604c6050277",
+  "highlights": [
+    "空间先于样式：排版的核心是注意力分配，而非装饰。标题与正文即使同为15px、字重相同，仍可凭上22px、下6px间距建立层级；组内4px、组间24px比分隔线更可靠。",
+    "阅读行长随字缩放：16px中文约40字一行，正文可用40ic，英文按45ch—65ch控制；行长增大时同步放宽行高，并按字号调整字距，才能兼顾回扫距离与版面灰度。",
+    "视觉字号需校准：同为16px，Inter的x字高8.7px、Halant仅7.3px；应以x字高归一视觉大小，密集UI再将11—16px按1px细分为多档，并借可变字体连续调字重。",
+    "断行与混排分语境：标题用text-wrap: balance平衡行长，正文用pretty减少孤字；中文固定词用nowrap，数值单位用不换行空格，中英边界用text-autospace。",
+    "字体加载先对齐度量：swap策略会触发FOUT与重排CLS；用size-adjust校准后备字体字宽，中文再以unicode-range分片或裁剪子集按需下载，降低传输成本和布局偏移。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

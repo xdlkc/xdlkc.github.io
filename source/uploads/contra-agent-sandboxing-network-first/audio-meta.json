@@ -1,0 +1,20 @@
+{
+  "slug": "contra-agent-sandboxing-network-first",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2456,
+  "chunks": 1,
+  "duration_ms": 457596,
+  "duration": "07:38",
+  "cache_hash": "a0c95443b98979c0",
+  "highlights": [
+    "网络优先止损：提示注入要造成外泄必须先读出机密再传出本机；默认拒绝出站可让攻击收益归零，文件沙箱只保磁盘完整性，macOS 的 Mach IPC、XPC 与剪贴板也使路径白名单易漏。",
+    "分层出站收口：L4 层以代理终结 DNS、默认拒绝并按需放行主机，阻断裸IP与DNS隧道；L7 层按 HTTP 动词和路径收窄 GitHub、S3 写入，以 DLP 扫描请求头、参数与请求体。",
+    "凭据代理替换：机密注册表保管真实令牌，运行时只拿虚拟占位符；仅当请求同时命中获批主机与路径，出站代理才注入真密钥，使环境变量或内存转储缺少可用凭据。",
+    "行为画像限权：按工作区建立主机、动词、路径与载荷基线，并用 MCP、技能声明初始化；首次陌生域名、GET 转 POST 或读取不可信内容后出现高熵大载荷时暂停审批，避免静态 YAML 越放越宽。",
+    "隔离仍需强制流量：PID追踪因IPC失效；gVisor/Netstack防逃逸，KVM+Firecracker约125ms启动、内存低于5MiB；方案需覆盖40种协议的内存安全L7代理，macOS缺导流原语。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -16,6 +16,9 @@ original_url: https://cuvii.dev/notes/zh/typography/
 original_title: "字体排版 / Notes by Cuvii"
 canonical_original: true
 cover: /uploads/cuvii-notes-zh-typography/cover.jpg
+audio: /uploads/cuvii-notes-zh-typography/audio.mp3
+audio_mode: podcast
+audio_duration: "10:59"
 ---
 
 > 原作者：Cuvii｜原文：<https://cuvii.dev/notes/zh/typography/>（注：原网页包含多处交互式排版演示，本文完整转载原文正文与章节结构，交互体验可前往原网页操作）

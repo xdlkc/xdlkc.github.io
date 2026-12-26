@@ -15,6 +15,9 @@ source_name: "X"
 original_url: https://x.com/ConsciousRide/status/2136489273990009109
 original_title: "Agent Sandboxing Architecture"
 cover: /uploads/consciousride-agent-sandboxing-architecture/slide-01.jpg
+audio: /uploads/consciousride-agent-sandboxing-architecture/audio.mp3
+audio_mode: podcast
+audio_duration: "07:15"
 ---
 
 > 中文译图与串讲｜原作者：Akshay Shinde（[@ConsciousRide](https://x.com/ConsciousRide/status/2136489273990009109)）｜原帖发布时间：2026-12-25 23:48（北京时间）｜8 张原图内文字均已原地汉化。

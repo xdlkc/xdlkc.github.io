@@ -1,0 +1,20 @@
+{
+  "slug": "consciousride-agent-sandboxing-architecture",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2083,
+  "chunks": 1,
+  "duration_ms": 435312,
+  "duration": "07:15",
+  "cache_hash": "ddde33941f69177d",
+  "highlights": [
+    "双重零信任边界：代码与模型动作均按不可信处理，LLM循环外置，指令须经确定性门控与vsock RPC强校验；沙箱仅保留受控控制通道和代理数据通道，阻断提示词注入与代码执行互相放大",
+    "微虚拟机隔离链：共享内核容器难抵御跨租户逃逸，故以KVM microVM隔离系统调用；剥离capabilities，以seccomp-bpf默认拒绝高危调用，cgroups v2关闭swap，宿主机墙钟超时兜底",
+    "停机态产物提取：只读根与配额写时复制区运行代码；产物停机后由辅助VM或用户态读取器借openat2提取，不挂载不可信磁盘，阻断路径穿越和软链替换，并拦截CI钩子篡改，补丁仍按不可信内容审阅",
+    "代理代填零凭据：出站默认拒绝且禁直连DNS；依赖安装期接通七层代理，测试期断网卡。代理终结TLS、过滤私网与元数据、逐跳验重定向并钉死IP；外部网关按仓库及许可分支注入真实密钥，短时令牌绑定通道，密钥不入箱",
+    "快照恢复即用即毁：热快照克隆须重播virtio-rng熵、轮换会话标识并换CoW盘；绑定租户后无条件销毁，七步序先吊销令牌、擦除确认后释放配额。遥测只采宿主机咽喉点，并按威胁调节隔离、工具触达与TLS审计深度"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
