@@ -11,6 +11,9 @@ tags:
   - "工程思考"
 categories:
   - 翻译
+audio: /uploads/trq212-last-20-percent-and-ai-coding/audio.mp3
+audio_mode: podcast
+audio_duration: "06:42"
 ---
 中文翻译｜原作者 [Thariq](https://x.com/trq212)
 
