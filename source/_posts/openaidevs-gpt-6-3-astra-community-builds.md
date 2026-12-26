@@ -11,6 +11,9 @@ tags:
   - "GPT-6.3 Astra"
 categories:
   - 翻译
+audio: /uploads/openaidevs-gpt-6-3-astra-community-builds/audio.mp3
+audio_mode: podcast
+audio_duration: "06:30"
 ---
 中文翻译｜原作者 [OpenAI Developers](https://x.com/OpenAIDevs)
 
