@@ -11,6 +11,9 @@ tags:
   - "AI对齐"
 categories:
   - 翻译
+audio: /uploads/anthropic-pretraining-data-misalignment/audio.mp3
+audio_mode: podcast
+audio_duration: "07:57"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
