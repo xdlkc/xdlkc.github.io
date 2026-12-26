@@ -11,6 +11,9 @@ tags:
   - "平台范式"
 categories:
   - 翻译
+audio: /uploads/stratechery-ai-computers/audio.mp3
+audio_mode: podcast
+audio_duration: "07:03"
 ---
 中文翻译｜原作者 [Stratechery](https://x.com/stratechery)
 
