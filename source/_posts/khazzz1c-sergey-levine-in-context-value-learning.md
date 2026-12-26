@@ -11,6 +11,9 @@ tags:
   - "论文解读"
 categories:
   - 翻译
+audio: /uploads/khazzz1c-sergey-levine-in-context-value-learning/audio.mp3
+audio_mode: podcast
+audio_duration: "06:22"
 ---
 中文翻译｜原作者 [Chonghan Liu](https://x.com/khazzz1c)
 

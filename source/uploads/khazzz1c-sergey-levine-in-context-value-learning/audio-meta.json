@@ -1,0 +1,20 @@
+{
+  "slug": "khazzz1c-sergey-levine-in-context-value-learning",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1931,
+  "chunks": 1,
+  "duration_ms": 381672,
+  "duration": "06:22",
+  "cache_hash": "31e911b2fb953296",
+  "highlights": [
+    "三难统一框架：PPO Critic、GRPO与上下文价值学习并非不同路线，而是在偏差、方差与信用分配粒度间重新分配成本。",
+    "GRPO无偏换方差：MC rollout理论上无偏，超大batch可压低方差；但序列级回报无法区分局部错误，4000 token证明仅因末段漏负号便整轨重罚。",
+    "PPO自举压方差：GAE与bootstrapping提供token级低方差估计，却引入Critic近似偏差和策略滞后；batch增大压平方差后，Critic误差反成主要梯度噪声。",
+    "上下文借轨迹估值：将同源sibling rollouts及奖励作为特权上下文，使模型无须在权重中记忆变化中的策略；样本增多可提升估值，并借成功与失败轨迹对比形成PRM级token信用分配。",
+    "长上下文成本转嫁：In-Context Value将Critic训练与泛化难题转成prefill与KV cache成本；单条CoT达8k至16k token时再装入K条rollout，FLOPs和缓存容量将先成为瓶颈。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
