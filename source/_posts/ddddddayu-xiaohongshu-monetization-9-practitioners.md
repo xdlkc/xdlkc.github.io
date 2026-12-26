@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/DDDDDDayu/status/2125849178949746801
 original_title: "想做小红书变现的，关注一下这 9 位实战者"
 canonical_original: true
+audio: /uploads/ddddddayu-xiaohongshu-monetization-9-practitioners/audio.mp3
+audio_mode: podcast
+audio_duration: "07:21"
 ---
 想做小红书变现的，关注一下这 9 位实战者：
 
