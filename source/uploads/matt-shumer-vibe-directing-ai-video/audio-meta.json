@@ -1,0 +1,20 @@
+{
+  "slug": "matt-shumer-vibe-directing-ai-video",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1927,
+  "chunks": 1,
+  "duration_ms": 374796,
+  "duration": "06:15",
+  "cache_hash": "25a46a556a82f619",
+  "highlights": [
+    "提示词让位于导演：将逐条手写视频提示词改为向 Fable 5.2 提供大致创意与电影或动漫参考样片，把控制重心从精确措辞上移到创作方向与审美约束。",
+    "参考样片驱动创作：以电影或动漫作为 Fable 5.2 的视觉参照，将输入收缩为粗略构想加参考素材，由样片承担风格锚定，减少逐镜头描述负担。",
+    "MCP工具化编排：接入 Higgsfield MCP，让 Agent 在 Blender 中完成场景粗搭，再调用 HappyWan 生成动画，以工具接口拆解空间构建与动态生成环节。",
+    "目标闭环扩大候选池：设置 /goal 持续生成，直至 Agent 认定至少 10 个结果足够完美，再由人浏览这 10 个候选并选最佳，以自评门槛和人工终审共同收敛。",
+    "人类品味仍是瓶颈：自动流程可在数小时后交付成片，但最终仍需人从候选中做审美选择；缺少品味时，更多生成只会放大返工成本，产出「昂贵的垃圾」。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

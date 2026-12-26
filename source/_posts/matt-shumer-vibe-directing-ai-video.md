@@ -11,6 +11,9 @@ tags:
   - "工作流"
 categories:
   - 翻译
+audio: /uploads/matt-shumer-vibe-directing-ai-video/audio.mp3
+audio_mode: podcast
+audio_duration: "06:15"
 ---
 中文翻译｜原作者 [Matt Shumer](https://x.com/mattshumer_)
 
