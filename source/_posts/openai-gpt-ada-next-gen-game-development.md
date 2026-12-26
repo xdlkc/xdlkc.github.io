@@ -11,6 +11,9 @@ tags:
   - "游戏开发"
 categories:
   - 翻译
+audio: /uploads/openai-gpt-ada-next-gen-game-development/audio.mp3
+audio_mode: podcast
+audio_duration: "07:21"
 ---
 中文翻译｜原作者 [OpenAI](https://x.com/OpenAI)
 
