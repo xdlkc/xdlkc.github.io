@@ -1,0 +1,20 @@
+{
+  "slug": "trinkle23897-beating-neural-nets-with-code",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2154,
+  "chunks": 1,
+  "duration_ms": 426924,
+  "duration": "07:07",
+  "cache_hash": "0c068a999f8b68b1",
+  "highlights": [
+    "神经网络非必需性：NN只是人类智力稀缺时的经济性折中；Heuristic Learning把外部反馈直接写入策略代码，随编码智能增强，复杂感知与控制难题可转为可搜索、可验证的程序。",
+    "环境反馈闭环：策略只读公开观测与步数，运行时无NN、无token；57款Atari均值对旧最高分53胜2平2负（条件不同），Montezuma灰度389348，MuJoCo 11项7胜1平3负。",
+    "Fisher闭式分类：9种尺度与992种码本形成239072维Fisher向量，ridge解出1000类权重；再按512个混淆类复查前25名，237行代码以66.0% Top-1超过AlexNet 56.5%。",
+    "代码化自博弈：MCTS搜索由棋形统计表与决策树补足，每轮只接收三个对手胜率；300轮、36000盘自弈后Pachi胜率从裸写的18.75%升至75%，产物约2000行C++。",
+    "适用边界与演进：Fisher+ridge在服饰、分割和深度估计落后CNN，优势尚未泛化；但代码、上下文与权重均可承载规则，未来由NN AGI生成Heuristic AGI，以局部修改和回归测试实现秒级迭代。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

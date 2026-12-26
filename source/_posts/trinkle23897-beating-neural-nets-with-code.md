@@ -18,6 +18,9 @@ original_title: "Beating Neural Nets with Code"
 repost_note: "原帖：https://x.com/Trinkle23897/status/2136741783677829219 （发布于 2026-12-26 16:31 北京时间）。原文页面已内置作者本人撰写的完整中文版，本文全文转载该中文版，并将其中 3 张含英文标注的流程图与实验曲线图进行了图内原地汉化。"
 canonical_original: true
 cover: /uploads/trinkle23897-beating-neural-nets-with-code/fig-01-code-vs-nets.jpg
+audio: /uploads/trinkle23897-beating-neural-nets-with-code/audio.mp3
+audio_mode: podcast
+audio_duration: "07:07"
 ---
 
 Code 是人工智能最早的形式，而人工智能也终将回归到 code。
