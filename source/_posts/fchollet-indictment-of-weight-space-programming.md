@@ -11,6 +11,9 @@ tags:
   - "François Chollet"
 categories:
   - 翻译
+audio: /uploads/fchollet-indictment-of-weight-space-programming/audio.mp3
+audio_mode: podcast
+audio_duration: "07:05"
 ---
 中文翻译｜原作者 [François Chollet](https://x.com/fchollet)
 

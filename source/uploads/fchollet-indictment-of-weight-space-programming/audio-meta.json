@@ -1,0 +1,20 @@
+{
+  "slug": "fchollet-indictment-of-weight-space-programming",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2187,
+  "chunks": 1,
+  "duration_ms": 425196,
+  "duration": "07:05",
+  "cache_hash": "711423bf97f49508",
+  "highlights": [
+    "简单基线反证权重编程：手工构建的1亿参数模型在enwik8上仅达1.54 BPB，而用其余维基百科语料训练的10-gram模型约达1.30 BPB；参数规模与逐权重编排并不自动转化为建模优势。",
+    "梯度优化成本碾压手调：同为1亿参数Transformer，约100～200次Muon梯度更新即可低于1.50 BPB，且在MacBook上数分钟完成；成本约为手工方案的万分之一到十万分之一，优势达4～5个数量级。",
+    "代理编排实现权重编程：200个GPT-Ada实例历时73小时，为1亿参数模型逐项设置权重，全程无训练、无梯度且未安装PyTorch；其机制是用代理系统自动执行权重赋值，而非依赖常规训练管线。",
+    "压缩指标不等于通用推理：该模型在enwik8达到1.54 BPB，击败gzip、PPMd与固定权重的2013 LSTM；但GSM8K得分28.4%、HumanEval得分39%，表明低BPB不能直接证明强推理或代码能力。",
+    "编程路线应让位于优化：若目标是以低成本获得高性能Transformer，梯度下降应作为默认工程路线；权重空间编程当前应被视为高成本替代方案，除非它在梯度下降无法满足的特定约束下展现独特收益，否则难称更有效范式。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
