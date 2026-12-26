@@ -15,6 +15,9 @@ original_url: https://x.com/Khazix0918/status/2134865018617532562
 original_title: "AI正在校园里，制造一种新的不公平。"
 canonical_original: true
 cover: /uploads/khazix-ai-campus-new-unfairness/img-01.jpg
+audio: /uploads/khazix-ai-campus-new-unfairness/audio.mp3
+audio_mode: podcast
+audio_duration: "08:03"
 ---
 ![封面图](/uploads/khazix-ai-campus-new-unfairness/img-01.jpg)
 
