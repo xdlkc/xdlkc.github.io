@@ -1,0 +1,20 @@
+{
+  "slug": "renproton-free-ui-ux-design-studio-11-repos",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1924,
+  "chunks": 1,
+  "duration_ms": 371484,
+  "duration": "06:11",
+  "cache_hash": "ee5775b64e23c218",
+  "highlights": [
+    "组合工具替代平台锁定：11 个开源仓库覆盖布局、组件、图标、动效与测试，以自由编辑和本地掌控的工具链替代 Figma 单一工作台；优势是零订阅与资产所有权，代价是需自行整合版本、部署和规范。",
+    "智能编排贯通设计链：UI UX Pro Max 作为面向 Claude 的设计智能层，将需求简报推进为设计系统、组件与动效决策，并由 Opus 5.5 串联 11 个仓库；自动化能压缩产出时间，却不能替代品牌判断与人工验收。",
+    "组件所有权分层：shadcn/ui 以可复制、可编辑源码交付组件，Radix UI 提供菜单、对话框等无障碍交互原语；前者解决视觉定制，后者守住键盘与语义契约，避免“可改代码”被误当成“已无障碍”。",
+    "响应式动效统一：Tailwind CSS 负责响应式布局，Lucide 统一图标语言，Motion 提供手势、弹簧动画与过渡，Magic UI 补充动效组件；分层可减少样式漂移，但必须约束动画性能、节奏和交互可读性。",
+    "三层质量门禁：Storybook 在隔离环境构建测试组件，axe-core 自动检测无障碍问题，Playwright 跨浏览器验证真实用户流程；三层门禁覆盖组件、规则与端到端行为，仍需补上视觉回归、可用性评审和发布监控。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

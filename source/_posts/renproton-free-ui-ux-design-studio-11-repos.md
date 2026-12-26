@@ -11,6 +11,9 @@ tags:
   - "开源工具"
 categories:
   - 翻译
+audio: /uploads/renproton-free-ui-ux-design-studio-11-repos/audio.mp3
+audio_mode: podcast
+audio_duration: "06:11"
 ---
 中文翻译｜原作者 [renproton](https://x.com/renproton)
 
