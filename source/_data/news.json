@@ -1,5 +1,70 @@
 [
   {
+    "id": "x-hot-20261226-2136777682629329376",
+    "title": "a16z 深度解析 Stripe：正将支付工程能力延伸至 AI 推理路由、按量计量与智能体交易基建",
+    "originalTitle": "《a16z：为什么说 Stripe 从来不只是一家支付公司？》（作者 Alex Immerman、Michael McGuiness 编译 深潮）Stripe 将支付工程能力延伸至 AI 推理与智能体生态，构建路由、计量、防欺诈等基石 API，成为 AI 时代的经济基础设施。通过 OpenRouter、Metronome、Radar 等产品实现模型路由、按使用计费、欺诈防控，并推行 Stripe ",
+    "author": "@wublockchain12 (吴说区块链)",
+    "summary": "吴说区块链摘录 a16z 最新长文指出，Stripe 已不再只是传统支付公司，而是正把支付工程能力拓展到 AI 推理和智能体生态。借助 OpenRouter、Metronome、Radar 及 Link 钱包等布局，Stripe 正在补齐模型路由、按使用计费、防欺诈与智能体统一交易原语，抢占 AI 时代的经济基础设施层。",
+    "url": "https://x.com/wublockchain12/status/2136777682629329376",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:54:33.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "公司与财报"
+    ],
+    "region": [
+      "AI",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Stripe",
+      "a16z",
+      "AI智能体",
+      "按量计费",
+      "SaaS"
+    ],
+    "context": "AI Agent 从对话走向自主调用工具和付费结算后，计量计费、模型路由与反欺诈正在成为独立开发者和企业级 AI 应用的核心底层刚需。",
+    "contentHtml": "<p>a16z 合伙人撰文指出，Stripe 正在将多年积累的支付工程能力向 AI 推理与智能体（Agent）生态延伸，目标直指 AI 时代的底层经济基础设施。</p>\n<p>通过 OpenRouter、Metronome、Radar 以及 Stripe Projects、Link 钱包等产品组合，Stripe 正在把模型路由、按量计费、欺诈防控和跨境智能体交易打包成统一 API 原语，为 AI 商业化与一人公司出海提供现成底座。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@wublockchain12（吴说区块链） · 2026-12-26 18:54（北京时间）</p>\n<p>《a16z：为什么说 Stripe 从来不只是一家支付公司？》（作者 Alex Immerman、Michael McGuiness 编译 深潮）Stripe 将支付工程能力延伸至 AI 推理与智能体生态，构建路由、计量、防欺诈等基石 API，成为 AI 时代的经济基础设施。通过 OpenRouter、Metronome、Radar 等产品实现模型路由、按使用计费、欺诈防控，并推行 Stripe Projects、Link 钱包等，推动智能体交易与跨境支付的统一原语化，从而扩大互联网 GDP。 阅读全文：https://t.co/FcxSGMwDLq</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/wublockchain12/status/2136777682629329376\" target=\"_blank\" rel=\"noopener\">https://x.com/wublockchain12/status/2136777682629329376</a> ｜ 互动数据：0 赞 · 0 转发 · 0 书签 · 0 引用 · 523 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261226-2136774271355736461",
+    "title": "XDA 主编实测 AI 检测器 Pangram 漏洞：亲手写的评测把年份改成 2019，AI 概率从 74.66% 骤降至 13.61%",
+    "originalTitle": "科技媒体 XDA 主编亲手写的评测被判成 AI 代笔，只把年份改成 2019 就过了关。",
+    "author": "@mylifcc (lifcc)",
+    "summary": "科技媒体 XDA 主编 Adam Conway 公开历时三个月的调查：他亲手撰写的掌机评测被 AI 检测工具 Pangram 判为 74.66% AI 生成，但仅把文中年份从 2026 改成 2019，判定值就骤降到 13.61%。他用语音口述的转写稿被判 100% AI，而让 ChatGPT 按 2002 年口吻写的文章反而被判 100% 人类亲笔。",
+    "url": "https://x.com/mylifcc/status/2136774271355736461",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:41:00.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "AI",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI检测",
+      "Pangram",
+      "XDA",
+      "内容审核"
+    ],
+    "context": "这组实测直观暴露了黑盒 AI 文本检测器依赖语料年代捷径的底层缺陷，对内容平台、高校查重与招聘审核均有直接警示意义。",
+    "contentHtml": "<p>科技媒体 XDA 主编 Adam Conway 公布了为期三个月的调查结果：他本人撰写的掌机评测被检测器 Pangram 打出 74.66% 的 AI 概率，但只把文中的 2026 年份替换为 2019 后，AI 概率立刻掉到 13.61%。</p>\n<p>进一步测试显示，他口述 3 分 44 秒生成的语音转写稿被判 100% AI，而直接从 ChatGPT 复制、按 2002 年口吻生成的 806 词文章却被判 100% 人类写作；甚至同一篇旧稿换用工具导出改变空格字符也会导致翻盘。原因在于检测器训练库把 2022 年后的新词和年份当成了机器指纹，说明黑盒检测分数不能作为处罚孤证。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mylifcc（lifcc） · 2026-12-26 18:41（北京时间）</p>\n<p>科技媒体 XDA 主编亲手写的评测被判成 AI 代笔，只把年份改成 2019 就过了关。</p>\n<p>12 月 21 日，主编 Adam Conway 公开了三个月的调查：他写的掌机评测被检测器 Pangram 打出 74.66% 的 AI 概率，把文中年份从 2026 改成 2019 后骤降到 13.61%。他用语音备忘录口述 3 分 44 秒的转写稿被判 100% 是 AI，而直接从 ChatGPT 复制、按 2002 年口吻写的 806 词文章却被判 100% 人类亲笔。</p>\n<p>连一篇 1,011 词旧稿一字不改，换用 ReportLab 导出文档把两处不换行空格转成普通空格也会改判。他自训检测模型评估了 21 个检查点，发现模型偷偷拿年代线索当捷径。Pangram 称改年份属换词波动，对后续追问拒绝置评。</p>\n<p>检测器的训练库在 2022 年前几乎全是人类旧文、之后才混入大模型语料，自然会把近年新词和年份当成机器指纹。学校和招聘方千万别拿黑盒分数当处罚孤证，查文档修订历史和当面追问细节才靠谱。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/mylifcc/status/2136774271355736461\" target=\"_blank\" rel=\"noopener\">https://x.com/mylifcc/status/2136774271355736461</a> ｜ 互动数据：4 赞 · 0 转发 · 0 书签 · 0 引用 · 179 浏览</p>"
+  },
+  {
     "id": "aihot-20261226-eastmoney-724-97864ede",
     "title": "云南省级重大项目年度计划投资完成率超100%",
     "summary": "云南省发改委通报，今年1至11月全省1866个省级重大项目中，入库项目年度计划投资完成率达100.01%。其中“重中之重”项目完成率104.75%，民营企业投资项目完成率99.67%。入库纳统率为82.32%，对全省投资的支撑率达40.04%。",
@@ -30,6 +95,38 @@
       "宏观经济"
     ],
     "context": "省级重大项目投资数据反映地方稳投资力度，可为研判云南基建与区域经济走势提供参考。"
+  },
+  {
+    "id": "x-hot-20261226-2136772509840146935",
+    "title": "消息称中国拟扩大加密货币挖矿禁令，将挖矿设备与相关软件一并纳入管制",
+    "originalTitle": "🇨🇳HUGE: China wants to expand its ban on crypto mining to outlaw mining equipment and even software.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "加密媒体 BSCN 快讯称，中国正考虑进一步扩大加密货币挖矿禁令的覆盖面，未来可能把挖矿硬件设备乃至相关挖矿软件也纳入明文禁止范围。该消息在 X 上引发加密市场与矿业圈高度关注。",
+    "url": "https://x.com/BSCNews/status/2136772509840146935",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:34:00.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策与监管",
+      "加密货币"
+    ],
+    "region": [
+      "金融与政策",
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "加密监管",
+      "比特币挖矿",
+      "矿机",
+      "政策动向"
+    ],
+    "context": "继俄罗斯传出非法挖矿最高判刑 5 年之后，若挖矿禁令进一步向上游设备与软件端延伸，全球矿机供应链和合规矿场格局都将面临新一轮调整。",
+    "contentHtml": "<p>据加密资讯账号 BSCN 发布的快讯，中国方面有意扩大现有的加密货币挖矿禁令范围，不再仅限算力运营环节，而是拟将挖矿设备及配套软件一并列入禁止清单。</p>\n<p>结合近期比特币全网算力回撤与多国收紧地下矿场监管的背景，一旦设备端与软件端同步收紧，矿机制造与外销合规门槛将进一步提高。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-26 18:34（北京时间）</p>\n<p>🇨🇳HUGE: China wants to expand its ban on crypto mining to outlaw mining equipment and even software.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2136772509840146935\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2136772509840146935</a> ｜ 互动数据：22 赞 · 0 转发 · 1 书签 · 0 引用 · 6,988 浏览</p>"
   },
   {
     "id": "aihot-20261226-eastmoney-724-00ba9165",
@@ -95,6 +192,39 @@
       "自然资源部"
     ],
     "context": "国内黄金资源勘探再获官方披露的重要成果，对关注黄金与矿产资源的投资者有参考意义。"
+  },
+  {
+    "id": "x-hot-20261226-2136770750002483423",
+    "title": "特朗普质疑国会芯片出口限制法案：称可能引发大规模贸易战及更严重后果",
+    "originalTitle": "#本周热读  特朗普对国会本周一致通过的一项法案表示怀疑，该法案将限制向中国等美国对手出口先进微芯片和制造设备。周三凌晨2点刚过，特朗普向《华尔街日报》发来一条短信，表示该法案“很可能引发一场大规模贸易战，甚至带来更严重的后果”。https://t.co/W9vD7oMHgS",
+    "author": "@ChineseWSJ (华尔街日报中文网)",
+    "summary": "据《华尔街日报》中文网消息，美国国会本周一致通过一项限制向中国等对手出口先进微芯片和制造设备的法案，但特朗普对此表示怀疑。他在发给《华尔街日报》的短信中直言，该法案很可能引发一场大规模贸易战，甚至带来更严重的后果。",
+    "url": "https://x.com/ChineseWSJ/status/2136770750002483423",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:27:00.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策与监管",
+      "地缘与国际",
+      "AI基础设施"
+    ],
+    "region": [
+      "金融与政策",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "特朗普",
+      "芯片出口管制",
+      "半导体",
+      "贸易战"
+    ],
+    "context": "白宫与美国国会在先进芯片出口管制力度上出现明显温差，后续总统是否签署及细则走向将直接牵动全球半导体与算力供应链预期。",
+    "contentHtml": "<p>《华尔街日报》披露，针对美国国会本周一致通过的先进微芯片及制造设备出口限制法案，特朗普在周三凌晨发给该报的短信中明确表达了怀疑态度。</p>\n<p>特朗普认为，这项法案不仅很可能触发一场大规模贸易战，还可能招致更严重的连锁后果。这说明在芯片对华出口管制议题上，行政端与国会立法端仍存在明显博弈。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2026-12-26 18:27（北京时间）</p>\n<p>#本周热读  特朗普对国会本周一致通过的一项法案表示怀疑，该法案将限制向中国等美国对手出口先进微芯片和制造设备。周三凌晨2点刚过，特朗普向《华尔街日报》发来一条短信，表示该法案“很可能引发一场大规模贸易战，甚至带来更严重的后果”。https://t.co/W9vD7oMHgS</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2136770750002483423\" target=\"_blank\" rel=\"noopener\">https://x.com/ChineseWSJ/status/2136770750002483423</a> ｜ 互动数据：5 赞 · 0 转发 · 1 书签 · 1 引用 · 3,923 浏览</p>"
   },
   {
     "id": "aihot-20261226-eastmoney-724-bffc44b9",
@@ -193,6 +323,38 @@
     "context": "东北地区高纬度熔盐光热电站接连投运，显示我国光热发电在东北的布局持续推进。"
   },
   {
+    "id": "x-hot-20261226-2136767979685904724",
+    "title": "过去一个月超 40 亿美元资金流出 USDT，同期 Ripple 稳定币 RLUSD 供应量增约 12%",
+    "originalTitle": "DATA: More than $4 BILLION has left $USDT in the past month, while the supply of Ripple's (@Ripple) stablecoin RLUSD grew by about 12%.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 援引链上数据，过去一个月已有超过 40 亿美元资金净流出最大稳定币 USDT。与此同时，Ripple 推出的合规稳定币 RLUSD 逆势扩张，同期供应量增长约 12%，反映稳定币资金流向正在出现分化。",
+    "url": "https://x.com/BSCNews/status/2136767979685904724",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:16:00.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "宏观与央行"
+    ],
+    "region": [
+      "金融与政策",
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "USDT",
+      "RLUSD",
+      "稳定币",
+      "链上资金流"
+    ],
+    "context": "稳定币市值与净流入/流出是观察加密市场增量资金与机构合规偏好的核心指标，USDT 收缩与 RLUSD 扩张的背离值得持续跟踪。",
+    "contentHtml": "<p>BSCN 披露的最新稳定币资金数据显示，过去一个月内 USDT 累计净流出超过 40 亿美元，场内主力流动性有所收缩。</p>\n<p>另一边，Ripple 旗下稳定币 RLUSD 在同一周期内供应量逆势增长约 12%，显示部分机构和合规渠道资金正在向新兴合规稳定币迁移。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-26 18:16（北京时间）</p>\n<p>DATA: More than $4 BILLION has left $USDT in the past month, while the supply of Ripple&#39;s (@Ripple) stablecoin RLUSD grew by about 12%.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2136767979685904724\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2136767979685904724</a> ｜ 互动数据：35 赞 · 0 转发 · 0 书签 · 0 引用 · 7,209 浏览</p>"
+  },
+  {
     "id": "aihot-20261226-wscn-global-69f075ee",
     "title": "法巴预警存储寒冬：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
     "originalTitle": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
@@ -227,6 +389,38 @@
     "context": "存储价格是半导体周期风向标，这一大幅下跌预测将直接影响市场对美光、闪迪等存储产业链的预期。"
   },
   {
+    "id": "x-hot-20261226-2136764874340651367",
+    "title": "沐曦股份孙国梁：国产 AI 芯片已能扛住主流大模型推理，但 2027 年整机半导体供应链将非常紧张",
+    "originalTitle": "国产芯片刚能跑起来，卡脖子的地方就换了。",
+    "author": "@kkwin2025 (krex)",
+    "summary": "国产 GPU 厂商沐曦股份孙国梁表示，国产 AI 芯片目前已经能够扛住主流国产大模型的主力推理需求，正从“能用”迈向“好用”。但他同时预警，2027 年半导体供应链会非常紧张，一台算力一体机里的处理器、网卡、交换芯片、硬盘和散热缺一不可，整机交付瓶颈正在从芯片本身转向周边供应链。",
+    "url": "https://x.com/kkwin2025/status/2136764874340651367",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:03:39.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI基础设施",
+      "公司与财报"
+    ],
+    "region": [
+      "AI",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "国产AI芯片",
+      "沐曦股份",
+      "算力一体机",
+      "半导体供应链"
+    ],
+    "context": "国产算力进入规模推理阶段后，网络、存储、散热等整机配套器件的供给弹性正成为 2027 年算力资本开支兑现的新变量。",
+    "contentHtml": "<p>沐曦股份孙国梁近期发声称，国产 AI 芯片已经能够承接主流国产大模型的主力推理负载，整体正处于从“能用”向“好用”过渡的阶段。</p>\n<p>不过他也给行业降温，提醒 2027 年半导体供应链将非常紧张：一台算力一体机不止依赖 AI 加速芯片，还包括处理器、网卡、交换芯片、硬盘与散热模组，任何一个环节掉链子都会卡住整机出货。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@kkwin2025（krex） · 2026-12-26 18:03（北京时间）</p>\n<p>国产芯片刚能跑起来，卡脖子的地方就换了。</p>\n<p>​沐曦股份孙国梁昨天刚放话：国产 AI 芯片已经能扛住主流国产大模型的主力推理，正从“能用”往“好用”走。</p>\n<p>​但他紧接着就泼了盆冷水：2027 年半导体供应链会非常紧张。 一台算力一体机里可不光有 AI 芯片，处理器、网卡、交换芯片、硬盘、散热，少任何一块都出不了货。</p>\n<p>​芯片算力过了关，整机供应链却处处是暗礁。</p>\n<p>道阻且长！</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/kkwin2025/status/2136764874340651367\" target=\"_blank\" rel=\"noopener\">https://x.com/kkwin2025/status/2136764874340651367</a> ｜ 互动数据：2 赞 · 0 转发 · 0 书签 · 0 引用 · 270 浏览</p>"
+  },
+  {
     "id": "aihot-20261226-wscn-global-3c44f865",
     "title": "央行点名债市：密切关注投资者非理性交易",
     "author": "叶桢",
@@ -258,6 +452,71 @@
       "市场监管"
     ],
     "context": "央行对债市交易的公开表态往往牵动市场对货币政策与资金面的预期，债市投资者需关注后续政策信号。"
+  },
+  {
+    "id": "x-hot-20261226-2136764333249994871",
+    "title": "Tezos 联创发布抗量子密码学迁移草案：拟 2027 年初主网部署“有状态账户”与离线救援密钥",
+    "originalTitle": "据 The Fintech Times 报道，Tezos 联合创始人 Arthur Breitman 在治理论坛 Tezos Agora 发布抗量子密码学迁移设计草案，计划于 2027 年初在主网部署。该方案核心为引入“有状态账户（stateful accounts）”，允许用户在保留现有地址的情况下添加多个来自不同数学家族的后量子签名密钥，并配备离线保存的保守密码学“救援密钥（rescue ke",
+    "author": "@wublockchain12 (吴说区块链)",
+    "summary": "据 The Fintech Times 报道，Tezos 联合创始人 Arthur Breitman 发布了抗量子密码学迁移设计草案，计划于 2027 年初在主网落地。方案核心是引入“有状态账户”，允许用户在不换地址、不整体迁移资金的前提下添加多套后量子签名密钥，并配备离线“救援密钥”作为长期兜底。",
+    "url": "https://x.com/wublockchain12/status/2136764333249994871",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:01:30.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "系统与编程语言",
+      "加密货币"
+    ],
+    "region": [
+      "工程与开源",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Tezos",
+      "抗量子密码学",
+      "区块链安全",
+      "后量子签名"
+    ],
+    "context": "相比空谈量子计算威胁，Tezos 给出不迁移资金即可平滑升级地址的工程方案，为公链和底层密码学基础设施的抗量子过渡提供了具体样本。",
+    "contentHtml": "<p>Tezos 联合创始人 Arthur Breitman 在治理论坛发布抗量子密码学迁移设计草案，预计 2027 年初在主网部署。</p>\n<p>该方案引入“有状态账户（stateful accounts）”，让用户保留原地址的同时叠加来自不同数学家族的后量子签名密钥，并辅以离线保存的保守密码学“救援密钥（rescue key）”兜底，免去全网搬迁资金的风险。此前 Tezos 已陆续上线 TzEL、Ushuaia 升级及 Quantumnet 测试网铺路。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@wublockchain12（吴说区块链） · 2026-12-26 18:01（北京时间）</p>\n<p>据 The Fintech Times 报道，Tezos 联合创始人 Arthur Breitman 在治理论坛 Tezos Agora 发布抗量子密码学迁移设计草案，计划于 2027 年初在主网部署。该方案核心为引入“有状态账户（stateful accounts）”，允许用户在保留现有地址的情况下添加多个来自不同数学家族的后量子签名密钥，并配备离线保存的保守密码学“救援密钥（rescue key）”作为长期兜底，无需整体迁移资金。此前，Tezos 已在 2026 年 5 月上线隐私后量子支付实验性 Rollup TzEL 测试网，6 月通过 Ushuaia 升级预置后量子签名支持，9 月启动公共实验测试网 Quantumnet。https://t.co/ct4uLADnjz</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/wublockchain12/status/2136764333249994871\" target=\"_blank\" rel=\"noopener\">https://x.com/wublockchain12/status/2136764333249994871</a> ｜ 互动数据：1 赞 · 0 转发 · 0 书签 · 0 引用 · 1,252 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261226-2136764205365612637",
+    "title": "OpenClaw 作者斯坦福演讲引热议：称“编程基本结束了”，OpenAI 内部 30% PR 已自动合并",
+    "originalTitle": "OpenClaw作者：OpenAI已经没人手动写代码了，30%的PR自动合并！",
+    "author": "@XZ_BNB (XZ 星展)",
+    "summary": "X 科技博主转述 OpenClaw 作者 Peter Steinberger 在斯坦福商学院的分享称，这位单人做出 OpenClaw 后加入 OpenAI 负责个人智能体的开发者在现场直言“编程这事基本已经结束了”，并称 OpenAI 内部已几乎无人手动写代码，约 30% 的 PR 实现自动合并。",
+    "url": "https://x.com/XZ_BNB/status/2136764205365612637",
+    "source": "X",
+    "publishedAt": "2026-12-26T10:01:00.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "研发效能"
+    ],
+    "region": [
+      "AI",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "OpenClaw",
+      "OpenAI",
+      "AI编程",
+      "自动合并PR"
+    ],
+    "context": "头部 AI 实验室内部研发流程向全自动 Agent 协同演进的细节，再次放大了开发者社区对软件工程岗位重构与一人公司效率上限的讨论。",
+    "contentHtml": "<p>单人打造出 OpenClaw、随后加入 OpenAI 负责个人智能体方向的开发者 Peter Steinberger，近期在斯坦福商学院面向学生分享时放出重磅观点：“编程这事，基本已经结束了。”</p>\n<p>据转述，他还透露 OpenAI 内部目前已经几乎没人手动写代码，大约 30% 的代码拉取请求（PR）可以直接自动合并，引发了开发者圈对 AI 编程范式彻底转向的广泛讨论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@XZ_BNB（XZ 星展） · 2026-12-26 18:01（北京时间）</p>\n<p>OpenClaw作者：OpenAI已经没人手动写代码了，30%的PR自动合并！</p>\n<p>Peter Steinberger一个人做出OpenClaw，后来被OpenAI招去做个人智能体。他在斯坦福商学院当着一屋子学生说：</p>\n<p>“编程这事，基本已经结束了。”</p>\n<p>AI-Agent https://t.co/6oVe25DtIL</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/XZ_BNB/status/2136764205365612637\" target=\"_blank\" rel=\"noopener\">https://x.com/XZ_BNB/status/2136764205365612637</a> ｜ 互动数据：5 赞 · 0 转发 · 0 书签 · 1 引用 · 263 浏览</p>"
   },
   {
     "id": "aihot-20261226-wscn-ashare-6198caaf",
@@ -391,6 +650,38 @@
     "context": "AI资本开支已成为美国经济增长与美联储政策路径的关键变量，德银的量化推演为评估AI退潮风险提供了参照。",
     "contentHtml": "<p>　　智通财经网</p><p>　　AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行（DB.US）认为，一旦AI资本开支显著降温，美国经济增速将逼近失速，美联储的政策路径可能由加息转向降息。</p><p>　　据追风交易台，德银首席美国经济学家Matthew Luzzetti团队在12月21日发布的报告中推演了一个“温和下行”情景：<span>2027年美国实际GDP增速向1%放缓，失业率较基准预测上升约0.5个百分点，核心PCE通胀回落至2%-2.25%。</span></p><p>　　利率影响尤为直接。德银测算，若上述情景成真，政策规则指向的利率水平将比基准情景低约100至150个基点。基准情景则是美联储在2027年初再加息两次后按兵不动。</p><p>　　市场已开始重新评估AI相关风险，金融条件近几个月明显收紧。德银认为，即使AI最终能够改变经济，阶段性的估值重估和金融条件收紧也可能成为常态。</p><p>　　增长接近失速，但未陷衰退</p><p>　　德银的基准预测是，美国实际GDP增速（第四季度同比，下同）将从2026年的2.9%放缓至2027年的2.0%，2028年为2.1%。这一韧性部分来自稳健的消费，更重要的是AI资本开支基本按预期兑现。</p><p><img src=\"https://n.sinaimg.cn/spider20261226/638/w1024h414/20261226/e0e3-5c963b8ff60293f56b97624be206e9da.png\" alt=\"\"><span></span></p><p>　　在下行情景中，2027年和2028年的增速将分别比基准低约0.8个和0.5个百分点。由于科技设备高度依赖进口，投资放缓带来的进口减少会抵消部分冲击。</p><p>　　这一情景并不意味着经济陷入衰退。不过，德银认为产出增长可能接近“失速”水平，失业率也很可能再度触及萨姆规则（Sahm rule）的阈值。</p><p>　　冲击路径：投资骤然减速，股市拖累消费</p><p>　　下行情景的第一个冲击来自投资。德银预计，<span>基准情景下实际AI相关资本开支增速将从2026年的39%放缓至2027年的约33%和2028年的22%。</span>下行情景下，2027年和2028年增速将骤降至6.1%和4.1%。</p><p>　　软件投资的调整同样剧烈。基准预测为2027年增长略高于10%，2028年增长8%，下行情景下两年均仅为1.0%。软件约占非住宅固定投资的25%，德银称，如此幅度的放缓通常与经济衰退相伴。</p><p>　　第二个冲击来自财富效应。该情景假设股市从当前水平再跌10%并持续至明年全年，相当于标普500指数较峰值累计下跌约20%。德银估算，这部分额外跌幅可能使实际消费支出增速降低约0.5个百分点。</p><p>　　缓冲因素同样存在。能源价格预期下降将提振实际可支配收入。超大规模云厂商若大幅削减开支，现金流也会改善，发债需求随之下降，这可能在一定程度上限制其股价跌幅，前提是传统业务未受实质损害。</p><p>　　美联储或掉头降息</p><p>　　通胀降温将为政策转向打开空间。德银此前估算，AI相关压力令核心PCE同比涨幅抬高约30至40个基点。若AI需求下沉，这一推力将消退，甚至可能逆转。</p><p>　　<span>在下行情景中，核心PCE通胀年末可能降至2%-2.25%，低于基准预测的2.5%。失业率则可能回到4.5%附近甚至更高，需求端的价格压力也将减弱。</span></p><p>　　德银假设，经济走弱的证据要到美联储2027年初完成两次25个基点的加息后才会充分显现，届时联邦基金利率为4.5%-4.75%。以1.4%至1.75%的中性实际利率和2.25%的核心PCE测算，泰勒规则及平衡方法规则指向的政策利率为3.2%-3.8%。</p><p>　　实际降息幅度可能更大。德银指出，若市场情绪明显恶化、金融条件进一步收紧，或增长与就业走弱超出预期，美联储的行动可能超过规则暗示的水平。历史上，美联储的降息往往比规则建议的更多或更快。2024年和2025年，即使通胀高于目标，美联储仍因劳动力市场走弱分别降息100个和75个基点。</p><p>　　投资者可关注几项预警信号：核心耐用品订单和先进技术产品进口持续数月走弱，超大规模云厂商大幅下调资本开支指引，以及算力合同取消。</p><p>　　金融条件已在收紧</p><p>　　德银跟踪的四项高频金融条件指数均从明显宽松转向中性甚至偏紧。其均值目前仅略偏宽松，各指标大致介于-0.3至+0.5之间，而不久前还集中在+1.0附近。其中，-0.3意味着未来12个月对经济增长形成约30个基点的拖累。</p><p>　　从美联储工作人员编制的FCI-G指数看，股市仍是最主要的支撑因素，但也是本轮收紧的最大来源。美元走强以及房贷和企业信贷利率上升也有明显影响。</p><p>　　德银援引美联储主席Warsh的观点称，AI和科技行业的金融条件收紧更为显著。</p><p><img src=\"https://n.sinaimg.cn/spider20261226/689/w1024h465/20261226/b562-7246b67b94982d5ef27e9195990ea2c8.png\" alt=\"\"><span></span></p><p>　　风险焦点：回报、融资与供给瓶颈</p><p>　　核心疑问在于AI能否带来足够回报。德银援引Van Nieuwerburgh 2026年的分析称，本轮AI基础设施建设在未来数年完成时，规模可能超过运河、铁路、电气化、高速公路及电信光纤等历次技术革命。</p><p>　　需求端，部分AI实验室的收入增长轨迹近几个月有走平迹象，不过最新数据有所改善。德银看好AI的变革潜力，但认为收入仍可能规模不足、增长不够快，难以按期偿付债务，或在基础设施企业间分配不均，从而引发信用事件。</p><p>　　产品市场格局也不明朗。当前相当大一部分建设依赖少数公司销售高价闭源前沿模型，而另一种可能是，众多厂商提供更便宜的开源模型，用户可随时切换。</p><p>　　供给端的制约包括信贷可得性、借贷成本、能源与水资源、数据中心面临的政治和监管阻力，以及网络安全事件。德银认为，随着一家大型AI公司已经上市、另一家预计明年上市，市场将获得更多判断依据。</p><p>　　历史镜鉴：繁荣越大，回调往往越深</p><p>　　<span>以信息处理设备、软件和数据中心建筑衡量，AI资本开支占名义GDP的比重已从2023年的约4%升至近期的约5.5%，创历史纪录。两年约1.5个百分点的升幅，速度约为上世纪90年代中期IT繁荣时期的三倍。</span></p><p>　　德银比较了房地产、互联网、油气、页岩和商业地产等多轮投资周期，发现繁荣之后该领域投资占GDP的比重无一例外出现下降，且前期升幅越大，回调往往越深。两者相关性为70%，回落幅度平均约为此前升幅的两倍。</p><p>　　按回归模型推算，即使AI投资占比稳定在当前水平，其后续降幅也可能达2.0至2.5个百分点。德银同时强调，各历史周期之间差异很大。</p><p>　　本轮AI投资占比的变化与2000年代中期的房地产繁荣颇为相似，但两者在家庭杠杆和银行体系影响等方面存在重要区别，德银认为AI建设热潮的系统性风险较低。</p><p>　　对投资者而言，AI资本开支已不只是科技板块的议题，它同时关系到美国的增长、通胀和利率走向。德银也指出，其基准展望同样面临上行风险，将在后续报告中详述。</p><p>　　本文转自“华尔街见闻”，作者：张雅琦 ，智通财经编辑：李程</p><p><span>新浪合作大平台期货开户 安全快捷有保障</span>\n    <img src=\"https://n.sinaimg.cn/finance/transform/340/w170h170/20220415/bd6a-a2376d5226aaa796dfdca62b1d9b1fcb.png\">\n</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：凌辰 </p>",
     "author": "市场资讯"
+  },
+  {
+    "id": "x-hot-20261226-2136759423326728680",
+    "title": "Cloudflare 悄悄删去官网多处“不自己训练大模型”承诺，回应称已基于 Qwen 微调三款模型",
+    "originalTitle": "Cloudflare 悄悄删掉了官网多处“我们不自己训练大模型”的公开承诺。",
+    "author": "@mylifcc (lifcc)",
+    "summary": "有开发者对比 12 月 8 日与 15 日后的 Cloudflare 官网负责任 AI 页面存档，发现原本醒目的“我们不自己训练大语言模型”等承诺被整句删除，并改写为可用平台网络与威胁情报数据训练自家模型。官方解释称已基于开源 Qwen 微调出 Clef 等三款分类决策模型，旧声明已不符合现状。",
+    "url": "https://x.com/mylifcc/status/2136759423326728680",
+    "source": "X",
+    "publishedAt": "2026-12-26T09:42:00.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "政策与监管"
+    ],
+    "region": [
+      "AI",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Cloudflare",
+      "数据隐私",
+      "Qwen",
+      "模型训练"
+    ],
+    "context": "随着云和边缘基础设施大厂普遍下场微调自研小模型，企业接入网关与安全服务时需从合同条款和技术脱敏两端重新审视数据边界。",
+    "contentHtml": "<p>博主 @mylifcc 对比 Cloudflare 官网 2026 年 12 月 8 日与 12 月 15 日之后的存档发现，其负责任 AI 页面删除了“我们不自己训练大语言模型，客户永远无需担心数据被拿去训大模型”的表述，并将相关问答改写为归平台所有的网络数据与威胁情报数据可用于训练自家模型。</p>\n<p>Cloudflare 在新增说明中回应，公司已基于第三方开源模型 Qwen 微调出 Clef、Clef-flash 和 Clairic 三款分类决策模型，因此旧承诺不再符合事实；官方同时强调不提供自训通用大模型，也不会拿客户喂给 Agent Lee 的防火墙规则去存储或训练，但页面未单独给出历史客户的默认退出开关。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mylifcc（lifcc） · 2026-12-26 17:42（北京时间）</p>\n<p>Cloudflare 悄悄删掉了官网多处“我们不自己训练大模型”的公开承诺。</p>\n<p>对比 2026 年 12 月 8 日与 12 月 15 日后的官网负责任 AI 页面存档，原本醒目的“我们不自己训练大语言模型，客户永远无需担心数据被拿去训大模型”被整句抹掉。逐段比对新版原件还能发现两处改写：问答区删掉了“不使用客户内容训练任何大模型”，并把原先“不对客户内容做训练”改写为归平台所有的网络数据与威胁情报数据可用于训练自家模型。</p>\n<p>官方在新增问答里给出了理由：公司已基于第三方开源 Qwen 微调出 Clef、Clef-flash 与 Clairic 三款分类决策模型，旧声明已不符合事实；同时强调不提供自训通用大模型，也不会拿客户喂给配置助手 Agent Lee 的防火墙规则去存储或训练。页面未单独公布历史客户的默认退出开关。</p>\n<p>基础设施大厂一旦下场微调自研小模型，昔日绝对不碰训练的承诺就会退化成业务内容与网络元数据的法务切词。企业接边缘网关时别轻信宣传页口号，务必把禁止留存和衍生训练写进商业合同，敏感载荷进节点前先做客户端字段脱敏。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/mylifcc/status/2136759423326728680\" target=\"_blank\" rel=\"noopener\">https://x.com/mylifcc/status/2136759423326728680</a> ｜ 互动数据：2 赞 · 0 转发 · 0 书签 · 0 引用 · 353 浏览</p>"
   },
   {
     "id": "aihot-20261226-the-decoder-be45934a",
@@ -786,6 +1077,38 @@
     ],
     "context": "引擎层原生开放 CLI 与 MCP 闭环，让编程 Agent 从“只写代码”升级为“自己改数值、自己跑游戏验证”。",
     "contentHtml": "<p>开发者 @FiniYang 宣布团队以 MIT 协议开源 AI Native 游戏引擎「OP Nova · 星启」，底层使用 Rust 编写，并与 OP Studio 共用自研 Jian UI 框架。</p>\n<p>在《第七泊位》同场景战斗实测中（M2 Pro、1080p、Metal 跑三轮），OP Nova 平均帧率达到 180.6 FPS、CPU 占用 26.3%，对比 Godot 4.7.2 的 136 FPS 与 39.3% CPU 占用，平均帧率高出 32.8%。引擎支持 2D/3D 单人回合制及生存射击示例，一台 Mac 可直接导出 Windows、macOS、Linux、Android、iOS、Web 与微信小程序 7 个平台。</p>\n<p>作者强调「AI Native」的核心在于打破人类给 AI 当测试员的窘境：开发者用编辑器、Codex 用 CLI 和 MCP 共用同一份工程，模型不仅能生成素材，还能直接调用引擎运行测试、调参并跑出 18 回合通关打法。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@FiniYang（Fini.Yang） · 2026-12-26 17:08（北京时间）</p>\n<p>🔥我们团队开源一个 AI Native 游戏引擎 OP Nova · 星启</p>\n<p>由 Rust 编写，和 OP Studio 共用我们自研的 Jian UI 框架</p>\n<p>在这个场景里，Nova 的平均帧率比 Godot 高了 32.8%！</p>\n<p>视频里是《第七泊位》的同一段战斗，连子弹飞的路线都一样</p>\n<p>同一台 M2 Pro，1080p，Metal，跑了三轮<br>只测 3D 绘制和读回</p>\n<p>左边 OP Nova，平均 180.6 FPS，CPU 占用 26.3%<br>右边 Godot 4.7.2，平均 136 FPS，CPU 占用 39.3%</p>\n<p>Nova 支持 2D 和 3D 单人回合制，也自带一款生存射击示例</p>\n<p>拿回合制的《轨道防线》试了下，一台 Mac 就能导出 7 个平台的包和工程</p>\n<p>Windows、macOS、Linux、Android、iOS、Web 和微信小程序</p>\n<p>为什么要做 AI Native？</p>\n<p>用 AI 写游戏，这句话听得最多</p>\n<p>「代码改好了，你运行一下看看」</p>\n<p>怎么每次都是我给 AI 当测试员？</p>\n<p>在 Nova 里，我用编辑器，Codex 用 CLI 和 MCP，改的是同一份工程</p>\n<p>我能调 AI 画图建模，它也能调引擎跑测试</p>\n<p>这回轮到我说了</p>\n<p>「我改好了，你运行一下看看」</p>\n<p>Codex 把大招伤害从 48 一路试到 0，还给了我一套 18 回合的通关打法</p>\n<p>MIT 开源，GitHub 和通关按键放首评</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/FiniYang/status/2136751049180598738\" target=\"_blank\" rel=\"noopener\">https://x.com/FiniYang/status/2136751049180598738</a> ｜ 互动数据：43 赞 · 0 转发 · 11 书签 · 9 引用 · 1,644 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261226-2136750385452761395",
+    "title": "2026 年黄金全年下挫 15% 或创 13 年最差表现，华尔街投行对 2027 年底目标价中位数看至 4500 美元",
+    "originalTitle": "2026年黄金经历剧烈震荡，年初冲至5600美元/盎司的历史高位，受美联储加息持续影响，全年下跌15%。",
+    "author": "@Jonylin007 (Jony的美股长期策略)",
+    "summary": "2026 年黄金自年初 5600 美元/盎司历史高位剧烈回落，受美联储持续加息压制，目前交投于 3630 美元附近，全年跌约 15%。英媒调研显示，华尔街分析师对 2027 年底金价预测中位数为 4500 美元/盎司，高盛看 4650 美元，美银、德银、瑞银看 5000 美元，市场普遍认为 2027 上半年仍承压、下半年才有望迎来降息与 ETF 资金回流。",
+    "url": "https://x.com/Jonylin007/status/2136750385452761395",
+    "source": "X",
+    "publishedAt": "2026-12-26T09:06:05.000Z",
+    "fetchedAt": "2026-12-26T11:07:36.704Z",
+    "score": 82,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "大宗与债市",
+      "宏观与央行"
+    ],
+    "region": [
+      "金融与政策",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "黄金",
+      "美联储",
+      "华尔街投行",
+      "大宗商品"
+    ],
+    "context": "在美联储利率路径与各国央行购金节奏博弈下，2027 年黄金“先抑后扬”的投行共识框架为大类资产配置提供了清晰参照。",
+    "contentHtml": "<p>回顾 2026 年黄金走势，金价年初一度冲上 5600 美元/盎司的历史高位，但受美联储加息压制全年回调约 15%，现价回落至 3630 美元附近，或创下 13 年来最差年度表现。</p>\n<p>综合英媒对华尔街分析师的调研，2027 年底金价预测中位数为 4500 美元/盎司：高盛目标 4650 美元（2028 年底看 5600 美元），美银、德银、瑞银看至 5000 美元，渣打看 5100 美元，保守派如 Peel Hunt 和麦格理看 4000–4100 美元。市场共识认为 2027 上半年仍有加息压力，下半年转向宽松后金价机会更大。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Jonylin007（Jony的美股长期策略） · 2026-12-26 17:06（北京时间）</p>\n<p>2026年黄金经历剧烈震荡，年初冲至5600美元/盎司的历史高位，受美联储加息持续影响，全年下跌15%。</p>\n<p>现价3630美元，或将创出13年来最差年度行情。</p>\n<p>今年黄金甚至失去传统避险属性，和风险资产同步下跌。</p>\n<p>英国媒体对华尔街分析师的调研，2027年底金价预测中位数4500美元/盎司，相比现价有超20%上涨预期。</p>\n<p>各大投行目标：</p>\n<p>1. 高盛：2027年底4650美元，2028年底5600美元。</p>\n<p>逻辑：加息压制私人买盘，但央行购金托底，后续降息带动ETF资金入场推动大涨。</p>\n<p>2. 美银、德银、瑞银：看至5000美元，渣打最为乐观，2027Q4看5100美元。</p>\n<p>3.保守机构Peel Hunt：4000美元；麦格理、MKS Pamp等看4100美元附近。</p>\n<p>市场共识节奏：2027上半年承压，下半年才有机会好转。</p>\n<p>期货预期美联储2027上半年还会加息两次，之后才转向宽松。</p>\n<p>利好支撑来自全球央行持续增持黄金、中国等投资者持续买入，但美国利率路径不确定，金价波动区间可能拉宽到3000‑5600美元。</p>\n<p>若经济恶化金价或反弹10‑20%，市场压力加剧涨幅会更大。</p>\n<p>所以，上半年会承压，下半年可能会比较好。</p>\n<p>当然，这个谁也预判不了，只是大概心中有个框架。</p>\n<p>这个不构成投资建议呢。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Jonylin007/status/2136750385452761395\" target=\"_blank\" rel=\"noopener\">https://x.com/Jonylin007/status/2136750385452761395</a> ｜ 互动数据：4 赞 · 2 转发 · 0 书签 · 0 引用 · 451 浏览</p>"
   },
   {
     "id": "aihot-20261226-eastmoney-724-8e9d6c80",
@@ -12615,6 +12938,169 @@
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDNzdOSHl0UFFNMFNuX1d4eDluUmM4OHV6SUlvbUZaQzJfTHlPRTBUWjNYS1NaX2tGWXVFTExPYTVabjA0cTJLcDFUcnlRZVc0YlVfc1d3?oc=5\" target=\"_blank\">A股盘前播报 | 央行与证监会举行会谈 Anthropic股价创上市以来新高</a>  <font color=\"#6f6f6f\">QQ News</font></p>"
   },
   {
+    "id": "aihot-20261225-mof-news-7408e7c7",
+    "title": "财政部厦门监管局健全跨属地协同机制 提升部门预算监管质效",
+    "originalTitle": "财政部厦门监管局：健全跨属地协同机制 提升部门预算监管质效",
+    "summary": "财政部厦门监管局健全跨属地协同机制，以提升部门预算监管质效。该项工作围绕跨属地预算监管的协同配合展开，属财政部监管局的监管机制建设动态。",
+    "url": "http://xm.mof.gov.cn/caizhengjiancha/202612/t20261218_4006931.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T15:51:39.524Z",
+    "score": 48,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "政府动态",
+      "财政政策",
+      "市场政策",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "预算监管",
+      "跨属地协同"
+    ],
+    "context": "财政部地方监管局在部门预算监管协同机制上的工作动态，可作为观察财政监管方式完善的参考。"
+  },
+  {
+    "id": "aihot-20261225-mof-news-5fba2a73",
+    "title": "财政部江苏监管局：锚定精准高效 多维协同发力 提升重点绩效评价工作质效",
+    "originalTitle": "财政部江苏监管局：锚定精准高效 多维协同发力 全面提升重点绩效评价工作质效",
+    "summary": "财政部江苏监管局通报重点绩效评价工作情况，提出锚定精准高效、多维协同发力，全面提升评价工作质效。该条为地方财政监管部门的一般性工作动态，未涉及具体政策调整或数据。",
+    "url": "http://jsz.mof.gov.cn/caizhengjiancha/202612/t20261209_4006151.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T13:42:30.949Z",
+    "score": 46,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "部委动态",
+      "财政政策",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "绩效评价",
+      "财政监管",
+      "江苏"
+    ],
+    "context": "财政部派出机构的地方监管工作动态，反映财政资金绩效监管工作的常规推进，对市场直接影响有限。"
+  },
+  {
+    "id": "aihot-20261225-mof-news-8f3b2e17",
+    "title": "财政部海南监管局“四维发力”筑牢全链条监管体系 持续提升预算执行常态化监督效能",
+    "originalTitle": "财政部海南监管局：“四维发力”筑牢全链条监管体系 持续提升预算执行常态化监督效能",
+    "summary": "财政部海南监管局以“四维发力”筑牢全链条监管体系，持续提升预算执行常态化监督效能。该项工作围绕预算执行监督的全链条与常态化展开，属财政部监管局层面的工作动态。",
+    "url": "http://hq.mof.gov.cn/caizhengjiancha/202612/t20261218_4006955.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T13:42:30.949Z",
+    "score": 50,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "财政政策",
+      "政府动态",
+      "市场政策",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政监管",
+      "预算执行",
+      "财政部",
+      "部委动态"
+    ],
+    "context": "预算执行常态化监督关系财政资金使用效率，此类监管局动态可为了解财政监管落地方向提供参考。"
+  },
+  {
+    "id": "aihot-20261225-stats-gov-cn-8c32be3b",
+    "title": "国家统计局发布2026年棉花产量公告",
+    "originalTitle": "国家统计局关于2026年棉花产量的公告",
+    "summary": "国家统计局发布公告，公布2026年全国棉花产量统计结果。该数据为官方权威农业统计，可据此跟踪全国棉花生产变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "棉花产量",
+      "农业统计"
+    ],
+    "context": "年度全国棉花产量官方统计例行发布，是研判农业供给与纺织原料市场的重要数据参考。",
+    "contentHtml": "<p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p><p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p>"
+  },
+  {
+    "id": "aihot-20261225-mof-news-df255a9c",
+    "title": "全国财政工作会议在北京召开",
+    "summary": "全国财政工作会议在北京召开，财政部发布会议消息。会议具体部署内容以财政部后续公开信息为准。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-25",
+    "fetchedAt": "2026-12-25T08:04:48.536Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策动态",
+      "宏观经济",
+      "政府动态",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "财政政策",
+      "宏观政策"
+    ],
+    "context": "全国财政工作会议通常于年末召开并部署来年财政工作，是观察财政政策取向的重要窗口。",
+    "contentHtml": "<p><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日&nbsp;</span>来源：财政部新闻办公室&nbsp;</p><p>　　<span>12</span><span>月</span><span>24</span><span>日至</span><span>25</span><span>日，全国财政工作会议在北京召开。会议以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结</span><span>2026</span><span>年财政工作，布置</span><span>2027</span><span>年重点任务。财政部党组书记、部长蓝佛安作工作报告。</span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2026</span><span>年，在以习近平同志为核心的党中央坚强领导下，财政部门认真贯彻党中央、国务院决策部署，全力以赴服务保障党中央治国理政、当家理财，实施更加积极的财政政策，财政改革发展实现新突破、取得新成效，</span></span><span>有力推动实现“十五五”良好开局。</span><b><span>一是</span></b><span>有力促进高质量发展。创设并优化实施财政金融协同促内需政策，</span><span>合理</span><span>加快超长期特别国债、专项债券</span><span>发行使用</span><span>，</span><span>加大</span><span>对</span><span>基础研究和关键核心技术攻关、现代化产业体系建设等倾斜支持</span><span>，保持常态化帮扶资金投入力度不减</span><span>。</span><b><span>二是</span></b><span>持续增进民生福祉。</span><span>延续实施稳岗返还等措施，实施</span><span>学前一年免保育教育费政策，</span><span>下达近千亿元育儿补贴，</span><span>向中度以上失能老年人发放养老服务消费补贴，向几类困难群众发放一次性生活补助，</span><span>及时启动</span><span>救灾资金快速核拨机制。</span><b><span>三是</span></b><span>扎实推进化债工作。</span><span>加强隐性债务置换全流程全链条监管，</span><span><span>6</span><span>万亿置换债券额度已基本发行完毕，平均利率下降超</span><span>2.5</span><span>个百分点。</span></span><span>强化违规新增隐性债务问责力度，指导督促融资平台有序退出。</span><b><span>四是</span></b><span>着力深化改革管理。</span><span>推动中央部门零基预算改革试点扩围。</span><span>规范税收优惠和地方财政补贴政策，支持全国统一大市场建设。</span><span>建立地方政府债务合并监管长效机制。开展征收挥发性有机物环境保护税试点，加快消费税、地方附加税等改革。注册会计师法完成修改。</span><b><span>五是</span></b><span>积极服务外交大局。</span><span>成功举办<span>APEC</span><span>财长会等系列活动，首次在香港和北美地区发行人民币绿色主权债券。</span></span><b><span>六是</span></b><span>纵深推进全面从严治党。</span><span></span>&nbsp;</p><p>　　<span>会议强调，中央经济工作会议系统部署</span><span><span>2027</span><span>年经济工作，各级财政部门要切实把思想和行动统一到党中央决策部署上来，</span></span><span><span>坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策，</span></span><span>加</span><span><span>力稳就业、稳企业、稳市场、稳预期，</span></span><span>进一步</span><span><span>强管理、严监督、提效益、防风险，为经济持续向新向优向好发展和社会和谐稳定提供有力保障，以优异成绩迎接党的二十一大胜利召开。</span></span><span></span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2027</span></span><span>年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。</span><span>合理分配新增地方政府债务限额</span><span>，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。</span><span></span>&nbsp;</p><p>　　<span>会议要求，</span><span><span>2027</span><span>年重点抓好十方面工作。</span></span><b><span>一是</span></b><span>加强财政宏</span><span>观调控，支持扩大内需、畅通循环。</span><span>大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。</span><b><span>二是</span></b><span>精准强化重点领域支持，加力推动高质量发展。</span><span>支持科技创新和产业创新深度融合，扎实推进乡村全面振兴，着力促进区域协调发展，加快建设美丽中国。</span><b><span>三是</span></b><span>抓实化解地方政府隐性债务。</span><span>既立足当前，坚决完成化债任务，又着眼长远，加快构建与高质量发展相适应的政府债务管理长效机制。</span><b><span>四是</span></b><span>兜牢兜实“三保”底线，健全增收节支机制，把更多资金向基层、急需处倾斜，推动基层财政平稳运行。</span><b><span>五是</span></b><span>更加注重投资于人，着力保障和改善民生。</span><span>促进高质量充分就业，持续优化教育支出结构，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金，支持加快建立长期护理保险制度，优化基本公共卫生服务，全力保障防灾减灾救灾。</span><b><span>六是</span></b><span>纵深推进财政科学管理，</span><span>夯实横向到边、纵向到底的工作格局，将科学管理理念</span><span>贯穿政策制定和预算编制、执行、绩效、监督等各环节。</span><span>落实党政机关习惯过紧日子要求，将宝贵的财政资金用在刀刃上。</span><b><span>七是</span></b><span>坚持全面推进与重点突破相结合，持续深化财税体制改革。</span><span>深化预算制度改革，优化资源配置，提高资金效益。完善税收制度和转移支付体系。</span><b><span>八是</span></b><span>进一步提升财会监督质效，守牢“钱袋子”、看好“账本子”。</span><b><span>九是</span></b><span>坚持做优增量、盘活存量，全面加强国有资产管理。</span><b><span>十是</span></b><span>积极参与全球经济治理，推进高水平对外开放。</span><span></span>&nbsp;</p><p>　　<span>会议强调，财政部门要更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，持之以恒推进全面从严治党，不折不扣落实好党中央、国务院决策部署，凝心聚力、拼搏奋发，推动财政改革发展再上新台阶，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span><span></span>&nbsp;</p><p><span>　　</span><span>财政部党组成员，全国人大常委会预算工委</span><span>副主任钱夫中</span><span>，特邀部门代表、部分中央部门财务司局主要负责同志出席会议。驻部纪检监察组有关负责同志，各省、自治区、直辖市和计划单列市、新疆生产建设兵团财政厅（局）长，财政部各地监管局、机关各司局、部属各单位以及全国社会保障基金理事会有关部门主要负责同志参加会议。</span>&nbsp;</p>"
+  },
+  {
     "id": "aihot-20261224-gnews-usstock-a60eca09",
     "title": "美股收盘：三大指数齐涨迎圣诞，芯片股逆势走弱，Anthropic 创上市新高",
     "originalTitle": "美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高 - 东方财富",
@@ -13569,169 +14055,6 @@
     ],
     "context": "一篇年终观点文，折射出 AI 渗透线下日常生活后科技舆论的普遍疲惫与质疑情绪。",
     "contentHtml": "<p>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</p>"
-  },
-  {
-    "id": "aihot-20261225-mof-news-7408e7c7",
-    "title": "财政部厦门监管局健全跨属地协同机制 提升部门预算监管质效",
-    "originalTitle": "财政部厦门监管局：健全跨属地协同机制 提升部门预算监管质效",
-    "summary": "财政部厦门监管局健全跨属地协同机制，以提升部门预算监管质效。该项工作围绕跨属地预算监管的协同配合展开，属财政部监管局的监管机制建设动态。",
-    "url": "http://xm.mof.gov.cn/caizhengjiancha/202612/t20261218_4006931.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T15:51:39.524Z",
-    "score": 48,
-    "tier": "T1",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "财政政策",
-      "市场政策",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "预算监管",
-      "跨属地协同"
-    ],
-    "context": "财政部地方监管局在部门预算监管协同机制上的工作动态，可作为观察财政监管方式完善的参考。"
-  },
-  {
-    "id": "aihot-20261225-mof-news-5fba2a73",
-    "title": "财政部江苏监管局：锚定精准高效 多维协同发力 提升重点绩效评价工作质效",
-    "originalTitle": "财政部江苏监管局：锚定精准高效 多维协同发力 全面提升重点绩效评价工作质效",
-    "summary": "财政部江苏监管局通报重点绩效评价工作情况，提出锚定精准高效、多维协同发力，全面提升评价工作质效。该条为地方财政监管部门的一般性工作动态，未涉及具体政策调整或数据。",
-    "url": "http://jsz.mof.gov.cn/caizhengjiancha/202612/t20261209_4006151.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T13:42:30.949Z",
-    "score": 46,
-    "tier": "T1",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "部委动态",
-      "财政政策",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "绩效评价",
-      "财政监管",
-      "江苏"
-    ],
-    "context": "财政部派出机构的地方监管工作动态，反映财政资金绩效监管工作的常规推进，对市场直接影响有限。"
-  },
-  {
-    "id": "aihot-20261225-mof-news-8f3b2e17",
-    "title": "财政部海南监管局“四维发力”筑牢全链条监管体系 持续提升预算执行常态化监督效能",
-    "originalTitle": "财政部海南监管局：“四维发力”筑牢全链条监管体系 持续提升预算执行常态化监督效能",
-    "summary": "财政部海南监管局以“四维发力”筑牢全链条监管体系，持续提升预算执行常态化监督效能。该项工作围绕预算执行监督的全链条与常态化展开，属财政部监管局层面的工作动态。",
-    "url": "http://hq.mof.gov.cn/caizhengjiancha/202612/t20261218_4006955.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T13:42:30.949Z",
-    "score": 50,
-    "tier": "T1",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "财政政策",
-      "政府动态",
-      "市场政策",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政监管",
-      "预算执行",
-      "财政部",
-      "部委动态"
-    ],
-    "context": "预算执行常态化监督关系财政资金使用效率，此类监管局动态可为了解财政监管落地方向提供参考。"
-  },
-  {
-    "id": "aihot-20261225-stats-gov-cn-8c32be3b",
-    "title": "国家统计局发布2026年棉花产量公告",
-    "originalTitle": "国家统计局关于2026年棉花产量的公告",
-    "summary": "国家统计局发布公告，公布2026年全国棉花产量统计结果。该数据为官方权威农业统计，可据此跟踪全国棉花生产变化。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T08:04:48.536Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "棉花产量",
-      "农业统计"
-    ],
-    "context": "年度全国棉花产量官方统计例行发布，是研判农业供给与纺织原料市场的重要数据参考。",
-    "contentHtml": "<p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p><p><span>　　根据对全国</span><span>31</span><span>个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），</span><span>2026</span><span>年全国棉花播种面积、单位面积产量和总产量分别如下：</span></p><p><span>　　一、全国棉花播种面积</span><span>3018.7</span><span>千公顷（</span><span>4528.0</span><span>万亩），比</span><span>2025</span><span>年增加</span><span>39.5</span><span>千公顷（</span><span>59.3</span><span>万亩），增长</span><span>1.3%</span><span>。</span></p><p><span>　　二、全国棉花单位面积产量</span><span>2181.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>145.4</span><span>公斤</span><span>/</span><span>亩），比</span><span>2025</span><span>年减少</span><span>48.0</span><span>公斤</span><span>/</span><span>公顷（</span><span>3.2</span><span>公斤</span><span>/</span><span>亩），下降</span><span>2.2%</span><span>。</span></p><p><span>　　三、全国棉花总产量</span><span>658.4</span><span>万吨，比</span><span>2025</span><span>年减少</span><span>5.7</span><span>万吨，下降</span><span>0.9%</span><span>。</span></p><p><span>国家统计局</span><br><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日</span></p><p><span>2026</span><span>年全国及各省（区、市）棉花生产情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>地区</span></p></td>\n<td>\n<p><span>播种面积</span></p></td>\n<td>\n<p><span>单位面积产量</span></p></td>\n<td>\n<p><span>总产量</span></p></td></tr>\n<tr>\n<td>\n<p><span>（千公顷）</span></p></td>\n<td>\n<p><span>（公斤</span><span>/</span><span>公顷）</span></p></td>\n<td>\n<p><span>（万吨）</span></p></td></tr>\n<tr>\n<td>\n<p><span>全国总计</span></p></td>\n<td>\n<p><span>3018.7</span></p></td>\n<td>\n<p><span>2181.0</span></p></td>\n<td>\n<p><span>658.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>北　　京</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>天　　津</span></p></td>\n<td>\n<p><span>0.4</span></p></td>\n<td>\n<p><span>1534.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　北</span></p></td>\n<td>\n<p><span>53.7</span></p></td>\n<td>\n<p><span>1274.7</span></p></td>\n<td>\n<p><span>6.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>内 蒙 古</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>辽　　宁</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>吉　　林</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>黑 龙 江</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>上　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　苏</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1603.1</span></p></td>\n<td>\n<p><span>0.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>浙　　江</span></p></td>\n<td>\n<p><span>0.9</span></p></td>\n<td>\n<p><span>1434.8</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>安　　徽</span></p></td>\n<td>\n<p><span>17.4</span></p></td>\n<td>\n<p><span>955.3</span></p></td>\n<td>\n<p><span>1.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>福　　建</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>江　　西</span></p></td>\n<td>\n<p><span>19.1</span></p></td>\n<td>\n<p><span>1115.6</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>山　　东</span></p></td>\n<td>\n<p><span>99.7</span></p></td>\n<td>\n<p><span>1253.2</span></p></td>\n<td>\n<p><span>12.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>河　　南</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>1164.2</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　北</span></p></td>\n<td>\n<p><span>89.3</span></p></td>\n<td>\n<p><span>966.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>湖　　南</span></p></td>\n<td>\n<p><span>62.5</span></p></td>\n<td>\n<p><span>1393.7</span></p></td>\n<td>\n<p><span>8.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>广　　东</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>广　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>海　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>重　　庆</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>四　　川</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>贵　　州</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>云　　南</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>西　　藏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>陕　　西</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>甘　　肃</span></p></td>\n<td>\n<p><span>26.8</span></p></td>\n<td>\n<p><span>2098.8</span></p></td>\n<td>\n<p><span>5.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>青　　海</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>宁　　夏</span></p></td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>新　　疆</span></p></td>\n<td>\n<p><span>2642.8</span></p></td>\n<td>\n<p><span>2313.1</span></p></td>\n<td>\n<p><span>611.3</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>此表中部分数据因四舍五入，分省数合计与全国数略有差异。</span></p>\n<p><span>2.</span><span>北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足</span><span>0.1</span><span>万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。</span></p></td></tr></tbody></table><p><span>关于棉花产量统计调查制度和方法的说明</span></p><p><span>　　全国棉花总产量为</span><span>31</span><span>个省（区、市）棉花产量的总和。</span></p><p><span>　　</span><span>一、统计调查方法</span></p><p><span>　　棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。</span></p><p><span>　　从</span><span>2014</span><span>年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括</span><span>2000</span><span>多个样本，总共</span><span>50</span><span>多万亩调查地块。</span></p><p><span>　　</span><span>二、实测方法</span></p><p><span>　　按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。</span></p><p><span>　　实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选</span><span>5</span><span>个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选</span><span>3</span><span>个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。</span></p><p><span>　　入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取</span><span>10</span><span>户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。</span></p>"
-  },
-  {
-    "id": "aihot-20261225-mof-news-df255a9c",
-    "title": "全国财政工作会议在北京召开",
-    "summary": "全国财政工作会议在北京召开，财政部发布会议消息。会议具体部署内容以财政部后续公开信息为准。",
-    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-25",
-    "fetchedAt": "2026-12-25T08:04:48.536Z",
-    "score": 80,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政策动态",
-      "宏观经济",
-      "政府动态",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "财政政策",
-      "宏观政策"
-    ],
-    "context": "全国财政工作会议通常于年末召开并部署来年财政工作，是观察财政政策取向的重要窗口。",
-    "contentHtml": "<p><span>2026</span><span>年</span><span>12</span><span>月</span><span>25</span><span>日&nbsp;</span>来源：财政部新闻办公室&nbsp;</p><p>　　<span>12</span><span>月</span><span>24</span><span>日至</span><span>25</span><span>日，全国财政工作会议在北京召开。会议以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会以及中央经济工作会议精神，总结</span><span>2026</span><span>年财政工作，布置</span><span>2027</span><span>年重点任务。财政部党组书记、部长蓝佛安作工作报告。</span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2026</span><span>年，在以习近平同志为核心的党中央坚强领导下，财政部门认真贯彻党中央、国务院决策部署，全力以赴服务保障党中央治国理政、当家理财，实施更加积极的财政政策，财政改革发展实现新突破、取得新成效，</span></span><span>有力推动实现“十五五”良好开局。</span><b><span>一是</span></b><span>有力促进高质量发展。创设并优化实施财政金融协同促内需政策，</span><span>合理</span><span>加快超长期特别国债、专项债券</span><span>发行使用</span><span>，</span><span>加大</span><span>对</span><span>基础研究和关键核心技术攻关、现代化产业体系建设等倾斜支持</span><span>，保持常态化帮扶资金投入力度不减</span><span>。</span><b><span>二是</span></b><span>持续增进民生福祉。</span><span>延续实施稳岗返还等措施，实施</span><span>学前一年免保育教育费政策，</span><span>下达近千亿元育儿补贴，</span><span>向中度以上失能老年人发放养老服务消费补贴，向几类困难群众发放一次性生活补助，</span><span>及时启动</span><span>救灾资金快速核拨机制。</span><b><span>三是</span></b><span>扎实推进化债工作。</span><span>加强隐性债务置换全流程全链条监管，</span><span><span>6</span><span>万亿置换债券额度已基本发行完毕，平均利率下降超</span><span>2.5</span><span>个百分点。</span></span><span>强化违规新增隐性债务问责力度，指导督促融资平台有序退出。</span><b><span>四是</span></b><span>着力深化改革管理。</span><span>推动中央部门零基预算改革试点扩围。</span><span>规范税收优惠和地方财政补贴政策，支持全国统一大市场建设。</span><span>建立地方政府债务合并监管长效机制。开展征收挥发性有机物环境保护税试点，加快消费税、地方附加税等改革。注册会计师法完成修改。</span><b><span>五是</span></b><span>积极服务外交大局。</span><span>成功举办<span>APEC</span><span>财长会等系列活动，首次在香港和北美地区发行人民币绿色主权债券。</span></span><b><span>六是</span></b><span>纵深推进全面从严治党。</span><span></span>&nbsp;</p><p>　　<span>会议强调，中央经济工作会议系统部署</span><span><span>2027</span><span>年经济工作，各级财政部门要切实把思想和行动统一到党中央决策部署上来，</span></span><span><span>坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在更加突出位置，实施更加积极有效的财政政策，</span></span><span>加</span><span><span>力稳就业、稳企业、稳市场、稳预期，</span></span><span>进一步</span><span><span>强管理、严监督、提效益、防风险，为经济持续向新向优向好发展和社会和谐稳定提供有力保障，以优异成绩迎接党的二十一大胜利召开。</span></span><span></span>&nbsp;</p><p>　　<span>会议指出，</span><span><span>2027</span></span><span>年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。</span><span>合理分配新增地方政府债务限额</span><span>，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。</span><span></span>&nbsp;</p><p>　　<span>会议要求，</span><span><span>2027</span><span>年重点抓好十方面工作。</span></span><b><span>一是</span></b><span>加强财政宏</span><span>观调控，支持扩大内需、畅通循环。</span><span>大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。</span><b><span>二是</span></b><span>精准强化重点领域支持，加力推动高质量发展。</span><span>支持科技创新和产业创新深度融合，扎实推进乡村全面振兴，着力促进区域协调发展，加快建设美丽中国。</span><b><span>三是</span></b><span>抓实化解地方政府隐性债务。</span><span>既立足当前，坚决完成化债任务，又着眼长远，加快构建与高质量发展相适应的政府债务管理长效机制。</span><b><span>四是</span></b><span>兜牢兜实“三保”底线，健全增收节支机制，把更多资金向基层、急需处倾斜，推动基层财政平稳运行。</span><b><span>五是</span></b><span>更加注重投资于人，着力保障和改善民生。</span><span>促进高质量充分就业，持续优化教育支出结构，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金，支持加快建立长期护理保险制度，优化基本公共卫生服务，全力保障防灾减灾救灾。</span><b><span>六是</span></b><span>纵深推进财政科学管理，</span><span>夯实横向到边、纵向到底的工作格局，将科学管理理念</span><span>贯穿政策制定和预算编制、执行、绩效、监督等各环节。</span><span>落实党政机关习惯过紧日子要求，将宝贵的财政资金用在刀刃上。</span><b><span>七是</span></b><span>坚持全面推进与重点突破相结合，持续深化财税体制改革。</span><span>深化预算制度改革，优化资源配置，提高资金效益。完善税收制度和转移支付体系。</span><b><span>八是</span></b><span>进一步提升财会监督质效，守牢“钱袋子”、看好“账本子”。</span><b><span>九是</span></b><span>坚持做优增量、盘活存量，全面加强国有资产管理。</span><b><span>十是</span></b><span>积极参与全球经济治理，推进高水平对外开放。</span><span></span>&nbsp;</p><p>　　<span>会议强调，财政部门要更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，持之以恒推进全面从严治党，不折不扣落实好党中央、国务院决策部署，凝心聚力、拼搏奋发，推动财政改革发展再上新台阶，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span><span></span>&nbsp;</p><p><span>　　</span><span>财政部党组成员，全国人大常委会预算工委</span><span>副主任钱夫中</span><span>，特邀部门代表、部分中央部门财务司局主要负责同志出席会议。驻部纪检监察组有关负责同志，各省、自治区、直辖市和计划单列市、新疆生产建设兵团财政厅（局）长，财政部各地监管局、机关各司局、部属各单位以及全国社会保障基金理事会有关部门主要负责同志参加会议。</span>&nbsp;</p>"
   },
   {
     "id": "aihot-20261224-hacker-news-top-c8c5dd7c",
@@ -16027,334 +16350,5 @@
     "context": "网络安全正成为 AI 模型的专属赛道，谷歌以更小模型逼近大模型效果并压低成本，对安全领域应用有直接参考价值。",
     "contentHtml": "<p><strong>Google has released Gemini Helium for cyber, a new AI model for cyber defense.</strong> <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#helium-for-cybersecurity\">Google says</a> the model is now available to all approved accounts in the <a href=\"https://deepmind.google/fairwind-program/\">Fairwind Program</a>. It joins <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/#cyber-defense\">Gemini Neon for cyber</a> and <a href=\"https://the-decoder.com/google-deepmind-launches-gemini-titanium-a-cybersecurity-ai-model-that-found-over-100-zero-days-in-48-hours/\">Gemini Titanium</a>, both designed for more complex, in-depth analysis. Google built Gemini Helium for cyber on its <a href=\"https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/\">new Helium model</a>.</p><p>Google designed the model to handle large-scale security tasks quickly and coordinate multiple subagents in parallel, the company says. On <a href=\"https://cwe-bench.com/v2\">CWE-Bench v2</a>, which tests how well models generate patches, Helium scored 70.5 percent, just shy of Neon's 70.7 percent. Google says Helium achieved that result at half the cost. The company says approved teams can use Helium to find vulnerabilities, draft patches, and review findings from web security tests.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_helium_cyber.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_helium_cyber.png\" alt=\"Table comparing Gemini Helium's cybersecurity benchmark results with those of Hydrogen, GPT-6 Sol, GPT-6.1 Terra, Claude Opus 5.5, and Sonnet 5.5.\" width=\"1853\" height=\"512\"></a><figcaption>Gemini Helium leads on two of three cybersecurity benchmarks. It achieved 47.2 percent vulnerability recall on WebExploitBench v1.2 and a Pass@1 score of 70.5 percent on CWE-Bench v2. Prompt injection attacks against Helium succeeded just 1.3 percent of the time, the lowest success rate among the models tested. | <span>Image: Google Deepmind</span></figcaption></figure><p>Gemini Helium for cyber is <a href=\"https://docs.cloud.google.com/gemini/platform/models/gemini/helium?hl=en#cyber\">available only through the Gemini Platform API and requires prior approval</a>. For approved defensive work, Google eases restrictions on cybersecurity capabilities and jailbreaks. Core safeguards against prompt injection and misuse by AI agents remain in place. Google also requires 30 days of logging to monitor for abuse.</p>",
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Google 发布了 Gemini Helium for cyber，一款用于网络防御的新型 AI 模型。</strong> <a href=\"https://the-decoder.com/%22https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#helium-for-cybersecurity\\%22\">Google 表示</a>，该模型现已向 <a href=\"https://the-decoder.com/%22https://deepmind.google/fairwind-program//%22\">Fairwind Program</a> 中所有获得批准的账户开放。它加入了 <a href=\"https://the-decoder.com/%22https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/#cyber-defense\\%22\">Gemini Neon for cyber</a> 和 <a href=\"https://the-decoder.com/%22https://the-decoder.com/google-deepmind-launches-gemini-titanium-a-cybersecurity-ai-model-that-found-over-100-zero-days-in-48-hours//%22\">Gemini Titanium</a> 的行列，这两款模型专为更复杂、更深入的分析而设计。Google 基于<a href=\"https://the-decoder.com/%22https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents//%22\">全新 Helium 模型</a>构建了 Gemini Helium for cyber。</p><p>\", \"</p><p>Google 表示，该模型旨在快速处理大规模安全任务，并并行协调多个子智能体。在用于测试模型生成补丁能力的 <a href=\"https://the-decoder.com/%22https://cwe-bench.com/v2/%22\">CWE-Bench v2</a> 上，Helium 得分 70.5%，仅略低于 Neon 的 70.7%。Google 称，Helium 是以一半的成本取得这一成绩的。该公司表示，获得批准的团队可以使用 Helium 查找漏洞、起草补丁，并审查 web 安全测试的发现结果。</p><p>\", \"</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/gemini_helium_cyber.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/gemini_helium_cyber.png/%22\" alt=\"\\&quot;Table\" width=\"\\&quot;1853\\&quot;\" height=\"\\&quot;512\\&quot;\"></a><figcaption>Gemini Helium 在三项网络安全基准测试中的两项上领先。它在 WebExploitBench v1.2 上实现了 47.2% 的漏洞召回率，在 CWE-Bench v2 上取得了 70.5% 的 Pass@1 分数。针对 Helium 的提示词注入攻击成功率仅为 1.3%，是所有受测模型中最低的。 | <span>图片来源：Google Deepmind</span></figcaption></figure><p>\", \"</p><p>Gemini Helium for cyber <a href=\"https://the-decoder.com/%22https://docs.cloud.google.com/gemini/platform/models/gemini/helium?hl=en#cyber\\%22\">仅可通过 Gemini Platform API 使用，且需事先获得批准</a>。对于获批的防御性工作，Google 放宽了对网络安全能力和越狱的限制。针对提示词注入和 AI 智能体滥用的核心安全防护措施仍然保留。Google 还要求进行 30 天的日志记录，以监控滥用行为。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261224-hacker-news-top-62f528b2",
-    "title": "荷兰法院裁定禁用 Meta 智能眼镜",
-    "originalTitle": "Meta Glasses Banned in the Netherlands",
-    "author": "dkams",
-    "summary": "Meta 智能眼镜在荷兰遭禁，该禁令来自荷兰法院的公开裁决文书，全文可在荷兰司法判例数据库查阅。消息登上 Hacker News 热榜，获得 78 分和 7 条评论。",
-    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-24T11:45:46.000Z",
-    "fetchedAt": "2026-12-24T12:28:23.248Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "政策监管",
-      "行业动态",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Meta",
-      "智能眼镜",
-      "荷兰",
-      "法院禁令"
-    ],
-    "context": "针对 Meta 可穿戴设备的司法禁令在欧洲落地，对其智能眼镜业务的合规走向具有风向标意义。"
-  },
-  {
-    "id": "aihot-20261224-hacker-news-top-c10c6f6e",
-    "title": "荷兰法院即刻禁止 Meta 眼镜",
-    "originalTitle": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-    "author": "Vinnl",
-    "summary": "荷兰法官颁布禁令，即刻起禁止 Meta 眼镜，禁令即时生效。该事件源自 thefirewall.eu 的报道，目前在 Hacker News 引发讨论（87 分、21 条评论）。",
-    "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-24T11:35:41.000Z",
-    "fetchedAt": "2026-12-24T12:28:23.248Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "监管与政策",
-      "行业动态",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Meta",
-      "荷兰",
-      "法院禁令",
-      "智能眼镜"
-    ],
-    "context": "Meta 眼镜在一国被法院禁令即刻叫停，后续法律进展与行业影响值得关注。",
-    "contentHtml": "<p>The much-discussed Meta glasses are banned in the Netherlands effective immediately. This was the ruling of the Amsterdam District Court in the preliminary injunction proceedings filed by Offlimits and The Firewall against Meta and EssilorLuxottica. Furthermore, the video and audio material recorded with the glasses and stored on Meta’s servers may not be processed any further. With this ruling, the court has ruled in favor of Offlimits and The Firewall on the most important points.</p><p>On December 24, the ruling was handed down in the case brought by Offlimits and The Firewall against Meta and EssilorLuxottica. On September 29, the Offlimits Foundation and the Firewall Foundation demanded that the social media company Meta and the eyewear company EssilorLuxottica stop selling Meta glasses in the Netherlands. The Dutch Consumers’ Association also demanded that Meta make changes to the design of the glasses. The parties argued that the glasses do not comply with European privacy laws. The companies failed to comply with any of the demands, after which the foundations and the Dutch Consumers’ Association proceeded to file a lawsuit. The hearing took place on November 26.</p><p>The Amsterdam District Court ruled in favor of the foundations. According to the judge, the design of the glasses violates the General Data Protection Regulation (GDPR), the European privacy legislation. By sending unsolicited personal data from bystanders to Meta’s servers, there is a significant risk of violating privacy laws. Meta was unable to demonstrate that it is taking sufficient measures to comply with this legislation, and did not provide any explanation regarding the purposes for which it processes personal data or how it limits such processing to what is necessary. The judge included this in the ruling: “In these preliminary relief proceedings, Meta has failed entirely to account for the manner in which it processes personal data (captured with Meta glasses and uploaded by users).”</p><p>The judge also pointed to the design of the glasses, which means that people “must henceforth take into account that any ‘normal-looking glasses’ could potentially be Meta glasses.” The result is that “the sense of security, which is central to the respect for privacy, is fundamentally undermined. It is easy to imagine situations in which people can no longer be themselves with a sense of security—because their legitimate expectation of being free and unobserved is undermined by the (possible) presence of Meta glasses.” Accordingly, the judge states, it is to be expected that “the use of Meta glasses will lead to large-scale and structural unlawful infringements of privacy.”</p><p>The judge’s ban is a global first. While lawmakers in Europe are still debating whether additional legislation is needed to protect our democracy from AI glasses and other spyware that do not sufficiently respect our privacy, the ruling shows that the glasses are already prohibited under current legislation. This could set a precedent for rulings in other European Union member states.</p><p>Robbert Hoving, CEO of Offlimits, welcomes the ruling: “This ruling is fantastic news for all of us. The judge makes it very clear that tech companies are not above the law. The Meta glasses created the risk of being filmed anywhere and at any time. Meta tried to shift that risk onto users. The judge puts it back where it belongs: with Meta. Laws and fundamental rights are there to protect people—including from Big Tech.”</p><p>Eric Smit, chairman of The Firewall, is moved: “This ruling is of fundamental importance to our democratic constitutional state. The judge ruled that the features of the Meta glasses pose a major threat to citizens’ fundamental rights and thus appears to align with our position that private companies like Meta should not be allowed to insidiously introduce a surveillance state. It is now up to policymakers to take decisive action and ensure that all spy wearables are banned. The Netherlands can now set an example in this regard at the European level.”</p><h2>Violation of Privacy Laws</h2><p>One of the biggest problems with the Meta glasses is that they can record video without being noticed and share that data with Meta. The glasses are equipped with a camera and an AI feature. They are designed so that the camera is inconspicuous, allowing you to record people without them realizing it. The AI feature lets you ask questions about your surroundings. When you ask a question, the glasses send recorded footage to Meta’s servers, where one of their models analyzes the footage and formulates an answer based on the question. You then hear this answer through a small microphone in the glasses.</p><p>The plaintiffs argued that the glasses’ functionality violates the GDPR, for example, by recording faces without consent and sending the footage to Meta’s servers. Meta’s defense against this claim was that it blurs faces with “gray ovals” before sending them to Meta’s servers. Research by the plaintiffs shows that this is not true. Even after the hearing, tests conducted by The Firewall revealed that the glasses can recognize several well-known individuals and answer questions about people’s facial features. Furthermore, not only are faces considered personal data, but so are, for example, license plate numbers, tattoos, and other physical characteristics. Meta has not disclosed what measures it is taking to safeguard the privacy of this data.</p><p>Apart from the claim regarding the gray ovals, the companies did not submit any documents regarding the technical functioning of the glasses. Meta’s defense was based primarily on formal objections. For example, the company argued that it is not responsible for how the product is used by customers. According to Meta, the case is also too complex to be addressed in summary proceedings. EssilorLuxottica’s attorneys also cited the complexity of the case in their defense and argued that the plaintiffs’ claims primarily concern Meta.</p><h2>Sales Ban</h2><p>The Amsterdam District Court ruled today in favor of the foundations and has imposed a ban on the sale of Meta glasses with a camera function. The judge ruled that the plaintiffs’ claims do indeed primarily concern Meta and therefore dismissed the claims against EssilorLuxottica.</p><p>Meta must comply with the judgment immediately upon serving. Notice of service of a judgment is a formal procedure in which the court officer delivers the judgment to the parties involved. If Meta fails to do so, the company must pay a daily penalty of 100,000 euros for each day it remains in noncompliance, up to a maximum of 10 million euros. This money will go to the foundations. The judgment is enforceable provisionally, meaning it remains in effect even if Meta files an appeal. Because the judge ruled that the responsibility for halting sales lies with Meta, the headset manufacturer does not have to pay a penalty if it fails to comply on time.</p><p>The Consumer Association’s main claims were also granted. For example, the judge ruled that video and audio material recorded with the glasses and stored on Meta’s servers may not be used. The material may not, for instance, be used to train AI models. If Meta does so anyway, it must pay a penalty of 100,000 euros per day. “The judge is clear,” says Nienke de Bruijn, the attorney for The Firewall. “Justice has prevailed and democracy has been protected. It is now up to the regulator to ban all AI glasses.”</p><p>The ruling is an important step in civil society organizations’ fight against Big Tech companies. The motto of Silicon Valley—and Meta in particular—is “Move fast and break things.” The court’s ruling shows that they cannot get away with this here in Europe.</p><h2>Join us!</h2><p>This ruling shows that it’s possible: we can stand up to Big Tech. That’s the goal of The Firewall, and this is just the beginning. Our goal is to gather at least 7,500 supporters. <a href=\"https://www.thefirewall.eu/doe-mee\">Join us!</a></p>"
-  },
-  {
-    "id": "aihot-20261224-hacker-news-top-506c2589",
-    "title": "黄仁勋表示英伟达将成为前沿 AI 模型公司",
-    "originalTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "author": "theanonymousone",
-    "summary": "英伟达 CEO 黄仁勋表示，英伟达今后将成为一家前沿 AI 模型公司。该消息在 Hacker News 上引发广泛讨论，获得 130 分和 86 条评论。",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-24T11:33:09.000Z",
-    "fetchedAt": "2026-12-24T12:28:23.248Z",
-    "score": 88,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "AI",
-      "行业动态",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "英伟达",
-      "黄仁勋",
-      "AI模型",
-      "行业格局"
-    ],
-    "context": "英伟达作为全球 AI 算力核心供应商表态进军前沿模型层，可能重塑行业竞争格局。",
-    "contentHtml": "<p>“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.</p><p>He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.</p><p>The language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming <a href=\"https://vectorwire.ai/models/vendors/perplexity\">Perplexity</a>, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest <a href=\"https://vectorwire.ai/models/vendors/deepseek\">DeepSeek</a>, GLM and Qwen models<sup><a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda#source-3\" title=\"Source 3\">3</a></sup><sup><a href=\"https://vectorwire.ai/article/mistral-ai-previews-mistral-5-flash-and-nano-open-weight-models-built-with-nvidi-e2046d\" title=\"Prior Vector Wire coverage: Mistral AI previews Mistral 5 Flash and Nano open-weight models built with Nvidia Corp.\">[1]</a></sup>.</p><p>It “doesn’t need to be a frontier general purpose model,” Huang said — <a href=\"https://vectorwire.ai/models/vendors/openai\">OpenAI</a>, <a href=\"https://vectorwire.ai/models/vendors/anthropic\">Anthropic</a>, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined<sup><a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda#source-4\" title=\"Source 4\">4</a></sup>.</p><p>The same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.</p><p>The declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking<sup><a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda#source-5\" title=\"Source 5\">5</a></sup>. Physical security escalates too: Nvidia now holds “assets that we will have to keep an eye on for decades, including all the way through its disposition”.</p><p>On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world”<sup><a href=\"https://vectorwire.ai/article/nvidia-corp-plans-to-retain-ownership-of-overseas-ai-systems-to-track-end-users-a08ec3\" title=\"Prior Vector Wire coverage: Nvidia Corp. plans to retain ownership of overseas AI systems to track end users\">[2]</a></sup>.</p><p>The interview opened with the scandal. “I’ve made deep mistakes, deep personal mistakes in my life. I was unfaithful to my wife,” Huang said, adding that “because of who Nvidia is, my personal mistakes didn’t stay personal”; he later declared himself “100% back”. In a year-end letter to employees seen by the South China Morning Post, he apologized for “personal failings,” pledged tighter technology safeguards and called recent weeks “incredibly difficult” and “humbling”. On Monday, Congress sent three chip export-control bills to the president’s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported<sup><a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda#source-6\" title=\"Source 6\">6</a></sup><sup><a href=\"https://vectorwire.ai/article/nvidia-board-tells-congress-lack-of-successor-drove-huang-s-return-after-adminis-211498\" title=\"Prior Vector Wire coverage: Nvidia board tells Congress lack of successor drove Huang's return after administration talks\">[3]</a></sup>.</p><p>Succession got machinery too: Huang said he worked with the board to create an “interim chief operating team” — the sales force, the supply chain across chips and systems, and the chief financial officer — set in advance “in the event I’m hit by a bus, and recently it felt like I was”.</p><p><span>ANALYSIS</span> The declaration turns Nvidia’s open-model work from a sideline into a stated ambition: define the frontier everywhere but language, and sit close enough in language that specialized post-training wins anyway. If it holds, the near-frontier becomes a commodity layer Nvidia supplies — partially competing with the frontier labs that are also its biggest customers.</p><p>“The pace of innovation at Nvidia is actually accelerating,” Huang said.</p>"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-801f1d75",
-    "title": "万向钱潮：预计2026年机器人业务营收占比不超过1%",
-    "summary": "万向钱潮12月24日发布投资者关系活动记录表，预计2026年机器人业务营业收入占公司整体营收比重不超过1%，对当年经营业绩无重大影响。公司称已将机器人零部件列为战略布局方向之一，多种型号专用轴承在配套，每台机器人配套轴承数量较多，产能已匹配客户订单计划。公司同时提示机器人行业仍处发展阶段，未来机器人市场及订单获取存在不确定性。",
-    "url": "https://finance.eastmoney.com/a/202612243963503837.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T11:27:42.000Z",
-    "fetchedAt": "2026-12-24T11:34:48.143Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司动态",
-      "机器人",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "万向钱潮",
-      "机器人",
-      "投资者关系"
-    ],
-    "context": "公司主动披露机器人业务收入占比有限，为投资者判断其机器人概念成色提供直接依据。"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-16e06558",
-    "title": "爱丽家居：生产经营活动正常 主营业务未发生变化",
-    "summary": "爱丽家居12月24日发布公告称，公司生产经营活动正常、主营业务未发生变化，股票交易属于异常波动情形。公司股票12月23日、24日连续两个交易日收盘价格涨幅偏离值累计超过20%，公告提示可能存在市场情绪过热和非理性炒作，交易风险较大，且剩余外部流通盘较小。",
-    "url": "https://finance.eastmoney.com/a/202612243963503559.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T11:27:42.000Z",
-    "fetchedAt": "2026-12-24T11:34:48.143Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "爱丽家居",
-      "股价异动",
-      "风险提示"
-    ],
-    "context": "小流通盘个股连续大涨后发布异动风险提示，是A股常见的降温信号，短线追高需警惕炒作回落。"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-114c4dc0",
-    "title": "AI翻倍基从246只到归零：一场大梦",
-    "originalTitle": "从246只到归零 AI翻倍基的一场大梦",
-    "summary": "AI翻倍基金数量从最多时的246只到年末归零，此前不认同AI泡沫风险的投资者持仓也已转为负收益。2026年上半年科技主题基金行情热度空前，4月随便买入一只几天即有收益、单日最多涨8个点，但7月后跌势远超多数人预期。",
-    "url": "https://finance.eastmoney.com/a/202612243963503176.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T11:25:55.000Z",
-    "fetchedAt": "2026-12-24T11:34:48.143Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "基金",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "AI基金",
-      "翻倍基",
-      "市场行情"
-    ],
-    "context": "AI翻倍基的兴衰折射A股AI板块由热转冷的完整周期，是观察市场情绪与泡沫讨论走向的典型样本。"
-  },
-  {
-    "id": "aihot-20261224-the-decoder-a8763c96",
-    "title": "Anthropic 要求 Claude 资助申请者放弃就相似独立研究的索赔权",
-    "originalTitle": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-    "author": "Matthias Bastian",
-    "summary": "Anthropic 的探索资助计划（Exploration Grant Program）要求申请者放弃就与公司独立开展的研究相似而产生的一切索赔。条款中没有任何内容约束 Anthropic 在任何领域停止独立研究。该规定进一步助推了行业信任之争，这场争论在 OpenAI 近期围绕一项 AI 生成证明的争议后趋于激烈。",
-    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-24T11:23:16.000Z",
-    "fetchedAt": "2026-12-24T12:28:23.248Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI治理",
-      "行业动态",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "Claude",
-      "资助计划",
-      "研究条款"
-    ],
-    "context": "资助条款中的单方免责要求触及 AI 公司与学术研究者之间的信任和成果归属边界，正值行业争议敏感期。",
-    "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" /></p>\n<p>        Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI.</p>\n<p>The article <a href=\"https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/\">Anthropic requires Claude grant applicants to waive claims over similar independent research</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-6be91c05",
-    "title": "理想汽车正式登陆科威特和黎巴嫩",
-    "summary": "理想汽车本周在科威特正式推出理想L系列，全新理想L9、全新理想L8和新一代理想L6三款增程式电动SUV进入科威特市场。上周，理想汽车已在黎巴嫩完成上市，中东市场版图进一步扩大。",
-    "url": "https://finance.eastmoney.com/a/202612243963499260.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T11:21:23.000Z",
-    "fetchedAt": "2026-12-24T11:34:48.143Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "理想汽车",
-      "中东市场",
-      "出海",
-      "新能源汽车"
-    ],
-    "context": "连续两周落地两个中东国家，理想汽车海外扩张节奏加快，出海布局持续推进。"
-  },
-  {
-    "id": "aihot-20261224-eastmoney-724-4970049a",
-    "title": "安全机构：Butter Network 遭攻击 约280万美元用户资产被盗",
-    "originalTitle": "安全机构：Butter Network遭攻击 约280万美元用户资产被盗",
-    "summary": "区块链安全机构Blockaid通报，跨链协议Butter Network正遭受攻击，攻击者利用其Router V3合约从约179个曾授权的钱包中转走代币，已有约280万美元用户资产被盗。攻击涉及以太坊、BSC、Arbitrum和Base网络，目前仍在持续。",
-    "url": "https://finance.eastmoney.com/a/202612243963499038.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-24T11:20:18.000Z",
-    "fetchedAt": "2026-12-24T11:34:48.143Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "区块链",
-      "安全事件",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Butter Network",
-      "区块链安全",
-      "安全攻击",
-      "跨链协议"
-    ],
-    "context": "攻击仍在进行且涉及四条主流网络的已授权钱包，相关用户需警惕资产进一步受损。"
-  },
-  {
-    "id": "aihot-20261224-wscn-ashare-4dfe8271",
-    "title": "“22万科MTN005”本息兑付调整议案未获通过，30个工作日宽限期议案获通过",
-    "summary": "万科2022年度第五期中期票据“22万科MTN005”2026年第二次持有人会议决议公布：本息兑付安排调整议案未获通过，同意比例仅1.76%、反对达95.69%；增加30个工作日宽限期的议案获通过，同意比例93.8%。会议于12月21日召开，有效表决权数2179.24万，占总表决权的98.25%。",
-    "url": "https://wallstreetcn.com/livenews/3220420",
-    "source": "华尔街见闻 · A股",
-    "publishedAt": "2026-12-24T11:19:42.000Z",
-    "fetchedAt": "2026-12-24T11:34:48.143Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "债券市场",
-      "房地产",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "A股",
-      "万科",
-      "中期票据",
-      "债券持有人会议",
-      "信用风险"
-    ],
-    "context": "持有人否决兑付调整议案，直观反映投资者对万科债务安排的态度，是观察其信用风险走向的重要信号。",
-    "contentHtml": "<p><a href=\"https://static.cninfo.com.cn/finalpage/2026-12-25/1225743825.PDF\">万科</a>2022年度第五期中期票据2026年第二次持有人会议于12月21日召开,今日发布持有人会议决议情况。会议审议的两项议案中，关于本期中期票据本息兑付安排调整的议案未获通过，同意表决权数占总表决权数的1.76%，反对比例为95.69%；关于为本期中期票据增加30个工作日宽限期的议案获通过，同意比例为93.8%。本次会议有效表决权数为2179.24万，占总表决权的98.25%。</p>"
   }
 ]
