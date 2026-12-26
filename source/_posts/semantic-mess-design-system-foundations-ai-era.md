@@ -11,6 +11,9 @@ tags:
   - "产品设计"
 categories:
   - 翻译
+audio: /uploads/semantic-mess-design-system-foundations-ai-era/audio.mp3
+audio_mode: podcast
+audio_duration: "06:40"
 ---
 中文翻译｜原作者 [Pablo](https://x.com/semantic_mess)
 

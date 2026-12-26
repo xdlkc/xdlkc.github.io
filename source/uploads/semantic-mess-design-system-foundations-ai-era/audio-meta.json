@@ -1,0 +1,20 @@
+{
+  "slug": "semantic-mess-design-system-foundations-ai-era",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1970,
+  "chunks": 1,
+  "duration_ms": 399564,
+  "duration": "06:40",
+  "cache_hash": "b88141cafb661447",
+  "highlights": [
+    "AI放大设计债：Tailwind、Catalyst、shadcn/ui 与自建 Token 可加速交付，却会形成同题多解；Agent 检索到哪套示例就照搬哪套，推荐与遗留模式未分界后分叉持续扩散。",
+    "统一表面模型：把页面、内嵌、卡片和浮层映射为 page、inset、card、float，统一生成填充、边缘、阴影与层级角色；企业主题改一次底色即可联动全产品，避免逐个组件重选颜色与状态。",
+    "明度对比联动：深色模式在 OKLCH 中将 page 与 float 的明度差均分，边框比所在表面上移两个步长；主要文本对比度目标 7:1，其余 4.5:1，若四种表面无法全达标，则选最低对比度最大者并回调色板。",
+    "墨色层级解耦：悬停与按压以单一 ink 按不透明度逐 RGB 通道混合底层表面，保留原背景透出；浮层阴影按偏移减半、模糊翻倍叠加，模态框最宽层下沉 40 像素、模糊 80 像素。",
+    "规则内化Agent：/become-designer 先判定组件角色，再注入填充、边缘与 elevation，并检查浅深色默认、悬停态及重复描边；旧 Token 迁移仍须人工区分填充灰与叠色灰，形变另需动效编排。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
