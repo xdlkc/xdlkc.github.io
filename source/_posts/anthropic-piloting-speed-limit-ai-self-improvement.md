@@ -11,6 +11,9 @@ tags:
   - "AI安全"
 categories:
   - 翻译
+audio: /uploads/anthropic-piloting-speed-limit-ai-self-improvement/audio.mp3
+audio_mode: podcast
+audio_duration: "06:53"
 ---
 中文翻译｜原作者 [Anthropic](https://x.com/AnthropicAI)
 
