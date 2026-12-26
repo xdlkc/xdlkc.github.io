@@ -11,6 +11,9 @@ tags:
   - "Guillermo Rauch"
 categories:
   - 翻译
+audio: /uploads/rauchg-mainframe-era-of-ai-is-ending/audio.mp3
+audio_mode: podcast
+audio_duration: "07:02"
 ---
 中文翻译｜原作者 [Guillermo Rauch](https://x.com/rauchg)
 
