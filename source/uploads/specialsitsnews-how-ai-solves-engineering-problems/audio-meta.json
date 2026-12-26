@@ -1,0 +1,20 @@
+{
+  "slug": "specialsitsnews-how-ai-solves-engineering-problems",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1651,
+  "chunks": 1,
+  "duration_ms": 334476,
+  "duration": "05:34",
+  "cache_hash": "e05e50f266472ad8",
+  "highlights": [
+    "AI编码优化闭环：Claude把成熟拓扑优化方法写成可执行优化器，循环执行载荷模拟、无载区剔除与材料重分配，第九次尝试才胜出，价值在持续搜索而非一次生成。",
+    "同重结构性能分化：约317克材料下，平板承重88千克、晶格255千克、AI构型1610千克，后者约为平板18.3倍；传统加强筋虽达737千克仍屈曲，显示质量不等于承载效率。",
+    "晶格抗屈曲机制：三维骨架将载荷沿多条路径传递并形成空间受力网络，避免传统加强筋的局部失稳；同质量下承重约为平板2.9倍，载荷路径比单纯堆料更关键。",
+    "仿真不等于实测：结论基于实心PLA、50MPa与均匀载荷的仿真，实际打印偏差未被覆盖，真实承重大概率更低；工程决策仍需样件测试与参数校准。",
+    "高维数学外溢：文中称Claude Fable 5与数学家Levent Alpöge于2026年发现的公式，在三维及以上维度推翻1939年雅可比猜想，二维仍未解决，AI能力可由工程搜索延伸至数学问题。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

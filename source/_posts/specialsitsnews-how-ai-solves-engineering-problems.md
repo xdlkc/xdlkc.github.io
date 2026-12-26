@@ -11,6 +11,9 @@ tags:
   - "航天"
 categories:
   - 翻译
+audio: /uploads/specialsitsnews-how-ai-solves-engineering-problems/audio.mp3
+audio_mode: podcast
+audio_duration: "05:34"
 ---
 中文翻译｜原作者 [Special Situations 🌐 Research Newsletter (Jay)](https://x.com/SpecialSitsNews)
 
