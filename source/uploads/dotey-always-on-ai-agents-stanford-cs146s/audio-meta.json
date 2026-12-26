@@ -1,0 +1,20 @@
+{
+  "slug": "dotey-always-on-ai-agents-stanford-cs146s",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2102,
+  "chunks": 1,
+  "duration_ms": 446688,
+  "duration": "07:27",
+  "cache_hash": "79ae8b017367f645",
+  "highlights": [
+    "常驻不等于永开机：持久化智能体把在线改写为事件可恢复：消息、Slack 或 Cron 触发时才唤醒，空闲超过 2 分钟即停进程、存盘云电脑，避免全天候空转算力。",
+    "脑机解耦架构：服务端承载入口路由、会话队列与智能体主循环，Firecracker 云机仅执行文件、浏览器和脚本；虚拟机可重建而会话连续，支持跨设备与快速发版。",
+    "持久工作流恢复：普通队列崩溃会从头重跑并重复发信或扣款；Temporal 记录每步结果、要求幂等，重启后从第三步续跑，并让私聊插队、群聊排队。",
+    "上下文成本治理：Tool Search Tool 仅列名称，技能按需加载；Helper 隔离重活只回摘要；画像限 100 条/4000 字符、日志取近 30 条，稳定前缀与热缓存压缩共同控成本。",
+    "演进评测飞轮：独立审查模型拦截风险操作，外部邮件与 Webhook 仅作不可信数据，15 秒无响应默认拒绝；线上故障沉淀评测，日修底座、每 1~2 月训模，并补齐多智能体协作边界。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -15,6 +15,9 @@ original_url: https://x.com/dotey/status/2135489243652686265
 original_title: "常驻型 AI 智能体如何运转：斯坦福 CS146S 完整讲稿实录"
 canonical_original: true
 cover: /uploads/dotey-always-on-ai-agents-stanford-cs146s/cover-2135485170979426304.jpg
+audio: /uploads/dotey-always-on-ai-agents-stanford-cs146s/audio.mp3
+audio_mode: podcast
+audio_duration: "07:27"
 ---
 ![](/uploads/dotey-always-on-ai-agents-stanford-cs146s/cover-2135485170979426304.jpg)
 
