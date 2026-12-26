@@ -172,7 +172,37 @@
         </aside>
       <% } %>
       <article class="article-content">
-        <% if (page.deepseek_explorer) { %>
+        <% if (page.math) { %>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<style>
+  .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.45rem 0; }
+  .katex-display-raw { overflow-x: auto; overflow-y: hidden; margin: 1rem 0; }
+</style>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    function tryRenderMath(retries) {
+      if (typeof window.renderMathInElement === "function") {
+        var root = document.querySelector(".article-content") || document.querySelector("article") || document.body;
+        window.renderMathInElement(root, {
+          delimiters: [
+            { left: "$", right: "$", display: true },
+            { left: "$", right: "$", display: false }
+          ],
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"],
+          ignoredClasses: ["katex-skip"],
+          throwOnError: false
+        });
+      } else if (retries > 0) {
+        setTimeout(function () { tryRenderMath(retries - 1); }, 100);
+      }
+    }
+    tryRenderMath(50);
+  });
+</script>
+<% } %>
+<% if (page.deepseek_explorer) { %>
           <%- partial('_partial/deepseek-harness-explorer') %>
         <% } %>
         <%- page.content %>
