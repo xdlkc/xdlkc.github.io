@@ -15,6 +15,9 @@ original_url: https://x.com/MarkBaii/status/2135010367495614942
 original_title: "用 Muse 做国内自媒体：从选题到成片的全流程内容流水线"
 canonical_original: true
 cover: /uploads/markbaii-muse-china-self-media-pipeline/cover-1.jpg
+audio: /uploads/markbaii-muse-china-self-media-pipeline/audio.mp3
+audio_mode: podcast
+audio_duration: "05:40"
 ---
 想用 Muse 做国内自媒体，一定要把这个帖子发给你的 Muse👇
 

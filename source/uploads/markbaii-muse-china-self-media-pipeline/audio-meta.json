@@ -1,0 +1,20 @@
+{
+  "slug": "markbaii-muse-china-self-media-pipeline",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1806,
+  "chunks": 1,
+  "duration_ms": 339624,
+  "duration": "05:40",
+  "cache_hash": "0bac13191fa0542d",
+  "highlights": [
+    "最小流水线优先：先装TrendRadar、baoyu-skills与auto-editor，只跑通选题、配图、口播剪辑三段链路；确认瓶颈后再按平台扩站，避免十五工具同时引入造成流程失控。",
+    "选题写作分层：TrendRadar以64.6k Star聚合多平台热榜，khazix-skills沿用卡兹克表达模式去除AI腔，WeWrite承接选题、写作、审稿，使趋势输入到可审稿件形成闭环。",
+    "多端图文模板化：doocs/md以13.6k Star把Markdown一键转公众号排版，baoyu-skills以28.6k Star覆盖封面与多平台分发，归藏卡片补足杂志风组图，减少重复设计。",
+    "视频管线模块解耦：faster-whisper以27.7k Star负责转写，VideoLingo串联字幕、翻译与配音，auto-editor剔除静音段并导出Premiere、达芬奇，兼顾批处理与精剪。",
+    "代理剪辑渐进扩展：Popost复刻10+平台爆款，OpenMontage供代理直接剪辑，video-recap-skills切镜配音并导出剪映草稿；数字人免露脸但需Renoise积分，Easel串联全流程。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
