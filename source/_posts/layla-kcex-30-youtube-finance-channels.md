@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/Layla_KCEX/status/2127454628438757603
 original_title: "30 个 YouTube 必看金融频道：从宏观经济到个股实战"
 canonical_original: true
+audio: /uploads/layla-kcex-30-youtube-finance-channels/audio.mp3
+audio_mode: podcast
+audio_duration: "07:46"
 ---
 30个YouTube必看金融频道！
 
