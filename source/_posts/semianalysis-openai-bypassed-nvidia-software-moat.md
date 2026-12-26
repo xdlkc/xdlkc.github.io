@@ -12,6 +12,9 @@ tags:
   - "芯片"
 categories:
   - 翻译
+audio: /uploads/semianalysis-openai-bypassed-nvidia-software-moat/audio.mp3
+audio_mode: podcast
+audio_duration: "07:00"
 ---
 中文翻译｜原作者 [SemiAnalysis](https://x.com/SemiAnalysis_)
 

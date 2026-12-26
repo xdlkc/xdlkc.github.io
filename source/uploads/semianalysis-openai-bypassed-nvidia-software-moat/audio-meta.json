@@ -1,0 +1,20 @@
+{
+  "slug": "semianalysis-openai-bypassed-nvidia-software-moat",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2123,
+  "chunks": 1,
+  "duration_ms": 420300,
+  "duration": "07:00",
+  "cache_hash": "9e9686c792e7d150",
+  "highlights": [
+    "软件护城河遭反超：GPT-ADA 已被用于让 GB300 依托 Agent 自编软件栈取得优于 Rubin 的表现，模型可改写系统软件开始削弱芯片生态的锁定效应。",
+    "目标驱动自编程：Agent 通过 /goal 自主生成并迭代自有软件栈，把过去依赖厂商预置实现的优化工作转化为可由模型直接执行的工程闭环。",
+    "跨生态功能复制：模型若能把英伟达生态的关键特性复制到其他芯片，CUDA 类资产的独占价值将下降，软件竞争转向迁移成本、兼容性与调度效率。",
+    "硬件排序受软件翻转：GB300 在自有栈上的表现超过使用英伟达软件栈的 Rubin，说明专用硬件并不天然占优，系统级软件成熟度足以改变代际性能判断。",
+    "护城河价值迁移：优势可能转向芯片设计、互连、内存与整机集成；但原文未给负载、精度、功耗和复现条件，单一基准反超不能证明全面绕开。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
