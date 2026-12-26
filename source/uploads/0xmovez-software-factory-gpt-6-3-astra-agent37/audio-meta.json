@@ -1,0 +1,20 @@
+{
+  "slug": "0xmovez-software-factory-gpt-6-3-astra-agent37",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2319,
+  "chunks": 1,
+  "duration_ms": 456444,
+  "duration": "07:36",
+  "cache_hash": "424f92d635d494bf",
+  "highlights": [
+    "模型能力不是瓶颈：同一模型有开放式工单时，35小时、79次提交和约1200美元仍可能零产出；有测试验收与明确边界的任务则能安全跑12小时。持久能力必须由工单约束、代码门禁和停止规则共同收口。",
+    "三岗一层脚本：工头以持久模式读队列、写简报并派工，worker以medium在独占沙箱循环修复，审查员以low开启新会话且不见worker推理；night.js只负责测试执行、配额计数、预算和流水账本。",
+    "沙箱分叉择优：每工单独占gVisor文件系统和分支，预热模板已完成克隆、装依赖及跑测；fork复制磁盘生成三路候选，按verify退出码、较小diff和运行速度依次择优，仅审赢家，审查成本从三次降为一次。",
+    "硬门禁压住失控：调度器只认外部verify退出码、diff预算与独立审查结论，不信worker自报；每单并行度6、90分钟、3轮修复、1500行diff、2轮审查，任一触限即连同NOTES.md挂起。",
+    "落地边界先收窄：首夜只做5张可自动验收的迁移、测试或删码工单，不接产品决策、支付、生产数据和密钥；AGENTS.md仅保留架构与安全边界，用结果、约束、验证和预算替代保姆式步骤，次日先处理挂起项。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

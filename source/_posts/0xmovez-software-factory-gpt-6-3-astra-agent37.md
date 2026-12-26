@@ -13,6 +13,9 @@ tags:
   - "Codex"
   - "软件工厂"
 cover: /uploads/0xmovez-software-factory-gpt-6-3-astra-agent37/cover.jpg
+audio: /uploads/0xmovez-software-factory-gpt-6-3-astra-agent37/audio.mp3
+audio_mode: podcast
+audio_duration: "07:36"
 ---
 
 中文翻译｜原作者 [Movez（@0xMovez）](https://x.com/0xMovez)
