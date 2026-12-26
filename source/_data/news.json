@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261226-the-decoder-d13d96da",
+    "title": "研究人员用 ProgramBench Pro 测试 AI 智能体无源代码克隆热门开源软件",
+    "originalTitle": "Researchers test AI agents on cloning popular open-source software without source code",
+    "author": "Jonathan Kemper",
+    "summary": "ProgramBench Pro 基准让 11 个 AI 模型在 8 小时内、不接触源代码的情况下复刻 Audacity 等 37 款开源应用。Claude Sonnet 5.5 完成 69% 的用例，平均每个应用成本 580 美元，GPT-6.1 Sol 成绩接近但成本仅 38 美元。测试显示克隆版本仍会在细节上出错，但有望替代昂贵的软件订阅。",
+    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-26T08:12:33.000Z",
+    "fetchedAt": "2026-12-26T08:47:19.840Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究",
+      "编码智能体",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI智能体",
+      "ProgramBench Pro",
+      "基准测试",
+      "软件克隆"
+    ],
+    "context": "这项基准直接检验 AI 智能体从零重建完整软件的工程能力，结果对编码智能体评测和软件订阅市场都有参考价值。",
+    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg\" alt=\"Image description\"></p><p><span>Nano Banana Pro prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch. They could experiment with the original software, but they had no access to the source code or even a list of features.</strong></p><p>Of the 11 models researchers tested on 37 apps in the new ProgramBench Pro benchmark, <a href=\"https://the-decoder.de/anthropic-stellt-claude-sonnet-5-5-vor-schneller-und-guenstiger-als-der-vorgaenger/\">Claude Sonnet 5.5</a> led the field. Its clones handled an average of 69 percent of the use cases researchers tested. <a href=\"https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/\">GPT-6 Astra</a>, <a href=\"https://the-decoder.com/claude-opus-5-5-matches-fable-5-1-at-40-percent-lower-cost-as-anthropic-promises-to-fix-claudish-writing/\">Claude Opus 5.5</a>, and <a href=\"https://the-decoder.com/gpt-6-1-sol-comes-close-to-astra-at-a-fifth-of-the-price/\">GPT-6.1 Sol</a> followed close behind. Every other model scored below 35 percent.</p><p>\n\t\t\t\t\t\t<span>THE DECODER+</span>\n\t\t</p><h2>Keep reading with THE&nbsp;DECODER+</h2><ul>\n\t\t\t\t\t\t\t\t\t<li><span>Finish this article and get full access to the Plus archive</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>No banner ads</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>Six issues of Frontier Radar a year</span></li>\n\t\t\t\t\t\t\t</ul><p>See all benefits</p><ul>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Use Ask AI to explore different perspectives and get answers about any article</span></li>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Join the discussion in the comments</span></li>\n\t\t\t\t\t\t\t\t\t</ul><p><a href=\"https://the-decoder.com/subscription/#article=44803\">Compare plans and see FAQs →</a></p><p>Prices are in USD before tax. You may be charged in your local currency.</p><p>\n\t\t\t<span>Already a subscriber? <a href=\"https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fresearchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code%2F\">Sign in</a></span>\n\t\t\t\t\t\t\t<a href=\"https://the-decoder.com/\">Back to the homepage</a>\n\t\t\t\t\t</p>"
+  },
+  {
     "id": "aihot-20261226-eastmoney-724-9c4d9ba9",
     "title": "比亚迪第3000座闪充高速站正式落成",
     "summary": "比亚迪第3000座闪充高速站于12月26日在吉林省松原市查干湖服务区落成。从第1座到第3000座，比亚迪仅用9个月，超额完成年度建设目标。",
@@ -193,6 +227,41 @@
       "深度报道"
     ],
     "context": "AI数据中心是算力投资落地的最前线，这篇一线实录折射建设热潮背后的现实约束。"
+  },
+  {
+    "id": "aihot-20261226-the-decoder-600591bd",
+    "title": "研究者移除阿里巴巴 Qwen 模型 97% 神经元，发现其推理核心仍然完好",
+    "originalTitle": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+    "author": "Manuel Uth",
+    "summary": "Project Cale 团队在不重新训练的情况下，从阿里巴巴 350 亿参数的 Qwen 模型中剥离出约 30 亿参数的“推理核心”。即使移除了 97% 的 MoE 神经元，模型仍能解决逻辑问题并使用工具，但丢失了事实性知识。团队希望借此让强大的 AI 模型在笔记本和手机上本地运行。",
+    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-26T08:00:06.000Z",
+    "fetchedAt": "2026-12-26T08:47:19.840Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 研究",
+      "模型压缩",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Qwen",
+      "模型剪枝",
+      "推理核心",
+      "端侧部署"
+    ],
+    "context": "研究表明大模型推理能力可能集中在极少数神经元中，为模型压缩与端侧部署提供了新思路。",
+    "contentHtml": "<p><strong>The developers behind Cale have stripped Alibaba's 35-billion-parameter Qwen AI model down to a core of roughly 2.99 billion parameters without retraining or fine-tuning it.</strong> As one developer <a href=\"https://x.com/shonuudle/status/2135200646123209096\">explained on X</a>, the team removed about 97 percent of the specialized computing units known as mixture-of-experts (MoE) neurons from <a href=\"https://the-decoder.com/alibabas-open-qwen-3-5-takes-aim-at-gpt-5-mini-and-claude-sonnet-4-5-at-a-fraction-of-the-cost/\">Alibaba's Qwen model</a> and mathematically adjusted the weights to preserve only the \"reasoning core.\"</p><p>The smaller model lost factual knowledge, including the names of capital cities. But in the tests the team shared, it was more likely to admit when it didn't know something rather than make up an answer. It could still solve logic puzzles, join tables, and use a calculator to correct its own mistakes. The team also found that selecting reasoning neurons more carefully reduced reconstruction error. As the error dropped, the model could handle more tasks.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/cale_neuron_pruning.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/cale_neuron_pruning-770x471.png\" alt=\"Line chart on a dark background showing how lower reconstruction error in a Qwen model core with roughly 2.99 billion parameters corresponded to abilities such as tool use, self-correction, and multistep web searches in tests without fine-tuning.\" width=\"770\" height=\"471\"></a><figcaption>As the team refined its selection of reasoning neurons, reconstruction error fell and the model demonstrated new capabilities in tests without fine-tuning. | Image: Cale</figcaption></figure><p>The project is still in its early stages. In one multistep web search, for instance, the model stumbled at the finish line when it typed \"127 Celsius\" into the calculator instead of \"127 - 68.\" The code for Cale, a local runtime that also uses smaller versions of <a href=\"https://the-decoder.com/google-launches-gemma-3n-a-multimodal-ai-model-built-for-real-time-use-on-mobile-devices/\">Google's Gemma 3n</a>, is <a href=\"https://github.com/ParkingSoman/Cale_Experimentation/tree/feat/qwen4-35b-bookmark-core\">available on GitHub</a>, though it could still use some cleanup. The developers hope their approach will eventually let people run powerful AI models locally on laptops and smartphones.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Cale 背后的开发者们将阿里巴巴 350 亿参数的 Qwen AI 模型裁剪至约 29.9 亿参数的核心，且未对它进行重新训练或微调。</strong>正如一位开发者<a href=\"https://the-decoder.com/%22https://x.com/shonuudle/status/2135200646123209096/%22\">在 X 上解释的那样</a>，团队从<a href=\"https://the-decoder.com/%22https://the-decoder.com/alibabas-open-qwen-3-5-takes-aim-at-gpt-5-mini-and-claude-sonnet-4-5-at-a-fraction-of-the-cost//%22\">阿里巴巴的 Qwen 模型</a>中移除了约 97% 被称为混合专家（MoE）神经元的专用计算单元，并通过数学方法调整权重，只保留其中的\\\"推理核心\\\"。</p><p>这个更小的模型失去了事实性知识，包括首都城市的名称。但在团队分享的测试中，它在不知道答案时更倾向于坦承不知情，而不是编造答案。它仍能解出逻辑谜题、连接表格，并使用计算器纠正自己的错误。团队还发现，更仔细地选择推理神经元可以降低重构误差。随着误差下降，模型能够处理的任务也越来越多。</p><figure><a href=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/cale_neuron_pruning.png/%22\"><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/cale_neuron_pruning-770x471.png/%22\" alt=\"\\&quot;Line\" width=\"\\&quot;770\\&quot;\" height=\"\\&quot;471\\&quot;\"></a><figcaption>随着团队不断优化推理神经元的选择，重构误差随之下降，模型在未经微调的测试中展现出新的能力。| 图片来源：Cale</figcaption></figure><p>该项目仍处于早期阶段。例如，在一次多步骤网络搜索中，模型在最后关头出了岔子：它在计算器中输入了\\\"127 Celsius\\\"，而不是\\\"127 - 68\\\"。Cale 是一个本地运行时，也使用更小版本的 <a href=\"https://the-decoder.com/%22https://the-decoder.com/google-launches-gemma-3n-a-multimodal-ai-model-built-for-real-time-use-on-mobile-devices//%22\">Google Gemma 3n</a>，其代码<a href=\"https://the-decoder.com/%22https://github.com/ParkingSoman/Cale_Experimentation/tree/feat/qwen4-35b-bookmark-core/%22\">已在 GitHub 上提供</a>，不过仍有待进一步整理。开发者希望他们的方法最终能让人们在笔记本电脑和智能手机上本地运行强大的 AI 模型。</p><p>\"]}</p>"
   },
   {
     "id": "aihot-20261226-sina-finance-1333ec99",
@@ -16278,73 +16347,5 @@
     ],
     "context": "Antigravity 的实际应用正从软件工程场景延伸至化学、医药与基因组学等自然科学实验室的日常研究流程。",
     "contentHtml": "<p>UTC 时间 12 月 23 日，Google DeepMind 发布年度回顾主题帖，总结了 2026 年团队如何让 Antigravity（@Antigravity）在日常科学研究中发挥更大作用。</p><p>官方在主帖导语中列出了四个核心科研落地方向：协助科研团队分析学术论文、解析化学实验数据、设计潜在的新型药物，以及开展人类 DNA 研究。原帖为一组连载帖的开篇并附有视频或图片链接，未在首帖正文中展开具体合作机构或实验数据。</p><p>原帖链接：<a href=\"https://x.com/GoogleDeepMind/status/2135813347052536029\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/GoogleDeepMind/status/2135813347052536029</a>（互动数据：浏览 136509、点赞 1834、转发 153、回复 139、引用 45、收藏 361）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GoogleDeepMind（Google DeepMind） · 2026-12-24 03:02（北京时间）</p>\n<p>In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, design potential new medicines, and study human DNA. 🧵 <a href=\"https://t.co/KpYJ7dSM5i\" target=\"_blank\" rel=\"noopener noreferrer\">https://t.co/KpYJ7dSM5i</a></p>\n<p>原帖链接：<a href=\"https://x.com/GoogleDeepMind/status/2135813347052536029\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/GoogleDeepMind/status/2135813347052536029</a>（互动数据：浏览 138776、点赞 1870、转发 158、回复 141、引用 45、收藏 383）</p>\n</blockquote>"
-  },
-  {
-    "id": "aihot-20261223-techcrunch-ai-f6c84c74",
-    "title": "走进 Anthropic 内部：AI 智能体主导运营，人类员工努力跟上",
-    "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "author": "Tim Fernholz",
-    "summary": "据深入 Anthropic 内部的两名独立研究人员发布的两份新报告，这家首家上市的 AI 公司目前由数万个 AI 智能体主导运营，人类员工难以跟上节奏。报道还结合内部员工的说法，印证了智能体深度参与该公司日常运作的现状。",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-23T18:51:10.000Z",
-    "fetchedAt": "2026-12-23T19:07:01.379Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "行业动态",
-      "AI Agent",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Anthropic",
-      "AI智能体",
-      "内部报道",
-      "组织运营"
-    ],
-    "context": "独立研究人员深入前沿实验室获得的一手观察，为理解 AI 智能体如何实际参与公司运营提供了难得样本。",
-    "contentHtml": "<p>Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.</p><p>“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, <a href=\"https://x.com/saprmarks/status/2135505059924656192\">wrote</a> on social media.</p><p>METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a <a href=\"https://metr.org/blog/2026-12-22-anthropic-control-assessment/\">report</a> on Anthropic’s control of its AI agents, and <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment\">another</a> looking at whether its models were following human instruction.</p><p>On a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents  on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so, and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents.</p><p>That’s increasingly true as advanced models record less of their reasoning process in outputs called “<a href=\"https://techcrunch.com/2025/07/15/research-leaders-urge-tech-industry-to-monitor-ais-thoughts/\">chain of thought</a>,” which had been a key approach to ensuring that they follow instructions.</p><p>METR was able to access a subset of the company’s agents, who collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge:</p><figure><img height=\"680\" width=\"507\" src=\"https://techcrunch.com/wp-content/uploads/2026/12/METR-diagram.webp?w=507\" alt=\"\"><figcaption><span><strong>Image Credits:</strong>METR / METR</span></figcaption></figure><p>Anthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s cofounder Sam McCandlish said <a href=\"https://x.com/sam_mccandlish/status/2135454597938553079?s=46\">in a statement</a> that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”</p><p>Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for things to go catastrophically wrong, my worry that the immense scale of activity — the number of messages a day of all of Reddit going on— at that scale of activity, I worry that unlikely situations where many things go wrong in a row are actually possible.”</p><p>METR noted that it simulated 861 attempts by AI agents to escape Anthropic’s monitoring system, and 85% were not blocked; human reviewers flagged none of the attacks that reached them.</p><p>One key disagreement between METR and Anthropic is whether the company’s models are becoming less likely to cheat, or better at hiding their cheating. Marks said he believed that the company’s improved training pipelines were making the models more aligned, while METR is concerned that they are becoming more capable of concealing bad behavior.</p><p>“Top safety experts can look at the exact same data and form very different conclusions on how safe it is to proceed,” Weinberg said. “The most notable dynamic, to me, is there is not robust confidence it is okay to proceed” in training more capable models.</p><p>Weinberg argues that government bodies need to develop standards for independent evaluators like METR, and have the power to block dangerous activities if experts spot them. Safety researchers like Weinberg, Sydney von Arx at Nightingale, and Buck Shlegeris at Redwood Research praised METR’s work and Anthropic’s transparency as an example of effective independent evaluation, but there is no industry-wide agreement on how to proceed with these findings.</p><p>Beyond AI safety, the “absurd complexity,” as Weinberg puts it, of Anthropic’s operations raises the question of whether the company’s executives, shareholders and auditors understand material risks to the company’s business. METR found that just 3% of the directions given to agents in late October 2026 came directly from people, while 45% came from other agents; the rest came from other resources like skill files or memory.</p><p>In particular, accounting firms need to be able to rely on attestations from executives about business practices, which recently presented a problem for Nvidia’s CEO Jensen Huang and its auditor, PwC. Anthropic and its accounting firm, EY, did not respond to TechCrunch’s questions about the company’s financial controls.</p><p><em>When you purchase through links in our articles, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\">we may earn a small commission</a>. This doesn’t affect our editorial independence.</em></p><p>\n\t\tTim Fernholz is a journalist who writes about technology, finance and public policy. He has closely covered the rise of the private space industry and is the author of <i> Rocket Billionaires: Elon Musk, Jeff Bezos and the New Space Race.</i> Formerly, he was a senior reporter at Quartz, the global business news site, for more than a decade, and began his career as a political reporter in Washington, D.C. \n\nYou can contact or verify outreach from Tim by emailing <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection\">[email&nbsp;protected]</a> or via an encrypted message to tim_fernholz.21 on Signal.\n\t</p><p>\n\t<a href=\"https://techcrunch.com/author/tim-fernholz/\">View Bio </a>\n</p>"
-  },
-  {
-    "id": "aihot-20261223-ars-technica-ai-b536cab8",
-    "title": "\"避免美式用法\"：英国法官疲于应对AI投诉，建议使用更好的提示词",
-    "originalTitle": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "author": "Nate Anderson",
-    "summary": "英国一名法官在被AI相关投诉淹没后建议使用更好的提示词，例如\"避免美式用法\"。他认为没有好的提示词，AI会写得太多、太快。",
-    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    "source": "Ars Technica · AI",
-    "publishedAt": "2026-12-23T18:30:32.000Z",
-    "fetchedAt": "2026-12-23T18:45:50.480Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI治理",
-      "行业动态",
-      "研究",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "英国法官",
-      "AI投诉",
-      "提示词",
-      "AI写作"
-    ],
-    "context": "AI生成内容引发的大量投诉正困扰司法系统，法官从提示词角度回应，折射出AI写作质量问题的现实。",
-    "contentHtml": "<p>AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than oil into a machine.\"</p>\n<p>Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.</p>\n<p>Applications across Great Britain for \"interim relief,\" which is complex and rarely granted, have increased from 20 a year to \"dozens each week.\"</p><p><a href=\"https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/#comments\">Comments</a></p>"
   }
 ]
