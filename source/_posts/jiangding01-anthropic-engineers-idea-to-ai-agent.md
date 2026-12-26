@@ -14,6 +14,9 @@ original_url: https://x.com/jiangding01/status/2130141156914909438
 original_title: "[译]Anthropic 工程师如何将想法落地为 AI 智能体"
 canonical_original: true
 cover: /uploads/jiangding01-anthropic-engineers-idea-to-ai-agent/cover-2130139595669147648.jpg
+audio: /uploads/jiangding01-anthropic-engineers-idea-to-ai-agent/audio.mp3
+audio_mode: podcast
+audio_duration: "07:21"
 ---
 ![](/uploads/jiangding01-anthropic-engineers-idea-to-ai-agent/cover-2130139595669147648.jpg)
 
