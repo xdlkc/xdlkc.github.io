@@ -11,6 +11,9 @@ tags:
   - "AI编程"
 categories:
   - 翻译
+audio: /uploads/xqc-claude-auto-refill-coding-experiment/audio.mp3
+audio_mode: podcast
+audio_duration: "06:13"
 ---
 中文翻译｜原作者 [xQc](https://x.com/xQc)
 
