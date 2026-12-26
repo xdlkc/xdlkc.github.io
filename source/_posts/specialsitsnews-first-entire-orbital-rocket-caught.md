@@ -11,6 +11,9 @@ tags:
   - "商业航天"
 categories:
   - 翻译
+audio: /uploads/specialsitsnews-first-entire-orbital-rocket-caught/audio.mp3
+audio_mode: podcast
+audio_duration: "06:26"
 ---
 中文翻译｜原作者 [Special Situations 🌐 Research Newsletter (Jay)](https://x.com/SpecialSitsNews)
 
