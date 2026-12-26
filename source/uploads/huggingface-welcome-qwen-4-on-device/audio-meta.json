@@ -1,0 +1,20 @@
+{
+  "slug": "huggingface-welcome-qwen-4-on-device",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2192,
+  "chunks": 1,
+  "duration_ms": 410472,
+  "duration": "06:50",
+  "cache_hash": "72f8bd71965d314a",
+  "highlights": [
+    "稀疏激活规模折中：35B主干以256路专家令每Token仅激活约3.8B，原生覆盖文本、图像、视频及1M上下文；但叠加20.5B PLE后总参数仍达约56B。",
+    "混合记忆稀疏回看：解码器重复十次四层模式，前三层Gated DeltaNet以固定状态逐Token更新记忆，第四层QSA按4 Token分组取键均值，最多选512组并回看2048个Token及末尾3个。",
+    "门控多残差解耦：每个2048维Token嵌入复制为四条残差流，进入注意力或MoE前由可学习门控混合；8个路由专家与共享专家输出再按流缩放累加，分离跨层信息通道与专家变换。",
+    "逐层N-gram嵌入：第二解码层配置20.5B PLE，每Token仅查16行，8次编码最近2 Token，另8次编码当前及前2 Token；拼接后门控注入四条残差流，并以短卷积融合局部模式。",
+    "性能指标双边界：M5上Q4配合3个MTP草稿Token提速22%；H200的vLLM 64并发达2660 Token/s。GRPO奖励虽升，12项留出任务从基座4/12、50步6/12回落至100步3/12。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

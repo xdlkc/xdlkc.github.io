@@ -11,6 +11,9 @@ tags:
   - "Hugging Face"
 categories:
   - 翻译
+audio: /uploads/huggingface-welcome-qwen-4-on-device/audio.mp3
+audio_mode: podcast
+audio_duration: "06:50"
 ---
 中文翻译｜原作者 [Hugging Face](https://x.com/huggingface)
 
