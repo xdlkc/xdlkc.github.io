@@ -11,6 +11,9 @@ tags:
   - "François Chollet"
 categories:
   - 翻译
+audio: /uploads/fchollet-unreasonable-effectiveness-discrete-tokenization/audio.mp3
+audio_mode: podcast
+audio_duration: "06:17"
 ---
 中文翻译｜原作者 [François Chollet](https://x.com/fchollet)
 

@@ -1,0 +1,20 @@
+{
+  "slug": "fchollet-unreasonable-effectiveness-discrete-tokenization",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1989,
+  "chunks": 1,
+  "duration_ms": 376956,
+  "duration": "06:17",
+  "cache_hash": "ca2a3705e8b4fe7e",
+  "highlights": [
+    "字节可学但成本高：Transformer 确实能从原始字节序列学习语言模式，因而字节输入不是能力禁区；真正约束生产可行性的是达到同等建模质量所需的训练算力。",
+    "同等BPB算力差：在其他条件完全相同且达到给定 BPB 时，字节学习所需算力是 Token 学习的 7 到 10 倍，分词粒度会数量级改变训练经济性。",
+    "规则离散化机制：数据依据信息论规则被切成离散符号，而非先由模型学习向量表示；该固定预处理把复杂度从模型内部转移到输入侧。",
+    "简单分词反常识：分词器仅按规则切分数据，实现本身很简单，却带来数量级训练收益，提示收益并非来自复杂网络参数，而是离散边界提供了模型无需从零学习的结构性归纳偏置。",
+    "第一层之外问题：若离散化在第一层已展现数量级优势，进一步问题是同一原理能否推广到第一层之外；但原文仅提出研究假设，尚无架构方案或实验证据。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
