@@ -1,5 +1,38 @@
 [
   {
+    "id": "aihot-20261226-hacker-news-top-a0c4f304",
+    "title": "Proxmox VE 漏洞允许容器控制台用户以 root 身份在宿主机执行命令",
+    "originalTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "author": "acossta",
+    "summary": "Proxmox VE 曝出安全漏洞 CVE-2026-157312：容器控制台（spiceterm）用户可在宿主机上以 root 权限执行命令。漏洞分析由 StepSecurity 发布，属于容器到宿主机的权限逃逸问题。",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-26T17:35:31.000Z",
+    "fetchedAt": "2026-12-26T18:22:12.885Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "安全",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Proxmox VE",
+      "安全漏洞",
+      "权限提升",
+      "容器"
+    ],
+    "context": "容器内用户提权到宿主机 root 意味着隔离失效，对运行 Proxmox VE 的虚拟化环境是需要优先评估和修复的安全风险。"
+  },
+  {
     "id": "aihot-20261226-eastmoney-724-cac2285f",
     "title": "\"AI美元\"强势崛起，欧元明年会再度跌至平价吗？",
     "originalTitle": "“AI美元”强势崛起 欧元明年会再度跌至平价吗？",
@@ -9368,6 +9401,40 @@
     "contentHtml": "<p>继马斯克披露 SpaceX 连续优化训练算力功耗之后，社区账号 Chris 进一步推算认为，SpaceX 理论上一年能够完成超过 10 轮 3.6 万亿参数规模的模型预训练。</p><p>即便两轮训练之间留出 10 天以上的准备与调整窗口，高频迭代节奏也意味着每一代模型都能迅速吸收最新的架构与算法改进，引发社区对超大规模集群迭代速度的讨论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChrisGPT（Chris） · 2026-12-26 08:33（北京时间）</p>\n<p>Wait a minute, I just realized how insane this actually is.<br><br>SpaceX could theoretically pretrain a 3.6 trillion parameter model 10+ times a year. Even accounting for more than 10 days between each training run, each model continuously incorporating the latest architectural and algorithmic improvements.<br><br>I hope to see SpaceXSI competitive in this race. GrokBot is very helpful!</p>\n<p>原帖链接：<a href=\"https://x.com/ChrisGPT/status/2136621318594339037\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ChrisGPT/status/2136621318594339037</a>（互动数据：浏览 2083、点赞 62、转发 0、回复 6、引用 0、收藏 7）</p>\n</blockquote>"
   },
   {
+    "id": "aihot-20261226-hacker-news-top-229be221",
+    "title": "去除放射性金属口服药完成首次人体试验，耐受性良好",
+    "originalTitle": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "author": "geox",
+    "summary": "一种设计用于清除体内放射性金属的口服药在首次人体试验中表现出良好耐受性。这是该疗法首次进入人体测试阶段。",
+    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-26T00:31:37.000Z",
+    "fetchedAt": "2026-12-26T18:22:12.885Z",
+    "score": 60,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "生物医疗",
+      "科学研究",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "临床试验",
+      "放射性金属",
+      "口服药",
+      "医学研究"
+    ],
+    "context": "放射性金属清除口服疗法首次通过人体耐受性验证，是该类研究从临床前迈向临床的早期进展。"
+  },
+  {
     "id": "aihot-20261226-eastmoney-724-2cb6f2c3",
     "title": "银河航天低轨32组卫星发射升空，IPO辅导进入验收阶段",
     "originalTitle": "320亿北京航天新贵猛发卫星",
@@ -16262,70 +16329,5 @@
       "美股"
     ],
     "context": "金龙指数是跟踪在美上市中概股整体表现的重要指标，盘中涨幅扩大显示中概股普遍走强。"
-  },
-  {
-    "id": "aihot-20261224-sina-finance-00a16a2d",
-    "title": "美股多只网络安全ETF创历史新高",
-    "originalTitle": "美股多只网络安全ETF创下历史新高",
-    "summary": "周四美股多只网络安全ETF盘中刷新历史纪录，CIBR与HACK两只ETF涨幅均超1%。BUG ETF上涨接近2%，该ETF今年以来价格已经实现翻倍。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7291419.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-24T16:57:06.000Z",
-    "fetchedAt": "2026-12-24T17:26:14.691Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "美股",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美股",
-      "网络安全",
-      "ETF",
-      "市场行情"
-    ],
-    "context": "网络安全主题ETF集体走强且年内涨幅显著，显示市场资金对该板块的关注度持续升温。"
-  },
-  {
-    "id": "aihot-20261224-sina-finance-ca82a521",
-    "title": "标普500信息技术板块本周跑输大盘",
-    "summary": "标普500指数11个行业板块中，信息技术板块本周表现最差，周内迄今仅上涨0.6%。同期标普500指数接近上涨2%，科技板块明显跑输大盘。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7290854.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-24T16:55:52.000Z",
-    "fetchedAt": "2026-12-24T17:26:14.691Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美股",
-      "标普500",
-      "科技股",
-      "市场动态"
-    ],
-    "context": "科技板块对美股指数走势影响较大，其本周相对走弱的数据对科技仓位配置具参考意义。"
   }
 ]
