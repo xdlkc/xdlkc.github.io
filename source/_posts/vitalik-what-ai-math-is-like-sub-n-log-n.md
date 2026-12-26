@@ -11,6 +11,9 @@ tags:
   - "Vitalik Buterin"
 categories:
   - 翻译
+audio: /uploads/vitalik-what-ai-math-is-like-sub-n-log-n/audio.mp3
+audio_mode: podcast
+audio_duration: "06:47"
 ---
 中文翻译｜原作者 [vitalik.eth](https://x.com/VitalikButerin)
 
