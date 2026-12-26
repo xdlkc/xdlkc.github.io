@@ -15,6 +15,9 @@ original_url: https://x.com/GeekCatX/status/2129619281218523323
 original_title: "简中区 X 长文被严重低估了！我把 Top 100 爆款逻辑炼成了一套 Gemini 4 写作 Skill（附全套提示词）"
 canonical_original: true
 cover: /uploads/geekcatx-x-cn-top100-gemini4-writing-skill/cover-2129618109162303488.jpg
+audio: /uploads/geekcatx-x-cn-top100-gemini4-writing-skill/audio.mp3
+audio_mode: podcast
+audio_duration: "08:02"
 ---
 ![](/uploads/geekcatx-x-cn-top100-gemini4-writing-skill/cover-2129618109162303488.jpg)
 
