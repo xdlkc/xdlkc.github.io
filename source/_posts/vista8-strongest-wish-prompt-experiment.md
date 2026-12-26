@@ -15,6 +15,9 @@ original_url: https://x.com/vista8/status/2134277200216199429
 original_title: "全球最强许愿式提示词：一场改变 AI 圈的暴走实验"
 canonical_original: true
 cover: /uploads/vista8-strongest-wish-prompt-experiment/cover-2134277162392002561.jpg
+audio: /uploads/vista8-strongest-wish-prompt-experiment/audio.mp3
+audio_mode: podcast
+audio_duration: "07:06"
 ---
 ![](/uploads/vista8-strongest-wish-prompt-experiment/cover-2134277162392002561.jpg)
 
