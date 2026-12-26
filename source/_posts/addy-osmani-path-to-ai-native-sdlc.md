@@ -11,6 +11,9 @@ tags:
   - "Addy Osmani"
 categories:
   - 翻译
+audio: /uploads/addy-osmani-path-to-ai-native-sdlc/audio.mp3
+audio_mode: podcast
+audio_duration: "07:27"
 ---
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
 
