@@ -12,6 +12,9 @@ tags:
   - "Stratechery"
 categories:
   - 翻译
+audio: /uploads/stratechery-agentic-commerce-cart-construction/audio.mp3
+audio_mode: podcast
+audio_duration: "06:40"
 ---
 中文翻译｜原作者 [Stratechery](https://x.com/stratechery)
 
