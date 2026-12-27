@@ -11,6 +11,9 @@ tags:
   - "多模态"
 categories:
   - 翻译
+audio: /uploads/mistralai-multimodal-embed-clipstral/audio.mp3
+audio_mode: podcast
+audio_duration: "05:34"
 ---
 中文翻译｜原作者 [Mistral](https://x.com/MistralAI)
 

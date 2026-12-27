@@ -1,0 +1,20 @@
+{
+  "slug": "mistralai-multimodal-embed-clipstral",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1664,
+  "chunks": 1,
+  "duration_ms": 333540,
+  "duration": "05:34",
+  "cache_hash": "784497f02a4d6ffb",
+  "highlights": [
+    "跨时相视觉变化检索：将“之前茂密森林、之后被砍伐”作为语义变化条件，连接相隔数年的航拍图像，检索目标由单帧相似度转向状态转变。",
+    "领域化微调机制：依托 Forge，观测团队可针对自身监测区域及追踪变化定制 Clipstral，使通用多模态嵌入适配具体业务目标，而非仅依赖预训练语义。",
+    "文本引导变化定位：把“茂密森林变为砍伐空地”转成可检索语义，让查询直接描述前后状态与变化事件，支持跨年份航拍结果排序。",
+    "前十六命中十三：Clipstral 排名前 16 的结果中，13 处对应 2019—2021 年发生森林流失的地点，命中率约 81.3%，验证变化检索价值。",
+    "证据边界与演进：当前证据聚焦森林砍伐单场景，且未披露模型规格、召回率、基线与时延；后续应扩展更多变化类型并补齐对照评测。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
