@@ -1,5 +1,128 @@
 [
   {
+    "id": "x-hot-20261227-2137063910985658441",
+    "title": "社区爆料称 Grok 4.8 循环架构评测领先，3.6T 新模型正在 22 万张 GB300 上训练",
+    "originalTitle": "🚨BREAKING: Grok 4.8 (1.8T looped) already smashes Opus 5.5 and beating Neon on multiple core evals",
+    "author": "@ns123abc (NIK)",
+    "summary": "海外 AI 社区博主 NIK 发帖称，1.8T 参数的循环架构模型 Grok 4.8 在多项核心评测中已领先 Opus 5.5 与 Neon。爆料同时提到，一款 3.6T 参数的循环架构大模型目前正在 22 万张 GB300 算力卡上训练，预计约两周后完成（相关数据来自社区爆料，尚未获 xAI 官方证实）。",
+    "url": "https://x.com/ns123abc/status/2137063910985658441",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:51:55.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "AI算力"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok",
+      "xAI",
+      "GB300"
+    ],
+    "context": "各家前沿实验室正从单纯堆参数转向循环推理架构与超大集群训练结合，但非官方渠道的跑分爆料仍需以正式发布和独立评测为准。",
+    "contentHtml": "<p>海外科技博主 @ns123abc 爆料称，xAI 旗下 1.8T 参数循环架构（looped）模型 Grok 4.8 在多项核心基准评测中已领先 Opus 5.5 和 Neon。</p>\n<p>该帖还称，更大规模的 3.6T 参数循环架构模型目前正在 22 万张 GB300 GPU 上训练，预计约两周后完成。需注意上述信息为社区消息，尚未得到官方公告确认。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ns123abc（NIK） · 2026-12-27 13:51（北京时间）</p>\n<p>🚨BREAKING: Grok 4.8 (1.8T looped) already smashes Opus 5.5 and beating Neon on multiple core evals <br>\n<br>\n&amp;gt;3.6T looped monster currently training on 220K GB300s finishing in ~2 weeks <br>\n<br>\nGROK IS COMING FOR #1 https://t.co/VtyrXf9dRf https://t.co/qktMHUqf9Y</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ns123abc/status/2137063910985658441\" target=\"_blank\" rel=\"noopener\">https://x.com/ns123abc/status/2137063910985658441</a> ｜ 互动数据：51 赞 · 0 转发 · 5 书签 · 7 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2137059148634206426",
+    "title": "新架构「Transformer 神经网络（NNT）」亮相：5.7 万参数在长序列任务击败 23.2 万参数模型",
+    "originalTitle": "What if you build a neural network where each individual cell is powered by a Transformer?",
+    "author": "@askalphaxiv (alphaXiv)",
+    "summary": "论文社区 alphaXiv 分享了一项名为「Transformer 神经网络（NNT）」的新架构研究：将计算分布到 64 个独立状态的单元中，各单元共享同一个 Transformer 模块并通过学习到的连接通信。实验显示，仅 5.7 万参数的 NNT 在长序列任务上超越 23.2 万参数的 Looped Transformer，二进制加法准确率从 72.5% 提升至 93.4%。",
+    "url": "https://x.com/askalphaxiv/status/2137059148634206426",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:33:00.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "人工智能"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Transformer",
+      "论文速递",
+      "模型架构"
+    ],
+    "context": "在算力成本高企的背景下，通过模块权重共享与分布式状态通信提高小参数模型的长序列推理能力，正成为底层架构创新的重要方向。",
+    "contentHtml": "<p>研究团队提出 Neural Network of Transformers（NNT）架构，让神经网络的每个基本单元都由 Transformer 驱动：系统包含 64 个维持独立状态的单元，彼此通过可学习连接通信，并共享单个 Transformer 模块。</p>\n<p>在更长序列的评测中，仅 5.7 万参数的 NNT 超过了 23.2 万参数的 Looped Transformer，二进制加法任务准确率由 72.5% 跃升至 93.4%，引发大量研究者收藏关注。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@askalphaxiv（alphaXiv） · 2026-12-27 13:33（北京时间）</p>\n<p>What if you build a neural network where each individual cell is powered by a Transformer?<br>\n<br>\nThis Neural Network of Transformers (NNT) distributes computation across 64 cells that maintain independent states, communicate through learned connections, and share a single Transformer block.<br>\n<br>\nWith just 57K params, NNT outperforms a 232K-param Looped Transformer on longer sequences, improving binary addition accuracy from 72.5% to 93.4%.<br>\n<br>\nhttps://t.co/r4kEbDSSWF</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/askalphaxiv/status/2137059148634206426\" target=\"_blank\" rel=\"noopener\">https://x.com/askalphaxiv/status/2137059148634206426</a> ｜ 互动数据：44 赞 · 0 转发 · 33 书签 · 1 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2137059148475015274",
+    "title": "谷歌开源单文件工具 gemini-api-cli，Claude Code 与 Codex 可直接调用 Gemini 多模态能力",
+    "originalTitle": "谷歌开源 gemini-api-cli：Claude Code、Codex 现在都能直接调用 Gemini 了！！！",
+    "author": "@syexiansheng (暴富财阀)",
+    "summary": "中文 AI 博主整理介绍了谷歌开源的单文件命令行工具 gemini-api-cli（Apache 2.0 协议，支持全平台），可直接接入 Claude Code、Codex、Antigravity 和 Cursor 等主流编程智能体。接入后，现有 Agent 能一键调用 Gemini 文本推理、Nano Banana 图像生成、音视频生成及 Deep Research 等后台任务，工具免费但 API 按量计费。",
+    "url": "https://x.com/syexiansheng/status/2137059148475015274",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:33:00.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI智能体",
+      "开源项目",
+      "多模态"
+    ],
+    "region": [
+      "国内",
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Gemini",
+      "开源工具",
+      "AIAgent"
+    ],
+    "context": "单文件 CLI 降低了跨厂商模型协作的接入门槛，让开发者可以在同一套编程 Agent 工作流里把不同厂商擅长的代码、图像和视频能力拼在一起。",
+    "contentHtml": "<p>谷歌开源的 gemini-api-cli 采用单文件设计及 Apache 2.0 协议，兼容 Windows、macOS 和 Linux，可直接挂接到 Claude Code、Codex、Antigravity、Cursor 等 AI Agent 中。</p>\n<p>它覆盖 Gemini 多模态推理、Nano Banana 出图与改图、语音与音乐生成、视频生成与分析及 Deep Research；CLI 本身免费，API 按量计费（免费档需指定 Hydrogen，Neon 及音视频能力需付费 API Key，目前处于 Beta 阶段）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@syexiansheng（暴富财阀） · 2026-12-27 13:33（北京时间）</p>\n<p>谷歌开源 gemini-api-cli：Claude Code、Codex 现在都能直接调用 Gemini 了！！！<br>\n<br>\n一个单文件工具，直接把 Gemini 的能力接入你现有的 AI Agent：<br>\n<br>\n* Gemini 文本与多模态推理<br>\n* Nano Banana 图片生成与编辑<br>\n* AI 语音、音乐生成<br>\n* 视频生成与分析<br>\n* Deep Research 深度研究<br>\n* 后台智能体任务<br>\n<br>\nClaude Code、Codex、Antigravity、Cursor 全都能接入！<br>\n<br>\n而且采用 Apache 2.0 开源协议，支持 Windows、macOS 和 Linux。<br>\n<br>\n注意几个细节：<br>\n<br>\n* CLI 工具本身免费，API 按量收费<br>\n* 免费 API 档需要指定 Hydrogen<br>\n* Neon、图片、视频和音乐生成需要付费 API Key<br>\n* 目前仍处于 Beta 阶段<br>\n<br>\nGitHub：<br>\n<br>\n这意味着 Claude 负责写代码，Gemini 负责生成图片和视频，Codex 负责执行任务……<br>\n<br>\n不同公司的模型，开始真正组队干活了！<br>\n<br>\n未来拼的可能不再是谁家的模型最强，而是谁能把所有模型组织起来！😱</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/syexiansheng/status/2137059148475015274\" target=\"_blank\" rel=\"noopener\">https://x.com/syexiansheng/status/2137059148475015274</a> ｜ 互动数据：6 赞 · 0 转发 · 0 书签 · 4 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2137059019588018579",
+    "title": "开发者用 Claude Opus 5.6 写代码联动 Blender 做出 743 帧动画短片，实测新画风泛化仍是短板",
+    "originalTitle": "Opus 5.6 & I made a short film about a luddite dad who HATES AI catching his daughter using Skydive",
+    "author": "@ChrisGPT (Chris)",
+    "summary": "海外创作者 Chris 分享了用 Claude Opus 5.6 配合 Blender 和 ElevenLabs 制作的 31 秒动画短片，全片 743 帧（24 帧/秒）均由 Claude 编写代码驱动完成，场景与动作依托 Blender，配音使用 ElevenLabs。他同时指出，模型模仿《万神殿》已有角色效果不错，但在泛化新画风、原创全新角色上仍然吃力。",
+    "url": "https://x.com/ChrisGPT/status/2137059019588018579",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:32:29.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "视觉生成",
+      "多模态",
+      "大模型"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Claude",
+      "AI视频",
+      "Blender"
+    ],
+    "context": "用代码大模型直接驱动 3D 渲染引擎（如 Blender）正成为 AI 视频制作的新路径，相比纯端到端视频生成更可控，但艺术风格泛化仍待突破。",
+    "contentHtml": "<p>创作者 @ChrisGPT 展示了与 Claude Opus 5.6 合作完成的动画短片（讲述反感 AI 的父亲发现女儿使用 Skydive 的故事）：全片共 743 帧、24fps，由 Claude 写代码绘制，结合 Blender 处理房间和角色姿态、ElevenLabs 生成配音。</p>\n<p>实战体验显示，模型复刻《万神殿》（Pantheon）这类既有风格的具体人物表现较好，但一旦需要泛化出全新艺术风格或新角色，当前模型的能力依然明显不足。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChrisGPT（Chris） · 2026-12-27 13:32（北京时间）</p>\n<p>Opus 5.6 &amp; I made a short film about a luddite dad who HATES AI catching his daughter using Skydive<br>\n<br>\nClaude drew the whole thing with code. 743 frames, 24 a second, with Blender for the room and the poses and ElevenLabs for the voices. Pantheon was the big inspiration for the look. - the models still have a bit of a difficult time generalizing to new art styles. It’s very good at copying specific people from the pantheon, but if you wanted to generalize to make new characters, the models still suck.<br>\n<br>\nIt's gonna be really exciting when it's quite easy for people to generalize to new art styles and create amazing short films next year.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChrisGPT/status/2137059019588018579\" target=\"_blank\" rel=\"noopener\">https://x.com/ChrisGPT/status/2137059019588018579</a> ｜ 互动数据：11 赞 · 0 转发 · 4 书签 · 2 评论</p>"
+  },
+  {
     "id": "aihot-20261227-sina-finance-09f18682",
     "title": "三星会长李在镕将举行新年CEO晚宴 研讨AI、机器人等业务方向",
     "summary": "据业界12月27日消息，三星电子会长李在镕将与三星集团旗下所有子公司首席执行官举行新年首场晚宴。此次晚宴将研讨2027年经营战略，业务方向涉及AI、机器人等领域。",
@@ -97,6 +220,37 @@
     "context": "央行常规月度区域金融数据，反映长三角居民与企业存款变动，是观察区域资金面和宏观流动性的参考指标。"
   },
   {
+    "id": "x-hot-20261227-2137054287993962900",
+    "title": "2027 AI 小游戏生态与工具链盘点：汇总海内外主流分发渠道、开源引擎与 80 余项开发 Skill",
+    "originalTitle": "🔥 2027 年注定是 AI 游戏爆发的一年！",
+    "author": "@FiniYang (Fini.Yang)",
+    "summary": "独立开发者 FiniYang 整理了一份面向 2027 年的 AI 游戏开发资源清单，覆盖国内微信/抖音/TapTap/B站及海外 YouTube Playables、Google Playground、Unity Spark 等主流分发平台。清单同时汇总了支持一键多端发布的开源引擎 OP Nova、适配 Codex/Claude 的插件 dsh-game-studio 及 80 多个游戏开发 Skill 与高曝光教程。",
+    "url": "https://x.com/FiniYang/status/2137054287993962900",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:13:41.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "AI智能体",
+      "研发效能"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI游戏",
+      "独立开发",
+      "开源工具"
+    ],
+    "context": "小游戏具备轻体量、强互动和清晰变现链路，叠加 AI 编程与开源引擎一键多端分发，正成为独立开发者和一人公司切入内容变现的热门赛道。",
+    "contentHtml": "<p>清单梳理了国内外核心小游戏分发渠道：国内包括微信小游戏、TapTap、抖音小游戏/小站、B 站 Toy、小红书小工具及腾讯游点灵、网易星匣；海外涵盖 YouTube Playables Builder、Google Playground、Unity Spark、Roblox Build 与 Meta Horizon。</p>\n<p>工具链方面重点列出了支持一键多端发布的开源 AI-Native 游戏引擎 OP Nova、支持 Codex/Claude/Antigravity 的轻量插件 dsh-game-studio、80+ 游戏开发 Skill，以及三篇十万级曝光的实战教程。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@FiniYang（Fini.Yang） · 2026-12-27 13:13（北京时间）</p>\n<p>🔥 2027 年注定是 AI 游戏爆发的一年！<br>\n我整理了分发平台、开源工具、教程长文，一定一定一定要收藏！!<br>\n<br>\n分发平台：<br>\n<br>\n国内：<br>\n- 微信小游戏<br>\n- TapTap（H5 极速版 / TapTap Play / Maker）<br>\n- 抖音小游戏 / 抖音小站 / 兴趣卡<br>\n- B 站 Toy / 小红书小工具<br>\n- 腾讯游点灵 / 网易星匣<br>\n<br>\n海外：<br>\n- YouTube Playables Builder<br>\n- Google Playground<br>\n- Unity Spark / Roblox Build / Meta Horizon<br>\n<br>\n开源工具：<br>\n<br>\nAI-Native 开源游戏引擎 OP Nova 已支持一键发布到：微信小游戏、抖音小站、TapTap、小红书工具、B站 Toy<br>\nhttps://t.co/CwT6kmOHYj<br>\n<br>\n轻量级开源游戏工坊插件 dsh-game-studio，支持 Codex / Claude / Antigravity / DSH<br>\nhttps://t.co/WjQUs5CVDa<br>\n<br>\n游戏开发 Skill，包含 80+ skills: https://t.co/nHrkmxNqRz<br>\n<br>\n教程长文：<br>\n<br>\n44万曝光的微信小游戏开发指南：https://t.co/1FU8shtsXQ<br>\n<br>\n17万曝光的3D大型动作游戏开发指南：https://t.co/LLLjG1DSdO<br>\n<br>\n31万曝光的游戏美工指南：<br>\nhttps://t.co/esbpK7zMia<br>\n<br>\nhttps://t.co/3VgEa6Ttos</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/FiniYang/status/2137054287993962900\" target=\"_blank\" rel=\"noopener\">https://x.com/FiniYang/status/2137054287993962900</a> ｜ 互动数据：5 赞 · 0 转发 · 3 书签 · 3 评论</p>"
+  },
+  {
     "id": "aihot-20261227-eastmoney-724-881476c2",
     "title": "银河证券：A股跨年\"躁动\"概率提升 持续关注\"杠铃\"策略",
     "originalTitle": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略",
@@ -127,6 +281,37 @@
       "杠铃策略"
     ],
     "context": "年末跨年行情博弈窗口临近，头部券商策略判断可为投资者配置方向提供参考。"
+  },
+  {
+    "id": "x-hot-20261227-2137053066276864033",
+    "title": "前 OpenAI 机器人负责人提出「Agentic Robotics」：把具身智能转化为 AI 写代码问题",
+    "originalTitle": "OpenAI前机器人研究负责人没想到，AI可能先砸了自己的饭碗。",
+    "author": "@MaxForAI (Max For AI)",
+    "summary": "中文 AI 博主解读了前 OpenAI 机器人研究负责人 Peter Welinder 的最新思考：研究多年通用机器人后，他认为突破口或许不是训练端到端神经网络直接输出动作，而是先把机器人工程师自动化。只要向 Coding Agent 开放摄像头、传感器与控制接口，由 AI 现场编写并调试经典控制与规划代码，很多任务甚至无需专门采集训练数据。",
+    "url": "https://x.com/MaxForAI/status/2137053066276864033",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:08:50.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "人工智能",
+      "AI智能体",
+      "大模型"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "具身智能",
+      "机器人",
+      "OpenAI"
+    ],
+    "context": "Coding Agent 能力外溢至物理世界控制，正在重新激活经典机器人学与控制理论，但实时响应速度、推理成本与工业级可靠性仍是落地的核心门槛。",
+    "contentHtml": "<p>Peter Welinder 回顾 2017 年在 OpenAI 提出的通用机器人三条路线，指出 9 年后出现了当年未曾设想的新方向——Agentic Robotics，即把具身智能问题转化为代码编写与调试问题。</p>\n<p>经典机器人学（运动规划、视觉伺服、经典控制）原本就很成熟，痛点在于太消耗工程师人力；自 GPT-6 Astra 与新版 Claude 提升编程 Agent 能力后，大模型可直接针对具体任务现场写代码、看反馈并 Debug，真正需要通用化的是「写代码的 AI」，而非单一端到端动作模型。当前主要瓶颈仍是速度、成本与可靠性。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-27 13:08（北京时间）</p>\n<p>OpenAI前机器人研究负责人没想到，AI可能先砸了自己的饭碗。<br>\n<br>\nPeter Welinder近日发文表示，研究了这么多年如何用机器人替代人类，没想到实现通用机器人的办法，居然是先把机器人工程师给自动化了。<br>\n<br>\n我特意去翻了一下，发现他还真在9年前讨论过这个问题。<br>\n<br>\n2017年10月，Peter和同事在OpenAI官网上发表了一篇文章，列出了实现通用机器人的三条技术路线：<br>\n<br>\n- 部署大量实体机器人，直接在现实世界中训练。<br>\n- 把仿真环境做得尽可能接近真实世界。<br>\n- 在仿真环境中随机改变摩擦力、物体重量、传感器噪声等各种参数，让模型获得泛化能力。<br>\n<br>\n当时他们最看好第三条路。<br>\n<br>\n但9年后，Peter发现了一条当年完全没有想到的技术路线。<br>\n<br>\n把具身智能问题变成一个Coding问题。<br>\n<br>\n过去十年，从模仿学习、强化学习，到Diffusion Policy和VLA，大家一直在尝试训练一个神经网络，让它根据视觉、语言等信息，直接输出机器人的动作。<br>\n<br>\n而在深度学习流行之前，经典机器人学的那套东西其实就已经很好用了。<br>\n<br>\n运动规划、视觉伺服、计算几何、经典控制理论，至今依然是大量工业机器人、无人机等产品的技术基础。<br>\n<br>\n最大的问题是，太费工程师了。<br>\n<br>\n每增加一个任务、换一个环境、遇到一种新的异常情况，都可能需要工程师重新编写和调试代码。<br>\n<br>\n但现在，随着Coding Agent能力的提升，这件事开始发生变化。<br>\n<br>\n只要把机器人的摄像头、传感器和控制接口开放给大模型，它就可以根据你提出的需求，现场编写计算机视觉算法、运动规划算法，甚至底层控制器。<br>\n<br>\n然后运行代码，观察机器人实际做了什么，发现问题，Debug，再试一次。<br>\n<br>\n很多任务甚至不需要采集一条专门的训练数据。<br>\n<br>\nPeter将这种范式称为Agentic Robotics。<br>\n<br>\n早在2022年，谷歌就发表过一篇叫《Code as Policies》的论文，探索让大模型直接编写控制机器人的代码。<br>\n<br>\n但在Peter看来，真正让这条技术路线开始起飞的，是今年9月发布的GPT-6 Astra。<br>\n<br>\n此后，GPT和Claude的每一次版本迭代，都在顺带提升它们操控机器人的能力。<br>\n<br>\n目前最大的问题依然是速度、成本和可靠性。<br>\n<br>\n我觉得这里面最有意思的一个反转是，Peter过去很多年一直认为，深度学习最终会淘汰大量经典机器人学的技术。<br>\n<br>\n结果绕了一大圈，深度学习可能恰恰是让经典机器人学实现规模化和泛化的关键。<br>\n<br>\n因为过去我们一直希望训练出一个足够通用的模型，能够控制机器人完成各种各样的任务。<br>\n<br>\n但现在看来，或许每一个任务依然可以拥有一套高度定制化的解决方案。<br>\n<br>\n真正需要具备通用能力的，是那个负责写代码的AI。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2137053066276864033\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2137053066276864033</a> ｜ 互动数据：13 赞 · 0 转发 · 5 书签 · 5 评论</p>"
   },
   {
     "id": "aihot-20261227-sina-finance-414127ca",
@@ -162,6 +347,36 @@
     "context": "以色列与真主党冲突出现新动向，中东地缘局势变化牵动油价与全球市场风险情绪。"
   },
   {
+    "id": "x-hot-20261227-2137052102128255251",
+    "title": "美国佛州医院集团 Orlando Health 遭 AI 黑客工具攻击，核心系统已离线 6 天且尚无恢复日期",
+    "originalTitle": "🇺🇸 CYBERATTACK: Florida hospital group Orlando Health says an AI hacking tool forced its systems offline six days ago, and it has no date ",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 援引消息报道，美国佛罗里达州大型医疗集团 Orlando Health 表示，一款 AI 黑客工具在六天前迫使其系统全面离线。截至目前，该机构仍未给出系统恢复上线的具体时间表，事件凸显 AI 自动化攻击对医疗等关键基础设施的现实威胁。",
+    "url": "https://x.com/BSCNews/status/2137052102128255251",
+    "source": "X",
+    "publishedAt": "2026-12-27T05:05:00.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "网络安全",
+      "AI安全"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "AI安全",
+      "网络攻击",
+      "医疗基建"
+    ],
+    "context": "AI 显著降低了自动化漏洞挖掘与渗透攻击的门槛，医疗、能源等停机容忍度极低的关键基础设施正面临更严峻的防御升级压力。",
+    "contentHtml": "<p>美国佛罗里达州医疗集团 Orlando Health 披露，六天前遭到一款 AI 黑客工具攻击，导致其内部系统被迫离线。</p>\n<p>截至发稿时，该医疗集团仍无法确定恢复系统的具体日期，再次引发外界对 AI 武器化与关键行业网络防护滞后的担忧。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-27 13:05（北京时间）</p>\n<p>🇺🇸 CYBERATTACK: Florida hospital group Orlando Health says an AI hacking tool forced its systems offline six days ago, and it has no date for bringing them back.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137052102128255251\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137052102128255251</a> ｜ 互动数据：37 赞 · 0 转发 · 4 书签 · 5 评论</p>"
+  },
+  {
     "id": "aihot-20261227-bloomberg-markets-6da33138",
     "title": "博茨瓦纳矿产与能源部长谈戴比尔斯股权与钻石行业前景",
     "originalTitle": "Botswana Minister on De Beers and Diamond Outlook",
@@ -194,6 +409,37 @@
     ],
     "context": "天然钻石行业面临结构性变化与培育钻石低价竞争，博茨瓦纳对戴比尔斯的股权动向值得市场关注。",
     "contentHtml": "<p>Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same, but believes the industry still has a vital role to play in the country's economic future. Speaking with Jennifer Zabasajja on Bloomberg's Next Africa, Kenewendo explains how Botswana hopes to leverage De Beers' research and technology to expand into manufacturing, information technology and data centers. She also discusses efforts to revive demand for natural diamonds and plans to diversify the country's mining sector through copper, uranium, manganese and other minerals. (Source: Bloomberg)</p>"
+  },
+  {
+    "id": "x-hot-20261227-2137050340029821344",
+    "title": "Hyperliquid 上线 OpenAI 上市前估值预测交易，市场隐含估值接近 1.6 万亿美元",
+    "originalTitle": "NEW: Traders on Hyperliquid (@HyperliquidX) can now bet on OpenAI’s value before it goes public, and the market prices it near $1.6 TRILLION",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 消息，去中心化衍生品平台 Hyperliquid 现已支持交易者在 OpenAI 正式上市前对其估值进行押注。当前链上盘口给出的 OpenAI 隐含估值接近 1.6 万亿美元，不过目前未平仓合约规模仍不到 100 万美元，流动性尚处于早期阶段。",
+    "url": "https://x.com/BSCNews/status/2137050340029821344",
+    "source": "X",
+    "publishedAt": "2026-12-27T04:58:00.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "金融科技",
+      "大模型格局"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Hyperliquid",
+      "OpenAI",
+      "Pre-IPO"
+    ],
+    "context": "链上衍生品平台正加速把头部未上市科技独角兽的 Pre-IPO 估值定价权搬上 7×24 小时市场，但低未平仓量下的盘口价格容易剧烈波动，仅供参考情绪。",
+    "contentHtml": "<p>去中心化交易平台 Hyperliquid 推出针对 OpenAI 上市前（Pre-IPO）估值的衍生品交易，让链上交易者可以直接博弈这家 AI 巨头的估值预期。</p>\n<p>目前市场定价将 OpenAI 估值推至接近 1.6 万亿美元水平，但由于当前未平仓头寸不足 100 万美元，该定价更多反映小体量资金情绪，尚不具备深度定价参考性。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-27 12:58（北京时间）</p>\n<p>NEW: Traders on Hyperliquid (@HyperliquidX) can now bet on OpenAI’s value before it goes public, and the market prices it near $1.6 TRILLION, with under $1M in open bets.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137050340029821344\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137050340029821344</a> ｜ 互动数据：15 赞 · 0 转发 · 2 书签 · 10 评论</p>"
   },
   {
     "id": "aihot-20261227-sina-finance-edb10fd7",
@@ -323,6 +569,37 @@
     "context": "人力成本与战事开支双重挤压国防预算，美国国防部资金走向值得关注。"
   },
   {
+    "id": "x-hot-20261227-2137042538682830981",
+    "title": "报道称伊朗明年财政预算按零石油收入编制，美国海上封锁切断其原油外销通道",
+    "originalTitle": "🇮🇷 Iran’s budget for next year counts on ZERO oil revenue as the US naval blockade cuts off its sales, Fortune reports.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 援引《财富》（Fortune）报道，在美国海上封锁切断伊朗原油外销的背景下，伊朗下一年度的财政预算已将石油收入预期设为零。这一罕见的财政口径调整，反映出中东地缘封锁对能源供给格局与产油国财政的深度冲击。",
+    "url": "https://x.com/BSCNews/status/2137042538682830981",
+    "source": "X",
+    "publishedAt": "2026-12-27T04:27:00.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘政治",
+      "大宗商品",
+      "国际宏观"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "伊朗",
+      "原油",
+      "地缘政治"
+    ],
+    "context": "产油国财政预算彻底剥离石油收入预期，意味着中东能源贸易受阻正在从短期冲击演变为中长期假设，需持续关注国际油价与航运风险溢价变化。",
+    "contentHtml": "<p>据《财富》（Fortune）报道，伊朗在编制明年的国家财政预算时，直接将石油收入预期计为零。</p>\n<p>报道指出，此举源于美国海上封锁切断了伊朗的原油销售渠道，凸显当前中东地缘局势对全球能源供应链与产油国宏观财政的实质性挤压。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-27 12:27（北京时间）</p>\n<p>🇮🇷 Iran’s budget for next year counts on ZERO oil revenue as the US naval blockade cuts off its sales, Fortune reports.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137042538682830981\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137042538682830981</a> ｜ 互动数据：31 赞 · 0 转发 · 1 书签 · 7 评论</p>"
+  },
+  {
     "id": "aihot-20261227-eastmoney-724-cd3cbc84",
     "title": "中国核电：全球首个核能与石化大规模耦合项目一期工程建设全面铺开",
     "originalTitle": "全球首个核能与石化大规模耦合项目一期工程建设全面铺开",
@@ -449,6 +726,37 @@
     "context": "HBM是AI芯片的关键配套存储，SK海力士与三星的供应订单之争直接牵动AI算力供应链格局。",
     "contentHtml": "<p>　　SK海力士提前开始量产下一代高带宽存储器，该公司与三星电子围绕人工智能（AI）芯片制造商供应订单的竞争日趋激烈。</p><p>　　这家韩国芯片制造商周日在声明中表示，已开始大规模生产采用12纳米基底裸片的8层32GB HBM4E产品，这是面向人工智能（AI）的下一代超高性能DRAM新产品。该公司今年6月已开始向客户提供12层48GB版本的样品。</p><p>　　SK海力士在7月的财报电话会议上曾表示，目标是明年实现HBM4E量产。该公司计划根据需求逐步扩大产量，但未透露客户身份，也未说明何时开始大规模出货。</p><p>　　该公司首席营销官金柱善在声明中表示：“通过提前启动量产，我们能够向多家全球客户提供量产产品，供其进行验证。”</p><p>　　该公司表示，新款芯片的能效较上一代HBM4提升逾20%。</p><p>　　Counterpoint Research预计，按出货量计算，三星将在2027年超越SK海力士，成为全球最大的高带宽存储器供应商。三星的市场份额预计将从今年的31%升至40%，而SK海力士的份额预计将从46%降至37%。</p><p>　　据报道援引未具名业内人士，预计三星将投资至少20万亿韩元（150亿美元），建设用于生产HBM4E所需DRAM芯片的生产线。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：陈钰嘉 </p>",
     "author": "环球市场播报"
+  },
+  {
+    "id": "x-hot-20261227-2137040670233969081",
+    "title": "2026 主流大模型普通人与一人公司（OPC）实测盘点：多模型按生态分工成主流",
+    "originalTitle": "#年终总结，大模型篇，晚点聊聊今年哪些最值得购买的软硬件！",
+    "author": "@tuolaji2024 (拖拉机)",
+    "summary": "中文博主「拖拉机」结合跨境电商与自媒体实战，发布了 2026 年主流大模型的普通人向年终实测：将 GPT 6.3（图文视频与跨境电商）和 Grok Bot（全球实时资讯）列为第一梯队，Muse 适合免费补杂活，Gemini 依托谷歌生态在亚马逊电商与 YouTube 分析上表现突出。他总结非技术流与一人公司（OPC）月均不到千元即可搭出高回报的多模型组合。",
+    "url": "https://x.com/tuolaji2024/status/2137040670233969081",
+    "source": "X",
+    "publishedAt": "2026-12-27T04:19:34.000Z",
+    "fetchedAt": "2026-12-27T06:04:10.585Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型格局",
+      "商业化",
+      "行业动态"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "一人公司",
+      "大模型实测",
+      "跨境电商"
+    ],
+    "context": "终端用户的选型逻辑已从「找一个全能最强模型」转向「按内容、资讯、电商等生态优势组合分工」，性价比与工作流顺手度成为付费留存关键。",
+    "contentHtml": "<p>作者从非程序员、自媒体与跨境电商从业者视角，复盘了 2026 年主流 AI 产品的真实体感：GPT 6.3 胜在算力充足、出图与视频组合强；Grok Bot 强在实时同步全球资讯；Muse 靠零成本大额度适合处理杂活；Gemini 则凭借谷歌与 YouTube 生态在亚马逊店铺运营和策略分析中实现 Q4 扭亏为盈。</p>\n<p>针对普通人与一人公司（OPC），作者给出的抄作业方案是「GPT 6.3 + Grok Bot 主力、Muse 补短板、Gemini 深耕跨境电商」，月成本控制在千元以内即可显著放大个人产出。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@tuolaji2024（拖拉机） · 2026-12-27 12:19（北京时间）</p>\n<p>#年终总结，大模型篇，晚点聊聊今年哪些最值得购买的软硬件！<br>\n<br>\n今年是 AI 大模型爆发的一年。截止到现在，按我自己的真实体感，给主流大模型排个从夯到拉（普通人版）：<br>\n<br>\n1、GPT 6.3，<br>\n非码农的标配。唯一缺点就是太啰嗦，小事大办、大办特办、难事难办。算力太充足了，额度重置也猛，根本蹬不完。<br>\n对自媒体从业者来说是必选项，尤其是出图、做视频，再加上数字人配 HeyGen，目前看就是最佳组合，已经彻底跑出「人模人样」的水准了。<br>\n多说一句，跨境电商人的首选也是 GPT，出图能力太强，很多爆款预测和细节调教都很出色。<br>\n<br>\n2、Grok Bot，<br>\n只要做自媒体，这也是必选项，能把全球最主流、最新的资讯实时同步到你想要的地方。不过用久了才发现，它本质还是个 Agent，做不了太强的大脑级深度输出——这大概也是目前「大模型 + Agent」始终跑不太顺畅的通病。像 GPT dot、Gemini 智能体用下来都不够丝滑，极其依赖自家生态；腾讯元宝也是类似，但它简直是自媒体福音，能瞬间扒下公众号文字和视频号脚本，怎么用就看你的本事了。<br>\n<br>\n如果你是普通打工人，日常需要大量资讯、图文，甚至汇报和展示较多，上面这两个也是首选，直接给到绝对的夯。<br>\n<br>\n3、Muse，<br>\n没有 Grok Bot 那样无可替代的生态，但拿来当个辅助小助手完全没问题。如果你的需求是找个帮手补齐一些不太重要、又不得不做的信息完善或小工具活，它现在真是首选，零成本，300 亿 token 加免费重置，根本烧不完。我平时就拿它下载全球各地的视频、顺手找东西，随便丢给它就能出结果。短板是除了博眼球的视频之外，其他维度没有北美生态加持，对中国人来说，更适合用来补工作短板。<br>\n<br>\n4、WorkBuddy，<br>\n今年大爆发的产品。我是最早的内测用户，一度攒过 10 万积分，现在还剩 43,000 分。本质就是「国产模型中转站 + 企业生态串联」的变种产品，对大部分国内用户来说已经绰绰有余。无奈成本太高，模型有没有掺水不好说，反正体感跟豆包差不多。不过公检法、地国税、人民教师到黑社会居家必备，因为它很「红」。<br>\n<br>\n5、Gemini Antigravity，<br>\n窝囊了一年的「美国豆包」，年底总算夯了一把，就是整体调教和输出还是太谄媚。好在谷歌生态完整，我拿它 All in 亚马逊电商反而有奇效，比 GPT 还顺手——日常一般是配合 Neon 出策略、GPT 去执行，店铺 Q4 已经扭亏为盈（之前说过）。现在接入三方付费数据，配上仪表盘和实时动态诊断之后，除了个别广告配置，人类基本上有点多余了。<br>\n<br>\nGemini APP 也能跟元宝一样，把 YouTube 扒的体无完肤，这就是生态的价值和魅力！<br>\n<br>\n以上三个给到「强」，强在各有各的生态和独门绝活。<br>\n<br>\n6、国产大模型（DeepSeek / 智谱 / MiniMax）<br>\n平时很少用到，前者没有 Plan，后两个基本都被上面替代了。大模型卷到现在，比拼的锚点早就是多样性和全面性，目前国模没有足够的算力，只能靠底座和极致的技术优化去追赶，能做到现在这水平，再叠加美国新一轮的制裁，已经完全超预期了，国模给到人上人，为爱发电，为股价呐喊！<br>\n<br>\n至于其他的，平时用得不多，不做主观评判。没提到的 Claude 是因为封号太猛，已经阵亡 5 个号了，实在无缘再跟它较量。<br>\n<br>\n普通人直接抄作业的组合也很简单：<br>\n· 主力干活与资讯：GPT 6.3 + Grok Bot<br>\n· 免费杂活与补短板：Muse<br>\n· 跨境电商深耕： Gemini 有奇效<br>\n<br>\n如果不是纯技术流，上面这套工具已经足够让你的日常工作和 OPC（一人公司）直接起飞，且成本每个月不到 1000，足够换回更大的回报！<br>\n<br>\n至于明年，可能一时半会还是这个样子，能上位的大模型基本上不多了，除非 DeepSeek 再创辉煌，打破行业技术，再次重新洗牌，那么淘汰赛会加速！</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/tuolaji2024/status/2137040670233969081\" target=\"_blank\" rel=\"noopener\">https://x.com/tuolaji2024/status/2137040670233969081</a> ｜ 互动数据：13 赞 · 0 转发 · 12 书签 · 17 评论</p>"
   },
   {
     "id": "aihot-20261227-eastmoney-724-d4c2733e",
@@ -2911,6 +3219,38 @@
     "contentHtml": "<p>针对同时盯 A 股、港美股和加密市场的个人投资者，开源桌面软件 LuminaStock 支持开箱直连东财、腾讯、Yahoo、币安和 OKX 公开行情，完全无需账号与 API Key。</p>\n<p>软件支持 1/2/4 分屏 K 线、11 种图表、均线/布林带/MACD/KDJ 与 8 项本地量化评分，还能导入券商对账单做 6 币种收益回撤汇总，并提供公式回测实验室与本地 Ollama 风险总结接口，支持 Windows/macOS/Linux。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GitHub_Daily（GitHubDaily） · 2026-12-27 08:00（北京时间）</p>\n<p>手头同时关注 A 股、港美股，平时得来回切好几个看盘软件，顺手算一下多币种总持仓也挺费劲。</p>\n<p>LuminaStock 是一款跨平台本地看盘桌面软件，打开就能直接拉取东财、腾讯、Yahoo、币安和 OKX 的公开行情，无需账号和 API Key。</p>\n<p>界面支持 1、2、4 分屏 K 线和 11 种图表类型，均线、布林带、MACD、KDJ 与 8 项量化评分全在本地算完，还带 10 万美元历史回放练习。</p>\n<p>GitHub：https://t.co/9gm18UOnla</p>\n<p>能直接导入券商对账单，把美元、人民币、港币等 6 种货币汇总分析收益与回撤，配了隐私模式、老板键和桌面悬浮小窗，盯盘切换很省心。</p>\n<p>还内置了公式回测实验室，也能按需接本地 Ollama 或自己的模型总结指标风险，不配照样能用全套基础功能。</p>\n<p>支持 Windows、macOS 和 Linux 以及简体中文等 10 种界面语言，提供现成安装包。行情数据仅供个人学习参考，买卖还得自己拿主意。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GitHub_Daily/status/2136975379734905290\" target=\"_blank\" rel=\"noopener\">https://x.com/GitHub_Daily/status/2136975379734905290</a> ｜ 互动数据：8 赞 · 1 转发 · 10 书签 · 4 评论</p>"
   },
   {
+    "id": "aihot-20261227-stats-gov-cn-3646d9c2",
+    "title": "国家统计局：2026年1—11月全国规模以上工业企业利润增长14.8%",
+    "originalTitle": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+    "summary": "国家统计局发布数据，2026年1—11月份全国规模以上工业企业利润增长14.8%。该数据为国家统计局官方核算结果，可用于跟踪工业企业盈利变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-27",
+    "fetchedAt": "2026-12-27T02:35:49.826Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "金融与政策",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "宏观经济",
+      "工业企业利润"
+    ],
+    "context": "工业利润是观察企业盈利与宏观经济景气的核心官方指标，14.8%的累计增速对研判经济运行具有直接参考价值。",
+    "contentHtml": "<p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，全国规模以上工业企业实现利润总额</span><span>74548.5</span><span>亿元，同比增长</span><span>14.8%</span><span>（按可比口径计算，详见附注二）。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，规模以上工业企业中，国有控股企业实现利润总额</span><span>22676.9</span><span>亿元，同比增长</span><span>12.1%</span><span>；股份制企业实现利润总额</span><span>57958.6</span><span>亿元，增长</span><span>19.6%</span><span>；外商及港澳台投资企业实现利润总额</span><span>16289.6</span><span>亿元，增长</span><span>0.6%</span><span>；私营企业实现利润总额</span><span>19825.7</span><span>亿元，增长</span><span>8.8%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，采矿业实现利润总额</span><span>10981.2</span><span>亿元，同比增长</span><span>38.3%</span><span>；制造业实现利润总额</span><span>56885.4</span><span>亿元，增长</span><span>16.4%</span><span>；电力、热力、燃气及水生产和供应业实现利润总额</span><span>6682.0</span><span>亿元，下降</span><span>17.6%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，主要行业利润情况如下：计算机、通信和其他电子设备制造业利润同比增长</span><span>1.0</span><span>倍，有色金属冶炼和压延加工业增长</span><span>62.4%</span><span>，煤炭开采和洗选业增长</span><span>61.0%</span><span>，化学原料和化学制品制造业增长</span><span>47.2%</span><span>，石油和天然气开采业增长</span><span>24.3%</span><span>，纺织业增长</span><span>3.8%</span><span>，通用设备制造业增长</span><span>3.3%</span><span>，石油、煤炭及其他燃料加工业由亏转盈，专用设备制造业下降</span><span>3.1%</span><span>，电气机械和器材制造业下降</span><span>7.9%</span><span>，农副食品加工业下降</span><span>19.0%</span><span>，电力、热力生产和供应业下降</span><span>21.7%</span><span>，黑色金属冶炼和压延加工业下降</span><span>25.4%</span><span>，汽车制造业下降</span><span>28.5%</span><span>，非金属矿物制品业下降</span><span>44.5%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，规模以上工业企业实现营业收入</span><span>131.27</span><span>万亿元，同比增长</span><span>6.6%</span><span>；发生营业成本</span><span>111.69</span><span>万亿元，增长</span><span>6.2%</span><span>；营业收入利润率为</span><span>5.68%</span><span>，同比提高</span><span>0.41</span><span>个百分点。</span></p><p><span>　　</span><span>11</span><span>月末，规模以上工业企业资产总计</span><span>202.16</span><span>万亿元，同比增长</span><span>6.5%</span><span>；负债合计</span><span>118.52</span><span>万亿元，增长</span><span>7.1%</span><span>；所有者权益合计</span><span>83.64</span><span>万亿元，增长</span><span>5.5%</span><span>；资产负债率为</span><span>58.6%</span><span>，同比上升</span><span>0.3</span><span>个百分点。</span></p><p><span>　　</span><span>11</span><span>月末，规模以上工业企业应收账款</span><span>30.86</span><span>万亿元，同比增长</span><span>9.1%</span><span>；产成品存货</span><span>7.71</span><span>万亿元，增长</span><span>13.0%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，规模以上工业企业每百元营业收入中的成本为</span><span>85.08</span><span>元，同比减少</span><span>0.36</span><span>元；每百元营业收入中的费用为</span><span>8.33</span><span>元，同比减少</span><span>0.16</span><span>元。</span></p><p><span>　　</span><span>11</span><span>月末，规模以上工业企业每百元资产实现的营业收入为</span><span>73.3</span><span>元，同比增加</span><span>0.4</span><span>元；人均营业收入为</span><span>196.1</span><span>万元，同比增加</span><span>12.9</span><span>万元；产成品存货周转天数为</span><span>21.3</span><span>天，同比增加</span><span>0.8</span><span>天；应收账款平均回收期为</span><span>72.2</span><span>天，同比增加</span><span>1.1</span><span>天。</span></p><p><span>　　</span><span>11</span><span>月份，规模以上工业企业利润同比增长</span><span>4.9%</span><span>。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787562476_ORIGIN.png\" width=\"549\" height=\"354\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787788362_ORIGIN.png\" width=\"554\" height=\"401\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787941016_ORIGIN.png\" width=\"549\" height=\"323\" alt=\"\"></p><p><span>表</span><span>1</span><span>　</span><span>2026</span><span>年</span><span>1-11</span><span>月份规模以上工业企业主要财务指标</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分　组</span></p></td>\n<td colspan=\"2\">\n<p><span>营业收入</span></p></td>\n<td colspan=\"2\">\n<p><span>营业成本</span></p></td>\n<td colspan=\"2\">\n<p><span>利润总额</span></p></td></tr>\n<tr>\n<td>\n<p><span>金额</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>同比增长</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>金额</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>同比增长</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>金额</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>同比增长</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>总计</span></p></td>\n<td>\n<p><span>1312665.9</span></p></td>\n<td>\n<p><span>6.6</span></p></td>\n<td>\n<p><span>1116861.9</span></p></td>\n<td>\n<p><span>6.2</span></p></td>\n<td>\n<p><span>74548.5</span></p></td>\n<td>\n<p><span>14.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：采矿业</span></p></td>\n<td>\n<p><span>52253.4</span></p></td>\n<td>\n<p><span>10.4</span></p></td>\n<td>\n<p><span>33520.6</span></p></td>\n<td>\n<p><span>2.8</span></p></td>\n<td>\n<p><span>10981.2</span></p></td>\n<td>\n<p><span>38.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　制造业</span></p></td>\n<td>\n<p><span>1142899.3</span></p></td>\n<td>\n<p><span>7.0</span></p></td>\n<td>\n<p><span>977386.6</span></p></td>\n<td>\n<p><span>6.7</span></p></td>\n<td>\n<p><span>56885.4</span></p></td>\n<td>\n<p><span>16.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　电力、热力、燃气及水生产和供应业</span></p></td>\n<td>\n<p><span>117513.2</span></p></td>\n<td>\n<p><span>1.2</span></p></td>\n<td>\n<p><span>105954.6</span></p></td>\n<td>\n<p><span>2.8</span></p></td>\n<td>\n<p><span>6682.0</span></p></td>\n<td>\n<p><span>-17.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：国有控股企业</span></p></td>\n<td>\n<p><span>360460.5</span></p></td>\n<td>\n<p><span>5.5</span></p></td>\n<td>\n<p><span>303743.6</span></p></td>\n<td>\n<p><span>5.0</span></p></td>\n<td>\n<p><span>22676.9</span></p></td>\n<td>\n<p><span>12.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：股份制企业</span></p></td>\n<td>\n<p><span>1067033.3</span></p></td>\n<td>\n<p><span>7.3</span></p></td>\n<td>\n<p><span>910632.5</span></p></td>\n<td>\n<p><span>6.7</span></p></td>\n<td>\n<p><span>57958.6</span></p></td>\n<td>\n<p><span>19.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　外商及港澳台投资企业</span></p></td>\n<td>\n<p><span>240450.4</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>201889.0</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>16289.6</span></p></td>\n<td>\n<p><span>0.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：私营企业</span></p></td>\n<td>\n<p><span>448005.5</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>384332.4</span></p></td>\n<td>\n<p><span>3.9</span></p></td>\n<td>\n<p><span>19825.7</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td colspan=\"7\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>经济类型分组之间存在交叉，故各经济类型企业数据之和大于总计。</span></p>\n<p><span>2.</span><span>本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>点击下载：</span><span><a href=\"https://www.stats.gov.cn/sj/zxfb/202612/P020261227313788333762.xlsx\" title=\"相关数据表\">相关数据表</a></span></p><p><span>表</span><span>2</span><span>　</span><span>2026</span><span>年</span><span>1-11</span><span>月份规模以上工业企业经济效益指标</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"3\">\n<p><span>分　组</span></p></td>\n<td>\n<p><span>营业收入</span></p>\n<p><span>利润率</span></p></td>\n<td>\n<p><span>每百元营业</span></p>\n<p><span>收入中的</span></p>\n<p><span>成本</span></p></td>\n<td>\n<p><span>每百元营业</span></p>\n<p><span>收入中的</span></p>\n<p><span>费用</span></p></td>\n<td>\n<p><span>每百元资产</span></p>\n<p><span>实现的</span></p>\n<p><span>营业收入</span></p></td>\n<td>\n<p><span>人均营业</span></p>\n<p><span>收入</span></p></td>\n<td>\n<p><span>资产负债率</span></p></td>\n<td>\n<p><span>产成品</span></p>\n<p><span>存货</span></p>\n<p><span>周转天数</span></p></td>\n<td>\n<p><span>应收账款</span></p>\n<p><span>平均回收期</span></p></td></tr>\n<tr>\n<td>\n<p><span>1-11月</span></p></td>\n<td>\n<p><span>1-11月</span></p></td>\n<td>\n<p><span>1-11月</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td></tr>\n<tr>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（元）</span></p></td>\n<td>\n<p><span>（元）</span></p></td>\n<td>\n<p><span>（元）</span></p></td>\n<td>\n<p><span>（万元</span><span>/</span><span>人）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（天）</span></p></td>\n<td>\n<p><span>（天）</span></p></td></tr>\n<tr>\n<td>\n<p><span>总计</span></p></td>\n<td>\n<p><span>5.68</span></p></td>\n<td>\n<p><span>85.08</span></p></td>\n<td>\n<p><span>8.33</span></p></td>\n<td>\n<p><span>73.3</span></p></td>\n<td>\n<p><span>196.1</span></p></td>\n<td>\n<p><span>58.6</span></p></td>\n<td>\n<p><span>21.3</span></p></td>\n<td>\n<p><span>72.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：采矿业</span></p></td>\n<td>\n<p><span>21.02</span></p></td>\n<td>\n<p><span>64.15</span></p></td>\n<td>\n<p><span>9.53</span></p></td>\n<td>\n<p><span>37.8</span></p></td>\n<td>\n<p><span>150.0</span></p></td>\n<td>\n<p><span>56.6</span></p></td>\n<td>\n<p><span>15.5</span></p></td>\n<td>\n<p><span>53.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　制造业</span></p></td>\n<td>\n<p><span>4.98</span></p></td>\n<td>\n<p><span>85.52</span></p></td>\n<td>\n<p><span>8.61</span></p></td>\n<td>\n<p><span>86.1</span></p></td>\n<td>\n<p><span>189.3</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>23.6</span></p></td>\n<td>\n<p><span>74.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　电力、热力、燃气及水生产和供应业</span></p></td>\n<td>\n<p><span>5.69</span></p></td>\n<td>\n<p><span>90.16</span></p></td>\n<td>\n<p><span>5.12</span></p></td>\n<td>\n<p><span>36.3</span></p></td>\n<td>\n<p><span>384.6</span></p></td>\n<td>\n<p><span>60.7</span></p></td>\n<td>\n<p><span>1.4</span></p></td>\n<td>\n<p><span>59.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：国有控股企业</span></p></td>\n<td>\n<p><span>6.29</span></p></td>\n<td>\n<p><span>84.27</span></p></td>\n<td>\n<p><span>5.99</span></p></td>\n<td>\n<p><span>54.3</span></p></td>\n<td>\n<p><span>333.0</span></p></td>\n<td>\n<p><span>57.9</span></p></td>\n<td>\n<p><span>12.7</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：股份制企业</span></p></td>\n<td>\n<p><span>5.43</span></p></td>\n<td>\n<p><span>85.34</span></p></td>\n<td>\n<p><span>8.11</span></p></td>\n<td>\n<p><span>72.0</span></p></td>\n<td>\n<p><span>195.4</span></p></td>\n<td>\n<p><span>59.6</span></p></td>\n<td>\n<p><span>21.5</span></p></td>\n<td>\n<p><span>69.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　外商及港澳台投资企业</span></p></td>\n<td>\n<p><span>6.77</span></p></td>\n<td>\n<p><span>83.96</span></p></td>\n<td>\n<p><span>9.31</span></p></td>\n<td>\n<p><span>79.9</span></p></td>\n<td>\n<p><span>203.1</span></p></td>\n<td>\n<p><span>53.6</span></p></td>\n<td>\n<p><span>20.0</span></p></td>\n<td>\n<p><span>82.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：私营企业</span></p></td>\n<td>\n<p><span>4.43</span></p></td>\n<td>\n<p><span>85.79</span></p></td>\n<td>\n<p><span>9.85</span></p></td>\n<td>\n<p><span>90.6</span></p></td>\n<td>\n<p><span>141.2</span></p></td>\n<td>\n<p><span>59.9</span></p></td>\n<td>\n<p><span>27.1</span></p></td>\n<td>\n<p><span>76.8</span></p></td></tr></tbody></table><p><span>表</span><span>3</span><span>　</span><span>2026</span><span>年</span><span>1-11</span><span>月份规模以上工业企业主要财务指标（分行业）</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"3\">\n<p><span>行　业</span></p></td>\n<td colspan=\"2\">\n<p><span>营业收入</span></p></td>\n<td colspan=\"2\">\n<p><span>营业成本</span></p></td>\n<td colspan=\"2\">\n<p><span>利润总额</span></p></td></tr>\n<tr>\n<td>\n<p><span>金额</span></p></td>\n<td>\n<p><span>同比增长</span></p></td>\n<td>\n<p><span>金额</span></p></td>\n<td>\n<p><span>同比增长</span></p></td>\n<td>\n<p><span>金额</span></p></td>\n<td>\n<p><span>同比增长</span></p></td></tr>\n<tr>\n<td>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>总计</span></p></td>\n<td>\n<p><span>1312665.9</span></p></td>\n<td>\n<p><span>6.6</span></p></td>\n<td>\n<p><span>1116861.9</span></p></td>\n<td>\n<p><span>6.2</span></p></td>\n<td>\n<p><span>74548.5</span></p></td>\n<td>\n<p><span>14.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　煤炭开采和洗选业</span></p></td>\n<td>\n<p><span>26854.5</span></p></td>\n<td>\n<p><span>13.6</span></p></td>\n<td>\n<p><span>17986.5</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>4808.3</span></p></td>\n<td>\n<p><span>61.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　石油和天然气开采业</span></p></td>\n<td>\n<p><span>12404.4</span></p></td>\n<td>\n<p><span>18.7</span></p></td>\n<td>\n<p><span>6617.9</span></p></td>\n<td>\n<p><span>11.4</span></p></td>\n<td>\n<p><span>3666.9</span></p></td>\n<td>\n<p><span>24.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　黑色金属矿采选业</span></p></td>\n<td>\n<p><span>3801.5</span></p></td>\n<td>\n<p><span>-10.2</span></p></td>\n<td>\n<p><span>3030.8</span></p></td>\n<td>\n<p><span>-10.1</span></p></td>\n<td>\n<p><span>404.5</span></p></td>\n<td>\n<p><span>-14.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　有色金属矿采选业</span></p></td>\n<td>\n<p><span>4663.1</span></p></td>\n<td>\n<p><span>21.4</span></p></td>\n<td>\n<p><span>2213.1</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1810.5</span></p></td>\n<td>\n<p><span>55.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　非金属矿采选业</span></p></td>\n<td>\n<p><span>2509.2</span></p></td>\n<td>\n<p><span>-16.6</span></p></td>\n<td>\n<p><span>1801.8</span></p></td>\n<td>\n<p><span>-15.2</span></p></td>\n<td>\n<p><span>235.9</span></p></td>\n<td>\n<p><span>-27.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　开采专业及辅助性活动</span></p></td>\n<td>\n<p><span>2017.9</span></p></td>\n<td>\n<p><span>-6.4</span></p></td>\n<td>\n<p><span>1868.5</span></p></td>\n<td>\n<p><span>-5.5</span></p></td>\n<td>\n<p><span>54.8</span></p></td>\n<td>\n<p><span>38.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　其他采矿业</span></p></td>\n<td>\n<p><span>2.7</span></p></td>\n<td>\n<p><span>3.8</span></p></td>\n<td>\n<p><span>1.9</span></p></td>\n<td>\n<p><span>0.0</span></p></td>\n<td>\n<p><span>0.3</span></p></td>\n<td>\n<p><span>0.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　农副食品加工业</span></p></td>\n<td>\n<p><span>47258.9</span></p></td>\n<td>\n<p><span>1.6</span></p></td>\n<td>\n<p><span>43946.0</span></p></td>\n<td>\n<p><span>2.0</span></p></td>\n<td>\n<p><span>859.7</span></p></td>\n<td>\n<p><span>-19.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　食品制造业</span></p></td>\n<td>\n<p><span>20101.5</span></p></td>\n<td>\n<p><span>3.8</span></p></td>\n<td>\n<p><span>15856.8</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>1452.2</span></p></td>\n<td>\n<p><span>-3.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　酒、饮料和精制茶制造业</span></p></td>\n<td>\n<p><span>11783.1</span></p></td>\n<td>\n<p><span>-7.4</span></p></td>\n<td>\n<p><span>7888.4</span></p></td>\n<td>\n<p><span>-5.9</span></p></td>\n<td>\n<p><span>2229.3</span></p></td>\n<td>\n<p><span>-15.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　烟草制品业</span></p></td>\n<td>\n<p><span>13680.6</span></p></td>\n<td>\n<p><span>0.5</span></p></td>\n<td>\n<p><span>3944.1</span></p></td>\n<td>\n<p><span>-0.5</span></p></td>\n<td>\n<p><span>1778.3</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　纺织业</span></p></td>\n<td>\n<p><span>19674.2</span></p></td>\n<td>\n<p><span>3.0</span></p></td>\n<td>\n<p><span>17480.6</span></p></td>\n<td>\n<p><span>2.7</span></p></td>\n<td>\n<p><span>542.7</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　纺织服装、服饰业</span></p></td>\n<td>\n<p><span>8880.8</span></p></td>\n<td>\n<p><span>-2.2</span></p></td>\n<td>\n<p><span>7473.0</span></p></td>\n<td>\n<p><span>-2.6</span></p></td>\n<td>\n<p><span>300.8</span></p></td>\n<td>\n<p><span>-11.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　皮革、毛皮、羽毛及其制品和制鞋业</span></p></td>\n<td>\n<p><span>5518.4</span></p></td>\n<td>\n<p><span>-6.6</span></p></td>\n<td>\n<p><span>4757.4</span></p></td>\n<td>\n<p><span>-6.5</span></p></td>\n<td>\n<p><span>239.3</span></p></td>\n<td>\n<p><span>-14.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　木材加工和木、竹、藤、棕、草制品业</span></p></td>\n<td>\n<p><span>5679.9</span></p></td>\n<td>\n<p><span>-14.3</span></p></td>\n<td>\n<p><span>5209.4</span></p></td>\n<td>\n<p><span>-14.0</span></p></td>\n<td>\n<p><span>90.8</span></p></td>\n<td>\n<p><span>-40.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　家具制造业</span></p></td>\n<td>\n<p><span>4771.2</span></p></td>\n<td>\n<p><span>-9.9</span></p></td>\n<td>\n<p><span>3956.5</span></p></td>\n<td>\n<p><span>-9.3</span></p></td>\n<td>\n<p><span>135.5</span></p></td>\n<td>\n<p><span>-41.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　造纸和纸制品业</span></p></td>\n<td>\n<p><span>12721.4</span></p></td>\n<td>\n<p><span>2.6</span></p></td>\n<td>\n<p><span>11250.1</span></p></td>\n<td>\n<p><span>2.8</span></p></td>\n<td>\n<p><span>318.8</span></p></td>\n<td>\n<p><span>-3.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　印刷和记录媒介复制业</span></p></td>\n<td>\n<p><span>5513.4</span></p></td>\n<td>\n<p><span>-0.1</span></p></td>\n<td>\n<p><span>4592.8</span></p></td>\n<td>\n<p><span>0.3</span></p></td>\n<td>\n<p><span>228.7</span></p></td>\n<td>\n<p><span>-12.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　文教、工美、体育和娱乐用品制造业</span></p></td>\n<td>\n<p><span>10550.9</span></p></td>\n<td>\n<p><span>-12.9</span></p></td>\n<td>\n<p><span>9212.7</span></p></td>\n<td>\n<p><span>-13.9</span></p></td>\n<td>\n<p><span>319.1</span></p></td>\n<td>\n<p><span>-24.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　石油、煤炭及其他燃料加工业</span></p></td>\n<td>\n<p><span>51580.3</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>43178.5</span></p></td>\n<td>\n<p><span>7.9</span></p></td>\n<td>\n<p><span>1173.4</span></p></td>\n<td>\n<p><span>（注</span><span>1</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>　化学原料和化学制品制造业</span></p></td>\n<td>\n<p><span>87253.0</span></p></td>\n<td>\n<p><span>9.9</span></p></td>\n<td>\n<p><span>74820.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td>\n<td>\n<p><span>4808.9</span></p></td>\n<td>\n<p><span>47.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药制造业</span></p></td>\n<td>\n<p><span>21099.3</span></p></td>\n<td>\n<p><span>-0.8</span></p></td>\n<td>\n<p><span>12205.8</span></p></td>\n<td>\n<p><span>0.7</span></p></td>\n<td>\n<p><span>2961.2</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　化学纤维制造业</span></p></td>\n<td>\n<p><span>9726.5</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>8782.7</span></p></td>\n<td>\n<p><span>2.0</span></p></td>\n<td>\n<p><span>404.7</span></p></td>\n<td>\n<p><span>69.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　橡胶和塑料制品业</span></p></td>\n<td>\n<p><span>28382.8</span></p></td>\n<td>\n<p><span>3.0</span></p></td>\n<td>\n<p><span>24023.0</span></p></td>\n<td>\n<p><span>3.3</span></p></td>\n<td>\n<p><span>1268.9</span></p></td>\n<td>\n<p><span>-10.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　非金属矿物制品业</span></p></td>\n<td>\n<p><span>35221.5</span></p></td>\n<td>\n<p><span>-10.8</span></p></td>\n<td>\n<p><span>30187.2</span></p></td>\n<td>\n<p><span>-10.3</span></p></td>\n<td>\n<p><span>728.9</span></p></td>\n<td>\n<p><span>-44.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　黑色金属冶炼和压延加工业</span></p></td>\n<td>\n<p><span>67954.6</span></p></td>\n<td>\n<p><span>-1.7</span></p></td>\n<td>\n<p><span>64896.1</span></p></td>\n<td>\n<p><span>-0.8</span></p></td>\n<td>\n<p><span>760.1</span></p></td>\n<td>\n<p><span>-25.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　有色金属冶炼和压延加工业</span></p></td>\n<td>\n<p><span>99687.7</span></p></td>\n<td>\n<p><span>15.2</span></p></td>\n<td>\n<p><span>92073.7</span></p></td>\n<td>\n<p><span>13.3</span></p></td>\n<td>\n<p><span>5286.2</span></p></td>\n<td>\n<p><span>62.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　金属制品业</span></p></td>\n<td>\n<p><span>43674.3</span></p></td>\n<td>\n<p><span>4.4</span></p></td>\n<td>\n<p><span>38762.5</span></p></td>\n<td>\n<p><span>4.8</span></p></td>\n<td>\n<p><span>1322.9</span></p></td>\n<td>\n<p><span>-8.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　通用设备制造业</span></p></td>\n<td>\n<p><span>48199.2</span></p></td>\n<td>\n<p><span>5.8</span></p></td>\n<td>\n<p><span>39020.9</span></p></td>\n<td>\n<p><span>5.8</span></p></td>\n<td>\n<p><span>3261.6</span></p></td>\n<td>\n<p><span>3.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　专用设备制造业</span></p></td>\n<td>\n<p><span>36085.8</span></p></td>\n<td>\n<p><span>6.5</span></p></td>\n<td>\n<p><span>28004.5</span></p></td>\n<td>\n<p><span>6.6</span></p></td>\n<td>\n<p><span>2470.6</span></p></td>\n<td>\n<p><span>-3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　汽车制造业</span></p></td>\n<td>\n<p><span>101270.1</span></p></td>\n<td>\n<p><span>1.1</span></p></td>\n<td>\n<p><span>90437.1</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>3142.1</span></p></td>\n<td>\n<p><span>-28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　铁路、船舶、航空航天和其他运输设备制造业</span></p></td>\n<td>\n<p><span>17307.7</span></p></td>\n<td>\n<p><span>11.6</span></p></td>\n<td>\n<p><span>14280.7</span></p></td>\n<td>\n<p><span>11.3</span></p></td>\n<td>\n<p><span>1390.7</span></p></td>\n<td>\n<p><span>11.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　电气机械和器材制造业</span></p></td>\n<td>\n<p><span>115165.0</span></p></td>\n<td>\n<p><span>11.2</span></p></td>\n<td>\n<p><span>99861.2</span></p></td>\n<td>\n<p><span>12.2</span></p></td>\n<td>\n<p><span>5120.8</span></p></td>\n<td>\n<p><span>-7.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　计算机、通信和其他电子设备制造业</span></p></td>\n<td>\n<p><span>188147.9</span></p></td>\n<td>\n<p><span>21.8</span></p></td>\n<td>\n<p><span>159396.0</span></p></td>\n<td>\n<p><span>18.5</span></p></td>\n<td>\n<p><span>12762.1</span></p></td>\n<td>\n<p><span>103.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　仪器仪表制造业</span></p></td>\n<td>\n<p><span>10604.9</span></p></td>\n<td>\n<p><span>7.9</span></p></td>\n<td>\n<p><span>7834.0</span></p></td>\n<td>\n<p><span>7.8</span></p></td>\n<td>\n<p><span>978.7</span></p></td>\n<td>\n<p><span>-1.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　其他制造业</span></p></td>\n<td>\n<p><span>1881.9</span></p></td>\n<td>\n<p><span>2.5</span></p></td>\n<td>\n<p><span>1531.8</span></p></td>\n<td>\n<p><span>2.0</span></p></td>\n<td>\n<p><span>100.3</span></p></td>\n<td>\n<p><span>-3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　废弃资源综合利用业</span></p></td>\n<td>\n<p><span>10783.2</span></p></td>\n<td>\n<p><span>-0.5</span></p></td>\n<td>\n<p><span>10184.6</span></p></td>\n<td>\n<p><span>-1.3</span></p></td>\n<td>\n<p><span>248.4</span></p></td>\n<td>\n<p><span>17.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　金属制品、机械和设备修理业</span></p></td>\n<td>\n<p><span>2739.3</span></p></td>\n<td>\n<p><span>9.9</span></p></td>\n<td>\n<p><span>2338.3</span></p></td>\n<td>\n<p><span>10.7</span></p></td>\n<td>\n<p><span>199.7</span></p></td>\n<td>\n<p><span>2.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　电力、热力生产和供应业</span></p></td>\n<td>\n<p><span>92029.3</span></p></td>\n<td>\n<p><span>0.3</span></p></td>\n<td>\n<p><span>83063.8</span></p></td>\n<td>\n<p><span>2.2</span></p></td>\n<td>\n<p><span>5419.5</span></p></td>\n<td>\n<p><span>-21.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　燃气生产和供应业</span></p></td>\n<td>\n<p><span>21218.5</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>19824.3</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>844.0</span></p></td>\n<td>\n<p><span>13.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　水的生产和供应业</span></p></td>\n<td>\n<p><span>4265.5</span></p></td>\n<td>\n<p><span>-0.9</span></p></td>\n<td>\n<p><span>3066.5</span></p></td>\n<td>\n<p><span>-0.5</span></p></td>\n<td>\n<p><span>418.5</span></p></td>\n<td>\n<p><span>-5.2</span></p></td></tr>\n<tr>\n<td colspan=\"7\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>石油、煤炭及其他燃料加工业上年同期为亏损，无法计算同比增速。</span></p>\n<p><span>2.</span><span>本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注</span></p><p><span>　　一、指标解释及相关说明</span></p><p><span>　　</span><span>1.</span><span>利润总额：指企业在生产经营过程中各种收入扣除各种耗费后的盈余，反映企业在报告期内实现的盈亏总额。</span></p><p><span>　　</span><span>2.</span><span>营业收入：指企业从事销售商品、提供劳务和让渡资产使用权等生产经营活动形成的经济利益流入。包括主营业务收入和其他业务收入。</span></p><p><span>　　</span><span>3.</span><span>营业成本：指企业从事销售商品、提供劳务和让渡资产使用权等生产经营活动发生的实际成本。包括主营业务成本和其他业务成本。营业成本应当与营业收入进行配比。</span></p><p><span>　　</span><span>4.</span><span>资产总计：指企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。</span></p><p><span>　　</span><span>5.</span><span>负债合计：指企业过去的交易或者事项形成的、预期会导致经济利益流出企业的现时义务。</span></p><p><span>　　</span><span>6.</span><span>所有者权益合计：指企业资产扣除负债后由所有者享有的剩余权益。</span></p><p><span>　　</span><span>7.</span><span>应收账款：指资产负债表日以摊余成本计量的，企业因销售商品、提供服务等经营活动应收取的款项。</span></p><p><span>　　</span><span>8.</span><span>产成品存货：指企业已经完成全部生产过程并验收入库，可以按照合同规定的条件送交订货单位，或者可以作为商品对外销售的产品；以及外购或委托加工完成验收入库用于销售的各种商品。</span></p><p><span>　　</span><span>9.</span><span>营业收入利润率</span><span>=</span><span>利润总额÷营业收入×</span><span>100%</span><span>，单位：</span><span>%</span><span>。</span></p><p><span>　　</span><span>10.</span><span>每百元营业收入中的成本</span><span>=</span><span>营业成本÷营业收入×</span><span>100</span><span>，单位：元。</span></p><p><span>　　</span><span>11.</span><span>每百元营业收入中的费用</span><span>=</span><span>（销售费用</span><span>+</span><span>管理费用</span><span>+</span><span>研发费用</span><span>+</span><span>财务费用）÷营业收入×</span><span>100</span><span>，单位：元。</span></p><p><span>　　</span><span>12.</span><span>每百元资产实现的营业收入</span><span>=</span><span>营业收入÷平均资产÷累计月数×</span><span>12</span><span>×</span><span>100</span><span>，单位：元。</span></p><p><span>　　</span><span>13.</span><span>人均营业收入</span><span>=</span><span>营业收入÷平均用工人数÷累计月数×</span><span>12</span><span>，单位：万元</span><span>/</span><span>人。</span></p><p><span>　　</span><span>14.</span><span>资产负债率</span><span>=</span><span>负债合计÷资产总计×</span><span>100%</span><span>，单位：</span><span>%</span><span>。</span></p><p><span>　　</span><span>15.</span><span>产成品存货周转天数</span><span>=360</span><span>×平均产成品存货÷营业成本×累计月数÷</span><span>12</span><span>，单位：天。</span></p><p><span>　　</span><span>16.</span><span>应收账款平均回收期</span><span>=360</span><span>×平均应收账款÷营业收入×累计月数÷</span><span>12</span><span>，单位：天。</span></p><p><span>　　</span><span>17.</span><span>在各表的利润总额同比增长栏中，标“注”的表示上年同期利润总额为负数（即亏损）或为</span><span>0.0</span><span>亿元；数值为正数的表明利润同比增长；数值在</span><span>0</span><span>至</span><span>-100%</span><span>之间（不含</span><span>0</span><span>）的表明利润同比下降；下降幅度超过</span><span>100%</span><span>的表明由上年同期盈利转为本期亏损；数值为</span><span>0</span><span>的表明利润与上年持平。</span></p><p><span>　　二、规模以上工业企业利润总额、营业收入等指标的增速均按可比口径计算。报告期数据与上年所公布的同指标数据之间有不可比因素，不能直接相比计算增速。其主要原因是：（一）根据统计制度，每年定期对规模以上工业企业调查范围进行调整。每年有部分企业达到规模标准纳入调查范围，也有部分企业因规模变小而退出调查范围，还有新建投产企业、破产、注（吊）销企业等变化。（二）加强统计执法，对统计执法检查中发现的不符合规模以上工业统计要求的企业进行了清理，对相关基数依规进行了修正。（三）加强数据质量管理，剔除跨地区、跨行业重复统计数据。</span></p><p><span>　　三、统计范围</span></p><p><span>　　规模以上工业企业，即年主营业务收入为</span><span>2000</span><span>万元及以上的工业法人单位。</span></p><p><span>　　四、调查方法</span></p><p><span>　　规模以上工业企业财务状况报表按月进行全面调查（</span><span>1</span><span>月份数据免报）。</span></p><p><span>　　五、行业分类标准</span></p><p><span>　　执行国民经济行业分类标准（</span><span>GB/T 4754-2017</span><span>）。</span></p>"
+  },
+  {
     "id": "aihot-20261226-bloomberg-markets-3ab109c9",
     "title": "哥伦比亚总统德拉埃斯普列利亚拟削减40%政府行政开支",
     "originalTitle": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
@@ -5026,38 +5366,6 @@
       "中东局势"
     ],
     "context": "沙特本土再遭胡塞武装导弹袭击并出现人员伤亡，中东地缘局势变化值得持续关注。"
-  },
-  {
-    "id": "aihot-20261227-stats-gov-cn-3646d9c2",
-    "title": "国家统计局：2026年1—11月全国规模以上工业企业利润增长14.8%",
-    "originalTitle": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
-    "summary": "国家统计局发布数据，2026年1—11月份全国规模以上工业企业利润增长14.8%。该数据为国家统计局官方核算结果，可用于跟踪工业企业盈利变化。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-27",
-    "fetchedAt": "2026-12-27T02:35:49.826Z",
-    "score": 83,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "金融与政策",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "宏观经济",
-      "工业企业利润"
-    ],
-    "context": "工业利润是观察企业盈利与宏观经济景气的核心官方指标，14.8%的累计增速对研判经济运行具有直接参考价值。",
-    "contentHtml": "<p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，全国规模以上工业企业实现利润总额</span><span>74548.5</span><span>亿元，同比增长</span><span>14.8%</span><span>（按可比口径计算，详见附注二）。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，规模以上工业企业中，国有控股企业实现利润总额</span><span>22676.9</span><span>亿元，同比增长</span><span>12.1%</span><span>；股份制企业实现利润总额</span><span>57958.6</span><span>亿元，增长</span><span>19.6%</span><span>；外商及港澳台投资企业实现利润总额</span><span>16289.6</span><span>亿元，增长</span><span>0.6%</span><span>；私营企业实现利润总额</span><span>19825.7</span><span>亿元，增长</span><span>8.8%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，采矿业实现利润总额</span><span>10981.2</span><span>亿元，同比增长</span><span>38.3%</span><span>；制造业实现利润总额</span><span>56885.4</span><span>亿元，增长</span><span>16.4%</span><span>；电力、热力、燃气及水生产和供应业实现利润总额</span><span>6682.0</span><span>亿元，下降</span><span>17.6%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，主要行业利润情况如下：计算机、通信和其他电子设备制造业利润同比增长</span><span>1.0</span><span>倍，有色金属冶炼和压延加工业增长</span><span>62.4%</span><span>，煤炭开采和洗选业增长</span><span>61.0%</span><span>，化学原料和化学制品制造业增长</span><span>47.2%</span><span>，石油和天然气开采业增长</span><span>24.3%</span><span>，纺织业增长</span><span>3.8%</span><span>，通用设备制造业增长</span><span>3.3%</span><span>，石油、煤炭及其他燃料加工业由亏转盈，专用设备制造业下降</span><span>3.1%</span><span>，电气机械和器材制造业下降</span><span>7.9%</span><span>，农副食品加工业下降</span><span>19.0%</span><span>，电力、热力生产和供应业下降</span><span>21.7%</span><span>，黑色金属冶炼和压延加工业下降</span><span>25.4%</span><span>，汽车制造业下降</span><span>28.5%</span><span>，非金属矿物制品业下降</span><span>44.5%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，规模以上工业企业实现营业收入</span><span>131.27</span><span>万亿元，同比增长</span><span>6.6%</span><span>；发生营业成本</span><span>111.69</span><span>万亿元，增长</span><span>6.2%</span><span>；营业收入利润率为</span><span>5.68%</span><span>，同比提高</span><span>0.41</span><span>个百分点。</span></p><p><span>　　</span><span>11</span><span>月末，规模以上工业企业资产总计</span><span>202.16</span><span>万亿元，同比增长</span><span>6.5%</span><span>；负债合计</span><span>118.52</span><span>万亿元，增长</span><span>7.1%</span><span>；所有者权益合计</span><span>83.64</span><span>万亿元，增长</span><span>5.5%</span><span>；资产负债率为</span><span>58.6%</span><span>，同比上升</span><span>0.3</span><span>个百分点。</span></p><p><span>　　</span><span>11</span><span>月末，规模以上工业企业应收账款</span><span>30.86</span><span>万亿元，同比增长</span><span>9.1%</span><span>；产成品存货</span><span>7.71</span><span>万亿元，增长</span><span>13.0%</span><span>。</span></p><p><span>　　</span><span>1</span><span>—</span><span>11</span><span>月份，规模以上工业企业每百元营业收入中的成本为</span><span>85.08</span><span>元，同比减少</span><span>0.36</span><span>元；每百元营业收入中的费用为</span><span>8.33</span><span>元，同比减少</span><span>0.16</span><span>元。</span></p><p><span>　　</span><span>11</span><span>月末，规模以上工业企业每百元资产实现的营业收入为</span><span>73.3</span><span>元，同比增加</span><span>0.4</span><span>元；人均营业收入为</span><span>196.1</span><span>万元，同比增加</span><span>12.9</span><span>万元；产成品存货周转天数为</span><span>21.3</span><span>天，同比增加</span><span>0.8</span><span>天；应收账款平均回收期为</span><span>72.2</span><span>天，同比增加</span><span>1.1</span><span>天。</span></p><p><span>　　</span><span>11</span><span>月份，规模以上工业企业利润同比增长</span><span>4.9%</span><span>。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787562476_ORIGIN.png\" width=\"549\" height=\"354\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787788362_ORIGIN.png\" width=\"554\" height=\"401\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787941016_ORIGIN.png\" width=\"549\" height=\"323\" alt=\"\"></p><p><span>表</span><span>1</span><span>　</span><span>2026</span><span>年</span><span>1-11</span><span>月份规模以上工业企业主要财务指标</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分　组</span></p></td>\n<td colspan=\"2\">\n<p><span>营业收入</span></p></td>\n<td colspan=\"2\">\n<p><span>营业成本</span></p></td>\n<td colspan=\"2\">\n<p><span>利润总额</span></p></td></tr>\n<tr>\n<td>\n<p><span>金额</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>同比增长</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>金额</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>同比增长</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>金额</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>同比增长</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>总计</span></p></td>\n<td>\n<p><span>1312665.9</span></p></td>\n<td>\n<p><span>6.6</span></p></td>\n<td>\n<p><span>1116861.9</span></p></td>\n<td>\n<p><span>6.2</span></p></td>\n<td>\n<p><span>74548.5</span></p></td>\n<td>\n<p><span>14.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：采矿业</span></p></td>\n<td>\n<p><span>52253.4</span></p></td>\n<td>\n<p><span>10.4</span></p></td>\n<td>\n<p><span>33520.6</span></p></td>\n<td>\n<p><span>2.8</span></p></td>\n<td>\n<p><span>10981.2</span></p></td>\n<td>\n<p><span>38.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　制造业</span></p></td>\n<td>\n<p><span>1142899.3</span></p></td>\n<td>\n<p><span>7.0</span></p></td>\n<td>\n<p><span>977386.6</span></p></td>\n<td>\n<p><span>6.7</span></p></td>\n<td>\n<p><span>56885.4</span></p></td>\n<td>\n<p><span>16.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　电力、热力、燃气及水生产和供应业</span></p></td>\n<td>\n<p><span>117513.2</span></p></td>\n<td>\n<p><span>1.2</span></p></td>\n<td>\n<p><span>105954.6</span></p></td>\n<td>\n<p><span>2.8</span></p></td>\n<td>\n<p><span>6682.0</span></p></td>\n<td>\n<p><span>-17.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：国有控股企业</span></p></td>\n<td>\n<p><span>360460.5</span></p></td>\n<td>\n<p><span>5.5</span></p></td>\n<td>\n<p><span>303743.6</span></p></td>\n<td>\n<p><span>5.0</span></p></td>\n<td>\n<p><span>22676.9</span></p></td>\n<td>\n<p><span>12.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：股份制企业</span></p></td>\n<td>\n<p><span>1067033.3</span></p></td>\n<td>\n<p><span>7.3</span></p></td>\n<td>\n<p><span>910632.5</span></p></td>\n<td>\n<p><span>6.7</span></p></td>\n<td>\n<p><span>57958.6</span></p></td>\n<td>\n<p><span>19.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　外商及港澳台投资企业</span></p></td>\n<td>\n<p><span>240450.4</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>201889.0</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>16289.6</span></p></td>\n<td>\n<p><span>0.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：私营企业</span></p></td>\n<td>\n<p><span>448005.5</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>384332.4</span></p></td>\n<td>\n<p><span>3.9</span></p></td>\n<td>\n<p><span>19825.7</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td colspan=\"7\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>经济类型分组之间存在交叉，故各经济类型企业数据之和大于总计。</span></p>\n<p><span>2.</span><span>本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>点击下载：</span><span><a href=\"https://www.stats.gov.cn/sj/zxfb/202612/P020261227313788333762.xlsx\" title=\"相关数据表\">相关数据表</a></span></p><p><span>表</span><span>2</span><span>　</span><span>2026</span><span>年</span><span>1-11</span><span>月份规模以上工业企业经济效益指标</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"3\">\n<p><span>分　组</span></p></td>\n<td>\n<p><span>营业收入</span></p>\n<p><span>利润率</span></p></td>\n<td>\n<p><span>每百元营业</span></p>\n<p><span>收入中的</span></p>\n<p><span>成本</span></p></td>\n<td>\n<p><span>每百元营业</span></p>\n<p><span>收入中的</span></p>\n<p><span>费用</span></p></td>\n<td>\n<p><span>每百元资产</span></p>\n<p><span>实现的</span></p>\n<p><span>营业收入</span></p></td>\n<td>\n<p><span>人均营业</span></p>\n<p><span>收入</span></p></td>\n<td>\n<p><span>资产负债率</span></p></td>\n<td>\n<p><span>产成品</span></p>\n<p><span>存货</span></p>\n<p><span>周转天数</span></p></td>\n<td>\n<p><span>应收账款</span></p>\n<p><span>平均回收期</span></p></td></tr>\n<tr>\n<td>\n<p><span>1-11月</span></p></td>\n<td>\n<p><span>1-11月</span></p></td>\n<td>\n<p><span>1-11月</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td>\n<td>\n<p><span>11月末</span></p></td></tr>\n<tr>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（元）</span></p></td>\n<td>\n<p><span>（元）</span></p></td>\n<td>\n<p><span>（元）</span></p></td>\n<td>\n<p><span>（万元</span><span>/</span><span>人）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（天）</span></p></td>\n<td>\n<p><span>（天）</span></p></td></tr>\n<tr>\n<td>\n<p><span>总计</span></p></td>\n<td>\n<p><span>5.68</span></p></td>\n<td>\n<p><span>85.08</span></p></td>\n<td>\n<p><span>8.33</span></p></td>\n<td>\n<p><span>73.3</span></p></td>\n<td>\n<p><span>196.1</span></p></td>\n<td>\n<p><span>58.6</span></p></td>\n<td>\n<p><span>21.3</span></p></td>\n<td>\n<p><span>72.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：采矿业</span></p></td>\n<td>\n<p><span>21.02</span></p></td>\n<td>\n<p><span>64.15</span></p></td>\n<td>\n<p><span>9.53</span></p></td>\n<td>\n<p><span>37.8</span></p></td>\n<td>\n<p><span>150.0</span></p></td>\n<td>\n<p><span>56.6</span></p></td>\n<td>\n<p><span>15.5</span></p></td>\n<td>\n<p><span>53.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　制造业</span></p></td>\n<td>\n<p><span>4.98</span></p></td>\n<td>\n<p><span>85.52</span></p></td>\n<td>\n<p><span>8.61</span></p></td>\n<td>\n<p><span>86.1</span></p></td>\n<td>\n<p><span>189.3</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>23.6</span></p></td>\n<td>\n<p><span>74.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　电力、热力、燃气及水生产和供应业</span></p></td>\n<td>\n<p><span>5.69</span></p></td>\n<td>\n<p><span>90.16</span></p></td>\n<td>\n<p><span>5.12</span></p></td>\n<td>\n<p><span>36.3</span></p></td>\n<td>\n<p><span>384.6</span></p></td>\n<td>\n<p><span>60.7</span></p></td>\n<td>\n<p><span>1.4</span></p></td>\n<td>\n<p><span>59.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：国有控股企业</span></p></td>\n<td>\n<p><span>6.29</span></p></td>\n<td>\n<p><span>84.27</span></p></td>\n<td>\n<p><span>5.99</span></p></td>\n<td>\n<p><span>54.3</span></p></td>\n<td>\n<p><span>333.0</span></p></td>\n<td>\n<p><span>57.9</span></p></td>\n<td>\n<p><span>12.7</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：股份制企业</span></p></td>\n<td>\n<p><span>5.43</span></p></td>\n<td>\n<p><span>85.34</span></p></td>\n<td>\n<p><span>8.11</span></p></td>\n<td>\n<p><span>72.0</span></p></td>\n<td>\n<p><span>195.4</span></p></td>\n<td>\n<p><span>59.6</span></p></td>\n<td>\n<p><span>21.5</span></p></td>\n<td>\n<p><span>69.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　外商及港澳台投资企业</span></p></td>\n<td>\n<p><span>6.77</span></p></td>\n<td>\n<p><span>83.96</span></p></td>\n<td>\n<p><span>9.31</span></p></td>\n<td>\n<p><span>79.9</span></p></td>\n<td>\n<p><span>203.1</span></p></td>\n<td>\n<p><span>53.6</span></p></td>\n<td>\n<p><span>20.0</span></p></td>\n<td>\n<p><span>82.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>其中：私营企业</span></p></td>\n<td>\n<p><span>4.43</span></p></td>\n<td>\n<p><span>85.79</span></p></td>\n<td>\n<p><span>9.85</span></p></td>\n<td>\n<p><span>90.6</span></p></td>\n<td>\n<p><span>141.2</span></p></td>\n<td>\n<p><span>59.9</span></p></td>\n<td>\n<p><span>27.1</span></p></td>\n<td>\n<p><span>76.8</span></p></td></tr></tbody></table><p><span>表</span><span>3</span><span>　</span><span>2026</span><span>年</span><span>1-11</span><span>月份规模以上工业企业主要财务指标（分行业）</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"3\">\n<p><span>行　业</span></p></td>\n<td colspan=\"2\">\n<p><span>营业收入</span></p></td>\n<td colspan=\"2\">\n<p><span>营业成本</span></p></td>\n<td colspan=\"2\">\n<p><span>利润总额</span></p></td></tr>\n<tr>\n<td>\n<p><span>金额</span></p></td>\n<td>\n<p><span>同比增长</span></p></td>\n<td>\n<p><span>金额</span></p></td>\n<td>\n<p><span>同比增长</span></p></td>\n<td>\n<p><span>金额</span></p></td>\n<td>\n<p><span>同比增长</span></p></td></tr>\n<tr>\n<td>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>总计</span></p></td>\n<td>\n<p><span>1312665.9</span></p></td>\n<td>\n<p><span>6.6</span></p></td>\n<td>\n<p><span>1116861.9</span></p></td>\n<td>\n<p><span>6.2</span></p></td>\n<td>\n<p><span>74548.5</span></p></td>\n<td>\n<p><span>14.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　煤炭开采和洗选业</span></p></td>\n<td>\n<p><span>26854.5</span></p></td>\n<td>\n<p><span>13.6</span></p></td>\n<td>\n<p><span>17986.5</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>4808.3</span></p></td>\n<td>\n<p><span>61.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　石油和天然气开采业</span></p></td>\n<td>\n<p><span>12404.4</span></p></td>\n<td>\n<p><span>18.7</span></p></td>\n<td>\n<p><span>6617.9</span></p></td>\n<td>\n<p><span>11.4</span></p></td>\n<td>\n<p><span>3666.9</span></p></td>\n<td>\n<p><span>24.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　黑色金属矿采选业</span></p></td>\n<td>\n<p><span>3801.5</span></p></td>\n<td>\n<p><span>-10.2</span></p></td>\n<td>\n<p><span>3030.8</span></p></td>\n<td>\n<p><span>-10.1</span></p></td>\n<td>\n<p><span>404.5</span></p></td>\n<td>\n<p><span>-14.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　有色金属矿采选业</span></p></td>\n<td>\n<p><span>4663.1</span></p></td>\n<td>\n<p><span>21.4</span></p></td>\n<td>\n<p><span>2213.1</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>1810.5</span></p></td>\n<td>\n<p><span>55.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　非金属矿采选业</span></p></td>\n<td>\n<p><span>2509.2</span></p></td>\n<td>\n<p><span>-16.6</span></p></td>\n<td>\n<p><span>1801.8</span></p></td>\n<td>\n<p><span>-15.2</span></p></td>\n<td>\n<p><span>235.9</span></p></td>\n<td>\n<p><span>-27.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　开采专业及辅助性活动</span></p></td>\n<td>\n<p><span>2017.9</span></p></td>\n<td>\n<p><span>-6.4</span></p></td>\n<td>\n<p><span>1868.5</span></p></td>\n<td>\n<p><span>-5.5</span></p></td>\n<td>\n<p><span>54.8</span></p></td>\n<td>\n<p><span>38.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　其他采矿业</span></p></td>\n<td>\n<p><span>2.7</span></p></td>\n<td>\n<p><span>3.8</span></p></td>\n<td>\n<p><span>1.9</span></p></td>\n<td>\n<p><span>0.0</span></p></td>\n<td>\n<p><span>0.3</span></p></td>\n<td>\n<p><span>0.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　农副食品加工业</span></p></td>\n<td>\n<p><span>47258.9</span></p></td>\n<td>\n<p><span>1.6</span></p></td>\n<td>\n<p><span>43946.0</span></p></td>\n<td>\n<p><span>2.0</span></p></td>\n<td>\n<p><span>859.7</span></p></td>\n<td>\n<p><span>-19.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　食品制造业</span></p></td>\n<td>\n<p><span>20101.5</span></p></td>\n<td>\n<p><span>3.8</span></p></td>\n<td>\n<p><span>15856.8</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>1452.2</span></p></td>\n<td>\n<p><span>-3.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　酒、饮料和精制茶制造业</span></p></td>\n<td>\n<p><span>11783.1</span></p></td>\n<td>\n<p><span>-7.4</span></p></td>\n<td>\n<p><span>7888.4</span></p></td>\n<td>\n<p><span>-5.9</span></p></td>\n<td>\n<p><span>2229.3</span></p></td>\n<td>\n<p><span>-15.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　烟草制品业</span></p></td>\n<td>\n<p><span>13680.6</span></p></td>\n<td>\n<p><span>0.5</span></p></td>\n<td>\n<p><span>3944.1</span></p></td>\n<td>\n<p><span>-0.5</span></p></td>\n<td>\n<p><span>1778.3</span></p></td>\n<td>\n<p><span>0.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　纺织业</span></p></td>\n<td>\n<p><span>19674.2</span></p></td>\n<td>\n<p><span>3.0</span></p></td>\n<td>\n<p><span>17480.6</span></p></td>\n<td>\n<p><span>2.7</span></p></td>\n<td>\n<p><span>542.7</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　纺织服装、服饰业</span></p></td>\n<td>\n<p><span>8880.8</span></p></td>\n<td>\n<p><span>-2.2</span></p></td>\n<td>\n<p><span>7473.0</span></p></td>\n<td>\n<p><span>-2.6</span></p></td>\n<td>\n<p><span>300.8</span></p></td>\n<td>\n<p><span>-11.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　皮革、毛皮、羽毛及其制品和制鞋业</span></p></td>\n<td>\n<p><span>5518.4</span></p></td>\n<td>\n<p><span>-6.6</span></p></td>\n<td>\n<p><span>4757.4</span></p></td>\n<td>\n<p><span>-6.5</span></p></td>\n<td>\n<p><span>239.3</span></p></td>\n<td>\n<p><span>-14.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　木材加工和木、竹、藤、棕、草制品业</span></p></td>\n<td>\n<p><span>5679.9</span></p></td>\n<td>\n<p><span>-14.3</span></p></td>\n<td>\n<p><span>5209.4</span></p></td>\n<td>\n<p><span>-14.0</span></p></td>\n<td>\n<p><span>90.8</span></p></td>\n<td>\n<p><span>-40.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　家具制造业</span></p></td>\n<td>\n<p><span>4771.2</span></p></td>\n<td>\n<p><span>-9.9</span></p></td>\n<td>\n<p><span>3956.5</span></p></td>\n<td>\n<p><span>-9.3</span></p></td>\n<td>\n<p><span>135.5</span></p></td>\n<td>\n<p><span>-41.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　造纸和纸制品业</span></p></td>\n<td>\n<p><span>12721.4</span></p></td>\n<td>\n<p><span>2.6</span></p></td>\n<td>\n<p><span>11250.1</span></p></td>\n<td>\n<p><span>2.8</span></p></td>\n<td>\n<p><span>318.8</span></p></td>\n<td>\n<p><span>-3.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　印刷和记录媒介复制业</span></p></td>\n<td>\n<p><span>5513.4</span></p></td>\n<td>\n<p><span>-0.1</span></p></td>\n<td>\n<p><span>4592.8</span></p></td>\n<td>\n<p><span>0.3</span></p></td>\n<td>\n<p><span>228.7</span></p></td>\n<td>\n<p><span>-12.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　文教、工美、体育和娱乐用品制造业</span></p></td>\n<td>\n<p><span>10550.9</span></p></td>\n<td>\n<p><span>-12.9</span></p></td>\n<td>\n<p><span>9212.7</span></p></td>\n<td>\n<p><span>-13.9</span></p></td>\n<td>\n<p><span>319.1</span></p></td>\n<td>\n<p><span>-24.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　石油、煤炭及其他燃料加工业</span></p></td>\n<td>\n<p><span>51580.3</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>43178.5</span></p></td>\n<td>\n<p><span>7.9</span></p></td>\n<td>\n<p><span>1173.4</span></p></td>\n<td>\n<p><span>（注</span><span>1</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>　化学原料和化学制品制造业</span></p></td>\n<td>\n<p><span>87253.0</span></p></td>\n<td>\n<p><span>9.9</span></p></td>\n<td>\n<p><span>74820.4</span></p></td>\n<td>\n<p><span>8.6</span></p></td>\n<td>\n<p><span>4808.9</span></p></td>\n<td>\n<p><span>47.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药制造业</span></p></td>\n<td>\n<p><span>21099.3</span></p></td>\n<td>\n<p><span>-0.8</span></p></td>\n<td>\n<p><span>12205.8</span></p></td>\n<td>\n<p><span>0.7</span></p></td>\n<td>\n<p><span>2961.2</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　化学纤维制造业</span></p></td>\n<td>\n<p><span>9726.5</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>8782.7</span></p></td>\n<td>\n<p><span>2.0</span></p></td>\n<td>\n<p><span>404.7</span></p></td>\n<td>\n<p><span>69.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　橡胶和塑料制品业</span></p></td>\n<td>\n<p><span>28382.8</span></p></td>\n<td>\n<p><span>3.0</span></p></td>\n<td>\n<p><span>24023.0</span></p></td>\n<td>\n<p><span>3.3</span></p></td>\n<td>\n<p><span>1268.9</span></p></td>\n<td>\n<p><span>-10.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　非金属矿物制品业</span></p></td>\n<td>\n<p><span>35221.5</span></p></td>\n<td>\n<p><span>-10.8</span></p></td>\n<td>\n<p><span>30187.2</span></p></td>\n<td>\n<p><span>-10.3</span></p></td>\n<td>\n<p><span>728.9</span></p></td>\n<td>\n<p><span>-44.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　黑色金属冶炼和压延加工业</span></p></td>\n<td>\n<p><span>67954.6</span></p></td>\n<td>\n<p><span>-1.7</span></p></td>\n<td>\n<p><span>64896.1</span></p></td>\n<td>\n<p><span>-0.8</span></p></td>\n<td>\n<p><span>760.1</span></p></td>\n<td>\n<p><span>-25.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　有色金属冶炼和压延加工业</span></p></td>\n<td>\n<p><span>99687.7</span></p></td>\n<td>\n<p><span>15.2</span></p></td>\n<td>\n<p><span>92073.7</span></p></td>\n<td>\n<p><span>13.3</span></p></td>\n<td>\n<p><span>5286.2</span></p></td>\n<td>\n<p><span>62.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　金属制品业</span></p></td>\n<td>\n<p><span>43674.3</span></p></td>\n<td>\n<p><span>4.4</span></p></td>\n<td>\n<p><span>38762.5</span></p></td>\n<td>\n<p><span>4.8</span></p></td>\n<td>\n<p><span>1322.9</span></p></td>\n<td>\n<p><span>-8.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　通用设备制造业</span></p></td>\n<td>\n<p><span>48199.2</span></p></td>\n<td>\n<p><span>5.8</span></p></td>\n<td>\n<p><span>39020.9</span></p></td>\n<td>\n<p><span>5.8</span></p></td>\n<td>\n<p><span>3261.6</span></p></td>\n<td>\n<p><span>3.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　专用设备制造业</span></p></td>\n<td>\n<p><span>36085.8</span></p></td>\n<td>\n<p><span>6.5</span></p></td>\n<td>\n<p><span>28004.5</span></p></td>\n<td>\n<p><span>6.6</span></p></td>\n<td>\n<p><span>2470.6</span></p></td>\n<td>\n<p><span>-3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　汽车制造业</span></p></td>\n<td>\n<p><span>101270.1</span></p></td>\n<td>\n<p><span>1.1</span></p></td>\n<td>\n<p><span>90437.1</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>3142.1</span></p></td>\n<td>\n<p><span>-28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　铁路、船舶、航空航天和其他运输设备制造业</span></p></td>\n<td>\n<p><span>17307.7</span></p></td>\n<td>\n<p><span>11.6</span></p></td>\n<td>\n<p><span>14280.7</span></p></td>\n<td>\n<p><span>11.3</span></p></td>\n<td>\n<p><span>1390.7</span></p></td>\n<td>\n<p><span>11.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　电气机械和器材制造业</span></p></td>\n<td>\n<p><span>115165.0</span></p></td>\n<td>\n<p><span>11.2</span></p></td>\n<td>\n<p><span>99861.2</span></p></td>\n<td>\n<p><span>12.2</span></p></td>\n<td>\n<p><span>5120.8</span></p></td>\n<td>\n<p><span>-7.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　计算机、通信和其他电子设备制造业</span></p></td>\n<td>\n<p><span>188147.9</span></p></td>\n<td>\n<p><span>21.8</span></p></td>\n<td>\n<p><span>159396.0</span></p></td>\n<td>\n<p><span>18.5</span></p></td>\n<td>\n<p><span>12762.1</span></p></td>\n<td>\n<p><span>103.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　仪器仪表制造业</span></p></td>\n<td>\n<p><span>10604.9</span></p></td>\n<td>\n<p><span>7.9</span></p></td>\n<td>\n<p><span>7834.0</span></p></td>\n<td>\n<p><span>7.8</span></p></td>\n<td>\n<p><span>978.7</span></p></td>\n<td>\n<p><span>-1.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　其他制造业</span></p></td>\n<td>\n<p><span>1881.9</span></p></td>\n<td>\n<p><span>2.5</span></p></td>\n<td>\n<p><span>1531.8</span></p></td>\n<td>\n<p><span>2.0</span></p></td>\n<td>\n<p><span>100.3</span></p></td>\n<td>\n<p><span>-3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　废弃资源综合利用业</span></p></td>\n<td>\n<p><span>10783.2</span></p></td>\n<td>\n<p><span>-0.5</span></p></td>\n<td>\n<p><span>10184.6</span></p></td>\n<td>\n<p><span>-1.3</span></p></td>\n<td>\n<p><span>248.4</span></p></td>\n<td>\n<p><span>17.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　金属制品、机械和设备修理业</span></p></td>\n<td>\n<p><span>2739.3</span></p></td>\n<td>\n<p><span>9.9</span></p></td>\n<td>\n<p><span>2338.3</span></p></td>\n<td>\n<p><span>10.7</span></p></td>\n<td>\n<p><span>199.7</span></p></td>\n<td>\n<p><span>2.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　电力、热力生产和供应业</span></p></td>\n<td>\n<p><span>92029.3</span></p></td>\n<td>\n<p><span>0.3</span></p></td>\n<td>\n<p><span>83063.8</span></p></td>\n<td>\n<p><span>2.2</span></p></td>\n<td>\n<p><span>5419.5</span></p></td>\n<td>\n<p><span>-21.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　燃气生产和供应业</span></p></td>\n<td>\n<p><span>21218.5</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>19824.3</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>844.0</span></p></td>\n<td>\n<p><span>13.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　水的生产和供应业</span></p></td>\n<td>\n<p><span>4265.5</span></p></td>\n<td>\n<p><span>-0.9</span></p></td>\n<td>\n<p><span>3066.5</span></p></td>\n<td>\n<p><span>-0.5</span></p></td>\n<td>\n<p><span>418.5</span></p></td>\n<td>\n<p><span>-5.2</span></p></td></tr>\n<tr>\n<td colspan=\"7\">\n<p><span>注：</span></p>\n<p><span>1.</span><span>石油、煤炭及其他燃料加工业上年同期为亏损，无法计算同比增速。</span></p>\n<p><span>2.</span><span>本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注</span></p><p><span>　　一、指标解释及相关说明</span></p><p><span>　　</span><span>1.</span><span>利润总额：指企业在生产经营过程中各种收入扣除各种耗费后的盈余，反映企业在报告期内实现的盈亏总额。</span></p><p><span>　　</span><span>2.</span><span>营业收入：指企业从事销售商品、提供劳务和让渡资产使用权等生产经营活动形成的经济利益流入。包括主营业务收入和其他业务收入。</span></p><p><span>　　</span><span>3.</span><span>营业成本：指企业从事销售商品、提供劳务和让渡资产使用权等生产经营活动发生的实际成本。包括主营业务成本和其他业务成本。营业成本应当与营业收入进行配比。</span></p><p><span>　　</span><span>4.</span><span>资产总计：指企业过去的交易或者事项形成的、由企业拥有或者控制的、预期会给企业带来经济利益的资源。</span></p><p><span>　　</span><span>5.</span><span>负债合计：指企业过去的交易或者事项形成的、预期会导致经济利益流出企业的现时义务。</span></p><p><span>　　</span><span>6.</span><span>所有者权益合计：指企业资产扣除负债后由所有者享有的剩余权益。</span></p><p><span>　　</span><span>7.</span><span>应收账款：指资产负债表日以摊余成本计量的，企业因销售商品、提供服务等经营活动应收取的款项。</span></p><p><span>　　</span><span>8.</span><span>产成品存货：指企业已经完成全部生产过程并验收入库，可以按照合同规定的条件送交订货单位，或者可以作为商品对外销售的产品；以及外购或委托加工完成验收入库用于销售的各种商品。</span></p><p><span>　　</span><span>9.</span><span>营业收入利润率</span><span>=</span><span>利润总额÷营业收入×</span><span>100%</span><span>，单位：</span><span>%</span><span>。</span></p><p><span>　　</span><span>10.</span><span>每百元营业收入中的成本</span><span>=</span><span>营业成本÷营业收入×</span><span>100</span><span>，单位：元。</span></p><p><span>　　</span><span>11.</span><span>每百元营业收入中的费用</span><span>=</span><span>（销售费用</span><span>+</span><span>管理费用</span><span>+</span><span>研发费用</span><span>+</span><span>财务费用）÷营业收入×</span><span>100</span><span>，单位：元。</span></p><p><span>　　</span><span>12.</span><span>每百元资产实现的营业收入</span><span>=</span><span>营业收入÷平均资产÷累计月数×</span><span>12</span><span>×</span><span>100</span><span>，单位：元。</span></p><p><span>　　</span><span>13.</span><span>人均营业收入</span><span>=</span><span>营业收入÷平均用工人数÷累计月数×</span><span>12</span><span>，单位：万元</span><span>/</span><span>人。</span></p><p><span>　　</span><span>14.</span><span>资产负债率</span><span>=</span><span>负债合计÷资产总计×</span><span>100%</span><span>，单位：</span><span>%</span><span>。</span></p><p><span>　　</span><span>15.</span><span>产成品存货周转天数</span><span>=360</span><span>×平均产成品存货÷营业成本×累计月数÷</span><span>12</span><span>，单位：天。</span></p><p><span>　　</span><span>16.</span><span>应收账款平均回收期</span><span>=360</span><span>×平均应收账款÷营业收入×累计月数÷</span><span>12</span><span>，单位：天。</span></p><p><span>　　</span><span>17.</span><span>在各表的利润总额同比增长栏中，标“注”的表示上年同期利润总额为负数（即亏损）或为</span><span>0.0</span><span>亿元；数值为正数的表明利润同比增长；数值在</span><span>0</span><span>至</span><span>-100%</span><span>之间（不含</span><span>0</span><span>）的表明利润同比下降；下降幅度超过</span><span>100%</span><span>的表明由上年同期盈利转为本期亏损；数值为</span><span>0</span><span>的表明利润与上年持平。</span></p><p><span>　　二、规模以上工业企业利润总额、营业收入等指标的增速均按可比口径计算。报告期数据与上年所公布的同指标数据之间有不可比因素，不能直接相比计算增速。其主要原因是：（一）根据统计制度，每年定期对规模以上工业企业调查范围进行调整。每年有部分企业达到规模标准纳入调查范围，也有部分企业因规模变小而退出调查范围，还有新建投产企业、破产、注（吊）销企业等变化。（二）加强统计执法，对统计执法检查中发现的不符合规模以上工业统计要求的企业进行了清理，对相关基数依规进行了修正。（三）加强数据质量管理，剔除跨地区、跨行业重复统计数据。</span></p><p><span>　　三、统计范围</span></p><p><span>　　规模以上工业企业，即年主营业务收入为</span><span>2000</span><span>万元及以上的工业法人单位。</span></p><p><span>　　四、调查方法</span></p><p><span>　　规模以上工业企业财务状况报表按月进行全面调查（</span><span>1</span><span>月份数据免报）。</span></p><p><span>　　五、行业分类标准</span></p><p><span>　　执行国民经济行业分类标准（</span><span>GB/T 4754-2017</span><span>）。</span></p>"
   },
   {
     "id": "aihot-20261226-bloomberg-markets-be68f2ca",
@@ -15880,332 +16188,5 @@
       "科技巨头"
     ],
     "context": "合同细节曝光为观察科技平台与新闻媒体之间内容授权交易的规模提供了具体参照。"
-  },
-  {
-    "id": "aihot-20261225-wscn-global-5b533fb8",
-    "title": "伊朗警告美国：若再袭击将摧毁美在中东AI数据中心，军舰是潜在目标",
-    "originalTitle": "伊朗警告美国：若再袭将摧毁美在中东AI数据中心，军舰是潜在目标",
-    "author": "杨宸",
-    "summary": "伊朗警告美国，若美方再次发动袭击，伊朗将摧毁美国在中东的AI数据中心，美军军舰也是潜在打击目标。此次威胁将AI基础设施与军事目标并列列入报复范围。",
-    "url": "https://wallstreetcn.com/articles/3788955",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-25T21:48:15.000Z",
-    "fetchedAt": "2026-12-25T22:21:30.210Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "全球宏观",
-      "地缘政治",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "伊朗",
-      "美国",
-      "AI数据中心",
-      "地缘政治"
-    ],
-    "context": "此前遭袭背景下，伊朗明确把AI数据中心列为报复对象，凸显中东地缘风险向科技基础设施外溢。"
-  },
-  {
-    "id": "aihot-20261225-eastmoney-724-611cfa3b",
-    "title": "德国梅前州暴发禽流感 一大型肉鸡养殖场扑杀约25万只家禽",
-    "originalTitle": "德国梅前州暴发禽流感 扑杀约25万只家禽",
-    "summary": "当地时间12月25日，据总台记者获悉，因暴发禽流感疫情，德国东北部梅克伦堡-前波美拉尼亚州（梅前州）一家大型肉鸡养殖场扑杀约25万只家禽。该消息为海外禽流感疫情动态的常规通报，暂未披露更多影响细节。",
-    "url": "https://finance.eastmoney.com/a/202612263964709244.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-25T21:45:06.000Z",
-    "fetchedAt": "2026-12-25T22:21:30.210Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际动态",
-      "农业养殖",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "禽流感",
-      "德国",
-      "家禽养殖",
-      "海外快讯"
-    ],
-    "context": "海外禽流感疫情进展与国内禽养殖产业链引种预期相关，常受A股禽链板块关注。"
-  },
-  {
-    "id": "aihot-20261225-sina-finance-9f1f8cb6",
-    "title": "京冀首条跨省域地铁北京地铁22号线正式通车",
-    "originalTitle": "京冀首条跨省域地铁正式通车",
-    "summary": "12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约78公里，共设车站20座，有效串联北京CBD核心区与北京城市副中心。",
-    "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcer6100420.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-25T21:35:00.000Z",
-    "fetchedAt": "2026-12-25T23:26:53.956Z",
-    "score": 79,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国内财经",
-      "基础设施",
-      "区域发展",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "北京地铁22号线",
-      "跨省域地铁",
-      "基础设施",
-      "京津冀"
-    ],
-    "context": "跨省域地铁打通京冀通勤通道，是京津冀交通一体化的重要基础设施进展。",
-    "contentHtml": "<p><img src=\"https://n.sinaimg.cn/sinakd20261226s/393/w1000h1793/20261226/1d44-6081a60075747dda6ba6033964b46268.jpg\"><span></span></p><p>12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约78公里，共设车站20座，有效串联北京CBD核心区、北京城市副中心、河北燕郊及北京平谷新城等重点功能区。</p><p>北京地铁22号线采用市域D型列车，最高时速160公里，满载可容纳乘客2600余人。乘客从河北燕郊至北京城市副中心约11分钟，至北京CBD核心区约37分钟，跨省通勤从长途奔波迈向高效便捷。</p><p>作为“轨道上的京津冀”标志性工程，北京地铁22号线常态化运营，对于助力北京非首都功能疏解、区域产业协作和文旅融合具有重要意义。随着新线开通，北京轨道交通运营里程达1357公里，位居全国首位。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：江钰涵 </p>",
-    "author": "澎湃新闻"
-  },
-  {
-    "id": "aihot-20261225-hacker-news-top-8c8be00d",
-    "title": "High Caffeine Content 博客刊文《End of an Era》，登 Hacker News 热榜",
-    "originalTitle": "End of an Era",
-    "author": "czottmann",
-    "summary": "High Caffeine Content 博客发布题为《End of an Era》（一个时代的终结）的文章，引发 Hacker News 社区热议。该文登上热榜并获得 335 分与 285 条评论。文章具体讨论对象未在源摘要中展开，内容指向暂不明确。",
-    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-25T21:29:57.000Z",
-    "fetchedAt": "2026-12-26T08:24:48.960Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Hacker News",
-      "博客"
-    ],
-    "context": "热度较高但正文细节缺失，无法确认其讨论的主体与事件，需核实后再判断价值。"
-  },
-  {
-    "id": "aihot-20261225-gnews-ashare-09173095",
-    "title": "沪深两市成交额突破1万亿元 物理AI概念股全线下挫",
-    "originalTitle": "快讯：沪深两市成交额突破1万亿 物理AI概念股全线下挫 - 新浪财经_金融信息服务商",
-    "summary": "沪深两市成交额突破1万亿元，物理AI概念股全线下挫。该快讯由新浪财经发布，为当日A股市场的行情播报。",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRG1sdkJ5MTgyemJTZHc3eEdRWlJ1djdCbENHWEc0LXk0X241bTN1YTFHa2JjNHBRaTREaC0yZ3p1V21WbkxvblBIVWlZUUxyZ2hITGtLWFZlM0lqTzRIbHNMMndTV1hiWDdZOXVhTjFFX2hZcXBRMzhIUHZIU1RDaQ?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-25T21:24:01.000Z",
-    "fetchedAt": "2026-12-25T23:10:15.472Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场行情",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "成交额",
-      "物理AI",
-      "市场快讯"
-    ],
-    "context": "万亿成交额反映市场交投热度，物理AI板块同步回调是当日A股值得留意的结构性变化。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQRG1sdkJ5MTgyemJTZHc3eEdRWlJ1djdCbENHWEc0LXk0X241bTN1YTFHa2JjNHBRaTREaC0yZ3p1V21WbkxvblBIVWlZUUxyZ2hITGtLWFZlM0lqTzRIbHNMMndTV1hiWDdZOXVhTjFFX2hZcXBRMzhIUHZIU1RDaQ?oc=5\" target=\"_blank\">快讯：沪深两市成交额突破1万亿 物理AI概念股全线下挫</a>  <font color=\"#6f6f6f\">新浪财经_金融信息服务商</font></p>"
-  },
-  {
-    "id": "aihot-20261225-gnews-ashare-bcc6e245",
-    "title": "N羲禾上市首日突破300元 单签最高浮盈近12万",
-    "originalTitle": "单签最高浮盈近12万！N羲禾首日突破300元 年内沪深新股23%成百元股 - 东方财富",
-    "summary": "N羲禾上市首日股价突破300元，单签最高浮盈接近12万元。年内沪深两市已有23%的新股股价站上百元，新股高价化与打新收益表现成为市场关注点。",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yV0xkeFN4TWd1RU9mVTMwNW5GQzh4NWY1REc5RUtTYkRvZHg1ZkczaGs5TGlpMjhlTXFSQ1FlOGVBT3lsRkZDYnhad0pRN1UweV93SzdwSWwxVEtfdGRxRE1IZlNNdw?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-25T21:18:10.000Z",
-    "fetchedAt": "2026-12-25T23:10:15.472Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "IPO",
-      "市场动态",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "新股",
-      "N羲禾",
-      "打新收益"
-    ],
-    "context": "年内沪深新股百元股占比达23%，新股定价与首日表现是观察A股IPO热度的重要窗口。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yV0xkeFN4TWd1RU9mVTMwNW5GQzh4NWY1REc5RUtTYkRvZHg1ZkczaGs5TGlpMjhlTXFSQ1FlOGVBT3lsRkZDYnhad0pRN1UweV93SzdwSWwxVEtfdGRxRE1IZlNNdw?oc=5\" target=\"_blank\">单签最高浮盈近12万！N羲禾首日突破300元 年内沪深新股23%成百元股</a>  <font color=\"#6f6f6f\">东方财富</font></p>"
-  },
-  {
-    "id": "aihot-20261225-eastmoney-724-07ef6edd",
-    "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
-    "summary": "伊朗军队海军通报，当地时间25日21时40分至22时45分，两艘油轮在霍尔木兹海峡以东海域起火。起火原因及船上人员情况暂未有进一步信息。",
-    "url": "https://finance.eastmoney.com/a/202612263964708180.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-25T21:06:06.000Z",
-    "fetchedAt": "2026-12-25T21:17:17.996Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "原油市场",
-      "国际快讯",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "伊朗",
-      "霍尔木兹海峡",
-      "油轮",
-      "原油"
-    ],
-    "context": "霍尔木兹海峡是全球原油运输咽喉要道，油轮起火事件可能影响原油市场情绪。"
-  },
-  {
-    "id": "aihot-20261225-wscn-global-5a0067b5",
-    "title": "伊拉克民兵武装称对美军驻科威特基地发动袭击",
-    "author": "杨宸",
-    "summary": "伊拉克民兵武装宣称对美军驻科威特基地发动袭击。该消息目前出自该武装单方面声明，袭击造成的具体损失与伤亡情况尚待进一步确认。",
-    "url": "https://wallstreetcn.com/articles/3788954",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-25T21:04:45.000Z",
-    "fetchedAt": "2026-12-25T21:17:17.996Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "全球宏观",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "中东局势",
-      "地缘政治",
-      "美军基地",
-      "快讯"
-    ],
-    "context": "中东安全局势若持续升级，可能扰动油价与全球风险资产情绪，需关注后续进展。"
-  },
-  {
-    "id": "aihot-20261225-sina-finance-f4a9b57c",
-    "title": "伊拉克武装组织“真主党旅”称周四袭击科威特一处美军基地",
-    "originalTitle": "伊拉克武装组织称周四袭击科威特",
-    "summary": "伊拉克武装组织“真主党旅”发表声明，宣称对周四针对科威特的袭击负责。该组织称袭击目标是科威特境内一处美军基地，并称此举是对美国从该基地发起行动的回应。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwn6828172.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-25T21:01:48.000Z",
-    "fetchedAt": "2026-12-25T21:17:17.996Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "国际局势",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "中东局势",
-      "地缘政治",
-      "科威特",
-      "美军基地"
-    ],
-    "context": "袭击目标涉及美军基地，事件进展对海湾地区局势及能源市场情绪具有参考意义。"
-  },
-  {
-    "id": "x-hot-20261226-2136568061130059792",
-    "title": "Flask 作者 Armin Ronacher 推出智能体集群看板工具 Kanbanestrator",
-    "originalTitle": "As we all know at this point: Pi Roam's UX is a disaster.",
-    "author": "@mitsuhiko (Armin Ronacher ⇌)",
-    "summary": "知名开源开发者、Flask 作者 Armin Ronacher 吐槽 Pi Roam 的交互体验不佳，顺手为自己管理多台智能体做了一套“智能体版 Jira”看板编排界面 Kanbanestrator，方便开发者以项目经理视角统一调度手头的智能体集群。",
-    "url": "https://x.com/mitsuhiko/status/2136568061130059792",
-    "source": "X",
-    "publishedAt": "2026-12-25T21:01:35.000Z",
-    "fetchedAt": "2026-12-26T00:05:51.751Z",
-    "score": 81,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "AI开发工具",
-      "智能体",
-      "开源项目"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "X热帖",
-      "ArminRonacher",
-      "Kanbanestrator",
-      "Agent"
-    ],
-    "context": "随着开发者同时驱动的编码智能体数量增加，命令行和对话窗口已难以承载任务追踪，看板式编排界面正成为新工具方向。",
-    "contentHtml": "<p>Flask 框架作者 Armin Ronacher（@mitsuhiko）在 X 上吐槽 Pi Roam 的交互体验堪称灾难，并展示了一套自己动手搭建的编排界面 Kanbanestrator。</p><p>他调侃这套工具相当于“给智能体用的 Jira”，核心目的是把多智能体并行任务放进看板里集中管理，让开发者能够像项目经理一样统筹调度自己的智能体集群。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mitsuhiko（Armin Ronacher ⇌） · 2026-12-26 05:01（北京时间）</p>\n<p>As we all know at this point: Pi Roam's UX is a disaster. The best way to fix it is obviously to build Jira for agents. Introducing my Kanbanestrator UX so I can play PM for my fleet of agents. https://t.co/kRFuES8RpJ</p>\n<p>原帖链接：<a href=\"https://x.com/mitsuhiko/status/2136568061130059792\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/mitsuhiko/status/2136568061130059792</a>（互动数据：浏览 10884、点赞 210、转发 5、回复 24、引用 2、收藏 158）</p>\n</blockquote>"
   }
 ]
