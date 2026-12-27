@@ -1,0 +1,20 @@
+{
+  "slug": "yurshevv-claude-code-agent-repos-research",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2239,
+  "chunks": 1,
+  "duration_ms": 402732,
+  "duration": "06:43",
+  "cache_hash": "adf95bd3c03a276a",
+  "highlights": [
+    "并行编排增益：主控 Agent 将任务拆分给 4~5 个执行 Agent 并汇总结果，把 20 篇论文的 4 天人工阅读压缩为 45 分钟产出可运行 Demo；增益来自并行检索与综合，而非单次摘要。",
+    "子代理默认并行：Claude Code 自 v2.1.198 起默认并行运行子 Agent，可把文献解析、实现与验证拆成独立工作流并发推进；隔离执行上下文后再由主控合并，比单对话框反复总结更适合复杂任务。",
+    "工具栈分层复用：Claude Code 是执行引擎，cookbooks 固化编排范式，skills 补齐 PDF、文档与表格处理；100+ 专精子 Agent 放入 .claude/agents 即可组合复用。",
+    "编排框架取舍：crewAI 以角色、任务和工具组织 Python 多 Agent，53K+ Star；LangGraph 用图编排与状态机承载长时工作流，28K+ Star；前者偏协作建模，后者偏流程控制。",
+    "外部动作边界：MCP 提供 20+ Server，接入 Drive、Slack、Postgres 与 Puppeteer 后，Agent 可操作真实系统；落地需治理权限、失败处理与副作用，而非堆叠连接器。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

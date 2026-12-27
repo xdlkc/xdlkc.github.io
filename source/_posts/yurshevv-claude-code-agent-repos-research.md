@@ -12,6 +12,9 @@ tags:
   - "开源"
 categories:
   - 翻译
+audio: /uploads/yurshevv-claude-code-agent-repos-research/audio.mp3
+audio_mode: podcast
+audio_duration: "06:43"
 ---
 中文翻译｜原作者 [yurshev](https://x.com/yurshevv)
 
