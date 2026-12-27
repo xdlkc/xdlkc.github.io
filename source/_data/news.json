@@ -289,6 +289,39 @@
     "context": "这是公司在投资者开放日活动上的业务说明，界定了无人机相关PCB业务对业绩的实际贡献有限。"
   },
   {
+    "id": "aihot-20261227-simon-willison-074300e0",
+    "title": "Alex Chan 如何用静态站点生成器发布 Git 仓库",
+    "originalTitle": "Publishing Git repos with a static site generator",
+    "summary": "Alex Chan 利用 Git 的 dumb 协议，把公开项目从 GitHub 迁移到自己的静态托管，通过 HTTP 静态文件对外提供仓库的只读副本。Simon Willison 在博客推荐了这项实践，称赞是很棒的工作。",
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "source": "Simon Willison",
+    "publishedAt": "2026-12-27T12:25:25.000Z",
+    "fetchedAt": "2026-12-27T13:28:25.345Z",
+    "score": 63,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "开发者工具",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "个人"
+    ],
+    "tags": [
+      "个人",
+      "Git",
+      "静态站点",
+      "开源",
+      "自托管"
+    ],
+    "context": "展示了不依赖 GitHub 平台、用纯静态托管发布开源代码仓库的低成本路径。",
+    "contentHtml": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site\">Lobste.rs</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/git\">git</a>, <a href=\"https://simonwillison.net/tags/open-source\">open-source</a></p>"
+  },
+  {
     "id": "aihot-20261227-wscn-ashare-57f70ee6",
     "title": "比亚迪战略投资地平线，或出资约7.8亿港元",
     "summary": "地平线宣布与比亚迪签署为期五年的全方位战略合作协议，比亚迪将进一步增持地平线股份。比亚迪拟以每股3.439港元认购约1.134亿股B类普通股，金额约3.9亿港元；同时获约0.929亿份认股权证，初始行使价每股4.20港元、较认购价溢价约22.1%，若悉数行使潜在投资总额约7.8亿港元。比亚迪并承诺认购股份交割后一年内禁售。",
@@ -16084,38 +16117,5 @@
     ],
     "context": "资金流向与ETF份额变化是观察机构态度的重要窗口，份额创阶段新高或反映资金借调整布局。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PckpUSm80aEhJazg2RlZNQjBPQnBiTDRJdXpmbjUyVmxaZUQ5Ri1vUG1UQjJYNTVYTVVWdDJlVVFFOHRNcERXN2FqRGVuXzA0cm1vS2lHOTN3WkZBMW9ZMQ?oc=5\" target=\"_blank\">调整就是机会！机构大动作调仓 超760亿元资金进场扫货 这个板块有ETF份额创近一年新高</a>  <font color=\"#6f6f6f\">东方财富</font></p>"
-  },
-  {
-    "id": "aihot-20261226-gnews-ashare-a87523b9",
-    "title": "机构大动作调仓：超760亿元资金进场，有板块ETF份额创近一年新高",
-    "originalTitle": "调整就是机会！机构大动作调仓，超760亿元资金进场扫货，这个板块有ETF份额创近一年新高 - 东方财富",
-    "summary": "A股市场调整之际，机构出现大规模调仓动作，超760亿元资金进场扫货。文中提到有板块的ETF份额创出近一年新高，反映资金在调整阶段逆势加仓布局。",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OUkFwVWo4RExSeURVcm1zNGFiWTI4ZXIwT1EzNlNFcHNPUGU4UzFoNzg4VVJDX2MxMm9yWWpXVmlqa1YwVm1hS1hucXlxX3hGMTd4QzJ5QzZEZm5XUzVydUV2ZlpsZw?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-26T05:24:27.000Z",
-    "fetchedAt": "2026-12-26T09:21:33.098Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "市场资金",
-      "A股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "机构调仓",
-      "ETF",
-      "资金流向"
-    ],
-    "context": "东方财富市场资金动向快讯，调整期资金流向是观察机构态度与市场情绪的重要参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OUkFwVWo4RExSeURVcm1zNGFiWTI4ZXIwT1EzNlNFcHNPUGU4UzFoNzg4VVJDX2MxMm9yWWpXVmlqa1YwVm1hS1hucXlxX3hGMTd4QzJ5QzZEZm5XUzVydUV2ZlpsZw?oc=5\" target=\"_blank\">调整就是机会！机构大动作调仓，超760亿元资金进场扫货，这个板块有ETF份额创近一年新高</a>  <font color=\"#6f6f6f\">东方财富</font></p>"
   }
 ]
