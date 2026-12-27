@@ -11,6 +11,9 @@ tags:
   - "Ethan Mollick"
 categories:
   - 翻译
+audio: /uploads/emollick-jagged-frontier-map-opus-5-6/audio.mp3
+audio_mode: podcast
+audio_duration: "06:35"
 ---
 中文翻译｜原作者 [Ethan Mollick](https://x.com/emollick)
 
