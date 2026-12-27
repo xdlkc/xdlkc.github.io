@@ -11,6 +11,9 @@ tags:
   - "模型评测"
 categories:
   - 翻译
+audio: /uploads/yampo2102-benchmarking-wrong-side-cybersecurity/audio.mp3
+audio_mode: podcast
+audio_duration: "07:35"
 ---
 中文翻译｜原作者 [Amit Yampolsky](https://x.com/yampo2102)
 
