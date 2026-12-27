@@ -11,6 +11,9 @@ tags:
   - "Vitalik Buterin"
 categories:
   - 翻译
+audio: /uploads/vitalik-obfuscation-protocol-reality-check/audio.mp3
+audio_mode: podcast
+audio_duration: "06:52"
 ---
 中文翻译｜原作者 [vitalik.eth](https://x.com/VitalikButerin)
 
