@@ -15,6 +15,9 @@ original_url: https://x.com/lwssfxhj/status/2133858407509868798
 original_title: "刚开源的这个 Skill，直接给 Muse 装上了 16 个平台的「千里眼」"
 canonical_original: true
 cover: /uploads/lwssfxhj-muse-16-platforms-research-skill/media-01.jpg
+audio: /uploads/lwssfxhj-muse-16-platforms-research-skill/audio.mp3
+audio_mode: podcast
+audio_duration: "06:13"
 ---
 卧槽！刚开源的这个 Skill，直接给 Muse 装上了16个平台的「千里眼」！🤯
 
