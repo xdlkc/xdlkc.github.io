@@ -10,6 +10,9 @@ tags:
   - "数学"
 categories:
   - 翻译
+audio: /uploads/nicbstme-mathematicians-frustration-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "06:34"
 ---
 中文翻译｜原作者 [Nicolas Bustamante](https://x.com/nicbstme)
 
