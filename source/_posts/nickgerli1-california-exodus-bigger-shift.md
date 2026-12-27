@@ -11,6 +11,9 @@ tags:
   - "人口迁移"
 categories:
   - 翻译
+audio: /uploads/nickgerli1-california-exodus-bigger-shift/audio.mp3
+audio_mode: podcast
+audio_duration: "06:28"
 ---
 中文翻译｜原作者 [Nick Gerli](https://x.com/nickgerli1)
 
