@@ -1,0 +1,20 @@
+{
+  "slug": "dotey-claude-3d-builds-guide",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2610,
+  "chunks": 1,
+  "duration_ms": 522612,
+  "duration": "08:43",
+  "cache_hash": "abdc46b69d6696b0",
+  "highlights": [
+    "AI生成不等于可制造：系统把目标从生成外观网格改为可装配、可承重、可加工的精确实体；核心不是让模型“看起来像”，而是让尺寸、材质与工艺约束从建模起点就进入模型。",
+    "意图计算分层：Partdown以纯文本描述材质、拉伸、钻孔与减重槽，AI负责意图和代码，ShapeKit在本地WASM中计算精确曲面；语言模型不直接心算三维交线，实体几何由确定性内核生成。",
+    "参数联动建模：length参数限定在55～110毫米，默认90毫米；改为82毫米后端孔与减重槽自动重算，轴孔按post.pin_d+0.2同步放大，保留0.2毫米转动间隙。",
+    "物理验证闭环：MuJoCo在本地仿真质量、重心、摩擦与关节限位；Stress Test用十节点四面体网格求解，60毫米铝梁在20牛载荷下加长20%，挠度比1.731，吻合理论1.728。",
+    "打印工艺闭环：.3mf可写入3层壁、40%填充和0.12毫米层高，--fit预演偏紧、正常、偏松装配；但静力FEA不覆盖疲劳、冲击与安全认证，大型复杂曲面总成仍需专业CAD。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

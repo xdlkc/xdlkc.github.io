@@ -16,6 +16,9 @@ original_url: https://x.com/dotey/status/2135251139629101296
 original_title: "一句话造出可打印零件：Claude 3D Builds 科普指南"
 canonical_original: true
 cover: /uploads/dotey-claude-3d-builds-guide/img-01.jpg
+audio: /uploads/dotey-claude-3d-builds-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "08:43"
 ---
 ![封面图](/uploads/dotey-claude-3d-builds-guide/img-01.jpg)
 
