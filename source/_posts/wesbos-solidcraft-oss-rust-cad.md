@@ -11,6 +11,9 @@ tags:
   - "CAD"
 categories:
   - 翻译
+audio: /uploads/wesbos-solidcraft-oss-rust-cad/audio.mp3
+audio_mode: podcast
+audio_duration: "07:09"
 ---
 中文翻译｜原作者 [Wes Bos](https://x.com/wesbos)
 

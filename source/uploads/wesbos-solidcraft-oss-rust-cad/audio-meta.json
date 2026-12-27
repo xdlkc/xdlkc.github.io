@@ -1,0 +1,20 @@
+{
+  "slug": "wesbos-solidcraft-oss-rust-cad",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2263,
+  "chunks": 1,
+  "duration_ms": 428940,
+  "duration": "07:09",
+  "cache_hash": "28e5ad042105a0fd",
+  "highlights": [
+    "AI优先CAD范式：Rust开源Fusion移植版借MCP接入Agent，把AI从辅助问答推进到可执行建模入口；其价值应以同一零件的任务耗时、返工率和成品精度对照验证。",
+    "Rust语言选型：采用Rust构建开源Fusion移植版，使内存安全与并发执行成为可审计的实现约束；但原文没有延迟、内存、求解精度和Fusion插件兼容数据。",
+    "MCP控制面解耦：Agent通过MCP调用Solidcraft，将意图编排与几何执行分层；落地质量取决于工具契约、参数校验、错误回滚和上下文协议，原文尚未给出实现细节。",
+    "设计制造闭环：Solidcraft模型可衔接3D打印与激光金属切割，把数字设计送入实体加工；封闭壳体、薄壁、公差及材料约束需按两种工艺分别验证。",
+    "三个月颠覆判断：作者预测组合工具将在三个月内改变个人爱好者工作流，这是采用速度主张而非性能证明；应补充基准测试、开源许可、硬件适配与可复现样件。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
