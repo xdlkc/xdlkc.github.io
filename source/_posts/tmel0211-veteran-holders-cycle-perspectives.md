@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/tmel0211/status/2132770225821208863
 original_title: "跟几个跨周期的老 Holder 聊了聊：不同视角的市场与周期思考"
 canonical_original: true
+audio: /uploads/tmel0211-veteran-holders-cycle-perspectives/audio.mp3
+audio_mode: podcast
+audio_duration: "06:31"
 ---
 跟几个跨周期的老Holder聊了聊，道心又稳了，吸收了一些不同视角的观点：
 1）就行情来说现在就是抄底区间，而且大部分人早在5-8万就把子弹都打光了，那些高喊去1w的言论无需理睬；
