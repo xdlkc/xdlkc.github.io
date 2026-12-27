@@ -11,6 +11,9 @@ tags:
   - "开源工具"
 categories:
   - 翻译
+audio: /uploads/akhomssi-12-github-repos-gpt-6-3-astra-design/audio.mp3
+audio_mode: podcast
+audio_duration: "05:59"
 ---
 中文翻译｜原作者 [EL KHOMSSI ABDERRAHIM⏳](https://x.com/AKhomssi)
 

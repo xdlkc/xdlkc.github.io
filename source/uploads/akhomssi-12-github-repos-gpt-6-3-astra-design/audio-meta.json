@@ -1,0 +1,20 @@
+{
+  "slug": "akhomssi-12-github-repos-gpt-6-3-astra-design",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1869,
+  "chunks": 1,
+  "duration_ms": 359316,
+  "duration": "05:59",
+  "cache_hash": "ee7750ea2213cdf3",
+  "highlights": [
+    "反模板化设计策略：提升 Astra 的设计直觉，关键不是继续堆叠统一模板，而是用 12 个专职开源仓库补足动效、排版、配色与导出能力，以可组合工具链打破千篇一律的 AI 感。",
+    "动效组件复用层：Superdesign 把 AI 设计 Agent 嵌入编辑器，beUI 提供可复制、可自有的 React 动画组件；Animated Icons 与 itshover 再补动态图标及 263 个悬停动效，缩短从构思到交互原型的路径。",
+    "字体系统分工：Maple Mono 以连字和圆角等宽字形服务代码阅读，Recursive 用可变字体适配代码与界面，0xProto 聚焦可读性，分别覆盖字形表现、场景适配与编程体验，而非仅替换字体外观。",
+    "视觉资产生成闭环：Pastel 在终端生成并处理调色板，Pattern Craft 制作自定义图案，Fluent Emoji 提供表现力强的 Emoji 集，CSS Doodle 用纯 CSS 构造生成艺术与背景，覆盖主题、纹理和情绪符号。",
+    "设计发布流水线：SnapDOM 可将任意 DOM 元素捕获为图片或其他格式，与“草图→设计→动效→打磨→发布”串成闭环；其定位是增强前端视觉产出，而非替代信息架构、可用性验证与用户测试。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
