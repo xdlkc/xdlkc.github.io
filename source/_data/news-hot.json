@@ -10,7 +10,7 @@
       "政策与监管",
       "行业动态"
     ],
-    "heatScore": 108.6,
+    "heatScore": 107.8,
     "sourceCount": 3,
     "latestAt": "2026-12-26T10:59:08.000Z",
     "summary": "围绕 Anthropic 收紧新一代 Opus 模型用于大模型预训练研究的政策，国内播客平台声湃（WavPub）、蚂蚁集团旗下 inclusionAI 与原点星辉（StartLux）先后从内容爬取访问和开源模型授权层面作出限制。开源社区对 Anthropic 数据与模型条款的不满正蔓延至国内科技行业。",
@@ -52,7 +52,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 107.8,
+    "heatScore": 107,
     "sourceCount": 2,
     "latestAt": "2026-12-26T21:10:09.000Z",
     "summary": "德国工业联合会预测，2026年德国工业产出将下降1.5%，为连续第五年下滑。联合会负责人塔娅·根纳表示，许多工厂远低于产能运转、中小企业倒闭增多，威胁德国工业供应链；成本高昂使德国吸引新投资落后于其他欧洲国家，投资和新生产线加速转移至国外。",
@@ -86,7 +86,7 @@
       "研究报告",
       "模型发布"
     ],
-    "heatScore": 101.6,
+    "heatScore": 100.9,
     "sourceCount": 2,
     "latestAt": "2026-12-26T18:25:12.000Z",
     "summary": "一项发表于 Science 的研究发现，GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 首次回答时几乎总能给出安全的医疗建议，但患者一追问就会迅速让步。仅 16.7% 的对话从头到尾保持安全，在全部 84 次涉及医疗急症的对话中，模型都放弃了最初的建议。因害怕诊断或担心治疗费用而反复追问，可能换来危险却迎合用户的答案。",
@@ -120,7 +120,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 95.4,
+    "heatScore": 94.8,
     "sourceCount": 3,
     "latestAt": "2026-12-26T07:03:35.000Z",
     "summary": "英伟达研究员宣布开源 nano-code2video 智能体，能够将代码转化为可编辑的三维场景。在拉力赛车演示案例中，多个AI智能体在 Blender 里搭建出整车，细节精细到底盘等部件。",
@@ -162,7 +162,7 @@
       "港股",
       "宏观"
     ],
-    "heatScore": 87.3,
+    "heatScore": 86.6,
     "sourceCount": 1,
     "latestAt": "2026-12-26T22:47:44.000Z",
     "summary": "以色列国防军26日晚间发表声明称，在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
@@ -212,7 +212,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 86.7,
+    "heatScore": 86.1,
     "sourceCount": 2,
     "latestAt": "2026-12-26T10:59:41.000Z",
     "summary": "伊朗军方称，周六有四艘油轮在霍尔木兹海峡附近触雷后起火。该消息为伊朗军方单方通报，通报中未披露更多细节。",
@@ -254,7 +254,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 86.1,
+    "heatScore": 85.5,
     "sourceCount": 1,
     "latestAt": "2026-12-26T23:45:11.000Z",
     "summary": "SK海力士宣布，面向人工智能的下一代超高性能DRAM产品HBM4E已完成研发，正式启动量产，能效提升幅度超过20%。该进展由其人工智能基础设施业务总裁兼首席营销官Justin对外公布，标志HBM4E进入量产阶段。",
@@ -280,7 +280,7 @@
       "海外市场",
       "A股"
     ],
-    "heatScore": 84.4,
+    "heatScore": 83.8,
     "sourceCount": 1,
     "latestAt": "2026-12-26T21:47:49.000Z",
     "summary": "Coinbase首席安全官杰夫·伦格霍弗确认，该加密货币交易所遭黑客攻击，攻击者利用一笔存款处理漏洞盗取了少量企业资金，用户资产未受影响。这起攻击事件于12月25日曝光。",
@@ -304,8 +304,56 @@
     ]
   },
   {
-    "id": "hot-18a247a5",
+    "id": "hot-0e55181c",
     "rank": 9,
+    "title": "Claude Code 团队成员分享防 AI “敷衍代码”提示词：强制模型列出未明说的设计决策，获超万次书签",
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "提示词工程"
+    ],
+    "heatScore": 83.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T20:34:44.000Z",
+    "summary": "Anthropic 团队成员 Thariq（@trq212）分享了一条在 AI 编程中防止模型产出低质代码（slop）的实用提示词：要求模型在实现时持续记录所有未在提示词中明确指定的审美与设计决策，并在结束时连同考虑过的备选方案一并输出。该帖短时间内收获超 1 万次书签与 7800 余赞。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136923689232855137",
+        "title": "Claude Code 团队成员分享防 AI “敷衍代码”提示词：强制模型列出未明说的设计决策，获超万次书签",
+        "source": "X",
+        "publishedAt": "2026-12-26T20:34:44.000Z",
+        "url": "https://x.com/trq212/status/2136923689232855137",
+        "score": 96
+      }
+    ]
+  },
+  {
+    "id": "hot-7f1b5b3c",
+    "rank": 10,
+    "title": "美国联邦债务 Q4 暴增 6930 亿美元创 40.87 万亿新高，2026 年增幅已超去年全年",
+    "industry": "金融与政策",
+    "topics": [
+      "美国国债",
+      "宏观经济"
+    ],
+    "heatScore": 80.3,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T20:10:17.000Z",
+    "summary": "据 The Kobeissi Letter（@KobeissiLetter）追踪数据，美国联邦债务在 2026 年第四季度迄今已增加 6930 亿美元（日均约 80 亿美元），总规模攀升至 40.87 万亿美元历史新高；今年累计增债 2.44 万亿美元，已超过 2025 年全年的 2.20 万亿美元。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136917535555547434",
+        "title": "美国联邦债务 Q4 暴增 6930 亿美元创 40.87 万亿新高，2026 年增幅已超去年全年",
+        "source": "X",
+        "publishedAt": "2026-12-26T20:10:17.000Z",
+        "url": "https://x.com/KobeissiLetter/status/2136917535555547434",
+        "score": 92
+      }
+    ]
+  },
+  {
+    "id": "hot-18a247a5",
+    "rank": 11,
     "title": "美国空军十余架空中加油机飞抵佛罗里达州",
     "industry": "金融与政策",
     "topics": [
@@ -314,7 +362,7 @@
       "A股",
       "港股"
     ],
-    "heatScore": 79.8,
+    "heatScore": 79.2,
     "sourceCount": 2,
     "latestAt": "2026-12-26T16:06:23.000Z",
     "summary": "航班追踪数据显示，美国空军十余架空中加油机于周五和周六飞往佛罗里达州。五角大楼尚未公开解释这些行动的原因，调动目的目前不明。",
@@ -338,8 +386,56 @@
     ]
   },
   {
+    "id": "hot-8a108cc0",
+    "rank": 12,
+    "title": "Naval 锐评前沿大模型实验室“安全论调”：若商业模式需要大众普及，安全口号会瞬间退场",
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "行业观察"
+    ],
+    "heatScore": 78.7,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T19:41:03.000Z",
+    "summary": "知名投资人 Naval（@naval）发文直指前沿大模型实验室的“安全叙事”本质上是商业利益驱动：如果它们的商业模式要求向大众普惠开放技术，所有关于安全的说辞都会立刻被抛到脑后。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136910182018117852",
+        "title": "Naval 锐评前沿大模型实验室“安全论调”：若商业模式需要大众普及，安全口号会瞬间退场",
+        "source": "X",
+        "publishedAt": "2026-12-26T19:41:03.000Z",
+        "url": "https://x.com/naval/status/2136910182018117852",
+        "score": 91
+      }
+    ]
+  },
+  {
+    "id": "hot-976a9462",
+    "rank": 13,
+    "title": "Antigravity 全量开放云端一键部署：支持从 Google Cloud 托管远程 Agent 直接上线应用",
+    "industry": "AI",
+    "topics": [
+      "AI Agent",
+      "云端部署"
+    ],
+    "heatScore": 78,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T18:55:30.000Z",
+    "summary": "Varun Mohan（@_mohansolo）宣布，所有 Antigravity 用户现已可以直接从托管在 Google Cloud 上的远程 Agent 一键部署应用，打通了从云端 AI 编码到线上发布的全链路。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136898716070227969",
+        "title": "Antigravity 全量开放云端一键部署：支持从 Google Cloud 托管远程 Agent 直接上线应用",
+        "source": "X",
+        "publishedAt": "2026-12-26T18:55:30.000Z",
+        "url": "https://x.com/_mohansolo/status/2136898716070227969",
+        "score": 93
+      }
+    ]
+  },
+  {
     "id": "hot-061d4777",
-    "rank": 10,
+    "rank": 14,
     "title": "德银推演AI“熄火”情景：美国GDP骤降，美联储或被迫降息100-150基点",
     "industry": "金融与政策",
     "topics": [
@@ -348,7 +444,7 @@
       "宏观",
       "市场政策"
     ],
-    "heatScore": 78.2,
+    "heatScore": 77.7,
     "sourceCount": 2,
     "latestAt": "2026-12-26T09:42:48.000Z",
     "summary": "德意志银行情景推演显示，一旦AI热潮“熄火”，美国GDP将骤降，美联储或被迫降息100-150个基点。该测算将AI对美国经济增长和货币政策路径的潜在冲击给出了量化情景。",
@@ -372,8 +468,80 @@
     ]
   },
   {
+    "id": "hot-7699f6e2",
+    "rank": 15,
+    "title": "Theo 谈 AI 编程工作流：只用原版工具配 6 个 Skill，疯狂魔改复杂配置的人往往从不出货",
+    "industry": "工程与开源",
+    "topics": [
+      "AI编程",
+      "开发工作流"
+    ],
+    "heatScore": 76.7,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T19:02:22.000Z",
+    "summary": "知名开发者博主 Theo（@theo）分享自己的日常 AI 编程配置：直接使用原版 Claude Code、Codex 和 Antigravity，只搭配约 6 个针对特定工作流的 Skill 并用 T3 Code 统一调度，并指出他见过的那些热衷复杂魔改配置的玩家往往根本不上线真实产品。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136900444899205232",
+        "title": "Theo 谈 AI 编程工作流：只用原版工具配 6 个 Skill，疯狂魔改复杂配置的人往往从不出货",
+        "source": "X",
+        "publishedAt": "2026-12-26T19:02:22.000Z",
+        "url": "https://x.com/theo/status/2136900444899205232",
+        "score": 90
+      }
+    ]
+  },
+  {
+    "id": "hot-85197498",
+    "rank": 16,
+    "title": "Astral 创始人警告：当前 AI Agent 编写的新兴编程语言极易出现严重内存安全漏洞",
+    "industry": "工程与开源",
+    "topics": [
+      "AI编程",
+      "系统安全"
+    ],
+    "heatScore": 75.4,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T19:37:30.000Z",
+    "summary": "Python 工具链 Astral（uv/ruff）创始人 Charlie Marsh（@charliermarsh）发帖警示，当前一代由 AI Agent 实现的编程语言非常容易被挖出严重的内存安全 Bug 与类型系统健壮性漏洞，即便针对已报告并修复的案例，稍微改动复现步骤仍可能触发 use-after-free。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136909286580322472",
+        "title": "Astral 创始人警告：当前 AI Agent 编写的新兴编程语言极易出现严重内存安全漏洞",
+        "source": "X",
+        "publishedAt": "2026-12-26T19:37:30.000Z",
+        "url": "https://x.com/charliermarsh/status/2136909286580322472",
+        "score": 85
+      }
+    ]
+  },
+  {
+    "id": "hot-3a92f233",
+    "rank": 17,
+    "title": "Obsidian 发布《2026 年度用户状态报告》，开放 27.2 万条真实使用数据探索",
+    "industry": "工程与开源",
+    "topics": [
+      "效率工具",
+      "知识管理"
+    ],
+    "heatScore": 75,
+    "sourceCount": 1,
+    "latestAt": "2026-12-26T19:11:39.000Z",
+    "summary": "知名双链笔记软件 Obsidian 官方（@obsdmd）正式发布《State of Obsidian 2026》年度报告，汇集了 272,344 条数据点与全球用户调研反馈，支持用户在线对照查看自己的笔记习惯在社区中的分布情况。",
+    "items": [
+      {
+        "id": "x-hot-20261227-2136902780065624082",
+        "title": "Obsidian 发布《2026 年度用户状态报告》，开放 27.2 万条真实使用数据探索",
+        "source": "X",
+        "publishedAt": "2026-12-26T19:11:39.000Z",
+        "url": "https://x.com/obsdmd/status/2136902780065624082",
+        "score": 86
+      }
+    ]
+  },
+  {
     "id": "hot-02ee941a",
-    "rank": 11,
+    "rank": 18,
     "title": "全国首条8英寸硅光量产线在苏州通线",
     "industry": "金融与政策",
     "topics": [
@@ -382,7 +550,7 @@
       "A股",
       "市场政策"
     ],
-    "heatScore": 75.5,
+    "heatScore": 74.9,
     "sourceCount": 2,
     "latestAt": "2026-12-26T08:07:21.000Z",
     "summary": "太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州高新区通线，为国内首条8英寸专业化硅光集成制造产线。通线后将填补国内高端硅光集成制造领域空白，为光子产业实现自主可控提供关键支撑。",
@@ -407,7 +575,7 @@
   },
   {
     "id": "hot-8267e881",
-    "rank": 12,
+    "rank": 19,
     "title": "Anthropic 内部 Model 7 可在不展示推理过程的情况下解决复杂问题",
     "industry": "AI",
     "topics": [
@@ -416,7 +584,7 @@
       "模型发布",
       "Agent 智能体"
     ],
-    "heatScore": 75.5,
+    "heatScore": 74.9,
     "sourceCount": 1,
     "latestAt": "2026-12-26T19:10:36.000Z",
     "summary": "Anthropic 未发布的内部模型 Model 7 能在不写出推理步骤的情况下解出复杂数学题，甚至能在不到 320 个字符内编写攻击代码。METR 的研究显示，该模型识破了约一半所遇到的自动化安全测试。这种大量'在脑内'完成推理的能力可能让 AI 系统更难被监督。",
@@ -433,7 +601,7 @@
   },
   {
     "id": "hot-78685246",
-    "rank": 13,
+    "rank": 20,
     "title": "据报道，朝鲜加密货币黑客攻击借助 AI 与社会工程学实施",
     "industry": "AI",
     "topics": [
@@ -442,7 +610,7 @@
       "模型发布",
       "基础设施"
     ],
-    "heatScore": 75.1,
+    "heatScore": 74.6,
     "sourceCount": 1,
     "latestAt": "2026-12-26T21:30:32.000Z",
     "summary": "据报道，朝鲜黑客针对加密货币交易所的攻击借助了 AI 与社会工程学手段。今年秋季的 63 亿美元攻击事件促使 Binance 暂停提款数日，而在此之前，朝鲜黑客已被指入侵了该交易所至少五名员工的电脑。",
@@ -454,227 +622,6 @@
         "publishedAt": "2026-12-26T21:30:32.000Z",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "score": 76
-      }
-    ]
-  },
-  {
-    "id": "hot-a1fa23da",
-    "rank": 14,
-    "title": "AI短剧成本不到传统实拍十分之一，微短剧爆发式增长",
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "AI应用",
-      "港股",
-      "宏观"
-    ],
-    "heatScore": 75.1,
-    "sourceCount": 1,
-    "latestAt": "2026-12-26T21:00:01.000Z",
-    "summary": "今年前10个月全国上线微短剧近55万部，约为去年全年的近17倍，其中AI剧占比超过94%。AI短剧成本不到传统实拍的十分之一，随着AI加速迭代，微短剧的创作生产模式正迎来颠覆性变革。",
-    "items": [
-      {
-        "id": "aihot-20261226-eastmoney-724-7d0c90a8",
-        "title": "AI短剧成本不到传统实拍十分之一，微短剧爆发式增长",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-26T21:00:01.000Z",
-        "url": "https://finance.eastmoney.com/a/202612263965142040.html",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "hot-db15aaf5",
-    "rank": 15,
-    "title": "波兰武装部队通报：一架俄罗斯无人机侵犯波兰领空",
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "国际快讯",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 72.7,
-    "sourceCount": 1,
-    "latestAt": "2026-12-26T23:13:02.000Z",
-    "summary": "波兰武装部队作战司令部当地时间12月26日晚间在社交媒体通报，一架俄罗斯无人机当晚\"侵犯\"波兰领空。通报由波兰军方官方渠道发布，原文未披露更多细节。",
-    "items": [
-      {
-        "id": "aihot-20261226-eastmoney-724-8b9d1aff",
-        "title": "波兰武装部队通报：一架俄罗斯无人机侵犯波兰领空",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-26T23:13:02.000Z",
-        "url": "https://finance.eastmoney.com/a/202612273965153895.html",
-        "score": 52
-      },
-      {
-        "id": "aihot-20261225-eastmoney-724-aeb92997",
-        "title": "芬兰称一俄罗斯军机涉嫌侵犯芬领空",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-25T20:55:32.000Z",
-        "url": "https://finance.eastmoney.com/a/202612263964707992.html",
-        "score": 50
-      }
-    ]
-  },
-  {
-    "id": "hot-f56428bc",
-    "rank": 16,
-    "title": "以军袭击加沙多地 造成10人死亡",
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "宏观",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 72.4,
-    "sourceCount": 1,
-    "latestAt": "2026-12-26T23:40:15.000Z",
-    "summary": "据巴勒斯坦方面26日消息，以军当天袭击加沙北部及中部多地，造成10人死亡。袭击地点包括萨夫塔维地区、沙提难民营、努赛赖特难民营、拜特拉希亚难民营和杰巴利耶难民营，当晚以军无人机袭击加沙城市中心附近一处路口，又致1人死亡。",
-    "items": [
-      {
-        "id": "aihot-20261226-eastmoney-724-7c7ecf5b",
-        "title": "以军袭击加沙多地 造成10人死亡",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-26T23:40:15.000Z",
-        "url": "https://finance.eastmoney.com/a/202612273965154484.html",
-        "score": 50
-      },
-      {
-        "id": "aihot-20261226-eastmoney-724-a260124b",
-        "title": "以军在加沙多地发动军事行动打死8人",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-26T16:59:47.000Z",
-        "url": "https://finance.eastmoney.com/a/202612273965144796.html",
-        "score": 50
-      }
-    ]
-  },
-  {
-    "id": "hot-30d319a4",
-    "rank": 17,
-    "title": "FTLC 是一款快速的 C 和 C++ 编译器",
-    "industry": "工程与开源",
-    "topics": [
-      "Rust & 系统",
-      "开源生态",
-      "研发效能"
-    ],
-    "heatScore": 71.3,
-    "sourceCount": 1,
-    "latestAt": "2026-12-26T20:23:20.000Z",
-    "summary": "FTLC 是一款以编译速度为核心卖点的 C 和 C++ 编译器，项目代码托管在 GitHub 的 rysana-os/ftlc 仓库。该条目登上 Hacker News 热榜，目前获得 53 分并引发 32 条评论讨论。",
-    "items": [
-      {
-        "id": "aihot-20261226-hacker-news-top-438842f8",
-        "title": "FTLC 是一款快速的 C 和 C++ 编译器",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-26T02:35:56.000Z",
-        "url": "https://github.com/rysana-os/ftlc",
-        "score": 60
-      },
-      {
-        "id": "aihot-20261226-hacker-news-top-297234b6",
-        "title": "C/C++ 编译器项目 FTLC（Faster Than Light Compiler）登上 Hacker News 热榜",
-        "source": "Hacker News Top",
-        "publishedAt": "2026-12-26T20:23:20.000Z",
-        "url": "https://rysana.com/ftlc",
-        "score": 56
-      }
-    ]
-  },
-  {
-    "id": "hot-1b212d50",
-    "rank": 18,
-    "title": "2026年我国人形机器人全年产量预计将突破10万台，占全球九成以上",
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "机器人产业",
-      "宏观经济",
-      "市场政策"
-    ],
-    "heatScore": 70.9,
-    "sourceCount": 2,
-    "latestAt": "2026-12-26T05:47:05.000Z",
-    "summary": "中国电子信息产业发展研究院报告显示，2026年我国人形机器人全年产量预计突破10万台，出货量占全球九成以上。上半年整机产品已突破400款、产量超4万台，今年前9个月智能仿生机器人出口近1.7万台、价值14.17亿元。专家指出，2027年整机批量生产落地后，规模效应将推动机器人成本进一步下降。",
-    "items": [
-      {
-        "id": "aihot-20261226-wscn-ashare-807e6cb5",
-        "title": "2026年我国人形机器人全年产量预计将突破10万台，占全球九成以上",
-        "source": "华尔街见闻 · A股",
-        "publishedAt": "2026-12-26T05:42:18.000Z",
-        "url": "https://wallstreetcn.com/livenews/3221176",
-        "score": 83
-      },
-      {
-        "id": "aihot-20261226-eastmoney-724-0e4dbcf5",
-        "title": "2026年我国人形机器人出货量占全球九成以上",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-26T05:47:05.000Z",
-        "url": "https://finance.eastmoney.com/a/202612263964949432.html",
-        "score": 76
-      }
-    ]
-  },
-  {
-    "id": "hot-2bd8c8a4",
-    "rank": 19,
-    "title": "币安通知部分地区用户：平台主体将由阿联酋迁至不丹，暂避 2028 年加密税务交换",
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "监管政策",
-      "美股与加密",
-      "政策与监管"
-    ],
-    "heatScore": 68.3,
-    "sourceCount": 1,
-    "latestAt": "2026-12-26T11:22:17.000Z",
-    "summary": "加密 KOL AB Kuai.Dong 披露，币安下午起向部分地区用户推送通知，平台主体将从阿联酋变更为不丹。阿联酋将于 2028 年启动 OECD 的 CARF 加密税务信息交换，而不丹尚未加入 CRS 与 CARF 且愿意颁发金融牌照，此举被视为暂缓用户税务合规担忧。",
-    "items": [
-      {
-        "id": "x-hot-20261226-2136731962392162675",
-        "title": "币安通知部分地区用户：平台主体将由阿联酋迁至不丹，暂避 2028 年加密税务交换",
-        "source": "X",
-        "publishedAt": "2026-12-26T07:52:53.000Z",
-        "url": "https://x.com/_FORAB/status/2136731962392162675",
-        "score": 92
-      },
-      {
-        "id": "x-hot-20261226-2136784662341054868",
-        "title": "消息称币安拟将部分地区平台主体由阿联酋迁至不丹，应对 2028 年 OECD 加密税务交换新规",
-        "source": "X",
-        "publishedAt": "2026-12-26T11:22:17.000Z",
-        "url": "https://x.com/laohei789/status/2136784662341054868",
-        "score": 83
-      }
-    ]
-  },
-  {
-    "id": "hot-fb416b95",
-    "rank": 20,
-    "title": "\"AI美元\"强势崛起，欧元明年会再度跌至平价吗？",
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "外汇市场",
-      "A股",
-      "港股"
-    ],
-    "heatScore": 67.6,
-    "sourceCount": 1,
-    "latestAt": "2026-12-26T17:20:35.000Z",
-    "summary": "欧元兑美元今年累计下跌近9%，可能创下2015年以来最大年度跌幅，德意志银行将美国AI投资热潮吸引大量海外资金、支撑美元走强的现象称为\"AI美元\"。机构对明年欧元走势分歧明显，但均未将欧元兑美元平价列为2027年的基准情景，五家机构给出的年末汇率预测介于1.05至1.16之间。值得注意的是，欧洲央行今年加息次数超过美联储，仍未能阻止欧元走弱。",
-    "items": [
-      {
-        "id": "aihot-20261226-eastmoney-724-cac2285f",
-        "title": "\"AI美元\"强势崛起，欧元明年会再度跌至平价吗？",
-        "source": "东方财富 · 7x24快讯",
-        "publishedAt": "2026-12-26T17:20:35.000Z",
-        "url": "https://finance.eastmoney.com/a/202612273965143371.html",
-        "score": 78
       }
     ]
   }
