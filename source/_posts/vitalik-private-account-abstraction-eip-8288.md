@@ -11,6 +11,9 @@ tags:
   - "Vitalik Buterin"
 categories:
   - 翻译
+audio: /uploads/vitalik-private-account-abstraction-eip-8288/audio.mp3
+audio_mode: podcast
+audio_duration: "06:09"
 ---
 中文翻译｜原作者 [vitalik.eth](https://x.com/VitalikButerin)
 
