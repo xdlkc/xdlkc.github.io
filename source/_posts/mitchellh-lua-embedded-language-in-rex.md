@@ -11,6 +11,9 @@ tags:
   - "Mitchell Hashimoto"
 categories:
   - 翻译
+audio: /uploads/mitchellh-lua-embedded-language-in-rex/audio.mp3
+audio_mode: podcast
+audio_duration: "06:29"
 ---
 中文翻译｜原作者 [Mitchell Hashimoto](https://x.com/mitchellh)
 

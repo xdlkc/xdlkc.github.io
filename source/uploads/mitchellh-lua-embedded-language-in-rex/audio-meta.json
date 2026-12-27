@@ -1,0 +1,20 @@
+{
+  "slug": "mitchellh-lua-embedded-language-in-rex",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1977,
+  "chunks": 1,
+  "duration_ms": 389484,
+  "duration": "06:29",
+  "cache_hash": "d3ff48f73531ce90",
+  "highlights": [
+    "低开销嵌入式语言：Rex 以 Lua 承担配置、脚本、自定义块与事件处理，把更低运行开销直接映射为更强响应性，并自 1.0 起持续优化性能和资源占用。",
+    "无编译快速原型：Lua 无需编译、支持运行时重载且便于分享，Agent 又能直接编写，使功能原型开发极快；即便日后移除 Lua、改用原生实现，也不阻塞前期验证。",
+    "分层沙箱隔离：Lua 运行在内存安全语言中，Rex 再通过外部进程执行，并按操作系统能力追加隔离；Linux 可用时启用 cgroups，限制脚本对宿主资源与系统的影响。",
+    "插件语言边界：自定义块作为外部插件可使用任意语言，同时保留纯 Lua 实现路径，既不强制扩展绑定单一语言，也允许沿用 Rex 统一的脚本体验。",
+    "性能结论仍待验证：目前尚未听到真实使用中出现 Lua 性能问题，但自定义块将扩大负载与信任边界；后续仍需以资源优化和系统级隔离守住响应性。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
