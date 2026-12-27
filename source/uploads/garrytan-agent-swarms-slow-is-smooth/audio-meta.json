@@ -1,0 +1,20 @@
+{
+  "slug": "garrytan-agent-swarms-slow-is-smooth",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1811,
+  "chunks": 1,
+  "duration_ms": 364464,
+  "duration": "06:04",
+  "cache_hash": "71d964104883c0e0",
+  "highlights": [
+    "少即是快：单日编程Agent线程由165个降至24个，GBrain仍在17小时内完成87项变更，对比此前86项；测试运行从775次降至237次，减少69%却未降低产出，说明并行规模并非交付速度关键。",
+    "在制品背压：硬上限设为10个活跃线程，且变更作者直接合入、禁止交接；待合入完成项超过10项即禁止开启新变更，以WIP上限和队列背压限制在途工作。",
+    "失控检测器：当Agent仅消耗Token而无工作落地时，自动叫停新Agent；该机制即将纳入gstack，以产出缺失为触发信号，阻止新增并发继续消耗资源。",
+    "指令技能瘦身：驱动Agent的页面从27KB压至6KB，缩减约78%；并删除产出不抵成本的3个Skill、共23869行，以精简指令上下文并降低软件工厂维护成本。",
+    "分级路由审阅：particle-1处理小型修复并做调研，再由Opus阅读笔记或审阅一次，前3项合入成本不足7美元；仅在可能造成不可逆损害时追加AI审查，并以3天对照测试比较Sonnet与low档Opus。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

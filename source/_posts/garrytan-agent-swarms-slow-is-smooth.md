@@ -11,6 +11,9 @@ tags:
   - "创业"
 categories:
   - 翻译
+audio: /uploads/garrytan-agent-swarms-slow-is-smooth/audio.mp3
+audio_mode: podcast
+audio_duration: "06:04"
 ---
 中文翻译｜原作者 [Garry Tan](https://x.com/garrytan)
 
