@@ -11,6 +11,9 @@ tags:
   - "AI工程"
 categories:
   - 翻译
+audio: /uploads/sidkharche-ai-system-design-learning-path/audio.mp3
+audio_mode: podcast
+audio_duration: "08:43"
 ---
 中文翻译｜原作者 [Siddharth](https://x.com/SidKharche)
 

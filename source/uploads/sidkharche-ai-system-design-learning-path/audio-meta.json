@@ -1,0 +1,20 @@
+{
+  "slug": "sidkharche-ai-system-design-learning-path",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2528,
+  "chunks": 1,
+  "duration_ms": 522540,
+  "duration": "08:43",
+  "cache_hash": "4ecead04e4eb37f8",
+  "highlights": [
+    "框架熟练不等于系统能力：生产级AI需协同处理推理负载、检索、工具工作流与故障恢复；只掌握LangChain、RAG或接口调用，无法覆盖成本、可靠性与弹性扩展。",
+    "推理双阶段拆分：预填充并行处理输入并构建KV Cache，属计算密集型；解码逐Token受显存带宽约束，分离扩缩容。70B仅权重在FP32/BF16、INT8、INT4下约占280/140/70/35GB。",
+    "分层成本控制：RAG以混合检索和重排平衡召回与精度，语义缓存拦截重复问题，提示缓存跳过静态前缀Prefill，再按难度路由模型并以Token预算动态裁剪上下文。",
+    "可靠性双轴治理：网关统一路由、降级和成本追踪，队列以背压、DLQ及幂等削峰；限流同时约束请求与Token，并监控TTFT、缓存命中和工具成功率；输入输出须设护栏，租户RBAC在检索层执行。",
+    "容量先于选型：面对百万用户助手，先定义功能与非功能需求，再估DAU、峰值并发、输入输出Token、存储及月预算，继而设计链路、深挖难点并写明重评条件；单Agent优先于多Agent。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
