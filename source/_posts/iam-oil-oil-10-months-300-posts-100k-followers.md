@@ -15,6 +15,9 @@ original_url: https://x.com/I_am_oil_oil/status/2129497516995395962
 original_title: "十个月、近 300 期内容、全网十万粉：我的自媒体实战复盘"
 canonical_original: true
 cover: /uploads/iam-oil-oil-10-months-300-posts-100k-followers/cover.jpg
+audio: /uploads/iam-oil-oil-10-months-300-posts-100k-followers/audio.mp3
+audio_mode: podcast
+audio_duration: "07:11"
 ---
 ![](/uploads/iam-oil-oil-10-months-300-posts-100k-followers/cover.jpg)
 
