@@ -15,6 +15,9 @@ original_url: https://x.com/sera00111/status/2130166481644142592
 original_title: "再分享几个真实的量化亏损案例，以及值得收藏的失败策略研究项目"
 canonical_original: true
 cover: /uploads/sera00111-real-quant-loss-cases-postmortem-projects/video-thumb-01.jpg
+audio: /uploads/sera00111-real-quant-loss-cases-postmortem-projects/audio.mp3
+audio_mode: podcast
+audio_duration: "06:53"
 ---
 再分享几个真实的量化亏损案例，以及值得收藏的失败策略研究项目
 
