@@ -15,6 +15,9 @@ original_url: https://x.com/xaiwind/status/2133895157414248484
 original_title: "月入万刀的人都在做什么？网站出海 15 篇高手复盘"
 canonical_original: true
 cover: /uploads/xaiwind-10k-usd-website-global-15-reviews/cover.jpg
+audio: /uploads/xaiwind-10k-usd-website-global-15-reviews/audio.mp3
+audio_mode: podcast
+audio_duration: "08:30"
 ---
 ![](/uploads/xaiwind-10k-usd-website-global-15-reviews/cover.jpg)
 
