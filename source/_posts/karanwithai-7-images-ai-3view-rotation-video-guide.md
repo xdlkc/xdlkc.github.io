@@ -14,6 +14,9 @@ original_url: https://x.com/karanwithai/status/2129883427138634151
 original_title: "7张图片，让AI做出三视图旋转接力视频｜完整教程"
 canonical_original: true
 cover: /uploads/karanwithai-7-images-ai-3view-rotation-video-guide/cover-2129807127078195201.jpg
+audio: /uploads/karanwithai-7-images-ai-3view-rotation-video-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "06:29"
 ---
 ![](/uploads/karanwithai-7-images-ai-3view-rotation-video-guide/cover-2129807127078195201.jpg)
 
