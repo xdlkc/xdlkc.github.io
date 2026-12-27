@@ -1,0 +1,20 @@
+{
+  "slug": "mistralai-benchmarks-roundup-purreto",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2017,
+  "chunks": 1,
+  "duration_ms": 383652,
+  "duration": "06:24",
+  "cache_hash": "e864aa592482f777",
+  "highlights": [
+    "帕累托前沿评测：Mistral 5 在 Artificial Analysis 与 Agent Arena 指数刷新帕累托前沿，表明其领先体现为多维指标的综合占优，而非单项榜单的第一名。",
+    "企业专业任务：在 GDP.pdf、AA-Briefcase、Arena Work Index 等五项企业基准均居开源前二，覆盖办公、分析及法律财务等高价值专业场景。",
+    "真实Agent执行：在 Agent Arena Index、AutomationBench-AA 与 Mistral 多轮 Agent 基准均居开源第1—3，验证多轮工具调用、自动化流程和复杂任务完成度，而非静态问答能力。",
+    "硬环境工程能力：AA Coding Agent Index、Terminal-Bench、Agentic CAD-QA 与 AA Cyber Index 覆盖编程、终端、CAD、物理推理和防御网络安全，模型均列开源前3。",
+    "本地运行边界：官方称 NemoChonks 可在笔记本电脑运行，意味着部分未公开用法可采用本地推理；但榜单只证明能力排名，尚不能推出延迟、成本与隐私收益。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

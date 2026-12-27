@@ -11,6 +11,9 @@ tags:
   - "模型评测"
 categories:
   - 翻译
+audio: /uploads/mistralai-benchmarks-roundup-purreto/audio.mp3
+audio_mode: podcast
+audio_duration: "06:24"
 ---
 中文翻译｜原作者 [Mistral](https://x.com/MistralAI)
 
