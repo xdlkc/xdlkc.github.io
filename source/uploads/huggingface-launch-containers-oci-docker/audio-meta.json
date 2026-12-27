@@ -1,0 +1,20 @@
+{
+  "slug": "huggingface-launch-containers-oci-docker",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2495,
+  "chunks": 1,
+  "duration_ms": 462456,
+  "duration": "07:42",
+  "cache_hash": "b00137bf9df4cfbe",
+  "highlights": [
+    "制品交付并入Hub：OCI 与 Docker 镜像与模型、数据集、Spaces 并列托管，共用组织权限、Token 和存储空间，免建独立镜像仓库。",
+    "块级增量推送：借助 Xet 与 hf containers，庞大推理镜像的微小改动仅传输差异数据块，避免整镜像重复上传，显著压缩推送量。",
+    "CDN并行拉取：镜像通过 HF CDN 分发，支持多连接拉取以提升大镜像下载吞吐，适配推理模型等大体积制品在集群或 CI 环境中的快速获取。",
+    "标准协议降低迁移：完整兼容 Docker、Kubernetes、GitHub Actions OIDC 与标准 OCI 工具，现有构建、认证、拉取及编排流程可沿用，无需专有适配层。",
+    "标签生命周期约束：统一托管虽免去独立镜像仓库，但未打标签镜像会被自动清理；发布流程需同步维护标签，避免交付制品被过早回收。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -11,6 +11,9 @@ tags:
   - "基础设施"
 categories:
   - 翻译
+audio: /uploads/huggingface-launch-containers-oci-docker/audio.mp3
+audio_mode: podcast
+audio_duration: "07:42"
 ---
 中文翻译｜原作者 [Hugging Face](https://x.com/huggingface)
 
