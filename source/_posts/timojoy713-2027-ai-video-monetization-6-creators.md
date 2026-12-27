@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/Timojoy713/status/2132529725054599468
 original_title: "AI 视频绝对是 27 年的爆款赛道：想用 AI 视频变现，这 6 位可以先看"
 canonical_original: true
+audio: /uploads/timojoy713-2027-ai-video-monetization-6-creators/audio.mp3
+audio_mode: podcast
+audio_duration: "07:02"
 ---
 AI 视频绝对是 27 年的爆款赛道！！！想用 AI 视频变现的，这 6 位可以先看。
 
