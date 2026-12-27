@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/Stanleysobest/status/2126832513138172330
 original_title: "普通人一人公司出海，全套实战导航清单"
 canonical_original: true
+audio: /uploads/stanleysobest-one-person-global-company-checklist/audio.mp3
+audio_mode: podcast
+audio_duration: "06:57"
 ---
 普通人一人公司出海，全套实战导航清单！
 
