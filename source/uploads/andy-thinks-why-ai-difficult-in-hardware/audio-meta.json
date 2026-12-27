@@ -1,0 +1,20 @@
+{
+  "slug": "andy-thinks-why-ai-difficult-in-hardware",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2052,
+  "chunks": 1,
+  "duration_ms": 416880,
+  "duration": "06:57",
+  "cache_hash": "e7dad50eeaccb4e0",
+  "highlights": [
+    "数字反馈优势：数学和编程可即时判定对错，支撑AI约1000倍生产力跃迁；硬件却受现实非均匀、数据稀疏、采集昂贵、环境延迟与定性判断制约，差距本质在验证闭环。",
+    "设计验证断层：CAD及热学、力学仿真属于适合AI的数字化设计；制造、测试、检验依赖实物稳定复现，仿真成功不能替代环境、装配及制造一致性验证。",
+    "物理失效耦合：电气与流体系统拼接的台架会因环境偏差、null读数、连接松动、PLC漏触发、遥测宕机或零件尺寸错误失败，说明测试基础设施本身会制造不可控噪声。",
+    "人在回路约束：硬件问题常要重订零件或由技师现场检修，不能像代码那样重编译并复跑，因此迭代速度慢软件数个数量级，且几乎每个验证环节都需Human-in-the-loop。",
+    "系统落地路径：先重构物理数据的筛选、采集与管理，把混乱测试转成可追踪信号；再处理监管合规、Harness成熟度及利益相关方说服，不能照搬纯数字领域的Agent吞吐。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -11,6 +11,9 @@ tags:
   - "深度分析"
 categories:
   - 翻译
+audio: /uploads/andy-thinks-why-ai-difficult-in-hardware/audio.mp3
+audio_mode: podcast
+audio_duration: "06:57"
 ---
 中文翻译｜原作者 [Andy Lee](https://x.com/andy_thinks_)
 
