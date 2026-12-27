@@ -15,6 +15,9 @@ original_url: https://x.com/ModengSir/status/2132377588714635395
 original_title: "别再用公模数字人干念稿了！「专属分身 + 实拍混剪 + AI Agent」同城引流 3 动作（附 45 秒模板）"
 canonical_original: true
 cover: /uploads/modengsir-local-traffic-digital-twin-ai-agent/cover.jpg
+audio: /uploads/modengsir-local-traffic-digital-twin-ai-agent/audio.mp3
+audio_mode: podcast
+audio_duration: "07:37"
 ---
 ![](/uploads/modengsir-local-traffic-digital-twin-ai-agent/cover.jpg)
 
