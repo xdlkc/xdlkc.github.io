@@ -11,6 +11,9 @@ tags:
   - "市场分析"
 categories:
   - 翻译
+audio: /uploads/kobeissiletter-moderna-up-733-percent-2026/audio.mp3
+audio_mode: podcast
+audio_duration: "06:14"
 ---
 中文翻译｜原作者 [The Kobeissi Letter](https://x.com/KobeissiLetter)
 
