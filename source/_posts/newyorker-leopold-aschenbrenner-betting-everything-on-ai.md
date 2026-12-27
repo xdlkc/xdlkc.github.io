@@ -15,6 +15,9 @@ source_name: "The New Yorker"
 original_url: https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai
 original_title: "After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I."
 cover: /uploads/newyorker-leopold-aschenbrenner-betting-everything-on-ai/cover.png
+audio: /uploads/newyorker-leopold-aschenbrenner-betting-everything-on-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "08:06"
 ---
 
 > 中文翻译｜原作者：Stephen Witt｜来源：The New Yorker（2026-11-23）｜原文：<https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai>
