@@ -12,6 +12,9 @@ tags:
   - "网络安全"
 categories:
   - 翻译
+audio: /uploads/google-gemini-titanium-frontier-cyber-defense/audio.mp3
+audio_mode: podcast
+audio_duration: "08:41"
 ---
 中文翻译｜原作者 [Demis Hassabis](https://x.com/demishassabis)
 

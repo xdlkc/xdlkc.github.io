@@ -1,0 +1,20 @@
+{
+  "slug": "google-gemini-titanium-frontier-cyber-defense",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2838,
+  "chunks": 1,
+  "duration_ms": 521460,
+  "duration": "08:41",
+  "cache_hash": "86beed58b6c5304b",
+  "highlights": [
+    "专用安全模型范式：Agent 自动化攻击下，常规防御已不足够；Titanium 的价值不是多报缺陷，而是端到端自主串联、验证并修补攻击链，以七项专用能力覆盖安全全生命周期。",
+    "跨组件根因修补：Titanium 在 Chromium 多进程 C++ 架构中展现跨组件根因推理，发现 140 个未知漏洞，经验证漏洞数为同级模型 5 倍，且逾 97% 测试案例的补丁质量优于竞品。",
+    "攻击链自主验证：Wiz Red Agent 将隐藏 JavaScript 路由、代理白名单绕过与未认证云访问串成链，单次运行 15 分钟完成绕过；此前超过 370 个 Agent 小时仍未发现严重漏洞。",
+    "纵向能力栈整合：Titanium 以大规模网络靶场训练支撑全网调查，在 9 机、37 漏洞多域网中无初始访问、2 小时打通全部提权路径；对独立程序逐字节还原率达 99.05%，前代不足 1%。",
+    "双用途分层治理：Fairwind Beacon 凭审查、准入与可配置网络滥用护栏服务关键基础设施、政府及授权红队；核心层覆盖防御工作流，API 与 CodeMender 逐步接入 CI/CD。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
