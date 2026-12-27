@@ -15,6 +15,9 @@ original_url: https://x.com/dotey/status/2135958056261337280
 original_title: "完整对话实录：Anthropic 如何为下一代模型做产品"
 canonical_original: true
 cover: /uploads/dotey-anthropic-building-products-next-gen-models/cover.jpg
+audio: /uploads/dotey-anthropic-building-products-next-gen-models/audio.mp3
+audio_mode: podcast
+audio_duration: "07:39"
 ---
 ![](/uploads/dotey-anthropic-building-products-next-gen-models/cover.jpg)
 
