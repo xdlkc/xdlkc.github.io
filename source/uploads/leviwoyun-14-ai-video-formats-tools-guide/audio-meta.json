@@ -1,0 +1,20 @@
+{
+  "slug": "leviwoyun-14-ai-video-formats-tools-guide",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2342,
+  "chunks": 1,
+  "duration_ms": 475380,
+  "duration": "07:55",
+  "cache_hash": "53dafffed869170f",
+  "highlights": [
+    "约束优先选型：不按模型榜单比较强弱，而按现有素材、目标成品和部署门槛决策；gflow-cli可复用Flow订阅却做不出可编辑宣传片，video-shotcraft强依赖本地渲染。",
+    "生成一致性门禁：文生与图生视频对大段中文、精细 UI 易糊字乱码，短剧还常变脸穿帮；应先锁定角色、道具和逐镜设定图，再按分镜转视频并后期合成。",
+    "代码化渲染管线：让 AI 写代码控制浏览器、Remotion 或 3D 引擎，以确定性替代随机抽卡；可做到 0 视频积分、无排队、文字不乱码，文案变更后重渲 1080p 60 帧。",
+    "多模态生产闭环：Playwright 自动录屏后由 HyperFrames 包装、FFmpeg 导出；混剪先拆节奏与卡点再生成初稿，长视频则用 Whisper 时间戳筛高能片段、重构 9:16 并压同步字幕。",
+    "轻组合落地策略：清晰文字与产品 UI 优先代码视频或自动录屏，日更与跨境用数字人、Whisper 切片；3D 先渲静帧并由审片 Agent 查结构、材质、光影，世界模型暂不适合稳定商用。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

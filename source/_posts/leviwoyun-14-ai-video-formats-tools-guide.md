@@ -15,6 +15,9 @@ original_url: https://x.com/Leviwoyun/status/2132784872095703511
 original_title: "小白向｜14 种 AI 视频形式与工具一篇讲清（附 0-1 实操）"
 canonical_original: true
 cover: /uploads/leviwoyun-14-ai-video-formats-tools-guide/cover.jpg
+audio: /uploads/leviwoyun-14-ai-video-formats-tools-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "07:55"
 ---
 ![](/uploads/leviwoyun-14-ai-video-formats-tools-guide/cover.jpg)
 
