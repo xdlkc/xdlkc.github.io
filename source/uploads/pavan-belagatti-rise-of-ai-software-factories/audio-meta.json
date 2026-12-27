@@ -1,0 +1,20 @@
+{
+  "slug": "pavan-belagatti-rise-of-ai-software-factories",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2226,
+  "chunks": 1,
+  "duration_ms": 448632,
+  "duration": "07:29",
+  "cache_hash": "f52d874c4f7b2dca",
+  "highlights": [
+    "端到端才是瓶颈：编程 Agent 虽可数分钟完成实现，但 PR 审查、集成测试、安全校验与生产验证仍可能等待数小时至数天；单点提效只会转移瓶颈，无法自动缩短交付前置时间。",
+    "编排贯通交付链：需求先触发规划 Agent 起草规格，人工批准后由编码 Agent 实现，再经审查 Agent 与 GitHub Actions 验证，发布获批后自动部署、执行生产检查并关闭工单。",
+    "六模块构成闭环：编排、上下文、专用 Agent、工程工具、治理监督与持续反馈缺一不可；控制面统一呈现队列、待人工项、护栏及预算风险，并管理技能审批、Agent 生命周期和 MCP Server 授权。",
+    "故障恢复有边界：集成测试失败后，排查 Agent 自动获取工程上下文，在授权范围内修复并重新验证，越权时升级人工；相较流水线仅停机告警，它支持带上下文的可验证恢复。",
+    "从瓶颈渐进演进：先打通上下文收集、测试排障或审批协调等高频卡点，划定免审批动作并在高影响节点设门禁；以变更前置时间、变更失败率、采纳率和满意度衡量，而非 Agent 完成数。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

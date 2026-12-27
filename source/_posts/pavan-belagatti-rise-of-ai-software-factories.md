@@ -11,6 +11,9 @@ tags:
   - "软件工程"
 categories:
   - 翻译
+audio: /uploads/pavan-belagatti-rise-of-ai-software-factories/audio.mp3
+audio_mode: podcast
+audio_duration: "07:29"
 ---
 中文翻译｜原作者 [Pavan Belagatti™🥑](https://x.com/Pavan_Belagatti)
 
