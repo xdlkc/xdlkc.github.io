@@ -11,6 +11,9 @@ tags:
   - "模型对比"
 categories:
   - 翻译
+audio: /uploads/theo-astra-neon-demo-thread/audio.mp3
+audio_mode: podcast
+audio_duration: "06:51"
 ---
 中文翻译｜原作者 [Theo - t3.gg](https://x.com/theo)
 

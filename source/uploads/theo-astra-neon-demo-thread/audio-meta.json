@@ -1,0 +1,21 @@
+{
+  "slug": "theo-astra-neon-demo-thread",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2084,
+  "chunks": 1,
+  "duration_ms": 410904,
+  "duration": "06:51",
+  "cache_hash": "3cbf4f59105d6ffd",
+  "highlights": [
+    "对话线程即交付物：以可回溯的多轮代理协作过程替代静态结果卡片，让每一步审查与工具调用可被逐步核验，而不是只给结论截图。",
+    "双代理并行交叉审查：同一页面交给 Astra 与 Neon 两名代理独立审查，双路结论相互印证并暴露盲区，比单代理单次输出更易发现遗漏。",
+    "跨机借用模拟器：iPhone 模拟器运行在另一台机器上，代理直接接管远端设备会话完成操作，打破单机沙箱边界，把外部环境纳入当前执行上下文。",
+    "外部机器人信号注入：Grok Bot 将推文主动推入代理上下文，实时外部事件与页面审查在同一线程汇合，形成事件驱动的自动取证链路。",
+    "能力矩阵实测校验：逐项核对应用实际支持的功能，确保每个版本描述准确，避免凭文档推测宣称能力，把结论锚定在可执行验证上。",
+    "工具链横向对比：将 T3 Code 与 Claude Code、Codex、Antigravity 置于同一坐标系，用真实场景演示而非功能清单对比凸显代理编排优势。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
