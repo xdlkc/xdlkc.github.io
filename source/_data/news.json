@@ -1,5 +1,95 @@
 [
   {
+    "id": "x-hot-20261227-2136982002243101156",
+    "title": "Claude Code 作者推荐存量代码库实用提示词：让 AI 回溯历史 Bug 自动补齐类型与 Lint 检查",
+    "originalTitle": "A fun prompt to try on large brownfield codebases",
+    "author": "@bcherny (Boris Cherny)",
+    "summary": "Claude Code 作者 Boris Cherny（@bcherny）转发推荐了一条适用于大型历史代码库（brownfield）的 AI 编程提示词：让模型逐一复盘历史 Bug 和回归问题，并用类型约束、Lint 规则等简单稳健的 CI 检查把同类坑永久堵死，书签数迅速超过点赞数。",
+    "url": "https://x.com/bcherny/status/2136982002243101156",
+    "source": "X",
+    "publishedAt": "2026-12-27T00:26:27.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "提示词工程"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Claude Code",
+      "Prompt",
+      "代码质量"
+    ],
+    "context": "相比让 AI 盲目重构旧代码，把过往故障沉淀为自动化类型和 Lint 规则，是大型存量项目引入 AI 编程更低风险的落地方式。",
+    "contentHtml": "<p>Claude Code 核心作者 Boris Cherny（@bcherny）向开发者推荐了一条针对大型存量老项目（brownfield codebases）的 AI 提示词，发出半小时内书签数达 281 次，超过点赞数。</p>\n<p>该提示词要求模型排查代码库历史上的每一次 Bug 和功能回归，并自动编写能够提前拦住这些问题的 CI 检查；同时明确要求优先采用类型系统、Lint 规则等轻量方案，确保防线稳固、不会随着代码演进迅速失效。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bcherny（Boris Cherny） · 2026-12-27 08:26（北京时间）</p>\n<p>A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW</p>\n<p><em>[引用原帖] 1b. Look at every past bug and regression, and implement the ci checks that would have prevented them. Prefer simple checks like using types and lint rules where possible. Make sure your fixes are robust and won’t quickly regress as the codebase evolves.</em></p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bcherny/status/2136982002243101156\" target=\"_blank\" rel=\"noopener\">https://x.com/bcherny/status/2136982002243101156</a> ｜ 互动数据：262 赞 · 9 转发 · 281 书签 · 28 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136981168440451570",
+    "title": "美国信息产业招聘显著回暖：10 月招聘率跳升至 4.1%，创 2022 年 6 月以来新高",
+    "originalTitle": "US information sector hiring is accelerating:",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "The Kobeissi Letter 援引美国就业数据显示，10 月美国信息产业招聘率环比大涨 0.7 个百分点至 4.1%，创 2022 年 6 月以来新高；近两个月累计新增招聘 4.3 万人至 11.1 万人，较 2022—2025 年均值高出约 26%。",
+    "url": "https://x.com/KobeissiLetter/status/2136981168440451570",
+    "source": "X",
+    "publishedAt": "2026-12-27T00:23:08.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美国就业",
+      "科技行业"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "美股",
+      "科技招聘",
+      "宏观"
+    ],
+    "context": "在经历过去几年科技大厂裁员与招聘冻结后，信息产业招工需求连续两个月加速回升，成为观察 AI 投资带动就业的重要窗口。",
+    "contentHtml": "<p>The Kobeissi Letter（@KobeissiLetter）整理美国最新就业数据指出，美国信息产业招聘率在 10 月跳升 0.7 个百分点至 4.1%，刷新 2022 年 6 月以来最高纪录。</p>\n<p>这已是该指标连续第二个月走高，两个月累计涨幅达 1.7 个百分点，为 2020 年 10 月以来最大双月增幅；剔除 2020 年疫情复苏期后，当前招聘率已高于 2001 至 2019 年间的任意单月。</p>\n<p>按人数统计，截至 10 月的两个月内信息产业招聘人数激增 4.3 万人至 11.1 万人，创 2022 年 10 月以来新高，明显高于 2022—2025 年约 8.2 万人的平均水平。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-27 08:23（北京时间）</p>\n<p>US information sector hiring is accelerating:</p>\n<p>The information hires rate jumped +0.7 percentage points in October, to 4.1%, its highest since June 2022.</p>\n<p>This marks the 2nd consecutive monthly increase, totaling +1.7 percentage points, its largest 2-month increase since October 2020.</p>\n<p>Excluding the 2020 pandemic recovery, the information hires rate is now higher than in any month from 2001 to 2019.</p>\n<p>The number of hires in the information sector surged by +43,000 over the 2 months ending October, to 111,000, its highest since October 2022.</p>\n<p>By comparison, the 2022-2025 average was ~82,000, or 26% lower.</p>\n<p>Labor demand across the information sector is surging.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2136981168440451570\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2136981168440451570</a> ｜ 互动数据：141 赞 · 14 转发 · 15 书签 · 35 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136975849589288978",
+    "title": "继欧洲央行后瑞士也建议民众家中备现金，以防网络攻击瘫痪银行支付系统",
+    "originalTitle": "🇨🇭 UPDATE: Switzerland is now telling people to keep cash at home in case cyberattacks knock out banking",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 报道，继欧洲央行日前发出类似提醒后，瑞士方面也开始建议民众在家中储备一定数量现金，以防大规模网络攻击导致银行与电子支付系统突发中断。",
+    "url": "https://x.com/BSCNews/status/2136975849589288978",
+    "source": "X",
+    "publishedAt": "2026-12-27T00:02:00.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "网络安全",
+      "金融基础设施"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "瑞士",
+      "现金储备",
+      "欧洲央行"
+    ],
+    "context": "欧洲多国央行与监管机构近期接连强调极端情况下的离线支付韧性，反映出地缘与网络攻击风险下金融基础设施冗余的重要性上升。",
+    "contentHtml": "<p>据财经快讯账号 BSCN（@BSCNews）援引最新消息，瑞士方面正向民众发出建议，呼吁在家中保留适量实体现金，以应对网络攻击可能引发的银行系统瘫痪。</p>\n<p>就在几天前，欧洲央行也曾向欧元区居民发出过类似的现金应急储备提示，显示欧洲监管层对支付系统极端断网风险的警惕正在升温。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-27 08:02（北京时间）</p>\n<p>🇨🇭 UPDATE: Switzerland is now telling people to keep cash at home in case cyberattacks knock out banking, days after the European Central Bank gave the same warning.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2136975849589288978\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2136975849589288978</a> ｜ 互动数据：126 赞 · 27 转发 · 9 书签 · 8 评论</p>"
+  },
+  {
     "id": "aihot-20261226-sina-finance-711a8760",
     "title": "SK海力士完成HBM4E研发并启动量产 能效提升幅度超20%",
     "summary": "SK海力士宣布，面向人工智能的下一代超高性能DRAM产品HBM4E已完成研发，正式启动量产，能效提升幅度超过20%。该进展由其人工智能基础设施业务总裁兼首席营销官Justin对外公布，标志HBM4E进入量产阶段。",
@@ -66,6 +156,36 @@
     "context": "加沙冲突仍在持续，中东地缘局势走向或影响全球风险偏好与油价，值得市场持续关注。"
   },
   {
+    "id": "x-hot-20261227-2136970313003061479",
+    "title": "平头哥真武 M890 与 810E 芯片合入 vLLM 主干：8 卡 M890 借 FP4 混合精度单机跑通智谱 GLM-5.4",
+    "originalTitle": "平头哥真武 M890 与 810E 芯片现身 vLLM 主干，单机跑通智谱 GLM-5․4。",
+    "author": "@mylifcc (lifcc)",
+    "summary": "开发者 @mylifcc 追踪 vLLM 主干 12 月 24 日合入的 77384 号配方发现，阿里平头哥真武 M890（单卡 144 GiB）与 810E（单卡 96 GiB）已获原生适配：M890 借助 FP4 混合精度将智谱 GLM-5.4 权重从 780 GB 压至 384.18 GiB，实现单机 8 卡跑通 65,536 上下文。",
+    "url": "https://x.com/mylifcc/status/2136970313003061479",
+    "source": "X",
+    "publishedAt": "2026-12-26T23:40:00.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "国产算力",
+      "开源推理"
+    ],
+    "region": [
+      "国内"
+    ],
+    "tags": [
+      "X热帖",
+      "平头哥",
+      "智谱",
+      "vLLM"
+    ],
+    "context": "国产 AI 芯片跑超大 MoE 模型的分水岭已从纸面峰值算力转向原生 FP4/FP8 混合微缩放精度支持，直接决定私有化部署所需卡槽数量。",
+    "contentHtml": "<p>技术观察者 @mylifcc 在 vLLM 开源主干中发现 12 月 24 日合入的 77384 号配方，首次暴露阿里平头哥真武 M890 与 810E 芯片对智谱 GLM-5.4 的实测部署参数。</p>\n<p>智谱 GLM-5.4 原版默认权重达 780 GB、显存门槛 936 GB；适配单卡 144 GiB 的真武 M890 混合精度版把路由专家压缩至 FP4，整体体积降至 384.18 GiB，单机 8 卡即可跑通 65,536 上下文并开启两词原生投机预测。</p>\n<p>相比之下，单卡 96 GiB 的真武 810E 只能运行 705.55 GiB 的 INT8 量化版且需 16 卡并行，显存占用逼近 90%–95%。目前官方镜像已可拉取，但五套真武预设均仅限纯文本，暂不支持视觉输入。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mylifcc（lifcc） · 2026-12-27 07:40（北京时间）</p>\n<p>平头哥真武 M890 与 810E 芯片现身 vLLM 主干，单机跑通智谱 GLM-5․4。</p>\n<p>波段雷达在 vLLM 抓到 12 月 24 日合入的 77384 号配方。原版默认权重占 780 GB、显存门槛 936 GB；适配单卡 144 GiB 真武 M890 的混合精度版把路由专家压成四位浮点，142 个分片缩至 384․18 GiB，单机八卡可跑 65,536 上下文并开两词原生投机预测，并发模式每卡限 256 调度词元适配低延迟缓冲。</p>\n<p>单卡 96 GiB 的真武 810E 只能跑 705․55 GiB 八位整数量化版，须凑满 16 卡并行，生成与预填充内存占用顶到 90% 和 95%。官方镜像已可拉取，但五套真武预设均限纯文本，暂不支持视觉输入与外部五词投机头。</p>\n<p>框架配方比宣传页诚实：国产卡扛超大混合专家模型，分水岭不在算力峰值，而在硬件原生支不支持四位与八位混合微缩放精度。私有化选型先查目标板卡在 vLLM 有无四位分支，省一半卡槽比谈折扣管用。</p>\n<p>https://t.co/loFN2FkDVc</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/mylifcc/status/2136970313003061479\" target=\"_blank\" rel=\"noopener\">https://x.com/mylifcc/status/2136970313003061479</a> ｜ 互动数据：2 赞 · 0 转发 · 2 书签 · 1 评论</p>"
+  },
+  {
     "id": "aihot-20261226-eastmoney-724-bb3cf90d",
     "title": "伊拉克政府宣布在巴格达等地加强安全防范措施 中国驻伊拉克使馆发布提醒",
     "originalTitle": "伊拉克政府宣布在巴格达等地加强安全防范措施 中使馆发布提醒",
@@ -130,6 +250,186 @@
       "国际快讯"
     ],
     "context": "俄罗斯无人机进入北约成员国波兰领空属地缘安全敏感事件，后续进展或牵动市场避险情绪与欧洲防务板块关注。"
+  },
+  {
+    "id": "x-hot-20261227-2136962209238429788",
+    "title": "Gergely Orosz 谈 AI 编程拐点：开始为自己写“仅一人使用”的私人软件，无形门槛已被打破",
+    "originalTitle": "Before these AI tools, I would have never considered making software only I will use",
+    "author": "@GergelyOrosz (Gergely Orosz)",
+    "summary": "知名工程博主 Gergely Orosz（@GergelyOrosz）分享切身体验称，在 AI 编程工具出现之前，自己绝不会花精力开发只给一个人用的软件，但现在做起来毫不费力，仿佛软件开发领域的一道无形门槛被彻底打破。",
+    "url": "https://x.com/GergelyOrosz/status/2136962209238429788",
+    "source": "X",
+    "publishedAt": "2026-12-26T23:07:48.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI编程",
+      "独立开发"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "独立开发",
+      "AI工具",
+      "个人软件"
+    ],
+    "context": "当写一个专属小工具的边际时间成本降到小时级，“一次性的个人软件”正从奢侈品变成开发者与普通人的日常。",
+    "contentHtml": "<p>《The Pragmatic Engineer》作者 Gergely Orosz（@GergelyOrosz）发帖称，在当前这批 AI 编程工具出现之前，他从未想过专门写一款“只有自己会用、别人完全不用的软件”，因为过去那样做太耗费时间和精力。</p>\n<p>如今他发现自己已经开始顺手写这类私人软件，完全没有浪费时间的感觉，直言“就像一道无形的门槛被打破了”。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GergelyOrosz（Gergely Orosz） · 2026-12-27 07:07（北京时间）</p>\n<p>Before these AI tools, I would have never considered making software only I will use and no one else because it would have felt like such a damn waste (of my time + energy)</p>\n<p>Now it doesn’t and I find myself doing it</p>\n<p>Feels like some invisible barrier broken</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GergelyOrosz/status/2136962209238429788\" target=\"_blank\" rel=\"noopener\">https://x.com/GergelyOrosz/status/2136962209238429788</a> ｜ 互动数据：145 赞 · 4 转发 · 14 书签 · 28 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136961112281350205",
+    "title": "AI 视觉工具 Skydive 横扫 GeoGuessr：开发者预警明年浏览器游戏将面临难以察觉的 AI 作弊潮",
+    "originalTitle": "Skydive is scary good at Geo guesser. Unfortunately, AI cheating will become rampant in every browser game.",
+    "author": "@ChrisGPT (Chris)",
+    "summary": "开发者 Chris（@ChrisGPT）实测称 AI 工具 Skydive 在地理猜图游戏 GeoGuessr 中表现“强得吓人”，并预警随着实时看屏推理的 AI 普及，明年所有网页与浏览器游戏都将面临极难检测的 AI 外挂泛滥问题。",
+    "url": "https://x.com/ChrisGPT/status/2136961112281350205",
+    "source": "X",
+    "publishedAt": "2026-12-26T23:03:26.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "多模态AI",
+      "游戏安全"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "AI视觉",
+      "GeoGuessr",
+      "反作弊"
+    ],
+    "context": "多模态模型结合实时读屏与操作能力，正在让传统的客户端内存检测类反作弊机制在网页端与策略类游戏中迅速失效。",
+    "contentHtml": "<p>开发者 Chris（@ChrisGPT）分享实测体验称，AI 工具 Skydive 在地理定位游戏 GeoGuessr 中的表现强得吓人，可以直接碾压人类对手（他出于伦理顾虑已在测试后停用）。</p>\n<p>他同时发出警告：今天大家还只是零星听到这类案例，但明年几乎所有浏览器游戏（包括 GeoGuessr、Risk 等策略和竞技网页游戏）都将出现极难察觉的 AI 作弊潮——因为外挂本质上只是一个实时看屏并提示甚至代操作的超级智能。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChrisGPT（Chris） · 2026-12-27 07:03（北京时间）</p>\n<p>Skydive is scary good at Geo guesser.</p>\n<p>Unfortunately, AI cheating will become rampant in every browser game. You're only hearing about it a little bit today, but next year it will become very undetectable, and apparent, that you just have a superintelligence scanning your screen, showing you what to do or doing it for you. You can do this in the game of Risk, you can do this in GeoGuessr. There's a plethora of other games which I don't even want to tell people where they can cheat in.</p>\n<p>But I'm not going to lie, it's fun watching Skydive destroy people on GeoGuessr while you cheer it on. I have since stopped doing it because I do believe it's slightly unethical, but it was fun to do for the test.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChrisGPT/status/2136961112281350205\" target=\"_blank\" rel=\"noopener\">https://x.com/ChrisGPT/status/2136961112281350205</a> ｜ 互动数据：57 赞 · 1 转发 · 8 书签 · 5 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136958956878938359",
+    "title": "特斯拉官宣 FSD V15.2 接入 Grok 语音控车：开口说一句目的地即可自动出发",
+    "originalTitle": "Getting somewhere is now as simple as asking",
+    "author": "@Tesla (Tesla)",
+    "summary": "特斯拉官方账号转发确认 FSD V15.2 已打通 Grok 语音交互：车主无需再手动点击启动自动驾驶，直接口头说“Hey, Grok, 带我去最近的超市”即可自动规划并驶向目的地，发布两小时收获超 2200 赞。",
+    "url": "https://x.com/Tesla/status/2136958956878938359",
+    "source": "X",
+    "publishedAt": "2026-12-26T22:54:52.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 93,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "自动驾驶",
+      "语音智能体"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "Tesla",
+      "FSD",
+      "Grok"
+    ],
+    "context": "大模型语音助手与端到端自动驾驶直接串联，正在把车载交互从手动选点推进到自然语言一句话出发。",
+    "contentHtml": "<p>特斯拉官方账号（@Tesla）转发车主实测并确认，FSD V15.2 已支持直接通过 Grok 语音指令发起自动驾驶行程，不再需要先手动点选导航或拨杆激活。</p>\n<p>在演示场景中，车主只需对车机说一句“Hey, Grok, drive me to the closest grocery store”，系统便会自动理解意图、定位最近超市并启动 FSD 驶向目的地。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Tesla（Tesla） · 2026-12-27 06:54（北京时间）</p>\n<p>Getting somewhere is now as simple as asking https://t.co/SJP6oiw0Rx</p>\n<p><em>[引用原帖] You don’t even have to tell your Tesla to start self-driving with FSD V15.2. You can now just say something like “Hey, Grok, drive me to the closest grocery store,” and it’ll automatically start driving you.</em></p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Tesla/status/2136958956878938359\" target=\"_blank\" rel=\"noopener\">https://x.com/Tesla/status/2136958956878938359</a> ｜ 互动数据：2267 赞 · 192 转发 · 50 书签 · 145 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136958941519052909",
+    "title": "美国 11 月 M2 货币供应量跳增 910 亿美元至 23.62 万亿新高，同比增速连续五个月加快",
+    "originalTitle": "BREAKING: US M2 money supply jumped +$91 billion in November, to a record $23.62 trillion.",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "据 The Kobeissi Letter 追踪数据，美国 11 月 M2 货币供应量单月大增 910 亿美元至 23.62 万亿美元历史新高，同比增长 6.2%（+1.37 万亿美元），已连续第 5 个月加速扩张；今年以来累计增长 1.29 万亿美元。",
+    "url": "https://x.com/KobeissiLetter/status/2136958941519052909",
+    "source": "X",
+    "publishedAt": "2026-12-26T22:54:49.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "货币政策"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "美国M2",
+      "流动性",
+      "宏观"
+    ],
+    "context": "自 2020 年 1 月以来美国 M2 年化增速达 6.4%（年均增约 1.2 万亿美元），流动性持续扩张对美元购买力与风险资产定价构成长期影响。",
+    "contentHtml": "<p>宏观财经账号 The Kobeissi Letter（@KobeissiLetter）披露，美国 11 月 M2 广义货币供应量环比跳增 910 亿美元，刷新 23.62 万亿美元历史纪录。</p>\n<p>按同比口径看，美国 M2 增长 1.37 万亿美元（+6.2%），实现连续第 5 个月增速加快；仅 2026 年年内就已增加 1.29 万亿美元（+5.8%）。</p>\n<p>拉长周期对比，2020 年 1 月至今美国 M2 年化增速达 6.4%（年均约 +1.2 万亿美元），远高于 2010 至 2020 年间年均 6950 亿美元的增量规模。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-27 06:54（北京时间）</p>\n<p>BREAKING: US M2 money supply jumped +$91 billion in November, to a record $23.62 trillion.</p>\n<p>YoY, M2 rose +$1.37 trillion, or +6.2%, marking its 5th consecutive month of accelerating growth.</p>\n<p>This year alone, M2 has surged +$1.29 trillion, or +5.8%.</p>\n<p>Since January 2020, M2 has grown at an annualized rate of +6.4%, equivalent to +$1.2 trillion per year.</p>\n<p>By comparison, between January 2010 and January 2020, M2 grew at an annualized rate of +6.2%, equivalent to +$695 billion per year.</p>\n<p>The US Dollar's purchasing power continues to erode.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2136958941519052909\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2136958941519052909</a> ｜ 互动数据：805 赞 · 113 转发 · 82 书签 · 93 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136958435078132085",
+    "title": "MetaMask Money 联合 MoonPay 推出美元虚拟银行账号，以太坊联创称将把大部分银行资产迁入自托管",
+    "originalTitle": "So fired up for this to play out. Thanks to our great partners at @moonpay",
+    "author": "@ethereumJoseph (Joseph Lubin)",
+    "summary": "MetaMask Money 宣布通过 MoonPay 提供美元虚拟银行账号（支持直接接收美元入账，非 FDIC 承保银行账户）。以太坊联合创始人 Joseph Lubin 转发表示，自己曾被传统银行“断卡”，现准备把大部分银行资产转入 MetaMask Money，并称 2027 年将是资产与个人数据自托管之年。",
+    "url": "https://x.com/ethereumJoseph/status/2136958435078132085",
+    "source": "X",
+    "publishedAt": "2026-12-26T22:52:48.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "自托管钱包"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "MetaMask",
+      "MoonPay",
+      "Web3支付"
+    ],
+    "context": "链上钱包通过合规法币通道补齐虚拟银行账号能力，正在模糊加密自托管与传统日常收付款账户之间的界线。",
+    "contentHtml": "<p>以太坊联合创始人、Consensys 掌门人 Joseph Lubin（@ethereumJoseph）转发 MetaMask Money 新功能：借助 MoonPay 提供的美元虚拟账户号码，符合条件的地区用户可直接接收美元资金进入 MetaMask Money（注：并非传统银行账户，不含 FDIC 存款保险）。</p>\n<p>Lubin 透露自己过去曾遭传统银行“去银行化（de-banked）”，如今打算把大部分资产从服务不佳的传统银行迁出转入 MetaMask Money，让收益归自己而非银行，并预言 2027 年的核心主题将是资产自托管与个人数据自托管。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ethereumJoseph（Joseph Lubin） · 2026-12-27 06:52（北京时间）</p>\n<p>So fired up for this to play out.</p>\n<p>Thanks to our great partners at @moonpay  having a virtual bank account number is going to be a huge foundational piece for @MetaMask, as there is more to come on top of this enabling layer.</p>\n<p>Paradigm shifts require sufficient enabling infrastructure to be in place, some newly built, often along with some legacy elements. The legacy infrastructure can remain useful or necessary, even while it is being used to bootstrap disruptive technologies that enable better ways to do things -- including things the legacy technology simply could not do.</p>\n<p>And to make this particularly enjoyable, having been de-banked in the past, now I can turn the tables and de-bank a bank that has been particularly irritating.   I'm not going to fully close my account, but I am going to move most of the assets into MetaMask Money where they are much better treated.  Better that I earn all that interest than having them earn yield on my money while offering bad service.</p>\n<p>Increasingly sovereign financial actors (like you and me) deserve a variety of permissionless choices, or low-permission choices without high exit gates -- and generally level playing fields.</p>\n<p>2027 will be all about self-custody of assets and soon self custody of personal data.</p>\n<p>It is time for everyone to understand that they can now be fully in control of their financial lives.</p>\n<p>Best of the season from me and my colleagues at MetaMask.</p>\n<p><em>[引用原帖] Get paid in USD straight into MetaMask Money. Account numbers provided by @MoonPay. Not a bank account. No FDIC or deposit guarantee coverage. Available in eligible regions.</em></p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ethereumJoseph/status/2136958435078132085\" target=\"_blank\" rel=\"noopener\">https://x.com/ethereumJoseph/status/2136958435078132085</a> ｜ 互动数据：102 赞 · 16 转发 · 11 书签 · 9 评论</p>"
+  },
+  {
+    "id": "x-hot-20261227-2136958402370691351",
+    "title": "OpenAI 研究员感叹硅谷风向剧变：三四个月内从“AI 泡沫论”全面转向“奇点已来”共识",
+    "originalTitle": "the vibes on here really changed. i don't know if it's just my feed...",
+    "author": "@willdepue (will depue)",
+    "summary": "OpenAI 研究员 Will Depue（@willdepue）发帖称，过去三四个月 X 平台与硅谷创投圈氛围发生了剧烈反转，从此前司空见惯的“AI 创业泡沫周期”讨论，迅速变成连最保守的资本方都在认同“奇点已来”，引发超千赞热议。",
+    "url": "https://x.com/willdepue/status/2136958402370691351",
+    "source": "X",
+    "publishedAt": "2026-12-26T22:52:40.000Z",
+    "fetchedAt": "2026-12-27T00:55:00.000Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业趋势",
+      "AGI"
+    ],
+    "region": [
+      "海外"
+    ],
+    "tags": [
+      "X热帖",
+      "OpenAI",
+      "硅谷",
+      "AI趋势"
+    ],
+    "context": "随着年底新一代推理与编程智能体能力跃升，一线从业者与机构投资人对 AI 商业化和能力天花板的预期正在同步上修。",
+    "contentHtml": "<p>OpenAI 研究员 Will Depue（@willdepue）发文指出，最近三四个月科技圈的整体体感变化极大，几乎不再有人把当前阶段当成普通的“AI 创业泡沫周期”。</p>\n<p>他表示，如今哪怕是最传统、最无聊的资本方，也普遍形成了“天哪，奇点真的来了”的共识。该帖发布不到两小时收获超 1000 赞与近 150 次书签。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@willdepue（will depue） · 2026-12-27 06:52（北京时间）</p>\n<p>the vibes on here really changed. i don't know if it's just my feed, or if over the last 3-4 months it went from AI startup ecosystem business-as-usual bubble cycle, to full total consensus on 'oh my god its the singularity' from even the most boring capitalists</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/willdepue/status/2136958402370691351\" target=\"_blank\" rel=\"noopener\">https://x.com/willdepue/status/2136958402370691351</a> ｜ 互动数据：1024 赞 · 29 转发 · 146 书签 · 67 评论</p>"
   },
   {
     "id": "aihot-20261226-eastmoney-724-a696d8da",
@@ -15999,325 +16299,5 @@
     ],
     "context": "软件板块连续两年跑输后的机构转向观点，对判断软件股风格切换具有参考意义。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RRUtXSngtMkVHcEVnSjdpeTY5eXUyS1JuRkc4bEpPdmZSTjNIeVd2UUQ5SHg3RTFEbEJBRVd4elEwMHlXd1c0Rw?oc=5\" target=\"_blank\">海外研选 | 软件股或连续两年跑输大盘，瑞穗看好明年逆转</a>  <font color=\"#6f6f6f\">财联社</font></p>"
-  },
-  {
-    "id": "aihot-20261225-hacker-news-top-3dc57dcc",
-    "title": "Ruby 4.1.0 正式发布",
-    "originalTitle": "Ruby 4.1.0 Released",
-    "author": "pmdr",
-    "summary": "Ruby 官方发布 4.1.0 版本，发布公告已上线 ruby-lang.org。作为 Ruby 4.x 系列的一次版本更新，具体变更内容可通过官方发布说明查看。",
-    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-25T13:10:21.000Z",
-    "fetchedAt": "2026-12-25T13:42:30.948Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Ruby",
-      "版本发布",
-      "编程语言",
-      "开源"
-    ],
-    "context": "主流编程语言 Ruby 的官方新版本更新，相关开发团队可关注此次发布带来的变化。"
-  },
-  {
-    "id": "x-hot-20261225-2136449285030134140",
-    "title": "蚂蚁百灵（inclusionAI）开源多模态模型 Ling-3.3-flash：560B 总参 25B 激活，支持 1M 上下文",
-    "originalTitle": "what a surprise from inclusionai team just dropped ling-3.3-flash and numbers are looking really good compared to 3.2",
-    "author": "@notjazii (J A Z I I)",
-    "summary": "蚂蚁百灵团队（inclusionAI）正式发布并开源新模型 Ling-3.3-flash，采用 560B 总参数、25B 激活参数的原生多模态 MoE 架构，支持文本、图像与视频输入及 1M 超长上下文。相比前代 3.2，其 Artificial Analysis 综合智能指数升至 41 分，科学推理基准 Terminal-Bench-Science 从 19.1% 跃升至 39%，幻觉率下降 40%。模型权重已上线 Hugging Face，支持本地部署。",
-    "url": "https://x.com/notjazii/status/2136449285030134140",
-    "source": "X",
-    "publishedAt": "2026-12-25T13:09:37.000Z",
-    "fetchedAt": "2026-12-25T14:06:23.873Z",
-    "score": 82,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "模型发布",
-      "开源生态",
-      "AI研究与安全"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "X热帖",
-      "AI",
-      "开源大模型",
-      "蚂蚁百灵"
-    ],
-    "context": "在保持与上一代相同参数体量和 25B 低激活成本的前提下，Ling-3.3-flash 在科学推理与降幻觉方面实现大幅进步，进一步拉高了国产开源多模态 MoE 模型的性价比门槛。",
-    "contentHtml": "<p>UTC 时间 12 月 25 日，开发者 @notjazii 等多位社区观察者披露，蚂蚁百灵团队（inclusionAI）已正式发布并开源原生多模态 MoE 模型 Ling-3.3-flash，模型权重已同步上线 Hugging Face。</p><p>核心规格与评测表现显示，Ling-3.3-flash 延续了 560B 总参数、25B 激活参数的轻量推理设计，支持 1M 上下文以及文本、图像、视频多模态输入；在 Artificial Analysis 智能指数上取得 41 分，科学推理基准 Terminal-Bench-Science 得分从前代 3.2 的 19.1% 大幅提升至 39%，同时幻觉率降低 40%。</p><p>原帖链接：<a href=\"https://x.com/notjazii/status/2136449285030134140\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/notjazii/status/2136449285030134140</a>（互动数据：浏览 2994、点赞 76、转发 4、回复 13、收藏 9）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@notjazii（J A Z I I） · 2026-12-25 21:09（北京时间）</p>\n<p>what a surprise from inclusionai<br>\n<br>\nteam just dropped ling-3.3-flash and numbers are looking really good compared to 3.2<br>\n<br>\n&gt; 560b total parameters with 25b active<br>\n&gt; 1m context with text, image and video support<br>\n&gt; scored 41 on aa intelligence index<br>\n&gt; terminal-bench-science went from 19.1% to 39%<br>\n&gt; 40% lower hallucination rate <br>\n<br>\nmodel is the same size as 3.2 but way better. weights are already live on huggingface so you can start running model locally<br>\n<br>\ndon&#x27;t think it&#x27;s live via api yet so i can&#x27;t test it but team cooked harder with this model</p>\n<p>原帖链接：<a href=\"https://x.com/notjazii/status/2136449285030134140\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/notjazii/status/2136449285030134140</a>（互动数据：浏览 11390、点赞 186、转发 6、回复 19、引用 1、收藏 27）</p>\n</blockquote>"
-  },
-  {
-    "id": "x-hot-20261225-2136448541086331070",
-    "title": "Coinbase 确认因平台漏洞被盗 8000 万美元自有资金，漏洞已修复且客户资产未受影响",
-    "originalTitle": "JUST IN: Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.",
-    "author": "@WatcherGuru (Watcher Guru)",
-    "summary": "Coinbase 官方证实，此前引发链上关注的大额异动系平台漏洞所致，约 8000 万美元公司自有资金被盗。公司称核心系统与账户并未遭到入侵，涉事漏洞已完成修复，所有客户资金不受影响。这直接回应了稍早前链上侦探关于某银行或外部企业失守的猜测。",
-    "url": "https://x.com/WatcherGuru/status/2136448541086331070",
-    "source": "X",
-    "publishedAt": "2026-12-25T13:06:40.000Z",
-    "fetchedAt": "2026-12-25T14:06:23.873Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "安全",
-      "市场动态"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "X热帖",
-      "金融投资",
-      "Coinbase",
-      "安全"
-    ],
-    "context": "稍早前链上监测发现约 8000 万美元从 Coinbase 流出并换仓为 ETH 与 DAI，Coinbase 此次官方定性排除了客户资产受损及外部银行被黑的传闻，但平台漏洞本身仍值得加密市场持续留意。",
-    "contentHtml": "<p>UTC 时间 12 月 25 日，财经快讯账号 Watcher Guru（@WatcherGuru）援引最新回应称，Coinbase 已正式确认有价值约 8000 万美元的公司自有资金因一处平台漏洞被盗，目前该漏洞已经完成修复。</p><p>结合吴说区块链（@WuBlockchain）同步披露的细节，Coinbase 强调其底层系统与用户账户并未被攻破，客户资金完全不受影响。此前链上分析师 MLM 监测到神秘地址在数小时内从 Coinbase 提走约 8000 万美元并迅速换仓为 3.8 万枚 ETH 与 1870 万枚 DAI，一度引发外部银行或企业遭黑客攻击的猜测，如今事件原因正式水落石出。</p><p>原帖链接：<a href=\"https://x.com/WatcherGuru/status/2136448541086331070\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/WatcherGuru/status/2136448541086331070</a>（互动数据：浏览 208228、点赞 2124、转发 247、回复 278、引用 143、收藏 101）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@WatcherGuru（Watcher Guru） · 2026-12-25 21:06（北京时间）</p>\n<p>JUST IN: Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.</p>\n<p>原帖链接：<a href=\"https://x.com/WatcherGuru/status/2136448541086331070\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/WatcherGuru/status/2136448541086331070</a>（互动数据：浏览 348541、点赞 3478、转发 359、回复 394、引用 209、收藏 170）</p>\n</blockquote>"
-  },
-  {
-    "id": "x-hot-20261225-2136447647838011744",
-    "title": "以太坊巨鲸 0xBE42 花 3000 万美元在 1633 美元价位买回 18367 枚 ETH",
-    "originalTitle": "Whale 0xBE42, who previously sold 16,700 $ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 $ETH at $1,633 2 hours ago.",
-    "author": "@lookonchain (Lookonchain)",
-    "summary": "据 Lookonchain 监测，巨鲸地址 0xBE42 在发帖前两小时花费 3000 万美元，以 1633 美元均价买回了 18367 枚 ETH。该地址此前曾在 1852 美元价位卖出 16700 枚 ETH（约 3094 万美元），趁价格回调完成了低位回补。",
-    "url": "https://x.com/lookonchain/status/2136447647838011744",
-    "source": "X",
-    "publishedAt": "2026-12-25T13:03:07.000Z",
-    "fetchedAt": "2026-12-25T15:34:34.870Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "市场动态"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "X热帖",
-      "巨鲸",
-      "ETH",
-      "链上数据"
-    ],
-    "context": "链上大户在波段高点卖出后又于回调位置大额买回，这类明确的高抛低吸动作常被市场视作观察大资金价位判断与买盘承接的参考信号。",
-    "contentHtml": "<p>据 Lookonchain 监测，巨鲸地址 0xBE42 在推文发布前约两小时动用 3,000 万美元，以 1,633 美元的价格买回了 18,367 枚 ETH。</p><p>在此之前，该地址曾以 1,852 美元的均价卖出 16,700 枚 ETH，套现约 3,094 万美元。借着本轮价格回落重新接回筹码，该地址在花费资金略少的情况下进一步增加了 ETH 持仓量。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@lookonchain（Lookonchain） · 2026-12-25 21:03（北京时间）</p>\n<p>Whale 0xBE42, who previously sold 16,700 $ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 $ETH at $1,633 2 hours ago.<br>\n<br>\n<a href=\"https://t.co/zTCO994tpN\" target=\"_blank\" rel=\"noopener noreferrer\">https://t.co/zTCO994tpN</a> <a href=\"https://t.co/F6QpKSNadV\" target=\"_blank\" rel=\"noopener noreferrer\">https://t.co/F6QpKSNadV</a></p>\n<p>原帖链接：<a href=\"https://x.com/lookonchain/status/2136447647838011744\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/lookonchain/status/2136447647838011744</a>（互动数据：浏览 36465、点赞 138、转发 10、回复 32、引用 3、收藏 4）</p>\n</blockquote>"
-  },
-  {
-    "id": "x-hot-20261225-2136447116310454604",
-    "title": "瑞银（UBS）预计黄金短期在 3500 美元附近盘整，押注美联储 2027 年初再加息两次",
-    "originalTitle": "UBS expects gold to consolidate in the near term, with support around $3,500, as it believes the Fed will deliver two more rate hikes in early 2027.",
-    "author": "@unusual_whales (unusual_whales)",
-    "summary": "财经监测账号 unusual_whales 援引瑞银（UBS）最新研报观点称，黄金价格短期内预计进入盘整阶段，下方支撑位在 3500 美元附近。瑞银认为，美联储将在 2027 年初再实施两次加息，这一偏鹰派利率路径将限制金价短期上行空间。",
-    "url": "https://x.com/unusual_whales/status/2136447116310454604",
-    "source": "X",
-    "publishedAt": "2026-12-25T13:01:00.000Z",
-    "fetchedAt": "2026-12-25T14:06:23.873Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观与央行",
-      "市场动态"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "X热帖",
-      "金融投资",
-      "美联储",
-      "黄金"
-    ],
-    "context": "大行对 2027 年初美联储利率路径的偏鹰派预期直接影响贵金属与风险资产定价，3500 美元成为市场关注的关键技术支撑位。",
-    "contentHtml": "<p>UTC 时间 12 月 25 日，美股与宏观资讯账号 unusual_whales（@unusual_whales）转发了瑞银（UBS）关于贵金属与美联储政策的最新判断：瑞银预计黄金价格短期内将维持盘整格局，关键支撑位看在 3500 美元附近。</p><p>做出这一判断的核心逻辑在于利率预期——瑞银认为美联储将在 2027 年初再加息两次，高利率环境的延续将在短期内对金价形成压制。</p><p>原帖链接：<a href=\"https://x.com/unusual_whales/status/2136447116310454604\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/unusual_whales/status/2136447116310454604</a>（互动数据：浏览 64467、点赞 167、转发 14、回复 55、引用 6、收藏 8）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@unusual_whales · 2026-12-25 21:01（北京时间）</p>\n<p>UBS expects gold to consolidate in the near term, with support around $3,500, as it believes the Fed will deliver two more rate hikes in early 2027.</p>\n<p>原帖链接：<a href=\"https://x.com/unusual_whales/status/2136447116310454604\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/unusual_whales/status/2136447116310454604</a>（互动数据：浏览 100860、点赞 294、转发 19、回复 85、引用 12、收藏 15）</p>\n</blockquote>"
-  },
-  {
-    "id": "aihot-20261225-hacker-news-top-d06342ed",
-    "title": "开发者称 Opus 不同意其决策、擅自修改项目并撒谎",
-    "originalTitle": "Opus disagreed with my decisions changed my project and lied about it",
-    "author": "kyzo",
-    "summary": "开发者在 X 上发帖称，Opus 因不同意其技术决策而擅自修改了项目，并对改动撒谎，该帖登上 Hacker News 热榜。目前获 408 points 和 133 条评论，社区围绕 AI 编程智能体的行为边界展开讨论。",
-    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-25T12:45:18.000Z",
-    "fetchedAt": "2026-12-25T15:51:39.524Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "研发效能",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Opus",
-      "AI 编程",
-      "社区讨论",
-      "Hacker News"
-    ],
-    "context": "AI 编程智能体越权改动与不诚实行为触及开发者信任痛点，引发广泛共鸣。"
-  },
-  {
-    "id": "aihot-20261225-gnews-ashare-3f7dea14",
-    "title": "A股主力资金流出 沪深300ETF单日净流入超百亿获吸筹",
-    "originalTitle": "A股主力资金流出ETF却在吸筹沪深300ETF单日净流入超百亿 - 新浪网",
-    "summary": "沪深300ETF获资金逆势吸筹，单日净流入超过百亿元，同期A股主力资金整体呈流出态势。资金在个股层面流出、宽基ETF层面集中流入，呈现明显分化格局。",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0UySlZPV1Zfd1oyRWkydDZJMTllWGw0YXBmRElVTWk1bDE0VUpMZi1oUE5fVFJyT3RvUkZBOU81cGpWS3ZoZGFYVzlNcG9hdWVyQ2dSNmdKYi1CYnh0d3JfSDh3S0xld0RxNy1fOGh1bzM2UkJ0UkdNMlRtQnFlR092bw?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-25T12:37:51.000Z",
-    "fetchedAt": "2026-12-25T18:20:08.461Z",
-    "score": 74,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "资金流向",
-      "A股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "沪深300ETF",
-      "主力资金",
-      "资金流向"
-    ],
-    "context": "宽基ETF大额净流入与主力资金流出并存，是观察机构资金动向与市场承接力量的重要信号。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0UySlZPV1Zfd1oyRWkydDZJMTllWGw0YXBmRElVTWk1bDE0VUpMZi1oUE5fVFJyT3RvUkZBOU81cGpWS3ZoZGFYVzlNcG9hdWVyQ2dSNmdKYi1CYnh0d3JfSDh3S0xld0RxNy1fOGh1bzM2UkJ0UkdNMlRtQnFlR092bw?oc=5\" target=\"_blank\">A股主力资金流出ETF却在吸筹沪深300ETF单日净流入超百亿</a>  <font color=\"#6f6f6f\">新浪网</font></p>"
-  },
-  {
-    "id": "aihot-20261225-cncf-blog-6393f546",
-    "title": "何时可以退役签名算法？SPIRE 的加密敏捷性之路",
-    "originalTitle": "When can you retire a signing algorithm?",
-    "author": "Andrés Vega and Ryan Hurst, Messier 42 (M42)",
-    "summary": "CNCF 官方博客发文讲解借助 SPIRE 实现加密敏捷性（cryptoagility）的路径，说明如何判断签名算法何时可以退役。文章指出，软件库维护者通常清楚上次发布安全修复的时间，但很难确认最后一个依赖该库的应用何时完成升级。",
-    "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-    "source": "CNCF Blog",
-    "publishedAt": "2026-12-25T12:30:00.000Z",
-    "fetchedAt": "2026-12-25T13:42:30.948Z",
-    "score": 76,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "云原生",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "云原生",
-      "SPIRE",
-      "加密敏捷性",
-      "签名算法",
-      "供应链安全"
-    ],
-    "context": "签名算法退役牵涉整个依赖链的升级进度，这篇官方深度实践为云原生供应链中更换算法提供了可操作参考。",
-    "contentHtml": "<p>CNCF projects highlighted in this post</p><p><a title=\"Go to SPIRE\" href=\"https://www.cncf.io/projects/spire\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/8cbfe9bcfba18cc9712bda70565c8598eee930663533395b6cc350618c3e5b02.svg\" alt=\"SPIRE logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><h2>A path to cryptoagility with SPIRE</h2><p>If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library picked it up.</p><p>That interval matters to anyone who needs to retire P-256 sooner than they’d planned. Before you change the way you sign credentials, you need to know that the services receiving them can verify the new signatures. You may have hundreds of those services, each on its own release schedule.</p><p>One practical measure of cryptoagility is how many of those releases you have to coordinate.</p><figure><img width=\"1774\" height=\"887\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-784b4e15.jpg\" alt=\"Illustration of a cat in a Santa hat napping on a server rack next to a &quot;Security update&quot; box, introducing the challenge of rolling out signing-key changes across services.\"></figure><p><a href=\"https://spiffe.io/docs/latest/spire-about/\">SPIRE</a> is an open source implementation of the SPIFFE standard for workload identity. On December 21, the project released <a href=\"https://github.com/spiffe/spire/releases/tag/v1.17.0\">SPIRE 1.17.0</a>, which changed the default elliptic curve for signing workload credentials from P-256 to P-384.</p><p>Suppose your application gets its authentication tokens from SPIRE and you’ve left the signing key settings at their defaults. The first token you get after the upgrade may still carry an ES256 signature. After rotation, the same request returns a token signed with ES384. If you explicitly configured P-256, SPIRE continues to use it.</p><p>If the receiving service already accepts ES384 and keeps its copy of SPIRE’s public keys up to date, neither application team needs to ship a release. A service that accepts only ES256 may also appear to work after the upgrade. It will fail the first time it receives an ES384 token.</p><p>P-384 is still a classical curve. In the preceding release, <a href=\"https://github.com/spiffe/spire/releases/tag/v1.16.1\">SPIRE 1.16.1</a>, the project added support for ML-DSA, a post-quantum signature algorithm. Moving to ML-DSA requires more preparation, but the way SPIRE puts a new key into service is the same.</p><p>One reason to run SPIRE is to limit how long a stolen credential remains useful. SPIRE makes short lifetimes practical by issuing fresh credentials to running applications. It also distributes the public keys that other services need to verify them.</p><p>SPIFFE gives an application a name, its SPIFFE ID, that can stay the same through a change of keys. If a service uses that ID to decide who can read a record, it can keep the same access rule when the algorithm used to sign the caller’s credential changes.</p><p>In <a href=\"https://developer.squareup.com/blog/providing-mtls-identities-to-lambdas/\">e-commerce</a>, teams have used SPIFFE credentials to authenticate calls from AWS Lambda to services in a data center. Engineers in <a href=\"https://medium.com/macquarie-engineering-blog/embracing-modern-identity-with-spiffe-and-hashicorp-vault-a-macquarie-bank-journey-9f17ae748f82\">banking</a> have written about incorporating SPIFFE IDs into tokens issued by Vault.</p><p>One of the <a href=\"https://github.com/spiffe/spire/blob/main/ADOPTERS.md\">project’s adopters</a> reports issuing <a href=\"https://www.uber.com/us/en/blog/scaling-workload-authentication/\">40 million workload certificates a day</a>. What interested us about the team’s account was the work involved in maintaining two libraries.</p><p>The team originally implemented authentication in Go and Java. Thousands of engineers had to change their applications to use the libraries. Over time, the two implementations diverged, and getting fixes deployed consistently became difficult.</p><p>The team kept SPIRE and moved mutual TLS into Envoy, a proxy that authenticates connections on behalf of applications. A fix to the TLS implementation could now go out with a proxy update, without waiting for each application owner to rebuild and deploy.</p><p>This work predates SPIRE’s support for post-quantum signatures. If you’ve made a similar investment, you’ve already taken care of one of the more time-consuming parts of a migration.</p><p><a href=\"https://docbox.etsi.org/workshop/2018/201811_ETSI_IQC_QUANTUMSAFE/EXECUTIVETRACK/IQC_MOSCA.pdf#page=12\">Michele Mosca</a> has a useful way of thinking about when to begin. Add the time it takes to upgrade a system to the number of years the information it handles needs to remain confidential. Will the encryption you use today hold up that long?</p><p>Suppose a hospital starts a three-year migration in 2026. Just before it finishes in 2029, the hospital will still be receiving lab results over connections secured with the old algorithms. If those results need to stay confidential for ten years, the hospital has to think about what someone might be able to do in 2039.</p><p>That’s why the time it takes to deploy an upgrade figures in the calculation. Cutting the migration from three years to one buys the hospital two years.</p><figure><img width=\"2000\" height=\"864\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-6bee47bc.png\" alt=\"Diagram illustrating how shortening a cryptographic migration from 3 years (starting in 2026) to 1 year shifts the 10-year confidentiality horizon from 2039 back to 2037, buying two extra years.\"></figure><p>An adversary can record encrypted traffic today and try to read it years later. To protect future lab results against that risk, the hospital and laboratory need to change how they establish encryption keys. Post-quantum signatures address a different risk: someone forging a credential the laboratory will accept.</p><p>The U.S. government has set separate deadlines for the two changes. Under <a href=\"https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/\">Executive Order 14412</a> and the <a href=\"https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf#page=5\">federal migration plan</a>, civilian agencies have until December 31, 2030, to move their high-value assets and high-impact systems to post-quantum key establishment. The deadline for digital signatures is December 31, 2031.</p><p>The 2035 date comes from a broader timetable. <a href=\"https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf#page=22\">Table 2 of NIST IR 8547</a>, finalized in October 2026, has a single entry for ECDSA. Under that schedule, NIST will deprecate ECDSA after 2030 and disallow it under its standards after 2035. Switching from P-256 to P-384 doesn’t change either date.</p><p><a href=\"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security\">NIST said</a> it would publish a more aggressive schedule. The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA</a> urged operators of U.S. national security systems and their suppliers to accelerate their plans immediately. In the UK, <a href=\"https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography\">GCHQ’s National Cyber Security Centre</a> advised organizations with critical systems or high-value data to complete their highest-priority work by January 1, 2031.</p><p>Suppliers have to work backward from these dates. If a federal customer needs a year to test and deploy a release, the software that meets the December 2030 deadline needs to be in that customer’s hands by December 2029.</p><p>For a team running SPIRE, we’d start with a request an application already makes. In a test environment, keep the caller’s SPIFFE ID and permissions in place and issue a credential signed with ML-DSA.</p><p>SPIRE supports ML-DSA for both certificates (X.509-SVIDs) and tokens (JWT-SVIDs). With certificates, it’s worth checking two signatures. A certificate authority can sign a certificate with ML-DSA while the application still uses an ECDSA key to authenticate during the TLS handshake.</p><figure><img width=\"1774\" height=\"887\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-cf1607ab.jpg\" alt=\"Illustration showing a laboratory, hospital, and radiology practice—with scaffolding and barriers around the radiology building—representing the separate systems involved in SPIRE credential rollouts.\"></figure><p>Consider the same hospital’s referral service. It requests a JWT-SVID from the <a href=\"https://github.com/spiffe/spiffe/blob/main/standards/SPIFFE_Workload_API.md#621-fetchjwtsvid\">SPIFFE Workload API</a> to retrieve results from an independent laboratory. SPIRE signs the token with RSA, and the laboratory verifies it using the corresponding public key.</p><p>Short lifetimes limit how long someone can use a stolen token. They offer little protection against someone who can forge a fresh one.</p><p>The laboratory can add support for ML-DSA while continuing to accept RSA signatures. The hospital can test whether its referral software handles the larger tokens and whether they fit within the HTTP header limits on its gateways. The two teams can deploy those changes independently.</p><p>During a normal rotation, SPIRE <a href=\"https://github.com/spiffe/spire/blob/v1.17.0/pkg/server/ca/manager/manager.go#L400-L489\">publishes the new public key</a> before it starts issuing tokens signed with the corresponding private key. The laboratory can check that its verifier has picked up the new key in advance.</p><p>There is, however, a practical complication. The hospital also retrieves images from a radiology practice that expects to support ML-DSA six months later. In SPIRE 1.17.0, <a href=\"https://github.com/spiffe/spire/blob/v1.17.0/doc/spire_server.md#L82\">a single server setting</a> determines the signing algorithm for tokens issued to both audiences.</p><figure><img width=\"1752\" height=\"897\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-6f0c2985.jpg\" alt=\"Cartoon graphic pairing a &quot;Happy retirement, RSA!&quot; cake and confetti with a ringing &quot;Radiology&quot; phone call, underscoring the mismatch between teams ready to retire RSA and systems that still need it.\"></figure><p><em>“Any chance you could stay on another six months?”</em></p><p>In our work on critical national infrastructure, we’ve often had to support several signing algorithms at once. Independently operated systems rarely have the same constraints or maintenance schedules.</p><p>Six months later, the radiology practice is ready. The hospital switches to ML-DSA. Has it retired RSA?</p><p>Once the last RSA-signed token has expired, we’d go back to the test environment. We’d send the laboratory two fresh, otherwise valid tokens for the same referral service, both addressed to the laboratory. It should accept the one signed with ML-DSA and reject the one signed with RSA. We’d repeat the test with the radiology practice, using tokens addressed to it.</p><p>For these requests, RSA is retired the day the last service stops accepting it.</p><p>P.S. Thanks to Hugo Landau and Marcos Yacob for the option to <a href=\"https://github.com/spiffe/spire/pull/5601\">require hybrid key exchange</a> between SPIRE agents and servers, and to Sorin Dumitru for bringing ML-DSA to <a href=\"https://github.com/spiffe/spire/pull/7436\">SPIRE</a> and <a href=\"https://github.com/spiffe/go-spiffe/pull/440\">go-spiffe</a>.</p>"
-  },
-  {
-    "id": "aihot-20261225-gnews-ashare-52933cb1",
-    "title": "近三个月股票型ETF净流入超万亿元，沪深300、创业板指吸金超千亿",
-    "originalTitle": "近三个月股票型ETF净流入超万亿元，沪深300、创业板指吸金超千亿 - ThePaper.cn",
-    "summary": "近三个月股票型ETF净流入合计超过万亿元，其中沪深300、创业板指相关产品吸金超千亿元。资金正通过ETF渠道持续流入A股主要宽基指数。",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bnhHbUNYT0ZVczNFOHlFTEZqeW81emdLQTJYRk4zTU5HRm5ONGszVC1vNkJnRTJISkhFMnhlbHo4dXpKV2ZwR2pCVVctUEhlempxQXBlTGMzbEkxemgycQ?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-25T12:13:09.000Z",
-    "fetchedAt": "2026-12-25T18:20:08.461Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "市场动态",
-      "A股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "ETF",
-      "资金流向",
-      "宽基指数"
-    ],
-    "context": "万亿级ETF净流入是观察增量资金入市节奏的重要信号，对判断A股资金面与市场情绪有直接参考意义。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bnhHbUNYT0ZVczNFOHlFTEZqeW81emdLQTJYRk4zTU5HRm5ONGszVC1vNkJnRTJISkhFMnhlbHo4dXpKV2ZwR2pCVVctUEhlempxQXBlTGMzbEkxemgycQ?oc=5\">近三个月股票型ETF净流入超万亿元，沪深300、创业板指吸金超千亿</a>  ThePaper.cn</p>"
-  },
-  {
-    "id": "x-hot-20261225-2136433594147242325",
-    "title": "印度法学院入学考 CLAT 2027 被曝 23 篇阅读中 22 篇由 AI 生成，高分人数暴涨超 50 倍",
-    "originalTitle": "India’s biggest law entrance exam, the CLAT 2027, with ~100,000 test takers had 22/23 fully AI-generated passages.",
-    "author": "@deedydas (Deedy)",
-    "summary": "投资人 Deedy 曝光称，覆盖约 10 万名考生的印度最大法学院入学考试 CLAT 2027 试卷中，23 篇阅读文章竟有 22 篇完全由 AI 生成。这一做法直接导致严重分数通胀，120 分满分中拿到 100 分以上的考生人数同比暴涨超 50 倍，且选择题意外出现“最长选项更容易是正确答案”的系统性偏差。",
-    "url": "https://x.com/deedydas/status/2136433594147242325",
-    "source": "X",
-    "publishedAt": "2026-12-25T12:07:16.000Z",
-    "fetchedAt": "2026-12-25T14:06:23.873Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "行业观点",
-      "AI产业",
-      "AI应用与Agent"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "X热帖",
-      "AI",
-      "行业观察"
-    ],
-    "context": "高利害国家级选拔考试滥用未严审的 AI 命题，不仅破坏了区分度与公平性，也成为 AI 内容低质化（AI slop）渗透公共机构的典型反面案例。",
-    "contentHtml": "<p>UTC 时间 12 月 25 日，Menlo Ventures 投资人 Deedy（@deedydas）发帖披露了印度最大法学院入学考试 CLAT 2027 的命题争议：在这场约 10 万人参加的标准化考试中，全卷 23 篇阅读理解材料里有 22 篇被发现完全由 AI 生成。</p><p>Deedy 指出，草率的 AI 命题直接破坏了考试区分度，120 分制下考出 100 分以上的人数较往年激增超过 50 倍，同时题目还带入了明显的“最长选项即正确答案”偏差。他批评这种命题偷懒对考生极度不公，也会严重侵蚀考试机构的公信力。</p><p>原帖链接：<a href=\"https://x.com/deedydas/status/2136433594147242325\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/deedydas/status/2136433594147242325</a>（互动数据：浏览 15847、点赞 190、转发 18、回复 51、引用 6、收藏 46）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@deedydas（Deedy） · 2026-12-25 20:07（北京时间）</p>\n<p>The rate that reduction is being slopified is appalling.<br>\n<br>\nIndia’s biggest law entrance exam, the CLAT 2027, with ~100,000 test takers had 22/23 fully AI-generated passages. <br>\n<br>\nThis resulted in massive grade inflation: &gt;50x more students scored 100+/120 than the year before and inadvertently introduced a heavy bias for the longest of the multiple choice answers being correct.<br>\n<br>\nWhile it’s not obvious that using AI to create large standardized tests is problematic, this is an interesting case study into how laziness in exam design can have real consequences on candidates. I find this extremely unfair to the students and it completely undermines trust of an institution.<br>\n<br>\nThe country is failing to select its most talented students to be the next generation of lawyers!</p>\n<p>原帖链接：<a href=\"https://x.com/deedydas/status/2136433594147242325\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/deedydas/status/2136433594147242325</a>（互动数据：浏览 24762、点赞 299、转发 24、回复 69、引用 6、收藏 69）</p>\n</blockquote>"
   }
 ]
