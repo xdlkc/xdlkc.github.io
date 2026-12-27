@@ -11,6 +11,9 @@ tags:
   - "上下文工程"
 categories:
   - 翻译
+audio: /uploads/bytemohit-context-engineering-reading-list/audio.mp3
+audio_mode: podcast
+audio_duration: "06:49"
 ---
 中文翻译｜原作者 [Mohit Goyal (Harness arc)](https://x.com/ByteMohit)
 
