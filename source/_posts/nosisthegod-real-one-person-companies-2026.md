@@ -11,6 +11,9 @@ tags:
   - "AI"
 categories:
   - 翻译
+audio: /uploads/nosisthegod-real-one-person-companies-2026/audio.mp3
+audio_mode: podcast
+audio_duration: "06:30"
 ---
 中文翻译｜原作者 [enzo](https://x.com/NosisTheGod)
 
