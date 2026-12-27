@@ -11,6 +11,9 @@ tags:
   - "模型评测"
 categories:
   - 翻译
+audio: /uploads/artificialanlys-deepseek-v4-1-flash-1214-api-endpoints/audio.mp3
+audio_mode: podcast
+audio_duration: "07:19"
 ---
 中文翻译｜原作者 [Artificial Analysis](https://x.com/ArtificialAnlys)
 
