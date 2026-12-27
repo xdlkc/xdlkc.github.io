@@ -1,0 +1,20 @@
+{
+  "slug": "amigolu-deepseek-harness-12-creators",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2324,
+  "chunks": 1,
+  "duration_ms": 446652,
+  "duration": "07:27",
+  "cache_hash": "b8e7449094a5cac3",
+  "highlights": [
+    "三阶学习路径：把收藏教程改为“会用、看懂、会改造”的递进目标；先跑通安装配置与工作流，再转向源码、插件和自有系统建设。",
+    "单代理循环拆解：源码级笔记已形成8篇系列，并以可视化方式追踪Agent Loop与Subagent编排，补足仅靠插件调用无法理解的运行机制。",
+    "Cordis扩展机制：Minke以本地优先桌面工作区承载DSH能力，并通过Cordis patch扩展生态，说明工作流定制不必侵入核心实现。",
+    "工作流插件化：将浏览器操作、搜索、上下文压缩和侧边栏能力封装为可复用插件，可结合dshmarket直接组装日常自动化流程。",
+    "遥测隐私边界：Session Log上传可通过源码与抓包交叉验证；dsh-no-telemetry拦截上传，为敏感环境提供可审计的隐私改造路径。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

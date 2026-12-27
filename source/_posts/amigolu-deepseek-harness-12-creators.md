@@ -15,6 +15,9 @@ original_url: https://x.com/amigolu_/status/2125884591353602125
 original_title: "还在反复装环境？DeepSeek Harness 从「会用 → 看懂 → 会改造」，关注这 12 个博主"
 canonical_original: true
 cover: /uploads/amigolu-deepseek-harness-12-creators/cover.jpg
+audio: /uploads/amigolu-deepseek-harness-12-creators/audio.mp3
+audio_mode: podcast
+audio_duration: "07:27"
 ---
 ![](/uploads/amigolu-deepseek-harness-12-creators/cover.jpg)
 
