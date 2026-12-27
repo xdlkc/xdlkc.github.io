@@ -11,6 +11,9 @@ tags:
   - "AI视频"
 categories:
   - 翻译
+audio: /uploads/aravsrinivas-perplexity-computer-cloud-gpus-video/audio.mp3
+audio_mode: podcast
+audio_duration: "07:19"
 ---
 中文翻译｜原作者 [Aravind Srinivas](https://x.com/AravSrinivas)
 

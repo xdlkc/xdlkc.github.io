@@ -1,0 +1,20 @@
+{
+  "slug": "aravsrinivas-perplexity-computer-cloud-gpus-video",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2205,
+  "chunks": 1,
+  "duration_ms": 439380,
+  "duration": "07:19",
+  "cache_hash": "a0a1edd8705386d7",
+  "highlights": [
+    "非游戏引擎路径：绕过现成引擎，以 C++、CUDA 与 NVIDIA OptiX 从零构建硬件加速路径追踪器，换取微距光照和材质的直接控制，但需承担完整渲染栈研发。",
+    "文献驱动求解器：Astra 6.3 与 Opus 5.6 组成的 Agent 集群研读材料强度和断裂力学论文，再编写定制物理求解器与着色器，形成“研究—模型—代码—仿真”的可执行闭环。",
+    "独立细丝断裂：刀刃下的 993 根尼龙细丝分别建模并模拟拉伸、绷断，而非用贴图或统计效果伪造，使断裂形态与时序可由材料力学约束驱动。",
+    "动态接触材质：连圆珠笔滚珠滚动中的墨水转移也被模拟，表明定制路径追踪器不只复现静态外观，还覆盖接触过程与材料在几何表面的迁移。",
+    "云端GPU成本边界：同一任务租用云端 GPU 运行 7 小时、花费 1430 美元，证明高价值稀缺镜头可按需获得算力，但难以直接覆盖实时交互或大批量生成。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
