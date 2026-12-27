@@ -1,0 +1,20 @@
+{
+  "slug": "sera00111-quant-failure-case-library-10-communities",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2117,
+  "chunks": 1,
+  "duration_ms": 419904,
+  "duration": "07:00",
+  "cache_hash": "b40a4ebf5558f932",
+  "highlights": [
+    "失败前置闸门：AI已能批量生成策略；缺少历史失败检索和验证门禁时，生成越快越可能规模化重复错误。案例库目标覆盖100、500乃至1000例，并在每次AI生成前先检索同类失败。",
+    "证据采集与分类：Reddit、QuantConnect、SSRN与NBER等取证，按虚假Alpha、Alpha衰减、统计过拟合、数据错误、成本失控、执行失败、程序故障、风险模型失效、对手方风险、人为干预分类。",
+    "三层资产架构：Markdown供人审阅，JSONL供AI检索，Python把经验转成可执行验证代码；案例保存来源证据、盈利假设、失败结果、根因、风控规则和测试代码，并区分实盘、回测、模拟与未核实自述。",
+    "反事实压力测试：24小时动量样本外毛收益15.3%，扣成本后转为-24.5%；反向信号和随机入场检验优势，重复平仓拆成9至11次要求去重、状态机与并发测试；百余家CFD数据可建经纪商执行质量及对手方风险库。",
+    "成交逆向选择：Bybit逾300万笔、Binance约4万笔实盘实验显示，潜在盈利订单更易失败或劣价成交，亏损订单反易成交；固定滑点失真，HftBacktest可建模延迟、成交概率、盘口深度与队列位置。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

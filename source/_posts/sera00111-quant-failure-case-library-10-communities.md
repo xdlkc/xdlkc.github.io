@@ -15,6 +15,9 @@ original_url: https://x.com/sera00111/status/2130969774687449299
 original_title: "我们如何构建量化失败案例库，以及 10 个值得收藏的量化研究社区"
 canonical_original: true
 cover: /uploads/sera00111-quant-failure-case-library-10-communities/media-01.jpg
+audio: /uploads/sera00111-quant-failure-case-library-10-communities/audio.mp3
+audio_mode: podcast
+audio_duration: "07:00"
 ---
 分享一下我们如何构建量化失败案例库，以及10个值得收藏的量化研究社区
 
