@@ -15,6 +15,9 @@ original_url: https://x.com/Khazix0918/status/2135202142826975414
 original_title: "OpenAI 发布最强模型 GPT-Ada，只是这一次，它不再属于所有人了"
 canonical_original: true
 cover: /uploads/khazix-openai-gpt-ada-not-for-everyone/cover.jpg
+audio: /uploads/khazix-openai-gpt-ada-not-for-everyone/audio.mp3
+audio_mode: podcast
+audio_duration: "07:10"
 ---
 ![](/uploads/khazix-openai-gpt-ada-not-for-everyone/cover.jpg)
 
