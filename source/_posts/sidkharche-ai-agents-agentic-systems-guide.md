@@ -11,6 +11,9 @@ tags:
   - "系统设计"
 categories:
   - 翻译
+audio: /uploads/sidkharche-ai-agents-agentic-systems-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "07:06"
 ---
 中文翻译｜原作者 [Siddharth](https://x.com/SidKharche)
 
