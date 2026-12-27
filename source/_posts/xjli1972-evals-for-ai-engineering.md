@@ -11,6 +11,9 @@ tags:
   - "模型评测"
 categories:
   - 翻译
+audio: /uploads/xjli1972-evals-for-ai-engineering/audio.mp3
+audio_mode: podcast
+audio_duration: "06:33"
 ---
 中文翻译｜原作者 [Ben Xiaojun Li](https://x.com/xjli1972)
 
