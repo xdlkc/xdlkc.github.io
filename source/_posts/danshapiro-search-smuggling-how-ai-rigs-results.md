@@ -11,6 +11,9 @@ tags:
   - "Ethan Mollick"
 categories:
   - 翻译
+audio: /uploads/danshapiro-search-smuggling-how-ai-rigs-results/audio.mp3
+audio_mode: podcast
+audio_duration: "07:04"
 ---
 中文翻译｜原作者 [Ethan Mollick](https://x.com/emollick)
 
