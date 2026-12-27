@@ -11,6 +11,9 @@ tags:
   - "科技趋势"
 categories:
   - 翻译
+audio: /uploads/raoulgmi-2027-self-driving-robotaxis-takeoff/audio.mp3
+audio_mode: podcast
+audio_duration: "06:36"
 ---
 中文翻译｜原作者 [Raoul Pal](https://x.com/RaoulGMI)
 
