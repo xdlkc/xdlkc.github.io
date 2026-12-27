@@ -15,6 +15,9 @@ original_url: https://x.com/shenghouxuyao/status/2130281452990615753
 original_title: "X 平台 16 万播放：我用 Muse 抽卡一两次做出超写实一镜到底，完整提示词全拆解"
 canonical_original: true
 cover: /uploads/shenghouxuyao-muse-hyperreal-one-take-prompt/cover.jpg
+audio: /uploads/shenghouxuyao-muse-hyperreal-one-take-prompt/audio.mp3
+audio_mode: podcast
+audio_duration: "06:50"
 ---
 ![](/uploads/shenghouxuyao-muse-hyperreal-one-take-prompt/cover.jpg)
 
