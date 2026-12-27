@@ -11,6 +11,9 @@ tags:
   - "内容创作"
 categories:
   - 翻译
+audio: /uploads/emollick-ai-hard-scifi-space-combat-films/audio.mp3
+audio_mode: podcast
+audio_duration: "07:40"
 ---
 中文翻译｜原作者 [Ethan Mollick](https://x.com/emollick)
 
