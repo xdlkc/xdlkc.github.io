@@ -1,0 +1,20 @@
+{
+  "slug": "ericmiao-mira-vs-orca-how-to-choose",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2463,
+  "chunks": 1,
+  "duration_ms": 452916,
+  "duration": "07:33",
+  "cache_hash": "19df81b40ff3e7c5",
+  "highlights": [
+    "编排能力定上限：当模型持续变聪明，差距来自组织架构而非提示词；能否稳定驾驭5～10个 Agent 成为分水岭，Orca 管工程交付，Mira 管协作决策。",
+    "Orca 工作树隔离：任务自动建 Git Worktree 与分支，以 .worktreeinclude 共享依赖，免去重复 npm install；BYOS 复用 Claude Code、Codex 等 CLI。",
+    "设计模式反馈闭环：内置浏览器随任务独立预览，Design Mode 可点选页面元素，自动抓取 DOM、CSS 与截图回传 Agent；行级 Diff 评论可原地打回，闭合调试与验收链路。",
+    "决策流降噪：协调层吸收数千行终端日志，只把待拍板事项汇成带推荐项及图片、视频预览的决策卡片；人类确认后 Bot 才继续，角色频道与 Multiplayer 支撑多人多 Agent 协同。",
+    "分层编排边界：纯研发且八成时间审 Diff、调前端时优先 Orca；多域协作优先 Mira，本地执行或云端续跑按需切换；需编码时通过 orca CLI 串联两层。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

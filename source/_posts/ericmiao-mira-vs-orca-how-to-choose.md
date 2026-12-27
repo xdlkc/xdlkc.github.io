@@ -15,6 +15,9 @@ original_url: https://x.com/ericmiao/status/2134708160263016735
 original_title: "Mira、Orca 怎么选择？"
 canonical_original: true
 cover: /uploads/ericmiao-mira-vs-orca-how-to-choose/cover.jpg
+audio: /uploads/ericmiao-mira-vs-orca-how-to-choose/audio.mp3
+audio_mode: podcast
+audio_duration: "07:33"
 ---
 ![](/uploads/ericmiao-mira-vs-orca-how-to-choose/cover.jpg)
 
