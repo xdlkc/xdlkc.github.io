@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261228-the-decoder-d13b1547",
+    "title": "Senior SWE-bench 新基准显示：模糊提示词正在拖累 AI 编程 Agent 的表现",
+    "originalTitle": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+    "author": "Matthias Bastian",
+    "summary": "新基准 Senior SWE-bench 只给 18 个领先 AI 模型简短的编程任务指令而非详细提示，表现最好的 Claude Fable 5 在正确性与代码质量合计计算时也仅得 34.6%。测试显示，改用更精确的详细指令可将正确解法的比例平均提升 24.6 个百分点。",
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-28T18:41:12.000Z",
+    "fetchedAt": "2026-12-28T19:03:47.146Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "模型评测",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "SWE-bench",
+      "AI编程",
+      "Prompt工程",
+      "基准测试"
+    ],
+    "context": "在正确性和代码质量双重标准下，顶级模型在模糊任务上的成功率仍不足四成，提示词精确度对 Agent 实战表现影响显著。",
+    "contentHtml": "<p><strong>Vibe coding with vague prompts is all the rage, but on a new benchmark built around realistic tasks for senior developers, AI agents fare far better with specific instructions.</strong></p><p>The researchers behind Senior SWE-bench, published at ICLR 2027, take issue with how much help popular benchmarks like SWE-bench and SWE-Bench Pro give AI agents. Task descriptions include file names, function names, and hints about what's causing a bug. That gives models nearly ideal conditions for getting the code right.</p><p><a href=\"https://arxiv.org/abs/2612.35119\">Senior SWE-bench</a> instead gives agents the kind of terse requirements the researchers say experienced developers routinely work with. The median task description is just 26 percent as long as its counterpart in SWE-Bench Pro. In an experiment involving 30 tasks and five leading models, the researchers added hints about software design and how to diagnose the problem. The share of functionally correct solutions jumped by an average of 24.6 percentage points, but Code quality improved by just 2.3 percentage points.</p><p>Giving models more computing power produced a similar pattern. For models with multiple reasoning settings, going from the lowest to the highest improved functional correctness by an average of 11.6 percentage points. Code quality barely budged, slipping 0.9 percentage points on average.</p><p>All three Anthropic models the team tested earned their best overall scores at an intermediate reasoning setting. Pushing past that sweet spot brought code quality back down.</p><p>Taken together, the two experiments suggest that code quality depends more on the model itself than on how much guidance or computing power it gets, the researchers say. Sparse instructions mainly make it harder to get the code to work.</p><p>One reason to treat the quality scores with caution is that the researchers used two AI models to judge the code: Claude Sonnet 4.6 and GPT-5.4. The models draw on similar training data, so they could reinforce each other's errors and biases. Judging code quality is also inherently subjective to some degree, a limitation the authors acknowledge. To cross-check the AI assessments, they had four software engineers independently review 119 code changes.</p><h2>There's a wide gap between code that works and well-written code</h2><p>In all, the team tested 46 configurations of 18 leading models on 95 tasks, with three independent runs per task. On functional correctness alone, Claude Opus 5 led the field at the <code>xhigh</code> reasoning setting, solving an average of 60.7 percent of tasks. Factor in how clean the code is and how closely it follows the project's conventions, and the top score drops to 34.6 percent. By that measure, Claude Fable 5 takes the lead.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-1.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-1.png\" alt=\"Diagram of the Senior SWE-bench pipeline showing a task comparison, coding agent, prewritten tests, verification agent, and Taste Judge Panel.\" width=\"1193\" height=\"667\"></a><figcaption>Senior SWE-bench gives coding agents much shorter task descriptions than SWE-Bench Pro does. It uses prewritten tests and a new verification agent to check functional correctness, while a panel of AI models judges code quality. | Image: Ehrenberg, Chen et al.</figcaption></figure><p>What gives Fable 5 the edge is the quality of its working code. It solved just 54.1 percent of tasks correctly, but its quality score of 64.0 percent tied for the best in the field. Opus 5's lead on correctness at 60.7 percent came with a much lower quality score of 52.1 percent.</p><p>The tradeoff is even starker for GPT-5.6 Terra (<code>high</code>). It solved just 38.9 percent of tasks, yet its working solutions matched Fable 5's 64.0 percent quality score. Gemini 3.7 Flash (<code>high</code>) did better on correctness at 47.0 percent and considerably worse on quality at 41.5 percent.</p><p>Cost puts the rankings in a different light. Fable 5 ran up $3.80 per task in output tokens. GPT-5.6 Sol (<code>xhigh</code>) earned an overall score of 28.3 percent for $0.98 per task, about a quarter of what Fable 5 cost.</p><p>The researchers also checked how reliably the models could repeat their success. When only tasks a model solved three times in a row counted, even the highest overall score fell to 23.3 percent.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-2.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-2.png\" alt=\"Table of Senior SWE-bench results for 15 models across three tiers, with Overall, Behavioral Correctness, and Taste scores.\" width=\"1152\" height=\"523\"></a><figcaption>Claude Fable 5 leads overall at 34.6 percent, while Claude Opus 5 tops the functional correctness rankings at 60.7 percent. The table shows how widely correctness and code quality scores diverge across all 15 models evaluated. | Image: Ehrenberg, Chen et al.</figcaption></figure><h2>Experience still matters</h2><p>More detailed specifications alone won't cut it. Senior SWE-bench expects agents to do what experienced developers do: infer unwritten standards from the codebase and recognize, for example, when to hook a new interface into an existing authentication system or put a limit on an otherwise unbounded list.</p><p>The benchmark doesn't yet capture how well agents ask follow-up questions when requirements are unclear, review teammates' code, or pick up where they left off on larger projects across multiple sessions. The authors say experienced developers still have an edge precisely where reading between the lines is no longer enough and professional judgment comes into play.</p>"
+  },
+  {
     "id": "aihot-20261228-eastmoney-724-d6a7eec8",
     "title": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议",
     "summary": "Anthropic旗下Claude桌面应用近日被曝内置设备检测模块，可获取用户电脑的多项信息。Anthropic工程师回应称，该功能旨在防范账号滥用且相关测试已关闭，但其数据收集范围与透明度仍引发争议。",
@@ -16226,37 +16260,5 @@
     ],
     "context": "年末市场对 AI 资本开支回报周期与算力股估值的分歧加大，监管与宏观圈层人物的谨慎发声容易放大资金对见顶节奏的敏感度。",
     "contentHtml": "<p>前美国证监会主席 Gary Gensler 在 CNBC 节目中表示，微软、亚马逊、Alphabet、Meta 与甲骨文等巨头推动的 AI 基础设施资本开支潮，预计将在未来 12 到 24 个月内（延续至 2027–2028 年）达到阶段性高点。</p>\n<p>他特别强调「股票市场通常会先于支出周期见顶」，这意味着即便 AI 产业本身继续落地，NVDA、AMD、AVGO、MU 等算力硬件股的估值拐点也可能早于云厂商 CapEx 放缓到来。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Shadow0Whale（Shadow Whale） · 2026-12-27 19:46（北京时间）</p>\n<p>🚨🔥 GARY GENSLER JUST SOUNDED THE ALARM ON AI. AND HIS WARNING COULD BE A MASSIVE WAKE-UP CALL FOR NVIDIA INVESTORS.<br><br>THE AI BOOM COULD PEAK IN 2027–2028. BUT THE STOCK MARKET MAY CRASH BEFORE THE SPENDING DOES.<br><br>If you own $NVDA, $AMD, $AVGO, $MU, $IREN, $NBIS, or $CRWV, TAKE 3 MINUTES AND READ THIS CAREFULLY.<br><br>Remember Gary Gensler?<br><br>The former SEC Chairman who became one of Wall Street's most controversial regulators?<br><br>He's now raising a different kind of alarm.<br><br>This time, it's about AI.<br><br>In his latest CNBC appearance, Gensler warned that the massive AI capital expenditure cycle could crest within the next 12–24 months, potentially extending into 2028.<br><br>But one part of his warning deserves MUCH more attention:<br><br>&quot;Usually stock markets crest before it.&quot;<br><br>Read that again.<br><br>He's not necessarily saying AI will fail.<br><br>He's warning that AI stocks could peak BEFORE the AI infrastructure spending cycle actually reaches its peak.<br><br>And that's a very different story.<br><br>1. THE AI REVOLUTION IS REAL. BUT THE INVESTMENT BILL IS GETTING ENORMOUS.<br><br>Microsoft, Amazon, Alphabet, Meta, and Oracle are pouring unprecedented amounts of money into AI infrastructure.<br><br>Their combined annual capital expenditure reportedly climbed from approximately $149 BILLION in fiscal 2023 to an estimated $734 BILLION in fiscal 2026.<br><br>Think about that.<br><br>Hundreds of billions of dollars are being committed to GPUs, data centers, electricity, cooling systems, and networking infrastructure.<br><br>But here's the billion-dollar question:<br><br>WILL THE REVENUE GENERATED BY AI JUSTIFY THE MASSIVE COST OF BUILDING IT?<br><br>Gensler has argued that the AI ecosystem could eventually need approximately $3 TRILLION in annual revenue by 2030 to support the scale of investment.<br><br>That's his estimate, not a confirmed industry requirement.<br><br>Nevertheless, the underlying concern is impossible to ignore.<br><br>2. THE BIGGEST RISK ISN'T THAT AI DISAPPEARS. IT'S THAT EXPECTATIONS GET TOO HIGH.<br><br>This is where investors need to think differently.<br><br>Imagine this scenario:<br><br>AI demand continues growing.<br><br>NVIDIA keeps selling GPUs.<br><br>Data centers keep getting built.<br><br>AI adoption continues spreading across businesses.<br><br>But hyperscalers begin slowing their capital expenditure growth because the returns on previous investments aren't arriving fast enough.<br><br>What happens next?<br><br>The market could start repricing AI stocks long before the actual spending declines.<br><br>That's how stock market cycles work.<br><br>Stocks don't need bad earnings to fall. Sometimes they only need expectations to become less extraordinary.<br><br>3. HERE'S WHERE THE REAL WINNERS AND LOSERS COULD EMERGE.<br><br>Not every AI stock carries the same risk.<br><br>$NVDA — The dominant AI computing platform, but its valuation remains sensitive to hyperscaler spending expectations.<br><br>$AMD — A major challenger in AI accelerators, with growth dependent on customer adoption and execution.<br><br>$AVGO — A major beneficiary of custom AI chips and networking, but still exposed to hyperscaler investment cycles.<br><br>$MU — AI memory demand remains a powerful long-term opportunity, but memory pricing and supply cycles matter.<br><br>$IREN / $NBIS / $CRWV — AI infrastructure companies with enormous growth potential, but financing requirements, construction execution, and customer commitments deserve close attention.<br><br>$VRT / $ETN — Positioned to benefit from the growing electricity and cooling requirements of AI data centers.<br><br>Here's my point:<br><br>The next phase of the AI boom won't reward every company equally.<br><br>Companies with strong balance sheets, durable customer demand, pricing power, and sustainable cash flow could emerge stronger.<br><br>Companies relying on endless capital expenditure growth and expensive financing could face a much harder environment.<br><br>4. BUT I'M NOT BETTING AGAINST AI. NOT EVEN CLOSE.<br><br>There's a massive difference between an AI technology revolution and an AI stock market bubble.<br><br>The internet changed the world.<br><br>Railroads transformed transportation.<br><br>Electricity reshaped modern civilization.<br><br>But investors still lost fortunes when they paid too much for the wrong companies at the wrong time.<br><br>AI could follow the same pattern.<br><br>The technology can win.<br><br>The industry can grow.<br><br>And some stocks can still collapse.<br><br>All three things can happen simultaneously.<br><br>5. HERE'S WHAT I'LL BE WATCHING THROUGH 2027.<br><br>I want to see five things:<br><br>1. Are Microsoft, Amazon, Google, and Meta still accelerating AI capital expenditure?<br>2. Are AI revenues growing fast enough to justify infrastructure spending?<br>3. Are free cash flows keeping pace with investment?<br>4. Is NVIDIA's GPU demand still exceeding available supply?<br>5. Are analysts raising or cutting their 2027–2028 earnings expectations?<br><br>These indicators matter MUCH more than another headline declaring AI either a bubble or the greatest investment opportunity in history.<br><br>MY FINAL TAKE:<br><br>I'm bullish on the long-term AI revolution.<br><br>But I'm not blindly bullish on every AI stock at every valuation.<br><br>The biggest opportunity may come from identifying which companies can survive the next capital expenditure cycle and emerge with stronger competitive advantages.<br><br>And the biggest mistake could be assuming that because AI is the future, every AI stock must go up forever.<br><br>THE TECHNOLOGY MAY BE IN ITS EARLY INNINGS. BUT THE MARKET MAY BE MUCH CLOSER TO A TURNING POINT THAN MANY INVESTORS EXPECT.<br><br>👇 ONE QUESTION:<br><br>Will AI capital expenditure peak in 2027–2028?<br><br>Or will demand for computing power continue surprising Wall Street?<br><br>And more importantly:<br><br>WHICH STOCKS WILL STILL BE WINNING WHEN THE AI SPENDING CYCLE FINALLY SLOWS DOWN?<br><br>$NVDA $AMD $AVGO $MU $IREN $NBIS $CRWV</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Shadow0Whale/status/2137153071020945762\" target=\"_blank\" rel=\"noopener\">https://x.com/Shadow0Whale/status/2137153071020945762</a> ｜ 互动数据：14 赞 · 6 转发 · 5 书签 · 7 评论</p>"
-  },
-  {
-    "id": "x-hot-20261227-2137152010038440298",
-    "title": "链上动态：Multicoin 联创 Kyle Samani 不到一个月内累计抛售 191 万枚 SOL",
-    "originalTitle": "MARKETS: @KyleSamani has now sold 1.91 MILLION $SOL in under one month.",
-    "author": "@BSCNews (BSCN)",
-    "summary": "据 BSCNews 市场快讯，加密投资机构 Multicoin Capital 联合创始人 Kyle Samani 在不到一个月的时间内，已累计卖出 191 万枚 $SOL。作为 Solana 早期核心支持者之一，其持续减持动作受到加密市场密切关注。",
-    "url": "https://x.com/BSCNews/status/2137152010038440298",
-    "source": "X",
-    "publishedAt": "2026-12-27T11:42:00.000Z",
-    "fetchedAt": "2026-12-27T12:59:58.969Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "链上数据",
-      "金融市场"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Solana",
-      "SOL",
-      "KyleSamani",
-      "链上数据"
-    ],
-    "context": "头部早期投资人的持续减持往往被视为公链筹码结构变化的重要信号。",
-    "contentHtml": "<p>BSCNews 发布市场追踪称，Kyle Samani 在不足一个月内累计抛售了 191 万枚 $SOL。</p>\n<p>在年末流动性偏薄的窗口期，核心机构与早期大佬的大额出货节奏对 $SOL 短期情绪与盘面承接构成直接考验。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-27 19:42（北京时间）</p>\n<p>MARKETS: @KyleSamani has now sold 1.91 MILLION $SOL in under one month.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137152010038440298\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137152010038440298</a> ｜ 互动数据：21 赞 · 0 转发 · 0 书签 · 6 评论</p>"
   }
 ]
