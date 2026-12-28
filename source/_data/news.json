@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261228-the-decoder-8cec2d1a",
+    "title": "AI 智能体与 AI 辅助同行评审正在让科学界统计方法标准化",
+    "originalTitle": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+    "author": "Manuel Uth",
+    "summary": "一项对 140 万篇预印本的分析发现，AI 智能体正在影响科学家选择哪些统计方法，AI 辅助同行评审则进一步强化这些偏好。2026 年 arXiv 上某些研究实践的使用量最多增长 16 倍，且在带有 AI 使用痕迹的论文中增幅尤为明显。",
+    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "source": "The Decoder",
+    "publishedAt": "2026-12-28T10:24:36.000Z",
+    "fetchedAt": "2026-12-28T10:47:53.439Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI与科学",
+      "研究分析",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI智能体",
+      "同行评审",
+      "学术研究",
+      "统计方法"
+    ],
+    "context": "这项大规模量化分析提供了 AI 深入重塑科研方法与评审流程的直接证据。",
+    "contentHtml": "<p><strong>AI agents reviewing scientific papers tend to ask for the same statistical tests they favor when analyzing data themselves. A large-scale study suggests this feedback loop between authors and peer reviewers is increasingly shaping how scientists conduct research, with mixed consequences for its quality.</strong></p><p>Most research on AI in science has focused on how much of the writing AI does or relied on isolated lab experiments. Now a team from the Hasso Plattner Institute, LMU Munich, the Max Planck Institute for Intelligent Systems, and other institutions has gathered extensive evidence that AI agents are changing how scientists design studies, analyze data, and review papers.</p><p>For their <a href=\"https://arxiv.org/abs/2612.31175\">analysis</a>, the researchers examined 1.4 million preprints on arXiv, bioRxiv, and medRxiv and more than 512,000 public peer reviews on OpenReview, covering the period from 2022 through November 2026.</p><p>Several research practices took off on arXiv between January and November 2026. The number of papers claiming the authors had preregistered their study rose 16.2-fold. The idea behind preregistration is to get researchers to commit publicly to an analysis plan before they see the results, so they can't tweak it later to make their findings look better.</p><p>Scientists also increasingly turned to statistical methods for checking how reliable their results were, especially in computer science. On arXiv, the use of bootstrap confidence intervals, a computational technique for estimating how much a measurement might vary, rose 5.72-fold. The Holm correction, which guards against chance findings when researchers run multiple tests, saw an 11.7-fold increase in use, displacing the previous standard.</p><p>These practices were significantly more common in papers that showed signs of AI use, from passages flagged as likely AI-generated to disclosures that the authors had used AI writing assistants or traces of coding agents like Claude and Codex.</p><p>To explore that connection, the researchers gave six AI models, including Claude Opus 5.5 and GPT-6 Astra, the original data from 200 existing studies and asked them to tackle the same research questions.</p><p>The agents used these statistical methods far more often than the original authors did. The most considerable differences showed up in precisely the practices that had surged in popularity on arXiv in 2026. The models ran statistical tests to check their assumptions in 43.8 percent of cases on average, for instance, compared with just 3 percent for the human authors.</p><h2>AI reviewers ask for the same tests they use themselves</h2><p>On OpenReview, mentions of statistical methods in peer reviews rose in near lockstep with their use in preprints. Reviewers mentioned the Holm correction 27.8 times as often as they had in the same period a year earlier.</p><p>Reviews flagged as likely AI-generated praised these methods more than twice as often and were nearly twice as likely to call for them when a manuscript didn't use them, according to the study. A second experiment confirmed that AI models acting as peer reviewers were more likely to ask for the very tests they favored in their own analyses.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_impact_on_research.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_impact_on_research-770x393.png\" alt=\"Bar charts showing the quality of preregistrations and statistical tests on arXiv from 2024 through the end of 2026.\" width=\"770\" height=\"393\"></a><figcaption>The picture on arXiv is mixed. Researchers are applying statistical tests more accurately (bottom, dark blue), but by the end of 2026, the study's authors couldn't find a publicly accessible plan for nearly four out of five preregistration claims (top, red). | Image: Tonneau et al.</figcaption></figure><p>What does all this mean for the quality of scientific research? In the sample of arXiv papers the team examined, several aspects of statistical practice improved as these methods caught on. Among studies that ran tests on paired data, the share that correctly accounted for the pairing rose from 50 percent to nearly 91 percent.</p><p>Preregistration, meanwhile, risks losing much of its value as a safeguard against selective reporting. In 2024, the team could find a publicly accessible analysis plan for 73 percent of preregistration claims. By the end of 2026, that figure had fallen to just 21 percent.</p><p>Even when the researchers tracked down a plan, there was often no independent record of it. Of the plans they found at the end of 2026, 81 percent appeared exclusively in the authors' own code repositories on platforms like GitHub. None of those plans had been filed with an independent registry or archive. Some took the form of machine-readable JSON or YAML files.</p><p>The trouble is that authors can change the contents of those repositories after the fact. Even when the researchers could establish a date for a plan, they often had no way of knowing whether it had been public before the results were in.</p><p>The researchers also warn that scientific methods could grow increasingly uniform. As authors and peer reviewers alike delegate more of their work to AI agents, the two sides reinforce each other's preferences. Entire fields could end up adopting the methodological preferences of a handful of commercial language models as scientific norms without ever questioning them.</p>"
+  },
+  {
     "id": "aihot-20261228-eastmoney-724-7fd47e86",
     "title": "遭美军袭击后 古巴国防委员会召开会议",
     "summary": "据古巴驻法国大使证实，古巴遭美军袭击后，古巴国防委员会已召开会议。目前公开信息仅有会议召开这一事实，袭击细节与后续应对措施尚待进一步披露。",
@@ -16173,35 +16207,5 @@
     ],
     "context": "用代码大模型直接驱动 3D 渲染引擎（如 Blender）正成为 AI 视频制作的新路径，相比纯端到端视频生成更可控，但艺术风格泛化仍待突破。",
     "contentHtml": "<p>创作者 @ChrisGPT 展示了与 Claude Opus 5.6 合作完成的动画短片（讲述反感 AI 的父亲发现女儿使用 Skydive 的故事）：全片共 743 帧、24fps，由 Claude 写代码绘制，结合 Blender 处理房间和角色姿态、ElevenLabs 生成配音。</p>\n<p>实战体验显示，模型复刻《万神殿》（Pantheon）这类既有风格的具体人物表现较好，但一旦需要泛化出全新艺术风格或新角色，当前模型的能力依然明显不足。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChrisGPT（Chris） · 2026-12-27 13:32（北京时间）</p>\n<p>Opus 5.6 &amp; I made a short film about a luddite dad who HATES AI catching his daughter using Skydive<br>\n<br>\nClaude drew the whole thing with code. 743 frames, 24 a second, with Blender for the room and the poses and ElevenLabs for the voices. Pantheon was the big inspiration for the look. - the models still have a bit of a difficult time generalizing to new art styles. It’s very good at copying specific people from the pantheon, but if you wanted to generalize to make new characters, the models still suck.<br>\n<br>\nIt's gonna be really exciting when it's quite easy for people to generalize to new art styles and create amazing short films next year.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChrisGPT/status/2137059019588018579\" target=\"_blank\" rel=\"noopener\">https://x.com/ChrisGPT/status/2137059019588018579</a> ｜ 互动数据：11 赞 · 0 转发 · 4 书签 · 2 评论</p>"
-  },
-  {
-    "id": "x-hot-20261227-2137058718089085306",
-    "title": "开发者联手 AI 智能体优化格密码求解器：3 天攻克 185 维 SVP 挑战，排名跃升至全球第 8",
-    "originalTitle": "基于 179D 的过程日志，和 Agent 再讨论，优化了一波求解器，没想到 3 天就把 185D 突破了，而距离我了解到这个 Challenge 一共才过去了 11 天 ...",
-    "author": "@maxxu33 (Max Xu)",
-    "summary": "开发者 Max Xu 分享了借助 AI 智能体冲击 TU Darmstadt SVP 格密码挑战赛的进展：在开源求解器 BGJ-Sieve-AMX 的基础上，结合 179 维运行日志与 Agent 反复讨论优化，仅用 3 天便突破 185 维难题。从初次接触该挑战起一共仅耗时 11 天，其全球榜单排名已从第 47 名一路跃升至第 8 名。",
-    "url": "https://x.com/maxxu33/status/2137058718089085306",
-    "source": "X",
-    "publishedAt": "2026-12-27T05:31:17.000Z",
-    "fetchedAt": "2026-12-27T07:00:44.443Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "智能体",
-      "前沿科技"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "AI Agent",
-      "密码学",
-      "算法优化"
-    ],
-    "context": "在高度专业化的底层算法与数值计算领域，人类结合开源基线与 AI 智能体分析日志、迭代优化，正展现出惊人的个人研发杠杆。",
-    "contentHtml": "<p>开发者 Max Xu（@maxxu33）晒出最新战绩：在德国达姆施塔特工业大学（TU Darmstadt）著名的 SVP 格密码挑战赛中，他基于 179 维求解过程日志，持续与 AI Agent 讨论并优化求解器代码，仅花 3 天就突破了 185 维记录。</p>\n<p>从最初了解这项高难度数学与密码学挑战至今一共只过去了 11 天，他的榜单排名已经从世界第 47 名、第 19 名一路冲到世界第 8 名。</p>\n<p>作者也坦诚说明，这一突破离不开前人开源的 BGJ-Sieve-AMX 求解器作为底座。这个案例很好地展示了「开源基建 + AI Agent 深度调优」如何让个人开发者在硬核算法领域快速逼近世界一线水平。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@maxxu33（Max Xu） · 2026-12-27 13:31（北京时间）</p>\n<p>基于 179D 的过程日志，和 Agent 再讨论，优化了一波求解器，没想到 3 天就把 185D 突破了，而距离我了解到这个 Challenge 一共才过去了 11 天 ...<br>\n<br>\n必须声明的是，没有前人开源的 BGJ-Sieve-AMX 求解器作为基础，这是不可能做到的<br>\n<br>\nWorld #47 -&amp;gt; World #19 -&amp;gt; World #8<br>\nTU Darmstadt SVP Challenge https://t.co/zmj7Ogko9u https://t.co/Sy1KVPk0uG</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/maxxu33/status/2137058718089085306\" target=\"_blank\" rel=\"noopener\">https://x.com/maxxu33/status/2137058718089085306</a> ｜ 互动数据：7 赞 · 0 转发 · 2 书签 · 0 评论</p>"
   }
 ]
