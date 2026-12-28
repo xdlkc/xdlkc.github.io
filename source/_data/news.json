@@ -1,5 +1,73 @@
 [
   {
+    "id": "aihot-20261228-techcrunch-ai-bb36d8b1",
+    "title": "猜词游戏“困惑度”能否给AI设限？OpenAI寄望其测量模型能力，研究者指出盲点",
+    "originalTitle": "Can a word-guessing game keep AI under control?",
+    "author": "Aditya Mehta",
+    "summary": "OpenAI认为“困惑度”（perplexity）这一源自猜词的指标可以准确衡量前沿AI模型的能力，并有望为AI研究设定限速，但研究者发现其存在盲点。TechCrunch分析称，困惑度虽提供了一种精确测量模型能力的方法，但实际应用并不像听起来那么简单。",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-28T21:27:00.000Z",
+    "fetchedAt": "2026-12-28T22:01:25.248Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "AI安全与治理",
+      "模型评测",
+      "行业分析",
+      "模型发布"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "OpenAI",
+      "困惑度",
+      "AI安全",
+      "模型评测"
+    ],
+    "context": "随着前沿模型能力快速提升，如何量化并控制AI发展速度正成为安全领域的关键争论，困惑度作为候选指标引发讨论。",
+    "contentHtml": "<p>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.</p>"
+  },
+  {
+    "id": "aihot-20261228-techcrunch-ai-392afebf",
+    "title": "当 OpenAI 做了你路线图上的事：给 2027 年 AI 创始人的 5 条经验",
+    "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "author": "Rebecca Bellan",
+    "summary": "一位风险投资人和两位科技公司高管分享了 AI 初创公司在 2027 年保持竞争力的 5 条经验。核心背景是 OpenAI 和 Anthropic 正拓展进入新市场，文章针对基础模型厂商与初创公司路线重叠的竞争格局给出应对建议。",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-28T20:33:01.000Z",
+    "fetchedAt": "2026-12-28T22:01:25.248Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "行业观察",
+      "创业投资",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI创业",
+      "OpenAI",
+      "Anthropic",
+      "风险投资"
+    ],
+    "context": "基础模型厂商持续向新市场扩张，应用层创业公司如何避免被顺路发布挤压，正成为 2027 年创业者的关键命题。",
+    "contentHtml": "<p>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</p>"
+  },
+  {
     "id": "aihot-20261228-eastmoney-724-cc7d0239",
     "title": "日本防卫大臣小泉进次郎就自卫队员死亡事件表示“深刻反省”",
     "originalTitle": "日本防卫大臣对自卫队员死亡事件“深刻反省”",
@@ -16200,69 +16268,5 @@
     ],
     "context": "轻量、按需加载的 Agent Skill 正成为连接代码视频组件库与多款主流 AI 编程工具的新分发形态。",
     "contentHtml": "<p>针对 AI 编程与视频生成工作流中「动辄克隆整仓太重」的痛点，AI Video Library 作者把组件库封装成了仅 47 KB 的轻量 Skill，一条 `npx` 命令即可直接装进 Claude Code、Codex、Cursor 或 Antigravity。</p>\n<p>装好后，智能体在制作代码化视频时只会按需拉取当前需要的组件，大幅减少上下文冗余和本地依赖体积，因此在开发者和 AI 视频创作者中获得了很高的收藏转化率。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@aaryanpatel_06（Aaryan Patel） · 2026-12-27 20:39（北京时间）</p>\n<p>You don&#39;t need to clone the whole AI Video Library repo anymore.<br><br>just run this one command:<br>npx skills add Aaryan6/skills --skill ai-video-library<br><br>It installs just the 47 KB skill into Claude Code, Codex, Cursor, or Antigravity.<br><br>So your agents downloads only the components that you want to use, not clone the whole repo.<br><br>Also moved the site to a new domain: https://t.co/TUVYTGftNv</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/aaryanpatel_06/status/2137166549857468808\" target=\"_blank\" rel=\"noopener\">https://x.com/aaryanpatel_06/status/2137166549857468808</a> ｜ 互动数据：11 赞 · 1 转发 · 27 书签 · 2 评论</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-a69e27eb",
-    "title": "中信建投研报：市场轮动快，行业配置宜采用“底仓+逢低+主题”三层结构",
-    "originalTitle": "中信建投：市场轮动快 行业配置宜采用“底仓+逢低+主题”三层结构",
-    "summary": "中信建投研报认为，当前市场呈“低位置、低量能、政策托底”特征，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件仍然清晰。研报指出市场轮动快、追高性价比低，建议行业配置采用“底仓+逢低+主题”的三层结构。",
-    "url": "https://finance.eastmoney.com/a/202612273965261979.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T12:32:29.000Z",
-    "fetchedAt": "2026-12-27T13:08:01.902Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场策略",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "中信建投",
-      "行业配置",
-      "策略研报"
-    ],
-    "context": "头部券商针对快速轮动市场给出的具体配置框架，对A股投资者调整持仓结构有参考价值。"
-  },
-  {
-    "id": "x-hot-20261227-2137164189118398851",
-    "title": "微软用 AI 智能体重写 Windows 11 照片应用，5 周产出 1021 次提交并向数亿 PC 推送",
-    "originalTitle": "Microsoft let AI agents rebuild the Photos app in Windows 11, and it's now the default on hundreds of millions of PCs.",
-    "author": "@sysxplore (sysxplore)",
-    "summary": "据 @sysxplore 整理，微软已让 AI 智能体重写了 Windows 11 系统自带的 Photos 应用前端界面，并于 11 月 16 日起向数亿台电脑默认推送。开发团队起初使用 Claude Code，5 月转向 GitHub Copilot 并结合 Anthropic 与 OpenAI 模型，5 周内产出 1,021 次主要由 AI 编写的提交；微软同时承认早期版本曾出现滚动时缩略图停止加载等严重 Bug。",
-    "url": "https://x.com/sysxplore/status/2137164189118398851",
-    "source": "X",
-    "publishedAt": "2026-12-27T12:30:23.000Z",
-    "fetchedAt": "2026-12-27T14:05:45.655Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI智能体",
-      "研发效能",
-      "AI应用"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "微软",
-      "Windows11",
-      "ClaudeCode",
-      "GitHubCopilot"
-    ],
-    "context": "科技巨头正将 AI 编程智能体从辅助补全推进到大规模存量客户端应用的界面重构实战。",
-    "contentHtml": "<p>大型操作系统核心自带应用已开始由 AI 编程智能体深度接管。微软工程团队保留了 Windows 11 Photos 原有的底层数据层，将用户可见的前端图库界面交给 AI 智能体进行重写，先在 Claude Code 上起步，随后于 5 月切换到 GitHub Copilot，并混合调用 Anthropic 与 OpenAI 模型。</p>\n<p>项目推进 5 周时，新应用已累计 1,021 次主要由 AI 编写的代码提交。微软也坦承过程并不顺畅，早期构建版本曾出现滚动列表时缩略图停止加载等明显缺陷，但在修复迭代后，新版 Gallery 已于 11 月 16 日正式成为 Windows 11 的默认照片体验。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@sysxplore（sysxplore） · 2026-12-27 20:30（北京时间）</p>\n<p>Microsoft let AI agents rebuild the Photos app in Windows 11, and it&#39;s now the default on hundreds of millions of PCs.<br><br>The team started in Claude Code, then moved to GitHub Copilot in May, using Anthropic and OpenAI models. Five weeks in, the new app had 1,021 commits &quot;written primarily by AI agents.&quot;<br><br>It wasn&#39;t smooth. Early builds had &quot;serious bugs, like thumbnails that stopped loading as you scrolled,&quot; Microsoft admits.<br><br>The new Gallery became the default Photos experience on Windows 11 on November 16. Microsoft kept the old data layer underneath and rebuilt the part users see.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/sysxplore/status/2137164189118398851\" target=\"_blank\" rel=\"noopener\">https://x.com/sysxplore/status/2137164189118398851</a> ｜ 互动数据：9 赞 · 1 转发 · 1 书签 · 13 评论</p>"
   }
 ]
