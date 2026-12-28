@@ -4957,6 +4957,40 @@
     "contentHtml": "<p>BNB Chain 宣布推出面向稳定币与 RWA（真实世界资产）发行方的全新代币标准 CAS20，旨在解决各家发行机构长期重复开发底层合规控制模块的痛点。</p>\n<p>CAS20 将合规白/黑名单、精细化账户权限以及链上支付备注等机构刚需能力直接沉淀为共享标准，有助于降低传统金融机构与合规资产在公链上发行、清结算的研发与审计成本。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BNBCHAIN（BNB Chain） · 2026-12-28 12:00（北京时间）</p>\n<p>Stablecoin and RWA issuers keep rebuilding the same controls.<br><br>BNB Chain’s CAS20 brings compliance lists, permissions and payment memos into a shared token standard.<br><br>Explore what issuers can build with CAS20 👇 <br>https://t.co/U2jGO28FJT https://t.co/YKGoh6R2Hq</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BNBCHAIN/status/2137398150209888559\" target=\"_blank\" rel=\"noopener\">https://x.com/BNBCHAIN/status/2137398150209888559</a> ｜ 互动数据：18 赞 / 0 转发 / 1 书签 / 12120 浏览</p>"
   },
   {
+    "id": "aihot-20261228-cnbc-markets-6d89fc32",
+    "title": "从Kospi大涨到K-pop AI：2026年AI如何重塑韩国",
+    "originalTitle": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "summary": "2026 年韩国的 AI 热潮重塑了芯片从业者的薪酬，并吸引更多学生攻读半导体专业学位。AI 同时进入公共服务与 K-pop 等流行文化领域，Kospi 股市在此期间大涨。",
+    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "source": "CNBC Markets",
+    "publishedAt": "2026-12-28T03:51:54.000Z",
+    "fetchedAt": "2026-12-28T11:58:02.894Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "科技行业",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "韩国",
+      "AI",
+      "半导体",
+      "Kospi"
+    ],
+    "context": "韩国身处全球 AI 芯片供应链关键节点，其劳动力、教育与资本市场变化为观察 AI 浪潮影响提供了样本。",
+    "contentHtml": "<p>South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.</p>"
+  },
+  {
     "id": "x-hot-20261228-2137395779396665716",
     "title": "Fly.io 切入 Agent Sandbox 的隐形壁垒：多年沉淀的边缘网络栈能力",
     "originalTitle": "@flydotio 作为 PaaS 厂商转向 Agent Sandbox，一个容易被低估的优势是它沉淀下来的网络栈能力",
@@ -16185,35 +16219,5 @@
       "深圳楼市"
     ],
     "context": "国企背景开发商新盘热销的具体数据，可作为观察深圳新房市场年末去化热度的参考。"
-  },
-  {
-    "id": "x-hot-20261227-2137071457217786299",
-    "title": "Addy Osmani 分享编程智能体防错原则：把代码审查「左移」成类型、Lint 和自动测试",
-    "originalTitle": "When you notice yourself catching an agent error, ask it to shift left.",
-    "author": "@addyosmani (Addy Osmani)",
-    "summary": "Chrome 团队工程负责人 Addy Osmani 发文提出「左移（Shift Left）」做法：每次在审查中抓到编程智能体的错，不要只补一句 CLAUDE.md 提醒，而要让它把规则固化成类型约束、Lint 检查、CI 测试甚至 TLA+ 设计验证。他强调写进提示词只是口头请求，会报错的构建检查才是真正的防线，且必须亲眼看到检查在未修复前失败才算有效。",
-    "url": "https://x.com/addyosmani/status/2137071457217786299",
-    "source": "X",
-    "publishedAt": "2026-12-27T06:21:54.000Z",
-    "fetchedAt": "2026-12-27T07:00:44.443Z",
-    "score": 93,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "AI编程",
-      "智能体"
-    ],
-    "region": [
-      "海外"
-    ],
-    "tags": [
-      "X热帖",
-      "Coding Agent",
-      "工程实践",
-      "Shift Left"
-    ],
-    "context": "随着 AI 编程工具深度介入日常开发，团队关注点正从写提示词转向用自动化护栏锁死低级错误，减少人工返工。",
-    "contentHtml": "<p>Chrome 团队工程负责人 Addy Osmani 给出了一套很落地的编程智能体防错方法：每次你在 Code Review 里发现 Agent 犯错，不只让它改掉当前 bug，还要追问「什么检查能比我更早拦住这个错」，把校验尽量往前挪（Shift Left）。</p>\n<p>他拿接口漏写权限校验举例：写进 CLAUDE.md 只是给模型提个要求，下次换个接口照样可能忘；但如果让 Agent 补一条自动化测试、Lint 规则或类型约束，跑 CI 或静态检查时它自己就能当场发现并改掉。对于复杂并发逻辑，甚至可以在写代码前先用 TLA+ 验设计。</p>\n<p>他还附了一句可直接套用的提示词模板，并提醒最后一步千万别省：一定要让 Agent 先演示「去掉修复后这条检查确实会失败」，否则很容易写出形同虚设的空测试。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@addyosmani（Addy Osmani） · 2026-12-27 14:21（北京时间）</p>\n<p>When you notice yourself catching an agent error, ask it to shift left. <br>\n<br>\n&quot;Shift left&quot; means taking a check and shifting it back as EARLY in the process as possible, to when the bug first could've been caught. Fix the error, then fix the process that let the error slip through.<br>\n<br>\nExample: you've asked an agent to add an endpoint and it forgets the permission check. You catch it in review, and the agent adds the missing check. But it can make the same mistake next week on another endpoint. <br>\n<br>\nSo, ask it to shift left. Now you can have it write a test that fails for any endpoint that doesn't have a permission check. Run it in CI and next time, the agent will see this test fail and fix it before you ever review the code.<br>\n<br>\nA type or a lint rule is even better than a test, if possible, because the agent will realize the mistake as soon as it runs the type checker or linter. A line in CLAUDE.md is a request. A failing build is a check. <br>\n<br>\nFor tricky concurrency you can shift even further left, and have the agent check the design in TLA+ before there's any code. Write to CLAUDE.md only for what a check can't do, like project context or subjective decisions, and delete lines from CLAUDE.md once they are covered by a check.<br>\n<br>\nPrompt template: <br>\n<br>\n&quot;Fix this and shift left. What could have caught this before I did? Add that, and show me that it fails without your fix.&quot; <br>\n<br>\nDon't forget the final part of the prompt. A check is only a check when you've seen it fail.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/addyosmani/status/2137071457217786299\" target=\"_blank\" rel=\"noopener\">https://x.com/addyosmani/status/2137071457217786299</a> ｜ 互动数据：267 赞 · 18 转发 · 285 书签 · 37 评论</p>"
   }
 ]
