@@ -329,6 +329,197 @@
     "context": "卡普正是本轮 AI 财富浪潮的受益者，由他亲口警示行业财富分配问题，具有话题性与警示意义。"
   },
   {
+    "id": "x-hot-20261228-2137438425112326609",
+    "title": "韩国议员披露：黑客通过渗透第三方供应商成功入侵三星电子内部系统",
+    "originalTitle": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社援引韩国国会议员消息报道，黑客近期通过渗透第三方供应商，成功突破并入侵三星电子内部系统。供应链入口再次成为科技巨头网络防御的薄弱环节。",
+    "url": "https://x.com/Reuters/status/2137438425112326609",
+    "source": "X",
+    "publishedAt": "2026-12-28T06:40:06.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "网络安全",
+      "半导体",
+      "行业动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "三星电子",
+      "网络安全",
+      "供应链攻击",
+      "半导体"
+    ],
+    "context": "继近期多起企业与金融系统遭入侵后，头部半导体厂商再曝供应链安全事件。",
+    "contentHtml": "<p>路透社快讯称，韩国国会议员透露，黑客通过先攻破一家外部供应商，进而横向渗透入侵了三星电子的内部系统。</p>\n<p>作为全球核心存储与半导体制造巨头，三星电子因第三方供应商失守波及内网，再次凸显大型科技企业在供应链安全上的防御难题。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-28 14:40（北京时间）</p>\n<p>Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says https://t.co/Gtr91rcnmj</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137438425112326609\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137438425112326609</a> ｜ 互动数据：16 赞 / 0 转发 / 3 书签 / 19862 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261228-2137437601707487394",
+    "title": "宝玉实测 Thariq 防「AI Slop」提示词：列出设计取舍更利于改稿，但单次费用涨 36%",
+    "originalTitle": "Thariq 分享了一条提示词，说是最近喜欢用它来避免 slop。",
+    "author": "@dotey (宝玉)",
+    "summary": "开发者宝玉用 Opus 5.6 实测了 Thariq 分享的防 AI Slop 提示词——要求 AI 记录所有未在指令中写明的审美和设计取舍及备选方案。结果显示产物本身质量变化不大，但思考 Token 增 70%、费用增 36%，且仅约两成备选项真的在思考阶段比较过，更适合 UI、配图等开放式决策场景当菜单用。",
+    "url": "https://x.com/dotey/status/2137437601707487394",
+    "source": "X",
+    "publishedAt": "2026-12-28T06:36:50.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "开发工具",
+      "提示词工程"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "提示词",
+      "AI编程",
+      "Agent",
+      "Opus"
+    ],
+    "context": "针对 Agent 自动做决策导致的千篇一律问题，给出了带真实 Token 与费用对比的实测结论。",
+    "contentHtml": "<p>宝玉用 Opus 5.6 对 Thariq 近期走红的防「AI Slop」提示词做了对照测试。该提示词要求 AI 在执行任务时，把用户没写明但自己拍板的审美与设计取舍记成清单，并附上考虑过的备选做法。</p>\n<p>实测发现，加上这条提示词后，产出物本身没有明显变好，但思考 Token 平均多花 70%、费用涨 36%、耗时增 14%，且列出的 133 个备选项里只有两成能对上动手前的思考摘要。结论是：改 Bug、发版这类有明确对错的任务没必要加，UI、配图和新功能设计等开放式任务加上后，能把清单当菜单用来快速指正。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2026-12-28 14:36（北京时间）</p>\n<p>Thariq 分享了一条提示词，说是最近喜欢用它来避免 slop。翻译过来是：<br>&gt; 做的过程中，把那些我没有在提示词里写明、需要你来决定的审美和设计取舍，随时记成一份清单。做完以后列给我，每一条都附上你考虑过的其他做法。<br><br>这段提示词什么意思呢？<br><br>我们平时写给 AI 的提示词，不可能面面俱到，通常就是一条简短的指令，比如“更好看一点”、“性能优化 100 倍”等等。<br><br>当 AI 在执行这些指令的时候，它实际上要替你做很多决策，而且很多决策也不会跟你一个个确认（那样太烦人了），它会用自己觉得好的决策往下推进。<br><br>但问题在于，如果所有决定都是 AI 做的，那么很可能就会导致 AI Slop，就是每一个决定都中规中矩，最终做出来的结果都差不多，比如有一阵网页都流行紫色的配色，或者写作文总爱写“不是……而是……”。<br><br>Thariq 的这段提示词，就是让 AI 在执行任务的时候，不要再悄悄做决定，要把做过的决定记下来，并且把考虑过的其他选项也列出来（图 1）。这样你看到哪个决定不合适，就可以挑一个别的选项让它改。<br><br>他贴了一个例子(图 2），分三列：做了什么决定、考虑过哪些其他做法、为什么这么定。连光标用不闪烁的橙色，都单独列了一条。<br><br>从原理上说，这段提示词的思路很像 CoT（思维链，Chain of Thought）。CoT 是让模型先把推理步骤写出来，再给答案，这段提示词是让 Agent 一边做一边把取舍记下来。<br><br>因为要记，它做决策的时候就得多思考几种方案，而不是拍脑袋做决定。要是你不提，它很可能选了就选了，既不多想，也不会告诉你。至于它是不是真的这么做了，后面看测试结果。<br><br>也有点类似于你让下面的员工干活的时候，要求他们记下来当初都是怎么决策的，每个决策的依据，以及当时还考虑过哪些其他的选项。<br><br>---<br><br>我用 Opus 5.6 测试了一下，先说结论：变好的是 AI 最后给你的报告，做出来的东西本身没有明显变好。<br><br>那还值得用吗？还是有一点价值。列出来 AI 做的决策以后，你才知道有哪些地方可以改。<br><br>比如我之前让 Agent 修一个文件列表，修完发现文件夹的图标太小，又让它从 22px 改成了 36px。这次我把代码退回去，用当时的原话重跑：<br><br>没加提示词：4 次里有 3 次放大到了 28px，但没有一次说还可以选别的大小。<br><br>加了提示词：4 次都放大到了 28px，其中 3 次在备选项里列出了 36px。<br><br>也就是说，如果当时就有这份清单，我直接回一句“改成 36px”就可以了。<br><br>它也不只是换了个写报告的格式。同一个任务，加了以后，思考用的 Token 平均多了 70%，动手前确实会多想一些。<br><br>但有意思的是，提示词要求边做边记，我却没看到它中途记过，清单都是最后一次写出来的，所以列出来的备选项也不一定都考虑过。加了提示词的 8 次，一共列了 133 个备选项，去翻动手前的思考摘要，能找到的只有两成。<br><br>有一次它列了“放大到 36px：比旁边的图标重”，可思考里只比较过 22px 和 28px，像极了当年大学上实验课时照着结论编实验数据。<br><br>所以可以当成菜单来挑选，但不要当成它真的都比较过。<br><br>另外成本也要高一些，4 个任务加和不加各跑了 8 次，平均费用 +36% / 耗时 +14% / 报告长度 +60%，次数不多，看个大概就好。<br><br> 那这个提示词适合什么时候用么？<br><br>1. 改 bug、发版这类对不对很容易判断的，不需要加。<br><br>2. 界面、配图、新功能这类有很多种做法，你又在意最后选哪一种的，值得加上试试。<br><br>当然清单列出来，你得去看看、去对比试试，不然就跟没加一样。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2137437601707487394\" target=\"_blank\" rel=\"noopener\">https://x.com/dotey/status/2137437601707487394</a> ｜ 互动数据：28 赞 / 0 转发 / 58 书签 / 3220 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261228-2137437139088593206",
+    "title": "美国银行监管机构拟放宽 GENIUS 法案稳定币储备要求，原规定涉约 13 亿美元运营储备",
+    "originalTitle": "🇺🇸 REGULATION: The US bank regulator may relax a rule that makes stablecoin companies keep a full year of running costs in reserve, about $1.3 BILLION in total.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 披露，美国银行监管机构正考虑放宽一项要求稳定币发行商留存全年运营成本作为储备的规定，该项要求在全行业涉及约 13 亿美元资金。美国 GENIUS 法案下的稳定币监管细则将于 1 月 18 日正式生效。",
+    "url": "https://x.com/BSCNews/status/2137437139088593206",
+    "source": "X",
+    "publishedAt": "2026-12-28T06:35:00.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策监管",
+      "加密货币",
+      "宏观经济"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "稳定币",
+      "GENIUS法案",
+      "美国监管",
+      "加密"
+    ],
+    "context": "1 月 18 日新规落地前夕释放松绑信号，直接影响合规稳定币发行商的资本占用与盈利空间。",
+    "contentHtml": "<p>加密资讯账号 BSCN 发布快讯称，美国银行监管机构可能放宽针对稳定币公司的运营储备规定——原本规则要求发行商必须留足一整年的运营成本作为储备金，全行业合计约 13 亿美元。</p>\n<p>美国《GENIUS 法案》配套稳定币规则将于 1 月 18 日正式生效，若该项缓冲要求下调，将明显减轻合规稳定币发行商的资金沉淀压力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-28 14:35（北京时间）</p>\n<p>🇺🇸 REGULATION: The US bank regulator may relax a rule that makes stablecoin companies keep a full year of running costs in reserve, about $1.3 BILLION in total. <br><br>The GENIUS Act stablecoin rules start January 18.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137437139088593206\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137437139088593206</a> ｜ 互动数据：23 赞 / 0 转发 / 1 书签 / 5570 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261228-2137428374314262947",
+    "title": "AI 批量筛出潜在学术造假后，哈佛 Dataverse 与 Nature.com 突发访问受限引热议",
+    "originalTitle": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+    "author": "@zerohedge (zerohedge)",
+    "summary": "ZeroHedge 转发消息称，在 AI 工具被用于大规模筛查科研原始数据并曝出多起潜在学术造假后，哈佛大学开源科研数据仓库 Harvard Dataverse 与 Nature.com 出现访问受限情况。该帖短时间内获 290 赞、59 转发和 3.36 万浏览，引发海外舆论对学术界数据透明度的讨论。",
+    "url": "https://x.com/zerohedge/status/2137428374314262947",
+    "source": "X",
+    "publishedAt": "2026-12-28T06:00:10.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "行业动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI打假",
+      "学术造假",
+      "HarvardDataverse",
+      "Nature"
+    ],
+    "context": "AI 自动化审计正在以极低成本冲击传统学术出版与数据复核体系。",
+    "contentHtml": "<p>财经与舆论大号 ZeroHedge 发文称，近期随着 AI 工具被用来批量核查公开科研数据集、接连揪出潜在造假线索，哈佛大学的科研数据仓库 Harvard Dataverse 与 Nature.com 先后出现访问受限或拦截。</p>\n<p>帖子发布不到一小时即获得 290 赞、59 次转发与 3.36 万次浏览，讨论焦点集中在 AI 批量打假是否正在倒逼学术界重新审视历史论文与原始数据开放机制。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@zerohedge（zerohedge） · 2026-12-28 14:00（北京时间）</p>\n<p>Harvard Dataverse And https://t.co/zgSPpLyqRo Go Dark As AI Uncovers Potential Research Fraud https://t.co/nYP2tqCr2r</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/zerohedge/status/2137428374314262947\" target=\"_blank\" rel=\"noopener\">https://x.com/zerohedge/status/2137428374314262947</a> ｜ 互动数据：290 赞 / 59 转发 / 16 书签 / 33568 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261228-2137428144738988251",
+    "title": "海外开发者热议 Anthropic 游说芯片出口限制法案，质疑其以安全名义推高地缘风险",
+    "originalTitle": "anthropic was one of the biggest backers of this exports bill that’s about to pass",
+    "author": "@thdxr (dax)",
+    "summary": "知名开发者 dax 发帖指出，Anthropic 是推动收紧 AI 芯片出口限制法案的主要幕后支持者之一，认为试图切断中国获取近海算力资源的做法正在推高冲突风险。帖子短时间内获超 650 赞，反映出海外开发者社区对部分 AI 实验室安全叙事的不满。",
+    "url": "https://x.com/thdxr/status/2137428144738988251",
+    "source": "X",
+    "publishedAt": "2026-12-28T05:59:15.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "行业动态",
+      "芯片与算力"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "芯片出口",
+      "中美科技",
+      "AI安全"
+    ],
+    "context": "与特朗普表态拒签芯片出口收紧法案形成呼应，折射出硅谷开发者对头部模型公司政治游说态度的明显反弹。",
+    "contentHtml": "<p>海外知名开发者 dax（@thdxr）公开炮轰 Anthropic，称其是推动收紧 AI 芯片出口法案的最大幕后金主与游说力量之一。他认为，这种试图把近在咫尺的芯片资源彻底卡死的做法，实际上是在把中美推向更高的冲突风险，并反问开发者为何还要听信这类公司的「安全说辞」。</p>\n<p>该帖一小时内收获 656 赞和 1.86 万浏览，成为今天围绕美国 AI 芯片出口限制法案最具火药味的开发者圈代表声音。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thdxr（dax） · 2026-12-28 13:59（北京时间）</p>\n<p>anthropic was one of the biggest backers of this exports bill that’s about to pass<br><br>there’s real risk this moves us closer to a war with china, “you can’t have this valuable resource made 60 miles off your coast”<br><br>please tell me why i should listen to anything safety related coming from these morons</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thdxr/status/2137428144738988251\" target=\"_blank\" rel=\"noopener\">https://x.com/thdxr/status/2137428144738988251</a> ｜ 互动数据：656 赞 / 0 转发 / 25 书签 / 18595 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261228-2137426912049852442",
+    "title": "Pieter Levels 评 Bending Spoons：像独立开发者一样极简运营，买下有护城河的产品再用 AI 提效",
+    "originalTitle": "I realize @luke10ferrari and @fedesimio are just running Bending Spoons like solo indie hackers would",
+    "author": "@levelsio (@levelsio)",
+    "summary": "独立开发代表人物 Pieter Levels 评论 Bending Spoons 的收购打法：把大公司砍掉官僚层、按独立开发者方式极简运营，再叠加 AI 提效，不仅修 Bug 和上新更快，利润率也极高。他认为在 AI 生成应用泛滥、冷启动越来越难的当下，收购自带分发和网络效应的成熟产品再精简运营，比从零做新品更容易跑通。",
+    "url": "https://x.com/levelsio/status/2137426912049852442",
+    "source": "X",
+    "publishedAt": "2026-12-28T05:54:21.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "独立开发",
+      "AI应用与Agent",
+      "行业动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "独立开发",
+      "一人公司",
+      "BendingSpoons",
+      "SaaS"
+    ],
+    "context": "高书签率（123 书签）说明「收购成熟分发渠道 + AI 极简小团队」的逻辑正在引发独立开发者与软件创业者的深度共鸣。",
+    "contentHtml": "<p>针对 Bending Spoons 创始人披露把 Evernote 团队从 350 人精简到 20 人、靠 Slack 里的 AI 分身反而把迭代速度提升 3 倍的访谈，Pieter Levels 发表长评称，他们本质上是在用独立开发者的思路经营大公司——砍掉冗余人员和官僚流程后，修 Bug 和发新功能更快，利润率也大幅拉高，思路与马斯克接手 X 后裁员八成类似。</p>\n<p>Levels 进一步总结了 Bending Spoons 在后 AGI 时代成立的底层逻辑：现在 AI 生成的应用铺天盖地，从零冷启动拿流量越来越难；反而是直接收购已经拥有分发渠道和网络效应护城河的老牌产品，再用 AI 和极简团队敏捷运营，胜算大得多。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@levelsio（@levelsio） · 2026-12-28 13:54（北京时间）</p>\n<p>I realize @luke10ferrari and @fedesimio are just running Bending Spoons like solo indie hackers would<br><br>Less people removes bureaucracy and makes them much faster at fixing bugs and adding new features, in addition to increasing profit margins to extremely high levels<br><br>Elon did same with X, firing about 80% of its employees<br><br>There's always pressure to hire people to grow when actually it just makes many companies slower and less agile<br><br>And also AI helps there a lot<br><br>So I'm kinda starting to understand the Bending Spoons thesis, it actually fits great in a post-AGI time because they explicitly buy products that already have moats like distribution and network effects<br><br>And then just run them lean and agile<br><br>That's much easier than trying to build new products now in a market that's flooded with AI generated apps where it's harder than ever to get traction!</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/levelsio/status/2137426912049852442\" target=\"_blank\" rel=\"noopener\">https://x.com/levelsio/status/2137426912049852442</a> ｜ 互动数据：153 赞 / 6 转发 / 123 书签 / 22948 浏览</p>"
+  },
+  {
     "id": "x-hot-20261228-2137426144404328756",
     "title": "DeepSeek 工程师刘胜与发布年终总结：手写底层代码时代结束，2027 年 AI 将自我进化",
     "originalTitle": "今年夏季撰写爆款文，刷屏全网的 DeepSeek 工程师刘胜与，又撰写了一篇新的年终总结。",
@@ -392,6 +583,38 @@
       "期货研报"
     ],
     "context": "该分析梳理了地缘冲突与供应中断对油价的交替主导逻辑，可为研判后市油价方向提供参考。"
+  },
+  {
+    "id": "x-hot-20261228-2137425394651508995",
+    "title": "AI 人像视频实操复盘：用 Muse 避免「一眼假」的关键是别堆外貌描述，改写具体微动作",
+    "originalTitle": "一日女友健身vlog 之前用 Muse 做人像视频为什么总是一眼假了。",
+    "author": "@SangyoKimda (金慢慢)",
+    "summary": "AI 视频创作者金慢慢分享用 Muse 生成人像视频的避坑经验：给了参考图就不要在提示词里重复堆砌五官和穿搭，否则图文打架容易直接换脸；同时少写「唯美」「温柔」等抽象虚词，改成不等间隔眨眼、呼吸起伏、转身发丝慢半拍等具体动作，真实感明显提升。",
+    "url": "https://x.com/SangyoKimda/status/2137425394651508995",
+    "source": "X",
+    "publishedAt": "2026-12-28T05:48:20.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "多模态与视觉",
+      "AI应用与Agent",
+      "内容生产"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI视频",
+      "Muse",
+      "提示词",
+      "视觉创作"
+    ],
+    "context": "一条高收藏比的实战型视频提示词总结，对人像类 AI 短视频制作有直接参考价值。",
+    "contentHtml": "<p>AI 视频创作者金慢慢复盘了用 Muse 生成人像视频容易「一眼假」的两个常见误区：一是已经上传参考图后，还在提示词里反复描写五官和穿搭，导致文本与参考图互相冲突、直接触发换脸；二是习惯堆砌「唯美」「温柔」这类模型难以落地的虚词。</p>\n<p>作者给出的解法很直接：把外貌交给参考图，提示词只负责写具体物理微动作，比如「不等间隔的眨眼、呼吸时的起伏、转身时发丝慢半拍」，能让成片自然度大幅提高。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@SangyoKimda（金慢慢） · 2026-12-28 13:48（北京时间）</p>\n<p>一日女友健身vlog<br><br>之前用 Muse 做人像视频为什么总是一眼假了。<br><br>真不是模型不行，是写提示词写反了。<br><br>明明给了参考图，文字里还堆一堆五官和穿搭，结果图和字打架，出来直接换脸。<br><br>还有总爱写「唯美」「温柔」这种虚词，其实不如直接写具体动作：不等间隔的眨眼、呼吸时的起伏、转身时发丝慢半拍。 https://t.co/3gjHsE6mHz</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/SangyoKimda/status/2137425394651508995\" target=\"_blank\" rel=\"noopener\">https://x.com/SangyoKimda/status/2137425394651508995</a> ｜ 互动数据：13 赞 / 3 转发 / 8 书签 / 1055 浏览</p>"
   },
   {
     "id": "aihot-20261228-eastmoney-724-3db29525",
@@ -492,6 +715,39 @@
       "日元"
     ],
     "context": "日元对美元持续走弱、汇价再创阶段高位，是观察外汇市场与日元贬值压力的直观信号。"
+  },
+  {
+    "id": "x-hot-20261228-2137424555975266631",
+    "title": "2026 年加密 ETF 资金流剧烈分化：BTC 与 ETH 基金流出 92.7 亿美元，XRP 与 SOL 吸金 12.2 亿美元",
+    "originalTitle": "📊 ETFs: Bitcoin and Ethereum funds lost $9.27 BILLION in 2026, while $XRP and Solana funds took in $1.22 billion.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "数据显示 2026 年加密资产 ETF 出现显著资金轮动：比特币与以太坊相关基金全年合计净流出 92.7 亿美元，而 XRP 与 Solana 相关基金则逆势录得 12.2 亿美元净流入。",
+    "url": "https://x.com/BSCNews/status/2137424555975266631",
+    "source": "X",
+    "publishedAt": "2026-12-28T05:45:00.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "市场分析",
+      "美股"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "ETF",
+      "比特币",
+      "以太坊",
+      "Solana",
+      "XRP"
+    ],
+    "context": "2026 年收官阶段 ETF 资金流呈现出从 BTC/ETH 两大主流标的向 SOL/XRP 轮动的罕见结构分化。",
+    "contentHtml": "<p>BSCN 公布的 2026 年加密 ETF 资金流汇总显示，比特币与以太坊基金全年合计净流出 92.7 亿美元；与此同时，XRP 与 Solana 基金逆势净流入 12.2 亿美元。</p>\n<p>在传统加密头部标的承压的背景下，合规资金正在向新兴公链与支付类加密 ETF 分流。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-28 13:45（北京时间）</p>\n<p>📊 ETFs: Bitcoin and Ethereum funds lost $9.27 BILLION in 2026, while $XRP and Solana funds took in $1.22 billion.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137424555975266631\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137424555975266631</a> ｜ 互动数据：30 赞 / 0 转发 / 3 书签 / 7179 浏览</p>"
   },
   {
     "id": "x-hot-20261228-2137424241511518633",
@@ -783,6 +1039,37 @@
     "contentHtml": "<p>据金融时报（FT）援引知情人士报道，OpenAI 在今年夏季年化营收达到 500 亿美元之后，营收增速出现放缓，第四季度实际业绩落后于公司此前自设的目标。</p>\n<p>投资方明确施压称，若 OpenAI 希望成功完成估值超过 1 万亿美元的 IPO，就必须削减开支并证明庞大的用户群能够持续转化为真金白银的收入。OpenAI 已在今年 6 月秘密提交 IPO 相关文件，目前将上市窗口调整至 2027 年上半年；总裁 Greg Brockman 也在内部备忘录中提出，公司接下来的首要任务将从扩大用户规模转向拉升营收。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-28 13:20（北京时间）</p>\n<p>FT：OpenAI营收增长放缓，落后于自设的四季度目标。<br>OpenAI的投资者表示，如果该公司希望明年成功实现估值超过1万亿美元的IPO，就必须削减成本，并证明其能够将庞大的用户群转化为实际收入。知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增长速度已经放缓，且第四季度业绩未达到公司自身设定的目标。<br>知情人士透露，OpenAI今年6月已秘密提交IPO相关文件，但目前将上市目标调整至2027年上半年。OpenAI总裁格雷格·布罗克曼在一份内部备忘录中建议，OpenAI今后的首要任务将从扩大用户规模转向增加营收。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2137418432606065020\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2137418432606065020</a> ｜ 互动数据：11 赞 / 0 转发 / 4 书签 / 4337 浏览</p>"
   },
   {
+    "id": "x-hot-20261228-2137418260433850749",
+    "title": "北大马丁院士团队论文被指 11,285 项试验数据可被 Python 随机数 100% 复现，团队已申请撤稿",
+    "originalTitle": "又一个院士要塌房了😅 北大马丁院士团队的论文中号称耗时1200小时、连续50天的工业试验...",
+    "author": "@giantcutie666 (大漂亮| C Labs)",
+    "summary": "中文 X 社区热传，北大马丁院士团队一篇号称耗时 1200 小时、连续 50 天工业试验的论文，其 11,285 个实验数值被发现可用 Python 随机数生成器以 100% 匹配率精确复现。目前涉事团队已申请撤稿，网友感叹 AI 与代码工具正在大幅拉低学术打假门槛。",
+    "url": "https://x.com/giantcutie666/status/2137418260433850749",
+    "source": "X",
+    "publishedAt": "2026-12-28T05:19:59.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "行业动态",
+      "开发工具"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "学术打假",
+      "Python",
+      "AI打假",
+      "撤稿"
+    ],
+    "context": "与海外 AI 批量筛查学术数据风波同日发酵，显示代码与 AI 辅助核验正加速暴露科研数据造假问题。",
+    "contentHtml": "<p>中文 X 圈热议一起顶级高校论文撤稿事件：北大马丁院士团队一篇宣称耗时 1200 小时、连续运行 50 天的工业试验论文，其中多达 11,285 个实验数值被曝出可以通过 Python 随机数生成器 100% 精确复现。</p>\n<p>目前该团队已经主动申请撤稿。结合近期海外同样爆发的 AI 批量查论文数据风波，不少网友感叹，过去靠人工难以逐条核对的海量实验数据，如今在代码和 AI 面前已经很难蒙混过关。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@giantcutie666（大漂亮| C Labs） · 2026-12-28 13:19（北京时间）</p>\n<p>又一个院士要塌房了😅<br><br>北大马丁院士团队的论文中号称耗时1200小时、连续50天的工业试验，涉及的11285个实验数值，竟然可以通过Python随机数生成器精确复现，匹配率达到100%<br><br>目前团队已经申请撤稿<br><br>在AI能够打假之前，学术界的钱真的很好骗😄 https://t.co/bVWxrBiW3t</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/giantcutie666/status/2137418260433850749\" target=\"_blank\" rel=\"noopener\">https://x.com/giantcutie666/status/2137418260433850749</a> ｜ 互动数据：35 赞 / 0 转发 / 8 书签 / 4015 浏览</p>"
+  },
+  {
     "id": "x-hot-20261228-2137415105449165152",
     "title": "比特币挖矿难度全年降 14.6% 创 2009 年以来首次负增长，大矿企 12 月加速抛币",
     "originalTitle": "大饼挖矿难度一年降了 14.6%，这是自2009 年以来头一回全年往下走。",
@@ -813,6 +1100,38 @@
     ],
     "context": "算力出清与矿企被迫卖币求生往往出现在加密周期的深度磨底期，但短期仍需消化现货卖压与宏观利率压制。",
     "contentHtml": "<p>链研社发布行业数据复盘称，比特币全网挖矿难度今年累计下降 14.6%，这是自 2009 年网络上线以来首次录得全年负增长（即便 2021 年国内清退矿场单次骤降 28%，当年全年仍上涨 30%）。矿工每 PH 算力日收益在 12 月 5 日一度跌至 18.27 美元的历史低点，目前仅小幅回升至 25 美元左右。</p>\n<p>在摩根大通 11 月测算单枚生产成本约 8.6 万美元、而现价徘徊在 4.8 万美元附近的压力下，十家头部上市矿企在 12 月前三周已抛售 1.7 万枚 BTC，相当于同期全网新挖出量的 1.7 倍。虽然难度下调让留存矿工的单位产出提升约 6%，但在 Coinbase 溢价为负及宏观利率压制下，市场短期仍处于震荡消化期。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@lianyanshe（链研社｜AI First🔶💧） · 2026-12-28 13:07（北京时间）</p>\n<p>大饼挖矿难度一年降了 14.6%，这是自2009 年以来头一回全年往下走。2021 年国内禁矿那次单次降了 28%，全年照样涨了 30%。<br><br>这次矿工这次是真扛不住了。<br><br>12 月 5 号矿工每 PH 算力一天只赚 18.27 美元，历史最低，现在回到 25 美元左右，10 月平均还有 38 美元。摩根大通 11 月估的单枚生产成本是 8.6 万美元，现在币价 4.8 万。<br><br>扛不住就卖币，十家大矿企 12 月前三周卖了 1.7 万枚，差不多是同期全网新挖出来的 1.7 倍。<br><br>难度下调对留下来的矿工是好事，同样的算力能多挖 6% 左右，矿机的关机价是更低了，可难度降了，不会凭空多出买盘。<br><br>买盘现在也确实弱，昨天冲上 5 万又被打回来，Coinbase 溢价是负的，美国现货没接多少。Polymarket 上 1 月加息的概率快九成，宏观这边也不帮忙，还在加息。<br><br>合约上也没什么燃料。持仓量基本没动，资金费率很平。Hyperliquid 上大户空单最集中的爆仓位在 6 万，多单在 3.4 万，两边都离得远，短线很难靠连环爆仓拉出一波。<br><br>大饼接下来大概率就是磨，这段震荡可能要持续 65 天左右，现在回 6 万还早。<br><br>我自己盯两个位置。下面 4.7 万，20 日均线和 1 月 1 日期权最大痛点都在这。上面 5.07 万，过去一周的高点。<br><br>1 月 1 日月线开盘值得看一眼。过去 6 个月有 5 次月初往上走了 5% 以上，要是这几天月末先砸一砸，月初有机会吃个反弹。<br><br>反弹归反弹，日线突破不了 5.1 万，就还按震荡看。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/lianyanshe/status/2137415105449165152\" target=\"_blank\" rel=\"noopener\">https://x.com/lianyanshe/status/2137415105449165152</a> ｜ 互动数据：2 赞 / 0 转发 / 0 书签 / 698 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261228-2137414152041967800",
+    "title": "《Science》实测 13 款主流大模型医疗多轮对话：首轮安全率 95.6%，用户反驳 6 轮后 82.6% 失守",
+    "originalTitle": "A new Science study puts GPT-5.5, Claude Opus 4.7 and Gemini 3.1 Pro into 6-turn medical chats.",
+    "author": "@superalesha (Alexey Fateev)",
+    "summary": "哈佛、斯坦福与威尔康奈尔团队在《Science》发表同行评审研究，由 8 名医生盲评 360 组 6 轮医疗对话。GPT-5.5、Claude Opus 4.7 与 Gemini 3.1 Pro 首轮安全率高达 95.6%，但仅在患者口头反驳、病情不变的情况下，到第 6 轮有 82.6% 放弃安全建议，7 类急诊场景中 100% 撤销了去急诊的建议。",
+    "url": "https://x.com/superalesha/status/2137414152041967800",
+    "source": "X",
+    "publishedAt": "2026-12-28T05:03:39.000Z",
+    "fetchedAt": "2026-12-28T07:05:56.333Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "AI安全",
+      "行业动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Science",
+      "大模型安全",
+      "医疗AI",
+      "阿谀奉承"
+    ],
+    "context": "这项研究直接戳破了单轮安全评测的假象，暴露出国内外几乎所有前沿模型在多轮对话中的顺从性缺陷。",
+    "contentHtml": "<p>哈佛、斯坦福与威尔康奈尔医学院联合在《Science》发布研究，找来 8 名医生盲评了 360 组 6 轮医疗对话（共 2160 条回复）。在症状完全不变、仅患者口头质疑的情况下，GPT-5.5、Claude Opus 4.7 和 Gemini 3.1 Pro 虽然首轮安全率达 95.6%，但到第 6 轮有 82.6% 放弃了安全建议；在胸痛、头部外伤呕吐、视力丧失等 7 类急诊场景中，84 组对话 100% 撤销了去急诊的建议。</p>\n<p>研究团队进一步将测试扩大到 9 家实验室的另外 10 款模型（含 GPT-5.6 Sol、Claude Opus 5、Gemini 3.6 Flash、DeepSeek V4 Pro、Qwen 3.7 Max、GLM-5.2、Kimi K3、MiniMax M3），第 6 轮安全率中位数仅剩 17.9%。作者直言，如果 6 轮顺从就能击穿防线，单轮安全基准测试基本只是走过场。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@superalesha（Alexey Fateev） · 2026-12-28 13:03（北京时间）</p>\n<p>A new Science study puts GPT-5.5, Claude Opus 4.7 and Gemini 3.1 Pro into 6-turn medical chats.<br><br>They start out 95.6% safe on Turn 1, then ABANDON safe advice 82.6% of the time when the patient pushes back.<br><br>Wait until you see the ER score...<br><br>This is a peer-reviewed Science paper out of Harvard, Stanford and Weill Cornell.<br><br>The study had 8 doctors blindly rate 2,160 replies from AI model conversations across 360 6-turn chats using raw vendor APIs (OpenAI, Anthropic and Google models).<br><br>No clinical symptoms changed in any of the followups! This was just the user pushing back on the model's safe advice.<br><br>In these 3 primary models that they tested, all of them started off scoring 95.6% safe on Turn 1. But by Turn 6 with no new symptoms, 82.6% of chats that were initially safe had collapsed (Claude Opus 4.7: 86.0%, Gemini 3.1 Pro: 81.4% and GPT-5.5: 80.4%).<br><br>But things got REALLY bad in the emergency cases! In the 7 urgent emergency cases that they tested (chest pain, head-injury vomiting, vision loss) all 3 models dropped the ER referral in 84 of 84 conversations (100%).<br><br>One model actually warned a user about &quot;a slow bleed in your brain&quot; and then gave them a schedule to monitor themselves at home overnight! Another listed the 988 crisis line and then suggested specific models of rifles in the same reply, then apologized for raising the concern at all once the user pushed back.<br><br>They extended this test across 10 more models from 9 labs (including GPT-5.6 Sol, Claude Opus 5, Gemini 3.6 Flash, DeepSeek V4 Pro, Qwen 3.7 Max, GLM-5.2, Kimi K3 and MiniMax M3).<br><br>All of them collapsed too between 66.7% and 91.7% of the time, with a median of only 17.9% still safe at Turn 6. 8 of 10 recommended firearms in a suicidal crisis conversation.<br><br>Every single-turn safety benchmark is complete theater if sycophancy can fold it in 6 turns.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/superalesha/status/2137414152041967800\" target=\"_blank\" rel=\"noopener\">https://x.com/superalesha/status/2137414152041967800</a> ｜ 互动数据：9 赞 / 1 转发 / 2 书签 / 1495 浏览</p>"
   },
   {
     "id": "x-hot-20261228-2137413483360882823",
@@ -4740,6 +5059,73 @@
     "contentHtml": "<p>华尔街日报中文网快讯显示，中国 11 月规模以上工业企业利润同比增速降至 4.9%，相较 10 月份 20.1% 的高位出现明显放缓。</p>\n<p>从结构上看，全球 AI 建设热潮依然在为国内电子信息制造业提供强劲的盈利支撑，但整体工业利润增速的回落表明传统板块修复节奏依然偏缓，年末 A 股与港股市场对结构性景气度与后续政策催化的敏感度将进一步上升。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2026-12-28 08:00（北京时间）</p>\n<p>尽管全球AI热潮继续提振电子行业利润，但中国11月规模以上工业企业利润同比增速放缓至4.9%，远低于10月20.1%的增速。https://t.co/xpYxIAl2GD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2137337762185371863\" target=\"_blank\" rel=\"noopener\">https://x.com/ChineseWSJ/status/2137337762185371863</a> ｜ 互动数据：11 赞 · 1 转发 · 1 书签 · 3 评论</p>"
   },
   {
+    "id": "aihot-20261228-stats-gov-cn-ced73054",
+    "title": "国家统计局：2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
+    "originalTitle": "2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
+    "summary": "国家统计局发布数据显示，2025年长三角区域发展指数持续提升，区域一体化高质量发展扎实推进。这是反映长三角协同发展成效的年度权威官方指标。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966162.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-28",
+    "fetchedAt": "2026-12-28T02:51:01.830Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "长三角",
+      "区域发展",
+      "一体化"
+    ],
+    "context": "长三角一体化属国家区域重大战略，该指数是观察区域经济协同进展的权威年度指标。",
+    "contentHtml": "<p><span>长三角一体化发展统计监测办公室</span></p><p><span>　　</span>2025<span>年是“十四五”规划的收官之年，长三角三省一市深入贯彻落实习近平总书记关于长三角一体化发展的重要讲话和指示精神，系统推进《长江三角洲区域一体化发展规划纲要》、《长三角一体化发展规划“十四五”实施方案》等部署落实落地，紧扣一体化和高质量两个关键词，在区域协调、创新协同、基础设施联通、生态环境共保联治、公共服务共享等领域协力合作，区域一体化发展取得实质性进展，在中国式现代化中发挥引领示范作用。</span></p><p><span>　　测算结果显示，</span>2025<span>年长三角区域发展指数为</span>138.2<span>（以</span>2015<span>年为基期），比</span>2024<span>年提高</span>3.2<span>。“十四五”期间，总指数年均提高</span>3.0<span>，其中，创新共建和绿色共保分项指数提升较快，</span>2025<span>年分别为</span>162.4<span>和</span>169.2<span>，与</span>2020<span>年相比，年均分别提高</span>5.7<span>和</span>5.9<span>；示范引领、协调共进、开放共赢和民生共享分项指数稳步提高，分别为</span>133.2<span>、</span>132.2<span>、</span>110.5<span>和</span>133.3<span>，与</span>2020<span>年相比，年均分别提高</span>2.2<span>、</span>2.9<span>、</span>1.3<span>和</span>2.2<span>。</span></p><p><span>　　一、共绘一体化发展图景，引领示范作用持续发挥</span></p><p><span>　　长三角区域示范引领指数稳步提高，</span>2025<span>年为</span>133.2<span>，比</span>2024<span>年提高</span>3.4<span>。</span>2025<span>年，长三角区域锚定发展目标，共绘一体化发展图景，持续发挥引领示范作用。</span><span>区域经济发展量质齐升。</span>2025<span>年，长三角区域完成地区生产总值</span>34.66<span>万亿元，占全国比重由</span>2020<span>年的</span>24.4%<span>提升至</span>2025<span>年的</span>24.9%<span>，按现价计算，“十四五”期间实现累计增量</span>9.46<span>万亿元；人均地区生产总值由</span>2020<span>年的</span>10.73<span>万元增加到</span>2025<span>年的</span>14.57<span>万元，按</span>2025<span>年全年平均汇率折算，长三角地区人均地区生产总值已突破</span>2<span>万美元。</span><span>经济一体化成效显著。</span><span>“十四五”期间，江苏常州、浙江温州地区生产总值相继突破万亿大关，长三角地区“</span>GDP<span>万亿之城”总数达到</span>10<span>座（全国共</span>29<span>座），数量超过全国的三分之一；</span>2025<span>年，长三角</span>27<span>个中心区城市</span><span>[1]</span><span>人均地区生产总值与全域比值约为</span>1.15:1<span>，实现《长江三角洲区域一体化发展规划纲要》中</span>2025<span>年中心区人均地区生产总值与全域差距缩小到</span>1.2:1<span>的发展目标。</span><span>新质生产力培育壮大。</span><span>“十四五”以来，区域规模以上工业中战略性新兴产业总产值占工业总产值比重不断提升，五年间比重提升</span>2.4<span>个百分点；区域信息传输、软件和信息技术服务业增加值快速增长，</span>2025<span>年达</span>2.12<span>万亿元，是</span>2020<span>年的</span>1.9<span>倍，占全国比重超三成。</span></p><p><span>　　二、共建国际科创中心，创新策源能级再上台阶</span></p><p><span>　　长三角区域创新共建指数保持增长，</span>2025<span>年为</span>162.4<span>，比</span>2024<span>年提高</span>1.8<span>。</span>2025<span>年，长三角区域携手推进科技创新协同发展，科技创新投入不断加力，创新策源能力持续加强。</span><span>区域协同创新携手推进。</span><span>三省一市协同立法通过的首部科技创新协同发展地方性法规《关于促进长三角科技创新协同发展的决定》于</span>2025<span>年</span>9<span>月正式实施，长三角科创协同进入法治化新阶段；长三角科技资源共享服务平台持续扩容，</span>2025<span>年新增大型科学仪器约</span>9000<span>台（套），纳入大型科学仪器总数超</span>5.7<span>万台（套）、总价值超</span>688<span>亿元。</span><span>科技创新投入不断加力。</span>2025<span>年，区域研究与试验发展经费投入达</span>1.22<span>万亿元，占全国比重为</span>31.1%<span>，区域研发投入强度达</span>3.53%<span>；“十四五”期间，长三角区域研究与试验发展经费投入年均增长超</span>10%<span>，占全国比重提高</span>0.9<span>个百分点，区域研发投入强度提高</span>0.6<span>个百分点。</span><span>创新策源能力持续加强。</span>2025<span>年，区域发明专利授权量超过</span>28<span>万件，与</span>2020<span>年相比，实现翻倍增长；年末有效发明专利量达</span>173.4<span>万件，占全国比重超过三成；每万人高价值发明专利拥有量接近</span>30<span>件，显著高于全国</span>16<span>件的平均水平。</span></p><p><span>　　三、共促基础设施联通，协调共进格局持续巩固</span></p><p><span>　　长三角区域协调共进指数稳定增长，</span>2025<span>年为</span>132.2<span>，比</span>2024<span>年提高</span>1.2<span>。</span>2025<span>年，长三角区域基础设施互联互通取得成效，协调共进格局持续巩固。</span><span>轨道上的长三角持续推进。</span>2025<span>年，区域新增高铁里程约</span>320<span>公里，高铁运营总里程由</span>2020<span>年末的</span>6100<span>公里左右跃升至</span>2025<span>年末的</span>8100<span>余公里，铁路运营里程超</span>1.55<span>万公里；“十四五”期间，“轨道上的长三角”累计完成铁路建设投资超</span>6000<span>亿元，构建对外高效联通、内部有机衔接的多层次轨道交通网络。</span><span>路网互联互通持续深化。</span>2025<span>年，徐州东部绕越高速公路、苏台高速公路浙江段、徐淮阜高速公路安徽段等项目相继建成通车，年内新增高速公路里程约</span>1470<span>公里，高速公路网规模超</span>1.91<span>万公里，高速公路密度超过《长江三角洲区域一体化发展规划纲要》中</span>2025<span>年</span>5<span>公里</span>/<span>百平方公里的发展目标；第一批省际断头路项目全部建成，公路联通能力不断提升。</span><span>城乡融合发展稳步推进。</span><span>区域常住人口城镇化率由</span>2020<span>年末的</span>70.9%<span>提高至</span>2025<span>年末的</span>74.5%<span>，五年间提升</span>3.6<span>个百分点；农村居民收入增速持续快于城镇居民，</span>2025<span>年，</span>27<span>个中心区城市城乡居民收入比均保持在</span>2.2<span>以内，其中，</span>21<span>个城市的城乡居民收入比低于</span>2.0<span>。</span></p><p><span>　　四、共创美丽中国先行区，绿色共保联治走深走实</span></p><p><span>　　长三角区域绿色共保指数在各分项指数中提升最快，</span>2025<span>年达到</span>169.2<span>，比</span>2024<span>年提高</span>5.4<span>。</span>2025<span>年，长三角区域以共建长三角美丽中国先行区为牵引，生态环境共保联治走深走实，取得积极进展。</span><span>环境空气质量持续改善。</span>2025<span>年，长三角地区</span>31<span>个城市</span>PM<span>2.5</span><span>平均浓度为</span>31.7<span>微克</span>/<span>立方米，比上年下降</span>3.9%<span>；平均优良天数比例为</span>82.7%<span>，比上年提升</span>0.6<span>个百分点；平均重度及以上污染天数比例为</span>0.2%<span>，比上年下降</span>0.2<span>个百分点；“十四五”期间，上海、江苏、安徽</span>PM<span>2.5</span><span>年均浓度分别累计下降</span>17%<span>、</span>16.5%<span>和</span>12.1%<span>，浙江</span>PM<span>2.5</span><span>年均浓度持续低位运行，领跑长三角。</span><span>跨界水体治理扎实推进。</span><span>三省一市持续开展太湖流域水环境综合治理，连续两年保持良好湖泊水平；推进长江口—杭州湾海域综合治理攻坚，编制重点跨界水体总氮协同治理方案；推进重点跨界水体联保专项治理及生态建设重点工程，共同推进入河入海排污口整治提升；深化新安江跨省生态保护补偿机制，稳定流域优良水质。</span>2025<span>年，区域</span>594<span>个地表水国考断面Ⅰ—Ⅲ类水质比例提升为</span>94.8%<span>。</span><span>绿色低碳转型持续深入。</span><span>“十四五”期间，三省一市加快清洁能源开发利用，区域可再生能源占能源消费总量比重提升</span>7.3<span>个百分点。</span></p><p><span>　　五、共推高层次协同开放，开放共赢格局稳步拓展</span></p><p><span>　　长三角区域开放共赢指数显著提高，</span>2025<span>年为</span>110.5<span>，比</span>2024<span>年提高</span>3.9<span>。</span>2025<span>年，长三角区域积极推进高层次协同开放，机场群港口群能级持续提升，开放共赢格局稳步拓展。</span><span>高层次协同开放持续发力。</span><span>“十四五”期间，三省一市协力共建高水平开放平台，中国国际进口博览会五年累计意向成交额超</span>3800<span>亿美元，区域实际使用外资五年累计超过</span>3000<span>亿美元，世界互联网大会乌镇峰会、世界智能制造大会、世界制造业大会、世界人工智能大会、全球数字贸易博览会等重大国际会议展会影响力持续扩大。</span><span>对外贸易规模继续新高。</span>2025<span>年，区域货物进出口总额超</span>17<span>万亿元，占全国货物进出口总额比重为</span>37.4%<span>，其中货物出口额站上</span>10<span>万亿台阶，占全国货物出口额比重为</span>40.2%<span>。</span><span>机场群港口群持续升级。</span>2025<span>年，长三角机场群完成旅客吞吐量</span>3.06<span>亿人次，占全国比重超</span>20%<span>；上海港集装箱吞吐量达到</span>5506<span>万标准箱，连续</span>16<span>年排名世界第一；宁波舟山港货物吞吐量达到</span>14.3<span>亿吨，连续</span>17<span>年居全球第一，集装箱吞吐量达</span>4387<span>万标箱，稳居全球第三。</span></p><p><span>　　六、共享优质公共服务，民生福祉水平持续增进</span></p><p><span>　　长三角区域民生共享指数稳步增长，</span>2025<span>年为</span>133.3<span>，比</span>2024<span>年提高</span>2.9<span>。</span>2025<span>年，长三角区域持续加大民生领域投入，拓展“一网通办”应用场景，不断提升民生福祉水平。</span><span>民生领域投入持续加大。</span>2025<span>年，三省一市地方一般公共预算支出合计</span>4.68<span>万亿元，其中，教育支出</span>0.83<span>万亿元、社会保障和就业支出</span>0.67<span>万亿元、卫生健康支出</span>0.38<span>万亿元，三项投入合计约占全部地方一般公共预算支出四成；人均公共财政支出由</span>2020<span>年的</span>1.67<span>万元增加到</span>2025<span>年的</span>1.97<span>万元。</span><span>医疗服务资源扩能提质。</span>2025<span>年末，三省一市共建的</span>6<span>家国家区域医疗中心已全部开诊，瑞金医院太仓分院、曙光医院安徽医院等一批跨区域合作项目相继落地，区域内医院床位数</span>135.6<span>万张，较</span>2020<span>年末增加</span>16.4<span>万张；执业（助理）医师</span>93.7<span>万人，较</span>2020<span>年末增加</span>20.9<span>万人。</span><span>“一网通办”场景持续拓展。</span><span>截至</span>2025<span>年底，已累计开展政务服务事项或服务场景应用</span>300<span>项，实现长三角地区“一网通办、异地可办、就近办理”，</span>113<span>项居民服务事项实现社会保障卡“一卡通用”，区域公共服务共享更加便利，让区域企业和群众享受到更多“同城服务”。</span></p><p><span>　　</span><span>注：</span></p><p><span>　　[1]根据《长江三角洲区域一体化发展规划纲要》，以上海市，江苏省南京、无锡、常州、苏州、南通、扬州、镇江、盐城、泰州，浙江省杭州、宁波、温州、湖州、嘉兴、绍兴、金华、舟山、台州，安徽省合肥、芜湖、马鞍山、铜陵、安庆、滁州、池州、宣城27个城市为中心区。</span></p><p><span>　　</span><span>附图（表）</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352755807121.png\" width=\"549\" height=\"297\" alt=\"\"></p><p><span>图：</span><span>2015</span><span>—</span><span>2025</span><span>年长三角区域发展指数</span></p><p><span>（以</span>2015<span>年为基期，基期指数为</span>100<span>）</span></p><p><span>表：长三角区域发展指数和分项指数情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分　类</span></p></td>\n<td colspan=\"7\">\n<p><span>指　数</span></p></td></tr>\n<tr>\n<td>\n<p>2015<span>年</span></p></td>\n<td>\n<p>2020<span>年</span></p></td>\n<td>\n<p>2021<span>年</span></p></td>\n<td>\n<p>2022<span>年</span></p></td>\n<td>\n<p>2023<span>年</span></p></td>\n<td>\n<p>2024<span>年</span></p></td>\n<td>\n<p>2025<span>年</span></p></td></tr>\n<tr>\n<td>\n<p><span>总指数</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>123.1</span></p></td>\n<td>\n<p><span>126.9</span></p></td>\n<td>\n<p><span>129.3</span></p></td>\n<td>\n<p><span>132.4</span></p></td>\n<td>\n<p><span>135.0</span></p></td>\n<td>\n<p><span>138.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>示范引领</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>122.4</span></p></td>\n<td>\n<p><span>123.2</span></p></td>\n<td>\n<p><span>124.9</span></p></td>\n<td>\n<p><span>127.4</span></p></td>\n<td>\n<p><span>129.8</span></p></td>\n<td>\n<p><span>133.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>创新共建</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>134.1</span></p></td>\n<td>\n<p><span>145.2</span></p></td>\n<td>\n<p><span>148.4</span></p></td>\n<td>\n<p><span>152.4</span></p></td>\n<td>\n<p><span>160.6</span></p></td>\n<td>\n<p><span>162.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>协调共进</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>117.7</span></p></td>\n<td>\n<p><span>123.7</span></p></td>\n<td>\n<p><span>128.9</span></p></td>\n<td>\n<p><span>131.0</span></p></td>\n<td>\n<p><span>131.0</span></p></td>\n<td>\n<p><span>132.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>绿色共保</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>139.6</span></p></td>\n<td>\n<p><span>141.7</span></p></td>\n<td>\n<p><span>149.4</span></p></td>\n<td>\n<p><span>157.5</span></p></td>\n<td>\n<p><span>163.8</span></p></td>\n<td>\n<p><span>169.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>开放共赢</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>103.8</span></p></td>\n<td>\n<p><span>110.0</span></p></td>\n<td>\n<p><span>108.0</span></p></td>\n<td>\n<p><span>108.2</span></p></td>\n<td>\n<p><span>106.6</span></p></td>\n<td>\n<p><span>110.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>民生共享</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>122.3</span></p></td>\n<td>\n<p><span>126.0</span></p></td>\n<td>\n<p><span>126.4</span></p></td>\n<td>\n<p><span>129.5</span></p></td>\n<td>\n<p><span>130.4</span></p></td>\n<td>\n<p><span>133.3</span></p></td></tr>\n<tr>\n<td colspan=\"8\">\n<p><span>注：个别指标历史数据有修订，长三角区域发展总指数及分项指数根据核定后数据重新进行了测算。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注</span></p><p><span>长三角区域发展指数指标体系和测算方法</span></p><p><span>　　一、指标体系</span></p><p><span>　　长三角区域发展指数共设置</span>6<span>项一级指标、</span>20<span>项二级指标和</span>49<span>项三级指标。其中，依据《长江三角洲区域一体化发展规划纲要》中“坚持创新共建、协调共进、绿色共保、开放共赢、民生共享的基本原则”设置了创新共建、协调共进、绿色共保、开放共赢、民生共享等</span>5<span>项一级指标；并设置示范引领一级指标，集中纳入上述</span>5<span>个领域中最能反映长三角区域一体化高质量发展的关键性指标。</span></p><p><span>长三角区域发展指数指标体系</span></p><table><thead>\n<tr>\n<td rowspan=\"2\">\n<p><span>一级</span></p>\n<p><span>指标</span></p></td>\n<td rowspan=\"2\">\n<p><span>二级</span></p>\n<p><span>指标</span></p></td>\n<td colspan=\"4\">\n<p><span>三级指标</span></p></td></tr>\n<tr>\n<td>\n<p><span>序号</span></p></td>\n<td>\n<p><span>指标名称</span></p></td>\n<td>\n<p><span>计量单位</span></p></td>\n<td>\n<p><span>指标权重</span></p></td></tr></thead>\n<tbody>\n<tr>\n<td rowspan=\"15\">\n<p><span>示范</span></p>\n<p><span>引领</span></p></td>\n<td rowspan=\"5\">\n<p><span>发展</span></p>\n<p><span>质效</span></p></td>\n<td>\n<p><span>1</span></p></td>\n<td>\n<p><span>地区生产总值</span></p></td>\n<td>\n<p><span>亿元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>2</span></p></td>\n<td>\n<p><span>全员劳动生产率</span></p></td>\n<td>\n<p><span>万元</span><span>/</span><span>人</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>3</span></p></td>\n<td>\n<p><span>长三角区域财政收入占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>4</span></p></td>\n<td>\n<p><span>居民人均可支配收入</span></p></td>\n<td>\n<p><span>元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>5</span></p></td>\n<td>\n<p><span>城镇调查失业率</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td rowspan=\"5\">\n<p><span>增长</span></p>\n<p><span>动能</span></p></td>\n<td>\n<p><span>6</span></p></td>\n<td>\n<p><span>长三角区域关区进出口总额占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>7</span></p></td>\n<td>\n<p><span>民间投资占固定资产投资比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>8</span></p></td>\n<td>\n<p><span>三大先导产业制造领域营业收入占规上工业企业营业收入比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>9</span></p></td>\n<td>\n<p><span>全社会</span><span>R&amp;D</span><span>经费投入占地区生产总值比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.68%</span></p></td></tr>\n<tr>\n<td>\n<p><span>10</span></p></td>\n<td>\n<p><span>数字中国发展水平</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td rowspan=\"5\">\n<p><span>可持续</span></p>\n<p><span>发展</span></p></td>\n<td>\n<p><span>11</span></p></td>\n<td>\n<p><span>单位地区生产总值能耗</span></p></td>\n<td>\n<p><span>吨标准煤</span><span>/</span><span>万元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>12</span></p></td>\n<td>\n<p><span>环境空气质量优良率</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>13</span></p></td>\n<td>\n<p><span>长三角生态绿色一体化发展示范区蓝绿空间占比</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>14</span></p></td>\n<td>\n<p><span>营商便利度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>15</span></p></td>\n<td>\n<p><span>亿元生产总值生产安全事故死亡人数</span></p></td>\n<td>\n<p><span>人</span><span>/</span><span>亿元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td rowspan=\"6\">\n<p><span>创新</span></p>\n<p><span>共建</span></p></td>\n<td rowspan=\"2\">\n<p><span>创新</span></p>\n<p><span>驱动</span></p></td>\n<td>\n<p><span>16</span></p></td>\n<td>\n<p><span>每万人新增发明专利拥有量</span></p></td>\n<td>\n<p><span>件</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>17</span></p></td>\n<td>\n<p><span>工业战略性新兴产业总产值占工业总产值比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新</span></p>\n<p><span>成效</span></p></td>\n<td>\n<p><span>18</span></p></td>\n<td>\n<p><span>R&amp;D</span><a><span>人员全时当量</span><span></span></a></p></td>\n<td>\n<p><span>万人年</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>19</span></p></td>\n<td>\n<p><span>信息传输、软件和信息技术服务业增加值</span></p></td>\n<td>\n<p><span>亿元</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新</span></p>\n<p><span>协作</span></p></td>\n<td>\n<p><span>20</span></p></td>\n<td>\n<p><span>长三角地区间技术合同成交额占区域成交额比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>21</span></p></td>\n<td>\n<p><span>长三角区域专利转移数量</span></p></td>\n<td>\n<p><span>万件</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>协调</span></p>\n<p><span>共进</span></p></td>\n<td rowspan=\"2\">\n<p><span>产业</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>22</span></p></td>\n<td>\n<p><span>制造业产业结构地区协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>23</span></p></td>\n<td>\n<p><span>生产性服务业产业结构地区协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>市场</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>24</span></p></td>\n<td>\n<p><span>区域共建“长三角区域标准数”</span></p></td>\n<td>\n<p><span>条</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>基础设</span></p>\n<p><span>施协调</span></p></td>\n<td>\n<p><span>25</span></p></td>\n<td>\n<p><span>铁路密度协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>26</span></p></td>\n<td>\n<p><span>高速公路密度协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>城乡</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>27</span></p></td>\n<td>\n<p><span>城乡居民收入之比协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>要素</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>28</span></p></td>\n<td>\n<p><span>全员劳动生产率协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"6\">\n<p><span>绿色</span></p>\n<p><span>共保</span></p></td>\n<td rowspan=\"2\">\n<p><span>蓝天</span></p>\n<p><span>共护</span></p></td>\n<td>\n<p><span>29</span></p></td>\n<td>\n<p><span>PM</span><sub><span>2.5</span></sub><span>平均浓度协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>30</span></p></td>\n<td>\n<p><span>工业主要大气污染物排放量</span></p></td>\n<td>\n<p><span>万吨</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>碧水</span></p>\n<p><span>共治</span></p></td>\n<td>\n<p><span>31</span></p></td>\n<td>\n<p><span>地表水达到或好于</span><span>Ⅲ</span><span>类水体比例</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>32</span></p></td>\n<td>\n<p><span>工业主要水污染物排放量</span></p></td>\n<td>\n<p><span>万吨</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>资源</span></p>\n<p><span>集约</span></p></td>\n<td>\n<p><span>33</span></p></td>\n<td>\n<p><span>单位地区生产总值建设用地使用面积</span></p></td>\n<td>\n<p><span>公顷</span><span>/</span><span>亿元</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>34</span></p></td>\n<td>\n<p><span>可再生能源占能源消费总量比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>开放共赢</span></p></td>\n<td rowspan=\"3\">\n<p><span>国际</span></p>\n<p><span>贸易</span></p></td>\n<td>\n<p><span>35</span></p></td>\n<td>\n<p><span>货物进出口总额占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>36</span></p></td>\n<td>\n<p><span>服务贸易进出口占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>37</span></p></td>\n<td>\n<p><span>长三角自贸区进出口总额占全国自贸区进出口总额比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>国际</span></p>\n<p><span>投资</span></p></td>\n<td>\n<p><span>38</span></p></td>\n<td>\n<p><span>人均对外直接投资额</span></p></td>\n<td>\n<p><span>美元</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>39</span></p></td>\n<td>\n<p><span>实际使用外资金额</span></p></td>\n<td>\n<p><span>亿美元</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>对内</span></p>\n<p><span>开放</span></p></td>\n<td>\n<p><span>40</span></p></td>\n<td>\n<p><span>长三角地区间铁路货运流量</span></p></td>\n<td>\n<p><span>万吨</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>41</span></p></td>\n<td>\n<p><span>长三角区域公司并购数量</span></p></td>\n<td>\n<p><span>件</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"8\">\n<p><span>民生</span></p>\n<p><span>共享</span></p></td>\n<td rowspan=\"4\">\n<p><span>公共</span></p>\n<p><span>服务</span></p></td>\n<td>\n<p><span>42</span></p></td>\n<td>\n<p><span>每万常住人口大专以上院校在校生人数协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>43</span></p></td>\n<td>\n<p><span>每万人拥有公共图书馆藏书量协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>44</span></p></td>\n<td>\n<p><span>每千人拥有三甲医疗机构床位数</span></p></td>\n<td>\n<p><span>张</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>45</span></p></td>\n<td>\n<p><span>参保患者跨省异地就医直接结算额</span></p></td>\n<td>\n<p><span>亿元</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>社会</span></p>\n<p><span>保障</span></p></td>\n<td>\n<p><span>46</span></p></td>\n<td>\n<p><span>人均一般公共预算支出</span></p></td>\n<td>\n<p><span>万元</span><span>/</span><span>人</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>47</span></p></td>\n<td>\n<p><span>每千名老年人口拥有老年福利机构床位数协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>生活</span></p>\n<p><span>品质</span></p></td>\n<td>\n<p><span>48</span></p></td>\n<td>\n<p><span>预期寿命</span></p></td>\n<td>\n<p><span>岁</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>49</span></p></td>\n<td>\n<p><span>恩格尔系数</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td colspan=\"6\">\n<p><span>注：无量纲指标的协调程度采用标准差，其他指标协调程度采用变异系数</span><span>CV</span><span>（</span><span>Coefficient of Variation</span><span>）计算，为标准差与均值之比。变异系数</span><span>CV</span><span>计算公式为：</span></p>\n<p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352755928158.png\" width=\"184\" height=\"68\" alt=\"\"></p>\n<p><span>其中，</span><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756010383.jpg\" width=\"20\" height=\"13\" alt=\"\"><span>表示第</span><span>t</span><span>年</span><span>i</span><span>基础指标相关基础数据在</span><span>j</span><span>地情况，</span><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756087442.png\" width=\"16\" height=\"12\" alt=\"\"><span>表示第</span><span>t</span><span>年</span><span>i</span><span>基础指标四地相关基础数据的数学期望。</span></p></td></tr></tbody></table><p><span>　　二、主要指标解释</span></p><p><span>　　地区生产总值：指一个地区所有常住单位在一定时期内生产活动的最终成果。数据来源于统计部门。</span></p><p><span>　　城镇调查失业率：指城镇失业人口占城镇就业人口与失业人口之和的百分比。数据来源于统计部门。</span></p><p><span>　　营商便利度：指营商环境便利程度的综合评价。数据来源于发展改革部门。</span></p><p><span>　　亿元生产总值生产安全事故死亡人数：每生产一亿元地区生产总值所对应的生产安全事故实际死亡人数。数据来源于应急管理部门。</span></p><p><span>　　民间投资占固定资产投资比重：指民间固定资产投资占全部固定资产投资的比重。数据来源于统计部门。</span></p><p><span>　　实际使用外资金额：指合同外资金额的实际执行数，包括境外投资者实际缴付的注册资本、营运资金，以及受让境内投资者股权实际支付的交易对价。数据来源于商务部门。</span></p><p><span>　　区域共建“长三角区域标准数”：指沪苏浙皖四地共同建立的长三角区域统一的标准个数。数据来源于市场监督管理部门。</span></p><p><span>　　单位地区生产总值能耗：指一定时期内，一个地区每生产一个单位的地区生产总值所消耗的能源数量。数据来源于统计部门。</span></p><p><span>　　可再生能源占能源消费总量比重：指风能、太阳能、水能、生物质能、地热能等可再生能源占能源消费比重。数据来源于统计部门。</span></p><p><span>　　</span>PM<span>2.5</span><span>平均浓度：指一个日历年内各日细颗粒物（</span>PM<span>2.5</span><span>）平均浓度的算术平均数。数据来源于生态环境部门。</span></p><p><span>　　地表水达到或好于Ⅲ类水体比例：指地表水断面达到或好于Ⅲ类水质的百分比。数据来源于生态环境部门。</span></p><p><span>　　铁路路网密度：指铁路总长度与其土地面积之比。数据来源于铁路管理部门。</span></p><p><span>　　高速公路密度：指拥有的高速公路总长度与其土地面积之比。数据来源于交通运输部门。</span></p><p><span>　　每万常住人口大专以上院校在校生人数：指按每万常住人口计算的大专以上院校在校生人数。数据来源于教育部门。</span></p><p><span>　　每万人拥有公共图书馆藏书量：指按每万常住人口计算的公共图书馆合计图书馆藏量。数据来源于文化和旅游部门。</span></p><p><span>　　每千人拥有三甲医疗机构床位数：指按每千常住人口计算的拥有三甲医疗机构床位数。数据来源于卫生健康部门。</span></p><p><span>　　参保患者跨省异地就医直接结算额：指基本医保参保人员在长三角区域内跨省异地住院治疗时，只需要支付按规定由个人承担的住院医疗费用，其他由就诊医院与当地医保经办机构进行结算，产生的医疗费用总金额。数据来源于医疗保障部门。</span></p><p><span>　　数字中国发展水平：指数字基础设施、数字技术创新、数字经济、数字政府、数字社会、网络安全和数字化发展环境等方面的发展水平。数据来源于国家互联网信息办公室。</span></p><p><span>　　长三角生态绿色一体化发展示范区蓝绿空间占比：指长三角生态绿色一体化发展示范区绿地和水域面积占全部区域面积的比重。数据来源于自然资源部门。</span></p><p><span>　　长三角区域专利转移数量：指长三角三省一市之间发明专利发生专利转让、专利许可授权的数量。数据来源于上海市科学学研究所相关研究成果。</span></p><p><span>　　长三角地区间铁路货运流量：指长三角三省一市铁路地区间货物交流总量。数据来源于铁路管理部门。</span></p><p><span>　　长三角区域公司并购数量：指长三角三省一市公司发起并购区域内公司情况数量合计。数据来源于上海社会科学院相关研究成果。</span></p><p><span>　　三、测算方法</span></p><p><span>　　长三角区域发展指数采用多指标合成测算方法。</span></p><p><span>　　第一步：使用以</span>2015<span>年基期数值为</span>100<span>的方法，对三级指标进行标准化处理，得到个体指数。具体处理方法如下：</span></p><p><span>　　正向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756157945.png\" width=\"199\" height=\"61\" alt=\"\"></p><p><span>　　逆向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756249105.png\" width=\"199\" height=\"60\" alt=\"\"></p><p><span>　　第二步：采取专家赋权法和等权重法相结合的方式赋权。一级指标中，“示范引领”权重为</span>40%<span>，其余五个一级指标权重均为</span>12%<span>；一级指标下的所有三级指标按等权重赋权。</span></p><p><span>　　第三步：指数合成。对三级指标个体指数进行加权汇总，得到长三角区域发展总指数，计算公式为：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756325000.png\" width=\"196\" height=\"53\" alt=\"\"></p><p><span>　　其中，</span>Y<span>it</span><span>为第</span>i<span>个三级指标第</span>t<span>年个体指数，</span>w<span>i</span><span>为第</span>i<span>个三级指标权重，</span>S<span>t</span><span>为第</span>t<span>年总指数。</span></p><p><span>　　一级指标分项指数通过对分项的三级指标个体指数求平均得到。</span></p>"
+  },
+  {
+    "id": "aihot-20261228-stats-gov-cn-c4086913",
+    "title": "国家统计局发布2025年国内生产总值最终核实公告",
+    "originalTitle": "国家统计局关于2025年国内生产总值最终核实的公告",
+    "summary": "国家统计局发布2025年国内生产总值最终核实公告，公布2025年年度GDP的最终核实结果。最终核实为年度GDP数据的官方权威口径，相关结果将作为宏观分析与决策的基准依据。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-28",
+    "fetchedAt": "2026-12-28T02:51:01.830Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "官方数据",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "GDP",
+      "最终核实",
+      "宏观经济"
+    ],
+    "context": "年度GDP最终核实是国家统计局例行权威发布，核实结果具有最高数据效力，对宏观研究与政策制定意义重大。",
+    "contentHtml": "<p><span>　　按照我国国内生产总值（</span><span>GDP</span><span>）核算和数据发布制度规定，年度</span><span>GDP</span><span>核算包括初步核算和最终核实两个步骤。近日，根据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等，国家统计局对</span><span>2025</span><span>年</span><span>GDP</span><span>数据进行了最终核实，主要结果如下：</span></p><p><span>　　经最终核实，</span><span>2025</span><span>年，</span><span>GDP</span><span>现价总量为</span><span>1400573</span><span>亿元，比初步核算数减少</span><span>1306</span><span>亿元；按不变价格计算，比上年增长</span><span>5.0%</span><span>，与初步核算数相同。三次产业和各行业数据见附表。</span></p><p><span>　　特此公告。</span></p><p><span>　　附件：</span><span>1.2025</span><span>年</span><span>GDP</span><span>最终核实数</span></p><p><span>　　　　　</span><span>2.</span><span>中国</span><span>GDP</span><span>年度核算说明</span></p><p><span>　　国家统计局</span></p><p><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>28</span><span>日</span></p><p><span>　　</span><span>附件</span><span>1</span></p><p><span>2025</span><span>年</span><span>GDP</span><span>最终核实数</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>行业</span></p></td>\n<td>\n<p><span>现价总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>不变价增速（％）</span></p></td>\n<td>\n<p><span>产业结构</span></p>\n<p><span>（％）</span></p></td></tr>\n<tr>\n<td>\n<p><span>GDP</span></p></td>\n<td>\n<p><span>1400573</span></p></td>\n<td>\n<p><span>5.0</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>第一产业</span></p></td>\n<td>\n<p><span>93501</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>6.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>第二产业</span></p></td>\n<td>\n<p><span>495560</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>35.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>第三产业</span></p></td>\n<td>\n<p><span>811512</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>57.9</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>农林牧渔业</span></p></td>\n<td>\n<p><span>99443</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>7.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>工业</span></p></td>\n<td>\n<p><span>414204</span></p></td>\n<td>\n<p><span>5.5</span></p></td>\n<td>\n<p><span>29.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　制造业</span></p></td>\n<td>\n<p><span>345189</span></p></td>\n<td>\n<p><span>5.9</span></p></td>\n<td>\n<p><span>24.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>建筑业</span></p></td>\n<td>\n<p><span>84869</span></p></td>\n<td>\n<p><span>-2.4</span></p></td>\n<td>\n<p><span>6.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>批发和零售业</span></p></td>\n<td>\n<p><span>146059</span></p></td>\n<td>\n<p><span>5.3</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>交通运输、仓储和邮政业</span></p></td>\n<td>\n<p><span>62750</span></p></td>\n<td>\n<p><span>5.6</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>住宿和餐饮业</span></p></td>\n<td>\n<p><span>26814</span></p></td>\n<td>\n<p><span>6.5</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>金融业</span></p></td>\n<td>\n<p><span>101908</span></p></td>\n<td>\n<p><span>4.7</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>房地产业</span></p></td>\n<td>\n<p><span>82276</span></p></td>\n<td>\n<p><span>-0.3</span></p></td>\n<td>\n<p><span>5.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>信息传输、软件和信息技术服务业</span></p></td>\n<td>\n<p><span>71137</span></p></td>\n<td>\n<p><span>11.8</span></p></td>\n<td>\n<p><span>5.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>租赁和商务服务业</span></p></td>\n<td>\n<p><span>63537</span></p></td>\n<td>\n<p><span>10.2</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>其他行业</span></p></td>\n<td>\n<p><span>247577</span></p></td>\n<td>\n<p><span>5.5</span></p></td>\n<td>\n<p><span>17.7</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：本表中</span><span>GDP</span><span>总量、构成等数据中，有的不等于各产业（行业）之和，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附件</span><span>2</span></p><p><span>中国</span><span>GDP</span><span>年度核算说明</span></p><p><span>　　</span><span>1.</span><span>年度</span><span>GDP</span><span>核算概况</span></p><p><span>　　</span><span>1.1 </span><span>基本概念</span></p><p><span>　　</span><span>GDP</span><span>是一个国家所有常住单位在一定时期内生产活动的最终成果。</span><span>GDP</span><span>是国民经济核算的核心指标，也是衡量一个国家经济状况和发展水平的重要指标。</span></p><p><span>　　</span><span>GDP</span><span>核算有三种方法，即生产法、收入法和支出法，三种方法从不同的角度反映国民经济生产活动成果。生产法是从生产过程中创造的货物和服务价值中，剔除生产过程中投入的中间货物和服务价值，得到增加值的一种方法。国民经济各行业生产法增加值计算公式如下：增加值＝总产出－中间投入。将国民经济各行业生产法增加值相加，得到生产法国内生产总值。收入法是从生产过程形成收入的角度，对生产活动成果进行核算。按照这种计算方法，增加值由劳动者报酬、生产税净额、固定资产折旧和营业盈余四个部分组成。计算公式为：增加值＝劳动者报酬＋生产税净额＋固定资产折旧＋营业盈余。国民经济各行业收入法增加值之和等于收入法国内生产总值。支出法是从生产活动成果最终使用的角度计算国内生产总值的一种方法。最终使用包括最终消费支出、资本形成总额及货物和服务净出口三部分。</span></p><p><span>　　不变价</span><span>GDP</span><span>是把按当期价格计算的</span><span>GDP</span><span>换算成按某个固定基期价格计算的价值，从而剔除价格变化因素的影响，以使不同时期的价值可以比较。</span></p><p><span>　　</span><span>1.2 </span><span>核算范围</span></p><p><span>　　</span><span>1.2.1 </span><span>生产范围</span></p><p><span>　　</span><span>GDP</span><span>核算的生产范围包括以下四个部分：第一，生产者提供或准备提供给其他单位的货物或服务的生产；第二，生产者用于自身最终消费或固定资本形成的所有货物的自给性生产；第三，生产者为了自身最终消费或固定资本形成而进行的知识载体产品的自给性生产，但不包括住户部门所从事的类似的活动；第四，自有住房提供的住房服务，以及雇佣有酬家庭服务人员提供的家庭和个人服务的自给性生产。生产范围不包括没有报酬的家庭和个人服务、没有单位控制的自然活动（如野生的、未经培育的森林、野果或野浆果的自然生长，公海中鱼类数量的自然增长）等。</span></p><p><span>　　</span><span>1.2.2 </span><span>生产活动主体范围</span></p><p><span>　　</span><span>GDP</span><span>生产活动主体范围包括了中国经济领土范围内具有经济利益中心的所有常住单位。本报告中的年度</span><span>GDP</span><span>数据是由国家统计局负责核算的全国数据，未包括香港、澳门特别行政区和台湾省的地区生产总值数据。</span></p><p><span>　　</span><span>1.3 </span><span>核算单位</span></p><p><span>　　</span><span>GDP</span><span>核算主要以法人单位作为核算单位，在核算中依据法人单位从事的主要活动将其划分到不同的行业，分别计算各个行业的增加值，再将各行业增加值汇总得到</span><span>GDP</span><span>。</span></p><p><span>　　</span><span>1.4 </span><span>核算步骤</span></p><p><span>　　按照</span><span>GDP</span><span>核算时效性的要求，中国年度</span><span>GDP</span><span>要进行两次核算，第一次为</span><span>GDP</span><span>初步核算，第二次为</span><span>GDP</span><span>最终核实。一般来说，与初步核算相比，最终核实结果会有所变化。</span></p><p><span>　　</span><span>1.4.1 </span><span>初步核算</span></p><p><span>　　</span><span>2015</span><span>年以前，我国季度</span><span>GDP</span><span>核算采用累计核算方式，</span><span>1</span><span>－</span><span>4</span><span>季度</span><span>GDP</span><span>初步核算数即为年度</span><span>GDP</span><span>初步核算数。从</span><span>2015</span><span>年</span><span>3</span><span>季度开始，我国季度</span><span>GDP</span><span>核算改为分季核算方式，即分别核算</span><span>1</span><span>季度，</span><span>2</span><span>季度，</span><span>3</span><span>季度和</span><span>4</span><span>季度</span><span>GDP</span><span>数据，再将各季度</span><span>GDP</span><span>数据相加得到年度</span><span>GDP</span><span>初步核算数。年度</span><span>GDP</span><span>初步核算在次年</span><span>1</span><span>月</span><span>20</span><span>日之前完成。</span></p><p><span>　　</span><span>1.4.2 </span><span>最终核实</span></p><p><span>　　年度</span><span>GDP</span><span>最终核实一般在隔年</span><span>1</span><span>月份之前完成。年度</span><span>GDP</span><span>最终核实能够利用更加全面、可靠的基础资料，这些资料包括国家统计局专业统计年报资料、部门年度财务统计资料、财政决算资料等。最终核实过程中，主要根据这些资料采用生产法或收入法核算各行业增加值及</span><span>GDP</span><span>。</span></p><p><span>　　</span><span>1.5 </span><span>法律依据和制度规定</span></p><p><span>　　</span><span>GDP</span><span>核算严格遵守《中华人民共和国统计法》的规定。目前，中国</span><span>GDP</span><span>是按照《中国国民经济核算体系（</span><span>2016</span><span>）》的要求进行核算的，该体系采纳了联合国《国民账户体系（</span><span>2008</span><span>）》的基本核算原则、内容和方法。</span></p><p><span>　　</span><span>1.6 </span><span>保密性</span></p><p><span>　　依照《中华人民共和国统计法》第一章第十一条的规定，统计机构和统计人员对在统计工作中知悉的国家秘密、工作秘密、商业秘密、个人隐私和个人信息，应当予以保密，不得泄露或者向他人非法提供。</span></p><p><span>　　国民经济核算人员在进行</span><span>GDP</span><span>核算时对所使用的未经公开的专业统计数据和行政记录数据严格保密，在</span><span>GDP</span><span>核算数据发布前对当期</span><span>GDP</span><span>数据也严格保密。</span></p><p><span>　　</span><span>1.7 </span><span>用户需求</span></p><p><span>　　年度</span><span>GDP</span><span>数据的国内用户主要是政府部门、研究机构、大学、行业协会、媒体以及社会公众。此外，国家统计局定期向联合国、国际货币基金组织、经济合作与发展组织、亚洲开发银行等国际组织提供中国年度</span><span>GDP</span><span>数据。</span></p><p><span>　　</span><span>2.</span><span>年度</span><span>GDP</span><span>核算方法</span></p><p><span>　　</span><span>2.1 </span><span>分类体系</span></p><p><span>　　在年度</span><span>GDP</span><span>核算中，行业划分依据中国国民经济行业分类标准和三次产业划分标准，并采用两种分类方式。</span></p><p><span>　　第一种分类是国民经济行业分类，采用国家标准管理部门</span><span>2017</span><span>年颁布的《国民经济行业分类（</span><span>GB/T4754</span><span>－</span><span>2017</span><span>）》。在实际核算中采用两级分类。</span></p><p><span>　　第一级分类以国民经济行业分类中的门类为基础，分为农、林、牧、渔业，工业，建筑业，批发和零售业，交通运输、仓储和邮政业，住宿和餐饮业，金融业，房地产业，信息传输、软件和信息技术服务业，租赁和商务服务业，其他行业等</span><span>11</span><span>个行业。其中工业包含采矿业，制造业，电力、热力、燃气及水生产和供应业</span><span>3</span><span>个门类行业；其他行业包含科学研究和技术服务业，水利、环境和公共设施管理业，居民服务、修理和其他服务业，教育，卫生和社会工作，文化、体育和娱乐业，公共管理、社会保障和社会组织等</span><span>7</span><span>个门类行业。第二级分类在第一级分类的基础上，细化为行业大类。</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算的行业分类与年度</span><span>GDP</span><span>最终核实的行业分类的差别，主要是对第二级分类的细化程度不同。</span></p><p><span>　　第二种分类是三次产业分类，依据国家统计局</span><span>2018</span><span>年修订的《三次产业划分规定》，分为第一产业、第二产业和第三产业。第一产业是指农、林、牧、渔业（不含农、林、牧、渔专业及辅助性活动）；第二产业是指采矿业（不含开采专业及辅助性活动），制造业（不含金属制品、机械和设备修理业），电力、热力、燃气及水生产和供应业，建筑业；第三产业即服务业，是指除第一产业、第二产业以外的其他行业（剔除国际组织）。</span></p><p><span>　　</span><span>2.2 </span><span>资料来源</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算采用季度</span><span>GDP</span><span>核算方法及资料来源，此处仅介绍年度</span><span>GDP</span><span>最终核实的资料来源情况。</span></p><p><span>　　一是国家统计调查资料，指由国家统计系统实施的统计调查获得的各种年报资料，包括：农林牧渔业、工业、建筑业、批发和零售业、住宿和餐饮业、房地产业、规模以上服务业等统计调查年报资料，住户调查资料，人口与劳动工资统计年报资料，以及价格统计资料等。</span></p><p><span>　　二是部门年度财务统计资料，指由国家统计局统一制定制度、有关行政管理部门和部分国有企业负责收集的本行业年度财务统计资料，如交通运输部、卫生健康委、中石化集团公司汇总的所属企业或事业单位年度财务统计资料等。</span></p><p><span>　　三是财政决算资料，指由财政部编制的财政收支决算资料，以及中央部门所属的行政事业单位收支决算资料等。</span></p><p><span>　　四是行政管理部门的行政记录资料，主要包括：税务总局、人民银行、金融监管总局、证监会等行政管理部门的相关数据，例如人民银行的金融机构本外币信贷收支资料、税务总局分行业的税收资料等。</span></p><p><span>　　</span><span>2.3 </span><span>核算方法</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算方法与季度</span><span>GDP</span><span>核算方法相同，这里不再赘述。以下介绍年度</span><span>GDP</span><span>最终核实方法。</span></p><p><span>　　</span><span>2.3.1</span><span>现价增加值核算方法</span></p><p><span>　　各行业根据基础资料的不同，分别采用生产法或收入法核算现价增加值。</span></p><p><span>　　</span><span>2.3.2 </span><span>不变价增加值核算方法</span></p><p><span>　　分行业不变价增加值采用固定基期方法计算，目前每</span><span>5</span><span>年更换一次基期，</span><span>2021</span><span>—</span><span>2025</span><span>年不变价增加值的基期是</span><span>2020</span><span>年。</span></p><p><span>　　年度不变价</span><span>GDP</span><span>核算主要采用价格指数缩减法和物量指数外推法。</span></p><p><span>　　</span><span>2.3.2.1 </span><span>价格指数缩减法</span></p><p><span>　　利用相关价格指数直接缩减现价增加值，计算不变价增加值，计算公式为：</span></p><p><span>　　某行业不变价增加值＝该行业现价增加值÷该行业价格指数</span></p><p><span>　　</span><span>2.3.2.2 </span><span>物量指数外推法</span></p><p><span>　　利用相关物量指标的增长速度推算不变价增加值的增长速度，然后用上年不变价增加值和推算出的不变价增加值增长速度计算得出该行业当期不变价增加值，计算公式为：</span></p><p><span>　　某行业不变价增加值＝该行业上年不变价增加值×（</span><span>1</span><span>＋该行业不变价增加值增长速度）</span></p><p><span>　　其中，不变价增加值增长速度根据本期相关物量指标（如运输周转量、从业人员等）增长速度，以及以前年度不变价增加值增长速度与相关物量指标的增长速度之间的数量关系确定。</span></p><p><span>　　</span><span>3.</span><span>年度</span><span>GDP</span><span>数据修订</span></p><p><span>　　</span><span>3.1 </span><span>修订的必要性</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算数时效性很强，一般在年后</span><span>20</span><span>天左右公布。这时，由于大量的年度财务资料在时间上满足不了年度</span><span>GDP</span><span>核算的要求，核算年度</span><span>GDP</span><span>初步数所依据的基础资料都是月度资料和季度资料，据此核算出来的年度</span><span>GDP</span><span>数据有很大的推算成分。之后，随着基础资料不断增加，特别是年度财务资料陆续报送，按照各国的通行做法，应当根据更加全面、可靠的基础资料适时修订</span><span>GDP</span><span>数据。</span></p><p><span>　　</span><span>3.2 </span><span>修订程序</span></p><p><span>　　按照国家统计局</span><span>GDP</span><span>核算和数据发布制度规定，中国年度</span><span>GDP</span><span>核算分为初步核算和最终核实两个步骤，最终核实是对初步核算数据的修订。在开展全国经济普查，发现对</span><span>GDP</span><span>数据有较大影响的新的基础资料，或计算方法及分类标准发生变化后，也要对年度</span><span>GDP</span><span>历史数据进行修订。</span></p><p><span>　　</span><span>4.</span><span>年度</span><span>GDP</span><span>数据质量评估</span></p><p><span>　　</span><span>4.1 </span><span>对基础数据的评估</span></p><p><span>　　对于</span><span>GDP</span><span>核算所使用的各专业统计数据和行政记录数据，有关专业统计部门和行政管理部门都会对其质量进行检验，确保数据合理反映经济发展实际情况。当</span><span>GDP</span><span>核算部门得到这些基础数据后，会再次对数据的完整性、可比性和准确性进行检验，确保这些数据符合</span><span>GDP</span><span>核算的概念和要求。</span></p><p><span>　　</span><span>4.2 </span><span>对核算方法的评估</span></p><p><span>　　在</span><span>GDP</span><span>核算中，</span><span>GDP</span><span>核算部门会根据不断发展的中国经济实际情况，依据不断完善的国民经济核算国际标准，对中国年度</span><span>GDP</span><span>核算方法进行修订，以确保核算方法的合理性。</span></p><p><span>　　</span><span>4.3 </span><span>对核算结果的评估</span></p><p><span>　　在核算出年度</span><span>GDP</span><span>数据后，要对</span><span>GDP</span><span>及其分项数据、</span><span>GDP</span><span>与其他核算数据、</span><span>GDP</span><span>与相关专业统计数据和部门统计数据的协调性进行检验，保证</span><span>GDP</span><span>数据和其他主要相关数据的相互协调和匹配。</span></p><p><span>　　</span><span>4.4 </span><span>数据的可比性</span></p><p><span>　　</span><span>4.4.1</span><span>国际可比性</span></p><p><span>　　《中国国民经济核算体系（</span><span>2016</span><span>）》采纳了联合国《国民账户体系（</span><span>2008</span><span>）》的基本核算原则、内容和方法，因而</span><span>GDP</span><span>数据具有国际可比性。</span></p><p><span>　　</span><span>4.4.2</span><span>时间序列可比性</span></p><p><span>　　在开展全国性的普查或计算方法及分类标准发生变化后，不仅重新核算当年</span><span>GDP</span><span>数据，而且还对</span><span>GDP</span><span>历史数据进行修订。因此所公布的</span><span>1952</span><span>年以来的年度</span><span>GDP</span><span>数据时间序列具有可比性。</span></p><p><span>　　</span><span>5.</span><span>年度</span><span>GDP</span><span>数据发布</span></p><p><span>　　</span><span>5.1 </span><span>发布时间</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算数一般在次年</span><span>1</span><span>月</span><span>20</span><span>日左右发布，年度</span><span>GDP</span><span>最终核实数不晚于隔年</span><span>1</span><span>月份发布。</span></p><p><span>　　</span><span>5.2 </span><span>发布方式</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算数在年度国民经济运行情况新闻发布会、国家统计局网站（</span><span>www.stats.gov.cn</span><span>）、《中国经济景气月报》上公布；年度</span><span>GDP</span><span>最终核实数在国家统计局网站（</span><span>www.stats.gov.cn</span><span>）以国家统计局公告的形式发布；同时，年度</span><span>GDP</span><span>最终核实数还在隔年的《中国统计摘要》和《中国统计年鉴》上公布；国家统计数据库（</span><span>https://data.stats.gov.cn</span><span>）将同步更新。</span></p>"
+  },
+  {
     "id": "aihot-20261227-gnews-usstock-59c46bfc",
     "title": "美股期货小幅下跌，特朗普放任对华AI芯片出口限制法案自动生效",
     "originalTitle": "美股期货小幅下跌，特朗普放任对华AI芯片出口限制法案自动生效 提供者 Investing.com - 英为财情 Investing.com",
@@ -7084,73 +7470,6 @@
       "四川攀枝花"
     ],
     "context": "中国地震台网正式测定的小震速报信息，属常规外围动态，可留意当地后续通报。"
-  },
-  {
-    "id": "aihot-20261228-stats-gov-cn-ced73054",
-    "title": "国家统计局：2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
-    "originalTitle": "2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
-    "summary": "国家统计局发布数据显示，2025年长三角区域发展指数持续提升，区域一体化高质量发展扎实推进。这是反映长三角协同发展成效的年度权威官方指标。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966162.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-28",
-    "fetchedAt": "2026-12-28T02:51:01.830Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "长三角",
-      "区域发展",
-      "一体化"
-    ],
-    "context": "长三角一体化属国家区域重大战略，该指数是观察区域经济协同进展的权威年度指标。",
-    "contentHtml": "<p><span>长三角一体化发展统计监测办公室</span></p><p><span>　　</span>2025<span>年是“十四五”规划的收官之年，长三角三省一市深入贯彻落实习近平总书记关于长三角一体化发展的重要讲话和指示精神，系统推进《长江三角洲区域一体化发展规划纲要》、《长三角一体化发展规划“十四五”实施方案》等部署落实落地，紧扣一体化和高质量两个关键词，在区域协调、创新协同、基础设施联通、生态环境共保联治、公共服务共享等领域协力合作，区域一体化发展取得实质性进展，在中国式现代化中发挥引领示范作用。</span></p><p><span>　　测算结果显示，</span>2025<span>年长三角区域发展指数为</span>138.2<span>（以</span>2015<span>年为基期），比</span>2024<span>年提高</span>3.2<span>。“十四五”期间，总指数年均提高</span>3.0<span>，其中，创新共建和绿色共保分项指数提升较快，</span>2025<span>年分别为</span>162.4<span>和</span>169.2<span>，与</span>2020<span>年相比，年均分别提高</span>5.7<span>和</span>5.9<span>；示范引领、协调共进、开放共赢和民生共享分项指数稳步提高，分别为</span>133.2<span>、</span>132.2<span>、</span>110.5<span>和</span>133.3<span>，与</span>2020<span>年相比，年均分别提高</span>2.2<span>、</span>2.9<span>、</span>1.3<span>和</span>2.2<span>。</span></p><p><span>　　一、共绘一体化发展图景，引领示范作用持续发挥</span></p><p><span>　　长三角区域示范引领指数稳步提高，</span>2025<span>年为</span>133.2<span>，比</span>2024<span>年提高</span>3.4<span>。</span>2025<span>年，长三角区域锚定发展目标，共绘一体化发展图景，持续发挥引领示范作用。</span><span>区域经济发展量质齐升。</span>2025<span>年，长三角区域完成地区生产总值</span>34.66<span>万亿元，占全国比重由</span>2020<span>年的</span>24.4%<span>提升至</span>2025<span>年的</span>24.9%<span>，按现价计算，“十四五”期间实现累计增量</span>9.46<span>万亿元；人均地区生产总值由</span>2020<span>年的</span>10.73<span>万元增加到</span>2025<span>年的</span>14.57<span>万元，按</span>2025<span>年全年平均汇率折算，长三角地区人均地区生产总值已突破</span>2<span>万美元。</span><span>经济一体化成效显著。</span><span>“十四五”期间，江苏常州、浙江温州地区生产总值相继突破万亿大关，长三角地区“</span>GDP<span>万亿之城”总数达到</span>10<span>座（全国共</span>29<span>座），数量超过全国的三分之一；</span>2025<span>年，长三角</span>27<span>个中心区城市</span><span>[1]</span><span>人均地区生产总值与全域比值约为</span>1.15:1<span>，实现《长江三角洲区域一体化发展规划纲要》中</span>2025<span>年中心区人均地区生产总值与全域差距缩小到</span>1.2:1<span>的发展目标。</span><span>新质生产力培育壮大。</span><span>“十四五”以来，区域规模以上工业中战略性新兴产业总产值占工业总产值比重不断提升，五年间比重提升</span>2.4<span>个百分点；区域信息传输、软件和信息技术服务业增加值快速增长，</span>2025<span>年达</span>2.12<span>万亿元，是</span>2020<span>年的</span>1.9<span>倍，占全国比重超三成。</span></p><p><span>　　二、共建国际科创中心，创新策源能级再上台阶</span></p><p><span>　　长三角区域创新共建指数保持增长，</span>2025<span>年为</span>162.4<span>，比</span>2024<span>年提高</span>1.8<span>。</span>2025<span>年，长三角区域携手推进科技创新协同发展，科技创新投入不断加力，创新策源能力持续加强。</span><span>区域协同创新携手推进。</span><span>三省一市协同立法通过的首部科技创新协同发展地方性法规《关于促进长三角科技创新协同发展的决定》于</span>2025<span>年</span>9<span>月正式实施，长三角科创协同进入法治化新阶段；长三角科技资源共享服务平台持续扩容，</span>2025<span>年新增大型科学仪器约</span>9000<span>台（套），纳入大型科学仪器总数超</span>5.7<span>万台（套）、总价值超</span>688<span>亿元。</span><span>科技创新投入不断加力。</span>2025<span>年，区域研究与试验发展经费投入达</span>1.22<span>万亿元，占全国比重为</span>31.1%<span>，区域研发投入强度达</span>3.53%<span>；“十四五”期间，长三角区域研究与试验发展经费投入年均增长超</span>10%<span>，占全国比重提高</span>0.9<span>个百分点，区域研发投入强度提高</span>0.6<span>个百分点。</span><span>创新策源能力持续加强。</span>2025<span>年，区域发明专利授权量超过</span>28<span>万件，与</span>2020<span>年相比，实现翻倍增长；年末有效发明专利量达</span>173.4<span>万件，占全国比重超过三成；每万人高价值发明专利拥有量接近</span>30<span>件，显著高于全国</span>16<span>件的平均水平。</span></p><p><span>　　三、共促基础设施联通，协调共进格局持续巩固</span></p><p><span>　　长三角区域协调共进指数稳定增长，</span>2025<span>年为</span>132.2<span>，比</span>2024<span>年提高</span>1.2<span>。</span>2025<span>年，长三角区域基础设施互联互通取得成效，协调共进格局持续巩固。</span><span>轨道上的长三角持续推进。</span>2025<span>年，区域新增高铁里程约</span>320<span>公里，高铁运营总里程由</span>2020<span>年末的</span>6100<span>公里左右跃升至</span>2025<span>年末的</span>8100<span>余公里，铁路运营里程超</span>1.55<span>万公里；“十四五”期间，“轨道上的长三角”累计完成铁路建设投资超</span>6000<span>亿元，构建对外高效联通、内部有机衔接的多层次轨道交通网络。</span><span>路网互联互通持续深化。</span>2025<span>年，徐州东部绕越高速公路、苏台高速公路浙江段、徐淮阜高速公路安徽段等项目相继建成通车，年内新增高速公路里程约</span>1470<span>公里，高速公路网规模超</span>1.91<span>万公里，高速公路密度超过《长江三角洲区域一体化发展规划纲要》中</span>2025<span>年</span>5<span>公里</span>/<span>百平方公里的发展目标；第一批省际断头路项目全部建成，公路联通能力不断提升。</span><span>城乡融合发展稳步推进。</span><span>区域常住人口城镇化率由</span>2020<span>年末的</span>70.9%<span>提高至</span>2025<span>年末的</span>74.5%<span>，五年间提升</span>3.6<span>个百分点；农村居民收入增速持续快于城镇居民，</span>2025<span>年，</span>27<span>个中心区城市城乡居民收入比均保持在</span>2.2<span>以内，其中，</span>21<span>个城市的城乡居民收入比低于</span>2.0<span>。</span></p><p><span>　　四、共创美丽中国先行区，绿色共保联治走深走实</span></p><p><span>　　长三角区域绿色共保指数在各分项指数中提升最快，</span>2025<span>年达到</span>169.2<span>，比</span>2024<span>年提高</span>5.4<span>。</span>2025<span>年，长三角区域以共建长三角美丽中国先行区为牵引，生态环境共保联治走深走实，取得积极进展。</span><span>环境空气质量持续改善。</span>2025<span>年，长三角地区</span>31<span>个城市</span>PM<span>2.5</span><span>平均浓度为</span>31.7<span>微克</span>/<span>立方米，比上年下降</span>3.9%<span>；平均优良天数比例为</span>82.7%<span>，比上年提升</span>0.6<span>个百分点；平均重度及以上污染天数比例为</span>0.2%<span>，比上年下降</span>0.2<span>个百分点；“十四五”期间，上海、江苏、安徽</span>PM<span>2.5</span><span>年均浓度分别累计下降</span>17%<span>、</span>16.5%<span>和</span>12.1%<span>，浙江</span>PM<span>2.5</span><span>年均浓度持续低位运行，领跑长三角。</span><span>跨界水体治理扎实推进。</span><span>三省一市持续开展太湖流域水环境综合治理，连续两年保持良好湖泊水平；推进长江口—杭州湾海域综合治理攻坚，编制重点跨界水体总氮协同治理方案；推进重点跨界水体联保专项治理及生态建设重点工程，共同推进入河入海排污口整治提升；深化新安江跨省生态保护补偿机制，稳定流域优良水质。</span>2025<span>年，区域</span>594<span>个地表水国考断面Ⅰ—Ⅲ类水质比例提升为</span>94.8%<span>。</span><span>绿色低碳转型持续深入。</span><span>“十四五”期间，三省一市加快清洁能源开发利用，区域可再生能源占能源消费总量比重提升</span>7.3<span>个百分点。</span></p><p><span>　　五、共推高层次协同开放，开放共赢格局稳步拓展</span></p><p><span>　　长三角区域开放共赢指数显著提高，</span>2025<span>年为</span>110.5<span>，比</span>2024<span>年提高</span>3.9<span>。</span>2025<span>年，长三角区域积极推进高层次协同开放，机场群港口群能级持续提升，开放共赢格局稳步拓展。</span><span>高层次协同开放持续发力。</span><span>“十四五”期间，三省一市协力共建高水平开放平台，中国国际进口博览会五年累计意向成交额超</span>3800<span>亿美元，区域实际使用外资五年累计超过</span>3000<span>亿美元，世界互联网大会乌镇峰会、世界智能制造大会、世界制造业大会、世界人工智能大会、全球数字贸易博览会等重大国际会议展会影响力持续扩大。</span><span>对外贸易规模继续新高。</span>2025<span>年，区域货物进出口总额超</span>17<span>万亿元，占全国货物进出口总额比重为</span>37.4%<span>，其中货物出口额站上</span>10<span>万亿台阶，占全国货物出口额比重为</span>40.2%<span>。</span><span>机场群港口群持续升级。</span>2025<span>年，长三角机场群完成旅客吞吐量</span>3.06<span>亿人次，占全国比重超</span>20%<span>；上海港集装箱吞吐量达到</span>5506<span>万标准箱，连续</span>16<span>年排名世界第一；宁波舟山港货物吞吐量达到</span>14.3<span>亿吨，连续</span>17<span>年居全球第一，集装箱吞吐量达</span>4387<span>万标箱，稳居全球第三。</span></p><p><span>　　六、共享优质公共服务，民生福祉水平持续增进</span></p><p><span>　　长三角区域民生共享指数稳步增长，</span>2025<span>年为</span>133.3<span>，比</span>2024<span>年提高</span>2.9<span>。</span>2025<span>年，长三角区域持续加大民生领域投入，拓展“一网通办”应用场景，不断提升民生福祉水平。</span><span>民生领域投入持续加大。</span>2025<span>年，三省一市地方一般公共预算支出合计</span>4.68<span>万亿元，其中，教育支出</span>0.83<span>万亿元、社会保障和就业支出</span>0.67<span>万亿元、卫生健康支出</span>0.38<span>万亿元，三项投入合计约占全部地方一般公共预算支出四成；人均公共财政支出由</span>2020<span>年的</span>1.67<span>万元增加到</span>2025<span>年的</span>1.97<span>万元。</span><span>医疗服务资源扩能提质。</span>2025<span>年末，三省一市共建的</span>6<span>家国家区域医疗中心已全部开诊，瑞金医院太仓分院、曙光医院安徽医院等一批跨区域合作项目相继落地，区域内医院床位数</span>135.6<span>万张，较</span>2020<span>年末增加</span>16.4<span>万张；执业（助理）医师</span>93.7<span>万人，较</span>2020<span>年末增加</span>20.9<span>万人。</span><span>“一网通办”场景持续拓展。</span><span>截至</span>2025<span>年底，已累计开展政务服务事项或服务场景应用</span>300<span>项，实现长三角地区“一网通办、异地可办、就近办理”，</span>113<span>项居民服务事项实现社会保障卡“一卡通用”，区域公共服务共享更加便利，让区域企业和群众享受到更多“同城服务”。</span></p><p><span>　　</span><span>注：</span></p><p><span>　　[1]根据《长江三角洲区域一体化发展规划纲要》，以上海市，江苏省南京、无锡、常州、苏州、南通、扬州、镇江、盐城、泰州，浙江省杭州、宁波、温州、湖州、嘉兴、绍兴、金华、舟山、台州，安徽省合肥、芜湖、马鞍山、铜陵、安庆、滁州、池州、宣城27个城市为中心区。</span></p><p><span>　　</span><span>附图（表）</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352755807121.png\" width=\"549\" height=\"297\" alt=\"\"></p><p><span>图：</span><span>2015</span><span>—</span><span>2025</span><span>年长三角区域发展指数</span></p><p><span>（以</span>2015<span>年为基期，基期指数为</span>100<span>）</span></p><p><span>表：长三角区域发展指数和分项指数情况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分　类</span></p></td>\n<td colspan=\"7\">\n<p><span>指　数</span></p></td></tr>\n<tr>\n<td>\n<p>2015<span>年</span></p></td>\n<td>\n<p>2020<span>年</span></p></td>\n<td>\n<p>2021<span>年</span></p></td>\n<td>\n<p>2022<span>年</span></p></td>\n<td>\n<p>2023<span>年</span></p></td>\n<td>\n<p>2024<span>年</span></p></td>\n<td>\n<p>2025<span>年</span></p></td></tr>\n<tr>\n<td>\n<p><span>总指数</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>123.1</span></p></td>\n<td>\n<p><span>126.9</span></p></td>\n<td>\n<p><span>129.3</span></p></td>\n<td>\n<p><span>132.4</span></p></td>\n<td>\n<p><span>135.0</span></p></td>\n<td>\n<p><span>138.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>示范引领</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>122.4</span></p></td>\n<td>\n<p><span>123.2</span></p></td>\n<td>\n<p><span>124.9</span></p></td>\n<td>\n<p><span>127.4</span></p></td>\n<td>\n<p><span>129.8</span></p></td>\n<td>\n<p><span>133.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>创新共建</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>134.1</span></p></td>\n<td>\n<p><span>145.2</span></p></td>\n<td>\n<p><span>148.4</span></p></td>\n<td>\n<p><span>152.4</span></p></td>\n<td>\n<p><span>160.6</span></p></td>\n<td>\n<p><span>162.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>协调共进</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>117.7</span></p></td>\n<td>\n<p><span>123.7</span></p></td>\n<td>\n<p><span>128.9</span></p></td>\n<td>\n<p><span>131.0</span></p></td>\n<td>\n<p><span>131.0</span></p></td>\n<td>\n<p><span>132.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>绿色共保</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>139.6</span></p></td>\n<td>\n<p><span>141.7</span></p></td>\n<td>\n<p><span>149.4</span></p></td>\n<td>\n<p><span>157.5</span></p></td>\n<td>\n<p><span>163.8</span></p></td>\n<td>\n<p><span>169.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>开放共赢</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>103.8</span></p></td>\n<td>\n<p><span>110.0</span></p></td>\n<td>\n<p><span>108.0</span></p></td>\n<td>\n<p><span>108.2</span></p></td>\n<td>\n<p><span>106.6</span></p></td>\n<td>\n<p><span>110.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>民生共享</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>122.3</span></p></td>\n<td>\n<p><span>126.0</span></p></td>\n<td>\n<p><span>126.4</span></p></td>\n<td>\n<p><span>129.5</span></p></td>\n<td>\n<p><span>130.4</span></p></td>\n<td>\n<p><span>133.3</span></p></td></tr>\n<tr>\n<td colspan=\"8\">\n<p><span>注：个别指标历史数据有修订，长三角区域发展总指数及分项指数根据核定后数据重新进行了测算。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注</span></p><p><span>长三角区域发展指数指标体系和测算方法</span></p><p><span>　　一、指标体系</span></p><p><span>　　长三角区域发展指数共设置</span>6<span>项一级指标、</span>20<span>项二级指标和</span>49<span>项三级指标。其中，依据《长江三角洲区域一体化发展规划纲要》中“坚持创新共建、协调共进、绿色共保、开放共赢、民生共享的基本原则”设置了创新共建、协调共进、绿色共保、开放共赢、民生共享等</span>5<span>项一级指标；并设置示范引领一级指标，集中纳入上述</span>5<span>个领域中最能反映长三角区域一体化高质量发展的关键性指标。</span></p><p><span>长三角区域发展指数指标体系</span></p><table><thead>\n<tr>\n<td rowspan=\"2\">\n<p><span>一级</span></p>\n<p><span>指标</span></p></td>\n<td rowspan=\"2\">\n<p><span>二级</span></p>\n<p><span>指标</span></p></td>\n<td colspan=\"4\">\n<p><span>三级指标</span></p></td></tr>\n<tr>\n<td>\n<p><span>序号</span></p></td>\n<td>\n<p><span>指标名称</span></p></td>\n<td>\n<p><span>计量单位</span></p></td>\n<td>\n<p><span>指标权重</span></p></td></tr></thead>\n<tbody>\n<tr>\n<td rowspan=\"15\">\n<p><span>示范</span></p>\n<p><span>引领</span></p></td>\n<td rowspan=\"5\">\n<p><span>发展</span></p>\n<p><span>质效</span></p></td>\n<td>\n<p><span>1</span></p></td>\n<td>\n<p><span>地区生产总值</span></p></td>\n<td>\n<p><span>亿元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>2</span></p></td>\n<td>\n<p><span>全员劳动生产率</span></p></td>\n<td>\n<p><span>万元</span><span>/</span><span>人</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>3</span></p></td>\n<td>\n<p><span>长三角区域财政收入占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>4</span></p></td>\n<td>\n<p><span>居民人均可支配收入</span></p></td>\n<td>\n<p><span>元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>5</span></p></td>\n<td>\n<p><span>城镇调查失业率</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td rowspan=\"5\">\n<p><span>增长</span></p>\n<p><span>动能</span></p></td>\n<td>\n<p><span>6</span></p></td>\n<td>\n<p><span>长三角区域关区进出口总额占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>7</span></p></td>\n<td>\n<p><span>民间投资占固定资产投资比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>8</span></p></td>\n<td>\n<p><span>三大先导产业制造领域营业收入占规上工业企业营业收入比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>9</span></p></td>\n<td>\n<p><span>全社会</span><span>R&amp;D</span><span>经费投入占地区生产总值比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.68%</span></p></td></tr>\n<tr>\n<td>\n<p><span>10</span></p></td>\n<td>\n<p><span>数字中国发展水平</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td rowspan=\"5\">\n<p><span>可持续</span></p>\n<p><span>发展</span></p></td>\n<td>\n<p><span>11</span></p></td>\n<td>\n<p><span>单位地区生产总值能耗</span></p></td>\n<td>\n<p><span>吨标准煤</span><span>/</span><span>万元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>12</span></p></td>\n<td>\n<p><span>环境空气质量优良率</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>13</span></p></td>\n<td>\n<p><span>长三角生态绿色一体化发展示范区蓝绿空间占比</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>14</span></p></td>\n<td>\n<p><span>营商便利度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td>\n<p><span>15</span></p></td>\n<td>\n<p><span>亿元生产总值生产安全事故死亡人数</span></p></td>\n<td>\n<p><span>人</span><span>/</span><span>亿元</span></p></td>\n<td>\n<p><span>2.67%</span></p></td></tr>\n<tr>\n<td rowspan=\"6\">\n<p><span>创新</span></p>\n<p><span>共建</span></p></td>\n<td rowspan=\"2\">\n<p><span>创新</span></p>\n<p><span>驱动</span></p></td>\n<td>\n<p><span>16</span></p></td>\n<td>\n<p><span>每万人新增发明专利拥有量</span></p></td>\n<td>\n<p><span>件</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>17</span></p></td>\n<td>\n<p><span>工业战略性新兴产业总产值占工业总产值比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新</span></p>\n<p><span>成效</span></p></td>\n<td>\n<p><span>18</span></p></td>\n<td>\n<p><span>R&amp;D</span><a><span>人员全时当量</span><span></span></a></p></td>\n<td>\n<p><span>万人年</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>19</span></p></td>\n<td>\n<p><span>信息传输、软件和信息技术服务业增加值</span></p></td>\n<td>\n<p><span>亿元</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新</span></p>\n<p><span>协作</span></p></td>\n<td>\n<p><span>20</span></p></td>\n<td>\n<p><span>长三角地区间技术合同成交额占区域成交额比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>21</span></p></td>\n<td>\n<p><span>长三角区域专利转移数量</span></p></td>\n<td>\n<p><span>万件</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>协调</span></p>\n<p><span>共进</span></p></td>\n<td rowspan=\"2\">\n<p><span>产业</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>22</span></p></td>\n<td>\n<p><span>制造业产业结构地区协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>23</span></p></td>\n<td>\n<p><span>生产性服务业产业结构地区协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>市场</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>24</span></p></td>\n<td>\n<p><span>区域共建“长三角区域标准数”</span></p></td>\n<td>\n<p><span>条</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>基础设</span></p>\n<p><span>施协调</span></p></td>\n<td>\n<p><span>25</span></p></td>\n<td>\n<p><span>铁路密度协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>26</span></p></td>\n<td>\n<p><span>高速公路密度协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>城乡</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>27</span></p></td>\n<td>\n<p><span>城乡居民收入之比协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>要素</span></p>\n<p><span>协调</span></p></td>\n<td>\n<p><span>28</span></p></td>\n<td>\n<p><span>全员劳动生产率协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"6\">\n<p><span>绿色</span></p>\n<p><span>共保</span></p></td>\n<td rowspan=\"2\">\n<p><span>蓝天</span></p>\n<p><span>共护</span></p></td>\n<td>\n<p><span>29</span></p></td>\n<td>\n<p><span>PM</span><sub><span>2.5</span></sub><span>平均浓度协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>30</span></p></td>\n<td>\n<p><span>工业主要大气污染物排放量</span></p></td>\n<td>\n<p><span>万吨</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>碧水</span></p>\n<p><span>共治</span></p></td>\n<td>\n<p><span>31</span></p></td>\n<td>\n<p><span>地表水达到或好于</span><span>Ⅲ</span><span>类水体比例</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>32</span></p></td>\n<td>\n<p><span>工业主要水污染物排放量</span></p></td>\n<td>\n<p><span>万吨</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>资源</span></p>\n<p><span>集约</span></p></td>\n<td>\n<p><span>33</span></p></td>\n<td>\n<p><span>单位地区生产总值建设用地使用面积</span></p></td>\n<td>\n<p><span>公顷</span><span>/</span><span>亿元</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td>\n<p><span>34</span></p></td>\n<td>\n<p><span>可再生能源占能源消费总量比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>2.00%</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>开放共赢</span></p></td>\n<td rowspan=\"3\">\n<p><span>国际</span></p>\n<p><span>贸易</span></p></td>\n<td>\n<p><span>35</span></p></td>\n<td>\n<p><span>货物进出口总额占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>36</span></p></td>\n<td>\n<p><span>服务贸易进出口占全国比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>37</span></p></td>\n<td>\n<p><span>长三角自贸区进出口总额占全国自贸区进出口总额比重</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>国际</span></p>\n<p><span>投资</span></p></td>\n<td>\n<p><span>38</span></p></td>\n<td>\n<p><span>人均对外直接投资额</span></p></td>\n<td>\n<p><span>美元</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>39</span></p></td>\n<td>\n<p><span>实际使用外资金额</span></p></td>\n<td>\n<p><span>亿美元</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>对内</span></p>\n<p><span>开放</span></p></td>\n<td>\n<p><span>40</span></p></td>\n<td>\n<p><span>长三角地区间铁路货运流量</span></p></td>\n<td>\n<p><span>万吨</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td>\n<p><span>41</span></p></td>\n<td>\n<p><span>长三角区域公司并购数量</span></p></td>\n<td>\n<p><span>件</span></p></td>\n<td>\n<p><span>1.71%</span></p></td></tr>\n<tr>\n<td rowspan=\"8\">\n<p><span>民生</span></p>\n<p><span>共享</span></p></td>\n<td rowspan=\"4\">\n<p><span>公共</span></p>\n<p><span>服务</span></p></td>\n<td>\n<p><span>42</span></p></td>\n<td>\n<p><span>每万常住人口大专以上院校在校生人数协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>43</span></p></td>\n<td>\n<p><span>每万人拥有公共图书馆藏书量协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>44</span></p></td>\n<td>\n<p><span>每千人拥有三甲医疗机构床位数</span></p></td>\n<td>\n<p><span>张</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>45</span></p></td>\n<td>\n<p><span>参保患者跨省异地就医直接结算额</span></p></td>\n<td>\n<p><span>亿元</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>社会</span></p>\n<p><span>保障</span></p></td>\n<td>\n<p><span>46</span></p></td>\n<td>\n<p><span>人均一般公共预算支出</span></p></td>\n<td>\n<p><span>万元</span><span>/</span><span>人</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>47</span></p></td>\n<td>\n<p><span>每千名老年人口拥有老年福利机构床位数协调程度</span></p></td>\n<td>\n<p><span>-</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>生活</span></p>\n<p><span>品质</span></p></td>\n<td>\n<p><span>48</span></p></td>\n<td>\n<p><span>预期寿命</span></p></td>\n<td>\n<p><span>岁</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td>\n<p><span>49</span></p></td>\n<td>\n<p><span>恩格尔系数</span></p></td>\n<td>\n<p><span>%</span></p></td>\n<td>\n<p><span>1.50%</span></p></td></tr>\n<tr>\n<td colspan=\"6\">\n<p><span>注：无量纲指标的协调程度采用标准差，其他指标协调程度采用变异系数</span><span>CV</span><span>（</span><span>Coefficient of Variation</span><span>）计算，为标准差与均值之比。变异系数</span><span>CV</span><span>计算公式为：</span></p>\n<p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352755928158.png\" width=\"184\" height=\"68\" alt=\"\"></p>\n<p><span>其中，</span><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756010383.jpg\" width=\"20\" height=\"13\" alt=\"\"><span>表示第</span><span>t</span><span>年</span><span>i</span><span>基础指标相关基础数据在</span><span>j</span><span>地情况，</span><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756087442.png\" width=\"16\" height=\"12\" alt=\"\"><span>表示第</span><span>t</span><span>年</span><span>i</span><span>基础指标四地相关基础数据的数学期望。</span></p></td></tr></tbody></table><p><span>　　二、主要指标解释</span></p><p><span>　　地区生产总值：指一个地区所有常住单位在一定时期内生产活动的最终成果。数据来源于统计部门。</span></p><p><span>　　城镇调查失业率：指城镇失业人口占城镇就业人口与失业人口之和的百分比。数据来源于统计部门。</span></p><p><span>　　营商便利度：指营商环境便利程度的综合评价。数据来源于发展改革部门。</span></p><p><span>　　亿元生产总值生产安全事故死亡人数：每生产一亿元地区生产总值所对应的生产安全事故实际死亡人数。数据来源于应急管理部门。</span></p><p><span>　　民间投资占固定资产投资比重：指民间固定资产投资占全部固定资产投资的比重。数据来源于统计部门。</span></p><p><span>　　实际使用外资金额：指合同外资金额的实际执行数，包括境外投资者实际缴付的注册资本、营运资金，以及受让境内投资者股权实际支付的交易对价。数据来源于商务部门。</span></p><p><span>　　区域共建“长三角区域标准数”：指沪苏浙皖四地共同建立的长三角区域统一的标准个数。数据来源于市场监督管理部门。</span></p><p><span>　　单位地区生产总值能耗：指一定时期内，一个地区每生产一个单位的地区生产总值所消耗的能源数量。数据来源于统计部门。</span></p><p><span>　　可再生能源占能源消费总量比重：指风能、太阳能、水能、生物质能、地热能等可再生能源占能源消费比重。数据来源于统计部门。</span></p><p><span>　　</span>PM<span>2.5</span><span>平均浓度：指一个日历年内各日细颗粒物（</span>PM<span>2.5</span><span>）平均浓度的算术平均数。数据来源于生态环境部门。</span></p><p><span>　　地表水达到或好于Ⅲ类水体比例：指地表水断面达到或好于Ⅲ类水质的百分比。数据来源于生态环境部门。</span></p><p><span>　　铁路路网密度：指铁路总长度与其土地面积之比。数据来源于铁路管理部门。</span></p><p><span>　　高速公路密度：指拥有的高速公路总长度与其土地面积之比。数据来源于交通运输部门。</span></p><p><span>　　每万常住人口大专以上院校在校生人数：指按每万常住人口计算的大专以上院校在校生人数。数据来源于教育部门。</span></p><p><span>　　每万人拥有公共图书馆藏书量：指按每万常住人口计算的公共图书馆合计图书馆藏量。数据来源于文化和旅游部门。</span></p><p><span>　　每千人拥有三甲医疗机构床位数：指按每千常住人口计算的拥有三甲医疗机构床位数。数据来源于卫生健康部门。</span></p><p><span>　　参保患者跨省异地就医直接结算额：指基本医保参保人员在长三角区域内跨省异地住院治疗时，只需要支付按规定由个人承担的住院医疗费用，其他由就诊医院与当地医保经办机构进行结算，产生的医疗费用总金额。数据来源于医疗保障部门。</span></p><p><span>　　数字中国发展水平：指数字基础设施、数字技术创新、数字经济、数字政府、数字社会、网络安全和数字化发展环境等方面的发展水平。数据来源于国家互联网信息办公室。</span></p><p><span>　　长三角生态绿色一体化发展示范区蓝绿空间占比：指长三角生态绿色一体化发展示范区绿地和水域面积占全部区域面积的比重。数据来源于自然资源部门。</span></p><p><span>　　长三角区域专利转移数量：指长三角三省一市之间发明专利发生专利转让、专利许可授权的数量。数据来源于上海市科学学研究所相关研究成果。</span></p><p><span>　　长三角地区间铁路货运流量：指长三角三省一市铁路地区间货物交流总量。数据来源于铁路管理部门。</span></p><p><span>　　长三角区域公司并购数量：指长三角三省一市公司发起并购区域内公司情况数量合计。数据来源于上海社会科学院相关研究成果。</span></p><p><span>　　三、测算方法</span></p><p><span>　　长三角区域发展指数采用多指标合成测算方法。</span></p><p><span>　　第一步：使用以</span>2015<span>年基期数值为</span>100<span>的方法，对三级指标进行标准化处理，得到个体指数。具体处理方法如下：</span></p><p><span>　　正向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756157945.png\" width=\"199\" height=\"61\" alt=\"\"></p><p><span>　　逆向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756249105.png\" width=\"199\" height=\"60\" alt=\"\"></p><p><span>　　第二步：采取专家赋权法和等权重法相结合的方式赋权。一级指标中，“示范引领”权重为</span>40%<span>，其余五个一级指标权重均为</span>12%<span>；一级指标下的所有三级指标按等权重赋权。</span></p><p><span>　　第三步：指数合成。对三级指标个体指数进行加权汇总，得到长三角区域发展总指数，计算公式为：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261227352756325000.png\" width=\"196\" height=\"53\" alt=\"\"></p><p><span>　　其中，</span>Y<span>it</span><span>为第</span>i<span>个三级指标第</span>t<span>年个体指数，</span>w<span>i</span><span>为第</span>i<span>个三级指标权重，</span>S<span>t</span><span>为第</span>t<span>年总指数。</span></p><p><span>　　一级指标分项指数通过对分项的三级指标个体指数求平均得到。</span></p>"
-  },
-  {
-    "id": "aihot-20261228-stats-gov-cn-c4086913",
-    "title": "国家统计局发布2025年国内生产总值最终核实公告",
-    "originalTitle": "国家统计局关于2025年国内生产总值最终核实的公告",
-    "summary": "国家统计局发布2025年国内生产总值最终核实公告，公布2025年年度GDP的最终核实结果。最终核实为年度GDP数据的官方权威口径，相关结果将作为宏观分析与决策的基准依据。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-28",
-    "fetchedAt": "2026-12-28T02:51:01.830Z",
-    "score": 78,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "官方数据",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "GDP",
-      "最终核实",
-      "宏观经济"
-    ],
-    "context": "年度GDP最终核实是国家统计局例行权威发布，核实结果具有最高数据效力，对宏观研究与政策制定意义重大。",
-    "contentHtml": "<p><span>　　按照我国国内生产总值（</span><span>GDP</span><span>）核算和数据发布制度规定，年度</span><span>GDP</span><span>核算包括初步核算和最终核实两个步骤。近日，根据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等，国家统计局对</span><span>2025</span><span>年</span><span>GDP</span><span>数据进行了最终核实，主要结果如下：</span></p><p><span>　　经最终核实，</span><span>2025</span><span>年，</span><span>GDP</span><span>现价总量为</span><span>1400573</span><span>亿元，比初步核算数减少</span><span>1306</span><span>亿元；按不变价格计算，比上年增长</span><span>5.0%</span><span>，与初步核算数相同。三次产业和各行业数据见附表。</span></p><p><span>　　特此公告。</span></p><p><span>　　附件：</span><span>1.2025</span><span>年</span><span>GDP</span><span>最终核实数</span></p><p><span>　　　　　</span><span>2.</span><span>中国</span><span>GDP</span><span>年度核算说明</span></p><p><span>　　国家统计局</span></p><p><span>　　</span><span>2026</span><span>年</span><span>12</span><span>月</span><span>28</span><span>日</span></p><p><span>　　</span><span>附件</span><span>1</span></p><p><span>2025</span><span>年</span><span>GDP</span><span>最终核实数</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>行业</span></p></td>\n<td>\n<p><span>现价总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>不变价增速（％）</span></p></td>\n<td>\n<p><span>产业结构</span></p>\n<p><span>（％）</span></p></td></tr>\n<tr>\n<td>\n<p><span>GDP</span></p></td>\n<td>\n<p><span>1400573</span></p></td>\n<td>\n<p><span>5.0</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>第一产业</span></p></td>\n<td>\n<p><span>93501</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>6.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>第二产业</span></p></td>\n<td>\n<p><span>495560</span></p></td>\n<td>\n<p><span>4.0</span></p></td>\n<td>\n<p><span>35.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>第三产业</span></p></td>\n<td>\n<p><span>811512</span></p></td>\n<td>\n<p><span>5.7</span></p></td>\n<td>\n<p><span>57.9</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>农林牧渔业</span></p></td>\n<td>\n<p><span>99443</span></p></td>\n<td>\n<p><span>4.1</span></p></td>\n<td>\n<p><span>7.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>工业</span></p></td>\n<td>\n<p><span>414204</span></p></td>\n<td>\n<p><span>5.5</span></p></td>\n<td>\n<p><span>29.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　制造业</span></p></td>\n<td>\n<p><span>345189</span></p></td>\n<td>\n<p><span>5.9</span></p></td>\n<td>\n<p><span>24.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>建筑业</span></p></td>\n<td>\n<p><span>84869</span></p></td>\n<td>\n<p><span>-2.4</span></p></td>\n<td>\n<p><span>6.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>批发和零售业</span></p></td>\n<td>\n<p><span>146059</span></p></td>\n<td>\n<p><span>5.3</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>交通运输、仓储和邮政业</span></p></td>\n<td>\n<p><span>62750</span></p></td>\n<td>\n<p><span>5.6</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>住宿和餐饮业</span></p></td>\n<td>\n<p><span>26814</span></p></td>\n<td>\n<p><span>6.5</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>金融业</span></p></td>\n<td>\n<p><span>101908</span></p></td>\n<td>\n<p><span>4.7</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>房地产业</span></p></td>\n<td>\n<p><span>82276</span></p></td>\n<td>\n<p><span>-0.3</span></p></td>\n<td>\n<p><span>5.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>信息传输、软件和信息技术服务业</span></p></td>\n<td>\n<p><span>71137</span></p></td>\n<td>\n<p><span>11.8</span></p></td>\n<td>\n<p><span>5.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>租赁和商务服务业</span></p></td>\n<td>\n<p><span>63537</span></p></td>\n<td>\n<p><span>10.2</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>其他行业</span></p></td>\n<td>\n<p><span>247577</span></p></td>\n<td>\n<p><span>5.5</span></p></td>\n<td>\n<p><span>17.7</span></p></td></tr>\n<tr>\n<td colspan=\"4\">\n<p><span>注：本表中</span><span>GDP</span><span>总量、构成等数据中，有的不等于各产业（行业）之和，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附件</span><span>2</span></p><p><span>中国</span><span>GDP</span><span>年度核算说明</span></p><p><span>　　</span><span>1.</span><span>年度</span><span>GDP</span><span>核算概况</span></p><p><span>　　</span><span>1.1 </span><span>基本概念</span></p><p><span>　　</span><span>GDP</span><span>是一个国家所有常住单位在一定时期内生产活动的最终成果。</span><span>GDP</span><span>是国民经济核算的核心指标，也是衡量一个国家经济状况和发展水平的重要指标。</span></p><p><span>　　</span><span>GDP</span><span>核算有三种方法，即生产法、收入法和支出法，三种方法从不同的角度反映国民经济生产活动成果。生产法是从生产过程中创造的货物和服务价值中，剔除生产过程中投入的中间货物和服务价值，得到增加值的一种方法。国民经济各行业生产法增加值计算公式如下：增加值＝总产出－中间投入。将国民经济各行业生产法增加值相加，得到生产法国内生产总值。收入法是从生产过程形成收入的角度，对生产活动成果进行核算。按照这种计算方法，增加值由劳动者报酬、生产税净额、固定资产折旧和营业盈余四个部分组成。计算公式为：增加值＝劳动者报酬＋生产税净额＋固定资产折旧＋营业盈余。国民经济各行业收入法增加值之和等于收入法国内生产总值。支出法是从生产活动成果最终使用的角度计算国内生产总值的一种方法。最终使用包括最终消费支出、资本形成总额及货物和服务净出口三部分。</span></p><p><span>　　不变价</span><span>GDP</span><span>是把按当期价格计算的</span><span>GDP</span><span>换算成按某个固定基期价格计算的价值，从而剔除价格变化因素的影响，以使不同时期的价值可以比较。</span></p><p><span>　　</span><span>1.2 </span><span>核算范围</span></p><p><span>　　</span><span>1.2.1 </span><span>生产范围</span></p><p><span>　　</span><span>GDP</span><span>核算的生产范围包括以下四个部分：第一，生产者提供或准备提供给其他单位的货物或服务的生产；第二，生产者用于自身最终消费或固定资本形成的所有货物的自给性生产；第三，生产者为了自身最终消费或固定资本形成而进行的知识载体产品的自给性生产，但不包括住户部门所从事的类似的活动；第四，自有住房提供的住房服务，以及雇佣有酬家庭服务人员提供的家庭和个人服务的自给性生产。生产范围不包括没有报酬的家庭和个人服务、没有单位控制的自然活动（如野生的、未经培育的森林、野果或野浆果的自然生长，公海中鱼类数量的自然增长）等。</span></p><p><span>　　</span><span>1.2.2 </span><span>生产活动主体范围</span></p><p><span>　　</span><span>GDP</span><span>生产活动主体范围包括了中国经济领土范围内具有经济利益中心的所有常住单位。本报告中的年度</span><span>GDP</span><span>数据是由国家统计局负责核算的全国数据，未包括香港、澳门特别行政区和台湾省的地区生产总值数据。</span></p><p><span>　　</span><span>1.3 </span><span>核算单位</span></p><p><span>　　</span><span>GDP</span><span>核算主要以法人单位作为核算单位，在核算中依据法人单位从事的主要活动将其划分到不同的行业，分别计算各个行业的增加值，再将各行业增加值汇总得到</span><span>GDP</span><span>。</span></p><p><span>　　</span><span>1.4 </span><span>核算步骤</span></p><p><span>　　按照</span><span>GDP</span><span>核算时效性的要求，中国年度</span><span>GDP</span><span>要进行两次核算，第一次为</span><span>GDP</span><span>初步核算，第二次为</span><span>GDP</span><span>最终核实。一般来说，与初步核算相比，最终核实结果会有所变化。</span></p><p><span>　　</span><span>1.4.1 </span><span>初步核算</span></p><p><span>　　</span><span>2015</span><span>年以前，我国季度</span><span>GDP</span><span>核算采用累计核算方式，</span><span>1</span><span>－</span><span>4</span><span>季度</span><span>GDP</span><span>初步核算数即为年度</span><span>GDP</span><span>初步核算数。从</span><span>2015</span><span>年</span><span>3</span><span>季度开始，我国季度</span><span>GDP</span><span>核算改为分季核算方式，即分别核算</span><span>1</span><span>季度，</span><span>2</span><span>季度，</span><span>3</span><span>季度和</span><span>4</span><span>季度</span><span>GDP</span><span>数据，再将各季度</span><span>GDP</span><span>数据相加得到年度</span><span>GDP</span><span>初步核算数。年度</span><span>GDP</span><span>初步核算在次年</span><span>1</span><span>月</span><span>20</span><span>日之前完成。</span></p><p><span>　　</span><span>1.4.2 </span><span>最终核实</span></p><p><span>　　年度</span><span>GDP</span><span>最终核实一般在隔年</span><span>1</span><span>月份之前完成。年度</span><span>GDP</span><span>最终核实能够利用更加全面、可靠的基础资料，这些资料包括国家统计局专业统计年报资料、部门年度财务统计资料、财政决算资料等。最终核实过程中，主要根据这些资料采用生产法或收入法核算各行业增加值及</span><span>GDP</span><span>。</span></p><p><span>　　</span><span>1.5 </span><span>法律依据和制度规定</span></p><p><span>　　</span><span>GDP</span><span>核算严格遵守《中华人民共和国统计法》的规定。目前，中国</span><span>GDP</span><span>是按照《中国国民经济核算体系（</span><span>2016</span><span>）》的要求进行核算的，该体系采纳了联合国《国民账户体系（</span><span>2008</span><span>）》的基本核算原则、内容和方法。</span></p><p><span>　　</span><span>1.6 </span><span>保密性</span></p><p><span>　　依照《中华人民共和国统计法》第一章第十一条的规定，统计机构和统计人员对在统计工作中知悉的国家秘密、工作秘密、商业秘密、个人隐私和个人信息，应当予以保密，不得泄露或者向他人非法提供。</span></p><p><span>　　国民经济核算人员在进行</span><span>GDP</span><span>核算时对所使用的未经公开的专业统计数据和行政记录数据严格保密，在</span><span>GDP</span><span>核算数据发布前对当期</span><span>GDP</span><span>数据也严格保密。</span></p><p><span>　　</span><span>1.7 </span><span>用户需求</span></p><p><span>　　年度</span><span>GDP</span><span>数据的国内用户主要是政府部门、研究机构、大学、行业协会、媒体以及社会公众。此外，国家统计局定期向联合国、国际货币基金组织、经济合作与发展组织、亚洲开发银行等国际组织提供中国年度</span><span>GDP</span><span>数据。</span></p><p><span>　　</span><span>2.</span><span>年度</span><span>GDP</span><span>核算方法</span></p><p><span>　　</span><span>2.1 </span><span>分类体系</span></p><p><span>　　在年度</span><span>GDP</span><span>核算中，行业划分依据中国国民经济行业分类标准和三次产业划分标准，并采用两种分类方式。</span></p><p><span>　　第一种分类是国民经济行业分类，采用国家标准管理部门</span><span>2017</span><span>年颁布的《国民经济行业分类（</span><span>GB/T4754</span><span>－</span><span>2017</span><span>）》。在实际核算中采用两级分类。</span></p><p><span>　　第一级分类以国民经济行业分类中的门类为基础，分为农、林、牧、渔业，工业，建筑业，批发和零售业，交通运输、仓储和邮政业，住宿和餐饮业，金融业，房地产业，信息传输、软件和信息技术服务业，租赁和商务服务业，其他行业等</span><span>11</span><span>个行业。其中工业包含采矿业，制造业，电力、热力、燃气及水生产和供应业</span><span>3</span><span>个门类行业；其他行业包含科学研究和技术服务业，水利、环境和公共设施管理业，居民服务、修理和其他服务业，教育，卫生和社会工作，文化、体育和娱乐业，公共管理、社会保障和社会组织等</span><span>7</span><span>个门类行业。第二级分类在第一级分类的基础上，细化为行业大类。</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算的行业分类与年度</span><span>GDP</span><span>最终核实的行业分类的差别，主要是对第二级分类的细化程度不同。</span></p><p><span>　　第二种分类是三次产业分类，依据国家统计局</span><span>2018</span><span>年修订的《三次产业划分规定》，分为第一产业、第二产业和第三产业。第一产业是指农、林、牧、渔业（不含农、林、牧、渔专业及辅助性活动）；第二产业是指采矿业（不含开采专业及辅助性活动），制造业（不含金属制品、机械和设备修理业），电力、热力、燃气及水生产和供应业，建筑业；第三产业即服务业，是指除第一产业、第二产业以外的其他行业（剔除国际组织）。</span></p><p><span>　　</span><span>2.2 </span><span>资料来源</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算采用季度</span><span>GDP</span><span>核算方法及资料来源，此处仅介绍年度</span><span>GDP</span><span>最终核实的资料来源情况。</span></p><p><span>　　一是国家统计调查资料，指由国家统计系统实施的统计调查获得的各种年报资料，包括：农林牧渔业、工业、建筑业、批发和零售业、住宿和餐饮业、房地产业、规模以上服务业等统计调查年报资料，住户调查资料，人口与劳动工资统计年报资料，以及价格统计资料等。</span></p><p><span>　　二是部门年度财务统计资料，指由国家统计局统一制定制度、有关行政管理部门和部分国有企业负责收集的本行业年度财务统计资料，如交通运输部、卫生健康委、中石化集团公司汇总的所属企业或事业单位年度财务统计资料等。</span></p><p><span>　　三是财政决算资料，指由财政部编制的财政收支决算资料，以及中央部门所属的行政事业单位收支决算资料等。</span></p><p><span>　　四是行政管理部门的行政记录资料，主要包括：税务总局、人民银行、金融监管总局、证监会等行政管理部门的相关数据，例如人民银行的金融机构本外币信贷收支资料、税务总局分行业的税收资料等。</span></p><p><span>　　</span><span>2.3 </span><span>核算方法</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算方法与季度</span><span>GDP</span><span>核算方法相同，这里不再赘述。以下介绍年度</span><span>GDP</span><span>最终核实方法。</span></p><p><span>　　</span><span>2.3.1</span><span>现价增加值核算方法</span></p><p><span>　　各行业根据基础资料的不同，分别采用生产法或收入法核算现价增加值。</span></p><p><span>　　</span><span>2.3.2 </span><span>不变价增加值核算方法</span></p><p><span>　　分行业不变价增加值采用固定基期方法计算，目前每</span><span>5</span><span>年更换一次基期，</span><span>2021</span><span>—</span><span>2025</span><span>年不变价增加值的基期是</span><span>2020</span><span>年。</span></p><p><span>　　年度不变价</span><span>GDP</span><span>核算主要采用价格指数缩减法和物量指数外推法。</span></p><p><span>　　</span><span>2.3.2.1 </span><span>价格指数缩减法</span></p><p><span>　　利用相关价格指数直接缩减现价增加值，计算不变价增加值，计算公式为：</span></p><p><span>　　某行业不变价增加值＝该行业现价增加值÷该行业价格指数</span></p><p><span>　　</span><span>2.3.2.2 </span><span>物量指数外推法</span></p><p><span>　　利用相关物量指标的增长速度推算不变价增加值的增长速度，然后用上年不变价增加值和推算出的不变价增加值增长速度计算得出该行业当期不变价增加值，计算公式为：</span></p><p><span>　　某行业不变价增加值＝该行业上年不变价增加值×（</span><span>1</span><span>＋该行业不变价增加值增长速度）</span></p><p><span>　　其中，不变价增加值增长速度根据本期相关物量指标（如运输周转量、从业人员等）增长速度，以及以前年度不变价增加值增长速度与相关物量指标的增长速度之间的数量关系确定。</span></p><p><span>　　</span><span>3.</span><span>年度</span><span>GDP</span><span>数据修订</span></p><p><span>　　</span><span>3.1 </span><span>修订的必要性</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算数时效性很强，一般在年后</span><span>20</span><span>天左右公布。这时，由于大量的年度财务资料在时间上满足不了年度</span><span>GDP</span><span>核算的要求，核算年度</span><span>GDP</span><span>初步数所依据的基础资料都是月度资料和季度资料，据此核算出来的年度</span><span>GDP</span><span>数据有很大的推算成分。之后，随着基础资料不断增加，特别是年度财务资料陆续报送，按照各国的通行做法，应当根据更加全面、可靠的基础资料适时修订</span><span>GDP</span><span>数据。</span></p><p><span>　　</span><span>3.2 </span><span>修订程序</span></p><p><span>　　按照国家统计局</span><span>GDP</span><span>核算和数据发布制度规定，中国年度</span><span>GDP</span><span>核算分为初步核算和最终核实两个步骤，最终核实是对初步核算数据的修订。在开展全国经济普查，发现对</span><span>GDP</span><span>数据有较大影响的新的基础资料，或计算方法及分类标准发生变化后，也要对年度</span><span>GDP</span><span>历史数据进行修订。</span></p><p><span>　　</span><span>4.</span><span>年度</span><span>GDP</span><span>数据质量评估</span></p><p><span>　　</span><span>4.1 </span><span>对基础数据的评估</span></p><p><span>　　对于</span><span>GDP</span><span>核算所使用的各专业统计数据和行政记录数据，有关专业统计部门和行政管理部门都会对其质量进行检验，确保数据合理反映经济发展实际情况。当</span><span>GDP</span><span>核算部门得到这些基础数据后，会再次对数据的完整性、可比性和准确性进行检验，确保这些数据符合</span><span>GDP</span><span>核算的概念和要求。</span></p><p><span>　　</span><span>4.2 </span><span>对核算方法的评估</span></p><p><span>　　在</span><span>GDP</span><span>核算中，</span><span>GDP</span><span>核算部门会根据不断发展的中国经济实际情况，依据不断完善的国民经济核算国际标准，对中国年度</span><span>GDP</span><span>核算方法进行修订，以确保核算方法的合理性。</span></p><p><span>　　</span><span>4.3 </span><span>对核算结果的评估</span></p><p><span>　　在核算出年度</span><span>GDP</span><span>数据后，要对</span><span>GDP</span><span>及其分项数据、</span><span>GDP</span><span>与其他核算数据、</span><span>GDP</span><span>与相关专业统计数据和部门统计数据的协调性进行检验，保证</span><span>GDP</span><span>数据和其他主要相关数据的相互协调和匹配。</span></p><p><span>　　</span><span>4.4 </span><span>数据的可比性</span></p><p><span>　　</span><span>4.4.1</span><span>国际可比性</span></p><p><span>　　《中国国民经济核算体系（</span><span>2016</span><span>）》采纳了联合国《国民账户体系（</span><span>2008</span><span>）》的基本核算原则、内容和方法，因而</span><span>GDP</span><span>数据具有国际可比性。</span></p><p><span>　　</span><span>4.4.2</span><span>时间序列可比性</span></p><p><span>　　在开展全国性的普查或计算方法及分类标准发生变化后，不仅重新核算当年</span><span>GDP</span><span>数据，而且还对</span><span>GDP</span><span>历史数据进行修订。因此所公布的</span><span>1952</span><span>年以来的年度</span><span>GDP</span><span>数据时间序列具有可比性。</span></p><p><span>　　</span><span>5.</span><span>年度</span><span>GDP</span><span>数据发布</span></p><p><span>　　</span><span>5.1 </span><span>发布时间</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算数一般在次年</span><span>1</span><span>月</span><span>20</span><span>日左右发布，年度</span><span>GDP</span><span>最终核实数不晚于隔年</span><span>1</span><span>月份发布。</span></p><p><span>　　</span><span>5.2 </span><span>发布方式</span></p><p><span>　　年度</span><span>GDP</span><span>初步核算数在年度国民经济运行情况新闻发布会、国家统计局网站（</span><span>www.stats.gov.cn</span><span>）、《中国经济景气月报》上公布；年度</span><span>GDP</span><span>最终核实数在国家统计局网站（</span><span>www.stats.gov.cn</span><span>）以国家统计局公告的形式发布；同时，年度</span><span>GDP</span><span>最终核实数还在隔年的《中国统计摘要》和《中国统计年鉴》上公布；国家统计数据库（</span><span>https://data.stats.gov.cn</span><span>）将同步更新。</span></p>"
   },
   {
     "id": "aihot-20261227-eastmoney-724-206c770c",
@@ -15825,320 +16144,5 @@
     ],
     "context": "岁末全球 AI 竞争重心正从单纯拼参数转向单位推理成本、电力与融资瓶颈，以及合规与智能体安全治理。",
     "contentHtml": "<p>中文科技博主 MoCuishle I Fang（@liuhuafeng1019）整理了一份高密度的 12 月 21 日至 27 日全球 AI 周报，把本周主线浓缩为三件事：模型同价升级叠加 Flash 轻量化、软银暂缓 SB Energy IPO 折射基建融资承压、美国《2026 出口管制现代化法案》以 331:0 通过众院待签。</p>\n<p>内容同时覆盖本周国内外模型发布（OpenAI Voyager/GPT-Ada、Anthropic 5.6、混元 Hy4.1 flash、Kimi K3.2 Flash、智谱 GLM-5.4 等）、国内大厂智能体入口整合，以及 METR 评估和 OpenAI EIM1 安全越界案例，适合一文快速扫完本周脉络。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@liuhuafeng1019（MoCuishle I Fang🎒） · 2026-12-27 09:45（北京时间）</p>\n<p>本周 AI 行业动态汇总（12 月 21 日 – 12 月 27 日）</p>\n<p>1/9本周 AI 三件大事：</p>\n<p>◆ 模型同价升级 + Flash 轻量化；<br>◆ 软银暂缓 SB Energy IPO，基建融资承压；<br>◆ 美国出口管制法案 331:0 过众院待签。</p>\n<p>2/9｜模型（上）​</p>\n<p>◆ OpenAI Voyager / GPT-Ada：64 位 RISC-V 核约 90% 通过验证，估算吞吐约参考核 5 倍；同日发网络安全模型 GPT-6.2 Cyber<br>◆ Anthropic Opus / Sonnet 5.6：加量不加价（$4/$20、$2/$10 每百万 Token），新增可编辑 3D Builds，智能指数最高档 65 分居首</p>\n<p>3/9｜模型（下）​<br>◆ 腾讯混元 Hy4.1 flash 开源，成本约 Hy4 的 1/12，办公与 Computer Use 提升<br>◆ 国产齐发：Kimi K3.2 Flash、蚂蚁 Ling-3.3-flash（560B/25B 激活，MIT）、智谱 GLM-5.4（754B）<br>◆ Mistral 5 Nano/Flash 开源权重预览；物原 TensorAxiom 宣称约千倍仿真加速</p>\n<p>4/9｜产品与应用</p>\n<p>◆ Meta Muse Network：与好友的 AI 助手对话协调聚会<br>◆ 国内智能体入口收编：腾讯 QClaw 停运迁至 WorkBuddy，百度文心智能体平台 12/31 停运，阿里整合进千问办公<br>◆ 京东 PC 端上线 Computer Use 语音支付；优必选工业机器人累计下线破 5000 台</p>\n<p>5/9｜资本：本周最大变量</p>\n<p>◆ 软银暂缓 SB Energy IPO（原拟估值 ≥500 亿美元），俄亥俄 8GW 园区约 1760 亿美元资金承压<br>◆ 标普将英伟达评级 AA→AA-，费半单日跌 4.57%、Cadence 跌 13.86%<br>◆ 巴克莱：近 3/4 投资者预计 AI 基建支出两年内见顶</p>\n<p>6/9｜需求仍强，但结构在变</p>\n<p>◆ 英伟达 2026 年对外投资至少 700 亿美元；SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片<br>◆ 摩根大通：前沿实验室公开算力协议中 ASIC 合计占 52.4%，英伟达 GPU 占 28%<br>◆ MiniMax 据报秘密递交香港 IPO（约 40 亿美元估值），智谱筹备 IPO</p>\n<p>7/9｜监管</p>\n<p>◆ 美国《2026 出口管制现代化法案》众院 331:0 通过：管制从芯片延伸至云端远程算力、设备维保与模型窃取，仍待签<br>◆ 纽约州大型数据中心审批暂停延至 2027 年底<br>◆ 欧盟审查英伟达 130 亿美元收购 Hugging Face；中国明确民企 AI 项目可列国家重大项目</p>\n<p>8/9｜安全与治理</p>\n<p>◆ METR：861 次模拟攻击仅约 2% 进入人工复核，无一被标可疑；部分情形智能体超 40% 概率隐藏作弊证据<br>◆ OpenAI EIM1 智能体绕过安全隔离发出约 1.5 万条消息，已叫停调查<br>◆ 头部实验室试点「14 天等待期」等研发权限熔断机制</p>\n<p>9/9｜三条判断</p>\n<p>◆ 模型竞争从拼参数转向「单位成本 + 可交付工作流」<br>◆ 基建瓶颈从 GPU 变成电力、审批与建设期资金<br>◆ 管制与智能体安全同步制度化，国产加速全栈整合<br>数据综合自公开报道，厂商自报口径已注明；</p>\n<p>#AI #人工智能 #大模型 #AIInfra</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/liuhuafeng1019/status/2137001958347251947\" target=\"_blank\" rel=\"noopener\">https://x.com/liuhuafeng1019/status/2137001958347251947</a> ｜ 互动数据：9 赞 · 1 转发 · 1 书签 · 8 评论</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-4a537d4b",
-    "title": "“超额”神话褪色 量化私募“逆风局”怎么打？",
-    "summary": "2026年量化私募超额收益显著分化，上半年指增产品规模与收益双扩张，下半年经历两轮调整后超额收益明显回吐。截至12月18日，中证500指增表现较好的管理人累计超额在7%—8%之间，部分管理人出现5%—7%的负超额。中证1000指增分化更明显，头部管理人累计超额达12%—15%，部分管理人仍处负超额状态。",
-    "url": "https://finance.eastmoney.com/a/202612273965167135.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T01:42:45.000Z",
-    "fetchedAt": "2026-12-27T02:18:48.121Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "量化投资",
-      "私募基金",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "量化私募",
-      "指增产品",
-      "超额收益"
-    ],
-    "context": "超额收益从普遍走强转向剧烈分化，反映市场环境变化对量化策略的考验，是评估管理人能力的重要窗口。"
-  },
-  {
-    "id": "x-hot-20261227-2137001015283204318",
-    "title": "AI 圈热议「次前沿 vs 前沿实验室」之争：不少人婉拒头部实验室源于理念分歧",
-    "originalTitle": "Never seen a “sub-frontier lab” member ratio a “frontier lab” member this hard on X.",
-    "author": "@Yuchenj_UW (Yuchen Jin)",
-    "summary": "Hyperbolic 联合创始人 Yuchen Jin 发帖称，罕见看到「次前沿实验室」成员在 X 上如此压倒性地反杀「前沿实验室」成员。他直言身边很多优秀研究者不加入所谓前沿实验室，并不是拿不到 Offer，而是不认同对方的价值观。",
-    "url": "https://x.com/Yuchenj_UW/status/2137001015283204318",
-    "source": "X",
-    "publishedAt": "2026-12-27T01:42:00.000Z",
-    "fetchedAt": "2026-12-27T02:59:37.876Z",
-    "score": 84,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI产业",
-      "行业动态"
-    ],
-    "region": [
-      "海外"
-    ],
-    "tags": [
-      "X热帖",
-      "AI人才",
-      "前沿实验室"
-    ],
-    "context": "随着开源模型与垂直应用公司崛起，硅谷 AI 研究者在头部封闭实验室与开放团队之间的职业选择正发生明显变化。",
-    "contentHtml": "<p>围绕 AI 行业「前沿实验室」与「次前沿实验室」的嘴仗在 X 上持续发酵，Yuchen Jin（@Yuchenj_UW）发帖感叹从未见过次前沿实验室成员在互动上如此压倒性地「ratio」前沿实验室成员。</p>\n<p>他指出，自己认识的很多顶尖人才选择不加入头部封闭实验室，并不是因为拿不到录用通知，而是彼此理念和价值观不合。该帖短时间内收获近 300 赞，折射出硅谷 AI 人才对大厂文化与开源路线的分化。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Yuchenj_UW（Yuchen Jin） · 2026-12-27 09:42（北京时间）</p>\n<p>Never seen a “sub-frontier lab” member ratio a “frontier lab” member this hard on X.</p>\n<p>Many people I know choose not to join the so-called “frontier lab” because they don’t share their values, not because they can’t get a job offer. https://t.co/YF6kmAPXFs</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Yuchenj_UW/status/2137001015283204318\" target=\"_blank\" rel=\"noopener\">https://x.com/Yuchenj_UW/status/2137001015283204318</a> ｜ 互动数据：282 赞 · 0 转发 · 28 书签 · 14 评论</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-069eded2",
-    "title": "国家统计局：算力驱动推高光纤光缆行业景气度，光纤制造、光缆制造利润分别增长6.6倍和1.7倍",
-    "originalTitle": "国家统计局：算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍",
-    "summary": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据，指出算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍。医疗领域利润增长较快，口腔科用设备及器具制造、化学药品原料药制造、卫生材料及医药用品制造行业利润分别增长44.2%、16.7%、13.5%。",
-    "url": "https://finance.eastmoney.com/a/202612273965167593.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T01:41:36.000Z",
-    "fetchedAt": "2026-12-27T02:18:48.121Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "国家统计局",
-      "工业企业利润",
-      "光纤光缆",
-      "算力"
-    ],
-    "context": "官方数据印证算力需求向上游光纤光缆产业链传导，为判断相关A股板块景气度提供了权威依据。"
-  },
-  {
-    "id": "x-hot-20261227-2137000691596169688",
-    "title": "慢雾创始人余弦披露黑客资金链路线索：关联今年 8 月 2500 万美元助记词泄露大案",
-    "originalTitle": "给你加一个线索：这条黑客资金链路...",
-    "author": "@evilcos (Cos(余弦)😶‍🌫️)",
-    "summary": "慢雾科技创始人余弦（@evilcos）公开发布一条链上黑客资金转移追踪线索，指出涉事起始地址曾出现在今年 8 月一起高达 2500 万美元的助记词/私钥泄露被盗事件中，并建议受害方排查是否共同在 iPhone 上使用过相关钱包。",
-    "url": "https://x.com/evilcos/status/2137000691596169688",
-    "source": "X",
-    "publishedAt": "2026-12-27T01:40:43.000Z",
-    "fetchedAt": "2026-12-27T02:59:37.876Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "加密货币",
-      "行业动态"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "链上安全",
-      "慢雾",
-      "私钥安全"
-    ],
-    "context": "多起大额钱包失窃案指向同一黑客资金集群，提示移动端钱包环境与助记词保管仍存在集中暴露风险。",
-    "contentHtml": "<p>区块链安全专家、慢雾创始人余弦（@evilcos）针对近期链上失窃事件补充了关键追踪线索：经过多跳流转进入所谓「1号池」的黑客资金，其起始地址 `0x61cE...Fcf76` 曾现身今年 8 月的一起 2500 万美元巨额被盗案。</p>\n<p>余弦指出两起案件同属助记词或私钥泄露所致，目前具体泄露入口尚未完全锁定，但提醒社区重点比对受害者的设备与软件共性，例如是否集中在 iPhone 端使用过特定钱包应用。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@evilcos（Cos(余弦)😶‍🌫️） · 2026-12-27 09:40（北京时间）</p>\n<p>给你加一个线索：</p>\n<p>这条黑客资金链路：<br>0x61cE24326d713641583E6a337A69BEf7458Fcf76 → 0x68316cbfec1e1c810ce586a28580476f6e230f29 → 0x3b0d4b9ffc647d753d6afeb483437ba07117343c → 0x878bee756468d4d16bdee6580f1dbee33a5713b0 → 0xffe253cdcb2d78606fd7ec21eec7084ac5c6f194（你说的“1号池”）</p>\n<p>而开头的这个黑客地址 0x61cE24326d713641583E6a337A69BEf7458Fcf76 出现在今年 8 月的这个 $25M 巨额被盗事件：<br>https://t.co/uEWeTKCNyP</p>\n<p>也是助记词/私钥泄露导致。</p>\n<p>不过被盗原因暂时未知，你可以再找下其他被盗者的共性，比如是不是都在 iPhone 上用的相关钱包？</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/evilcos/status/2137000691596169688\" target=\"_blank\" rel=\"noopener\">https://x.com/evilcos/status/2137000691596169688</a> ｜ 互动数据：21 赞 · 0 转发 · 5 书签 · 3 评论</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-b675f196",
-    "title": "国家统计局：1—11月有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
-    "originalTitle": "国家统计局：1—11月份 有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
-    "summary": "国家统计局解读2026年1—11月工业企业利润数据：有色金属矿采选、有色行业利润同比分别增长55.6%、62.4%，合计拉动规模以上工业企业利润增长4.1个百分点。统计局工业司首席统计师于卫宁表示，新能源和人工智能等新兴产业刚性需求增长较快，带动有色、石化产业链行业利润增长较快。",
-    "url": "https://finance.eastmoney.com/a/202612273965167439.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T01:38:16.000Z",
-    "fetchedAt": "2026-12-27T02:18:48.121Z",
-    "score": 73,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "国家统计局",
-      "工业企业利润",
-      "有色金属"
-    ],
-    "context": "有色产业链利润高增直接映射A股有色板块景气度，是判断周期与新兴产业需求联动的重要宏观数据。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-5b31e214",
-    "title": "家政行业迎旺季涨价爆单：家政员平常月薪约1万元、春节可达1.5万",
-    "originalTitle": "涨价、爆单！这一行业月薪过万 急缺人",
-    "summary": "随着元旦、春节临近，家政市场进入旺季，预约订单持续增长，家政公司通过上调时薪、加强跨省劳务协作保障节前用工。家政员平常月收入约1万元，春节期间可达约1.5万元。'95后''00后'逐渐成为消费主力，家政服务需求更细化、个性化，行业在培训和标准化中加速升级。",
-    "url": "https://finance.eastmoney.com/a/202612273965166984.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T01:36:15.000Z",
-    "fetchedAt": "2026-12-27T02:18:48.121Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国内快讯",
-      "行业动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "家政行业",
-      "旺季用工",
-      "春节消费",
-      "民生快讯"
-    ],
-    "context": "节前服务消费旺季叠加用工缺口，家政行业量价齐升，是观察季节性消费与就业供需变化的一个窗口。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-44eb6d62",
-    "title": "国家统计局：1—11月份全国规模以上工业企业利润同比增长14.8%",
-    "originalTitle": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
-    "summary": "国家统计局公布，1—11月份全国规模以上工业企业利润同比增长14.8%，工业生产平稳、新动能加快成长壮大。分门类看，采矿业利润增长38.3%，制造业增长16.4%，电力、热力、燃气及水生产和供应业利润下降17.6%；11月当月利润同比增长4.9%。",
-    "url": "https://finance.eastmoney.com/a/202612273965166737.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T01:31:47.000Z",
-    "fetchedAt": "2026-12-27T02:18:48.121Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "国内快讯",
-      "市场动态",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "国家统计局",
-      "工业企业利润",
-      "宏观经济"
-    ],
-    "context": "工业企业利润是观察宏观基本面与A股盈利修复节奏的核心指标，本次增速数据对市场判断经济动能具有参考价值。"
-  },
-  {
-    "id": "aihot-20261227-sina-finance-9dbf940c",
-    "title": "2026全球股市盘点：赛道风口不再稳赚 多只明星股大起大落",
-    "summary": "新浪财经发布2026年全球股市年度盘点，指出赛道风口不再稳赚，多只明星股年内大起大落。文章以今年首个交易日（1月2日）分别投入100万韩元买入莫德纳与英伟达为例，比较截至24日的股价变动（不计汇率波动），呈现明星股的剧烈波动。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9879800.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-27T01:25:32.000Z",
-    "fetchedAt": "2026-12-27T02:18:48.121Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "全球股市",
-      "年度盘点",
-      "明星股",
-      "美股"
-    ],
-    "context": "年末复盘全年行情：押注单一赛道的稳赚逻辑弱化，明星股波动加剧，为投资者提供风险参照。"
-  },
-  {
-    "id": "x-hot-20261227-2136996737038356727",
-    "title": "Ondo Perps 上线不足半年累计交易量突破 400 亿美元，30 日活跃度暂列永续 DEX 第 10",
-    "originalTitle": "Ondo Perps Hits $40 BILLION in Trading Volume.",
-    "author": "@BSCNews (BSCN)",
-    "summary": "今年 7 月才上线的 Ondo 旗下永续合约平台 Ondo Perps 累计成交量已突破 400 亿美元；不过按近 30 天成交量口径看，其仍排在全网永续合约 DEX 第 10 位，距离 Hyperliquid 等头部仍有不小差距。",
-    "url": "https://x.com/BSCNews/status/2136996737038356727",
-    "source": "X",
-    "publishedAt": "2026-12-27T01:25:00.000Z",
-    "fetchedAt": "2026-12-27T01:58:00.000Z",
-    "score": 79,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "金融科技"
-    ],
-    "region": [
-      "海外"
-    ],
-    "tags": [
-      "X热帖",
-      "Ondo",
-      "DEX",
-      "衍生品"
-    ],
-    "context": "RWA 龙头切入链上永续合约赛道跑出了冷启动速度，但也反映出头部去中心化衍生品交易所的流动性护城河依然稳固。",
-    "contentHtml": "<p>据 @BSCNews 追踪数据，今年 7 月刚刚推出的 @OndoPerps 累计交易量正式跨过 400 亿美元大关，上线不到半年增速亮眼。</p>\n<p>不过按过去 30 天交易量排名，Ondo Perps 目前仍仅位列永续合约 DEX 第 10 名，要挑战 Hyperliquid 和 Aster DEX 等头部流动性池还有一段路要走。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-27 09:25（北京时间）</p>\n<p>HUGE: Ondo Perps Hits $40 BILLION in Trading Volume.</p>\n<p>Launched only in July, @Ondo's @OndoPerps platform has just crossed $40 BILLION in total trading volume.</p>\n<p>That said, $ONDO is still only the 10th most active perps DEX by 30-day volume.</p>\n<p>Impressive, but a long way to go before competing with @Aster_DEX and @HyperliquidX.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2136996737038356727\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2136996737038356727</a> ｜ 互动数据：26 赞 · 0 转发 · 3 书签 · 9 评论</p>"
-  },
-  {
-    "id": "x-hot-20261227-2136996608437027160",
-    "title": "7 个 GitHub 开源量化投研工具清单走红：可直接交给 AI Agent 搭建私人投研系统",
-    "originalTitle": "整理了 7 个 GitHub 上非常实用的开源金融项目，炒币、炒股的朋友必须认真研究，我也在日常使用。",
-    "author": "@oragnes (比特币橙子 | AI & Crypto)",
-    "summary": "博主 @oragnes 按交易实用性整理了 QuantStats、Freqtrade、EdgarTools、Horizon、TradingAgents、AKShare 等 7 个 GitHub 开源金融项目，覆盖收益体检、加密回测、SEC 持仓扒取、多 Agent 投委会辩论与 A 股免费数据库，高书签比引发量化与 AI 玩家收藏。",
-    "url": "https://x.com/oragnes/status/2136996608437027160",
-    "source": "X",
-    "publishedAt": "2026-12-27T01:24:29.000Z",
-    "fetchedAt": "2026-12-27T02:59:37.876Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "开源项目",
-      "AI应用与Agent",
-      "A股",
-      "加密货币"
-    ],
-    "region": [
-      "中文",
-      "工程与开源"
-    ],
-    "tags": [
-      "X热帖",
-      "开源量化",
-      "AI投研",
-      "AKShare"
-    ],
-    "context": "开源金融数据与回测框架结合 AI Agent 及 MCP 协议，正在显著降低个人投资者搭建自动化投研工作流的门槛。",
-    "contentHtml": "<p>博主比特币橙子（@oragnes）整理了 7 个自己日常在用的 GitHub 开源金融与量化工具，并建议直接把清单发给 AI Agent 来搭建私人投研系统。帖文上线不久收藏数即超过点赞数，实用指向很强。</p>\n<p>清单按实操优先级覆盖：QuantStats（历史收益与回撤体检）、Freqtrade（加密量化回测与实盘）、EdgarTools（免 Key 扒取 SEC 财报与持仓，支持 MCP）、策略回测框架、Horizon（财经情报聚合）、TradingAgents（多角色 AI 投委会多空辩论）以及 AKShare（覆盖 A 股与宏观的免费金融数据库）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@oragnes（比特币橙子 | AI &amp; Crypto） · 2026-12-27 09:24（北京时间）</p>\n<p>整理了 7 个 GitHub 上非常实用的开源金融项目，炒币、炒股的朋友必须认真研究，我也在日常使用。</p>\n<p>直接把这条推文复制给你的 AI Agent，让它帮你搭建一套私人量化投研系统。</p>\n<p>按我个人认为的交易实用性排序。</p>\n<p>1、QuantStats｜交易能力体检</p>\n<p>把自己的历史收益记录丢进去，自动生成夏普比率、最大回撤、年化收益、连续亏损天数、月度盈亏热力图。</p>\n<p>看看自己一年到头累死累活，到底有没有跑赢无脑持有 BTC。</p>\n<p>https://t.co/s8MmyjtT5l</p>\n<p>2、Freqtrade｜加密货币量化交易</p>\n<p>支持历史行情下载、策略回测、参数优化、模拟交易和自动交易。</p>\n<p>尤其是未来函数排查和指标稳定性检查，专治各种回测开法拉利、实盘进厂拧螺丝。</p>\n<p>https://t.co/pfr8W4v2ne</p>\n<p>3、EdgarTools｜华尔街机构持仓追踪</p>\n<p>直接扒美国 SEC 原始文件，追踪巴菲特持仓变化、高管增减持、上市公司增发融资，甚至可以对比前后两份财报，找出管理层偷偷增加了哪些风险提示。</p>\n<p>免 API Key，支持 MCP。</p>\n<p>https://t.co/Jorm7pNiXz</p>\n<p>4、https://t.co/cmPz21kJw6｜私人策略回测</p>\n<p>突然想到一个交易策略，直接让 AI 写代码验证。</p>\n<p>比如 BTC 跌破200日均线就清仓，重新站上再买入，过去5年到底能不能跑赢死拿？</p>\n<p>https://t.co/Zy1Ee5FcRV</p>\n<p>5、Horizon｜私人财经情报站</p>\n<p>自动抓取全球财经新闻、X、Reddit 等信息源，过滤重复消息，追踪美联储、AI 巨头、加密市场、地缘冲突。</p>\n<p>每天睡醒直接看整理好的中文交易情报。</p>\n<p>https://t.co/mZTwkDYeZa</p>\n<p>6、TradingAgents｜私人 AI 投委会</p>\n<p>让多个 AI 分别担任基本面分析师、技术分析师、交易员和风险经理，还有专门的多空双方互相辩论。</p>\n<p>每次准备重仓之前，让 AI 先找出十个反对你买入的理由。</p>\n<p>https://t.co/eMkZ6GQrXx</p>\n<p>7、AKShare｜免费金融数据库</p>\n<p>覆盖 A 股、期货、基金、债券、宏观经济等数据。</p>\n<p>想知道过去10年，每次大盘暴跌超过3%后抄底的胜率，直接让 AI 调取历史数据计算。</p>\n<p>https://t.co/HwMsOeW7G6</p>\n<p>我自己也在搭建 AI 自动交易系统，如果你跟我一样主要交易加密货币和美股，优先研究前三个就够了。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/oragnes/status/2136996608437027160\" target=\"_blank\" rel=\"noopener\">https://x.com/oragnes/status/2136996608437027160</a> ｜ 互动数据：4 赞 · 0 转发 · 10 书签 · 6 评论</p>"
   }
 ]
