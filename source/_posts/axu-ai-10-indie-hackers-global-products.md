@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/axu_ai/status/2133776895707922803
 original_title: "想独立开发出海、靠网站和产品赚美刀的，关注这 10 位实战者"
 canonical_original: true
+audio: /uploads/axu-ai-10-indie-hackers-global-products/audio.mp3
+audio_mode: podcast
+audio_duration: "06:15"
 ---
 想独立开发出海、靠网站和产品赚美刀的，关注一下这 10 位实战者。他们有个共同点：不只晒结果，还持续把过程写成长文复盘。  
 
