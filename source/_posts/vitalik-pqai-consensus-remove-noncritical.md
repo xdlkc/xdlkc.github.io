@@ -11,6 +11,9 @@ tags:
   - "Vitalik Buterin"
 categories:
   - 翻译
+audio: /uploads/vitalik-pqai-consensus-remove-noncritical/audio.mp3
+audio_mode: podcast
+audio_duration: "07:26"
 ---
 中文翻译｜原作者 [vitalik.eth](https://x.com/VitalikButerin)
 

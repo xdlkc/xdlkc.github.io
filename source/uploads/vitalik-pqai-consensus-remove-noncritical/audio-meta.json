@@ -1,0 +1,20 @@
+{
+  "slug": "vitalik-pqai-consensus-remove-noncritical",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2227,
+  "chunks": 1,
+  "duration_ms": 446220,
+  "duration": "07:26",
+  "cache_hash": "30c323bfafefe17f",
+  "highlights": [
+    "PQ聚合替换困境：BLS聚合不具备抗量子安全性，leanVM STARK聚合又难以及时成熟，直接改用哈希签名会令每区块激增至约64 MB。",
+    "Orbit简化重启：共识层重启2024年的单槽最终性构想并削减复杂度，以高额质押者逐块见证和其余验证者随机见证替代全体逐块签名。",
+    "高额质押锚定终局：余额达到2048 ETH或动态选取前4000至8000名的验证者每块见证，保留奖励与罚没能力，经济最终性仅由该组承担。",
+    "抽样参与压低开销：低额验证者仅随机入选时见证，仍获近似奖励且可被罚没；按8000人、每槽约256人估算，区块签名量约500 kB。",
+    "安全冗余换上线速度：接受经济最终性覆盖缩小的取舍，以现有远超需求的经济安全为缓冲，推动共识层与执行层同步或更早达到PQAI，规范定稿与devnet已启动。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
