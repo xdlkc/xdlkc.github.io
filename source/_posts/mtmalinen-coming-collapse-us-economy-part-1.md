@@ -10,6 +10,9 @@ tags:
   - "宏观"
 categories:
   - 翻译
+audio: /uploads/mtmalinen-coming-collapse-us-economy-part-1/audio.mp3
+audio_mode: podcast
+audio_duration: "06:20"
 ---
 中文翻译｜原作者 [Tuomas Malinen](https://x.com/mtmalinen)
 
