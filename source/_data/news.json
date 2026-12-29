@@ -1,5 +1,37 @@
 [
   {
+    "id": "x-hot-20261229-2137862158939504991",
+    "title": "多 Agent 并行工作流走红：单终端搭建「Agentic Farm」的 7 款核心工具栈",
+    "originalTitle": "Stop running AI agents one at a time. Build an Agentic Farm where multiple agents work in parallel from a single terminal.",
+    "author": "@SagarGaonkar23 (Sagar)",
+    "summary": "开发者 Sagar 提出不要再逐个运行 AI 智能体，而是用单终端并行调度多个 Agent 组成「Agentic Farm」，并给出 7 件套组合：Codex Subagents、Claude Code Teams、Grok API、OpenAI Agents API、Worktrunk、E2B 与 Mem0，覆盖并行编码、Git 隔离、沙箱执行与持久记忆。",
+    "url": "https://x.com/SagarGaonkar23/status/2137862158939504991",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:43:52.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "Agent 智能体",
+      "AI 编程工具",
+      "工程实践"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI Agent",
+      "Codex",
+      "Claude Code",
+      "工程实践"
+    ],
+    "context": "AI 编程正从单会话交互转向多智能体并行编排，Git worktree 隔离、云端沙箱与持久记忆成为标配基础设施。",
+    "contentHtml": "<p>针对单线程跑 AI 编码助手效率见顶的问题，开发者 Sagar 总结了一套在单个终端内并行运行多智能体的「Agentic Farm」架构方案，获得高转发与高收藏。</p>\n<p>这套 7 工具组合分工明确：Codex Subagents 负责并行编码与调研，Claude Code Teams 负责多智能体协作，Grok API 做实时检索与热点追踪，OpenAI Agents API 管云端编排，再配合 Worktrunk 做 Git worktree 隔离、E2B 提供安全沙箱、Mem0 提供持久记忆。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@SagarGaonkar23（Sagar） · 2026-12-29 18:43（北京时间）</p>\n<p>Stop running AI agents one at a time. Build an Agentic Farm where multiple agents work in parallel from a single terminal.</p>\n<p>7 tools to build the stack:</p>\n<p>1. Codex Subagents – Parallel coding and research.</p>\n<p>2. Claude Code Teams – Multi-agent collaboration.</p>\n<p>3. Grok API – Real-time research and trend monitoring.</p>\n<p>4. OpenAI Agents API – Cloud orchestration.</p>\n<p>5. Worktrunk – Isolated Git worktrees.</p>\n<p>6. E2B – Secure execution environments.</p>\n<p>7. Mem0 – Persistent agent memory.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/SagarGaonkar23/status/2137862158939504991\" target=\"_blank\" rel=\"noopener\">https://x.com/SagarGaonkar23/status/2137862158939504991</a> ｜ 互动数据：37 赞 / 23 转发 / 11 书签 / 136 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-eastmoney-724-68c75e23",
     "title": "单抗类生物药首次全国集采开标：8个品种全部采购成功，临床主流产品普遍中选",
     "originalTitle": "单抗类生物药首次全国集采 临床主流产品普遍中选",
@@ -129,6 +161,38 @@
       "复牌"
     ],
     "context": "发行股份收购构成重大资产重组，复牌首日股价反应及后续重组进展值得关注。"
+  },
+  {
+    "id": "x-hot-20261229-2137859261916963083",
+    "title": "黄仁勋详解英伟达前沿模型布局：除语言外已居前沿，借 Nemotron 4 开放基座联合生态反攻",
+    "originalTitle": "Everyone thinks Jensen Huang is coming for OpenAI and Anthropic. What he actually said is a lot more interesting.",
+    "author": "@vorpal_0 (vorpal)",
+    "summary": "黄仁勋在 No Priors 播客表示，英伟达要做前沿 AI 模型公司，且除语言外在物理 AI（Cosmos）、人形机器人（GR00T）、自动驾驶（Alpamayo）和生物医药（BioNeMo）均已处于前沿。语言方向则通过 2027 年初推出的开放基座 Nemotron 4 赋能 Mistral、Perplexity、Cognition 等伙伴，而非亲自下场做 ChatGPT。",
+    "url": "https://x.com/vorpal_0/status/2137859261916963083",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:32:22.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "AI 研究",
+      "模型发布"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "英伟达",
+      "黄仁勋",
+      "Nemotron",
+      "开源模型"
+    ],
+    "context": "英伟达正把开源基座模型变成算力之外的第二层生态护城河，避免与头部闭源客户正面冲突的同时绑定腰部模型阵营。",
+    "contentHtml": "<p>针对外界关于「英伟达要直接正面硬刚 OpenAI 和 Anthropic」的解读，分析帖还原了黄仁勋在 No Priors 播客中的真实表态：他直言除语言模型外，英伟达已在物理 AI（Cosmos）、人形机器人（GR00T）、自动驾驶（Alpamayo）和生物（BioNeMo）四个方向做到前沿。</p>\n<p>在语言领域，英伟达的打法不是再造一个通用聊天机器人，而是把训练好的开放基座 Nemotron 4 交给 Mistral、Perplexity、Cognition 等合作伙伴微调落地（Mistral 5 已基于 Nemotron 4 构建）。通过「算力芯片 + 开放基座」组合，英伟达让整个合作联盟替自己参与模型竞争，首个 Nemotron 4 模型预计 2027 年初发布。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@vorpal_0（vorpal） · 2026-12-29 18:32（北京时间）</p>\n<p>Everyone thinks Jensen Huang is coming for OpenAI and Anthropic. What he actually said is a lot more interesting.</p>\n<p>On the No Priors podcast, he said &quot;Nvidia's gonna be a frontier AI model company.&quot; Then he made an even bolder claim:</p>\n<p>&quot;With the exception of language, we are the frontier.&quot;</p>\n<p>Nvidia already builds open models in five areas:</p>\n<p>&gt; Cosmos for physical AI</p>\n<p>&gt; GR00T for humanoid robots</p>\n<p>&gt; Alpamayo for self-driving</p>\n<p>&gt; BioNeMo for biology</p>\n<p>&gt; Nemotron for language, the one area where he admits Nvidia is behind</p>\n<p>Here's the part the headline leaves out. Jensen isn't trying to build another ChatGPT. He expects OpenAI, Anthropic, Gemini and Grok to stay strong at general-purpose AI.</p>\n<p>Instead, Nvidia trains the base model and hands it to partners like Mistral, Perplexity and Cognition, who fine-tune it for their own work. Mistral 5 is already built on top of Nemotron 4, which Jensen says will put Nvidia &quot;very close to the frontier.&quot;</p>\n<p>Think about what that means. Nvidia doesn't have to beat every AI lab itself. It can supply the chips and the open base model, then let a whole coalition of companies do the competing for it.</p>\n<p>The first Nemotron 4 model is due in early 2027.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/vorpal_0/status/2137859261916963083\" target=\"_blank\" rel=\"noopener\">https://x.com/vorpal_0/status/2137859261916963083</a> ｜ 互动数据：13 赞 / 0 转发 / 1 书签 / 282 浏览</p>"
   },
   {
     "id": "aihot-20261229-bloomberg-markets-1d4185bf",
@@ -269,6 +333,38 @@
     "author": "新华社"
   },
   {
+    "id": "x-hot-20261229-2137855556123754722",
+    "title": "花叔实测「Vibe 物理世界」：零硬件基础用 Agent 调嘉立创 EDA CLI 画电路板并打样",
+    "originalTitle": "是时候，用Vibe Coding改造物理世界了！",
+    "author": "@AlchainHust (花叔)",
+    "summary": "博主花叔分享用 AI Agent 结合开源项目 easyeda-cli-skill 与嘉立创 EDA 命令行接口，零电路基础做出监控多 Agent 状态的硬件外设，并把梵高、莫奈等名画生成可直接下单打样的 PCB 电路板文件。整套流程已打包成 Skill，把 Vibe Coding 从网页软件延伸到真实硬件制造。",
+    "url": "https://x.com/AlchainHust/status/2137855556123754722",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:17:38.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI 编程工具",
+      "AI应用与Agent",
+      "工程实践"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Vibe Coding",
+      "嘉立创EDA",
+      "AI硬件",
+      "Agent"
+    ],
+    "context": "当专业工业软件开放 CLI 后，AI Agent 不仅能写网页和脚本，也开始打通 PCB 设计与柔性制造的物理链路。",
+    "contentHtml": "<p>不会写代码也不会画电路板的创作者花叔，利用嘉立创 EDA 开放的 CLI 接口和开源 easyeda-cli-skill，直接让 AI Agent 完成选元件、画原理图、连线、检查到导出工厂打样文件的全流程。</p>\n<p>他不仅做出了用来监控四五个并行 Agent 窗口状态、支持按键跳转和语音交互的桌面外设，还把梵高、莫奈、雷诺阿等四幅名画生成了可直接下单打样的 PCB 电路板，并将这套做法封装为 Skill，标志着自然语言驱动正从软件开发向实体硬件打样延伸。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@AlchainHust（花叔） · 2026-12-29 18:17（北京时间）</p>\n<p>[Article: 是时候，用Vibe Coding改造物理世界了！]</p>\n<p>最近我有个新思路，在玩一些你乍看起来可能有些奇怪的东西，我称之为：Vibe物理世界。</p>\n<p>前几天我让agent把梵高、莫奈、雷诺阿的四幅名画，画成了电路板，然后发到了X上：</p>\n<p>没想到很多人感兴趣，有人说我这是把电路板干成了艺术，有人问打一块大概多少钱，还有好几个人直接在下面蹲教程。</p>\n<p>那就写！！！</p>\n<p>不过得先说一句，这里面的专业知识，我是真的一点都没有。我既不会写代码，更不会画电路，高中学过的关于电路的物理知识也基本都还给老师了，图纸摆在我面前我也看不懂。</p>\n<p>不过呢，AI时代，确实没什么不懂能挡得住一个想自己玩点东西的人。我去年在即刻上立过这么一个flag👇</p>\n<p>所以到了年末，感觉是时候去整点不一样的活了，于是我就去找了找，像我这样什么都不懂的人，想做点硬件，到底应该从哪儿入手。</p>\n<p>然后发现了一个很神奇的开源项目：easyeda-cli-skill。</p>\n<p>我查了查，这个skill背后是一家叫嘉立创的公司，在硬件圈挺出名的，可能平时玩AI的同学可能没那么了解。他们20年前从华强北的柜台起家，传统上就是帮人做电路板的，你把图纸传过去，它把板子做好寄给你。后来它还卖元件，帮你把元件焊到板子上，连3D打印的外壳都能做（顺便提一句，他们现在已经是个市值千亿的A股上市公司了）。</p>\n<p>嘉立创EDA就是他们自己做的电路板（也叫PCB）设计软件，个人用不要钱，在里面把板子画好，就能接着去下单。</p>\n<p>也就是说，画完了该交给谁、怎么变成真的板子，这些我不懂的，但是反正你交给这个产品就可以了。于是...我们只剩下画图这一步不会了。</p>\n<p>没想到，嘉立创EDA前阵子还开放了CLI！！</p>\n<p>顺便说一句，CLI就是一个命令行入口，可以理解为是专门给agent用的软件接口。以前画板子的人需要用鼠标一点一点画，有了它，agent就能自己在软件里选元件、画图、连线、做检查，最后把工厂要的文件也导出来。</p>\n<p>画电路我不会，但是让agent干活我会啊！我用平时vibe coding的方式告诉它想要什么，它就自己去操作嘉立创EDA。</p>\n<p>我先给自己整了个Vibe Coding外设：</p>\n<p>我经常同时开着四五个agent窗口，它们干着干着常常会停下来等我点同意，所以我就想要这么一块小板子，一个灯负责展示一个窗口的状态，哪个需要我关注和决策了，对应的灯就变黄。按一下跳过去，如果长按的话就表示同意。旁边那颗键按住了，还能直接跟它说话。</p>\n<p>开头那四幅画，也是让agent用嘉立创EDA CLI这么玩出来的。四块板子的制板文件都已经导出来了，拿着就能去嘉立创的官网下单，开头那张图里摆在桌上的样子，是我让AI先模拟出来看看的。</p>\n<p>玩着玩着就发现，这个玩法的可能性，比我想的大太多了。以前我Vibe出来的网页、App、小游戏，再怎么好玩，也都在屏幕里面待着。现在，我们居然可以靠说话，去造现实世界里的硬件了！！！</p>\n<p>整套做法我也做成了一个Skill，你装上以后，跟它说想要什么就行。</p>\n<p>先说说电路板是个啥</p>\n<p>我自己也是最近专门为了做东西，好好研究了研究。</p>\n<p>其实你可以理解为，你身边那些会亮、会响、能按的小东西，台灯、门铃、遥控器，拆开来里面基本都有一块电路板，灯、按键、芯片都焊在上面。</p>\n<p>这些你知道个大概就够了，画的事交给agent。Vibe Coding加上嘉立创EDA CLI，就能做出你想要的硬件，你要做的事，跟平时让AI写个网页没什么两样，一共就三步。</p>\n<p>第一步，装好两样东西</p>\n<p>一个是嘉立创EDA专业版，去https://lceda.cn/page/download下载最新版的桌面客户端，Windows、macOS、Linux都有。CLI已经在里面了，不登录也能画。</p>\n<p>另一个是两个Skill，把下面这句话发给你的Claude Code、Codex、Workbuddy等agent就好了（模型尽量选强一点的）：</p>\n<p>帮我装两个Skill：https://github.com/easyeda/easyeda-cli-skill 和 https://github.com/alchaincyf/huashu-hardware ，装好以后跑一下第一个Skill自带的检测脚本，告诉我找到的嘉立创EDA是什么版本。</p>\n<p>第一个是嘉立创EDA出的，选元件、画板子、连线、导文件都靠它。第二个是我自己做的，从挑外观、配外壳，到先在电脑里玩一遍、最后怎么下单，它都能给你提供一步步的指导，把一幅画变成电路板它也会。</p>\n<p>第二步，说清楚你想要什么</p>\n<p>就拿开头那个外设来说，我最早发给Claude Code的话，要紧的是这些：</p>\n<p>帮我做一块放在键盘旁边的小板子：USB-C插电脑；上面四个灯，一个窗口一个，在干活亮绿灯，等我点头亮黄灯；再来一个真的机械键盘按键，按下去就是「同意」。我不会画电路，也看不懂原理图，元件你来选，要嘉立创能买到、能贴的。画完给我看3D图，把你自己拿不准的地方列出来。先不要下单。</p>\n<p>里面没有一句在教它电路该怎么画，我只讲了三件事：</p>\n<p>1、它放在哪，插电还是用电池；</p>\n<p>2、我怎么用它，按一下会发生什么；</p>\n<p>3、我想看到什么，几个灯，什么时候亮什么颜色。</p>\n<p>不过有两个小细节我建议你也可以关注下，一句是「要嘉立创能买到、能贴的」，这样做出来的电路板元件都有货，工厂还能帮你焊好。另一句是「把你自己拿不准的地方列出来」，图纸我反正看不懂，但它自己哪里没把握，用大白话说出来，我就能接着问。</p>\n<p>发出去以后，它会先问你几个问题，再给你三个外观挑，挑完就可以看着它用嘉立创EDA CLI干活了。先选元件，再画原理图，也就是谁跟谁连在一起，然后把元件一个个摆到板子上，拉好线。</p>\n<p>我那块板子的第一版，31个元件，两百多段线，它12分27秒就画好了！</p>\n<p>后来又加了「说话」键和一个旋钮，就成了开头那一块。</p>\n<p>要是你不知道怎么描述，给它一张图也行。左边这张云朵草图，上面写着六颗暖黄的灯、天黑自己亮，22分钟以后，它就变成了右边这块板子！</p>\n<p>第三步，先玩一遍，再下单</p>\n<p>你可能会有个好奇，这么Vibe Coding出来的电路板真的能用，真没问题吗？其实就像开发软件还需要测试流程一样，除了相信模型能力强，你还需要一些类似测试的机制去保证你做出来的东西可用。</p>\n<p>所以在下单让电路板真实生产出来之前还有两道关。板子画完，嘉立创EDA会先自己查一遍，有没有短路的、漏接的。</p>\n<p>然后，你自己也可以先在电脑里玩一遍。</p>\n<p>Skill会照着画好的板子配一个能3D打印的外壳，再把板子、外壳和程序一起放进一个网页。东西还没做出来，你就能先在屏幕上按着玩。</p>\n<p>而且网页里跑的，就是以后要装进芯片的那份程序，灯怎么亮、按下去有什么反应，哪里不喜欢就直接跟它说。</p>\n<p>玩满意了，它会给你一页下单说明，板子选什么颜色、哪些元件让工厂帮你焊，都写好了。做板子、买元件、焊接，在嘉立创都能接着下单，CLI还能替你把下单页面准备好，外壳拿去3D打印就行。从里面的板子到外面的壳，都能真的拿到手，你Vibe出来的是一整个自己想要的硬件！</p>\n<p>然后呢，大概要花多少钱？</p>\n<p>这个就看你用了哪些元件，页面上会算给你看，板子一次最少做5块，像我这块，5块光板53.65元，不含运费。长宽10厘米以内的，板子这部分还能用嘉立创的免费打样券（打样就是先做几块出来试试），注册了就能领，用嘉立创EDA画的板子有专用的券，入口：https://jlc.com/coupons</p>\n<p>板子到手以后，带程序的还差最后一步，像我这块，按住一颗小按键再插上电脑，电脑里会多出来一个像U盘一样的盘，照着说明分两次把文件拖进去就行。第一块建议先做插USB的，别急着上电池，会简单很多。</p>\n<p>想看更细的步骤，可以翻翻这两个：</p>\n<p>教程：https://oshwhub.com/article/article_lbarnkya</p>\n<p>CLI文档：https://prodocs.lceda.cn/cn/api/guide/cli.html</p>\n<p>我们还能做点什么</p>\n<p>做完第一块我就停不下来了，又让它用嘉立创EDA试了20个别的点子。从零画一块，快的15分钟出头，慢的大概40分钟，加上前后几块，就攒出来这么一堆！</p>\n<p>有番茄钟，有插在花盆里提醒浇水的，有挂在书房门外的「开会中」灯牌，还有想拿来跟AI说话的小盒子。</p>\n<p>我还给自己的项目做了周边。比如女娲，我的一个开源项目，专门用来把一个人的思考方式做成Skill，我把它做成了一个能挂在包上的挂件，外面一圈放了八个人，费曼、芒格、乔布斯都在上面。</p>\n<p>拿手机碰一下，灯就绕着他们转起来，越转越慢，停在谁那里，手机就打开谁的Skill。下次再碰，又换一个人～</p>\n<p>而且它没有电池！电是从手机借的，手机碰上来的时候会往外放一点点能量，刚好够让这几颗小灯转起来。</p>\n<p>还有小猫补光灯，两年前我用Cursor做的那个App，把手机屏幕变成一整片颜色，自拍的时候拿来补光。这回我想着干脆做个实体硬件当周边好了，39颗灯围成一圈，夹在手机边上，按一下爪子换一种颜色。</p>\n<p>你要是本来就懂硬件，它交出来的就是一份正常的嘉立创EDA工程，哪里不顺眼，打开就能接着改，女娲那块打开是这样的：</p>\n<p>立创开发板团队的一位工程师，就让AI用嘉立创EDA CLI画了块板子，把一块屏幕变成了电脑副屏，实物做出来了，还开源了，地址：https://oshwhub.com/li-chuang-kai-fa-ban/project_tboybngb</p>\n<p>IMGSLOT12</p>\n<p>你要是在公司里做产品或者运营，也可以拿自己产品的logo试试看，做一批能发给用户、发给同事的小周边。</p>\n<p>电路板甚至还能拿来画画！！</p>\n<p>不过我自己最想先拿到手的，其实还是开头那几幅画。单纯就是美～我都已经迫不及待想回国把它们做出来了。</p>\n<p>所以，电路板怎么还能拿来画画呢？因为一块板子本来就是一层一层叠出来的，底色是一层油墨，白线是印上去的，金色的地方是露出来的铜箔，上面再镀一层薄薄的金，这道工艺叫「沉金」。</p>\n<p>下面这张动图，用的就是开头那幅金发女孩的制板文件，你看，把白色那一层关掉，她的脸和裙子都没了，头发还在，也就是说，她是真的有一头金发哈哈哈。</p>\n<p>IMGSLOT13</p>\n<p>开头那四幅是这么来的。</p>\n<p>我自己很喜欢逛美术馆，前几天在X上看到有人晒自己收到的礼物，一块画着葛饰北斋《神奈川冲浪里》的电路板，浪尖上飞出去的小水珠，居然就是板子上的小孔，我马上就把帖子丢给了Codex：</p>\n<p>这个很有意思！我们能不能用电路板做别的名画？梵高或者莫奈、雷诺阿的画，我们试试效果！</p>\n<p>Agent直接给我出了好几个选择让我挑，挑完之后它自己找到了对应的画作文件！</p>\n<p>现在绝大多数好一些的模型都有图像理解的能力，都可以阅读原画，然后用嘉立创EDA CLI一笔一笔画到板子上，哪里用金色，哪里用白色，也都是它自己定的。</p>\n<p>你要是也想玩，一句话就够了，喜欢哪幅画，直接跟它说名字就行。</p>\n<p>X上还有人问，能不能加上灯效？我回了句当然，转头就让agent把《星月夜》又画了一块新的，做出来以后，白天是这样的：</p>\n<p>IMGSLOT14</p>\n<p>天黑了插上USB，月亮、星星，还有村子里那些小窗户，就都会亮起来！！</p>\n<p>IMGSLOT15</p>\n<p>所以亮不亮灯，两种都能做。不亮的就是一块板子，连电都不用通，摆着就很好看。要亮的，画的背后会再叠一块灯板，像这块《星月夜》，上面有23颗小灯，都可以在设计的时候规划好，到时候丢给嘉立创焊好就可以了。</p>\n<p>至于打一块大概多少钱，我当时看完那四幅画的效果图，紧接着问的就是「确定都可以做出来对吧？并且可以直接购买？」，它就真的去嘉立创的下单页试算了一遍，一次最少做5块板子，一块大概40元左右，像《小艾琳》，选哑黑色、沉金，5块板子一共185.88元（不含运费和木座）。会亮的要多做一块灯板，再让嘉立创把灯焊上，价格会再稍高点。板子到手，配个小底座就能摆上了。</p>\n<p>以及，下次你跟朋友去逛美术馆，可以偷偷关注下他在哪幅画前面站得最久。等他过生日的时候，送他一块电路板～</p>\n<p>画画也就是我刚好玩到的一个，用电路板改造物理世界，可能还有好多创造性的玩法，都可以慢慢去摸索。</p>\n<p>你想做个什么</p>\n<p>哦对了，嘉立创EDA最近还在办一个AI驱动硬件开发工具生态热身赛，你要是想从零做一个帮AI画板子的Agent、Skill或者小工具，可以报名试试。奖池超过百万，做完就有奖，报名和提交都到2027年2月12日，入口：https://oshwhub.com/activities/ai-hardware-tool-ecosystem</p>\n<p>IMGSLOT16</p>\n<p>我之前vibe coding做网站做app的时候，提过一个我个人的观点。我一般开发前也不做调研，不考虑别的用户，常常是纯粹为自己的体验做优化。</p>\n<p>做软件可以这么任性，但硬件以前不行，就为了一颗只有自己会用的小设备，去学电路、学画板，怎么想都不划算。所以这次最让我兴奋的其实是这个，哪怕全世界只有我一个人需要一颗「同意」键，它现在也可以被做出来。</p>\n<p>至于去年立的那个flag，拖到年底，总算是没有完全食言...这些图纸现在都躺在我的文件夹里，就等我下单，把它们变成桌上真的东西了。</p>\n<p>你最想做个什么样的小硬件，欢迎在评论区聊聊？要是觉得这篇对你有点用，也欢迎点赞、收藏、转发～</p>\n<p>是时候，用Vibe Coding改造物理世界了！</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/AlchainHust/status/2137855556123754722\" target=\"_blank\" rel=\"noopener\">https://x.com/AlchainHust/status/2137855556123754722</a> ｜ 互动数据：4 赞 / 0 转发 / 8 书签 / 916 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-the-decoder-45038ed0",
     "title": "微软测试表明：去掉“主管”的 AI 编程智能体表现更好、成本更低",
     "originalTitle": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
@@ -303,6 +399,132 @@
     "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg\" alt=\"Image description\"></p><p><span>Zhang et al.</span>\n\t\t\t\t\t</p><p><strong>In Microsoft's tests, AI agents performed better on large coding projects when they could decide for themselves how many teammates they needed and who did what. Any agent could recruit another to fill a gap, and none was in charge.</strong></p><p>When Microsoft researchers asked AI agents to recreate the video tool FFmpeg, one agent pointed out that the program was missing the code it needed to produce video. Nobody volunteered to write it. On another team, the lead agent failed to assign anyone to write the missing audio code, even after a teammate flagged the problem.</p><p>\n\t\t\t\t\t\t<span>THE DECODER+</span>\n\t\t</p><h2>Keep reading with THE&nbsp;DECODER+</h2><ul>\n\t\t\t\t\t\t\t\t\t<li><span>Finish this article and get full access to the Plus archive</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>No banner ads</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>Six issues of Frontier Radar a year</span></li>\n\t\t\t\t\t\t\t</ul><p>See all benefits</p><ul>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Use Ask AI to explore different perspectives and get answers about any article</span></li>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Join the discussion in the comments</span></li>\n\t\t\t\t\t\t\t\t\t</ul><p><a href=\"https://the-decoder.com/subscription/#article=44936\">Compare plans and see FAQs →</a></p><p>Prices are in USD before tax. You may be charged in your local currency.</p><p>\n\t\t\t<span>Already a subscriber? <a href=\"https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest%2F\">Sign in</a></span>\n\t\t\t\t\t\t\t<a href=\"https://the-decoder.com/\">Back to the homepage</a>\n\t\t\t\t\t</p>"
   },
   {
+    "id": "x-hot-20261229-2137855106112803235",
+    "title": "哈萨克斯坦启动首个国家级战略加密货币挖矿项目，部分产出比特币将纳入国家储备",
+    "originalTitle": "JUST IN: Kazakhstan launches its first strategic crypto mining project.",
+    "author": "@CryptooIndia (Crypto India)",
+    "summary": "哈萨克斯坦正式启动首个国家级战略加密货币挖矿项目，挖矿产出的部分比特币将直接划入国家加密资产储备，成为中亚主权层面将算力产出与国家比特币储备结合的新动作。",
+    "url": "https://x.com/CryptooIndia/status/2137855106112803235",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:15:51.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "政策监管",
+      "全球市场"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "哈萨克斯坦",
+      "比特币储备",
+      "加密挖矿"
+    ],
+    "context": "继多国讨论主权加密储备后，具备能源与算力基础的国家开始尝试以「国家挖矿留成」的低摩擦路径建立 BTC 储备。",
+    "contentHtml": "<p>哈萨克斯坦宣布启动国内首个国家级战略加密货币挖矿项目，并明确将部分挖矿产出的比特币直接划入国家加密资产储备。</p>\n<p>作为全球重要算力聚集地之一，哈萨克斯坦此举从单纯的矿场监管与电力创收，进一步迈向主权级别的比特币储备积累。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-29 18:15（北京时间）</p>\n<p>JUST IN: 🇰🇿 Kazakhstan launches its first strategic crypto mining project.</p>\n<p>A share of mined Bitcoin will go into the state crypto reserve. https://t.co/FWwSlWeuda</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2137855106112803235\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2137855106112803235</a> ｜ 互动数据：19 赞 / 0 转发 / 1 书签 / 3908 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137852947480621255",
+    "title": "Anthropic 回应 Claude 桌面端反欺诈测试争议：宣布移除功能并删除已收集数据",
+    "originalTitle": "在Claude Desktop开展的反欺诈检测测试引起社区热议后，Anthropic今日宣布移除这项测试",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "Claude Desktop 反欺诈检测测试引发隐私争议后，Anthropic 宣布正式移除该测试，称仅波及不到 10% 用户，并正在删除已收集数据。官方同时承认 iOS 和 Android 客户端也包含类似代码，采集范围涉及设备身份、硬件配置、系统安全状态、网络环境与地理区域。",
+    "url": "https://x.com/fxtrader/status/2137852947480621255",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:07:16.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "大模型",
+      "政策监管"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "隐私安全"
+    ],
+    "context": "AI 桌面客户端拥有更高的本地系统权限，反滥用风控与用户隐私边界的冲突正成为大模型厂商的新考验。",
+    "contentHtml": "<p>在 Claude Desktop 反欺诈检测机制引发开发者社区强烈反弹后，Anthropic 宣布移除这项测试，并表示影响面不到 10% 的用户，目前正在清理并删除测试期间收集的数据。</p>\n<p>值得关注的是，除桌面端外，Claude 的 iOS 和 Android 手机客户端也包含类似测试代码；官方承认采集项涵盖设备身份、硬件配置、系统安全状态、网络环境、地理区域及设备管理状态等信息。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-29 18:07（北京时间）</p>\n<p>在Claude Desktop开展的反欺诈检测测试引起社区热议后，Anthropic今日宣布移除这项测试，并表示只影响不到10%的用户，并正在删除在此过程中收集的数据。</p>\n<p>iOS和Android手机端应用也包含与类似测试相关的代码。</p>\n<p>官方承认，测试收集了设备身份、硬件配置、系统安全状态、网络环境、地理区域及设备管理状态等信息。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2137852947480621255\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2137852947480621255</a> ｜ 互动数据：20 赞 / 0 转发 / 2 书签 / 7972 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137852791217688871",
+    "title": "刘强东启动京东「涅槃计划」：建 80 个机器人产业基地，帮一线员工转岗保就业",
+    "originalTitle": "刘强东启动“涅槃计划”，在AI、机器人浪潮中尽最大努力保住员工岗位",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "京东集团 CEO 许冉透露，刘强东今年在京东内部启动「涅槃计划」，目标是在 AI 与机器人替代浪潮下尽可能保住一线员工岗位。京东已在全国签约超 120 所学校分批培训员工，并计划落地 80 个机器人产业基地与 10 个培训认证中心，帮助员工转向机器人维修等新技能。",
+    "url": "https://x.com/fxtrader/status/2137852791217688871",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:06:39.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "智能体",
+      "国内财经",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "京东",
+      "刘强东",
+      "机器人",
+      "AI就业"
+    ],
+    "context": "头部互联网与物流平台开始系统性推进一线人力的机器人维保转岗，为国内自动化替代提供了就业缓冲样本。",
+    "contentHtml": "<p>京东集团 CEO 许冉披露，创始人刘强东今年在公司内部启动了「涅槃计划」，核心是在 AI 和机器人加速落地的背景下，尽最大努力保住京东一线员工的就业岗位。</p>\n<p>配套落地方面，京东已在全国签约超过 120 所院校分批开展新技能培训，并规划建设 80 个机器人产业基地和 10 个培训认证中心，引导一线物流与运营人员转型学习机器人维修等岗位技能。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-29 18:06（北京时间）</p>\n<p>刘强东启动“涅槃计划”，在AI、机器人浪潮中尽最大努力保住员工岗位</p>\n<p>京东集团CEO许冉表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”，根本目的是在AI、机器人的浪潮中，尽最大努力保住员工、尤其是一线员工的就业岗位。为此京东已在全国签约超过120所学校，计划分批对员工开展新技能培训，计划在全国建立80个机器人产业基地、10个培训认证中心，帮助一线员工学习机器人维修等新的技能。（一财）</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2137852791217688871\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2137852791217688871</a> ｜ 互动数据：26 赞 / 0 转发 / 4 书签 / 8091 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137852742232068200",
+    "title": "2026 年大模型年度盘点：从 1 月 DeepSeek R2/Qwen 3 到年底 GPT-6.3 Astra 与 Claude 5.6",
+    "originalTitle": "AI’s 2026 wrapped",
+    "author": "@ShawnCT_ (Shawn)",
+    "summary": "科技博主 Shawn 梳理 2026 年 1 至 12 月全球大模型关键发布节点：年初 DeepSeek R2 与 Qwen 3 开局，4 月开源模型爆发且 OpenAI 关停 Sora 网页端，11 月 DeepSeek V4.1 Flash 将价格打到每百万 token 0.02 美元且开源权重占比达 78%，年底以 GPT-6.3 Astra 与 Claude 5.6 收官。",
+    "url": "https://x.com/ShawnCT_/status/2137852742232068200",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:06:27.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "模型发布",
+      "AI 研究"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "2026年度盘点",
+      "DeepSeek",
+      "OpenAI",
+      "Claude"
+    ],
+    "context": "这份按月清单浓缩了 2026 年闭源迭代加速、开源占比攀升与推理成本断崖式下跌的三条主线。",
+    "contentHtml": "<p>岁末之际，博主 Shawn 按月梳理了 2026 年全年 AI 大模型演进时间线，从 1 月 DeepSeek R2 与 Qwen 3 亮相，到 2 月 Claude Opus 4.6 与 GPT-5.3-Codex 同日发布、3 月 GPT-5.4 Thinking 上线百万上下文，再到 4 月 Llama 4 与 Gemma 4 涌入开源生态、OpenAI 关停 Sora 网页端。</p>\n<p>下半年竞争进一步白热化：7 月 DeepSeek V4 Flash 击穿 API 价格底线，8–10 月多款旗舰与开源模型密集混战，11 月 DeepSeek V4.1 Flash 价格下探至每百万 token 0.02 美元，开源权重份额升至 78%，12 月圣诞前则迎来 GPT-6.3 Astra、GPT-Ada 与 Claude 5.6 压轴登场。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ShawnCT_（Shawn） · 2026-12-29 18:06（北京时间）</p>\n<p>AI’s 2026 wrapped:</p>\n<p>Jan: DeepSeek R2 &amp; Qwen 3 kick off the year</p>\n<p>Feb: Claude Opus 4.6 &amp; GPT-5.3-Codex drop the same day; Gemini 3.1 Pro follows</p>\n<p>Mar: GPT-5.4 Thinking arrives with 1M context</p>\n<p>Apr: Llama 4 &amp; Gemma 4 flood open source; OpenAI shuts down Sora web</p>\n<p>May: Claude 4.7 Sonnet &amp; o4-mini turbocharge vibe coding</p>\n<p>Jun: GPT-5.5 &amp; Grok 4.5 arrive with built-in reasoning sliders</p>\n<p>Jul: DeepSeek V4 Flash breaks the API price floor</p>\n<p>Aug: Claude Fable 5, GPT-5.6 Sol &amp; Grok 4.6 start a benchmark war</p>\n<p>Sep: Google drops Gemini 4 Argon; Meta Muse hits 2.8M downloads in 2 weeks</p>\n<p>Oct: Mistral Large 4, Haiku 5.5 &amp; Muse Spark Open join the chaos</p>\n<p>Nov: DeepSeek V4.1 Flash hits $0.02/M tokens; open weights take 78% share</p>\n<p>Dec: GPT-6.3 Astra, GPT-Ada &amp; Claude 5.6 drop before Christmas</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ShawnCT_/status/2137852742232068200\" target=\"_blank\" rel=\"noopener\">https://x.com/ShawnCT_/status/2137852742232068200</a> ｜ 互动数据：38 赞 / 7 转发 / 5 书签 / 9873 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-the-decoder-367af194",
     "title": "研究人员用普通英语让亚马逊健康 AI 自曝代码安全隐患，亚马逊称风险被夸大",
     "originalTitle": "Amazon's Health AI points out potential security flaws in its own code",
@@ -335,6 +557,69 @@
     ],
     "context": "事件表明仅用自然语言就可能诱导 AI 助手暴露内部实现细节，健康数据场景的模型安全值得持续关注。",
     "contentHtml": "<p><img width=\"2048\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" /></p>\n<p>        Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.</p>\n<p>The article <a href=\"https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/\">Amazon's Health AI points out potential security flaws in its own code</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137851128700346688",
+    "title": "Aave DAO 以 99.18% 赞成率批准动用约 6300 万美元清偿 Kelp 坏账，Strategy 圣诞周暂停买币转而回购优先股",
+    "originalTitle": "Aave approved up to $63 million for Kelp debt.",
+    "author": "@MessyVirgoCoin (Messy Virgo)",
+    "summary": "Aave DAO 投票以 99.18% 的高支持率批准动用最高 39,639 枚 ETH（约 6300 万美元），用于清理 4 月 Kelp DAO 攻击遗留坏账。同日市场快讯还披露，疑似单一持有者 16 天内兑付 103 枚 Casascius 实体比特币（合计 1,012 BTC），Strategy 圣诞周暂停购入 BTC 并斥资 2.426 亿美元回购 STRC 优先股。",
+    "url": "https://x.com/MessyVirgoCoin/status/2137851128700346688",
+    "source": "X",
+    "publishedAt": "2026-12-29T10:00:03.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "全球市场"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Aave",
+      "DeFi",
+      "比特币",
+      "Strategy"
+    ],
+    "context": "主流 DeFi 协议兜底坏账与财库公司调整资本配置节奏，反映年末加密市场在风险偏好收敛下更注重资产负债表稳健。",
+    "contentHtml": "<p>DeFi 龙头 Aave 治理投票正式通过，以 99.18% 的赞成率授权动用最高 39,639 枚 ETH（约合 6300 万美元），用于化解今年 4 月 Kelp DAO 漏洞事件留下的协议坏账。</p>\n<p>同帖还汇总了年末加密市场多项关键筹码动向：Galaxy Digital 研究主管披露疑似单一持有者在 16 天内赎回了 103 枚 Casascius 实体比特币（共 1,012 枚 BTC，约 4980 万美元）；Strategy 则在圣诞周暂停增持比特币，转而动用 2.426 亿美元回购 STRC 优先股，BTC 持仓维持在 855,000 枚不变。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MessyVirgoCoin（Messy Virgo） · 2026-12-29 18:00（北京时间）</p>\n<p>Aave approved up to $63 million for Kelp debt.</p>\n<p>Aave's DAO voted on Saturday to authorize up to 39,639 ETH, about $63 million, to help clear bad debt left by April's Kelp DAO exploit, and the proposal passed with 99.18% support. On December 29, Galaxy Digital research head Alex Thorn said a suspected single holder redeemed 103 Casascius physical bitcoins over 16 days, totaling 1,012 BTC worth about $49.8 million. On December 28, Strategy said it paused Bitcoin purchases during Christmas week and used $242.6 million to buy back STRC preferred shares, leaving its holdings unchanged at 855,000 BTC.</p>\n<p>Before the news, our gauge reads 45, and quantum security pressure, the Cuba strike risk, Bitcoin ETF flows, and Aave's Kelp debt vote pull it down to 20, so the mood turns Fearful. A treasury vote is not the same as fresh demand. Where would you put the needle today, 0 to 100?</p>\n<p>#MessyMood</p>\n<p>Data: 29 Dec, 11:00 ICT news, 12:01 ICT macro. Checked 29 Dec, 16:40 ICT · Not advice.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MessyVirgoCoin/status/2137851128700346688\" target=\"_blank\" rel=\"noopener\">https://x.com/MessyVirgoCoin/status/2137851128700346688</a> ｜ 互动数据：10 赞 / 9 转发 / 9 书签 / 111 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137850960336556480",
+    "title": "15 岁开发者维护 3 万星 GitHub 项目 Jailbreaks，覆盖 22 家 AI 厂商却因买不起 API 濒临停更",
+    "originalTitle": "15 岁，GitHub 3 万多 Star，研究了 22 家 AI 厂商的大模型，结果因为没钱买 API，项目快做不下去了",
+    "author": "@hodu382759 (Charlie)",
+    "summary": "博主 Charlie 发现 GitHub 斩获 3.09 万 Star 的大模型安全研究开源项目 Jailbreaks，作者竟是一名 15 岁少年。该仓库系统整理了海内外 22 家 AI 厂商的 68 份提示词与配置（含 Gemini、Claude、ChatGPT、DeepSeek、GLM、Kimi、通义千问等），近期因热心人赞助的 200 美元 OpenRouter 额度烧完而面临维护困境。",
+    "url": "https://x.com/hodu382759/status/2137850960336556480",
+    "source": "X",
+    "publishedAt": "2026-12-29T09:59:22.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI安全",
+      "大模型",
+      "工程实践"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "开源项目",
+      "GitHub",
+      "AI安全",
+      "提示词工程"
+    ],
+    "context": "个人开发者与青少年正成为大模型红队测试与安全研究的重要力量，但高昂的多模型 API 调用成本仍是开源社区的现实瓶颈。",
+    "contentHtml": "<p>开源社区热议 GitHub 上获得 30,900 颗 Star 的大模型越狱与安全研究仓库 Jailbreaks——其维护者自述仅 15 岁，长期依靠他人赞助的 200 美元 OpenRouter API 额度做测试，如今余额耗尽、项目快维系不下去了。</p>\n<p>该项目覆盖 Gemini、Claude、ChatGPT、Grok、Mistral、英伟达 Nemotron 及国内 DeepSeek、智谱 GLM、Kimi、通义千问等共 22 家厂商的 68 份提示词与配置，按模型版本分类且规范标注安全撤回记录，对提示词工程与大模型安全研究具有较高参考价值。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@hodu382759（Charlie） · 2026-12-29 17:59（北京时间）</p>\n<p>15 岁，GitHub 3 万多 Star，研究了 22 家 AI 厂商的大模型，结果因为没钱买 API，项目快做不下去了😭</p>\n<p>刚发现一个叫 Jailbreaks 的开源项目，堪称大模型界的「破甲大全」。</p>\n<p>本来只是想进去看看收录了哪些模型，结果翻到 README 的求赞助区域，直接给我看沉默了。</p>\n<p>作者自述自己今年才 15 岁，根本负担不起 OpenRouter 的 API 调用费用。</p>\n<p>之前有位好心人赞助了他 200 美元的 API 额度，靠着这笔钱才一直研究和维护到现在。</p>\n<p>结果最近这 200 美元也烧完了🤣</p>\n<p>再看看他的项目数据</p>\n<p>⭐ 30,900 Star</p>\n<p>🏢 22 家 AI 模型服务商</p>\n<p>📂 68 份提示词及配置</p>\n<p>🎬 甚至还有自己的 YouTube 演示频道</p>\n<p>收录范围也相当夸张。</p>\n<p>海外的 Gemini、Claude、ChatGPT、Grok、Gemma、Mistral、NVIDIA Nemotron。</p>\n<p>国内的 DeepSeek、智谱 GLM、Kimi、通义千问。</p>\n<p>甚至连一些相对冷门的模型都有涉及。</p>\n<p>更让我意外的是，这个仓库的维护方式还挺专业。</p>\n<p>从系统提示词、角色设定、Agent 工作区规则，到本地模型配置文件，都按照不同模型和版本进行了分类整理。</p>\n<p>遇到安全问题还会专门标注撤回，保留相关记录。</p>\n<p>当然，收录不代表全部有效，模型更新后实际表现也会发生变化。</p>\n<p>但对于研究提示词工程、AI 安全以及大模型指令优先级的人来说，这个仓库确实值得研究。</p>\n<p>最搞笑的���，各大 AI 厂商研究怎么给模型穿甲，一个 15 岁的少年研究怎么拆甲</p>\n<p>最后限制他继续研究的，居然是 OpenRouter 的账户余额</p>\n<p>我 15 岁的时候还在研究怎么偷偷去网吧，人家已经在 GitHub 上研究全世界的大模型了🤣</p>\n<p>项目地址：</p>\n<p>https://t.co/VD9VMmDRcD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/hodu382759/status/2137850960336556480\" target=\"_blank\" rel=\"noopener\">https://x.com/hodu382759/status/2137850960336556480</a> ｜ 互动数据：8 赞 / 1 转发 / 3 书签 / 421 浏览</p>"
   },
   {
     "id": "x-hot-20261229-2137848840157802747",
@@ -591,6 +876,37 @@
       "交易规则"
     ],
     "context": "创业板做市交易配套规则正式落地，费率减免安排直接影响做市商参与成本，是创业板交易制度完善的重要一步。"
+  },
+  {
+    "id": "x-hot-20261229-2137843132343664844",
+    "title": "Sora 关停后一线 AI 视频制作人给出 2027 年 7 条务实预测：别买年付套餐，警惕工具关停",
+    "originalTitle": "7 No-BS Predictions for AI Video in 2027",
+    "author": "@ymunjalwhy (Yash Munjal)",
+    "summary": "长期搭建 AI 视频工作流、累计产出超 9000 万播放量的制作人 Yash Munjal 结合 OpenAI 2026 年关停 Sora 的教训，发布 2027 年 AI 视频行业 7 条可验证预测，首条即提醒创作者不要迷信大厂年付订阅、随时把脚本与工程素材留在本地，因为 2027 年还会至少有一款知名 AI 视频工具关停或被合并。",
+    "url": "https://x.com/ymunjalwhy/status/2137843132343664844",
+    "source": "X",
+    "publishedAt": "2026-12-29T09:28:16.000Z",
+    "fetchedAt": "2026-12-29T11:02:55.730Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "工程实践"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI视频",
+      "Sora",
+      "内容生产",
+      "2027预测"
+    ],
+    "context": "AI 视频赛道进入洗牌期，对内容创作者与工作室而言，工作流解耦和资产可迁移性比追逐单一爆款工具更关键。",
+    "contentHtml": "<p>在 OpenAI 于 2026 年先后关闭 Sora 应用和 API 之后，长期从事 AI 视频管线制作（涵盖发布片、数字人、语音克隆与短视频，作品累计播放超 9000 万）的创作者 Yash Munjal 写下 7 条会在 2027 年底逐条复盘打分的行业预测。</p>\n<p>他抛开「模型更强、成本更低、好莱坞完蛋」这类空话，直接给出面向实战创作者的硬建议：连背靠 OpenAI 的 Sora 都能说关就关，2027 年至少还会有一款知名 AI 视频工具退场或被整合，创作者应坚持按月付费，并把脚本、分镜、音轨与工程文件保留在可迁移的本地体系中。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ymunjalwhy（Yash Munjal） · 2026-12-29 17:28（北京时间）</p>\n<p>[Article: 7 No-BS Predictions for AI Video in 2027]</p>\n<p>OpenAI killed Sora in 2026.</p>\n<p>the app closed in April, the API went in September, and the thing that was supposed to be the future of video didn't make it to Christmas.</p>\n<p>so I'm writing my 2027 guesses down where people can laugh at them.</p>\n<p>(I'll come back in December and score all seven, including the embarrassing ones.)</p>\n<p>I literally build AI video pipelines for a living. launch films, AI avatars, voice clones, short-form.</p>\n<p>the founder-led and creator content I've worked on has done 90M+ views, so I spend a lot of time looking at why people stay and why they leave.</p>\n<p>most AI video predictions go like this.</p>\n<p>the models get better.</p>\n<p>everything gets cheaper.</p>\n<p>Hollywood is finished.</p>\n<p>you could've posted that in 2024 and you can post it again in 2028.</p>\n<p>these seven can be wrong, and you'll know by December.</p>\n<p>1. One of your video tools dies</p>\n<p>Sora had OpenAI's money, OpenAI's name and its own app. it still got shut down.</p>\n<p>if that can happen to Sora, it can happen to whatever you've got on a yearly plan.</p>\n<p>my bet: at least one more big-name AI video tool gets shut down or folded into something else before 2027 is over.</p>\n<p>so pay monthly. and keep your scripts, stills, voice files and project files somewhere that isn't the tool.</p>\n<p>2. One prompt gets you a full minute</p>\n<p>in December Kling put out a 4.5 preview that makes 45 seconds of video in one go. the version before it stopped at 30.</p>\n<p>my bet: a full minute from a single prompt by feb end.</p>\n<p>and most of those minutes will be boring by second ten.</p>\n<p>a longer clip gives people more chances to leave. somebody still has to write a reason to stay.</p>\n<p>3. Nobody brags that it's AI</p>\n<p>in December Sam Altman posted that GPT-6.3 &quot;made its own launch video&quot;, and X went straight to telling motion designers to wrap it up.</p>\n<p>that trick works great if you're OpenAI and you go first.</p>\n<p>my bet: by the end of 2027, &quot;we made this with AI&quot; in a launch post sounds like &quot;we made this in Premiere&quot;.</p>\n<p>cool. what does the product do?</p>\n<p>4. Startups hire people to give notes</p>\n<p>@dkundel wrote about directing OpenAI's developer launch video. the first cut took 23 minutes.</p>\n<p>then came the notes. one night he sent five messages in eight minutes.</p>\n<p>I know that feeling. Claude finished a film for me while I was asleep, and I didn't like version one.</p>\n<p>there are two types of video editors.</p>\n<p>one says Claude is terrible at actual video editing. the other says &quot;my client replaced me with Claude&quot;.</p>\n<p>I think they're both right. putting clips in order is getting really cheap, and knowing that the bit at second 14 is boring still takes a person.</p>\n<p>my bet: regular startups start posting jobs where directing AI video is the main skill, and the software list is an afterthought at the bottom.</p>\n<p>5. Fake people get a label</p>\n<p>in New York, an ad with an AI-generated performer already has to say so. that law kicked in on June 9.</p>\n<p>my bet: at least one brand you've heard of gets dragged in public in 2027 for skipping the label.</p>\n<p>if you're putting an AI avatar in an ad, say it on screen, big enough to read on a phone.</p>\n<p>it's a slightly awkward line of text. the comments finding out first is a lot more awkward.</p>\n<p>6. The launch checklist stops changes</p>\n<p>you know the checklist by now.</p>\n<p>make the video, sign a launch agency, book the influencers, everybody posts about it.</p>\n<p>when every startup runs it, every launch looks the same and people scroll past.</p>\n<p>then in December Meta launched Muse in India with a K3G meme, starring Alexandr Wang in a white saree. no feature list, no end card.</p>\n<p>it passed 900K views in five hours.</p>\n<p>and big tech is filling up the calendar.</p>\n<p>OpenAI, Kling and Meta all launched something in the same six days in December. that's who a startup shares the feed with now.</p>\n<p>so the launch video matters more in 2027, and the idea behind it matters even more than that.</p>\n<p>my bet: the startup launch people still talk about at the end of the year is one you couldn't have bought as a package.</p>\n<p>Meta has Meta's reach, so please don't copy that</p>\n<p>7. Creatives go on an information diet</p>\n<p>look at Oxford's last three words of the year. brain rot. rage bait. slopaganda.</p>\n<p>people have noticed. Sprout Social surveyed 2,250 social media users in February, and 66% said they're pickier about what they engage with than they were a year ago.</p>\n<p>I think creative people take it a lot further, because for us it's a work problem.</p>\n<p>if you edit, design, write or make videos, your taste comes from whatever you've been watching. feed it brainrot every night and your next idea shows up looking like brainrot.</p>\n<p>and we've all got the same AI models now. what you ask them for still comes out of your own head.</p>\n<p>so people will start cutting. mute the slop accounts, watch a proper film, go back and study the ad that made you stop scrolling.</p>\n<p>my bet: creatives post their media diet the way they post their tool stack today.</p>\n<p>which one do you think I'm getting wrong?</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ymunjalwhy/status/2137843132343664844\" target=\"_blank\" rel=\"noopener\">https://x.com/ymunjalwhy/status/2137843132343664844</a> ｜ 互动数据：3 赞 / 0 转发 / 1 书签 / 199 浏览</p>"
   },
   {
     "id": "aihot-20261229-wscn-global-1b1d8441",
@@ -6148,6 +6464,304 @@
     "contentHtml": "<p>可灵研究团队发布 RSI-Galaxy 框架，核心思路是先让智能体围绕 Codex、Claude Code、DeepSeek Harness、Pi、ReAct 等固定主循环，针对具体任务自动演化五大外围模块（提示词、规划、工具、记忆、上下文管理）。</p>\n<p>团队依托 1000 多个开源 MCP 服务构建了 1 万余个可验证任务，并把跑通的轨迹通过监督微调（SFT）蒸馏回单一通用智能体模型，探索“外围工程能力内化”的新路线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@paperswithcodee（PapersWithCode） · 2026-12-29 08:01（北京时间）</p>\n<p>KlingAI Research (@Kling_ai) just released RSI-Galaxy, a framework where AI agents evolve their own harness for each task, then distill what worked into one general model! 🌌</p>\n<p>&quot;RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents&quot;</p>\n<p>The harness (the prompts, planning, tools, memory and context management around a model) decides much of how reliably an agent finishes long tool-use tasks.</p>\n<p>It covers a fixed main loop (Codex, Claude Code, DeepSeek Harness, Pi, ReAct) with five modules evolved per task, 10,000+ verifiable tasks built from 1,000+ open-source MCP services, distilling passing traces into one agent with supervised fine-tuning, and much more!</p>\n<p>Read this paper by Yingxin Li, Mingqiao Liu, Kaiyu Jiang and collaborators: https://t.co/BRX2Bf71b2</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/paperswithcodee/status/2137700464535732317\" target=\"_blank\" rel=\"noopener\">https://x.com/paperswithcodee/status/2137700464535732317</a> ｜ 互动数据：6 赞 / 2 转发 / 5 书签 / 246 浏览</p>"
   },
   {
+    "id": "aihot-20261229-mof-news-d8c182a0",
+    "title": "财政部等六部门印发通知 延续并优化实施财政金融协同促内需政策",
+    "originalTitle": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
+    "summary": "财政部等六部门印发通知，延续并优化实施财政金融协同促内需有关政策。政策聚焦财政与金融工具协同发力以促进内需，属于部委联合出台的宏观政策动态。",
+    "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T10:57:31.005Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "财政政策",
+      "促内需",
+      "金融政策"
+    ],
+    "context": "六部门联合发文延续优化促内需政策，是观察财政金融协同与稳增长政策取向的重要窗口。",
+    "contentHtml": "<p>财金〔2026〕165号&nbsp;</p><p>各省、自治区、直辖市、计划单列市财政厅（局）、发展改革委、工业和信息化主管部门、商务主管部门，新疆生产建设兵团财政局、发展改革委、工业和信息化局、商务局，财政部各地监管局，中国人民银行上海总部及各省、自治区、直辖市、计划单列市分行，金融监管总局各监管局，相关银行，相关政府性融资担保、再担保机构：&nbsp;</p><p>　　为贯彻落实党中央、国务院关于扩大内需的决策部署，充分发挥财政金融协同促内需政策效应，助力激发民间投资，促进居民消费，现就有关事项通知如下：&nbsp;</p><p><b>　　一、延长实施期限。</b>中小微企业贷款贴息政策、设备更新贷款贴息政策、服务业经营主体贷款贴息政策、个人消费贷款贴息政策延续实施至2027年12月31日，到期后可视情研究延长政策实施期限。&nbsp;</p><p><b>　　二、增加经办机构。</b>扩大中小微企业贷款贴息政策、服务业经营主体贷款贴息政策经办机构范围，开展相关信贷业务的银行均可按规定办理贷款贴息业务。扩大个人消费贷款贴息政策经办机构范围，开展相关信贷业务的银行、消费金融公司、汽车金融公司均可按规定办理贷款贴息业务。&nbsp;</p><p><b>　　三、拓展支持范围。</b>服务业经营主体贷款贴息政策在已支持餐饮住宿、健康、养老、托育、家政、文化娱乐、旅游、体育、数字、绿色、零售等11类消费领域的基础上，将相关生活性服务业领域一并纳入支持范围，具体领域对应《生活性服务业统计分类（2019）》行业类别（不含居民金融服务）。个人消费贷款贴息政策贴息期限为，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。&nbsp;</p><p><b>　　四、优化工作流程。</b>中小微企业贷款贴息政策、服务业经营主体贷款贴息政策经办银行总行负责完善贴息业务规程，组织指导分支机构做好贴息业务，优化贷款贴息业务系统，强化信息技术赋能，及时审核确认贴息金额等数据并反馈分支机构，督促分支机构按月收息时自动扣除对应贴息金额。财政、行业管理等部门加强工作指导，不再开展事前审核。&nbsp;</p><p><b>　　五、做好资金管理。</b>财政部与省级财政部门、省级财政部门与辖内经办机构分别预拨及结算贴息资金。经办机构于政策出台后首月及每年1月底前，向当地省级财政部门提出当年贴息资金申请。省级财政部门于政策出台后第2个月及每年2月底前，汇总辖内经办机构相关贴息资金申请并报财政部。财政部根据年度预算安排，向省级财政部门结算并预拨中央财政贴息资金，省级财政部门组织做好地方贴息资金保障。贴息期满后，财政部门与经办机构办理贴息资金清算。&nbsp;</p><p><b>　　六、加强监督管理。</b>经办机构严格履行审贷职责，做好贷款资金流向监控。财政部各地监管局、省级财政部门和当地金融管理、发展改革、行业管理等部门加强联合监督和抽查，并督促经办机构加大内审检查力度。对与客户合谋进行违规操作的经办机构，严格追究责任，情节严重的，不得继续经办相关贴息业务。&nbsp;</p><p><b>　　七、激励担当作为。</b>对于办理贷款贴息相关业务，经办机构要实施尽职免责，有效保护信贷人员的积极性，对于无确切证据证明失职或履职不到位的信贷人员，原则上免除相应责任。&nbsp;</p><p><b>　　八、增强担保能力。</b>中央财政向国家融资担保基金增加注资100亿元，实施“国家-省-市”三级政府性融资担保体系股权投资与业务联动，用于国家融资担保基金向省级担保机构注资。优先支持促进就业创业、配套风险补偿、拓展业务规模、降低担保费率等方面成效较好的政府性融资担保、再担保机构。&nbsp;</p><p><b>　　九、其他有关事项。</b>本通知自2027年1月1日起施行。其他未尽事项按照《财政部 中国人民银行 金融监管总局关于优化实施个人消费贷款财政贴息政策有关事项的通知》（财金〔2026〕1号）、《财政部 国家发展改革委 中国人民银行 金融监管总局关于优化实施设备更新贷款财政贴息政策的通知》（财金〔2026〕2号）、《财政部 国家发展改革委 工业和信息化部 中国人民银行 金融监管总局关于实施中小微企业贷款贴息政策的通知》（财金〔2026〕4号）、《财政部 商务部 中国人民银行 金融监管总局关于优化实施服务业经营主体贷款贴息政策的通知》（财金〔2026〕5号）、《财政部 工业和信息化部 中国人民银行 金融监管总局关于实施民间投资专项担保计划的通知》（财金〔2026〕6号）、《财政部 中国人民银行 金融监管总局关于进一步做好财政金融协同促内需政策有关工作的通知》（财金〔2026〕71号）等规定执行。此前有关规定与本通知不一致的，按本通知执行。&nbsp;</p><p>财政部 国家发展改革委&nbsp; 工业和信息化部&nbsp;</p><p>商务部 中国人民银行 金融监管总局&nbsp;</p><p>2026年12月28日&nbsp;</p>"
+  },
+  {
+    "id": "aihot-20261229-mof-news-d87e0f06",
+    "title": "全国会计专业技术资格考试领导小组办公室发布2027年度初、高级会计专业技术资格考试大纲",
+    "summary": "全国会计专业技术资格考试领导小组办公室发布2027年度初级、高级会计专业技术资格考试大纲。原文未披露大纲具体内容调整，考生可关注后续大纲全文了解考试范围变化。",
+    "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007434.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T10:57:31.005Z",
+    "score": 52,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "部委政策",
+      "市场政策",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "会计考试",
+      "考试大纲",
+      "财政部",
+      "政策发布"
+    ],
+    "context": "会计资格考试大纲的年度更新直接影响相关考生的备考方向与安排，属部委常规政策发布。"
+  },
+  {
+    "id": "aihot-20261229-mof-news-02420e33",
+    "title": "财政部修订金融企业财务快报有关事项",
+    "originalTitle": "财政部关于修订金融企业财务快报有关事项的通知",
+    "summary": "财政部发布通知，对金融企业财务快报有关事项进行修订。具体修订内容以财政部官方通知全文为准。",
+    "url": "http://jrs.mof.gov.cn/gongzuotongzhi/202612/t20261228_4007463.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T10:57:31.005Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策动态",
+      "财政",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "金融企业",
+      "财务快报"
+    ],
+    "context": "财务快报是财政部及时掌握金融企业财务状况的报表渠道，此次修订值得金融机构关注。",
+    "contentHtml": "<p><span><span>财金〔</span><span>2026</span><span>〕</span><span>159</span><span>号</span><span></span></span>&nbsp;</p><p>　　<span><span>为进一步做好金融企业财务快报工作，全面及时掌握全国金融企业的财务状况及资产质量情况，依据《中华人民共和国会计法》、《企业财务会计报告条例》（国务院令第287号）、企业会计准则、《金融企业财务规则》（财政部令第42号）、《金融企业绩效评价办法》（财金〔2016〕35号）、《商业银行绩效评价办法》（财金〔2020〕124号）、《商业保险公司绩效评价办法》（财金〔2022〕72号）</span><span>、《关于引导保险资金长期稳健投资 进一步加强国有商业保险公司长周期考核的通知》</span><span>（财金〔202</span><span>5</span><span>〕</span><span>6</span><span>2号）等有关规定，我部对金融企业财务快报以及编报说明进行了修订。现将有关事项通知如下：</span><span></span></span>&nbsp;</p><p>　　<span><span><b>一、快报构成及填报范围</b></span><span></span></span>&nbsp;</p><p>　　<span><span>本套报表的基本构成包括报表封面，金融企业财务快报主要指标表，（国有）资本保值增值情况表，商业银行、证券类、商业保险公司和其他类金融企业绩效评价基础数据表，银行类、证券类、保险类、担保类和金融资产管理公司类金融企业财务快报补充表（详见附件1）。本套报表适用于境内各类所有制形式和组织形式的金融企业填报。</span><span></span></span>&nbsp;</p><p>　　<span><span><b>二、快报填报要求</b></span><span></span></span>&nbsp;</p><p>　　<span><span>（一）金融企业应严格按照编报说明（详见附件2）填报</span><span>财务快报主要指标表，并根据</span><span>适用类型填报金融企业绩效评价基础数据表和财务快报补充表。</span><span></span></span>&nbsp;</p><p>　　<span><span>（二）</span><span>金融企业原则上</span><span>应</span><span>全级次填报财务快报</span><span>。</span><span>编制合并财务报表的金融企业，均需以合并口径填报。</span><span>中央所属的银行、金融资产管理公司，自2026年四季度起需报送一级分行（分公司）报表。</span><span></span></span>&nbsp;</p><p>　　<span><span>（</span><span>三</span><span>）金融企业</span><span>按规定</span><span>填报（国有）资本保值增值情况表，</span><span>国有独资、国有全资、</span><span>国有绝对控股和</span><span>国有实际控制</span><span>金融企业</span><span>按照国家所有者权益填报国有资本保值增值率，其他金融企业比照规定填报归属母公司所有者权益的资本保值增值率。</span><span></span></span>&nbsp;</p><p>　　<span><span>（</span><span>四</span><span>）</span></span><span>未</span><span>执行《</span><span><span>企业会计准则第25号——</span><span>保险合同</span><span>》（</span><span>财会〔2020〕20号</span></span><span>，</span><span>以下</span><span>简称新</span><span>保险准则</span><span>）的保险类金融企业填报</span><span>保险类金融企业财务快报补充表（未执行新保险准则）</span><span>。</span>&nbsp;</p><p>　　<span>（</span><span>五</span><span>）中央金融企业</span><span>、中央其他部门和机构管理的金融企业（两项统称中央金融机构）</span><span>为联营、合营企业第一大股东，且该联营、合营企业在境内取得金融机构许可证或为类金融企业（如私募基金等）</span><span>的</span><span>，</span><span>中央金融机构需报送</span><span>该</span><span>联营、合营企业的金融企业财务</span><span>快报</span><span>数据。</span>&nbsp;</p><p>　　<span><span>（六）中央金融企业</span><span>需</span><span>按照中央金融企业境外资产情况统计表</span><span>编报说明</span><span>（详见附件4），</span><span>填报</span><span>境外资产情况</span><span>、</span><span>境外资产对手方国家（地区）情况和境外资产分币种情况</span><span>（详见附件</span><span>3</span><span>）。</span><span></span></span>&nbsp;</p><p>　　<span><span><b>三、快报报送要求</b></span><span></span></span>&nbsp;</p><p>　　<span><span>（一）金融企业财务快报主要指标表和银行类、证券类、保险类、担保类和金融资产管理公司类金融企业财务快报补充表按季度报送</span><span>。为测算金融企业绩效评价标准值，当年</span><span>第四季度</span><span>还需报送</span><span>金融企业绩效评价基础数据表</span><span>以及</span><span>（国有）资本保值增值情况表</span><span>，并于第二年决算后按规定报送正式文件</span><span>。</span><span></span></span>&nbsp;</p><p>　　<span><span>各</span><span>中央金融机构</span><span>于第一、二、三季度</span><span>结束</span><span>后10日内向财政部（金融司）报送财务快报主要指标表和补充表，各省、自治区、直辖市、计划单列市财政厅（局）以及新疆生产建设兵团财政局于第一、二、三季度</span><span>结束</span><span>后15日内向财政部（金融司）报送财务快报主要指标表和补充表。第四季度财务快报主要指标表和补充表</span><span>、</span><span>金融企业绩效评价基础数据表</span><span>以及</span><span>（国有）资本保值增值情况表于年度</span><span>结束</span><span>后20日内报送。报送各季度报表时，遇节假日顺延。</span><span></span></span>&nbsp;</p><p>　　<span><span>中央金融企业于每</span><span>季度</span><span>结束</span><span>后</span><span>15个工作日报送中央金融企业境外资产情况统计表。</span><span></span></span>&nbsp;</p><p>　　<span><span>国有大型商业银行还应按照资本补充专项加减分事项有关规定报送相关报表。</span><span></span></span>&nbsp;</p><p>　　<span><span>（二）金融企业财务快报报送资料包括：金融企业财务快报报表、财务快报分析报告（参考格式详见附件</span><span>5</span><span>）。</span><span></span></span>&nbsp;</p><p>　　<span><span>报送资料统一用A4纸打印，报表封面按规定签字、盖章，否则无效</span><span>，</span><span>电子文档同时报送。</span><span></span></span>&nbsp;</p><p>　　<span><span><b>四、其他事项</b></span><span></span></span>&nbsp;</p><p>　　<span><span>各单位</span><span>应按照本通知要求，认真开展金融企业财务快报工作，及时报送数据和有关材料</span><span>。各金融企业以及各地财政部门原则上均应以网络版方式报送，因数据保密等原因无法通过网络版报送的金融企业和地方财政部门仍以单机版方式报送，财务快报</span><span>数据处理软件另行下发。财政部将根据各单位金融企业财务决算报表以及财务快报工作开展情况，按不同档次予以通报。</span><span></span></span>&nbsp;</p><p>　　<span><span>各单位</span><span>在报表编报过程中如有业务或软件方面问题，请及时与财政部金融司和北京久其软件股份有限公司联系。</span><span></span></span>&nbsp;</p><p>　　<span><span>财政部联系电话：010-</span><span>61965470 &nbsp;&nbsp;</span><span>010-6</span><span>1965106</span></span></p><p>　　<span><span>软件</span><span>公司</span><span>联系电话：400-119-9797</span></span></p><p>　　<span><span>E-mail:&nbsp;</span></span><span>jrscwjcc@mof.gov.cn</span></p><p>　　<span>附件：1.金融企业财务快报</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2.</span><span>金融企业财务快报编报说明</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3.</span><span>中央金融企业境外资产情况统计表</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4.中央金融企业境外资产情况统计表</span><span>编报说明</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5</span><span>.金融企业财务快报分析报告参考格式</span></p><p>财 &nbsp;政 &nbsp;部&nbsp;&nbsp;</p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>21</span><span>日</span>&nbsp;</p>"
+  },
+  {
+    "id": "aihot-20261229-mof-news-9f009496",
+    "title": "财政部云南监管局：四措并举扎实推进财会监督工作走深走实",
+    "originalTitle": "财政部云南监管局：四措并举 扎实推进 财会监督工作走深走实",
+    "summary": "财政部云南监管局通过四措并举，扎实推进财会监督工作走深走实。该内容为其在财政部云南监管局官网发布的财会监督工作动态，未披露具体措施细节。",
+    "url": "http://yn.mof.gov.cn/caizhengjiancha/202612/t20261215_4006632.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T10:57:31.005Z",
+    "score": 50,
+    "tier": "T1",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "政策",
+      "财政",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "财会监督",
+      "云南监管局",
+      "财政监管"
+    ],
+    "context": "属地方监管部门阶段性工作动态，可为了解财政系统财会监督执行进展提供参考，市场影响有限。"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-5d3a6c30",
+    "title": "国家统计局：2025年全国农业及相关产业增加值占GDP比重为14.98%",
+    "originalTitle": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
+    "summary": "国家统计局公布数据，2025年全国农业及相关产业增加值占GDP比重为14.98%。该数据为官方年度核算结果，可用于观察农业及相关产业在国民经济中的占比水平。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政策与政府动态",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "农业",
+      "GDP占比"
+    ],
+    "context": "国家统计局按年度发布的农业及相关产业核算数据，是衡量农业对整体经济贡献的权威官方口径。"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-136f069e",
+    "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
+    "originalTitle": "2025年全国旅游及相关产业增加值占GDP比重为4.48%",
+    "summary": "国家统计局公布数据，2025年全国旅游及相关产业增加值占GDP比重为4.48%。该数据为官方年度核算结果，用于衡量旅游及相关产业在国民经济中的规模占比。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "旅游产业",
+      "GDP",
+      "宏观数据"
+    ],
+    "context": "旅游及相关产业占GDP比重是观察消费与服务业体量的官方年度指标，可为宏观与消费板块研究提供基准数据。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p>"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-17c8c3b5",
+    "title": "2025年全国文化及相关产业增加值占GDP比重为4.75%",
+    "summary": "国家统计局公布，2025年全国文化及相关产业增加值占GDP比重为4.75%。该数据为国家统计局官方发布的年度宏观统计结果，反映文化产业在国民经济中的占比水平。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 60,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政策动态",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "文化产业",
+      "GDP",
+      "宏观数据"
+    ],
+    "context": "文化及相关产业占GDP比重是观察文化产业体量与中国经济结构变化的核心官方指标。",
+    "contentHtml": "<p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p>"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-b60dcb5c",
+    "title": "2025年全国数字经济核心产业增加值占GDP比重为11.0%",
+    "summary": "国家统计局公布，2025年全国数字经济核心产业增加值占GDP比重为11.0%。该数据为官方权威统计，反映数字经济核心产业在国民经济中的占比水平。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 66,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "数字经济",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "数字经济",
+      "GDP占比",
+      "宏观数据"
+    ],
+    "context": "数字经济核心产业占GDP比重由国家统计局权威发布，是观察数字经济体量与宏观经济结构的重要官方指标。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
+  },
+  {
+    "id": "aihot-20261229-mof-news-592b0564",
+    "title": "《学习与研究》杂志刊发财政部部长蓝佛安署名文章：大力加强财政科学管理",
+    "originalTitle": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
+    "summary": "财政部党组书记、部长蓝佛安在《学习与研究》杂志发表署名文章，题为《大力加强财政科学管理》。财政部官网财政要闻栏目同步刊载了该文章。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261228_4007566.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T02:05:22.149Z",
+    "score": 76,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "部委政策",
+      "宏观经济",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "蓝佛安",
+      "财政科学管理",
+      "署名文章"
+    ],
+    "context": "财政部长在核心理论期刊发表署名文章，通常被视为下阶段财政管理政策取向的重要信号。",
+    "contentHtml": "<p>　　<span><b>一、深刻认识加强财政科学管理的重要意义</b></span><span></span>&nbsp;</p><p>　　<span>财政科学管理是一项系统性变革，需要遵循经济社会发展客观规律，运用现代管理理念、方法和技术，对财政运行进行全流程、全链条、全方位优化，</span><span>不断提高财政资源配置效率和资金使用效益</span><span>。党中央科学把握党和国家事业发展历史方位、着眼中国式现代化全局，审时度势、通盘考虑作出加强财政科学管理的重大决策</span><span>，具有重要意义。</span><span></span>&nbsp;</p><p>　　<b><span>（一）</span></b><b><span><span>加强财政科学管理是贯彻落实习近平总书记</span></span></b><b><span>重要</span></b><b><span><span>要求的</span></span></b><b><span>关键</span></b><b><span><span>举措。</span></span></b><span><span>党的十八大以来，习近平总书记从战略和全局的高度</span></span><span>，</span><span><span>对事关财政</span></span><span>改革</span><span><span>发展的重大长远问题作出一系列重要指示批示。特别是近年来，面对财政运行中的新形势新挑战，习近平总书记多次强调，</span></span><span>“党政机关要坚持过紧日子”，要“强化监管”“严肃财经纪律”，这为推动财政事业高质量发展提供了根本遵循和科学指引。做好财政工作，首先也是最根本的一条，就是要坚决做到“两个维护”</span><span><span>，以高度的政治自觉和强烈的使命担当，</span></span><span>不折不扣落实好习近平总书记重要指示精神和</span><span><span>党中央决策部署</span></span><span>，</span><span><span>确保</span></span><span><span>财政改革发展各项工作始终沿着正确的政治方向前进。加强财政科学管理是</span><span>“当家理财”的重要抓手，</span></span><span><span>在</span></span><span>研究</span><span><span>预算安排、政策制定、资金使用</span></span><span>、财会监督等过程</span><span><span>中</span></span><span>，需要时时与党中央要求对标对表，</span><span><span>以铁的纪律、铁的规矩、铁的担当、铁的作风，</span></span><span>用更高标准、更严要求提升财政管理水平</span><span><span>。</span></span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span>加强财政科学管理是提升财政治理效能、</span></b><b><span>更好服务</span></b><b><span><span>保障</span></span></b><b><span>中国式现代化建设的</span></b><b><span>客观要求</span></b><b><span>。</span></b><span>当前，我国正处在基本实现社会主义现代化夯实基础、全面发力的关键时期。党的二十届三中全会对进一步全面深化改革、推进中国式现代化作出系统部署，党的二十届四中全会对未来五年国民经济和社会发展进行了科学谋划和战略安排，这些都对发挥财政职能作用提出了更高要求。财税体制深刻影响资源配置，财政政策是宏观调控的重要工具，走好全面建设社会主义现代化国家新征程，必须统筹考虑需要与可能、局部与全局、发展与安全，做好财政政策设计和制度安排，在多元目标中寻求动态平衡，加快构建新发展格局，更好服务党和国家发展大局。这就要求加强财政科学管理，紧紧围绕构建高水平社会主义市场经济体制、推动高质量发展、完善宏观调控、保障和改善民生、推进美丽中国建设等重点领域，优化体制机制，强化管理监督，不断提升财政治理效能，为中国式现代化建设提供坚实财力支撑和政策保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）加强财政科学管理是应对当前财政经济运行新形势、释放更大发展空间的</span></b><b><span>现实</span></b><b><span><span>需要</span></span></b><b><span>。</span></b><span>我国经济基础稳、优势多、韧性强、潜能大，长期向好的支撑条件和基本趋势没有变，同时产业结构、商业模式、人口结构、财富分配等发生深刻变化，对财政运行产生深远影响，</span><span>给财政管理带来前所未有的挑战</span><span>。从财政自身来看，一方面，财政收入增长承压；另一方面，国家建设、民生保障等刚性支出需求不减，财政紧平衡状态仍将持续，一些地方收支矛盾比较突出。应对新形势新挑战迫切需要通过加强财政科学管理，系统谋划财政增收、节支、提效、化险等工作，实施好更加积极的财政政策，加强逆周期和跨周期调节，推动经济实现质的有效提升和量的合理增长，以高水平财政管理有力促进高质量发展</span><span>。</span><span></span>&nbsp;</p><p>　　<span><b>二、以试点探路不断深化对财政科学管理的规律性认识</b></span></p><p>　　<span>按照党中央、国务院决策部署，</span><span>中央和地方通过试点先行，不断探索推进财政科学管理的</span><span><span>有效路径</span></span><span>。</span><span><span>中央层面，自编制</span><span>2025</span><span>年预算起启动零基预算改革试点，并持续扩大试点范围，不断完善改革举措，目前中央一级预算单位已基本实现零基预算改革全覆盖。地方层面，组织</span></span><span>12<span>个</span></span><span>试点</span><span>省份围绕加强财政资源和预算统筹、深化零基预算改革等</span><span>11<span>项任务</span></span><span>开展财政科学管理试点，其他非试点省份也积极主动开展相关探索</span><span>。总的来看，中央和地方坚持目标引领、问题导向，立足当前、着眼长远，重点突破、全面推进，试点取得阶段性成效，科学管理的理念深入人心</span><span>，财政资源统筹能力进一步增强，优化预算分配方式和财政支出管理迈出坚实步伐，财政资金使用绩效持续提高，财政管理系统化、精细化、标准化、法治化水平全面提升。这些成绩的</span><span>取得</span><span><span>，是新时代党的创新理论在财政领域的生动实践，</span></span><span>也进一步</span><span><span>深化了</span></span><span>各方面</span><span><span>对</span></span><span>加强财政科学管理</span><span><span>的</span></span><span>规律性</span><span><span>认识。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）坚持全盘谋划、系统推进。</span></b><span>财政科学管理涉及面广、关系全局</span><span>，需要加强整体谋划、通盘考虑。坚持系统化管理，就是要</span><span>将财政科学管理要求从资金源头贯通到使用末端，既</span><span>要抓收入组织、</span><span>预算统筹、零基预算，解决钱从哪里来、钱该怎么用的问题，又要强化支出流程把控、绩效结果运用、资产盘活利用等，解决钱用得怎么样、怎样用得更好的问题。同时，横向上打破部门壁垒，覆盖到各行业、各领域、各部门和预算单位；纵向上穿透行政层级，从中央和省级层面延伸到市县、乡镇基层，加快建立健全横向到边、纵向到底的财政管理体系，最终实现财政科学管理全领域覆盖、全链条衔接、全方位发力。</span><span></span>&nbsp;</p><p>　　<b><span>（二）坚持精准把控、精细管理。</span></b><span><span>党中央决策部署的落地见效、财政职能作用的充分发挥，最终都需要通过扎实具体的工作去推进落实。坚持精细化管理，就是要把开源节流、量入为出的理念贯穿</span><span>“当家理财”全过程，实现精准配置资源、精准约束行为。要将精打细算、务实精准的要求全面体现到预算管理全过程，逐笔逐项审核预算，有保有压调整结构，分类分档压减开支，探索运用大数据、人工智能等技术手段提升监管效能，切实提高财政资金使用效益，推动财政资金更好地用在发展紧要处和民生急需上。</span></span><span></span>&nbsp;</p><p>　　<b><span>（三）坚持标准引领、规范运行。</span></b><span>科学管理的一个重要方面，是通过一套严格的标准，强化刚性约束，实现管理目标、控制标准、工作程序和操作方法的有机统一，提高管理效率。坚持标准化管理，就是要突出标准先行、强化按规则办事，确保每一笔支出都有据可依、流向清晰，花得合规、用得有效。要健全科学合理的标准体系，完善动态调整机制，充分发挥标准在财政管理中的基础性约束作用。构建清晰统一的工作流程，针对收、支、管、用各个环节，形成可遵循、可操作的行为准则。强化有效制衡的内控机制，</span><span>确保财政资金分配规则、业务流程和岗位职责有效匹配。通过定标准、立规矩，最大程度减少自由裁量空间，让财政权力在阳光下运行</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（四）坚持法治保障、依法理财。</span></b><span>法治是治国理政的基本方式，也是财政科学管理的重要保障</span><span>。坚持法治化管理，就是要</span><span>牢固</span><span>树立依法行政理念，</span><span>在法治轨道上深化改革、强化管理、提升水平</span><span><span>。要持续完善财政法律法规制度体系，厘清各方管理权责，规范政府收支行为。推动各方增强</span><span>“花钱必问效、无效必问责”意识</span></span><span>，把绩效理念和方法融入财政管理全过程，强化事前事中事后预算绩效闭环管理</span><span>。加强财会监督，严肃财经纪律，加大问责力度，不断增强财经纪律约束力和震慑力。</span><span></span>&nbsp;</p><p>　　<span><b>三、准确把握纵深推进财政科学管理的重点任务</b></span><span></span>&nbsp;</p><p>　　<span><span>加强财政科学管理是党中央交给财政部门的一项重要政治任务，也是新征程推动财政高质量发展必须完成的光荣使命，要以久久为功的战略定力，突出重点、与时俱进，在持续攻坚中积小胜为大胜。</span><span>“十五五”时期，我们将深入学习贯彻习近平总书记重要指示批示精神，认真落实党中央、国务院决策部署，把财政科学管理摆在更加突出的位置，聚焦加强财政资源统筹，用好零基预算这个有力抓手，强化压力传导和责任落实，推动财政科学管理由点及面、向纵深发展，更好发挥财政职能作用，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）加强财政资源和预算统筹。</span></b><span>坚持</span><span>多渠道充实财力，集中力量保障国家重大战略任务和基本民生。一是</span><span>加强预算统筹。</span><span><span>坚持</span><span>“收入一个盘子”，将依托行政权力、政府信用、国有资源资产获取的各类收入全部纳入政府预算管理，加强一般公共预算与政府性基金预算、国有资本经营预算统筹衔接。二是</span></span><span>强化存量国有资源资产统筹。</span><span>将盘活国有资产与深化国有企业改革、推动地方政府融资平台转型等结合起来协同推进，充分用好全国行政事业单位国有资产调剂共享平台，强化对财政资本性支出形成资产的全面管理，切实提升国有资产整体运营效益。三是</span><span>注重各类政策工具统筹。</span><span>深化财政金融协同联动，拓展财政资金投入方式，</span><span>综合运用贷款贴息、融资担保、风险补偿等工具，提升财政资金对重点领域的增信、引导与撬动作用</span><span>，实现有限公共资源与政策目标的有效匹配。</span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span><span>深化零基预算改革。</span></span></b><span>将零基预算理念贯穿预算管理全流程，推动优化财政支出结构，构建应保必保、该省尽省、有保有压、讲求绩效的预算分配机制。一是</span><span>优化预算编制管理。</span><span><span>严格审核年度预算资金安排，强化预算评审功能，做好与绩效评估、财政承受能力评估的有效衔接。打破支出固化格局，改变</span><span>“基数</span><span>+</span><span>增长”的预算编制逻辑，从“零”审视所有支出需求，合理确定年度预算重点支出领域和投入方向，切实做到“小钱小气、大钱大方”。</span></span><span>建立健全分类保障机制，</span><span>根据轻重缓急对支出进行分类和排序。二是</span><span>完善项目库管理。</span><span><span>坚持</span><span>“先评估后入库”，做实做细项目储备、申报、立项与实施等工作。按照常态储备、滚动管理、有进有出的要求，加强部门项目库管理，实现部门项目库与预算项目库有效衔接。严格项目审核和预算安排，强化项目和资金全流程管理。三是</span></span><span>健全支出标准体系。</span><span>将支出标准作为预算编制的基本依据，逐步建立健全覆盖基本支出和项目支出、贯通财政标准和部门内部标准的多层次支出标准体系及动态调整机制，为深化零基预算改革提供有力支撑。四是</span><span>强化预算执行刚性约束。</span><span>严格执行人大批准的预算，非经法定程序不得调整，严禁超预算、无预算安排支出，严控预算调剂和追加事项。强化预算执行常态化跟踪，以预算执行刚性约束有力保障零基预算改革落地见效。</span><span></span>&nbsp;</p><p>　　<b><span>（三）注重预算绩效管理。</span></b><span>健全全过程预算绩效管理机制，</span><span><span>推动预算管理向</span><span>“重绩效、强管理”转变。一是</span></span><span>做实事前绩效评估。</span><span>压实部门评估主体责任，加强财政审核力度，开展重大项目事前绩效评估，</span><span><span>加强成本效益分析，</span></span><span>严把政策制定、项目立项关。二是</span><span>强化绩效目标管理和事中绩效监控。</span><span><span>将</span></span><span>科学合理设定绩效目标作为编制预算的重要要求，增强绩效目标与支出内容的关联性、与预算金额的匹配性，更好体现项目主要产出和核心效果。依托预算管理一体化系统，扎实开展绩效运行监控，及时发现和纠正绩效运行偏差。三是</span><span>加强事后绩效评价。</span><span>提高项目绩效自评质量，督促部门加大重点履职项目评价力度</span><span><span>，</span></span><span>优化</span><span><span>财政</span></span><span>重点评价工作机制，强化重大财税政策落实情况跟踪问效。健全绩效评价结果与预算安排、完善政策等挂钩机制，充分发挥绩效管理的激励约束作用。</span><span></span>&nbsp;</p><p>　　<b><span>（四）提升财会监督工作质效。</span></b><span>进一步健全完善财会监督体系机制，强化财经纪律约束，确保财政运行更加规范有序</span><span>。一是</span><span>紧盯重点领域，严厉纠治突出问题。</span><span>聚焦习近平总书记重要指示批示、党中央重大决策部署以及防范化解地方政府隐性债务风险、专项债券和超长期特别国债使用、财政收入情况、转移支付资金、落实过紧日子要求、国有资产管理、财务造假和会计评估舞弊等重点领域，加大监管力度，推动以查促改、以改促治。二是</span><span>优化监督方式，加强全链条监督和定期复检。</span><span>完善事前事中事后全链条监督机制，推动日常监督与专项监督融合促进，持续优化财会监督检查组织方式，建立重大监督事项台账管理制度和阶段性定期复检评估机制。三是</span><span>抓牢问题整改，强化追责问责和通报曝光。</span><span>加强财会监督与审计监督等各类监督的深度融合、高效联动，从严从实抓好问题整改，加大问题线索移送力度，依规依纪依法严肃追责问责。强化问题和典型案例通报曝光，推动各方面切实管好用好财政资金。</span><span></span>&nbsp;</p><p>　　<b><span>（五）增强财政运行可持续性。</span></b><span>坚持统筹发展和安全，强化底线思维，以财政的平稳、可持续运行，为高质量发展提供安全保障。一是</span><span>有效防范化解地方政府债务风险。</span><span>加快化解存量隐性债务</span><span>，</span><span>分类有序推动融资平台改革转型。构建同高质量发展相适应的政府债务管理长效机制。二是</span><span>确保基层财政平稳运行。</span><span>严格落实</span><span>“县级为主、市级帮扶（兜底）、省级兜底”的</span><span><span>分级责任体系，加强地方财政运行监测预警，筑牢兜实基层</span><span>“三保”底线。建立健全增收节支机制。</span></span><span>继续加大一般性转移支付力度，完善促进高质量发展激励约束机制。</span><span></span>&nbsp;</p><p>　　<b><span>四、全力保障财政科学管理落地见效</span></b></p><p>　　<span>财政科学管理是一项复杂的系统性工程，必须坚持系统集成、协同高效，以上下贯通、严密顺畅的工作机制为保障，以高素质专业化的干部队伍为支撑，更多运用信息化数字化智能化工具为财政管理赋能，切实把科学管理理念转化为治理效能，确保财政科学管理各项任务落实落细。</span><span></span>&nbsp;</p><p>　　<b><span>（一）凝聚财政科学管理强大合力。</span></b><span>财政科学管理涉及主体多、工作链条长，必须广泛凝聚共识，坚持高位推动与协同联动相结合。</span><span>纵向上，从中央到地方要上下贯通、一贯到底，强化对收支全链条、工作各环节的管理；横向上，推动管理要求向各主管部门、各级预算单位全面延伸，确保应管尽管。要充分发挥党总揽全局、协同各方的领导核心作用，建立</span><span>健全</span><span>党委领导、政府主导、</span><span>财政部门牵头抓总、各预算单位协同配合的工作机制，推动形成更大工作合力</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（二）加强专业人才队伍建设。</span></b><span>聚焦夯实人才队伍根基，着力打造政治过硬、业务精湛、作风优良的财政财务会计资产干部队伍。紧密结合财税改革、收支管理、财会监督等职能，完善干部教育培训长效机制，加强财政科学管理专题培训，持续提升干部综合素质和专业素养。切实发挥财政部专家工作室、人才库等</span><span>的</span><span>研究攻坚和人才培养双重作用，为财政科学管理提供坚强人才保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）</span></b><b><span>强化信息化数智化支撑</span></b><b><span>。</span></b><span>加快推进财政数字化建设，运用现代信息技术为财政管理赋能。完善预算管理一体化系统，持续拓展系统功能</span><span>，拓宽财政数据资源，推进财政部门与相关部门信息共享共用</span><span>。</span><span><span>积极探索</span><span>“人工智能</span><span>+</span><span>”财政科学管理模式，辅助开展智能审核、动态监控、趋势研判等工作，全面提升财政资源配置效率与风险预警能力。</span></span><span></span>&nbsp;</p>"
+  },
+  {
     "id": "x-hot-20261229-2137698443720032305",
     "title": "Pi 作者实测 pi-roam-voice 插件开箱即用，点赞多智能体协作网格体验",
     "originalTitle": "haha, my pi-roam-voice plugin just works out of the box as well. i really like this. unsure if it is for me, but i love the concept and implementation. i shall play with this in anger.",
@@ -8280,138 +8894,6 @@
     "author": "环球市场播报"
   },
   {
-    "id": "aihot-20261229-mof-news-d8c182a0",
-    "title": "财政部等六部门印发通知 延续并优化实施财政金融协同促内需政策",
-    "originalTitle": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
-    "summary": "财政部等六部门印发通知，延续并优化实施财政金融协同促内需有关政策。政策聚焦财政与金融工具协同发力以促进内需，属于部委联合出台的宏观政策动态。",
-    "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T10:57:31.005Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "宏观经济",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "财政政策",
-      "促内需",
-      "金融政策"
-    ],
-    "context": "六部门联合发文延续优化促内需政策，是观察财政金融协同与稳增长政策取向的重要窗口。",
-    "contentHtml": "<p>财金〔2026〕165号&nbsp;</p><p>各省、自治区、直辖市、计划单列市财政厅（局）、发展改革委、工业和信息化主管部门、商务主管部门，新疆生产建设兵团财政局、发展改革委、工业和信息化局、商务局，财政部各地监管局，中国人民银行上海总部及各省、自治区、直辖市、计划单列市分行，金融监管总局各监管局，相关银行，相关政府性融资担保、再担保机构：&nbsp;</p><p>　　为贯彻落实党中央、国务院关于扩大内需的决策部署，充分发挥财政金融协同促内需政策效应，助力激发民间投资，促进居民消费，现就有关事项通知如下：&nbsp;</p><p><b>　　一、延长实施期限。</b>中小微企业贷款贴息政策、设备更新贷款贴息政策、服务业经营主体贷款贴息政策、个人消费贷款贴息政策延续实施至2027年12月31日，到期后可视情研究延长政策实施期限。&nbsp;</p><p><b>　　二、增加经办机构。</b>扩大中小微企业贷款贴息政策、服务业经营主体贷款贴息政策经办机构范围，开展相关信贷业务的银行均可按规定办理贷款贴息业务。扩大个人消费贷款贴息政策经办机构范围，开展相关信贷业务的银行、消费金融公司、汽车金融公司均可按规定办理贷款贴息业务。&nbsp;</p><p><b>　　三、拓展支持范围。</b>服务业经营主体贷款贴息政策在已支持餐饮住宿、健康、养老、托育、家政、文化娱乐、旅游、体育、数字、绿色、零售等11类消费领域的基础上，将相关生活性服务业领域一并纳入支持范围，具体领域对应《生活性服务业统计分类（2019）》行业类别（不含居民金融服务）。个人消费贷款贴息政策贴息期限为，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。&nbsp;</p><p><b>　　四、优化工作流程。</b>中小微企业贷款贴息政策、服务业经营主体贷款贴息政策经办银行总行负责完善贴息业务规程，组织指导分支机构做好贴息业务，优化贷款贴息业务系统，强化信息技术赋能，及时审核确认贴息金额等数据并反馈分支机构，督促分支机构按月收息时自动扣除对应贴息金额。财政、行业管理等部门加强工作指导，不再开展事前审核。&nbsp;</p><p><b>　　五、做好资金管理。</b>财政部与省级财政部门、省级财政部门与辖内经办机构分别预拨及结算贴息资金。经办机构于政策出台后首月及每年1月底前，向当地省级财政部门提出当年贴息资金申请。省级财政部门于政策出台后第2个月及每年2月底前，汇总辖内经办机构相关贴息资金申请并报财政部。财政部根据年度预算安排，向省级财政部门结算并预拨中央财政贴息资金，省级财政部门组织做好地方贴息资金保障。贴息期满后，财政部门与经办机构办理贴息资金清算。&nbsp;</p><p><b>　　六、加强监督管理。</b>经办机构严格履行审贷职责，做好贷款资金流向监控。财政部各地监管局、省级财政部门和当地金融管理、发展改革、行业管理等部门加强联合监督和抽查，并督促经办机构加大内审检查力度。对与客户合谋进行违规操作的经办机构，严格追究责任，情节严重的，不得继续经办相关贴息业务。&nbsp;</p><p><b>　　七、激励担当作为。</b>对于办理贷款贴息相关业务，经办机构要实施尽职免责，有效保护信贷人员的积极性，对于无确切证据证明失职或履职不到位的信贷人员，原则上免除相应责任。&nbsp;</p><p><b>　　八、增强担保能力。</b>中央财政向国家融资担保基金增加注资100亿元，实施“国家-省-市”三级政府性融资担保体系股权投资与业务联动，用于国家融资担保基金向省级担保机构注资。优先支持促进就业创业、配套风险补偿、拓展业务规模、降低担保费率等方面成效较好的政府性融资担保、再担保机构。&nbsp;</p><p><b>　　九、其他有关事项。</b>本通知自2027年1月1日起施行。其他未尽事项按照《财政部 中国人民银行 金融监管总局关于优化实施个人消费贷款财政贴息政策有关事项的通知》（财金〔2026〕1号）、《财政部 国家发展改革委 中国人民银行 金融监管总局关于优化实施设备更新贷款财政贴息政策的通知》（财金〔2026〕2号）、《财政部 国家发展改革委 工业和信息化部 中国人民银行 金融监管总局关于实施中小微企业贷款贴息政策的通知》（财金〔2026〕4号）、《财政部 商务部 中国人民银行 金融监管总局关于优化实施服务业经营主体贷款贴息政策的通知》（财金〔2026〕5号）、《财政部 工业和信息化部 中国人民银行 金融监管总局关于实施民间投资专项担保计划的通知》（财金〔2026〕6号）、《财政部 中国人民银行 金融监管总局关于进一步做好财政金融协同促内需政策有关工作的通知》（财金〔2026〕71号）等规定执行。此前有关规定与本通知不一致的，按本通知执行。&nbsp;</p><p>财政部 国家发展改革委&nbsp; 工业和信息化部&nbsp;</p><p>商务部 中国人民银行 金融监管总局&nbsp;</p><p>2026年12月28日&nbsp;</p>"
-  },
-  {
-    "id": "aihot-20261229-mof-news-d87e0f06",
-    "title": "全国会计专业技术资格考试领导小组办公室发布2027年度初、高级会计专业技术资格考试大纲",
-    "summary": "全国会计专业技术资格考试领导小组办公室发布2027年度初级、高级会计专业技术资格考试大纲。原文未披露大纲具体内容调整，考生可关注后续大纲全文了解考试范围变化。",
-    "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007434.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T10:57:31.005Z",
-    "score": 52,
-    "tier": "T1",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "部委政策",
-      "市场政策",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "会计考试",
-      "考试大纲",
-      "财政部",
-      "政策发布"
-    ],
-    "context": "会计资格考试大纲的年度更新直接影响相关考生的备考方向与安排，属部委常规政策发布。"
-  },
-  {
-    "id": "aihot-20261229-mof-news-02420e33",
-    "title": "财政部修订金融企业财务快报有关事项",
-    "originalTitle": "财政部关于修订金融企业财务快报有关事项的通知",
-    "summary": "财政部发布通知，对金融企业财务快报有关事项进行修订。具体修订内容以财政部官方通知全文为准。",
-    "url": "http://jrs.mof.gov.cn/gongzuotongzhi/202612/t20261228_4007463.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T10:57:31.005Z",
-    "score": 65,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政策动态",
-      "财政",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "金融企业",
-      "财务快报"
-    ],
-    "context": "财务快报是财政部及时掌握金融企业财务状况的报表渠道，此次修订值得金融机构关注。",
-    "contentHtml": "<p><span><span>财金〔</span><span>2026</span><span>〕</span><span>159</span><span>号</span><span></span></span>&nbsp;</p><p>　　<span><span>为进一步做好金融企业财务快报工作，全面及时掌握全国金融企业的财务状况及资产质量情况，依据《中华人民共和国会计法》、《企业财务会计报告条例》（国务院令第287号）、企业会计准则、《金融企业财务规则》（财政部令第42号）、《金融企业绩效评价办法》（财金〔2016〕35号）、《商业银行绩效评价办法》（财金〔2020〕124号）、《商业保险公司绩效评价办法》（财金〔2022〕72号）</span><span>、《关于引导保险资金长期稳健投资 进一步加强国有商业保险公司长周期考核的通知》</span><span>（财金〔202</span><span>5</span><span>〕</span><span>6</span><span>2号）等有关规定，我部对金融企业财务快报以及编报说明进行了修订。现将有关事项通知如下：</span><span></span></span>&nbsp;</p><p>　　<span><span><b>一、快报构成及填报范围</b></span><span></span></span>&nbsp;</p><p>　　<span><span>本套报表的基本构成包括报表封面，金融企业财务快报主要指标表，（国有）资本保值增值情况表，商业银行、证券类、商业保险公司和其他类金融企业绩效评价基础数据表，银行类、证券类、保险类、担保类和金融资产管理公司类金融企业财务快报补充表（详见附件1）。本套报表适用于境内各类所有制形式和组织形式的金融企业填报。</span><span></span></span>&nbsp;</p><p>　　<span><span><b>二、快报填报要求</b></span><span></span></span>&nbsp;</p><p>　　<span><span>（一）金融企业应严格按照编报说明（详见附件2）填报</span><span>财务快报主要指标表，并根据</span><span>适用类型填报金融企业绩效评价基础数据表和财务快报补充表。</span><span></span></span>&nbsp;</p><p>　　<span><span>（二）</span><span>金融企业原则上</span><span>应</span><span>全级次填报财务快报</span><span>。</span><span>编制合并财务报表的金融企业，均需以合并口径填报。</span><span>中央所属的银行、金融资产管理公司，自2026年四季度起需报送一级分行（分公司）报表。</span><span></span></span>&nbsp;</p><p>　　<span><span>（</span><span>三</span><span>）金融企业</span><span>按规定</span><span>填报（国有）资本保值增值情况表，</span><span>国有独资、国有全资、</span><span>国有绝对控股和</span><span>国有实际控制</span><span>金融企业</span><span>按照国家所有者权益填报国有资本保值增值率，其他金融企业比照规定填报归属母公司所有者权益的资本保值增值率。</span><span></span></span>&nbsp;</p><p>　　<span><span>（</span><span>四</span><span>）</span></span><span>未</span><span>执行《</span><span><span>企业会计准则第25号——</span><span>保险合同</span><span>》（</span><span>财会〔2020〕20号</span></span><span>，</span><span>以下</span><span>简称新</span><span>保险准则</span><span>）的保险类金融企业填报</span><span>保险类金融企业财务快报补充表（未执行新保险准则）</span><span>。</span>&nbsp;</p><p>　　<span>（</span><span>五</span><span>）中央金融企业</span><span>、中央其他部门和机构管理的金融企业（两项统称中央金融机构）</span><span>为联营、合营企业第一大股东，且该联营、合营企业在境内取得金融机构许可证或为类金融企业（如私募基金等）</span><span>的</span><span>，</span><span>中央金融机构需报送</span><span>该</span><span>联营、合营企业的金融企业财务</span><span>快报</span><span>数据。</span>&nbsp;</p><p>　　<span><span>（六）中央金融企业</span><span>需</span><span>按照中央金融企业境外资产情况统计表</span><span>编报说明</span><span>（详见附件4），</span><span>填报</span><span>境外资产情况</span><span>、</span><span>境外资产对手方国家（地区）情况和境外资产分币种情况</span><span>（详见附件</span><span>3</span><span>）。</span><span></span></span>&nbsp;</p><p>　　<span><span><b>三、快报报送要求</b></span><span></span></span>&nbsp;</p><p>　　<span><span>（一）金融企业财务快报主要指标表和银行类、证券类、保险类、担保类和金融资产管理公司类金融企业财务快报补充表按季度报送</span><span>。为测算金融企业绩效评价标准值，当年</span><span>第四季度</span><span>还需报送</span><span>金融企业绩效评价基础数据表</span><span>以及</span><span>（国有）资本保值增值情况表</span><span>，并于第二年决算后按规定报送正式文件</span><span>。</span><span></span></span>&nbsp;</p><p>　　<span><span>各</span><span>中央金融机构</span><span>于第一、二、三季度</span><span>结束</span><span>后10日内向财政部（金融司）报送财务快报主要指标表和补充表，各省、自治区、直辖市、计划单列市财政厅（局）以及新疆生产建设兵团财政局于第一、二、三季度</span><span>结束</span><span>后15日内向财政部（金融司）报送财务快报主要指标表和补充表。第四季度财务快报主要指标表和补充表</span><span>、</span><span>金融企业绩效评价基础数据表</span><span>以及</span><span>（国有）资本保值增值情况表于年度</span><span>结束</span><span>后20日内报送。报送各季度报表时，遇节假日顺延。</span><span></span></span>&nbsp;</p><p>　　<span><span>中央金融企业于每</span><span>季度</span><span>结束</span><span>后</span><span>15个工作日报送中央金融企业境外资产情况统计表。</span><span></span></span>&nbsp;</p><p>　　<span><span>国有大型商业银行还应按照资本补充专项加减分事项有关规定报送相关报表。</span><span></span></span>&nbsp;</p><p>　　<span><span>（二）金融企业财务快报报送资料包括：金融企业财务快报报表、财务快报分析报告（参考格式详见附件</span><span>5</span><span>）。</span><span></span></span>&nbsp;</p><p>　　<span><span>报送资料统一用A4纸打印，报表封面按规定签字、盖章，否则无效</span><span>，</span><span>电子文档同时报送。</span><span></span></span>&nbsp;</p><p>　　<span><span><b>四、其他事项</b></span><span></span></span>&nbsp;</p><p>　　<span><span>各单位</span><span>应按照本通知要求，认真开展金融企业财务快报工作，及时报送数据和有关材料</span><span>。各金融企业以及各地财政部门原则上均应以网络版方式报送，因数据保密等原因无法通过网络版报送的金融企业和地方财政部门仍以单机版方式报送，财务快报</span><span>数据处理软件另行下发。财政部将根据各单位金融企业财务决算报表以及财务快报工作开展情况，按不同档次予以通报。</span><span></span></span>&nbsp;</p><p>　　<span><span>各单位</span><span>在报表编报过程中如有业务或软件方面问题，请及时与财政部金融司和北京久其软件股份有限公司联系。</span><span></span></span>&nbsp;</p><p>　　<span><span>财政部联系电话：010-</span><span>61965470 &nbsp;&nbsp;</span><span>010-6</span><span>1965106</span></span></p><p>　　<span><span>软件</span><span>公司</span><span>联系电话：400-119-9797</span></span></p><p>　　<span><span>E-mail:&nbsp;</span></span><span>jrscwjcc@mof.gov.cn</span></p><p>　　<span>附件：1.金融企业财务快报</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2.</span><span>金融企业财务快报编报说明</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3.</span><span>中央金融企业境外资产情况统计表</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4.中央金融企业境外资产情况统计表</span><span>编报说明</span></p><p>　　<span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5</span><span>.金融企业财务快报分析报告参考格式</span></p><p>财 &nbsp;政 &nbsp;部&nbsp;&nbsp;</p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>21</span><span>日</span>&nbsp;</p>"
-  },
-  {
-    "id": "aihot-20261229-mof-news-9f009496",
-    "title": "财政部云南监管局：四措并举扎实推进财会监督工作走深走实",
-    "originalTitle": "财政部云南监管局：四措并举 扎实推进 财会监督工作走深走实",
-    "summary": "财政部云南监管局通过四措并举，扎实推进财会监督工作走深走实。该内容为其在财政部云南监管局官网发布的财会监督工作动态，未披露具体措施细节。",
-    "url": "http://yn.mof.gov.cn/caizhengjiancha/202612/t20261215_4006632.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T10:57:31.005Z",
-    "score": 50,
-    "tier": "T1",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政策",
-      "财政",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "财会监督",
-      "云南监管局",
-      "财政监管"
-    ],
-    "context": "属地方监管部门阶段性工作动态，可为了解财政系统财会监督执行进展提供参考，市场影响有限。"
-  },
-  {
     "id": "aihot-20261228-hkma-press-9cd8ac4f",
     "title": "香港金管局对圆币钱包科技违反《支付系统及储值支付工具条例》采取纪律处分",
     "originalTitle": "金融管理专员对圆币钱包科技有限公司违反《支付系统及储值支付工具条例》采取纪律处分行动",
@@ -8445,172 +8927,6 @@
     "context": "金管局对持牌支付机构的公开处分，对同类储值支付工具持牌人的合规运营具有警示意义。",
     "contentHtml": "<p>香港金融管理局（金管局）今日（12月29日）宣布，已根据《支付系统及储值支付工具条例》（香港法例第584章）（《支付条例》）完成对圆币钱包科技有限公司（圆币钱包）的调查及纪律处分程序。金融管理专员对圆币钱包违反《支付条例》第8Q条，未能符合其附表3第2部第6(2)(b)条下就打击洗钱及恐怖分子资金筹集措施的最低准则，处以1,400,000港元罚款。</p><p>是次纪律处分行动（<a href=\"https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261229-4/#1\">注1</a>）是根据金管局的调查结果而作出。调查发现圆币钱包在2023年11月16日至2025年3月31日期间未有制定健全及适当的管控制度，以遵守《打击洗钱及恐怖分子资金筹集指引》（储值支付工具持牌人适用）（《指引》）的有关段落（<a href=\"https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261229-4/#2\">注2</a>）。</p><p>是次违规涉及圆币钱包的管控制度在以下四个范畴的缺失：</p><table>\n<tbody>\n<tr>\n<td>(a)&nbsp;</td>\n<td>建立及维持有效的打击洗钱及恐怖分子资金筹集制度，以符合客户尽职审查规定；</td>\n</tr>\n<tr>\n<td>(b)</td>\n<td>符合严格尽职审查的规定；</td>\n</tr>\n<tr>\n<td>(c)</td>\n<td>符合持续监察及可疑交易举报的规定；以及</td>\n</tr>\n<tr>\n<td>(d)</td>\n<td>符合高级管理层监察的规定。</td>\n</tr>\n</tbody>\n</table><p>在决定上述的纪律处分行动时，金融管理专员已考虑有关情况及因素，包括：</p><table>\n<tbody>\n<tr>\n<td>(a)&nbsp;</td>\n<td>调查结果的严重性；</td>\n</tr>\n<tr>\n<td>(b)</td>\n<td>需要向圆币钱包及业界传递明确的阻吓讯息，以表明有效管控措施及程序在应对洗钱及恐怖分子资金筹集风险方面的重要性；</td>\n</tr>\n<tr>\n<td>(c)</td>\n<td>圆币钱包在得悉金管局所指出的缺失后已采取补救措施，并加强其打击洗钱及恐怖分子资金筹集的管控制度；以及</td>\n</tr>\n<tr>\n<td>(d)</td>\n<td>圆币钱包过往并无遭受纪律处分的纪录，并以合作态度解决金管局的关注事项。</td>\n</tr>\n</tbody>\n</table><p>金管局助理总裁（法规及打击清洗黑钱）陈景宏表示：「储值支付工具持牌人如向其他金融机构提供服务，处理该等机构客户的收付款，它们可能面对较高的洗钱及恐怖分子资金筹集风险。在此情况下，持牌人的管控制度须因应它们面对较高的风险调整至相称水平，而持牌人的高级管理层必须作出充分监察，确保其打击洗钱及恐怖分子资金筹集系统与程序设计完善并有效执行。」</p><p>有关连结：<a href=\"https://www.hkma.gov.hk/media/gb_chi/doc/key-information/press-release/2026/20261229c4a1.pdf\">纪律处分行动声明</a></p><p>完</p><p>注：</p><ol>\n<li>上述纪律处分行动是根据《支付条例》第33Q条而作出的。</li>\n<li>《指引》的2023年5月版本适用于有关期间。本新闻稿内提及的《指引》均为该版本。</li>\n</ol>",
     "author": "香港金融管理局"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-5d3a6c30",
-    "title": "国家统计局：2025年全国农业及相关产业增加值占GDP比重为14.98%",
-    "originalTitle": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
-    "summary": "国家统计局公布数据，2025年全国农业及相关产业增加值占GDP比重为14.98%。该数据为官方年度核算结果，可用于观察农业及相关产业在国民经济中的占比水平。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政策与政府动态",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "农业",
-      "GDP占比"
-    ],
-    "context": "国家统计局按年度发布的农业及相关产业核算数据，是衡量农业对整体经济贡献的权威官方口径。"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-136f069e",
-    "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
-    "originalTitle": "2025年全国旅游及相关产业增加值占GDP比重为4.48%",
-    "summary": "国家统计局公布数据，2025年全国旅游及相关产业增加值占GDP比重为4.48%。该数据为官方年度核算结果，用于衡量旅游及相关产业在国民经济中的规模占比。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "旅游产业",
-      "GDP",
-      "宏观数据"
-    ],
-    "context": "旅游及相关产业占GDP比重是观察消费与服务业体量的官方年度指标，可为宏观与消费板块研究提供基准数据。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p>"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-17c8c3b5",
-    "title": "2025年全国文化及相关产业增加值占GDP比重为4.75%",
-    "summary": "国家统计局公布，2025年全国文化及相关产业增加值占GDP比重为4.75%。该数据为国家统计局官方发布的年度宏观统计结果，反映文化产业在国民经济中的占比水平。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 60,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政策动态",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "文化产业",
-      "GDP",
-      "宏观数据"
-    ],
-    "context": "文化及相关产业占GDP比重是观察文化产业体量与中国经济结构变化的核心官方指标。",
-    "contentHtml": "<p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p>"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-b60dcb5c",
-    "title": "2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-    "summary": "国家统计局公布，2025年全国数字经济核心产业增加值占GDP比重为11.0%。该数据为官方权威统计，反映数字经济核心产业在国民经济中的占比水平。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 66,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "数字经济",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "数字经济",
-      "GDP占比",
-      "宏观数据"
-    ],
-    "context": "数字经济核心产业占GDP比重由国家统计局权威发布，是观察数字经济体量与宏观经济结构的重要官方指标。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
-  },
-  {
-    "id": "aihot-20261229-mof-news-592b0564",
-    "title": "《学习与研究》杂志刊发财政部部长蓝佛安署名文章：大力加强财政科学管理",
-    "originalTitle": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
-    "summary": "财政部党组书记、部长蓝佛安在《学习与研究》杂志发表署名文章，题为《大力加强财政科学管理》。财政部官网财政要闻栏目同步刊载了该文章。",
-    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261228_4007566.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T02:05:22.149Z",
-    "score": 76,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "部委政策",
-      "宏观经济",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "蓝佛安",
-      "财政科学管理",
-      "署名文章"
-    ],
-    "context": "财政部长在核心理论期刊发表署名文章，通常被视为下阶段财政管理政策取向的重要信号。",
-    "contentHtml": "<p>　　<span><b>一、深刻认识加强财政科学管理的重要意义</b></span><span></span>&nbsp;</p><p>　　<span>财政科学管理是一项系统性变革，需要遵循经济社会发展客观规律，运用现代管理理念、方法和技术，对财政运行进行全流程、全链条、全方位优化，</span><span>不断提高财政资源配置效率和资金使用效益</span><span>。党中央科学把握党和国家事业发展历史方位、着眼中国式现代化全局，审时度势、通盘考虑作出加强财政科学管理的重大决策</span><span>，具有重要意义。</span><span></span>&nbsp;</p><p>　　<b><span>（一）</span></b><b><span><span>加强财政科学管理是贯彻落实习近平总书记</span></span></b><b><span>重要</span></b><b><span><span>要求的</span></span></b><b><span>关键</span></b><b><span><span>举措。</span></span></b><span><span>党的十八大以来，习近平总书记从战略和全局的高度</span></span><span>，</span><span><span>对事关财政</span></span><span>改革</span><span><span>发展的重大长远问题作出一系列重要指示批示。特别是近年来，面对财政运行中的新形势新挑战，习近平总书记多次强调，</span></span><span>“党政机关要坚持过紧日子”，要“强化监管”“严肃财经纪律”，这为推动财政事业高质量发展提供了根本遵循和科学指引。做好财政工作，首先也是最根本的一条，就是要坚决做到“两个维护”</span><span><span>，以高度的政治自觉和强烈的使命担当，</span></span><span>不折不扣落实好习近平总书记重要指示精神和</span><span><span>党中央决策部署</span></span><span>，</span><span><span>确保</span></span><span><span>财政改革发展各项工作始终沿着正确的政治方向前进。加强财政科学管理是</span><span>“当家理财”的重要抓手，</span></span><span><span>在</span></span><span>研究</span><span><span>预算安排、政策制定、资金使用</span></span><span>、财会监督等过程</span><span><span>中</span></span><span>，需要时时与党中央要求对标对表，</span><span><span>以铁的纪律、铁的规矩、铁的担当、铁的作风，</span></span><span>用更高标准、更严要求提升财政管理水平</span><span><span>。</span></span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span>加强财政科学管理是提升财政治理效能、</span></b><b><span>更好服务</span></b><b><span><span>保障</span></span></b><b><span>中国式现代化建设的</span></b><b><span>客观要求</span></b><b><span>。</span></b><span>当前，我国正处在基本实现社会主义现代化夯实基础、全面发力的关键时期。党的二十届三中全会对进一步全面深化改革、推进中国式现代化作出系统部署，党的二十届四中全会对未来五年国民经济和社会发展进行了科学谋划和战略安排，这些都对发挥财政职能作用提出了更高要求。财税体制深刻影响资源配置，财政政策是宏观调控的重要工具，走好全面建设社会主义现代化国家新征程，必须统筹考虑需要与可能、局部与全局、发展与安全，做好财政政策设计和制度安排，在多元目标中寻求动态平衡，加快构建新发展格局，更好服务党和国家发展大局。这就要求加强财政科学管理，紧紧围绕构建高水平社会主义市场经济体制、推动高质量发展、完善宏观调控、保障和改善民生、推进美丽中国建设等重点领域，优化体制机制，强化管理监督，不断提升财政治理效能，为中国式现代化建设提供坚实财力支撑和政策保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）加强财政科学管理是应对当前财政经济运行新形势、释放更大发展空间的</span></b><b><span>现实</span></b><b><span><span>需要</span></span></b><b><span>。</span></b><span>我国经济基础稳、优势多、韧性强、潜能大，长期向好的支撑条件和基本趋势没有变，同时产业结构、商业模式、人口结构、财富分配等发生深刻变化，对财政运行产生深远影响，</span><span>给财政管理带来前所未有的挑战</span><span>。从财政自身来看，一方面，财政收入增长承压；另一方面，国家建设、民生保障等刚性支出需求不减，财政紧平衡状态仍将持续，一些地方收支矛盾比较突出。应对新形势新挑战迫切需要通过加强财政科学管理，系统谋划财政增收、节支、提效、化险等工作，实施好更加积极的财政政策，加强逆周期和跨周期调节，推动经济实现质的有效提升和量的合理增长，以高水平财政管理有力促进高质量发展</span><span>。</span><span></span>&nbsp;</p><p>　　<span><b>二、以试点探路不断深化对财政科学管理的规律性认识</b></span></p><p>　　<span>按照党中央、国务院决策部署，</span><span>中央和地方通过试点先行，不断探索推进财政科学管理的</span><span><span>有效路径</span></span><span>。</span><span><span>中央层面，自编制</span><span>2025</span><span>年预算起启动零基预算改革试点，并持续扩大试点范围，不断完善改革举措，目前中央一级预算单位已基本实现零基预算改革全覆盖。地方层面，组织</span></span><span>12<span>个</span></span><span>试点</span><span>省份围绕加强财政资源和预算统筹、深化零基预算改革等</span><span>11<span>项任务</span></span><span>开展财政科学管理试点，其他非试点省份也积极主动开展相关探索</span><span>。总的来看，中央和地方坚持目标引领、问题导向，立足当前、着眼长远，重点突破、全面推进，试点取得阶段性成效，科学管理的理念深入人心</span><span>，财政资源统筹能力进一步增强，优化预算分配方式和财政支出管理迈出坚实步伐，财政资金使用绩效持续提高，财政管理系统化、精细化、标准化、法治化水平全面提升。这些成绩的</span><span>取得</span><span><span>，是新时代党的创新理论在财政领域的生动实践，</span></span><span>也进一步</span><span><span>深化了</span></span><span>各方面</span><span><span>对</span></span><span>加强财政科学管理</span><span><span>的</span></span><span>规律性</span><span><span>认识。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）坚持全盘谋划、系统推进。</span></b><span>财政科学管理涉及面广、关系全局</span><span>，需要加强整体谋划、通盘考虑。坚持系统化管理，就是要</span><span>将财政科学管理要求从资金源头贯通到使用末端，既</span><span>要抓收入组织、</span><span>预算统筹、零基预算，解决钱从哪里来、钱该怎么用的问题，又要强化支出流程把控、绩效结果运用、资产盘活利用等，解决钱用得怎么样、怎样用得更好的问题。同时，横向上打破部门壁垒，覆盖到各行业、各领域、各部门和预算单位；纵向上穿透行政层级，从中央和省级层面延伸到市县、乡镇基层，加快建立健全横向到边、纵向到底的财政管理体系，最终实现财政科学管理全领域覆盖、全链条衔接、全方位发力。</span><span></span>&nbsp;</p><p>　　<b><span>（二）坚持精准把控、精细管理。</span></b><span><span>党中央决策部署的落地见效、财政职能作用的充分发挥，最终都需要通过扎实具体的工作去推进落实。坚持精细化管理，就是要把开源节流、量入为出的理念贯穿</span><span>“当家理财”全过程，实现精准配置资源、精准约束行为。要将精打细算、务实精准的要求全面体现到预算管理全过程，逐笔逐项审核预算，有保有压调整结构，分类分档压减开支，探索运用大数据、人工智能等技术手段提升监管效能，切实提高财政资金使用效益，推动财政资金更好地用在发展紧要处和民生急需上。</span></span><span></span>&nbsp;</p><p>　　<b><span>（三）坚持标准引领、规范运行。</span></b><span>科学管理的一个重要方面，是通过一套严格的标准，强化刚性约束，实现管理目标、控制标准、工作程序和操作方法的有机统一，提高管理效率。坚持标准化管理，就是要突出标准先行、强化按规则办事，确保每一笔支出都有据可依、流向清晰，花得合规、用得有效。要健全科学合理的标准体系，完善动态调整机制，充分发挥标准在财政管理中的基础性约束作用。构建清晰统一的工作流程，针对收、支、管、用各个环节，形成可遵循、可操作的行为准则。强化有效制衡的内控机制，</span><span>确保财政资金分配规则、业务流程和岗位职责有效匹配。通过定标准、立规矩，最大程度减少自由裁量空间，让财政权力在阳光下运行</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（四）坚持法治保障、依法理财。</span></b><span>法治是治国理政的基本方式，也是财政科学管理的重要保障</span><span>。坚持法治化管理，就是要</span><span>牢固</span><span>树立依法行政理念，</span><span>在法治轨道上深化改革、强化管理、提升水平</span><span><span>。要持续完善财政法律法规制度体系，厘清各方管理权责，规范政府收支行为。推动各方增强</span><span>“花钱必问效、无效必问责”意识</span></span><span>，把绩效理念和方法融入财政管理全过程，强化事前事中事后预算绩效闭环管理</span><span>。加强财会监督，严肃财经纪律，加大问责力度，不断增强财经纪律约束力和震慑力。</span><span></span>&nbsp;</p><p>　　<span><b>三、准确把握纵深推进财政科学管理的重点任务</b></span><span></span>&nbsp;</p><p>　　<span><span>加强财政科学管理是党中央交给财政部门的一项重要政治任务，也是新征程推动财政高质量发展必须完成的光荣使命，要以久久为功的战略定力，突出重点、与时俱进，在持续攻坚中积小胜为大胜。</span><span>“十五五”时期，我们将深入学习贯彻习近平总书记重要指示批示精神，认真落实党中央、国务院决策部署，把财政科学管理摆在更加突出的位置，聚焦加强财政资源统筹，用好零基预算这个有力抓手，强化压力传导和责任落实，推动财政科学管理由点及面、向纵深发展，更好发挥财政职能作用，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）加强财政资源和预算统筹。</span></b><span>坚持</span><span>多渠道充实财力，集中力量保障国家重大战略任务和基本民生。一是</span><span>加强预算统筹。</span><span><span>坚持</span><span>“收入一个盘子”，将依托行政权力、政府信用、国有资源资产获取的各类收入全部纳入政府预算管理，加强一般公共预算与政府性基金预算、国有资本经营预算统筹衔接。二是</span></span><span>强化存量国有资源资产统筹。</span><span>将盘活国有资产与深化国有企业改革、推动地方政府融资平台转型等结合起来协同推进，充分用好全国行政事业单位国有资产调剂共享平台，强化对财政资本性支出形成资产的全面管理，切实提升国有资产整体运营效益。三是</span><span>注重各类政策工具统筹。</span><span>深化财政金融协同联动，拓展财政资金投入方式，</span><span>综合运用贷款贴息、融资担保、风险补偿等工具，提升财政资金对重点领域的增信、引导与撬动作用</span><span>，实现有限公共资源与政策目标的有效匹配。</span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span><span>深化零基预算改革。</span></span></b><span>将零基预算理念贯穿预算管理全流程，推动优化财政支出结构，构建应保必保、该省尽省、有保有压、讲求绩效的预算分配机制。一是</span><span>优化预算编制管理。</span><span><span>严格审核年度预算资金安排，强化预算评审功能，做好与绩效评估、财政承受能力评估的有效衔接。打破支出固化格局，改变</span><span>“基数</span><span>+</span><span>增长”的预算编制逻辑，从“零”审视所有支出需求，合理确定年度预算重点支出领域和投入方向，切实做到“小钱小气、大钱大方”。</span></span><span>建立健全分类保障机制，</span><span>根据轻重缓急对支出进行分类和排序。二是</span><span>完善项目库管理。</span><span><span>坚持</span><span>“先评估后入库”，做实做细项目储备、申报、立项与实施等工作。按照常态储备、滚动管理、有进有出的要求，加强部门项目库管理，实现部门项目库与预算项目库有效衔接。严格项目审核和预算安排，强化项目和资金全流程管理。三是</span></span><span>健全支出标准体系。</span><span>将支出标准作为预算编制的基本依据，逐步建立健全覆盖基本支出和项目支出、贯通财政标准和部门内部标准的多层次支出标准体系及动态调整机制，为深化零基预算改革提供有力支撑。四是</span><span>强化预算执行刚性约束。</span><span>严格执行人大批准的预算，非经法定程序不得调整，严禁超预算、无预算安排支出，严控预算调剂和追加事项。强化预算执行常态化跟踪，以预算执行刚性约束有力保障零基预算改革落地见效。</span><span></span>&nbsp;</p><p>　　<b><span>（三）注重预算绩效管理。</span></b><span>健全全过程预算绩效管理机制，</span><span><span>推动预算管理向</span><span>“重绩效、强管理”转变。一是</span></span><span>做实事前绩效评估。</span><span>压实部门评估主体责任，加强财政审核力度，开展重大项目事前绩效评估，</span><span><span>加强成本效益分析，</span></span><span>严把政策制定、项目立项关。二是</span><span>强化绩效目标管理和事中绩效监控。</span><span><span>将</span></span><span>科学合理设定绩效目标作为编制预算的重要要求，增强绩效目标与支出内容的关联性、与预算金额的匹配性，更好体现项目主要产出和核心效果。依托预算管理一体化系统，扎实开展绩效运行监控，及时发现和纠正绩效运行偏差。三是</span><span>加强事后绩效评价。</span><span>提高项目绩效自评质量，督促部门加大重点履职项目评价力度</span><span><span>，</span></span><span>优化</span><span><span>财政</span></span><span>重点评价工作机制，强化重大财税政策落实情况跟踪问效。健全绩效评价结果与预算安排、完善政策等挂钩机制，充分发挥绩效管理的激励约束作用。</span><span></span>&nbsp;</p><p>　　<b><span>（四）提升财会监督工作质效。</span></b><span>进一步健全完善财会监督体系机制，强化财经纪律约束，确保财政运行更加规范有序</span><span>。一是</span><span>紧盯重点领域，严厉纠治突出问题。</span><span>聚焦习近平总书记重要指示批示、党中央重大决策部署以及防范化解地方政府隐性债务风险、专项债券和超长期特别国债使用、财政收入情况、转移支付资金、落实过紧日子要求、国有资产管理、财务造假和会计评估舞弊等重点领域，加大监管力度，推动以查促改、以改促治。二是</span><span>优化监督方式，加强全链条监督和定期复检。</span><span>完善事前事中事后全链条监督机制，推动日常监督与专项监督融合促进，持续优化财会监督检查组织方式，建立重大监督事项台账管理制度和阶段性定期复检评估机制。三是</span><span>抓牢问题整改，强化追责问责和通报曝光。</span><span>加强财会监督与审计监督等各类监督的深度融合、高效联动，从严从实抓好问题整改，加大问题线索移送力度，依规依纪依法严肃追责问责。强化问题和典型案例通报曝光，推动各方面切实管好用好财政资金。</span><span></span>&nbsp;</p><p>　　<b><span>（五）增强财政运行可持续性。</span></b><span>坚持统筹发展和安全，强化底线思维，以财政的平稳、可持续运行，为高质量发展提供安全保障。一是</span><span>有效防范化解地方政府债务风险。</span><span>加快化解存量隐性债务</span><span>，</span><span>分类有序推动融资平台改革转型。构建同高质量发展相适应的政府债务管理长效机制。二是</span><span>确保基层财政平稳运行。</span><span>严格落实</span><span>“县级为主、市级帮扶（兜底）、省级兜底”的</span><span><span>分级责任体系，加强地方财政运行监测预警，筑牢兜实基层</span><span>“三保”底线。建立健全增收节支机制。</span></span><span>继续加大一般性转移支付力度，完善促进高质量发展激励约束机制。</span><span></span>&nbsp;</p><p>　　<b><span>四、全力保障财政科学管理落地见效</span></b></p><p>　　<span>财政科学管理是一项复杂的系统性工程，必须坚持系统集成、协同高效，以上下贯通、严密顺畅的工作机制为保障，以高素质专业化的干部队伍为支撑，更多运用信息化数字化智能化工具为财政管理赋能，切实把科学管理理念转化为治理效能，确保财政科学管理各项任务落实落细。</span><span></span>&nbsp;</p><p>　　<b><span>（一）凝聚财政科学管理强大合力。</span></b><span>财政科学管理涉及主体多、工作链条长，必须广泛凝聚共识，坚持高位推动与协同联动相结合。</span><span>纵向上，从中央到地方要上下贯通、一贯到底，强化对收支全链条、工作各环节的管理；横向上，推动管理要求向各主管部门、各级预算单位全面延伸，确保应管尽管。要充分发挥党总揽全局、协同各方的领导核心作用，建立</span><span>健全</span><span>党委领导、政府主导、</span><span>财政部门牵头抓总、各预算单位协同配合的工作机制，推动形成更大工作合力</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（二）加强专业人才队伍建设。</span></b><span>聚焦夯实人才队伍根基，着力打造政治过硬、业务精湛、作风优良的财政财务会计资产干部队伍。紧密结合财税改革、收支管理、财会监督等职能，完善干部教育培训长效机制，加强财政科学管理专题培训，持续提升干部综合素质和专业素养。切实发挥财政部专家工作室、人才库等</span><span>的</span><span>研究攻坚和人才培养双重作用，为财政科学管理提供坚强人才保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）</span></b><b><span>强化信息化数智化支撑</span></b><b><span>。</span></b><span>加快推进财政数字化建设，运用现代信息技术为财政管理赋能。完善预算管理一体化系统，持续拓展系统功能</span><span>，拓宽财政数据资源，推进财政部门与相关部门信息共享共用</span><span>。</span><span><span>积极探索</span><span>“人工智能</span><span>+</span><span>”财政科学管理模式，辅助开展智能审核、动态监控、趋势研判等工作，全面提升财政资源配置效率与风险预警能力。</span></span><span></span>&nbsp;</p>"
   },
   {
     "id": "aihot-20261228-hkma-press-27973b5e",
@@ -15923,329 +16239,5 @@
     ],
     "context": "这是《金融时报》针对英国汽车金融不当销售赔偿乱象的官方立场表态，关乎FCA监管公信力与英国金融业声誉。",
     "contentHtml": "<p>FCA must be seen to be holding those responsible for car finance compensation fiasco to account</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137413248466997384",
-    "title": "特朗普表态拒签收紧 AI 芯片出口限制法案，称其“没有必要”且损害美中关系",
-    "originalTitle": "美国总统唐纳德·特朗普表示，他不会签署一项将进一步收紧人工智慧晶片出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。",
-    "author": "@bbcchinese (BBC News 中文)",
-    "summary": "BBC 中文报道，美国总统特朗普明确表示不会签署进一步收紧 AI 芯片出口限制的法案，认为该法案“没有必要”，并将对美中关系造成“严重损害”。",
-    "url": "https://x.com/bbcchinese/status/2137413248466997384",
-    "source": "X",
-    "publishedAt": "2026-12-28T05:00:04.000Z",
-    "fetchedAt": "2026-12-28T05:58:50.060Z",
-    "score": 89,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观政策",
-      "AI基础设施",
-      "金融市场"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "特朗普",
-      "AI芯片",
-      "出口管制",
-      "中美关系"
-    ],
-    "context": "美国对华 AI 芯片出口政策风向直接牵动算力产业链预期，以及全球半导体板块与中概科技股的短期定价。",
-    "contentHtml": "<p>据 BBC News 中文快讯，美国总统唐纳德·特朗普公开表示，他不会签署一项旨在进一步收紧人工智能芯片出口限制的法案。</p>\n<p>特朗普在表态中直指这项立法「没有必要」，并警告称一旦落地将对美中关系造成「严重损害」。这一表态为近期紧张的全球 AI 算力供应链与中美科技博弈释放了重要政策信号。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bbcchinese（BBC News 中文） · 2026-12-28 13:00（北京时间）</p>\n<p>美国总统唐纳德·特朗普表示，他不会签署一项将进一步收紧人工智慧晶片出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。https://t.co/0QWmtLaycD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bbcchinese/status/2137413248466997384\" target=\"_blank\" rel=\"noopener\">https://x.com/bbcchinese/status/2137413248466997384</a> ｜ 互动数据：14 赞 / 0 转发 / 3 书签 / 9971 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137411037120917966",
-    "title": "Arbitrum 链上 RWA 首次突破 12 亿美元，代币化基金市值年内达 11 亿美元",
-    "originalTitle": "This week on Arbitrum: RWAs on Arbitrum crossed $1.2B for the first time",
-    "author": "@arbitrum (Arbitrum)",
-    "summary": "Arbitrum 官方公布最新周报数据：链上真实世界资产（RWA）规模首次突破 12 亿美元，其中 2026 年代币化基金在 Arbitrum One 上的市值已达 11 亿美元；同时 Aragon 后量子多签方案正式上线。",
-    "url": "https://x.com/arbitrum/status/2137411037120917966",
-    "source": "X",
-    "publishedAt": "2026-12-28T04:51:17.000Z",
-    "fetchedAt": "2026-12-28T04:59:20.196Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "金融市场",
-      "市场动态"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Arbitrum",
-      "RWA",
-      "代币化基金",
-      "后量子安全"
-    ],
-    "context": "链上 RWA 与代币化基金在 L2 持续放量，表明机构级资产上链正从概念试点转向规模化沉淀。",
-    "contentHtml": "<p>Arbitrum 官方发布最新生态周报，披露多项关键里程碑：Arbitrum 链上 RWA（真实世界资产）总规模首次突破 12 亿美元大关，其中 2026 年 Arbitrum One 上的代币化基金市值达到 11 亿美元，成为核心增量来源。</p>\n<p>生态基础设施与交易活跃度同步走高：Arbitrum One 的 PGA 优先费突破 70 万美元、累计交易量超 7800 万笔；@aeroxyz 上线仅两个月交易量便超 13 亿美元跃居链上第二大 DEX；此外，Aragon 的后量子安全多签方案也已正式部署上线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@arbitrum（Arbitrum） · 2026-12-28 12:51（北京时间）</p>\n<p>This week on Arbitrum: <br><br>&gt; RWAs on Arbitrum crossed $1.2B for the first time<br><br>&gt; PGA on Arbitrum One reached $700k+ in priority fees and 78M+ in transactions<br><br>&gt; In 2026 tokenized funds reached $1.1 billion in market cap on Arbitrum One <br><br>&gt; @aeroxyz hit $1.3B+ in trading volume and became the #2 DEX by volume on Arbitrum One in just two months<br><br>&gt; Tokenized stocks from @xStocksFi have grown to $500K+ in market cap on Arbitrum One in 2026 <br><br>&gt; @AragonProject's post-quantum multisig solution is now live on Arbitrum<br><br>&gt; @perpcity hit $1M in total perp trading volume<br><br>&gt; @FolksFinance adds new $USDG pool on Arbitrum One</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/arbitrum/status/2137411037120917966\" target=\"_blank\" rel=\"noopener\">https://x.com/arbitrum/status/2137411037120917966</a> ｜ 互动数据：7 赞 / 0 转发 / 0 书签 / 5602 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137410732136247571",
-    "title": "法国 AI 公司 Mistral 确认发生安全事件，波及沙盒运行环境",
-    "originalTitle": "France's Mistral says security incident hit sandboxes",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社快讯报道，法国大模型公司 Mistral 确认遭遇安全事件，受影响范围为旗下沙盒（sandboxes）环境。",
-    "url": "https://x.com/Reuters/status/2137410732136247571",
-    "source": "X",
-    "publishedAt": "2026-12-28T04:50:04.000Z",
-    "fetchedAt": "2026-12-28T05:58:50.060Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI研究与安全",
-      "AI基础设施"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Mistral",
-      "网络安全",
-      "Sandbox",
-      "AI安全"
-    ],
-    "context": "随着各大模型厂商广泛部署代码执行与 Agent 沙盒，沙盒隔离与运行时安全已成为 AI 基础设施的关键攻防面。",
-    "contentHtml": "<p>路透社消息称，法国头部 AI 公司 Mistral 已确认发生一起安全事件，其沙盒（sandboxes）环境受到波及。</p>\n<p>当前大模型与智能体产品普遍依赖云端沙盒执行代码和工具调用，沙盒层一旦出现安全漏洞或入侵风险，直接关系到开发者租户隔离与企业数据安全，后续披露的受影响范围和修复方案值得关注。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-28 12:50（北京时间）</p>\n<p>France's Mistral says security incident hit sandboxes https://t.co/BEhTxpnTHN</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137410732136247571\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137410732136247571</a> ｜ 互动数据：14 赞 / 0 转发 / 6 书签 / 30021 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137409456388616316",
-    "title": "黄金 2026 年累计下跌约 16%，恐创 2013 年以来最差年度表现",
-    "originalTitle": "MARKETS: Gold is heading for its worst year since 2013, down about 16% in 2026 and 36% below its record high.",
-    "author": "@BSCNews (BSCN)",
-    "summary": "BSCN 援引市场数据指出，2026 年黄金全年累计跌幅约 16%，目前价格较历史高点已回撤 36%，正迈向 2013 年以来的最差年度表现。",
-    "url": "https://x.com/BSCNews/status/2137409456388616316",
-    "source": "X",
-    "publishedAt": "2026-12-28T04:45:00.000Z",
-    "fetchedAt": "2026-12-28T04:59:20.196Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "金融市场",
-      "市场动态"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "黄金",
-      "大宗商品",
-      "宏观市场",
-      "年度盘点"
-    ],
-    "context": "黄金从历史高位深度回撤并创十三年最差年度表现，是大类资产年度轮动的重要风向标。",
-    "contentHtml": "<p>据 BSCN 汇总的年末大类资产表现，黄金在 2026 年遭遇明显回调，年内累计下跌约 16%，按当前走势将录得自 2013 年以来的最差年度战绩。</p>\n<p>从高点回撤幅度看，当前金价已较历史峰值回落 36%。贵金属年末的深度出清与强势美元、实际利率预期变化密切相关，引发全球 macro 交易员重新评估避险资产配置权重。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-28 12:45（北京时间）</p>\n<p>MARKETS: Gold is heading for its worst year since 2013, down about 16% in 2026 and 36% below its record high. https://t.co/2sEw2cnNwB</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137409456388616316\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137409456388616316</a> ｜ 互动数据：6 赞 / 0 转发 / 1 书签 / 4377 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137408969660624961",
-    "title": "Claude Desktop 被逆向拆出加密检测模块「Umber Finch」，Anthropic 确认已关闭测试",
-    "originalTitle": "一个用了五个月的Claude Ultra账号在12月16日被封，这名中国作者随后逆向了Claude Desktop，翻出一个叫Umber Finch的加密模块。",
-    "author": "@fxtrader (外汇交易员)",
-    "summary": "开源项目 LiteLoaderCC 作者在账号被封后逆向 Claude Desktop，发现名为 Umber Finch 的远程下发加密检查模块，可检测代理工具、虚拟机甚至键鼠操作频率。Anthropic 工程师 Addy Osmani 回应称系防账号农场测试且已关闭，但仍引发社区强烈隐私质疑。",
-    "url": "https://x.com/fxtrader/status/2137408969660624961",
-    "source": "X",
-    "publishedAt": "2026-12-28T04:43:04.000Z",
-    "fetchedAt": "2026-12-28T05:58:50.060Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI应用与Agent",
-      "AI研究与安全",
-      "开发工具"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Anthropic",
-      "Claude",
-      "隐私安全",
-      "逆向工程"
-    ],
-    "context": "AI 桌面客户端拥有更高的本地系统权限，反滥用风控与用户设备隐私之间的边界正成为开发者社区高度敏感的议题。",
-    "contentHtml": "<p>一名中国开发者在自己的 Claude Ultra 账号被封后，通过开源项目 LiteLoaderCC 对 Claude Desktop 客户端进行逆向分析，发现内部存在一个名为「Umber Finch」的加密模块。该模块会在登录时向服务器请求解密授权，按远程开关在本地执行设备环境检查并回传结果。</p>\n<p>分析显示，该检测会扫描 Clash、Sing-box 等代理特征，识别 VMware 等虚拟机与调试环境，甚至统计 5 秒内的键盘和鼠标操作次数。Claude Code 工程师 Addy Osmani 随后在 X 回应称，这是针对部分账户的反账号农场与转卖测试，未读取聊天内容且目前已关闭，但评论区仍普遍认为此举越界。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-28 12:43（北京时间）</p>\n<p>一个用了五个月的Claude Ultra账号在12月16日被封，这名中国作者随后逆向了Claude Desktop，翻出一个叫Umber Finch的加密模块。这件事在X上传开后，Anthropic员工回应说，这是为了抓账号农场和转卖Claude访问权限的人做的测试，已经关掉。<br><br>Umber Finch是Claude Desktop里一个加密模块的内部名字。把它拆开的是GitHub上的开源项目LiteLoaderCC。项目作者表示，自己当时正在调试代码，输入框突然被锁，申诉后没有解封，然后第二天又注册了一个Pro账号，只活了三天。作者气不过，随后做了这个插件框架，开始逆向，在Claude Desktop中发现了一个加密文件。<br><br>用户登录Claude Desktop后，客户端向Anthropic服务器请求设备检查授权。服务器根据账号情况及远程开关，决定是否触发检查，并提供解密所需的授权信息。客户端解密并运行本地检查模块、打包检查结果，并提交给Anthropic服务器。<br><br>研究者还发现，这项测试会检查Clash、Sing-box等代理工具特征、识别VMware等虚拟机和调试环境，甚至甚至检查键盘和鼠标活动（5秒内键盘/鼠标操作次数）。<br><br>Claude Code工程师 @addyosmani 对此回应，这是针对部分Claude Desktop账户进行的测试，旨在识别违反政策的用户行为，并未读取聊天记录，目前已经关闭了这项测试。Addy进一步表示，自己并未参与相关改动，但在得知情况后推动关闭，并要求公司未来提高标准<br><br>评论区继续炸锅， 认为这种做法不合适，并将此与FBI监听类比。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2137408969660624961\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2137408969660624961</a> ｜ 互动数据：88 赞 / 0 转发 / 28 书签 / 22417 浏览</p>"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-eae0349e",
-    "title": "泰国11月工厂产出超预期，受人工智能相关需求推动",
-    "originalTitle": "受人工智能相关需求推动，泰国11月工厂产出超预期",
-    "summary": "泰国11月制造业产出涨幅超出经济学家预期，泰国工业经济办公室（OIE）数据显示其受到人工智能（AI）相关投资蓬勃发展的强劲推动。AI相关需求成为拉动泰国制造业增长的关键动力。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfshhf4624833.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T04:40:55.000Z",
-    "fetchedAt": "2026-12-28T04:44:37.161Z",
-    "score": 60,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "海外市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "泰国",
-      "制造业产出",
-      "AI需求",
-      "宏观经济"
-    ],
-    "context": "AI投资热潮正传导至实体经济，泰国制造业产出数据是直接例证，对观察AI产业链景气度有参考价值。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-a7ef41a4",
-    "title": "内地首次金融业遭AI黑客攻击 银行紧急通知拔U盾",
-    "originalTitle": "内地首次金融业被AI黑客攻击 银行紧急通知拔U盾",
-    "summary": "乌鲁木齐警方12月27日通报，内地首次出现针对金融业的AI黑客攻击：乌市一企业对公账户自12月22日18时至23日11时发生数百笔非正常资金转出，疑似银企直联业务端口遭网络恶意攻击。警方称这并非单一企业或某款软件的偶然遭遇，已有企业出现千万级损失，银行紧急通知客户拔下U盾防范。",
-    "url": "https://finance.eastmoney.com/a/202612283965492493.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T04:40:11.000Z",
-    "fetchedAt": "2026-12-28T04:44:37.161Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "金融科技",
-      "风险事件",
-      "国内快讯",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "网络安全",
-      "AI黑客",
-      "金融安全",
-      "银行"
-    ],
-    "context": "银企直联端口成为AI攻击突破口，暴露企业网银新型安全风险，金融机构与企业客户安全防线面临新考验。",
-    "contentHtml": "<p>　　“近日，乌市一企业报警，自12月22日18时至23日11时，公司对公账户资金发生数百笔非正常业务资金转出，疑似银企直联业务端口遭受网络恶意攻击。”乌鲁木齐公安微信公众号12月27日发文称，这不是单一企业或某一款软件的偶然遭遇，已有企业出现千万级损失。</p><p>　　此外，多家媒体报道，50多家第三方支付机构的银企直联业务端口的结算账户遭到黑客借助AI工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在12月24日夜间。</p><p>　　这是自2026年9月末以来，黑客借助AI密集攻击全球金融<span>系统潮的</span>首个中国内地案例。记者从多个信源确认，数家支付机构银企直联端口被入侵。金融监管机构随即发出<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1705\">风险提示</a></span><span></span>。一位受访的国有大行人士透露，12月25日接到上级单位通知，“近两日为资金诈骗风险高危时段，要求各网点务必第一时间通知辖内银企直联及司库客户，于当日内拔除银企直联U盾，做到人员离岗即拔、妥善保管，保障资金安全”。</p><p>（文章来源：财联社）</p><p><span>文章来源：财联社</span>\n                                        <span>责任编辑：70</span>\n                            </p><p>原标题：内地首次金融业被AI黑客攻击 银行紧急通知拔U盾</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e5%86%85%e5%9c%b0%e9%a6%96%e6%ac%a1%e9%87%91%e8%9e%8d%e4%b8%9a%e8%a2%abAI%e9%bb%91%e5%ae%a2%e6%94%bb%e5%87%bb+%e9%93%b6%e8%a1%8c%e7%b4%a7%e6%80%a5%e9%80%9a%e7%9f%a5%e6%8b%94U%e7%9b%be&amp;systype=3&amp;id=202612283965492493\">举报</a>\n                                    </p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137408231697793344",
-    "title": "华尔街本周前瞻：美股震荡收官之周，投资者紧盯美联储会议纪要",
-    "originalTitle": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社发布华尔街本周前瞻指出，在经历高波动的 2026 年后，美股迎来最后一个交易周，市场核心焦点集中在即将公布的美联储会议纪要，以寻找明年利率路径的关键线索。",
-    "url": "https://x.com/Reuters/status/2137408231697793344",
-    "source": "X",
-    "publishedAt": "2026-12-28T04:40:08.000Z",
-    "fetchedAt": "2026-12-28T04:59:20.196Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "市场政策"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "华尔街",
-      "美股",
-      "美联储纪要",
-      "年末收官"
-    ],
-    "context": "年末交投清淡往往放大波动，美联储纪要成为决定美股能否平稳收官的核心宏观事件。",
-    "contentHtml": "<p>据路透社华尔街周度前瞻，美股正进入 2026 年的收官交易周。回顾这一年，美股在宏观政策、AI 估值分歧与地缘扰动下反复震荡。</p>\n<p>本周投资者最关注的催化剂是美联储最新会议纪要，市场希望从中进一步确认决策层对通胀黏性及 2027 年降息节奏的真实态度，从而为年末调仓与跨年布局定调。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-28 12:40（北京时间）</p>\n<p>Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year https://t.co/tceoUvKgva</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137408231697793344\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137408231697793344</a> ｜ 互动数据：6 赞 / 0 转发 / 2 书签 / 20942 浏览</p>"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-fb86f345",
-    "title": "TrendForce：DDR5 16Gb (2Gx8) 4800/5600现货均价较上日持平",
-    "summary": "TrendForce数据显示，12月28日内存颗粒DDR5 16Gb (2Gx8) 4800/5600现货均价较上日持平。同日DDR4 16Gb (2Gx8) 3200现货均价较上日下跌0.58%，DDR4 8Gb (1Gx8) 3200现货均价较上日持平。",
-    "url": "https://finance.eastmoney.com/a/202612283965492087.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T04:39:02.000Z",
-    "fetchedAt": "2026-12-28T04:44:37.161Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "半导体",
-      "市场行情",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "存储芯片",
-      "DDR5",
-      "现货价格",
-      "TrendForce"
-    ],
-    "context": "存储颗粒现货报价日度跟踪，当日主流型号价格基本走平，仅DDR4 16Gb小幅回落，属于常规行情快讯。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-8ec51b7b",
-    "title": "郎咸朋加盟新石器出任技术合伙人 挑战L4百万台量产",
-    "originalTitle": "郎咸朋加盟新石器 挑战L4百万台量产",
-    "summary": "新石器宣布郎咸朋博士加盟公司并出任技术合伙人，全面负责技术战略和研发体系，推动无人驾驶技术在物流领域规模化落地。郎咸朋于2018年加入理想汽车，全面负责智能驾驶的技术路线、研发组织和量产交付。加盟新石器后，他还将探索无人装卸、无人搬运等物流应用。",
-    "url": "https://finance.eastmoney.com/a/202612283965492173.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T04:38:58.000Z",
-    "fetchedAt": "2026-12-28T04:44:37.161Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国内快讯",
-      "自动驾驶",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "新石器",
-      "郎咸朋",
-      "自动驾驶",
-      "L4"
-    ],
-    "context": "郎咸朋自2018年起执掌理想汽车智驾研发与量产，此番转战L4物流无人车赛道，量产落地进展值得关注。",
-    "contentHtml": "<p>　　新石器宣布，郎咸朋博士加入公司，出任技术合伙人。他将全面负责公司的技术战略和研发体系，统筹技术团队建设，进一步推动无人驾驶技术在<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0422\">物流</a></span><span></span>领域的规模化落地，并探索无人装卸、无人搬运等<span>物流</span>领域的应用。郎咸朋于2018年加入<span><a href=\"http://quote.eastmoney.com/unify/r/105.LI\">理想汽车</a></span><span></span>，全面负责<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0802\">智能驾驶</a></span><span></span>的技术路线、研发组织和量产交付。</p><p>　　新石器公司创始人兼CEO余恩源表示：“郎博经历过L2百万台量产的实践锤炼，加入新石器后将向L4百万台量产这一世界性难题发起挑战。他提出的‘部署后进化’，正是新石器从国内数百座城市走向全球所要解决的核心问题。郎博的加入将进一步强化新石器公司的技术研发与产品迭代能力，加快端到端自动化<span>物流</span>体系的建设，实现从农田到餐桌、从工厂到门店全链路贯通。”</p><p>（文章来源：人民财讯）</p>"
   }
 ]
