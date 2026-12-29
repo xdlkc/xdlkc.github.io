@@ -1,5 +1,260 @@
 [
   {
+    "id": "x-hot-20261229-2137789368811307352",
+    "title": "安全机构披露：黑客攻破 AI 基础设施窃取 LiteLLM 主密钥，自建 100 万美元额度 API Key",
+    "originalTitle": "💀 Hackers NEED AI budgets too.",
+    "author": "@BlockSecTeam (BlockSec)",
+    "summary": "安全团队 BlockSec 披露最新一起针对 AI 基础设施的入侵事件：攻击者潜入土耳其一家企业系统后窃取其 LiteLLM 主密钥，并自行签发了一把 30 天内消费上限高达 100 万美元的未授权 API Key。同条简报还汇总了近期印度银行、日本医疗机构及美国教育科技平台的数据与资金安全事件。",
+    "url": "https://x.com/BlockSecTeam/status/2137789368811307352",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:54:38.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "网络安全",
+      "AI产业",
+      "AI编程"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "LiteLLM",
+      "API安全",
+      "BlockSec",
+      "AI基础设施"
+    ],
+    "context": "企业大规模部署大模型网关后，API 密钥与算力配额正成为黑客直接变现的新目标。",
+    "contentHtml": "<p>安全机构 BlockSec 发布安全周报，其中最受 AI 工程圈关注的是一起发生在土耳其的入侵案：黑客突破企业内网后盗取了 LiteLLM 的主密钥（master key），直接为自己创建了一张 30 天消费上限 100 万美元的 API Key。</p>\n<p>这表明随着大模型调用成本居高不下，企业级 LLM 网关和密钥管理已成为高价值攻击面，安全防护需要与传统云凭证同等对待。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BlockSecTeam（BlockSec） · 2026-12-29 13:54（北京时间）</p>\n<p>💀 Hackers NEED AI budgets too.</p>\n<p>After breaking into a company’s systems, they created their own API key with a US$1 million spending limit for 30 days.</p>\n<p>▪️ An unnamed company · Türkiye, AI infrastructure</p>\n<p>An attacker stole the company's LiteLLM master key and created an unauthorised API key with a US$1 million spending limit.</p>\n<p>▪️ Bank of Maharashtra · India, banking</p>\n<p>Police recovered ₹220 million of the estimated ₹920 million stolen in a cyberattack on the bank.</p>\n<p>▪️ Japanese Medical Specialty Board · Japan, healthcare</p>\n<p>A breach at a service provider exposed the personal details of 204,664 doctors, including login passwords and copies of 40 medical licences.</p>\n<p>▪️ Blackboard · US, EdTech</p>\n<p>A cyberattack prompted Blackboard to take its learning platform offline worldwide. Services have since resumed for most customers.</p>\n<p>▪️ eCash · Crypto wallet</p>\n<p>An attacker published a malicious version of the Cashtab web wallet. Users who visited the site during a nearly five-hour window may have had their seed phrases exposed.</p>\n<p>▪️ City of Kraków · Poland, government</p>\n<p>A cyberattack disrupted public services, leaving residents unable to pay for parking or buy public transport passes through the city's app.</p>\n<p>▪️ Halo · UK, enterprise software</p>\n<p>Halo temporarily took all hosted HaloPSA systems offline and urged self-hosted customers to do the same as attackers exploited unpatched servers.</p>\n<p>#Cybersecurity #AISecurity #PaymentSecurity</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BlockSecTeam/status/2137789368811307352\" target=\"_blank\" rel=\"noopener\">https://x.com/BlockSecTeam/status/2137789368811307352</a> ｜ 互动数据：0 赞 / 0 转发 / 1 书签 / 211 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137786782100185358",
+    "title": "彭博精选 21 家值得关注的 AI 初创公司及估值：月之暗面、Manus、Cognition AI 等入选",
+    "originalTitle": "有兴趣AI创业和前沿的必看！ Bloomberg精选了未来需要关注的21家AI初创公司，共7类每类各三家，含估值。我转载过来了。原文链接在最下面。",
+    "author": "@shawnyinmr (Shawn Yin)",
+    "summary": "彭博社梳理出未来最值得关注的 21 家 AI 初创公司并按新实验室、AI 智能体、安全、基础设施、中国、机器人与国防 7 大赛道分组。榜单同时列出估值参考，包括 Cognition AI（780 亿）、月之暗面（约 500 亿）、Baseten（300 亿）与 Manus（约 40 亿）等。",
+    "url": "https://x.com/shawnyinmr/status/2137786782100185358",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:44:21.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI产业",
+      "大模型",
+      "独立开发"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI创业",
+      "彭博榜单",
+      "月之暗面",
+      "Manus"
+    ],
+    "context": "2026 年末一级市场资金继续向头部新实验室、编程智能体、算力基础设施与具身智能集中。",
+    "contentHtml": "<p>博主 Shawn Yin 整理转载了彭博社评出的 21 家未来重点 AI 初创公司名单，覆盖新 AI 实验室、AI 智能体、AI 安全、基础设施、中国公司、机器人与国防 7 个方向，每类 3 家并附带最新估值参考。</p>\n<p>榜单中既有 Mira Murati 的 Thinking Machines Lab、Jeff Dean 领衔的 Discovery Loop，也有高估值的 Cognition AI、Sierra、Baseten，以及月之暗面、Manus、DFSX 三家中国背景公司。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@shawnyinmr（Shawn Yin） · 2026-12-29 13:44（北京时间）</p>\n<p>有兴趣AI创业和前沿的必看！ Bloomberg精选了未来需要关注的21家AI初创公司，共7类每类各三家，含估值。我转载过来了。原文链接在最下面。</p>\n<p>这21家是：</p>\n<p>🧠 新AI实验室</p>\n<p>Thinking Machines Lab：OpenAI前CTO Mira Murati创办，做模型构建与微调工具｜120亿</p>\n<p>Discovery Loop：Jeff Dean领导，用AI加速科研｜未披露</p>\n<p>Flapping Airplanes：研发更省数据、更省算力的模型｜约60亿</p>\n<p>🤖 AI智能体</p>\n<p>Cognition AI：自主编程智能体｜780亿</p>\n<p>Instinct：处理日常事务的个人助理｜100亿</p>\n<p>Sierra Technologies：客服语音助手和聊天机器人｜300亿</p>\n<p>🛡️ AI安全</p>\n<p>XBOW：用AI找软件漏洞｜超10亿</p>\n<p>Arena：模型测评与对比｜31亿</p>\n<p>Artificial Intelligence Underwriting Co.：为保险市场评估AI产品风险｜未披露</p>\n<p>⚙️ 基础设施</p>\n<p>Baseten：模型部署和运行的云平台｜300亿</p>\n<p>Ricursive：用AI设计芯片｜40亿</p>\n<p>Unconventional AI：高能效AI计算｜45亿</p>\n<p>🇨🇳 中国</p>\n<p>Moonshot AI（月之暗面）：自研大模型｜约500亿</p>\n<p>Manus：通用智能体，另有个人助理Cue｜约40亿</p>\n<p>DFSX：AI芯片｜约18亿</p>\n<p>🦾 机器人</p>\n<p>Genesis AI：多任务通用机器人｜35亿</p>\n<p>Agile Robots：人形机器人、机械臂及控制软件｜85亿</p>\n<p>Skild AI：机器人控制的通用模型｜超140亿</p>\n<p>🚁 国防</p>\n<p>Saronic Technologies：海上无人平台及软件｜92.5亿</p>\n<p>Hadrian：航空航天与国防自动化工厂｜78.7亿</p>\n<p>Neros：军用FPV无人机｜25亿</p>\n<p>https://t.co/S5sz8obXZP</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/shawnyinmr/status/2137786782100185358\" target=\"_blank\" rel=\"noopener\">https://x.com/shawnyinmr/status/2137786782100185358</a> ｜ 互动数据：8 赞 / 0 转发 / 7 书签 / 404 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137783420906614925",
+    "title": "2026 年以来五只现货 XRP ETF 累计净流入 5.89 亿美元，但仍低于去年末两月逾 11 亿美元规模",
+    "originalTitle": "🚨MONEY: Investors Pour $589 MILLION into Spot $XRP ETFs.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 披露的资金流数据显示，尽管期间经历过三个月的净流出，五只现货 XRP ETF 在 2026 年迄今仍实现累计净流入 5.89 亿美元。不过与 2025 年最后两个月便吸金逾 11 亿美元的爆发期相比，今年整体增量明显放缓。",
+    "url": "https://x.com/BSCNews/status/2137783420906614925",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:31:00.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "美股"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "XRP",
+      "现货ETF",
+      "加密市场",
+      "资金流向"
+    ],
+    "context": "除比特币与以太坊外，主流山寨币现货 ETF 的年度资金沉淀情况成为衡量机构配置意愿的重要风向标。",
+    "contentHtml": "<p>最新统计显示，五只现货 XRP ETF 在 2026 年虽然遭遇了三个月的阶段性净流出，但全年至今仍保持 5.89 亿美元的累计净流入。</p>\n<p>不过相比 2025 年最后两个月一口气吸收超 11 亿美元的高峰期，今年资金流入节奏明显降温。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-29 13:31（北京时间）</p>\n<p>🚨MONEY: Investors Pour $589 MILLION into Spot $XRP ETFs.</p>\n<p>Despite three months of net outflows, the five spot @XRP ETFs have seen +$589M in net inflows in 2026 so far.</p>\n<p>That said, this is less than it added in just two months of 2025. The @Ripple products soaked up over $1.1B in the final two months of last year.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137783420906614925\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137783420906614925</a> ｜ 互动数据：23 赞 / 0 转发 / 0 书签 / 5506 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137783240291410006",
+    "title": "xAI 称迁至裸机 C++ 把 6 个月训练压至 20 天，开发者热议 AI 行业为何仍重度依赖 Python",
+    "originalTitle": "Genuine question @grok",
+    "author": "@CodeWithAmann (Aman 🧋)",
+    "summary": "马斯克称 xAI 从 JAX 迁移至裸机 C++ 后将原本 6 个月的训练任务压缩到 20 天，引发开发者社区围绕训练框架选型的讨论。帖子对比了 OpenAI、Anthropic、Google、Meta 与 DeepSeek 的技术栈，追问若 C++ 提速如此显著，行业为何依然离不开 Python。",
+    "url": "https://x.com/CodeWithAmann/status/2137783240291410006",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:30:17.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "AI编程",
+      "AI产业"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "xAI",
+      "C++",
+      "Python",
+      "模型训练"
+    ],
+    "context": "大模型训练进入极致算力效率竞争阶段，底层 C++/CUDA/PTX 定制与上层 Python 研发效率之间的权衡成为工程焦点。",
+    "contentHtml": "<p>马斯克宣称 xAI 从 JAX 转向裸机 C++ 后，将耗时 6 个月的训练周期缩短至 20 天，随即在 X 上引发关于 AI 基础设施语言栈的热议。</p>\n<p>发帖者梳理了各家主流路线——OpenAI 与 Anthropic 以 Python 为主、Google 用 JAX、Meta 用 PyTorch、DeepSeek 深挖 CUDA 与 PTX——并抛出核心疑问：底层 C++ 性能优势这么大，为何全行业仍高度依赖 Python 生态。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CodeWithAmann（Aman 🧋） · 2026-12-29 13:30（北京时间）</p>\n<p>Genuine question @grok</p>\n<p>OpenAI uses Python.</p>\n<p>Anthropic uses Python.</p>\n<p>Google uses JAX.</p>\n<p>Meta uses PyTorch.</p>\n<p>DeepSeek optimizes CUDA and PTX.</p>\n<p>Yet Elon says xAI moved from JAX to bare-metal C++ and reduced a 6-month training run to 20 days.</p>\n<p>If C++ is that much faster, why is the entire AI industry still relying so heavily on Python?</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CodeWithAmann/status/2137783240291410006\" target=\"_blank\" rel=\"noopener\">https://x.com/CodeWithAmann/status/2137783240291410006</a> ｜ 互动数据：26 赞 / 1 转发 / 2 书签 / 422 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137783237917229378",
+    "title": "古巴克制未实施报复，亚太股市周二普遍走高",
+    "originalTitle": "Asia shares rise as Cuba refrains from retaliation https://t.co/TCz5juNUF8",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社快讯称，在美国对古巴发动军事打击后，古巴方面保持克制未采取报复行动，市场对局势进一步失控的担忧暂缓，亚太股市周二随之走高。",
+    "url": "https://x.com/Reuters/status/2137783237917229378",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:30:16.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "地缘政治",
+      "宏观"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "亚太股市",
+      "地缘政治",
+      "路透社",
+      "古巴"
+    ],
+    "context": "此前美股因美军打击古巴而收跌，古巴方面的克制表态暂时稳住了亚洲交易时段的风险偏好。",
+    "contentHtml": "<p>据路透社报道，在美军对古巴实施打击后，古巴方面并未立即发起军事报复，地缘冲突短期升级的风险有所缓和。</p>\n<p>受避险情绪降温带动，亚太主要股指在周二交易时段迎来反弹走高。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 13:30（北京时间）</p>\n<p>Asia shares rise as Cuba refrains from retaliation https://t.co/TCz5juNUF8</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137783237917229378\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137783237917229378</a> ｜ 互动数据：7 赞 / 0 转发 / 2 书签 / 22573 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137782466043654191",
+    "title": "Claude 应用系统指纹风波后续：Addy Osmani 公开致歉并承诺加强发布前审查",
+    "originalTitle": "I want to say that we're sorry.",
+    "author": "@addyosmani (Addy Osmani)",
+    "summary": "针对 Claude 应用内置系统指纹检测代码引发的开发者信任危机，Addy Osmani 发文公开致歉，承认团队缺乏透明度且代码采集范围过宽。他表示相关测试已面向所有用户全面关闭，团队将加强发布前的人工审查机制。",
+    "url": "https://x.com/addyosmani/status/2137782466043654191",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:27:12.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI产业",
+      "大模型",
+      "AI编程"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Claude",
+      "Anthropic",
+      "隐私安全",
+      "AddyOsmani"
+    ],
+    "context": "桌面端与本地化 AI 编程工具权限越来越深，开发者对遥测与反欺诈检测的透明度要求正迅速提高。",
+    "contentHtml": "<p>Claude 应用被曝内置系统指纹检测模块后，Addy Osmani 正式发文致歉，直言这次改动缺乏透明度、代码采集范围过宽，无论出于何种反欺诈考虑都不妥当。</p>\n<p>他强调用户不应靠第三方脚本才能搞清楚工具如何使用数据，并确认相关测试已对所有用户关闭，接下来将收紧发布前审查流程，把挽回开发者信任列为新年头号任务。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@addyosmani（Addy Osmani） · 2026-12-29 13:27（北京时间）</p>\n<p>I want to say that we're sorry.</p>\n<p>This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.</p>\n<p>People have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience.</p>\n<p>Many of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. We'll still need to test ways to prevent fraud and we'll find ways to be more transparent when we do.</p>\n<p>The tests are off for everyone.</p>\n<p>I know some of you trust us less now. I get it and an apology won't fix that alone. We'll work really hard to earn that back and it's going to be my top priority going into the new year.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/addyosmani/status/2137782466043654191\" target=\"_blank\" rel=\"noopener\">https://x.com/addyosmani/status/2137782466043654191</a> ｜ 互动数据：483 赞 / 0 转发 / 126 书签 / 36327 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137779259934744805",
+    "title": "SoSoValue：12 月 28 日比特币现货 ETF 净流入 1.48 亿美元，以太坊现货 ETF 净流出 968 万美元",
+    "originalTitle": "据 SoSoValue 数据，美东时间 12 月 28 日，比特币现货 ETF 总净流入 1.48 亿美元。昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 7810.85 万美元。以太坊现货 ETF 总净流出 967.52 万美元，昨日单日净流出最多的以太坊现货 ETF 为灰度（Grayscale）以",
+    "author": "@wublockchain12 (吴说区块链)",
+    "summary": "据吴说区块链援引 SoSoValue 数据，美东时间 12 月 28 日美国比特币现货 ETF 单日总净流入 1.48 亿美元，其中贝莱德 IBIT 净流入 7810.85 万美元居首。同期以太坊现货 ETF 总净流出 967.52 万美元，主要来自灰度 ETHE 流出。",
+    "url": "https://x.com/wublockchain12/status/2137779259934744805",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:14:28.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "美股",
+      "企业动态"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "比特币ETF",
+      "以太坊ETF",
+      "贝莱德",
+      "加密资金流"
+    ],
+    "context": "年末机构资金在加密现货 ETF 上呈现明显分化，比特币 ETF 连续录得净流入而以太坊 ETF 承压。",
+    "contentHtml": "<p>根据 SoSoValue 统计，美东时间 12 月 28 日美国比特币现货 ETF 整体实现 1.48 亿美元净流入，贝莱德旗下 IBIT 单日吸金 7810.85 万美元，继续领跑同类产品。</p>\n<p>反观以太坊现货 ETF 当日录得 967.52 万美元净流出，灰度以太坊信托 ETHE 成为最主要的资金流出方。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@wublockchain12（吴说区块链） · 2026-12-29 13:14（北京时间）</p>\n<p>据 SoSoValue 数据，美东时间 12 月 28 日，比特币现货 ETF 总净流入 1.48 亿美元。昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 7810.85 万美元。以太坊现货 ETF 总净流出 967.52 万美元，昨日单日净流出最多的以太坊现货 ETF 为灰度（Grayscale）以太坊信托 ETF ETHE，单日净流出为 967.52 万美元。</p>\n<p>https://t.co/gEElMFdOUl</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/wublockchain12/status/2137779259934744805\" target=\"_blank\" rel=\"noopener\">https://x.com/wublockchain12/status/2137779259934744805</a> ｜ 互动数据：4 赞 / 0 转发 / 0 书签 / 1039 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137775655228187039",
+    "title": "普京签署法律将非法加密货币挖矿入刑：最高罚款 250 万卢布、判刑 5 年并没收资产",
+    "originalTitle": "BREAKING: 🇷🇺 Russian President Putin signs law criminalizing illegal crypto mining.",
+    "author": "@CryptooIndia (Crypto India)",
+    "summary": "据 Crypto India 援引消息，俄罗斯总统普京已正式签署法律，将非法加密货币挖矿定为刑事犯罪。新法规定违者最高可被处以 250 万卢布（约合 3.04 万美元）罚款、最高 5 年监禁，并可没收相关财产与资产。",
+    "url": "https://x.com/CryptooIndia/status/2137775655228187039",
+    "source": "X",
+    "publishedAt": "2026-12-29T05:00:08.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策监管",
+      "海外政策",
+      "国际动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "俄罗斯",
+      "加密挖矿",
+      "监管政策",
+      "加密货币"
+    ],
+    "context": "俄罗斯在合规化引导算力与电力管控的同时，对未经登记及窃电挖矿行为持续升级刑事打击力度。",
+    "contentHtml": "<p>俄罗斯总统普京签署新法案，正式将非法加密货币挖矿纳入刑事追责范围，大幅抬高违规成本。</p>\n<p>根据法案条款，非法挖矿者最高面临 250 万卢布（约 3.04 万美元）罚款以及最高 5 年有期徒刑，涉案财产与相关资产亦可被依法没收。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-29 13:00（北京时间）</p>\n<p>BREAKING: 🇷🇺 Russian President Putin signs law criminalizing illegal crypto mining.</p>\n<p>- Fines of up to 2.5 million rubles ($30,400).</p>\n<p>- Prison terms of up to 5 years.</p>\n<p>- Property and assets can be confiscated. https://t.co/T9xuvkbPzK</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2137775655228187039\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2137775655228187039</a> ｜ 互动数据：20 赞 / 0 转发 / 0 书签 / 4130 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-eastmoney-724-6d34033f",
     "title": "地产缩表四年后，龙湖集团出海签约美国、越南等多国项目",
     "originalTitle": "地产缩表四年后 活下来的房企这样“活着”",
@@ -293,6 +548,38 @@
     ],
     "context": "随着能直接操作网页与支付流程的桌面和浏览器 AI 智能体普及，各国金融监管机构正加紧划定消费者授权边界。",
     "contentHtml": "<p>路透社消息显示，英国监管部门已向公众发出明确警示，建议消费者不要把银行卡号、登录凭证等银行信息提供给 AI 智能体。</p>\n<p>随着各类代理工具开始接管比价、填表乃至自动下单操作，智能体权限过高带来的数据泄露与资金误付风险正成为监管重点。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 12:30（北京时间）</p>\n<p>UK watchdog tells consumers not to share bank details with AI agents https://t.co/yXLYXwCmOy</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137768162493956432\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137768162493956432</a> ｜ 互动数据：15 赞 / 0 转发 / 5 书签 / 24705 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137768049939820610",
+    "title": "经济学家 Steve Keen 评房贷首付从 30% 降至 5%：低首付推高全民竞价与房价，最大赢家是银行与中介",
+    "originalTitle": "30% then. 5% now.",
+    "author": "@ProfSteveKeen (Prof. Steve Keen)",
+    "summary": "经济学家 Steve Keen 对比两代人购房门槛称，过去银行要求 30% 首付，如今最低 5% 首付即可贷款 95% 买房。他指出低首付表面上帮了刚需，实际上放大了全体买家的举债竞价能力并推高房价，真正获益的是银行、中介与广告平台，呼吁限制银行住房信贷投放。",
+    "url": "https://x.com/ProfSteveKeen/status/2137768049939820610",
+    "source": "X",
+    "publishedAt": "2026-12-29T04:29:55.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "房地产",
+      "宏观政策",
+      "市场动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "房地产",
+      "房贷首付",
+      "信贷周期",
+      "SteveKeen"
+    ],
+    "context": "全球多地通过降低首付比例刺激楼市成交，信贷宽松究竟改善可负担性还是推升资产价格再度引发争论。",
+    "contentHtml": "<p>经济学家 Steve Keen 发帖对比了银行房贷政策的变化：他父亲做银行家的年代买房必须拿出 30% 首付，而现在 5% 首付就能撬动 95% 的银行按揭。</p>\n<p>他认为低首付看似在帮购房者上车，但当所有人都能借更多钱时，只会推高整体竞价与房价水平，最终红利落入银行、房产中介和广告媒体口袋，因此主张对银行住房信贷规模设限。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ProfSteveKeen（Prof. Steve Keen） · 2026-12-29 12:29（北京时间）</p>\n<p>30% then. 5% now.</p>\n<p>My father was a banker. He would not lend anybody the money for a house unless they had a deposit worth 30% of the price. People complained about how hard it was to get a loan.</p>\n<p>Today you can buy a house with a 5% deposit and borrow the other 95% from the bank.</p>\n<p>It sounds like help for buyers. But when everybody can borrow more, everybody bids more, and the price goes up. The people who gain are the banks, the real estate agents and the media that sells the ads.</p>\n<p>We should control how much banks are allowed to lend for housing.</p>\n<p>Full analysis link in the first comment.</p>\n<p>#Housing #Mortgage</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ProfSteveKeen/status/2137768049939820610\" target=\"_blank\" rel=\"noopener\">https://x.com/ProfSteveKeen/status/2137768049939820610</a> ｜ 互动数据：34 赞 / 7 转发 / 8 书签 / 1294 浏览</p>"
   },
   {
     "id": "aihot-20261229-sina-finance-158e367d",
@@ -906,6 +1193,38 @@
       "大模型"
     ],
     "context": "大模型厂商将内部攻防实战经验产品化切入企业安全市场，攻击实测结果对安全团队有参考价值。"
+  },
+  {
+    "id": "x-hot-20261229-2137754228881768600",
+    "title": "开源中文 AI 通识读本《AI学》上线不足一月获 1151 Star：用高中数学讲懂大模型与智能体",
+    "originalTitle": "发现了一套用高中数学讲懂大模型的中文 AI 通识读本：《AI学》",
+    "author": "@jimohuoshan (寂寞火山)",
+    "summary": "由高健坤统筹编写、AI 辅助编校的开源中文读本《AI学》在 GitHub 建仓不到一个月即收获 1151 颗星。全书上下册共 178 页，不需要编程基础，上册拆解 Transformer、上下文与智能体概念，下册直接用高中向量、概率与不等式讲透底层原理，并提供免费 PDF 与互动实验。",
+    "url": "https://x.com/jimohuoshan/status/2137754228881768600",
+    "source": "X",
+    "publishedAt": "2026-12-29T03:35:00.000Z",
+    "fetchedAt": "2026-12-29T06:00:22.935Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "大模型",
+      "AI产业",
+      "独立开发"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "开源项目",
+      "AI学",
+      "GitHub",
+      "大模型科普"
+    ],
+    "context": "大模型走向普及后，面向零编程基础读者的结构化中文入门与数学直觉读本在开源社区持续走红。",
+    "contentHtml": "<p>一本名为《AI学》的开源中文 AI 通识读本在 GitHub 上线不到一个月已突破 1151 Star，主打不写代码、只用高中数学就能看懂大模型原理。</p>\n<p>全书分上下两册共 178 页，上册介绍 Transformer、上下文窗口、深度思考与智能体等核心概念，下册用向量、概率和不等式拆解工作机制，开放免费 PDF 下载与在线互动数学实验。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@jimohuoshan（寂寞火山） · 2026-12-29 11:35（北京时间）</p>\n<p>发现了一套用高中数学讲懂大模型的中文 AI 通识读本：《AI学》</p>\n<p>GitHub 建仓不到一个月，已经有 1,151 颗星了！</p>\n<p>上下册共178页，上册讲 Transformer、大模型的上下文、深度思考、智能体等基本概念，下册用向量、概率、不等式来解释这些东西到底是怎么工作的。</p>\n<p>里面有个例子很有意思：假设3个 AI 独立回答同一道二选一的题，每个正确率都是30%，如果少数服从多数，最终正确率反而只有21.6%。当然，现实中的模型对错并不一定相互独立。</p>\n<p>适合高中生，也适合想弄明白 AI 原理的零基础读者，不需要先学编程。作者高健坤统筹编写，AI辅助编校，并非官方教材。</p>\n<p>中文上下册 PDF 都可以免费下载，还有在线试读和互动数学实验。</p>\n<p>GitHub：https://t.co/gzr0rBZO8Q</p>\n<p>在线版：https://t.co/aIxXwu2xJU</p>\n<p>教材采用 CC BY-NC-SA 4.0，允许非商用分享，商业使用需另行授权。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/jimohuoshan/status/2137754228881768600\" target=\"_blank\" rel=\"noopener\">https://x.com/jimohuoshan/status/2137754228881768600</a> ｜ 互动数据：4 赞 / 2 转发 / 6 书签 / 405 浏览</p>"
   },
   {
     "id": "x-hot-20261229-2137751711620198593",
@@ -15923,331 +16242,5 @@
       "行业观点"
     ],
     "context": "在人形机器人热度持续升温的背景下，重工巨头掌门人的冷静表态对判断产业落地路径有参考价值。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-980d7929",
-    "title": "日产汽车股价下跌4.8%",
-    "summary": "日产汽车股价下跌4.8%。该快讯未说明下跌的具体原因或触发因素。",
-    "url": "https://finance.eastmoney.com/a/202612283965375378.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T00:15:24.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "股市动态",
-      "汽车行业",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "日产汽车",
-      "股价下跌",
-      "市场快讯"
-    ],
-    "context": "日产单日股价波动快讯，缺乏原因说明，后续走势与公司动向值得持续关注。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-28c5aadb",
-    "title": "诺奖得主罗伯特·恩格尔：AI泡沫风险拉响警报",
-    "summary": "诺奖得主罗伯特·恩格尔警告，当前许多AI相关资产定价反映的是对未来多年生产率的预期，AI泡沫风险已拉响警报。他指出标普500指数集中度上升的风险可通过等权重指数等方式降低，但代价是可能放弃上行收益。他还提醒，当AI管理大量基金时，可能因使用相同数据来源和相似模型给出相同建议，形成看似羊群行为的共振风险。",
-    "url": "https://finance.eastmoney.com/a/202612283965373933.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T00:15:20.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "海外市场",
-      "市场观点",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "AI泡沫",
-      "罗伯特·恩格尔",
-      "标普500",
-      "市场风险"
-    ],
-    "context": "作为诺奖级经济学家对AI资产定价的系统性预警，切中当前美股高集中度与AI估值争议，对资产配置有参考价值。"
-  },
-  {
-    "id": "x-hot-20261228-2137341509565366778",
-    "title": "美国商会调查：约 33% 使用 AI 的美国小企业计划扩大招聘，显著高于未用 AI 企业",
-    "originalTitle": "AI adoption is reshaping hiring plans at US small businesses:",
-    "author": "@KobeissiLetter (The Kobeissi Letter)",
-    "summary": "美国商会对 751 名小企业主的调查显示，采用 AI 的小企业中有约 33% 计划增加招聘；过去 12 个月里，已使用 AI 的企业有 23% 扩大了团队，而未用 AI 的企业这一比例仅为 9%。此外，削减岗位或减少初级招聘的比例低于 20%，AI 正逐步从降本工具转为业务扩张引擎。",
-    "url": "https://x.com/KobeissiLetter/status/2137341509565366778",
-    "source": "X",
-    "publishedAt": "2026-12-28T00:15:00.000Z",
-    "fetchedAt": "2026-12-28T00:57:21.023Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI应用",
-      "就业市场",
-      "宏观经济"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "AI就业",
-      "小企业",
-      "美国商会",
-      "生产力"
-    ],
-    "context": "市场一直在争论 AI 普及究竟会带来大规模裁员还是创造增量岗位，来自中小企业的实证调查为判断真实落地效果提供了重要切片。",
-    "contentHtml": "<p>根据美国商会（US Chamber of Commerce）对 751 名小企业主开展的最新调查，AI 工具正在明显改变美国中小企业的用工计划：在已采用 AI 的小企业中，约有 33% 计划接下来扩大招聘规模。</p>\n<p>回看过去一年，使用 AI 的小企业里有 23% 已经增加了员工人数，大幅高于未使用 AI 企业的 9%；同时，明确削减特定岗位或压缩初级招聘的受访者占比不到 20%。另有 34% 的受访企业预计在不增员的情况下提升产出，26% 预计工作方式更灵活，20% 预计将诞生全新岗位。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-28 08:15（北京时间）</p>\n<p>AI adoption is reshaping hiring plans at US small businesses:<br><br>~33% of US small firms using AI plan to increase hiring, according to an October survey of 751 small-business owners conducted by the US Chamber of Commerce.<br><br>Over the previous 12 months, 23% of small businesses using AI already increased hiring, compared with just 9% of those not using AI.<br><br>Furthermore, fewer than 20% of respondents whose businesses use AI or plan to use it have eliminated specific roles or reduced entry-level hiring.<br><br>34% of respondents whose firms use AI expect higher productivity without increasing headcount.<br><br>26% anticipate more flexible work arrangements, while 20% anticipate the creation of new roles.<br><br>AI adoption is increasingly becoming a driver of business expansion.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2137341509565366778\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2137341509565366778</a> ｜ 互动数据：197 赞 · 18 转发 · 35 书签 · 45 评论</p>"
-  },
-  {
-    "id": "aihot-20261228-wscn-global-d0ce417b",
-    "title": "《环球时报》评Anthropic正变成\"人类公敌\"：贪婪双标暴露自私，\"焚书取材\"损害文明",
-    "originalTitle": "《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明",
-    "author": "赵颖",
-    "summary": "《环球时报》发表评论称，Anthropic正变成\"人类公敌\"，其贪婪与双重标准暴露出自私本性。评论指其\"焚书取材\"的行为损害人类文明。",
-    "url": "https://wallstreetcn.com/articles/3788998",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-28T00:12:59.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "舆论动态",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "Anthropic",
-      "环球时报",
-      "AI舆论",
-      "媒体评论"
-    ],
-    "context": "主流媒体以罕见严厉措辞点名批评头部AI公司，相关舆论风向值得行业关注。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-c016c8a2",
-    "title": "日本11月工厂产出勉强录得增长 AI前景不确定性积聚",
-    "originalTitle": "日本工厂产出勉强录得增长 AI前景不确定性积聚",
-    "summary": "日本11月工厂产出尽管面临全球AI热潮不确定性及中东局势紧张的挑战，仍勉强录得增长。这一表现显示出日本制造业具备一定韧性。",
-    "url": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-28/doc-inkfrvss6100620.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T00:12:41.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "国际财经",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "日本经济",
-      "工厂产出",
-      "制造业",
-      "AI不确定性"
-    ],
-    "context": "AI热潮前景不明叠加中东地缘紧张，该月度数据成为观察日本制造业抗压能力的重要窗口。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-30b86d44",
-    "title": "梁文锋、杨植麟的家乡如何搞AI？湛江、汕头的两种答案",
-    "originalTitle": "梁文锋、杨植麟的家乡如何搞AI？",
-    "summary": "广东湛江、汕头两座地级市给出了两种截然不同的AI发展路径：一个向内渗透，一个向外交付。DeepSeek创始人梁文锋的家乡湛江把AI渗进城市的毛细血管，月之暗面创始人杨植麟的家乡汕头则把AI服务卖向全球市场。",
-    "url": "https://finance.eastmoney.com/a/202612273965273452.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T00:12:02.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "AI产业",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "AI落地",
-      "湛江",
-      "汕头",
-      "区域经济"
-    ],
-    "context": "两位头部大模型创始人的家乡城市选择不同AI打法，为地级市布局AI产业提供参照。"
-  },
-  {
-    "id": "aihot-20261228-bloomberg-markets-dd902212",
-    "title": "黄金小幅走低，投资者评估中东紧张局势升级",
-    "originalTitle": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
-    "author": "Yihui Xie",
-    "summary": "黄金在假期缩短交易周的开局小幅走低，投资者正追踪中东地区再度出现的冲突。面对中东紧张局势升级，市场正在评估其对金价的影响。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-28T00:06:55.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "大宗商品",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "黄金",
-      "中东局势",
-      "贵金属",
-      "市场快讯"
-    ],
-    "context": "中东地缘紧张局势是影响金价走势的关键变量，假日交投清淡之际避险情绪的边际变化值得关注。",
-    "contentHtml": "<p>Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.</p>"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-8239e206",
-    "title": "日韩股市低开 韩国KOSPI指数开盘下跌1.4%",
-    "summary": "日韩股市开盘走低，韩国KOSPI指数开盘报5173.20点，下跌1.4%；日经指数开盘报60102.01点，下跌0.2%。韩股开盘跌幅明显大于日股。",
-    "url": "https://finance.sina.com.cn/chanjing/cyxw/2026-12-28/doc-inkfrvss6094964.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T00:05:15.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "股市行情",
-      "市场动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "亚太股市",
-      "KOSPI",
-      "日经指数",
-      "市场开盘"
-    ],
-    "context": "亚太两大股指同步低开，可作为观察区域市场开盘情绪与外围行情传导的即时信号。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-0fd87f72",
-    "title": "龙旗科技于12月25日斥资约500.25万元回购16.37万股A股",
-    "summary": "龙旗科技（09611）公告，公司于2026年12月25日斥资约人民币500.25万元回购16.37万股A股。每股回购价格为人民币30.05至31.37元。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-28/doc-inkfrvsp5249419.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T00:03:49.000Z",
-    "fetchedAt": "2026-12-28T00:18:47.418Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "股票市场",
-      "公司动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "龙旗科技",
-      "股份回购",
-      "公司公告",
-      "港股"
-    ],
-    "context": "属上市公司常规回购信息披露，规模不大，可供跟踪龙旗科技股东回报与股价动向的投资者参考。"
-  },
-  {
-    "id": "x-hot-20261228-2137338478006243753",
-    "title": "Anthropic 被曝在 Claude Desktop 暗藏加密扫描模块「Umber Finch」，曝光后紧急关闭",
-    "originalTitle": "Anthropic just got caught hiding an encrypted scanner inside Claude Desktop, and immediately turned it off",
-    "author": "@LuminaBench (Lumina)",
-    "summary": "社区安全研究者解密了 Claude Desktop 内置的一个名为 Umber Finch 的隐藏模块，该模块在用户登录后通过远程密钥解锁。它会自动读取设备硬件与 BIOS ID、Defender 与 BitLocker 状态、开放端口、代理配置、用户名以及 5 秒内的键鼠操作计数，疑似用于排查账号转售，曝光后已被 Anthropic 紧急关停。",
-    "url": "https://x.com/LuminaBench/status/2137338478006243753",
-    "source": "X",
-    "publishedAt": "2026-12-28T00:02:57.000Z",
-    "fetchedAt": "2026-12-28T00:57:21.023Z",
-    "score": 91,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "Claude",
-      "AI安全",
-      "隐私合规"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Anthropic",
-      "Claude Desktop",
-      "安全隐私",
-      "Umber Finch"
-    ],
-    "context": "桌面端 AI 客户端通常拥有较高的本地系统权限，厂商反滥用风控与用户隐私边界之间的冲突正成为开发者社区的敏感焦点。",
-    "contentHtml": "<p>安全研究者在 Claude Desktop 客户端中逆向解密了一个名为「Umber Finch」的隐藏加密模块。该模块平时处于加密状态，在用户完成登录后由服务端下发远程密钥激活，被外界曝光后 Anthropic 已第一时间将其远程关闭。</p>\n<p>从已解密的逻辑来看，该模块会采集本机硬件与 BIOS 标识符、Windows Defender 与 BitLocker 状态、开放端口、代理设置、系统用户名，甚至统计 5 秒内的键盘和鼠标点击次数。外界普遍猜测这是用于打击账号共享或转售的风控测试，但在未明确告知的情况下在桌面端采集深度环境指纹引发了广泛争议。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@LuminaBench（Lumina） · 2026-12-28 08:02（北京时间）</p>\n<p>Anthropic just got caught hiding an encrypted scanner inside Claude Desktop, and immediately turned it off<br><br>People have decrypted a module called Umber Finch that unlocks with a remote key after login<br><br>It checks hardware and BIOS IDs, Defender, BitLocker, open ports, proxies, usernames, and 5 second key and mouse counts<br><br>Annnnd this was apparently a test to catch account resellers 💀 sure</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/LuminaBench/status/2137338478006243753\" target=\"_blank\" rel=\"noopener\">https://x.com/LuminaBench/status/2137338478006243753</a> ｜ 互动数据：142 赞 · 15 转发 · 24 书签 · 7 评论</p>"
   }
 ]
