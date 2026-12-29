@@ -1,0 +1,20 @@
+{
+  "slug": "openaidevs-november-for-openai-developers",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2530,
+  "chunks": 1,
+  "duration_ms": 483156,
+  "duration": "08:03",
+  "cache_hash": "2eb41b34582dcafb",
+  "highlights": [
+    "能力扩张需硬边界：Codex 沙盒按用户设定限制文件与网络访问，仓库编辑不默认联网；Private Safety Processing 将加密审核记录留在用户自有环境，审核方无需接触提示词与响应。",
+    "云端执行闭环：Codex Cloud 可绑定 GitHub 或 GitLab，或从空白环境启动；Agent 在云端浏览器与虚拟桌面中构建、测试、复现 Bug，再以私密预览链接或 SSH 交付验证，不占用本地算力。",
+    "时延分层降本：Responses API后台模式用2/8小时首响窗口换每Token最高40%节省；语音按5—60秒待机，暂停推理但保留WebRTC，降至0.02美元/分钟，标准价0.05美元/分钟。",
+    "并行 Git 后端：Pando 在保持 Git 用法不变的前提下，让工程师与 Agent 向 monorepo 不同分支并行 push，将 Git push 中位延迟降低近 80%，每天处理近 1 PB 流量。",
+    "性能工厂闭环：桌面端与CLI合入500余个性能PR，应用服务端内存P50降25%、P95降40%，会话载荷由7.48MB降至930KB；多Agent定位回退、提交修复，经工程师审查并在生产验证。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

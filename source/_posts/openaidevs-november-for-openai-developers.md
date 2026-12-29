@@ -11,6 +11,9 @@ tags:
   - "开发者"
 categories:
   - 翻译
+audio: /uploads/openaidevs-november-for-openai-developers/audio.mp3
+audio_mode: podcast
+audio_duration: "08:03"
 ---
 中文翻译｜原作者 [OpenAI Developers](https://x.com/OpenAIDevs)
 
