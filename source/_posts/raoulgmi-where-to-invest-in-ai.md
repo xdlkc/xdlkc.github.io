@@ -10,6 +10,9 @@ tags:
   - "投资"
 categories:
   - 翻译
+audio: /uploads/raoulgmi-where-to-invest-in-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "07:54"
 ---
 中文翻译｜原作者 [Raoul Pal](https://x.com/RaoulGMI)
 
