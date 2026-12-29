@@ -11,6 +11,9 @@ tags:
   - "加密"
 categories:
   - 翻译
+audio: /uploads/raoulgmi-banks-gen-z-strategy-deck/audio.mp3
+audio_mode: podcast
+audio_duration: "06:45"
 ---
 中文翻译｜原作者 [Raoul Pal](https://x.com/RaoulGMI)
 
