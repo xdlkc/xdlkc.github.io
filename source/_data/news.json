@@ -329,6 +329,39 @@
     "context": "美股个股当日涨幅异动类快讯，可供跟踪莫德纳短线表现的投资者参考。"
   },
   {
+    "id": "aihot-20261229-hacker-news-top-71695043",
+    "title": "Marlin-4B：2.6 GB 小模型以 115T/s 速度击败 Mistral 24B 和 Gemma 12B",
+    "originalTitle": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "author": "CostasSarantino",
+    "summary": "Marlin-4B 是一个仅 2.6 GB 的小型模型，项目宣称以 115T/s 的速度击败 Mistral 24B 和 Gemma 12B。项目代码发布在 GitHub，目前登上 Hacker News 热榜，获 72 分和 17 条评论。",
+    "url": "https://github.com/simeronAI/marlin",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-29T15:45:09.000Z",
+    "fetchedAt": "2026-12-29T16:45:46.861Z",
+    "score": 63,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "AI 工程",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Marlin-4B",
+      "小模型",
+      "推理速度",
+      "GitHub"
+    ],
+    "context": "2.6 GB 级模型对标数十倍大的 24B 与 12B 模型，这类效率宣称正是社区热议并有待验证的方向。"
+  },
+  {
     "id": "aihot-20261229-techcrunch-ai-dea4c7df",
     "title": "2027 年 AI 使用成本将更低，建设成本将更高",
     "originalTitle": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -725,6 +758,39 @@
       "语音合成"
     ],
     "context": "把神经 TTS 压缩到 KB 级并免 GPU 运行，对嵌入式与离线语音合成场景很有工程参考价值。"
+  },
+  {
+    "id": "aihot-20261229-hacker-news-top-b5d93297",
+    "title": "网友发帖吐槽：与 Claude 对话开始感觉\"需要律师在场\"",
+    "originalTitle": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "author": "mudil",
+    "summary": "X 用户 dennisivy11 发帖称，与 Claude 对话时开始产生\"需要律师在场\"的感觉，该帖登上 Hacker News 首页引发讨论。帖子目前获得 282 分和 120 条评论。",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-29T14:26:54.000Z",
+    "fetchedAt": "2026-12-29T16:45:46.861Z",
+    "score": 55,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "AI 社区",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Claude",
+      "Hacker News",
+      "社区讨论",
+      "AI 体验"
+    ],
+    "context": "高赞高评论说明这类与 AI 助手对话体验的一手吐槽正在 Hacker News 社区引发共鸣。"
   },
   {
     "id": "aihot-20261229-hacker-news-top-6b4f11d0",
@@ -16227,69 +16293,5 @@
       "平台政策"
     ],
     "context": "平台侧首次明确AI短剧治理标准与额度机制，直接影响AI短剧创作者的生产与分发节奏。"
-  },
-  {
-    "id": "x-hot-20261228-2137492462994403592",
-    "title": "腾讯混元与浙大 ECCV 论文 Stream3D-VLM 承认测试集泄漏并宣布撤稿",
-    "originalTitle": "此前腾讯 AI 混元团队与浙大合作、被 ECCV 录用的论文 Stream3D-VLM 作者宣布正式撤稿",
-    "author": "@_FORAB (AB Kuai.Dong)",
-    "summary": "腾讯 AI 混元团队与浙江大学合作的 ECCV 录用论文 Stream3D-VLM 被社区复现指出存在严重数据泄漏：自测命中率达 98.9%，微调视频时间段后骤降至 11%，甚至原样背出测试集错误标注。作者最新回复承认 4B 模型训练时误混入测试集数据，已决定撤稿。",
-    "url": "https://x.com/_FORAB/status/2137492462994403592",
-    "source": "X",
-    "publishedAt": "2026-12-28T10:14:50.000Z",
-    "fetchedAt": "2026-12-28T10:57:02.465Z",
-    "score": 91,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "前沿模型",
-      "多模态",
-      "学术诚信"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "腾讯混元",
-      "ECCV",
-      "Stream3D-VLM",
-      "撤稿"
-    ],
-    "context": "随着视频理解与空间智能评测竞争加剧，社区对开源权重复现和基准测试污染的核查正变得越来越严格。",
-    "contentHtml": "<p>博主 @ _FORAB 披露，腾讯 AI 混元团队与浙江大学合作、被顶会 ECCV 录用的视频 3D 空间理解论文 Stream3D-VLM 已由作者宣布正式撤稿。</p>\n<p>社区复现发现，该模型在自有测试集上精确命中率高达 98.9%，但稍微移动视频时间段后准确率便暴跌至 11%，甚至将测试集中一段室内视频明显错误的标注（7 秒移动 9459.6 米）精确背到了小数点后一位。</p>\n<p>作者最新回应承认，对外发布的 4B 模型在训练过程中确实误将这部分测试集数据混入训练集，表示承担全部责任并将论文从 ECCV 撤回。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@_FORAB（AB Kuai.Dong） · 2026-12-28 18:14（北京时间）</p>\n<p>还真的被翻出来了。此前腾讯 AI 混元团队与浙大合作，被学术界顶级会议 ECCV 录用的论文，被实锤论文有重大问题，作者刚刚宣布正式撤稿。<br><br>这篇叫 Stream3D-VLM 的论文，主打的是让 AI 边看视频，边实时理解 3D 空间。<br><br>复现的人发现，这模型在自家考题上精确命中率高达 98.9%，但只要把视频时间段稍微挪一下，准确率就暴跌到 11%。<br><br>最离谱的是，测试集里有段室内视频，标了个明显错误的答案，写着 7 秒内相机移动了 9459.6 米，结果模型连这个错数字，都原样背到了小数点后一位。<br><br>作者一开始说可能是版本弄混了，还顺手关了讨论帖，撤了模型权重链接，结果被追问到扛不住。<br><br>今天下午作者最新回复承认，发布的 4B 模型训练时，确实误把这部分测试集数据混了进去，表示承担全部责任，决定把论文从 ECCV 撤回。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/_FORAB/status/2137492462994403592\" target=\"_blank\" rel=\"noopener\">https://x.com/_FORAB/status/2137492462994403592</a> ｜ 互动数据：46 赞 / 4 转发 / 8 书签 / 10178 浏览</p>"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-8c79f5d8",
-    "title": "古巴证实哈瓦那港遭美军袭击",
-    "summary": "12月28日，古巴共产党中央机关报《格拉玛报》刊文证实，美军凌晨袭击了古巴首都哈瓦那港部分区域。古巴方面指美方此举违反国际法、侵犯古巴主权，事件已引发国际社会多方谴责。",
-    "url": "https://finance.eastmoney.com/a/202612283965714619.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T10:13:38.000Z",
-    "fetchedAt": "2026-12-28T10:26:05.066Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "地缘政治",
-      "国际快讯",
-      "古巴",
-      "美军袭击"
-    ],
-    "context": "美古冲突骤然升级的重大地缘政治事件，对全球避险情绪与风险资产定价的冲击值得密切关注。"
   }
 ]
