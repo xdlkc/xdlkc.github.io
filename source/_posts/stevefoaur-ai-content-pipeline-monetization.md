@@ -15,6 +15,9 @@ original_url: https://x.com/stevefoaur/status/2132413496562512144
 original_title: "普通人如何通过 AI 做自媒体流水线赚钱？"
 canonical_original: true
 cover: /uploads/stevefoaur-ai-content-pipeline-monetization/cover.jpg
+audio: /uploads/stevefoaur-ai-content-pipeline-monetization/audio.mp3
+audio_mode: podcast
+audio_duration: "07:07"
 ---
 ![](/uploads/stevefoaur-ai-content-pipeline-monetization/cover.jpg)
 
