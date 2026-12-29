@@ -11,6 +11,9 @@ tags:
   - "Skills"
 categories:
   - 翻译
+audio: /uploads/akhomssi-coding-agent-learn-from-mistakes-skills/audio.mp3
+audio_mode: podcast
+audio_duration: "06:34"
 ---
 中文翻译｜原作者 [EL KHOMSSI ABDERRAHIM⏳](https://x.com/AKhomssi)
 

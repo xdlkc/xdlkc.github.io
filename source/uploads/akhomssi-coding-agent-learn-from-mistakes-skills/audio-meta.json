@@ -1,0 +1,20 @@
+{
+  "slug": "akhomssi-coding-agent-learn-from-mistakes-skills",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2148,
+  "chunks": 1,
+  "duration_ms": 394200,
+  "duration": "06:34",
+  "cache_hash": "adcb55538aa0e087",
+  "highlights": [
+    "失败经验技能化：EvoSkill 将失败编程尝试转化为可复用技能，并支持 Claude Code、Codex 等工具，使一次任务中的排错路径沉淀为后续可调用的执行资产，任务结束不再等同于经验归零。",
+    "交互轨迹自动提炼：AutoSkill 从真实 Agent 交互中学习，并把观测结果演化为可复用技能；相较只收录失败案例，它能利用成功与失败轨迹持续修正策略，将改进嵌入 Agent 的日常执行过程。",
+    "群体协同技能进化：SkillClaw 让多个 Agent 共同改进并共享技能；CoEvoSkills 则以协同进化和验证机制优化多文件技能。前者扩展经验传播范围，后者用验证约束跨文件改动，避免技能仅在局部有效。",
+    "自进化运行框架：Penguin Harness 把自我改进做成编程 Agent 的运行框架，而非附加脚本；构建、测试、学习、评估、改进被组织为连续闭环，使技能演化发生在执行链路内，而非任务结束后的人工整理。",
+    "可靠评估是进化门槛：可靠测试与评估是自我改进不可替代的前提；缺少二者时，Agent 可能把失败策略固化为错误技能，积累越多无效经验反而越会放大偏差。因此闭环必须先建立可信结果判据，再允许经验写回技能库。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
