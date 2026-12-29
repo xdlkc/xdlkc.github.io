@@ -11,6 +11,9 @@ tags:
   - "Token"
 categories:
   - 翻译
+audio: /uploads/ojasmor-satya-nadella-token-budget-rule/audio.mp3
+audio_mode: podcast
+audio_duration: "07:26"
 ---
 中文翻译｜原作者 [Ojas Mor](https://x.com/OjasMor)
 
