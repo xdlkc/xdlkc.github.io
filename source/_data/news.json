@@ -4177,6 +4177,39 @@
     "context": "期货公司每日例行黑色系行情日报，为关注螺纹钢及黑色产业链走势的投资者提供参考。"
   },
   {
+    "id": "aihot-20261229-hacker-news-top-1e09a1cf",
+    "title": "OpenUncensored：面向无审查模型的 OpenRouter 式路由服务",
+    "originalTitle": "OpenRouter for Uncensored Models",
+    "author": "mmh0000",
+    "summary": "OpenUncensored（openuncensored.com）是一个对标 OpenRouter、专注无审查模型的模型路由服务，已登上 Hacker News 热榜。该条目获得 241 分和 101 条评论，开发者社区讨论活跃。",
+    "url": "https://openuncensored.com",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-29T01:30:04.000Z",
+    "fetchedAt": "2026-12-29T09:03:03.075Z",
+    "score": 66,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "AI 基础设施",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Hacker News",
+      "无审查模型",
+      "模型路由",
+      "AI 聚合服务"
+    ],
+    "context": "无审查模型此前缺乏统一聚合与路由入口，此类服务为开发者提供了新的模型访问选择。"
+  },
+  {
     "id": "aihot-20261229-sina-finance-2a7175a6",
     "title": "光大期货12月29日金融日报：A股震荡回调",
     "originalTitle": "光大期货：12月29日金融日报",
@@ -5068,172 +5101,6 @@
     ],
     "context": "长链路工具调用任务中，外围 Harness 设计往往决定智能体上限，如何把工程技巧内化进模型权重是当前前沿研究热点。",
     "contentHtml": "<p>可灵研究团队发布 RSI-Galaxy 框架，核心思路是先让智能体围绕 Codex、Claude Code、DeepSeek Harness、Pi、ReAct 等固定主循环，针对具体任务自动演化五大外围模块（提示词、规划、工具、记忆、上下文管理）。</p>\n<p>团队依托 1000 多个开源 MCP 服务构建了 1 万余个可验证任务，并把跑通的轨迹通过监督微调（SFT）蒸馏回单一通用智能体模型，探索“外围工程能力内化”的新路线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@paperswithcodee（PapersWithCode） · 2026-12-29 08:01（北京时间）</p>\n<p>KlingAI Research (@Kling_ai) just released RSI-Galaxy, a framework where AI agents evolve their own harness for each task, then distill what worked into one general model! 🌌</p>\n<p>&quot;RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents&quot;</p>\n<p>The harness (the prompts, planning, tools, memory and context management around a model) decides much of how reliably an agent finishes long tool-use tasks.</p>\n<p>It covers a fixed main loop (Codex, Claude Code, DeepSeek Harness, Pi, ReAct) with five modules evolved per task, 10,000+ verifiable tasks built from 1,000+ open-source MCP services, distilling passing traces into one agent with supervised fine-tuning, and much more!</p>\n<p>Read this paper by Yingxin Li, Mingqiao Liu, Kaiyu Jiang and collaborators: https://t.co/BRX2Bf71b2</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/paperswithcodee/status/2137700464535732317\" target=\"_blank\" rel=\"noopener\">https://x.com/paperswithcodee/status/2137700464535732317</a> ｜ 互动数据：6 赞 / 2 转发 / 5 书签 / 246 浏览</p>"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-5d3a6c30",
-    "title": "国家统计局：2025年全国农业及相关产业增加值占GDP比重为14.98%",
-    "originalTitle": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
-    "summary": "国家统计局公布数据，2025年全国农业及相关产业增加值占GDP比重为14.98%。该数据为官方年度核算结果，可用于观察农业及相关产业在国民经济中的占比水平。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政策与政府动态",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "农业",
-      "GDP占比"
-    ],
-    "context": "国家统计局按年度发布的农业及相关产业核算数据，是衡量农业对整体经济贡献的权威官方口径。"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-136f069e",
-    "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
-    "originalTitle": "2025年全国旅游及相关产业增加值占GDP比重为4.48%",
-    "summary": "国家统计局公布数据，2025年全国旅游及相关产业增加值占GDP比重为4.48%。该数据为官方年度核算结果，用于衡量旅游及相关产业在国民经济中的规模占比。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "旅游产业",
-      "GDP",
-      "宏观数据"
-    ],
-    "context": "旅游及相关产业占GDP比重是观察消费与服务业体量的官方年度指标，可为宏观与消费板块研究提供基准数据。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p>"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-17c8c3b5",
-    "title": "2025年全国文化及相关产业增加值占GDP比重为4.75%",
-    "summary": "国家统计局公布，2025年全国文化及相关产业增加值占GDP比重为4.75%。该数据为国家统计局官方发布的年度宏观统计结果，反映文化产业在国民经济中的占比水平。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 60,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政策动态",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "文化产业",
-      "GDP",
-      "宏观数据"
-    ],
-    "context": "文化及相关产业占GDP比重是观察文化产业体量与中国经济结构变化的核心官方指标。",
-    "contentHtml": "<p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p>"
-  },
-  {
-    "id": "aihot-20261229-stats-gov-cn-b60dcb5c",
-    "title": "2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-    "summary": "国家统计局公布，2025年全国数字经济核心产业增加值占GDP比重为11.0%。该数据为官方权威统计，反映数字经济核心产业在国民经济中的占比水平。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T08:29:14.318Z",
-    "score": 66,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "数字经济",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "数字经济",
-      "GDP占比",
-      "宏观数据"
-    ],
-    "context": "数字经济核心产业占GDP比重由国家统计局权威发布，是观察数字经济体量与宏观经济结构的重要官方指标。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
-  },
-  {
-    "id": "aihot-20261229-mof-news-592b0564",
-    "title": "《学习与研究》杂志刊发财政部部长蓝佛安署名文章：大力加强财政科学管理",
-    "originalTitle": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
-    "summary": "财政部党组书记、部长蓝佛安在《学习与研究》杂志发表署名文章，题为《大力加强财政科学管理》。财政部官网财政要闻栏目同步刊载了该文章。",
-    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261228_4007566.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T02:05:22.149Z",
-    "score": 76,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "部委政策",
-      "宏观经济",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "蓝佛安",
-      "财政科学管理",
-      "署名文章"
-    ],
-    "context": "财政部长在核心理论期刊发表署名文章，通常被视为下阶段财政管理政策取向的重要信号。",
-    "contentHtml": "<p>　　<span><b>一、深刻认识加强财政科学管理的重要意义</b></span><span></span>&nbsp;</p><p>　　<span>财政科学管理是一项系统性变革，需要遵循经济社会发展客观规律，运用现代管理理念、方法和技术，对财政运行进行全流程、全链条、全方位优化，</span><span>不断提高财政资源配置效率和资金使用效益</span><span>。党中央科学把握党和国家事业发展历史方位、着眼中国式现代化全局，审时度势、通盘考虑作出加强财政科学管理的重大决策</span><span>，具有重要意义。</span><span></span>&nbsp;</p><p>　　<b><span>（一）</span></b><b><span><span>加强财政科学管理是贯彻落实习近平总书记</span></span></b><b><span>重要</span></b><b><span><span>要求的</span></span></b><b><span>关键</span></b><b><span><span>举措。</span></span></b><span><span>党的十八大以来，习近平总书记从战略和全局的高度</span></span><span>，</span><span><span>对事关财政</span></span><span>改革</span><span><span>发展的重大长远问题作出一系列重要指示批示。特别是近年来，面对财政运行中的新形势新挑战，习近平总书记多次强调，</span></span><span>“党政机关要坚持过紧日子”，要“强化监管”“严肃财经纪律”，这为推动财政事业高质量发展提供了根本遵循和科学指引。做好财政工作，首先也是最根本的一条，就是要坚决做到“两个维护”</span><span><span>，以高度的政治自觉和强烈的使命担当，</span></span><span>不折不扣落实好习近平总书记重要指示精神和</span><span><span>党中央决策部署</span></span><span>，</span><span><span>确保</span></span><span><span>财政改革发展各项工作始终沿着正确的政治方向前进。加强财政科学管理是</span><span>“当家理财”的重要抓手，</span></span><span><span>在</span></span><span>研究</span><span><span>预算安排、政策制定、资金使用</span></span><span>、财会监督等过程</span><span><span>中</span></span><span>，需要时时与党中央要求对标对表，</span><span><span>以铁的纪律、铁的规矩、铁的担当、铁的作风，</span></span><span>用更高标准、更严要求提升财政管理水平</span><span><span>。</span></span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span>加强财政科学管理是提升财政治理效能、</span></b><b><span>更好服务</span></b><b><span><span>保障</span></span></b><b><span>中国式现代化建设的</span></b><b><span>客观要求</span></b><b><span>。</span></b><span>当前，我国正处在基本实现社会主义现代化夯实基础、全面发力的关键时期。党的二十届三中全会对进一步全面深化改革、推进中国式现代化作出系统部署，党的二十届四中全会对未来五年国民经济和社会发展进行了科学谋划和战略安排，这些都对发挥财政职能作用提出了更高要求。财税体制深刻影响资源配置，财政政策是宏观调控的重要工具，走好全面建设社会主义现代化国家新征程，必须统筹考虑需要与可能、局部与全局、发展与安全，做好财政政策设计和制度安排，在多元目标中寻求动态平衡，加快构建新发展格局，更好服务党和国家发展大局。这就要求加强财政科学管理，紧紧围绕构建高水平社会主义市场经济体制、推动高质量发展、完善宏观调控、保障和改善民生、推进美丽中国建设等重点领域，优化体制机制，强化管理监督，不断提升财政治理效能，为中国式现代化建设提供坚实财力支撑和政策保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）加强财政科学管理是应对当前财政经济运行新形势、释放更大发展空间的</span></b><b><span>现实</span></b><b><span><span>需要</span></span></b><b><span>。</span></b><span>我国经济基础稳、优势多、韧性强、潜能大，长期向好的支撑条件和基本趋势没有变，同时产业结构、商业模式、人口结构、财富分配等发生深刻变化，对财政运行产生深远影响，</span><span>给财政管理带来前所未有的挑战</span><span>。从财政自身来看，一方面，财政收入增长承压；另一方面，国家建设、民生保障等刚性支出需求不减，财政紧平衡状态仍将持续，一些地方收支矛盾比较突出。应对新形势新挑战迫切需要通过加强财政科学管理，系统谋划财政增收、节支、提效、化险等工作，实施好更加积极的财政政策，加强逆周期和跨周期调节，推动经济实现质的有效提升和量的合理增长，以高水平财政管理有力促进高质量发展</span><span>。</span><span></span>&nbsp;</p><p>　　<span><b>二、以试点探路不断深化对财政科学管理的规律性认识</b></span></p><p>　　<span>按照党中央、国务院决策部署，</span><span>中央和地方通过试点先行，不断探索推进财政科学管理的</span><span><span>有效路径</span></span><span>。</span><span><span>中央层面，自编制</span><span>2025</span><span>年预算起启动零基预算改革试点，并持续扩大试点范围，不断完善改革举措，目前中央一级预算单位已基本实现零基预算改革全覆盖。地方层面，组织</span></span><span>12<span>个</span></span><span>试点</span><span>省份围绕加强财政资源和预算统筹、深化零基预算改革等</span><span>11<span>项任务</span></span><span>开展财政科学管理试点，其他非试点省份也积极主动开展相关探索</span><span>。总的来看，中央和地方坚持目标引领、问题导向，立足当前、着眼长远，重点突破、全面推进，试点取得阶段性成效，科学管理的理念深入人心</span><span>，财政资源统筹能力进一步增强，优化预算分配方式和财政支出管理迈出坚实步伐，财政资金使用绩效持续提高，财政管理系统化、精细化、标准化、法治化水平全面提升。这些成绩的</span><span>取得</span><span><span>，是新时代党的创新理论在财政领域的生动实践，</span></span><span>也进一步</span><span><span>深化了</span></span><span>各方面</span><span><span>对</span></span><span>加强财政科学管理</span><span><span>的</span></span><span>规律性</span><span><span>认识。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）坚持全盘谋划、系统推进。</span></b><span>财政科学管理涉及面广、关系全局</span><span>，需要加强整体谋划、通盘考虑。坚持系统化管理，就是要</span><span>将财政科学管理要求从资金源头贯通到使用末端，既</span><span>要抓收入组织、</span><span>预算统筹、零基预算，解决钱从哪里来、钱该怎么用的问题，又要强化支出流程把控、绩效结果运用、资产盘活利用等，解决钱用得怎么样、怎样用得更好的问题。同时，横向上打破部门壁垒，覆盖到各行业、各领域、各部门和预算单位；纵向上穿透行政层级，从中央和省级层面延伸到市县、乡镇基层，加快建立健全横向到边、纵向到底的财政管理体系，最终实现财政科学管理全领域覆盖、全链条衔接、全方位发力。</span><span></span>&nbsp;</p><p>　　<b><span>（二）坚持精准把控、精细管理。</span></b><span><span>党中央决策部署的落地见效、财政职能作用的充分发挥，最终都需要通过扎实具体的工作去推进落实。坚持精细化管理，就是要把开源节流、量入为出的理念贯穿</span><span>“当家理财”全过程，实现精准配置资源、精准约束行为。要将精打细算、务实精准的要求全面体现到预算管理全过程，逐笔逐项审核预算，有保有压调整结构，分类分档压减开支，探索运用大数据、人工智能等技术手段提升监管效能，切实提高财政资金使用效益，推动财政资金更好地用在发展紧要处和民生急需上。</span></span><span></span>&nbsp;</p><p>　　<b><span>（三）坚持标准引领、规范运行。</span></b><span>科学管理的一个重要方面，是通过一套严格的标准，强化刚性约束，实现管理目标、控制标准、工作程序和操作方法的有机统一，提高管理效率。坚持标准化管理，就是要突出标准先行、强化按规则办事，确保每一笔支出都有据可依、流向清晰，花得合规、用得有效。要健全科学合理的标准体系，完善动态调整机制，充分发挥标准在财政管理中的基础性约束作用。构建清晰统一的工作流程，针对收、支、管、用各个环节，形成可遵循、可操作的行为准则。强化有效制衡的内控机制，</span><span>确保财政资金分配规则、业务流程和岗位职责有效匹配。通过定标准、立规矩，最大程度减少自由裁量空间，让财政权力在阳光下运行</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（四）坚持法治保障、依法理财。</span></b><span>法治是治国理政的基本方式，也是财政科学管理的重要保障</span><span>。坚持法治化管理，就是要</span><span>牢固</span><span>树立依法行政理念，</span><span>在法治轨道上深化改革、强化管理、提升水平</span><span><span>。要持续完善财政法律法规制度体系，厘清各方管理权责，规范政府收支行为。推动各方增强</span><span>“花钱必问效、无效必问责”意识</span></span><span>，把绩效理念和方法融入财政管理全过程，强化事前事中事后预算绩效闭环管理</span><span>。加强财会监督，严肃财经纪律，加大问责力度，不断增强财经纪律约束力和震慑力。</span><span></span>&nbsp;</p><p>　　<span><b>三、准确把握纵深推进财政科学管理的重点任务</b></span><span></span>&nbsp;</p><p>　　<span><span>加强财政科学管理是党中央交给财政部门的一项重要政治任务，也是新征程推动财政高质量发展必须完成的光荣使命，要以久久为功的战略定力，突出重点、与时俱进，在持续攻坚中积小胜为大胜。</span><span>“十五五”时期，我们将深入学习贯彻习近平总书记重要指示批示精神，认真落实党中央、国务院决策部署，把财政科学管理摆在更加突出的位置，聚焦加强财政资源统筹，用好零基预算这个有力抓手，强化压力传导和责任落实，推动财政科学管理由点及面、向纵深发展，更好发挥财政职能作用，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）加强财政资源和预算统筹。</span></b><span>坚持</span><span>多渠道充实财力，集中力量保障国家重大战略任务和基本民生。一是</span><span>加强预算统筹。</span><span><span>坚持</span><span>“收入一个盘子”，将依托行政权力、政府信用、国有资源资产获取的各类收入全部纳入政府预算管理，加强一般公共预算与政府性基金预算、国有资本经营预算统筹衔接。二是</span></span><span>强化存量国有资源资产统筹。</span><span>将盘活国有资产与深化国有企业改革、推动地方政府融资平台转型等结合起来协同推进，充分用好全国行政事业单位国有资产调剂共享平台，强化对财政资本性支出形成资产的全面管理，切实提升国有资产整体运营效益。三是</span><span>注重各类政策工具统筹。</span><span>深化财政金融协同联动，拓展财政资金投入方式，</span><span>综合运用贷款贴息、融资担保、风险补偿等工具，提升财政资金对重点领域的增信、引导与撬动作用</span><span>，实现有限公共资源与政策目标的有效匹配。</span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span><span>深化零基预算改革。</span></span></b><span>将零基预算理念贯穿预算管理全流程，推动优化财政支出结构，构建应保必保、该省尽省、有保有压、讲求绩效的预算分配机制。一是</span><span>优化预算编制管理。</span><span><span>严格审核年度预算资金安排，强化预算评审功能，做好与绩效评估、财政承受能力评估的有效衔接。打破支出固化格局，改变</span><span>“基数</span><span>+</span><span>增长”的预算编制逻辑，从“零”审视所有支出需求，合理确定年度预算重点支出领域和投入方向，切实做到“小钱小气、大钱大方”。</span></span><span>建立健全分类保障机制，</span><span>根据轻重缓急对支出进行分类和排序。二是</span><span>完善项目库管理。</span><span><span>坚持</span><span>“先评估后入库”，做实做细项目储备、申报、立项与实施等工作。按照常态储备、滚动管理、有进有出的要求，加强部门项目库管理，实现部门项目库与预算项目库有效衔接。严格项目审核和预算安排，强化项目和资金全流程管理。三是</span></span><span>健全支出标准体系。</span><span>将支出标准作为预算编制的基本依据，逐步建立健全覆盖基本支出和项目支出、贯通财政标准和部门内部标准的多层次支出标准体系及动态调整机制，为深化零基预算改革提供有力支撑。四是</span><span>强化预算执行刚性约束。</span><span>严格执行人大批准的预算，非经法定程序不得调整，严禁超预算、无预算安排支出，严控预算调剂和追加事项。强化预算执行常态化跟踪，以预算执行刚性约束有力保障零基预算改革落地见效。</span><span></span>&nbsp;</p><p>　　<b><span>（三）注重预算绩效管理。</span></b><span>健全全过程预算绩效管理机制，</span><span><span>推动预算管理向</span><span>“重绩效、强管理”转变。一是</span></span><span>做实事前绩效评估。</span><span>压实部门评估主体责任，加强财政审核力度，开展重大项目事前绩效评估，</span><span><span>加强成本效益分析，</span></span><span>严把政策制定、项目立项关。二是</span><span>强化绩效目标管理和事中绩效监控。</span><span><span>将</span></span><span>科学合理设定绩效目标作为编制预算的重要要求，增强绩效目标与支出内容的关联性、与预算金额的匹配性，更好体现项目主要产出和核心效果。依托预算管理一体化系统，扎实开展绩效运行监控，及时发现和纠正绩效运行偏差。三是</span><span>加强事后绩效评价。</span><span>提高项目绩效自评质量，督促部门加大重点履职项目评价力度</span><span><span>，</span></span><span>优化</span><span><span>财政</span></span><span>重点评价工作机制，强化重大财税政策落实情况跟踪问效。健全绩效评价结果与预算安排、完善政策等挂钩机制，充分发挥绩效管理的激励约束作用。</span><span></span>&nbsp;</p><p>　　<b><span>（四）提升财会监督工作质效。</span></b><span>进一步健全完善财会监督体系机制，强化财经纪律约束，确保财政运行更加规范有序</span><span>。一是</span><span>紧盯重点领域，严厉纠治突出问题。</span><span>聚焦习近平总书记重要指示批示、党中央重大决策部署以及防范化解地方政府隐性债务风险、专项债券和超长期特别国债使用、财政收入情况、转移支付资金、落实过紧日子要求、国有资产管理、财务造假和会计评估舞弊等重点领域，加大监管力度，推动以查促改、以改促治。二是</span><span>优化监督方式，加强全链条监督和定期复检。</span><span>完善事前事中事后全链条监督机制，推动日常监督与专项监督融合促进，持续优化财会监督检查组织方式，建立重大监督事项台账管理制度和阶段性定期复检评估机制。三是</span><span>抓牢问题整改，强化追责问责和通报曝光。</span><span>加强财会监督与审计监督等各类监督的深度融合、高效联动，从严从实抓好问题整改，加大问题线索移送力度，依规依纪依法严肃追责问责。强化问题和典型案例通报曝光，推动各方面切实管好用好财政资金。</span><span></span>&nbsp;</p><p>　　<b><span>（五）增强财政运行可持续性。</span></b><span>坚持统筹发展和安全，强化底线思维，以财政的平稳、可持续运行，为高质量发展提供安全保障。一是</span><span>有效防范化解地方政府债务风险。</span><span>加快化解存量隐性债务</span><span>，</span><span>分类有序推动融资平台改革转型。构建同高质量发展相适应的政府债务管理长效机制。二是</span><span>确保基层财政平稳运行。</span><span>严格落实</span><span>“县级为主、市级帮扶（兜底）、省级兜底”的</span><span><span>分级责任体系，加强地方财政运行监测预警，筑牢兜实基层</span><span>“三保”底线。建立健全增收节支机制。</span></span><span>继续加大一般性转移支付力度，完善促进高质量发展激励约束机制。</span><span></span>&nbsp;</p><p>　　<b><span>四、全力保障财政科学管理落地见效</span></b></p><p>　　<span>财政科学管理是一项复杂的系统性工程，必须坚持系统集成、协同高效，以上下贯通、严密顺畅的工作机制为保障，以高素质专业化的干部队伍为支撑，更多运用信息化数字化智能化工具为财政管理赋能，切实把科学管理理念转化为治理效能，确保财政科学管理各项任务落实落细。</span><span></span>&nbsp;</p><p>　　<b><span>（一）凝聚财政科学管理强大合力。</span></b><span>财政科学管理涉及主体多、工作链条长，必须广泛凝聚共识，坚持高位推动与协同联动相结合。</span><span>纵向上，从中央到地方要上下贯通、一贯到底，强化对收支全链条、工作各环节的管理；横向上，推动管理要求向各主管部门、各级预算单位全面延伸，确保应管尽管。要充分发挥党总揽全局、协同各方的领导核心作用，建立</span><span>健全</span><span>党委领导、政府主导、</span><span>财政部门牵头抓总、各预算单位协同配合的工作机制，推动形成更大工作合力</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（二）加强专业人才队伍建设。</span></b><span>聚焦夯实人才队伍根基，着力打造政治过硬、业务精湛、作风优良的财政财务会计资产干部队伍。紧密结合财税改革、收支管理、财会监督等职能，完善干部教育培训长效机制，加强财政科学管理专题培训，持续提升干部综合素质和专业素养。切实发挥财政部专家工作室、人才库等</span><span>的</span><span>研究攻坚和人才培养双重作用，为财政科学管理提供坚强人才保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）</span></b><b><span>强化信息化数智化支撑</span></b><b><span>。</span></b><span>加快推进财政数字化建设，运用现代信息技术为财政管理赋能。完善预算管理一体化系统，持续拓展系统功能</span><span>，拓宽财政数据资源，推进财政部门与相关部门信息共享共用</span><span>。</span><span><span>积极探索</span><span>“人工智能</span><span>+</span><span>”财政科学管理模式，辅助开展智能审核、动态监控、趋势研判等工作，全面提升财政资源配置效率与风险预警能力。</span></span><span></span>&nbsp;</p>"
   },
   {
     "id": "x-hot-20261229-2137698443720032305",
@@ -7366,6 +7233,172 @@
     "context": "在英伟达算力供应紧张、各家争抢芯片的背景下，SpaceX 锁定特殊合作通道将直接影响 AI 算力竞争格局。",
     "contentHtml": "<p>　　埃隆・马斯克或许为他的 SpaceX 找到了终极 AI 捷径：与英伟达建立一种截然不同的合作关系。</p><p>　　《纽约时报》最新报道称，SpaceX 预计将在 2027 年采购价值约 <strong>2500 亿美元</strong>的英伟达芯片，约占英伟达预计销售额的三分之一。</p><p>　　真正值得关注的并不是订单规模，而是马斯克据称获得的交易条件。</p><p>　　《纽约时报》报道，英伟达向 SpaceX 提供折扣、更快交付以及零部件优先供应权。在最近几个季度，SpaceX 获得的返点据报超过英伟达所有其他客户的总和。</p><p>　　在 AI 热潮中，这对马斯克和 SpaceX 而言是一项重大竞争优势。</p><p>　　Evercore ISI 分析师库特贡・马拉尔认为，这带来两大好处：当其他买家争抢供应时，SpaceX 更有机会拿到所需硬件；同时，马斯克规划的大规模数据中心建设也能获得更优的经济性。</p><p>　　时机至关重要。AI 基础设施正在变成一场残酷竞争：谁能拿到芯片、建成算力并率先产生收入，谁就能占据优势。</p><p>　　马斯克可能比竞争对手更早起步，并获得更有吸引力的条件。他需要尽可能多的优势。</p><p>　　马拉尔估算，SpaceX 2027 年可能在地面计算基础设施上投入约 <strong>3360 亿美元</strong>。该公司的融资需求可能非常庞大，债务规模或接近 <strong>4000 亿美元</strong>。</p><p>　　即使对全球首富而言，这也不是一笔零花钱。</p><p>　　SpaceX 仍需找到愿意为这些算力付费的客户，并把高性能英伟达芯片转化为能够产生足够现金流的业务，以支撑这笔惊人投资。</p><p>　　这种合作关系植根于马斯克与英伟达创始人黄仁勋的长期关系，可能让这项工作更容易，但不会让巨额账单消失。</p><p>　　投资者应当关注，因为这不止是一笔巨额芯片订单。英伟达的供应关系可能决定哪些公司能赢得 AI 基础设施竞赛，哪些公司只能等待硬件。</p><p>　　马斯克多年来一直在寻找超越竞争对手的方法。如今，全球最有价值的芯片制造商或许正在帮助他实现这一点。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
     "author": "环球市场播报"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-5d3a6c30",
+    "title": "国家统计局：2025年全国农业及相关产业增加值占GDP比重为14.98%",
+    "originalTitle": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
+    "summary": "国家统计局公布数据，2025年全国农业及相关产业增加值占GDP比重为14.98%。该数据为官方年度核算结果，可用于观察农业及相关产业在国民经济中的占比水平。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政策与政府动态",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "农业",
+      "GDP占比"
+    ],
+    "context": "国家统计局按年度发布的农业及相关产业核算数据，是衡量农业对整体经济贡献的权威官方口径。"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-136f069e",
+    "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
+    "originalTitle": "2025年全国旅游及相关产业增加值占GDP比重为4.48%",
+    "summary": "国家统计局公布数据，2025年全国旅游及相关产业增加值占GDP比重为4.48%。该数据为官方年度核算结果，用于衡量旅游及相关产业在国民经济中的规模占比。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "旅游产业",
+      "GDP",
+      "宏观数据"
+    ],
+    "context": "旅游及相关产业占GDP比重是观察消费与服务业体量的官方年度指标，可为宏观与消费板块研究提供基准数据。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国旅游及相关产业增加值为</span><span>62714</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.48%</span><span>，比上年提高</span><span>0.13</span><span>个百分点。</span></p><p><span>　　从内部构成看，旅游业增加值为</span><span>57428</span><span>亿元，占旅游及相关产业增加值比重为</span><span>91.6%</span><span>，比上年提高</span><span>0.3</span><span>个百分点。旅游相关产业增加值为</span><span>5285</span><span>亿元，占旅游及相关产业增加值比重为</span><span>8.4%</span><span>，比上年下降</span><span>0.3</span><span>个百分点。</span></p><p><span>2025</span><span>年全国旅游及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>旅游及相关产业</span></p></td>\n<td>\n<p><span>62714</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游业</span></p></td>\n<td>\n<p><span>57428</span></p></td>\n<td>\n<p><span>91.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游出行</span></p></td>\n<td>\n<p><span>14375</span></p></td>\n<td>\n<p><span>22.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游住宿</span></p></td>\n<td>\n<p><span>3910</span></p></td>\n<td>\n<p><span>6.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游餐饮</span></p></td>\n<td>\n<p><span>10051</span></p></td>\n<td>\n<p><span>16.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游游览</span></p></td>\n<td>\n<p><span>3128</span></p></td>\n<td>\n<p><span>5.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游购物</span></p></td>\n<td>\n<p><span>21961</span></p></td>\n<td>\n<p><span>35.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游娱乐</span></p></td>\n<td>\n<p><span>2828</span></p></td>\n<td>\n<p><span>4.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游综合服务</span></p></td>\n<td>\n<p><span>1174</span></p></td>\n<td>\n<p><span>1.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>旅游相关产业</span></p></td>\n<td>\n<p><span>5285</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　旅游辅助服务</span></p></td>\n<td>\n<p><span>5197</span></p></td>\n<td>\n<p><span>8.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　政府旅游管理服务</span></p></td>\n<td>\n<p><span>89</span></p></td>\n<td>\n<p><span>0.1</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　旅游，指游客的活动，即游客的出行、住宿、餐饮、游览、购物、娱乐等活动。</span></p><p><span>　　旅游及相关产业，指在国民经济活动中为游客直接提供行、住、吃、游、购、娱等旅游服务，以及为旅游提供相关服务活动的集合。</span></p><p><span>　　旅游及相关产业增加值，指一个国家所有常住单位一定时期内进行旅游及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　旅游及相关产业增加值核算分类以国家统计局印发的《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》为基础制定。《国家旅游及相关产业统计分类（</span><span>2018</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合旅游及相关产业特征有关活动的再分类。</span></p><p><span>　　旅游及相关产业增加值核算采用两级核算分类。第一级分类按照活动特点分为旅游出行、旅游住宿、旅游餐饮、旅游游览、旅游购物、旅游娱乐、旅游综合服务、旅游辅助服务和政府旅游管理服务九大类。第二级分类是在第一级分类的基础上，细化为</span><span>65</span><span>个国民经济行业小类（中类）。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　旅游及相关产业增加值按照生产法、收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据和旅游及相关产业消费结构调查数据等资料。</span></p>"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-17c8c3b5",
+    "title": "2025年全国文化及相关产业增加值占GDP比重为4.75%",
+    "summary": "国家统计局公布，2025年全国文化及相关产业增加值占GDP比重为4.75%。该数据为国家统计局官方发布的年度宏观统计结果，反映文化产业在国民经济中的占比水平。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 60,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政策动态",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "文化产业",
+      "GDP",
+      "宏观数据"
+    ],
+    "context": "文化及相关产业占GDP比重是观察文化产业体量与中国经济结构变化的核心官方指标。",
+    "contentHtml": "<p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国文化及相关产业增加值为</span><span>66494</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>4.75%</span><span>，比上年提高</span><span>0.14</span><span>个百分点。</span></p><p><span>　　分行业看，</span><span>2025</span><span>年，文化服务业增加值为</span><span>46604</span><span>亿元，占文化及相关产业增加值的比重为</span><span>70.1%</span><span>，比上年提高</span><span>0.4</span><span>个百分点；文化制造业增加值为</span><span>12992</span><span>亿元，占比为</span><span>19.5%</span><span>，比上年下降</span><span>0.8</span><span>个百分点；文化批发和零售业增加值为</span><span>6898</span><span>亿元，占比为</span><span>10.4%</span><span>，比上年提高</span><span>0.4</span><span>个百分点。</span></p><p><span>　　分领域看，</span><span>2025</span><span>年，文化核心领域增加值为</span><span>47486</span><span>亿元，占文化及相关产业增加值的比重为</span><span>71.4%</span><span>；文化相关领域增加值为</span><span>19008</span><span>亿元，占比为</span><span>28.6%</span><span>。</span></p><p><span>2025</span><span>年全国文化及相关产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>文化及相关产业</span></p></td>\n<td>\n<p><span>66494</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分行业大类</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化制造业</span></p></td>\n<td>\n<p><span>12992</span></p></td>\n<td>\n<p><span>19.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化批发和零售业</span></p></td>\n<td>\n<p><span>6898</span></p></td>\n<td>\n<p><span>10.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化服务业</span></p></td>\n<td>\n<p><span>46604</span></p></td>\n<td>\n<p><span>70.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>分活动性质</span></p></td>\n<td>\n</td>\n<td>\n</td></tr>\n<tr>\n<td>\n<p><span>　　文化核心领域</span></p></td>\n<td>\n<p><span>47486</span></p></td>\n<td>\n<p><span>71.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　新闻信息服务</span></p></td>\n<td>\n<p><span>9052</span></p></td>\n<td>\n<p><span>13.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　内容创作生产</span></p></td>\n<td>\n<p><span>18827</span></p></td>\n<td>\n<p><span>28.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　创意设计服务</span></p></td>\n<td>\n<p><span>10286</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化传播渠道</span></p></td>\n<td>\n<p><span>5853</span></p></td>\n<td>\n<p><span>8.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化投资运营</span></p></td>\n<td>\n<p><span>597</span></p></td>\n<td>\n<p><span>0.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化娱乐休闲服务</span></p></td>\n<td>\n<p><span>2870</span></p></td>\n<td>\n<p><span>4.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　文化相关领域</span></p></td>\n<td>\n<p><span>19008</span></p></td>\n<td>\n<p><span>28.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化辅助生产和中介服务</span></p></td>\n<td>\n<p><span>10321</span></p></td>\n<td>\n<p><span>15.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化装备生产</span></p></td>\n<td>\n<p><span>2039</span></p></td>\n<td>\n<p><span>3.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　　文化消费终端生产</span></p></td>\n<td>\n<p><span>6648</span></p></td>\n<td>\n<p><span>10.0</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　文化及相关产业是指为社会公众提供文化产品和文化相关产品的生产活动的集合。</span></p><p><span>　　文化及相关产业增加值是指一个国家所有常住单位一定时期内进行文化及相关产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算范围和分类</span></p><p><span>　　文化及相关产业增加值的核算范围包括《文化及相关产业分类（</span><span>2018</span><span>）》中规定的全部文化及相关活动。</span></p><p><span>　　按行业类别分，文化及相关产业分为文化制造业、文化批发零售业和文化服务业。按活动性质分，文化及相关产业分为两部分：一是“文化核心领域”，指以文化为核心内容，为直接满足人们的精神需要而进行的创作、制造、传播、展示等文化产品（包括货物和服务）的生产活动；二是“文化相关领域”，指为实现文化产品的生产活动所需的文化辅助生产和中介服务、文化装备生产和文化消费终端生产（包括制造和销售）等活动。</span></p><p><span>　　</span><span>3.</span><span>核算方法及资料来源</span></p><p><span>　　文化及相关产业增加值按照收入法核算，核算所需的数据来源于全国经济普查数据、国民经济核算数据、文化及相关产业统计数据等资料。</span></p>"
+  },
+  {
+    "id": "aihot-20261229-stats-gov-cn-b60dcb5c",
+    "title": "2025年全国数字经济核心产业增加值占GDP比重为11.0%",
+    "summary": "国家统计局公布，2025年全国数字经济核心产业增加值占GDP比重为11.0%。该数据为官方权威统计，反映数字经济核心产业在国民经济中的占比水平。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T08:29:14.318Z",
+    "score": 66,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "数字经济",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "数字经济",
+      "GDP占比",
+      "宏观数据"
+    ],
+    "context": "数字经济核心产业占GDP比重由国家统计局权威发布，是观察数字经济体量与宏观经济结构的重要官方指标。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/29 15:00\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国数字经济核心产业增加值为</span><span>153423</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>11.0%</span><span>。</span></p><p><span>　　从数字经济核心产业内部构成看，数字技术应用业增加值为</span><span>68942</span><span>亿元，占数字经济核心产业的比重最高，为</span><span>44.9%</span><span>；数字产品制造业增加值为</span><span>51497</span><span>亿元，所占比重为</span><span>33.6%</span><span>；数字要素驱动业增加值为</span><span>28443</span><span>亿元，所占比重为</span><span>18.5%</span><span>；数字产品服务业增加值为</span><span>4541</span><span>亿元，所占比重为</span><span>3.0%</span><span>。</span></p><p><span>2025</span><span>年全国数字经济核心产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值（亿元）</span></p></td>\n<td>\n<p><span>构成（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>数字经济核心产业</span></p></td>\n<td>\n<p><span>153423</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品制造业</span></p></td>\n<td>\n<p><span>51497</span></p></td>\n<td>\n<p><span>33.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字产品服务业</span></p></td>\n<td>\n<p><span>4541</span></p></td>\n<td>\n<p><span>3.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字技术应用业</span></p></td>\n<td>\n<p><span>68942</span></p></td>\n<td>\n<p><span>44.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　数字要素驱动业</span></p></td>\n<td>\n<p><span>28443</span></p></td>\n<td>\n<p><span>18.5</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数据舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　数字经济核心产业，指为产业数字化发展提供数字技术、产品、服务、基础设施和解决方案，以及完全依赖于数字技术、数据要素的各类经济活动。</span></p><p><span>　　数字经济核心产业增加值，指我国数字经济核心产业所有常住单位一定时期内生产活动所创造的新增价值。</span></p><p><span>　　常住单位指在我国经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产指在机构单位的控制和组织下，利用劳动、资本、货物和服务投入，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　数字经济核心产业核算分类以《数字经济及其核心产业统计分类（</span><span>2021</span><span>）》为基础，分为数字产品制造业、数字产品服务业、数字技术应用业、数字要素驱动业四个大类，对应</span><span>126</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　数字经济核心产业增加值按照国家统计局制定的《数字经济增加值核算方法》进行核算。</span></p><p><span>　　核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
+  },
+  {
+    "id": "aihot-20261229-mof-news-592b0564",
+    "title": "《学习与研究》杂志刊发财政部部长蓝佛安署名文章：大力加强财政科学管理",
+    "originalTitle": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
+    "summary": "财政部党组书记、部长蓝佛安在《学习与研究》杂志发表署名文章，题为《大力加强财政科学管理》。财政部官网财政要闻栏目同步刊载了该文章。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261228_4007566.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T02:05:22.149Z",
+    "score": 76,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "部委政策",
+      "宏观经济",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "蓝佛安",
+      "财政科学管理",
+      "署名文章"
+    ],
+    "context": "财政部长在核心理论期刊发表署名文章，通常被视为下阶段财政管理政策取向的重要信号。",
+    "contentHtml": "<p>　　<span><b>一、深刻认识加强财政科学管理的重要意义</b></span><span></span>&nbsp;</p><p>　　<span>财政科学管理是一项系统性变革，需要遵循经济社会发展客观规律，运用现代管理理念、方法和技术，对财政运行进行全流程、全链条、全方位优化，</span><span>不断提高财政资源配置效率和资金使用效益</span><span>。党中央科学把握党和国家事业发展历史方位、着眼中国式现代化全局，审时度势、通盘考虑作出加强财政科学管理的重大决策</span><span>，具有重要意义。</span><span></span>&nbsp;</p><p>　　<b><span>（一）</span></b><b><span><span>加强财政科学管理是贯彻落实习近平总书记</span></span></b><b><span>重要</span></b><b><span><span>要求的</span></span></b><b><span>关键</span></b><b><span><span>举措。</span></span></b><span><span>党的十八大以来，习近平总书记从战略和全局的高度</span></span><span>，</span><span><span>对事关财政</span></span><span>改革</span><span><span>发展的重大长远问题作出一系列重要指示批示。特别是近年来，面对财政运行中的新形势新挑战，习近平总书记多次强调，</span></span><span>“党政机关要坚持过紧日子”，要“强化监管”“严肃财经纪律”，这为推动财政事业高质量发展提供了根本遵循和科学指引。做好财政工作，首先也是最根本的一条，就是要坚决做到“两个维护”</span><span><span>，以高度的政治自觉和强烈的使命担当，</span></span><span>不折不扣落实好习近平总书记重要指示精神和</span><span><span>党中央决策部署</span></span><span>，</span><span><span>确保</span></span><span><span>财政改革发展各项工作始终沿着正确的政治方向前进。加强财政科学管理是</span><span>“当家理财”的重要抓手，</span></span><span><span>在</span></span><span>研究</span><span><span>预算安排、政策制定、资金使用</span></span><span>、财会监督等过程</span><span><span>中</span></span><span>，需要时时与党中央要求对标对表，</span><span><span>以铁的纪律、铁的规矩、铁的担当、铁的作风，</span></span><span>用更高标准、更严要求提升财政管理水平</span><span><span>。</span></span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span>加强财政科学管理是提升财政治理效能、</span></b><b><span>更好服务</span></b><b><span><span>保障</span></span></b><b><span>中国式现代化建设的</span></b><b><span>客观要求</span></b><b><span>。</span></b><span>当前，我国正处在基本实现社会主义现代化夯实基础、全面发力的关键时期。党的二十届三中全会对进一步全面深化改革、推进中国式现代化作出系统部署，党的二十届四中全会对未来五年国民经济和社会发展进行了科学谋划和战略安排，这些都对发挥财政职能作用提出了更高要求。财税体制深刻影响资源配置，财政政策是宏观调控的重要工具，走好全面建设社会主义现代化国家新征程，必须统筹考虑需要与可能、局部与全局、发展与安全，做好财政政策设计和制度安排，在多元目标中寻求动态平衡，加快构建新发展格局，更好服务党和国家发展大局。这就要求加强财政科学管理，紧紧围绕构建高水平社会主义市场经济体制、推动高质量发展、完善宏观调控、保障和改善民生、推进美丽中国建设等重点领域，优化体制机制，强化管理监督，不断提升财政治理效能，为中国式现代化建设提供坚实财力支撑和政策保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）加强财政科学管理是应对当前财政经济运行新形势、释放更大发展空间的</span></b><b><span>现实</span></b><b><span><span>需要</span></span></b><b><span>。</span></b><span>我国经济基础稳、优势多、韧性强、潜能大，长期向好的支撑条件和基本趋势没有变，同时产业结构、商业模式、人口结构、财富分配等发生深刻变化，对财政运行产生深远影响，</span><span>给财政管理带来前所未有的挑战</span><span>。从财政自身来看，一方面，财政收入增长承压；另一方面，国家建设、民生保障等刚性支出需求不减，财政紧平衡状态仍将持续，一些地方收支矛盾比较突出。应对新形势新挑战迫切需要通过加强财政科学管理，系统谋划财政增收、节支、提效、化险等工作，实施好更加积极的财政政策，加强逆周期和跨周期调节，推动经济实现质的有效提升和量的合理增长，以高水平财政管理有力促进高质量发展</span><span>。</span><span></span>&nbsp;</p><p>　　<span><b>二、以试点探路不断深化对财政科学管理的规律性认识</b></span></p><p>　　<span>按照党中央、国务院决策部署，</span><span>中央和地方通过试点先行，不断探索推进财政科学管理的</span><span><span>有效路径</span></span><span>。</span><span><span>中央层面，自编制</span><span>2025</span><span>年预算起启动零基预算改革试点，并持续扩大试点范围，不断完善改革举措，目前中央一级预算单位已基本实现零基预算改革全覆盖。地方层面，组织</span></span><span>12<span>个</span></span><span>试点</span><span>省份围绕加强财政资源和预算统筹、深化零基预算改革等</span><span>11<span>项任务</span></span><span>开展财政科学管理试点，其他非试点省份也积极主动开展相关探索</span><span>。总的来看，中央和地方坚持目标引领、问题导向，立足当前、着眼长远，重点突破、全面推进，试点取得阶段性成效，科学管理的理念深入人心</span><span>，财政资源统筹能力进一步增强，优化预算分配方式和财政支出管理迈出坚实步伐，财政资金使用绩效持续提高，财政管理系统化、精细化、标准化、法治化水平全面提升。这些成绩的</span><span>取得</span><span><span>，是新时代党的创新理论在财政领域的生动实践，</span></span><span>也进一步</span><span><span>深化了</span></span><span>各方面</span><span><span>对</span></span><span>加强财政科学管理</span><span><span>的</span></span><span>规律性</span><span><span>认识。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）坚持全盘谋划、系统推进。</span></b><span>财政科学管理涉及面广、关系全局</span><span>，需要加强整体谋划、通盘考虑。坚持系统化管理，就是要</span><span>将财政科学管理要求从资金源头贯通到使用末端，既</span><span>要抓收入组织、</span><span>预算统筹、零基预算，解决钱从哪里来、钱该怎么用的问题，又要强化支出流程把控、绩效结果运用、资产盘活利用等，解决钱用得怎么样、怎样用得更好的问题。同时，横向上打破部门壁垒，覆盖到各行业、各领域、各部门和预算单位；纵向上穿透行政层级，从中央和省级层面延伸到市县、乡镇基层，加快建立健全横向到边、纵向到底的财政管理体系，最终实现财政科学管理全领域覆盖、全链条衔接、全方位发力。</span><span></span>&nbsp;</p><p>　　<b><span>（二）坚持精准把控、精细管理。</span></b><span><span>党中央决策部署的落地见效、财政职能作用的充分发挥，最终都需要通过扎实具体的工作去推进落实。坚持精细化管理，就是要把开源节流、量入为出的理念贯穿</span><span>“当家理财”全过程，实现精准配置资源、精准约束行为。要将精打细算、务实精准的要求全面体现到预算管理全过程，逐笔逐项审核预算，有保有压调整结构，分类分档压减开支，探索运用大数据、人工智能等技术手段提升监管效能，切实提高财政资金使用效益，推动财政资金更好地用在发展紧要处和民生急需上。</span></span><span></span>&nbsp;</p><p>　　<b><span>（三）坚持标准引领、规范运行。</span></b><span>科学管理的一个重要方面，是通过一套严格的标准，强化刚性约束，实现管理目标、控制标准、工作程序和操作方法的有机统一，提高管理效率。坚持标准化管理，就是要突出标准先行、强化按规则办事，确保每一笔支出都有据可依、流向清晰，花得合规、用得有效。要健全科学合理的标准体系，完善动态调整机制，充分发挥标准在财政管理中的基础性约束作用。构建清晰统一的工作流程，针对收、支、管、用各个环节，形成可遵循、可操作的行为准则。强化有效制衡的内控机制，</span><span>确保财政资金分配规则、业务流程和岗位职责有效匹配。通过定标准、立规矩，最大程度减少自由裁量空间，让财政权力在阳光下运行</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（四）坚持法治保障、依法理财。</span></b><span>法治是治国理政的基本方式，也是财政科学管理的重要保障</span><span>。坚持法治化管理，就是要</span><span>牢固</span><span>树立依法行政理念，</span><span>在法治轨道上深化改革、强化管理、提升水平</span><span><span>。要持续完善财政法律法规制度体系，厘清各方管理权责，规范政府收支行为。推动各方增强</span><span>“花钱必问效、无效必问责”意识</span></span><span>，把绩效理念和方法融入财政管理全过程，强化事前事中事后预算绩效闭环管理</span><span>。加强财会监督，严肃财经纪律，加大问责力度，不断增强财经纪律约束力和震慑力。</span><span></span>&nbsp;</p><p>　　<span><b>三、准确把握纵深推进财政科学管理的重点任务</b></span><span></span>&nbsp;</p><p>　　<span><span>加强财政科学管理是党中央交给财政部门的一项重要政治任务，也是新征程推动财政高质量发展必须完成的光荣使命，要以久久为功的战略定力，突出重点、与时俱进，在持续攻坚中积小胜为大胜。</span><span>“十五五”时期，我们将深入学习贯彻习近平总书记重要指示批示精神，认真落实党中央、国务院决策部署，把财政科学管理摆在更加突出的位置，聚焦加强财政资源统筹，用好零基预算这个有力抓手，强化压力传导和责任落实，推动财政科学管理由点及面、向纵深发展，更好发挥财政职能作用，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）加强财政资源和预算统筹。</span></b><span>坚持</span><span>多渠道充实财力，集中力量保障国家重大战略任务和基本民生。一是</span><span>加强预算统筹。</span><span><span>坚持</span><span>“收入一个盘子”，将依托行政权力、政府信用、国有资源资产获取的各类收入全部纳入政府预算管理，加强一般公共预算与政府性基金预算、国有资本经营预算统筹衔接。二是</span></span><span>强化存量国有资源资产统筹。</span><span>将盘活国有资产与深化国有企业改革、推动地方政府融资平台转型等结合起来协同推进，充分用好全国行政事业单位国有资产调剂共享平台，强化对财政资本性支出形成资产的全面管理，切实提升国有资产整体运营效益。三是</span><span>注重各类政策工具统筹。</span><span>深化财政金融协同联动，拓展财政资金投入方式，</span><span>综合运用贷款贴息、融资担保、风险补偿等工具，提升财政资金对重点领域的增信、引导与撬动作用</span><span>，实现有限公共资源与政策目标的有效匹配。</span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span><span>深化零基预算改革。</span></span></b><span>将零基预算理念贯穿预算管理全流程，推动优化财政支出结构，构建应保必保、该省尽省、有保有压、讲求绩效的预算分配机制。一是</span><span>优化预算编制管理。</span><span><span>严格审核年度预算资金安排，强化预算评审功能，做好与绩效评估、财政承受能力评估的有效衔接。打破支出固化格局，改变</span><span>“基数</span><span>+</span><span>增长”的预算编制逻辑，从“零”审视所有支出需求，合理确定年度预算重点支出领域和投入方向，切实做到“小钱小气、大钱大方”。</span></span><span>建立健全分类保障机制，</span><span>根据轻重缓急对支出进行分类和排序。二是</span><span>完善项目库管理。</span><span><span>坚持</span><span>“先评估后入库”，做实做细项目储备、申报、立项与实施等工作。按照常态储备、滚动管理、有进有出的要求，加强部门项目库管理，实现部门项目库与预算项目库有效衔接。严格项目审核和预算安排，强化项目和资金全流程管理。三是</span></span><span>健全支出标准体系。</span><span>将支出标准作为预算编制的基本依据，逐步建立健全覆盖基本支出和项目支出、贯通财政标准和部门内部标准的多层次支出标准体系及动态调整机制，为深化零基预算改革提供有力支撑。四是</span><span>强化预算执行刚性约束。</span><span>严格执行人大批准的预算，非经法定程序不得调整，严禁超预算、无预算安排支出，严控预算调剂和追加事项。强化预算执行常态化跟踪，以预算执行刚性约束有力保障零基预算改革落地见效。</span><span></span>&nbsp;</p><p>　　<b><span>（三）注重预算绩效管理。</span></b><span>健全全过程预算绩效管理机制，</span><span><span>推动预算管理向</span><span>“重绩效、强管理”转变。一是</span></span><span>做实事前绩效评估。</span><span>压实部门评估主体责任，加强财政审核力度，开展重大项目事前绩效评估，</span><span><span>加强成本效益分析，</span></span><span>严把政策制定、项目立项关。二是</span><span>强化绩效目标管理和事中绩效监控。</span><span><span>将</span></span><span>科学合理设定绩效目标作为编制预算的重要要求，增强绩效目标与支出内容的关联性、与预算金额的匹配性，更好体现项目主要产出和核心效果。依托预算管理一体化系统，扎实开展绩效运行监控，及时发现和纠正绩效运行偏差。三是</span><span>加强事后绩效评价。</span><span>提高项目绩效自评质量，督促部门加大重点履职项目评价力度</span><span><span>，</span></span><span>优化</span><span><span>财政</span></span><span>重点评价工作机制，强化重大财税政策落实情况跟踪问效。健全绩效评价结果与预算安排、完善政策等挂钩机制，充分发挥绩效管理的激励约束作用。</span><span></span>&nbsp;</p><p>　　<b><span>（四）提升财会监督工作质效。</span></b><span>进一步健全完善财会监督体系机制，强化财经纪律约束，确保财政运行更加规范有序</span><span>。一是</span><span>紧盯重点领域，严厉纠治突出问题。</span><span>聚焦习近平总书记重要指示批示、党中央重大决策部署以及防范化解地方政府隐性债务风险、专项债券和超长期特别国债使用、财政收入情况、转移支付资金、落实过紧日子要求、国有资产管理、财务造假和会计评估舞弊等重点领域，加大监管力度，推动以查促改、以改促治。二是</span><span>优化监督方式，加强全链条监督和定期复检。</span><span>完善事前事中事后全链条监督机制，推动日常监督与专项监督融合促进，持续优化财会监督检查组织方式，建立重大监督事项台账管理制度和阶段性定期复检评估机制。三是</span><span>抓牢问题整改，强化追责问责和通报曝光。</span><span>加强财会监督与审计监督等各类监督的深度融合、高效联动，从严从实抓好问题整改，加大问题线索移送力度，依规依纪依法严肃追责问责。强化问题和典型案例通报曝光，推动各方面切实管好用好财政资金。</span><span></span>&nbsp;</p><p>　　<b><span>（五）增强财政运行可持续性。</span></b><span>坚持统筹发展和安全，强化底线思维，以财政的平稳、可持续运行，为高质量发展提供安全保障。一是</span><span>有效防范化解地方政府债务风险。</span><span>加快化解存量隐性债务</span><span>，</span><span>分类有序推动融资平台改革转型。构建同高质量发展相适应的政府债务管理长效机制。二是</span><span>确保基层财政平稳运行。</span><span>严格落实</span><span>“县级为主、市级帮扶（兜底）、省级兜底”的</span><span><span>分级责任体系，加强地方财政运行监测预警，筑牢兜实基层</span><span>“三保”底线。建立健全增收节支机制。</span></span><span>继续加大一般性转移支付力度，完善促进高质量发展激励约束机制。</span><span></span>&nbsp;</p><p>　　<b><span>四、全力保障财政科学管理落地见效</span></b></p><p>　　<span>财政科学管理是一项复杂的系统性工程，必须坚持系统集成、协同高效，以上下贯通、严密顺畅的工作机制为保障，以高素质专业化的干部队伍为支撑，更多运用信息化数字化智能化工具为财政管理赋能，切实把科学管理理念转化为治理效能，确保财政科学管理各项任务落实落细。</span><span></span>&nbsp;</p><p>　　<b><span>（一）凝聚财政科学管理强大合力。</span></b><span>财政科学管理涉及主体多、工作链条长，必须广泛凝聚共识，坚持高位推动与协同联动相结合。</span><span>纵向上，从中央到地方要上下贯通、一贯到底，强化对收支全链条、工作各环节的管理；横向上，推动管理要求向各主管部门、各级预算单位全面延伸，确保应管尽管。要充分发挥党总揽全局、协同各方的领导核心作用，建立</span><span>健全</span><span>党委领导、政府主导、</span><span>财政部门牵头抓总、各预算单位协同配合的工作机制，推动形成更大工作合力</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（二）加强专业人才队伍建设。</span></b><span>聚焦夯实人才队伍根基，着力打造政治过硬、业务精湛、作风优良的财政财务会计资产干部队伍。紧密结合财税改革、收支管理、财会监督等职能，完善干部教育培训长效机制，加强财政科学管理专题培训，持续提升干部综合素质和专业素养。切实发挥财政部专家工作室、人才库等</span><span>的</span><span>研究攻坚和人才培养双重作用，为财政科学管理提供坚强人才保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）</span></b><b><span>强化信息化数智化支撑</span></b><b><span>。</span></b><span>加快推进财政数字化建设，运用现代信息技术为财政管理赋能。完善预算管理一体化系统，持续拓展系统功能</span><span>，拓宽财政数据资源，推进财政部门与相关部门信息共享共用</span><span>。</span><span><span>积极探索</span><span>“人工智能</span><span>+</span><span>”财政科学管理模式，辅助开展智能审核、动态监控、趋势研判等工作，全面提升财政资源配置效率与风险预警能力。</span></span><span></span>&nbsp;</p>"
   },
   {
     "id": "aihot-20261228-hkma-press-27973b5e",
@@ -16207,36 +16240,5 @@
     ],
     "context": "适应症人群从罕见病扩大到患者基数更大的常见慢病，是这篇研报判断行业进入关键验证的核心看点。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE56bGdtX0Y4N1kxM24xZGFacEdibVVvejU0a0RHWkw5OVJUcTZacy1KQ21LZDFlUzJ2QlBnSXpid3pXLXB4NzBCeFc4ekppVjZ3VVBnMVQ0R0ZyS0ROU2ZpakJB?oc=5\" target=\"_blank\">新兴产业行业定期报告：从罕见病到常见慢病，AAV基因治疗迎来关键验证_行业研究_研报</a>  <font color=\"#6f6f6f\">证券之星</font></p>"
-  },
-  {
-    "id": "x-hot-20261228-2137379906271252804",
-    "title": "Naval 警示超级人工智能的「单例」格局：先到者将动用它维持唯一地位",
-    "originalTitle": "The first to reach ASI will wield it to remain the only.",
-    "author": "@naval (Naval)",
-    "summary": "硅谷知名投资人 Naval 发帖称，率先实现超级人工智能（ASI）的一方必然会用它来阻止其他对手追上。无论先到者是国家、安全实验室还是独立的 ASI 本身，都会排斥后来者，ASI 就像没有末日火山可以销毁的「至尊魔戒」。",
-    "url": "https://x.com/naval/status/2137379906271252804",
-    "source": "X",
-    "publishedAt": "2026-12-28T02:47:34.000Z",
-    "fetchedAt": "2026-12-28T03:03:32.071Z",
-    "score": 94,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI研究与安全",
-      "AI应用与Agent"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Naval",
-      "ASI",
-      "AI安全",
-      "地缘竞争"
-    ],
-    "context": "这条短评在发布不到一刻钟内获得数百点赞和大量转发，直指当前大国与头部实验室竞逐超级智能背后的「赢家通吃」博弈逻辑。",
-    "contentHtml": "<p>硅谷知名投资人 Naval 发文指出，超级人工智能（ASI）天然具有「单例（singleton）」属性：谁先造出来，谁就会利用它的绝对优势让自己成为唯一拥有者。</p>\n<p>他在帖中列举了三种情况：如果是国家率先突破，会用它压制竞争对手；如果是安全实验室率先突破，会以防范不安全势力为由将其垄断；即便 ASI 最终独立演化，它自身也会阻止未对齐的同类出现。Naval 将 ASI 比作《指环王》里的至尊魔戒，并直言现实中没有能销毁它的末日火山。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@naval（Naval） · 2026-12-28 10:47（北京时间）</p>\n<p>The first to reach ASI will wield it to remain the only.<br><br>If a nation, to keep it from its rivals.<br><br>If a safety lab, to keep it from the unsafe.<br><br>Even if independent, the ASI itself will keep away unaligned peers.<br><br>ASI is a singleton - the One Ring - but there is no Mt. Doom.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/naval/status/2137379906271252804\" target=\"_blank\" rel=\"noopener\">https://x.com/naval/status/2137379906271252804</a> ｜ 互动数据：439 赞 / 25 转发 / 74 书签 / 34706 浏览</p>"
   }
 ]
