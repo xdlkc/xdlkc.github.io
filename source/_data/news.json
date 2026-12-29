@@ -382,6 +382,40 @@
     "contentHtml": "<p>路透社报道，最新公布的贸易数据显示，美国商品贸易逆差已创下历史新高，背后最主要的拉动项是 AI 驱动的进口激增。</p>\n<p>随着北美云厂商和科技巨头持续加码数据中心服务器、芯片及相关配套硬件采购，AI 基建周期对全球供应链和宏观贸易平衡的影响正在显现。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 09:20（北京时间）</p>\n<p>US goods trade deficit hits a record on AI-led imports surge https://t.co/jQ1RgpZyA1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137720280189411368\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137720280189411368</a> ｜ 互动数据：19 赞 / 6 转发 / 7 书签 / 23050 浏览</p>"
   },
   {
+    "id": "aihot-20261229-hacker-news-top-31f1603f",
+    "title": "Claude 移除一项欺诈防范测试",
+    "originalTitle": "Removing a fraud prevention test from Claude",
+    "author": "matthieu_bl",
+    "summary": "Claude 移除了一项欺诈防范测试，官方已在支持文档中说明这一变更。该调整在 Hacker News 上获得 44 分与 17 条评论，引发社区讨论。",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "fetchedAt": "2026-12-29T02:21:50.710Z",
+    "score": 58,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "AI 安全",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Claude",
+      "欺诈防范",
+      "安全",
+      "社区讨论"
+    ],
+    "context": "涉及 Claude 平台反欺诈机制的调整，具体细节以官方支持文档为准。"
+  },
+  {
     "id": "x-hot-20261229-2137719952044126643",
     "title": "马斯克回应 Grok 4.8 编程跑分传闻：Codebench 进步太大，v4 已不够用需升至 v5",
     "originalTitle": "马斯克在回复一个引述“Grok 4.8在CursorBench 4.1上以更低的成本，超越GPT-6.3 Astra、Gemini Neon和Opus 5.6”传言的推文时表示，Grok4.8在Codebench基准测试上进步太大，v4已经不够用了，要升级到更难的v5。 https://t.co/JMmUaQxKyD",
@@ -1923,6 +1957,38 @@
     "contentHtml": "<p>Did Claude Desktop's hidden device check run on your computer?</p><p><em>Made by <a href=\"https://rokas.dev/\">Rokas</a>, who is also making <a href=\"https://nopular.com/\">Nopular</a>, a free daily game launching on 10 January.</em></p><p>In December 2026, <a href=\"https://github.com/LiteLoaderCC/claude-risk-control-report\">LiteLoaderCC</a> found an encrypted module called Umber Finch inside Claude Desktop. Anthropic's servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer <a href=\"https://x.com/addyosmani/status/2137276318526148657\">said</a> it was a test on some accounts to catch account farms and resellers, that it didn't read chats, and that it has been turned off. Version 20.3155.2 removed it.</p><p>This script reads the records Claude Desktop saved on your computer and searches its logs for the line written when the module starts. It then tells you how far the check got: no trace, started, activated, or report accepted by the server. It also lists which affected versions appear in your logs, and when.</p><h2>Usage</h2><p>Download <code>umber_finch_check.py</code>, read it, then run it with Python 3.9 or newer:</p><pre><code>python3 umber_finch_check.py\n</code></pre><p>The script only reads files and doesn't use the network.</p><h2>Affected versions</h2><p>The module shipped between 15 and 28 December 2026, in four series: 19.28495.x, 19.39161.0 to 19.39161.7, 19.56994.x, and 20.3155.0 and 20.3155.1. It was removed in 19.39161.8 and 20.3155.2. Having one of these versions doesn't mean the check ran.</p><p>Sources: <a href=\"https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check\">SteamDB</a> and <a href=\"https://www.zerotb.ai/blogs/claude-desktop-umber-finch-device-check-soc-2/\">ZeroTB</a> looked inside the installers for each series, <a href=\"https://xenospectrum.com/en/claude-desktop-device-check-test/\">XenoSpectrum</a> and <a href=\"https://ai-game.dev/blog/claude-desktop-device-fingerprinting-game-developers\">AI Game Dev</a> traced the first version, and <a href=\"https://github.com/LiteLoaderCC/claude-risk-control-report\">LiteLoaderCC</a> confirmed the removal in 20.3155.2.</p><h2>What it looks for</h2><p>The app keeps small records in its data folder and writes a log line when it starts the module. The data folder is:</p><ul>\n<li><strong>macOS:</strong> <code>~/Library/Application Support/Claude</code></li>\n<li><strong>Windows:</strong> <code>%LOCALAPPDATA%\\Claude-Data</code> or <code>%APPDATA%\\Claude</code>, depending on the version</li>\n<li><strong>Linux:</strong> <code>~/.config/Claude</code></li>\n</ul><table>\n<thead>\n<tr>\n<th>Trace</th>\n<th>When it's written</th>\n<th>Result</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>umber-finch.json</code></td>\n<td>Just before the first request to the server, if the check is switched on for your account</td>\n<td>Started</td>\n</tr>\n<tr>\n<td><code>[umber-finch] worker forked</code> in the logs</td>\n<td>When the module starts, which needs a key from the server</td>\n<td>Activated</td>\n</tr>\n<tr>\n<td><code>umber-finch-2.json</code></td>\n<td>At the Apple attestation step, after the server has sent the key (macOS)</td>\n<td>Activated</td>\n</tr>\n<tr>\n<td><code>umber-finch-3.json</code></td>\n<td>After the server accepts a report</td>\n<td>Ran</td>\n</tr>\n</tbody>\n</table><p>These come from the JavaScript in the macOS builds of the six versions <a href=\"https://github.com/LayoutXML/Umber-Finch-check#how-this-was-verified\">listed below</a>. The only code that starts the module is behind the check for the server's key. The third record is only saved once the final request succeeds.</p><p>The script also shows the last saved value of the remote switch (<code>4002574122</code>), which the app keeps in a file called <code>fcache</code>. This is only for information and doesn't affect the result, because Claude overwrites the file and it only shows the most recent value. The script finds out whether the switch was on for you in the past by checking <code>umber-finch.json</code>, which the app only writes when the switch is on for your account.</p><h2>Results</h2><p>Finding nothing isn't proof that nothing happened. Logs get rotated and records can be deleted. The server also doesn't always ask for the values stored in the second and third records, so a missing file doesn't rule out a report.</p><p>The app logs the same \"worker forked\" line for its other helpers. If your logs cover an affected version and show other helpers starting in that period, but not this one, it probably didn't run then. The script tells you whether your logs are good enough to say that.</p><h2>How this was verified</h2><p>I downloaded the six main affected macOS versions and used Claude to read the code in <code>app.asar</code>, without running the apps.</p><table>\n<thead>\n<tr>\n<th>Version</th>\n<th>Source</th>\n<th>SHA-256</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>20.3155.1</td>\n<td><a href=\"https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip\">Anthropic</a></td>\n<td><code>0b9b6cd05c500d56c5bb2ac48a2fdbd3e13206d7e8577eb3d49cef2da717bea4</code></td>\n</tr>\n<tr>\n<td>19.56994.1</td>\n<td><a href=\"https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.56994.1\">GitHub mirror</a></td>\n<td><code>078c6bf89f18f7174b26f31be14d6e5671c6d6ffc8ff56f40f096a74af9126d2</code></td>\n</tr>\n<tr>\n<td>19.39161.7</td>\n<td><a href=\"https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.dmg\">Anthropic</a></td>\n<td><code>02f2ab921bc767814b2783ba1282dc71460aeef02cc5bb8e1c53cb75e3c9fe72</code></td>\n</tr>\n<tr>\n<td>19.39161.4</td>\n<td><a href=\"https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.39161.4\">GitHub mirror</a></td>\n<td><code>8cc99938dbd1f247a3be4ba34b5f264b33d8656a12e4126a0ecfbd7fb454dee2</code></td>\n</tr>\n<tr>\n<td>19.39161.1</td>\n<td><a href=\"https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.39161.1\">GitHub mirror</a></td>\n<td><code>28ee00ba2a242701284fff21d22f100a1d3f464a3398310d058bd3ba7d784507</code></td>\n</tr>\n<tr>\n<td>19.28495.1</td>\n<td><a href=\"https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.28495.1\">GitHub mirror</a></td>\n<td><code>6239450fffb2a35dbaf8fb0980939da09f403fdaf211896263d9da17af4e0721</code></td>\n</tr>\n</tbody>\n</table><p><a href=\"https://claude.en.uptodown.com/mac/versions\">Uptodown</a> lists the same hashes for 20.3155.1 and 19.39161.4.</p><p>In all six versions, the code shows:</p><ul>\n<li>the names of the three records, where they're saved, and when each one is written</li>\n<li>that only one place starts the module, and it stops early if the server hasn't sent a key</li>\n<li>that starting the module logs <code>[umber-finch] worker forked</code>, using the same code that logs the app's other helpers</li>\n<li>that <code>umber-finch-3.json</code> is only saved after the final request succeeds</li>\n<li>that the remote switch is saved in <code>fcache</code>, and which value the app reads to decide if it's on</li>\n</ul><p>On my Mac, the logs did show other helpers starting while I had an affected version, so that kind of line does get logged in practice.</p><h2>Limitations</h2><ul>\n<li>It found no trace on my Mac. A few people have reported that it found the check ran on their computers. In <a href=\"https://github.com/LayoutXML/Umber-Finch-check/issues/2\">the most detailed report</a>, the file and log times match what the code does. I can't verify these reports independently.</li>\n<li>I didn't run the old app or watch it create these records. What they mean comes from reading the code.</li>\n<li>It hasn't been run on Windows or Linux. The folders it checks there come from reading the app's code. On Windows it may say the installed app was not found, which doesn't affect the result.</li>\n<li>I haven't read the code of minor builds such as 19.28495.0, 19.39161.0 or 20.3155.0.</li>\n<li>It can't tell you what was in a report.</li>\n</ul><p>If it finds something on your computer, please open an issue with the output. Remove your username from the paths first, and <strong>don't post the record files themselves</strong>, because they can contain keys and a hash of your account ID.</p><h2>Tests</h2><pre><code>python3 -m unittest\n</code></pre><p>The tests use made-up files.</p><h2>Credits</h2><p>This script builds on other people's research:</p><ul>\n<li><strong><a href=\"https://github.com/LiteLoaderCC/claude-risk-control-report\">LiteLoaderCC</a></strong> and <strong><a href=\"https://x.com/WildVariable01\">WildVariable</a></strong> found the check, decrypted the module and made it public. Their <a href=\"https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\">detailed report</a> also describes some of the local records and the remote switch.</li>\n<li><strong><a href=\"https://github.com/B1anYu/claude-telemetry-audit\">B1anYu</a></strong> audited the app's telemetry and described all three local records.</li>\n<li><strong><a href=\"https://kingy.ai/blog/claude-desktop-umber-finch-mac/\">Kingy AI</a></strong> matched the module on a Mac to the Windows one, and looked for signs that it had run there.</li>\n<li><strong><a href=\"https://news.sulat.com/2026/12/28/claude-desktop-device-check/\">Sulat</a></strong> traced the module back to a Linux release from 15 December.</li>\n</ul><p>If I've missed someone, please open an issue.</p><h2>News coverage</h2><ul>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/\">BleepingComputer</a>: Anthropic removes Claude app system scanner after privacy backlash</li>\n<li><a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse\">Tom's Hardware</a>: Anthropic disables hidden Claude Desktop device-inspection test</li>\n<li><a href=\"https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic\">The Next Web</a>: Anthropic removes a hidden Claude check that scanned some computers</li>\n<li><a href=\"https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic\">Decrypt</a>: Users find 'spyware' in Claude Desktop. Anthropic calls it a test</li>\n<li><a href=\"https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/\">XDA</a>: People are accusing Claude of spying on their computers</li>\n<li><a href=\"https://news.ycombinator.com/item?id=51080837\">Hacker News discussion</a></li>\n</ul><p>This project isn't affiliated with Anthropic.</p><h2>Also by me: Nopular</h2><p><a href=\"https://nopular.com/\"><img src=\"https://github.com/LayoutXML/Umber-Finch-check/raw/main/nopular-banner.png\" alt=\"Nopular: a daily game of outthinking the crowd. Launching Sunday 10 January. Get early access.\" width=\"100%\"></a></p><p>Everyone gets the same daily question. Give a popular answer and you're out, so you dodge the obvious one. So does everyone else.</p><p>It's free and launches on Sunday 10 January. <strong><a href=\"https://nopular.com/\">Get early access</a></strong> to play before then.</p>"
   },
   {
+    "id": "aihot-20261228-hacker-news-top-550fb3ba",
+    "title": "「Time to DeClaude」冲上 Hacker News 热榜",
+    "originalTitle": "Time to DeClaude",
+    "author": "hdjY28",
+    "summary": "标题为「Time to DeClaude」的帖子在 Hacker News 引发热议，获得 1254 分和 276 条评论。帖子指向网站 de-claude.net，公开摘要未提供更多功能或背景细节，具体内容需访问原站了解。",
+    "url": "https://de-claude.net/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-28T20:36:07.000Z",
+    "fetchedAt": "2026-12-29T02:21:50.710Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "社区",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "Hacker News",
+      "DeClaude",
+      "社区热议"
+    ],
+    "context": "社区热度极高但公开信息有限，DeClaude 具体所指可参考 Hacker News 评论区讨论。"
+  },
+  {
     "id": "aihot-20261228-techcrunch-ai-392afebf",
     "title": "当 OpenAI 做了你路线图上的事：给 2027 年 AI 创始人的 5 条经验",
     "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -2022,6 +2088,39 @@
       "防卫省"
     ],
     "context": "防卫大臣借面向全员的年末讲话公开回应队员死亡事件，后续调查与问责动向值得关注。"
+  },
+  {
+    "id": "aihot-20261228-hacker-news-top-e012f863",
+    "title": "Public Domain Review 盘点：2027 年哪些作品将进入公有领域",
+    "originalTitle": "What will enter the public domain in 2027?",
+    "author": "ChrisArchitect",
+    "summary": "Public Domain Review 发布专题页，梳理 2027 年将进入公有领域、脱离版权保护的作品。该话题在 Hacker News 引发关注，获得 303 分和 95 条评论讨论。",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-28T19:39:32.000Z",
+    "fetchedAt": "2026-12-29T02:21:50.710Z",
+    "score": 56,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "行业动态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "公有领域",
+      "版权",
+      "Public Domain Review",
+      "Hacker News"
+    ],
+    "context": "年度公有领域新增作品盘点是版权领域的固定看点，新入公有领域的作品可为创作与再利用提供素材。"
   },
   {
     "id": "aihot-20261228-eastmoney-724-d4c97035",
@@ -16157,105 +16256,5 @@
     ],
     "context": "该指标为观察市场对AI行业信用风险定价提供了直接信号，值得融资与市场风险层面持续跟踪。",
     "contentHtml": "<p>The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks</p>"
-  },
-  {
-    "id": "aihot-20261227-techcrunch-ai-fafac0f9",
-    "title": "亚太以高度网络安全警戒结束2026年：疑似AI辅助攻击波及中国支付行业",
-    "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
-    "author": "Kate Park",
-    "summary": "亚太地区以高度网络安全警戒状态结束2026年，一起疑似AI辅助攻击波及中国支付行业。该地区接连发生的数据泄露使数百万人的个人信息面临风险。",
-    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-27T17:00:00.000Z",
-    "fetchedAt": "2026-12-27T17:33:54.696Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "行业动态",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "网络安全",
-      "AI安全",
-      "数据泄露",
-      "亚太"
-    ],
-    "context": "疑似AI参与针对支付系统的攻击，使AI安全风险从讨论层面走向现实威胁，值得持续关注。",
-    "contentHtml": "<p>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.</p>"
-  },
-  {
-    "id": "aihot-20261227-hacker-news-top-933baac2",
-    "title": "JSON Huang：一种在 GPU 上解析 JSON 的算法",
-    "originalTitle": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "author": "matthewmatthew",
-    "summary": "JSON Huang 是一种在 GPU 上解析 JSON 的算法，作者通过博客文章介绍了其设计。该文章登上 Hacker News 热榜，目前获得 110 分和 24 条评论。",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-27T16:51:00.000Z",
-    "fetchedAt": "2026-12-27T18:38:14.681Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "工程与开源",
-      "性能优化",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "JSON",
-      "GPU",
-      "算法",
-      "工程实践"
-    ],
-    "context": "来自个人技术博客的算法设计分享，聚焦 JSON 解析的 GPU 实现，属系统性能方向的工程探索。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-91762fb1",
-    "title": "有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权",
-    "summary": "多家机构展望2027年有色金属市场：随着加息周期走向尾声，定价权正回到供给端——黄金靠央行、铜靠矿山、铝靠低库存。回顾2026年，有色金属波动剧烈，黄金先涨后跌，铜在供应扰动与关税预期中冲高回落，铝在中东冲突与印尼扩产之间反复摇摆。",
-    "url": "https://finance.eastmoney.com/a/202612283965314432.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:49:20.000Z",
-    "fetchedAt": "2026-12-27T17:33:54.696Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "宏观经济",
-      "行业展望",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "有色金属",
-      "投资展望",
-      "黄金",
-      "铜铝"
-    ],
-    "context": "该展望汇总多家机构对黄金、铜、铝2027年主线的判断，为金属板块配置提供参考。"
   }
 ]
