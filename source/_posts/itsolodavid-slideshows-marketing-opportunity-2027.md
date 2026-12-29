@@ -11,6 +11,9 @@ tags:
   - "幻灯片"
 categories:
   - 翻译
+audio: /uploads/itsolodavid-slideshows-marketing-opportunity-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "06:55"
 ---
 中文翻译｜原作者 [soloDavid](https://x.com/itsolodavid)
 
