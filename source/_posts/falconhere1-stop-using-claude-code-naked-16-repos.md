@@ -11,6 +11,9 @@ tags:
   - "开源"
 categories:
   - 翻译
+audio: /uploads/falconhere1-stop-using-claude-code-naked-16-repos/audio.mp3
+audio_mode: podcast
+audio_duration: "06:18"
 ---
 中文翻译｜原作者 [falcon](https://x.com/falconhere1)
 

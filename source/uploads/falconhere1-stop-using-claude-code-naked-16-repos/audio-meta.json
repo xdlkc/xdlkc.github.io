@@ -1,0 +1,20 @@
+{
+  "slug": "falconhere1-stop-using-claude-code-naked-16-repos",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2152,
+  "chunks": 1,
+  "duration_ms": 377964,
+  "duration": "06:18",
+  "cache_hash": "fb6e3ea958e1f1bc",
+  "highlights": [
+    "能力栈而非裸用：从工具厂商的100个Skill中精选16个免费开源仓库，覆盖调研、设计、构建、发布、工具与审查；Claude Code应被改造成可组合工作流，收益来自专项约束与流程复用，而非超长提示词。",
+    "前置需求收敛：Last30Days聚合30天讨论并附出处，Matt Pocock Skills逐项追问方案，Karpathy CLAUDE.md约束易错点；先调研、再澄清、后编码，可减少假设漂移与返工。",
+    "角色化多智能体：Game Studios把游戏开发拆给设计、编程、美术、测试四类Agent分别处理，以职责边界换取专项产出；T3 Code补上手机端进度观测，但跨角色交接、一致性与最终集成复杂度随之上升。",
+    "外部工具标准化：CLI-Anything为各类软件补齐命令行接口，让Agent直接操控；Firecrawl把网页转成干净Markdown供Agent读取，分别打通本地执行与网页摄取，降低对界面自动化的依赖。",
+    "安全合规门禁：Noodle用Codex复审Claude代码，Semgrep扫描高危模式并定位行号，App Store Compliance预查Apple与Google常见拒审原因；多层门禁仍需人工验收。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
