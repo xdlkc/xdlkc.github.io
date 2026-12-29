@@ -1,5 +1,37 @@
 [
   {
+    "id": "x-hot-20261229-2137740387619832145",
+    "title": "开源项目 Agent Substrate 推出休眠恢复机制：20 个 Worker 可调度 100 个 AI Agent",
+    "originalTitle": "跑100个 AI Agent，居然只需要20个 Worker。",
+    "author": "@TheWallStLogic (华尔街没有AI)",
+    "summary": "博主介绍开源项目 Agent Substrate，针对 AI Agent 大量时间花在等待模型响应、外部 API 和人工确认的痛点，设计了类似电脑休眠的调度机制：Agent 空闲时自动保存内存、文件与上下文并释放算力，恢复耗时不到 500 毫秒。演示中 100 个 Antigravity Agent 可共享 20 个 Worker，方案也适用于 Codex 和 Claude Code。",
+    "url": "https://x.com/TheWallStLogic/status/2137740387619832145",
+    "source": "X",
+    "publishedAt": "2026-12-29T02:40:00.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI应用与Agent",
+      "开源生态",
+      "云原生与架构"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AIAgent",
+      "开源",
+      "多智能体",
+      "基础设施"
+    ],
+    "context": "随着长周期、多并发 Agent 从演示走向生产，计算资源复用与毫秒级状态挂起/恢复正成为 Agent Infra 的关键工程方向。",
+    "contentHtml": "<p>大规模部署 AI Agent 最大的资源浪费在于“空等”——Agent 执行任务时大部分时间都在等大模型返回、等 API 响应或等人工确认，却一直占着计算节点。</p>\n<p>开源项目 Agent Substrate 给出了类似操作系统休眠的解法：空闲时自动落盘内存、文件与会话上下文并释放 Worker，需要继续执行时在 500 毫秒内拉起恢复。作者演示用 20 个 Worker 轮流承载 100 个基于 Gemini Helium 的 Antigravity Agent，且可适配 Codex 与 Claude Code，对多智能体降本颇具参考价值。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@TheWallStLogic（华尔街没有AI） · 2026-12-29 10:40（北京时间）</p>\n<p>跑100个 AI Agent，居然只需要20个 Worker。<br>\n<br>\n这个叫 Agent Substrate 的开源项目，给大规模部署 AI Agent 提供了一个很有意思的思路。<br>\n<br>\n大家有没有想过，AI Agent 在执行任务的过程中，大量时间其实都在等待。<br>\n<br>\n等大模型返回结果、等外部 API 响应、等用户确认操作……<br>\n<br>\n这些时间里，为什么还要一直占着服务器资源？<br>\n<br>\nAgent Substrate 的解决方案很巧妙：<br>\n<br>\n① Agent 进入空闲状态，自动保存内存、文件和会话上下文。<br>\n<br>\n② 暂停运行，释放计算资源，交给其他 Agent 使用。<br>\n<br>\n③ 等到需要继续执行任务时，再分配空闲的 Worker，恢复之前的工作状态。<br>\n<br>\n有点像电脑的休眠机制。<br>\n<br>\n官方给出的恢复时间甚至不到500毫秒。GitHub<br>\n<br>\n在作者的演示中，100个基于 Gemini Helium 的 Antigravity Agent，轮流共享20个 Worker，暂停和恢复过程中依然能保留上下文。<br>\n<br>\n这套方案也可以用于 Codex 和 Claude Code。<br>\n<br>\n对于正在开发多智能体系统的朋友，这个项目非常值得研究。<br>\n<br>\n尤其是当你的产品拥有上百万个拥有独立记忆、工作环境和长期任务的 AI Agent 时，如何让有限的计算资源服务更多的 Agent，可能比单纯堆服务器重要得多。<br>\n<br>\nGitHub 开源地址：<br>\n<br>\nhttps://t.co/P9XtAxrbtn<br>\n<br>\n作者的项目示例：<br>\n<br>\nhttps://t.co/Bd8MrY96zj</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/TheWallStLogic/status/2137740387619832145\" target=\"_blank\" rel=\"noopener\">https://x.com/TheWallStLogic/status/2137740387619832145</a> ｜ 互动数据：3 赞 / 0 转发 / 0 书签 / 44 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-sina-finance-77dde0f6",
     "title": "联想集团早盘涨超8% 明年x86服务器支出增速反超非x86",
     "summary": "联想集团（00992）早盘涨超8%，截至发稿涨8.17%报19.85港元，成交额5.74亿港元。IDC最新报告预计2027年全球x86服务器支出将达6483亿美元，明年x86服务器支出增速将反超非x86。",
@@ -363,6 +395,202 @@
       "央企"
     ],
     "context": "央企部门级原高管被查的常规反腐通报，反映国企纪检监督持续推进，对运营商板块影响有限。"
+  },
+  {
+    "id": "x-hot-20261229-2137735376122855540",
+    "title": "路透：意大利电信 TIM 取消董事会对欧盟支持 AI 超级工厂竞标方案的审议",
+    "originalTitle": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say https://t.co/2EyoRAWBRx",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社援引知情人士消息称，意大利电信（TIM）已从董事会议程中撤下关于意大利竞标欧盟支持“AI 超级工厂（AI gigafactory）”项目的审议安排。",
+    "url": "https://x.com/Reuters/status/2137735376122855540",
+    "source": "X",
+    "publishedAt": "2026-12-29T02:20:05.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI算力",
+      "欧盟",
+      "AI基础设施",
+      "公司动态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "路透社",
+      "AI算力",
+      "欧洲",
+      "TIM"
+    ],
+    "context": "欧洲主权 AI 基础设施建设面临资金与运营商协同瓶颈，与美中两国超大规模云厂自建集群的推进速度形成对比。",
+    "contentHtml": "<p>据路透社援引消息人士报道，意大利电信（TIM）已决定取消董事会对意大利参与竞标欧盟支持 AI 超级工厂（AI gigafactory）方案的审议。</p>\n<p>欧盟正推动在成员国建设主权级大型 AI 算力基础设施，但电信运营商在巨额资本开支、回报周期与股权结构上的顾虑，正在影响欧洲本土 AI 算力项目的落地进度。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 10:20（北京时间）</p>\n<p>TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say https://t.co/2EyoRAWBRx</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137735376122855540\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137735376122855540</a> ｜ 互动数据：2 赞 / 0 转发 / 2 书签 / 25847 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137734598973178022",
+    "title": "日本央行加息至 1.5% 创 1995 年以来新高，日元汇率仍滞留 162 关口附近",
+    "originalTitle": "🇯🇵 LATEST: The yen is stuck near 162 per dollar even after the Bank of Japan raised interest rates to 1.5%, the highest since 1995.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 消息显示，尽管日本央行已将基准利率上调至 1.5% 的 1995 年以来最高水平，日元兑美元汇率依然承压，徘徊在 1 美元兑 162 日元附近。",
+    "url": "https://x.com/BSCNews/status/2137734598973178022",
+    "source": "X",
+    "publishedAt": "2026-12-29T02:17:00.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "日本央行",
+      "外汇",
+      "日元"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "日本央行",
+      "日元",
+      "加息",
+      "外汇"
+    ],
+    "context": "日元汇率与日本央行加息路径是全球流动性与套息交易定价的核心风向标之一。",
+    "contentHtml": "<p>日本央行将政策利率提高到 1.5%，创下 1995 年以来的最高纪录，但外汇市场并未因此明显买账，美元兑日元汇率仍停留在 162 附近的高位区间。</p>\n<p>利率抬升却未能有效提振汇率，反映出市场对美日利差格局、日本实际利率水平及后续政策节奏仍持观望态度，套息交易与汇率干预预期继续牵动亚太资产波动。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-29 10:17（北京时间）</p>\n<p>🇯🇵 LATEST: The yen is stuck near 162 per dollar even after the Bank of Japan raised interest rates to 1.5%, the highest since 1995.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137734598973178022\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137734598973178022</a> ｜ 互动数据：45 赞 / 0 转发 / 3 书签 / 5683 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137731837992562709",
+    "title": "Anthropic 承认隐蔽设备检测代码不仅在桌面端，iOS 与 Android 客户端也有内置",
+    "originalTitle": "🚨 JUST IN: Anthropic reveals the \"spyware\" test wasn't just in Claude Desktop",
+    "author": "@ns123abc (NIK)",
+    "summary": "Anthropic 披露此前的争议性设备检测测试并不局限于 Claude 桌面版，iOS 和 Android 移动客户端同样附带了隐蔽的设备检查代码，虽已停用但仍驻留在用户设备上，需等后续更新移除。公司还承认桌面端测试波及了登录个人账号的工作电脑，采集了企业管理状态、磁盘加密、杀毒状态与哈希 TPM 公钥，并称代码范围超出了测试所需。",
+    "url": "https://x.com/ns123abc/status/2137731837992562709",
+    "source": "X",
+    "publishedAt": "2026-12-29T02:06:01.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "Anthropic",
+      "Claude",
+      "隐私合规"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "AI安全",
+      "隐私"
+    ],
+    "context": "主流 AI 桌面与移动客户端拥有越来越深的系统级权限，未经明确告知的设备指纹采集正成为开发者信任危机导火索。",
+    "contentHtml": "<p>Anthropic 进一步回应 Claude 桌面端“类间谍软件”检测风波，承认 iOS 和 Android 手机客户端也发版内置了隐蔽的设备检测代码。目前官方称已关闭相关功能，但代码本身仍留在用户手机里，要等到后续版本更新才会彻底删除。</p>\n<p>桌面端测试还把运行个人账号的公司办公电脑一并扫了进去，收集了企业管理状态、磁盘加密、杀毒软件状态和哈希处理后的 TPM 公钥。Anthropic 坦言“这段代码的采集范围超出了测试本身需要”，引发开发者社区对 AI 客户端隐私边界的强烈反弹。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ns123abc（NIK） · 2026-12-29 10:06（北京时间）</p>\n<p>🚨 JUST IN: Anthropic reveals the &quot;spyware&quot; test wasn't just in Claude Desktop<br>\n<br>\niOS and Android phone apps ALSO shipped hidden device-inspection code. Anthropic says it's turned off, but the code is still sitting on users' devices right now until future app updates strip it out.<br>\n<br>\nAnthropic also admitted the Desktop test swept up work laptops running personal accounts, collecting employer-management status, disk encryption, antivirus status, and hashed TPM public keys—and that &quot;this code was broader than the test required.&quot;</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ns123abc/status/2137731837992562709\" target=\"_blank\" rel=\"noopener\">https://x.com/ns123abc/status/2137731837992562709</a> ｜ 互动数据：341 赞 / 0 转发 / 48 书签 / 13648 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137730434351943828",
+    "title": "AI 浪潮拉动台湾经济：11 月工业生产同比飙升 29.4%，创 2010 年以来新高",
+    "originalTitle": "AI is transforming Taiwan's economy:",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "The Kobeissi Letter 援引最新数据指出，受 AI 硬件需求驱动，台湾地区 11 月工业生产同比大增 29.4%，创 2010 年 5 月以来最大增幅，也是 2026 年第 7 个同比增速超 20% 的月份。其中集成电路产出同比暴增 42.0%，电子零部件增长 39.6%，计算机与电子光学产品增长 36.0%。",
+    "url": "https://x.com/KobeissiLetter/status/2137730434351943828",
+    "source": "X",
+    "publishedAt": "2026-12-29T02:00:27.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观数据",
+      "半导体",
+      "AI算力",
+      "台湾经济"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "半导体",
+      "AI硬件",
+      "宏观经济",
+      "台湾"
+    ],
+    "context": "全球 AI 数据中心资本开支持续兑现到上游代工与芯片制造环节，成为亚洲半导体出口链最硬的景气度指标。",
+    "contentHtml": "<p>台湾地区 11 月工业生产同比大涨 29.4%，制造业产出同比跳升 31.4%，双双刷新 2010 年 5 月以来最大年度增幅，这也是 2026 年以来第 7 个同比增速突破 20% 的月份。</p>\n<p>核心拉动力来自 AI 芯片与算力供应链：电子零部件产出同比飙升 39.6%，集成电路（IC）产出同比暴涨 42.0%（较 10 月的 31.0% 进一步加速），计算机、电子及光学产品产出也录得 36.0% 的高增长。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-29 10:00（北京时间）</p>\n<p>AI is transforming Taiwan's economy:<br>\n<br>\nTaiwan’s industrial production surged +29.4% YoY in November, the largest annual increase since May 2010.<br>\n<br>\nThis marks the 7th month in 2026 with growth YoY exceeding +20.0%.<br>\n<br>\nManufacturing output jumped +31.4% YoY, also marking its largest annual growth since May 2010.<br>\n<br>\nThis was led by electronic parts and components production, which soared +39.6% YoY, while integrated circuit output surged +42.0%, up from +31.0% in October.<br>\n<br>\nMeanwhile, output of computers, electronic, and optical products increased +36.0% YoY, following a +126% increase in October.<br>\n<br>\nTaiwan’s industrial production growth is accelerating on the back of the AI boom.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2137730434351943828\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2137730434351943828</a> ｜ 互动数据：228 赞 / 0 转发 / 23 书签 / 59915 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137729041339908413",
+    "title": "MiniMax 预告 1 月 5 日携手 Fireworks AI 直播，拆解 2.74 万亿参数 M4 基座模型",
+    "originalTitle": "We set out to make MiniMax M4 the most efficient base model for post-training at scale.",
+    "author": "@MiniMax__AI (MiniMax (official))",
+    "summary": "MiniMax 官方宣布，其 2.74 万亿参数模型 MiniMax M4 定位为面向大规模后训练最高效的基座模型。团队成员将于太平洋时间 1 月 5 日上午 8 点联合 Fireworks AI 举办线上直播，详解超大规模参数下的后训练效率设计。",
+    "url": "https://x.com/MiniMax__AI/status/2137729041339908413",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:54:55.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "MiniMax",
+      "后训练",
+      "AI基础设施"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "MiniMax",
+      "大模型",
+      "开源模型",
+      "港股AI"
+    ],
+    "context": "MiniMax（00100.HK）持续推进 M4 生态与海外开发者平台合作，技术公开度直接关系其模型采用率与市场估值预期。",
+    "contentHtml": "<p>MiniMax 官方发文介绍 2.74 万亿参数新模型 MiniMax M4 的核心目标——做成“面向大规模后训练最高效的基座模型”。</p>\n<p>MiniMax 研发团队将于太平洋时间 1 月 5 日早 8 点（北京时间 1 月 6 日凌晨 0 点）联合推理平台 Fireworks AI 进行直播，公开拆解 2.74T 参数规模下兼顾训练与推理效率的工程方案。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MiniMax__AI（MiniMax (official)） · 2026-12-29 09:54（北京时间）</p>\n<p>We set out to make MiniMax M4 the most efficient base model for post-training at scale.<br>\n<br>\nWhat does that take at 2.74 trillion parameters?<br>\n<br>\nJoin @olive_jy_song, @sophiamyang and @VictorSuOrtiz live with @FireworksAI_HQ.<br>\n<br>\n📅 Jan 5 · 8 AM PT<br>\n<br>\nRegister here: https://t.co/dqGUqkapr1 https://t.co/emU26wwoP1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MiniMax__AI/status/2137729041339908413\" target=\"_blank\" rel=\"noopener\">https://x.com/MiniMax__AI/status/2137729041339908413</a> ｜ 互动数据：31 赞 / 0 转发 / 5 书签 / 3234 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137728055766360233",
+    "title": "渣打银行非洲及亚洲地区网上银行服务出现中断",
+    "originalTitle": "🚨JUST IN: Standard Chartered's online banking services go down in Africa and Asia.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 快讯称，渣打银行（Standard Chartered）在非洲和亚洲地区的网上银行服务发生中断，影响当地客户正常线上办理业务。",
+    "url": "https://x.com/BSCNews/status/2137728055766360233",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:51:00.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "银行业",
+      "金融基础设施",
+      "突发事件"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "渣打银行",
+      "网银故障",
+      "金融"
+    ],
+    "context": "跨国银行核心线上系统的可用性事件直接影响亚太与新兴市场跨境资金流转体验。",
+    "contentHtml": "<p>渣打银行在非洲与亚洲多个市场的网上银行服务出现故障中断，导致区域内零售及企业客户的线上查询与转账操作受阻。</p>\n<p>作为深耕亚非及中东跨境清算的国际银行，线上通道中断往往迅速引发客户与市场对核心银行系统韧性的关注。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-29 09:51（北京时间）</p>\n<p>🚨JUST IN: Standard Chartered's online banking services go down in Africa and Asia.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137728055766360233\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137728055766360233</a> ｜ 互动数据：65 赞 / 0 转发 / 4 书签 / 6844 浏览</p>"
   },
   {
     "id": "x-hot-20261229-2137725311781372072",
@@ -747,6 +975,37 @@
     "contentHtml": "<p>路透社报道，最新公布的贸易数据显示，美国商品贸易逆差已创下历史新高，背后最主要的拉动项是 AI 驱动的进口激增。</p>\n<p>随着北美云厂商和科技巨头持续加码数据中心服务器、芯片及相关配套硬件采购，AI 基建周期对全球供应链和宏观贸易平衡的影响正在显现。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 09:20（北京时间）</p>\n<p>US goods trade deficit hits a record on AI-led imports surge https://t.co/jQ1RgpZyA1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137720280189411368\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137720280189411368</a> ｜ 互动数据：19 赞 / 6 转发 / 7 书签 / 23050 浏览</p>"
   },
   {
+    "id": "x-hot-20261229-2137720002669375970",
+    "title": "美国怀俄明州政府系统遭遇网络攻击，州长宣布进入紧急状态并令国民警卫队待命",
+    "originalTitle": "🇺🇸 EMERGENCY: Wyoming has declared a state of emergency after cyberattacks on state systems and put the National Guard on call.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 报道称，美国怀俄明州在州政府信息系统遭到网络攻击后，已正式宣布进入紧急状态，并将国民警卫队置于待命状态以协助应对。",
+    "url": "https://x.com/BSCNews/status/2137720002669375970",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:19:00.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "网络安全",
+      "政策与监管",
+      "美国"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "网络安全",
+      "美国",
+      "突发事件"
+    ],
+    "context": "公共部门关键数字基础设施的安全防御压力持续上升，也直接催化网络安全合规与应急投入需求。",
+    "contentHtml": "<p>美国怀俄明州政府系统遭遇网络攻击，当局迅速宣布全州进入紧急状态，同时下令国民警卫队进入待命状态，准备介入应急处置与系统恢复。</p>\n<p>美国地方政府基础设施频繁成为勒索软件或国家级网络攻击目标，动用国民警卫队网络力量应对州级安全事件正变得愈发常见。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-29 09:19（北京时间）</p>\n<p>🇺🇸 EMERGENCY: Wyoming has declared a state of emergency after cyberattacks on state systems and put the National Guard on call.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137720002669375970\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137720002669375970</a> ｜ 互动数据：203 赞 / 0 转发 / 15 书签 / 10723 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-hacker-news-top-31f1603f",
     "title": "Claude 移除一项欺诈防范测试",
     "originalTitle": "Removing a fraud prevention test from Claude",
@@ -939,6 +1198,72 @@
     ],
     "context": "稳定币监管细则落地是美元链上支付普及的前提，明确「无 FDIC 兜底」有助于厘清机构与散户持有稳定币的真实信用风险。",
     "contentHtml": "<p>据加密资讯账号 BSCN 披露，美国稳定币立法《GENIUS 法案》的最终落地规则已明确规定，稳定币持有者不享有 FDIC 存款保险保障。</p>\n<p>这意味着即便在联邦合规框架下，稳定币发行方的储备托管与兑付风险仍需由市场参与者自行识别，不能等同于银行受保存款。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-29 09:05（北京时间）</p>\n<p>🇺🇸 WARNING: Stablecoin holders will get no FDIC insurance under the final GENIUS Act rule.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137716480145818031\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137716480145818031</a> ｜ 互动数据：48 赞 / 8 转发 / 7 书签 / 6288 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137715222182023403",
+    "title": "东方汇理报告：全球央行过去四年年均购金约千吨，但新买家转向小额且更看重价格",
+    "originalTitle": "央行还在买黄金，但买法变了。",
+    "author": "@K2coinking (梭哈大帝)",
+    "summary": "加密与宏观博主援引东方汇理（Amundi）报告指出，过去四年全球央行年均购金约 1000 吨，为此前十年的两倍；今年三季度单季超 300 吨、前三季达 675 吨，预计未来几年仍维持年均约千吨规模。不过报告同时提醒，早期大举囤金的央行已接近目标，后续新入场买家数量虽多，但单笔规模更小、对金价更敏感。",
+    "url": "https://x.com/K2coinking/status/2137715222182023403",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:00:00.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "黄金",
+      "宏观与央行",
+      "大宗商品"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "黄金",
+      "央行购金",
+      "大宗商品",
+      "东方汇理"
+    ],
+    "context": "央行购金是本轮黄金牛市最核心的结构性买盘，买家对价格敏感度上升将影响金价高位震荡时的支撑节奏。",
+    "contentHtml": "<p>东方汇理（Amundi）最新报告显示，过去四年全球央行平均每年购金约 1000 吨，是此前十年均值的一倍；今年第三季度单季购金超 300 吨，前三季度累计 675 吨，预计未来几年仍将保持每年约 1000 吨的节奏。</p>\n<p>值得留意的边际变化在于买家结构：早期大手笔增持的央行已经接近配置目标，接棒的新买家虽然分布更广，但单笔买量偏小且对价格更敏感，意味着高金价下的追涨承接力正在发生变化。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@K2coinking（梭哈大帝） · 2026-12-29 09:00（北京时间）</p>\n<p>央行还在买黄金，但买法变了。<br>\n<br>\n东方汇理（Amundi）的报告：过去四年全球央行年均购金约 1,000 吨，是此前十年的两倍；三季度单季超过 300 吨，前三季 675 吨，预计未来几年仍是每年约 1,000 吨。<br>\n<br>\n但看下半句：早期大举买入的央行已经接近目标，后来的买家更多、单笔更小、对价格更敏感。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/K2coinking/status/2137715222182023403\" target=\"_blank\" rel=\"noopener\">https://x.com/K2coinking/status/2137715222182023403</a> ｜ 互动数据：4 赞 / 0 转发 / 0 书签 / 383 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137714038536900838",
+    "title": "Google 与 OpenAI 圣诞周接连重置 Gemini 和 Codex 额度，借闲置算力抢夺 Claude 开发者",
+    "originalTitle": "Google's Antigravity team reset Gemini quotas for everyone, and less than two hours later OpenAI followed with a Codex reset and a jab at Anthropic's spyware controversy.",
+    "author": "@MatongJR (JR Chen)",
+    "summary": "开发者观察指出，Google Antigravity 团队宣布全员重置 Gemini 额度后不到两小时，OpenAI 迅速跟进重置 Codex 额度并暗讽 Anthropic 隐私风波。评论认为欧美企业圣诞休假让数据中心 GPU 大量闲置，巨头借低成本闲置算力拉拢对 Claude 不满的开发者，真正的限流考验将在 1 月初复工后到来。",
+    "url": "https://x.com/MatongJR/status/2137714038536900838",
+    "source": "X",
+    "publishedAt": "2026-12-29T00:55:18.000Z",
+    "fetchedAt": "2026-12-29T03:00:09.288Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "Google",
+      "OpenAI",
+      "Anthropic",
+      "算力"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Gemini",
+      "Codex",
+      "Claude",
+      "开发者"
+    ],
+    "context": "AI 编程工具赛道进入白热化获客期，头部厂商正利用额度策略与竞品危机快速争夺重度开发者心智。",
+    "contentHtml": "<p>Google Antigravity 团队为所有用户重置 Gemini 额度不到两小时，OpenAI 立刻宣布重置 Codex 额度，并顺势调侃了 Anthropic 刚曝光的设备检测争议。</p>\n<p>有开发者算了一笔账：圣诞周欧美企业普遍放假，数据中心大批 GPU 本就处于闲置状态，把空闲算力包装成“节日福利”几乎没有额外边际成本，却能精准收割因隐私风波取消 Claude 订阅的活跃开发者；真正的算力与限额考验，要等 1 月初全员复工后才开始。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MatongJR（JR Chen） · 2026-12-29 08:55（北京时间）</p>\n<p>Google's Antigravity team reset Gemini quotas for everyone, and less than two hours later OpenAI followed with a Codex reset and a jab at Anthropic's spyware controversy.<br>\n<br>\nCalling this holiday generosity misses the basic math. With Western enterprise teams offline for Christmas week, large chunks of datacenter GPU capacity are sitting idle anyway. Turning spare holiday compute into free quota resets costs almost nothing, while pulling frustrated developers away from Anthropic right in the middle of a trust scandal.<br>\n<br>\nLook at the replies: some people already canceled Claude subscriptions, and developers who aren't on holiday are burning through a fresh reset in four hours.<br>\n<br>\nFree compute during an empty week is cheap marketing. The real test starts in early January when everyone is back at work and normal rate limits kick back in.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MatongJR/status/2137714038536900838\" target=\"_blank\" rel=\"noopener\">https://x.com/MatongJR/status/2137714038536900838</a> ｜ 互动数据：7 赞 / 0 转发 / 0 书签 / 846 浏览</p>"
   },
   {
     "id": "x-hot-20261229-2137711858769678593",
@@ -1225,6 +1550,40 @@
     ],
     "context": "长链路工具调用任务中，外围 Harness 设计往往决定智能体上限，如何把工程技巧内化进模型权重是当前前沿研究热点。",
     "contentHtml": "<p>可灵研究团队发布 RSI-Galaxy 框架，核心思路是先让智能体围绕 Codex、Claude Code、DeepSeek Harness、Pi、ReAct 等固定主循环，针对具体任务自动演化五大外围模块（提示词、规划、工具、记忆、上下文管理）。</p>\n<p>团队依托 1000 多个开源 MCP 服务构建了 1 万余个可验证任务，并把跑通的轨迹通过监督微调（SFT）蒸馏回单一通用智能体模型，探索“外围工程能力内化”的新路线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@paperswithcodee（PapersWithCode） · 2026-12-29 08:01（北京时间）</p>\n<p>KlingAI Research (@Kling_ai) just released RSI-Galaxy, a framework where AI agents evolve their own harness for each task, then distill what worked into one general model! 🌌</p>\n<p>&quot;RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents&quot;</p>\n<p>The harness (the prompts, planning, tools, memory and context management around a model) decides much of how reliably an agent finishes long tool-use tasks.</p>\n<p>It covers a fixed main loop (Codex, Claude Code, DeepSeek Harness, Pi, ReAct) with five modules evolved per task, 10,000+ verifiable tasks built from 1,000+ open-source MCP services, distilling passing traces into one agent with supervised fine-tuning, and much more!</p>\n<p>Read this paper by Yingxin Li, Mingqiao Liu, Kaiyu Jiang and collaborators: https://t.co/BRX2Bf71b2</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/paperswithcodee/status/2137700464535732317\" target=\"_blank\" rel=\"noopener\">https://x.com/paperswithcodee/status/2137700464535732317</a> ｜ 互动数据：6 赞 / 2 转发 / 5 书签 / 246 浏览</p>"
+  },
+  {
+    "id": "aihot-20261229-mof-news-592b0564",
+    "title": "《学习与研究》杂志刊发财政部部长蓝佛安署名文章：大力加强财政科学管理",
+    "originalTitle": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
+    "summary": "财政部党组书记、部长蓝佛安在《学习与研究》杂志发表署名文章，题为《大力加强财政科学管理》。财政部官网财政要闻栏目同步刊载了该文章。",
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261228_4007566.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-29",
+    "fetchedAt": "2026-12-29T02:05:22.149Z",
+    "score": 76,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "部委政策",
+      "宏观经济",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "蓝佛安",
+      "财政科学管理",
+      "署名文章"
+    ],
+    "context": "财政部长在核心理论期刊发表署名文章，通常被视为下阶段财政管理政策取向的重要信号。",
+    "contentHtml": "<p>　　<span><b>一、深刻认识加强财政科学管理的重要意义</b></span><span></span>&nbsp;</p><p>　　<span>财政科学管理是一项系统性变革，需要遵循经济社会发展客观规律，运用现代管理理念、方法和技术，对财政运行进行全流程、全链条、全方位优化，</span><span>不断提高财政资源配置效率和资金使用效益</span><span>。党中央科学把握党和国家事业发展历史方位、着眼中国式现代化全局，审时度势、通盘考虑作出加强财政科学管理的重大决策</span><span>，具有重要意义。</span><span></span>&nbsp;</p><p>　　<b><span>（一）</span></b><b><span><span>加强财政科学管理是贯彻落实习近平总书记</span></span></b><b><span>重要</span></b><b><span><span>要求的</span></span></b><b><span>关键</span></b><b><span><span>举措。</span></span></b><span><span>党的十八大以来，习近平总书记从战略和全局的高度</span></span><span>，</span><span><span>对事关财政</span></span><span>改革</span><span><span>发展的重大长远问题作出一系列重要指示批示。特别是近年来，面对财政运行中的新形势新挑战，习近平总书记多次强调，</span></span><span>“党政机关要坚持过紧日子”，要“强化监管”“严肃财经纪律”，这为推动财政事业高质量发展提供了根本遵循和科学指引。做好财政工作，首先也是最根本的一条，就是要坚决做到“两个维护”</span><span><span>，以高度的政治自觉和强烈的使命担当，</span></span><span>不折不扣落实好习近平总书记重要指示精神和</span><span><span>党中央决策部署</span></span><span>，</span><span><span>确保</span></span><span><span>财政改革发展各项工作始终沿着正确的政治方向前进。加强财政科学管理是</span><span>“当家理财”的重要抓手，</span></span><span><span>在</span></span><span>研究</span><span><span>预算安排、政策制定、资金使用</span></span><span>、财会监督等过程</span><span><span>中</span></span><span>，需要时时与党中央要求对标对表，</span><span><span>以铁的纪律、铁的规矩、铁的担当、铁的作风，</span></span><span>用更高标准、更严要求提升财政管理水平</span><span><span>。</span></span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span>加强财政科学管理是提升财政治理效能、</span></b><b><span>更好服务</span></b><b><span><span>保障</span></span></b><b><span>中国式现代化建设的</span></b><b><span>客观要求</span></b><b><span>。</span></b><span>当前，我国正处在基本实现社会主义现代化夯实基础、全面发力的关键时期。党的二十届三中全会对进一步全面深化改革、推进中国式现代化作出系统部署，党的二十届四中全会对未来五年国民经济和社会发展进行了科学谋划和战略安排，这些都对发挥财政职能作用提出了更高要求。财税体制深刻影响资源配置，财政政策是宏观调控的重要工具，走好全面建设社会主义现代化国家新征程，必须统筹考虑需要与可能、局部与全局、发展与安全，做好财政政策设计和制度安排，在多元目标中寻求动态平衡，加快构建新发展格局，更好服务党和国家发展大局。这就要求加强财政科学管理，紧紧围绕构建高水平社会主义市场经济体制、推动高质量发展、完善宏观调控、保障和改善民生、推进美丽中国建设等重点领域，优化体制机制，强化管理监督，不断提升财政治理效能，为中国式现代化建设提供坚实财力支撑和政策保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）加强财政科学管理是应对当前财政经济运行新形势、释放更大发展空间的</span></b><b><span>现实</span></b><b><span><span>需要</span></span></b><b><span>。</span></b><span>我国经济基础稳、优势多、韧性强、潜能大，长期向好的支撑条件和基本趋势没有变，同时产业结构、商业模式、人口结构、财富分配等发生深刻变化，对财政运行产生深远影响，</span><span>给财政管理带来前所未有的挑战</span><span>。从财政自身来看，一方面，财政收入增长承压；另一方面，国家建设、民生保障等刚性支出需求不减，财政紧平衡状态仍将持续，一些地方收支矛盾比较突出。应对新形势新挑战迫切需要通过加强财政科学管理，系统谋划财政增收、节支、提效、化险等工作，实施好更加积极的财政政策，加强逆周期和跨周期调节，推动经济实现质的有效提升和量的合理增长，以高水平财政管理有力促进高质量发展</span><span>。</span><span></span>&nbsp;</p><p>　　<span><b>二、以试点探路不断深化对财政科学管理的规律性认识</b></span></p><p>　　<span>按照党中央、国务院决策部署，</span><span>中央和地方通过试点先行，不断探索推进财政科学管理的</span><span><span>有效路径</span></span><span>。</span><span><span>中央层面，自编制</span><span>2025</span><span>年预算起启动零基预算改革试点，并持续扩大试点范围，不断完善改革举措，目前中央一级预算单位已基本实现零基预算改革全覆盖。地方层面，组织</span></span><span>12<span>个</span></span><span>试点</span><span>省份围绕加强财政资源和预算统筹、深化零基预算改革等</span><span>11<span>项任务</span></span><span>开展财政科学管理试点，其他非试点省份也积极主动开展相关探索</span><span>。总的来看，中央和地方坚持目标引领、问题导向，立足当前、着眼长远，重点突破、全面推进，试点取得阶段性成效，科学管理的理念深入人心</span><span>，财政资源统筹能力进一步增强，优化预算分配方式和财政支出管理迈出坚实步伐，财政资金使用绩效持续提高，财政管理系统化、精细化、标准化、法治化水平全面提升。这些成绩的</span><span>取得</span><span><span>，是新时代党的创新理论在财政领域的生动实践，</span></span><span>也进一步</span><span><span>深化了</span></span><span>各方面</span><span><span>对</span></span><span>加强财政科学管理</span><span><span>的</span></span><span>规律性</span><span><span>认识。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）坚持全盘谋划、系统推进。</span></b><span>财政科学管理涉及面广、关系全局</span><span>，需要加强整体谋划、通盘考虑。坚持系统化管理，就是要</span><span>将财政科学管理要求从资金源头贯通到使用末端，既</span><span>要抓收入组织、</span><span>预算统筹、零基预算，解决钱从哪里来、钱该怎么用的问题，又要强化支出流程把控、绩效结果运用、资产盘活利用等，解决钱用得怎么样、怎样用得更好的问题。同时，横向上打破部门壁垒，覆盖到各行业、各领域、各部门和预算单位；纵向上穿透行政层级，从中央和省级层面延伸到市县、乡镇基层，加快建立健全横向到边、纵向到底的财政管理体系，最终实现财政科学管理全领域覆盖、全链条衔接、全方位发力。</span><span></span>&nbsp;</p><p>　　<b><span>（二）坚持精准把控、精细管理。</span></b><span><span>党中央决策部署的落地见效、财政职能作用的充分发挥，最终都需要通过扎实具体的工作去推进落实。坚持精细化管理，就是要把开源节流、量入为出的理念贯穿</span><span>“当家理财”全过程，实现精准配置资源、精准约束行为。要将精打细算、务实精准的要求全面体现到预算管理全过程，逐笔逐项审核预算，有保有压调整结构，分类分档压减开支，探索运用大数据、人工智能等技术手段提升监管效能，切实提高财政资金使用效益，推动财政资金更好地用在发展紧要处和民生急需上。</span></span><span></span>&nbsp;</p><p>　　<b><span>（三）坚持标准引领、规范运行。</span></b><span>科学管理的一个重要方面，是通过一套严格的标准，强化刚性约束，实现管理目标、控制标准、工作程序和操作方法的有机统一，提高管理效率。坚持标准化管理，就是要突出标准先行、强化按规则办事，确保每一笔支出都有据可依、流向清晰，花得合规、用得有效。要健全科学合理的标准体系，完善动态调整机制，充分发挥标准在财政管理中的基础性约束作用。构建清晰统一的工作流程，针对收、支、管、用各个环节，形成可遵循、可操作的行为准则。强化有效制衡的内控机制，</span><span>确保财政资金分配规则、业务流程和岗位职责有效匹配。通过定标准、立规矩，最大程度减少自由裁量空间，让财政权力在阳光下运行</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（四）坚持法治保障、依法理财。</span></b><span>法治是治国理政的基本方式，也是财政科学管理的重要保障</span><span>。坚持法治化管理，就是要</span><span>牢固</span><span>树立依法行政理念，</span><span>在法治轨道上深化改革、强化管理、提升水平</span><span><span>。要持续完善财政法律法规制度体系，厘清各方管理权责，规范政府收支行为。推动各方增强</span><span>“花钱必问效、无效必问责”意识</span></span><span>，把绩效理念和方法融入财政管理全过程，强化事前事中事后预算绩效闭环管理</span><span>。加强财会监督，严肃财经纪律，加大问责力度，不断增强财经纪律约束力和震慑力。</span><span></span>&nbsp;</p><p>　　<span><b>三、准确把握纵深推进财政科学管理的重点任务</b></span><span></span>&nbsp;</p><p>　　<span><span>加强财政科学管理是党中央交给财政部门的一项重要政治任务，也是新征程推动财政高质量发展必须完成的光荣使命，要以久久为功的战略定力，突出重点、与时俱进，在持续攻坚中积小胜为大胜。</span><span>“十五五”时期，我们将深入学习贯彻习近平总书记重要指示批示精神，认真落实党中央、国务院决策部署，把财政科学管理摆在更加突出的位置，聚焦加强财政资源统筹，用好零基预算这个有力抓手，强化压力传导和责任落实，推动财政科学管理由点及面、向纵深发展，更好发挥财政职能作用，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）加强财政资源和预算统筹。</span></b><span>坚持</span><span>多渠道充实财力，集中力量保障国家重大战略任务和基本民生。一是</span><span>加强预算统筹。</span><span><span>坚持</span><span>“收入一个盘子”，将依托行政权力、政府信用、国有资源资产获取的各类收入全部纳入政府预算管理，加强一般公共预算与政府性基金预算、国有资本经营预算统筹衔接。二是</span></span><span>强化存量国有资源资产统筹。</span><span>将盘活国有资产与深化国有企业改革、推动地方政府融资平台转型等结合起来协同推进，充分用好全国行政事业单位国有资产调剂共享平台，强化对财政资本性支出形成资产的全面管理，切实提升国有资产整体运营效益。三是</span><span>注重各类政策工具统筹。</span><span>深化财政金融协同联动，拓展财政资金投入方式，</span><span>综合运用贷款贴息、融资担保、风险补偿等工具，提升财政资金对重点领域的增信、引导与撬动作用</span><span>，实现有限公共资源与政策目标的有效匹配。</span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span><span>深化零基预算改革。</span></span></b><span>将零基预算理念贯穿预算管理全流程，推动优化财政支出结构，构建应保必保、该省尽省、有保有压、讲求绩效的预算分配机制。一是</span><span>优化预算编制管理。</span><span><span>严格审核年度预算资金安排，强化预算评审功能，做好与绩效评估、财政承受能力评估的有效衔接。打破支出固化格局，改变</span><span>“基数</span><span>+</span><span>增长”的预算编制逻辑，从“零”审视所有支出需求，合理确定年度预算重点支出领域和投入方向，切实做到“小钱小气、大钱大方”。</span></span><span>建立健全分类保障机制，</span><span>根据轻重缓急对支出进行分类和排序。二是</span><span>完善项目库管理。</span><span><span>坚持</span><span>“先评估后入库”，做实做细项目储备、申报、立项与实施等工作。按照常态储备、滚动管理、有进有出的要求，加强部门项目库管理，实现部门项目库与预算项目库有效衔接。严格项目审核和预算安排，强化项目和资金全流程管理。三是</span></span><span>健全支出标准体系。</span><span>将支出标准作为预算编制的基本依据，逐步建立健全覆盖基本支出和项目支出、贯通财政标准和部门内部标准的多层次支出标准体系及动态调整机制，为深化零基预算改革提供有力支撑。四是</span><span>强化预算执行刚性约束。</span><span>严格执行人大批准的预算，非经法定程序不得调整，严禁超预算、无预算安排支出，严控预算调剂和追加事项。强化预算执行常态化跟踪，以预算执行刚性约束有力保障零基预算改革落地见效。</span><span></span>&nbsp;</p><p>　　<b><span>（三）注重预算绩效管理。</span></b><span>健全全过程预算绩效管理机制，</span><span><span>推动预算管理向</span><span>“重绩效、强管理”转变。一是</span></span><span>做实事前绩效评估。</span><span>压实部门评估主体责任，加强财政审核力度，开展重大项目事前绩效评估，</span><span><span>加强成本效益分析，</span></span><span>严把政策制定、项目立项关。二是</span><span>强化绩效目标管理和事中绩效监控。</span><span><span>将</span></span><span>科学合理设定绩效目标作为编制预算的重要要求，增强绩效目标与支出内容的关联性、与预算金额的匹配性，更好体现项目主要产出和核心效果。依托预算管理一体化系统，扎实开展绩效运行监控，及时发现和纠正绩效运行偏差。三是</span><span>加强事后绩效评价。</span><span>提高项目绩效自评质量，督促部门加大重点履职项目评价力度</span><span><span>，</span></span><span>优化</span><span><span>财政</span></span><span>重点评价工作机制，强化重大财税政策落实情况跟踪问效。健全绩效评价结果与预算安排、完善政策等挂钩机制，充分发挥绩效管理的激励约束作用。</span><span></span>&nbsp;</p><p>　　<b><span>（四）提升财会监督工作质效。</span></b><span>进一步健全完善财会监督体系机制，强化财经纪律约束，确保财政运行更加规范有序</span><span>。一是</span><span>紧盯重点领域，严厉纠治突出问题。</span><span>聚焦习近平总书记重要指示批示、党中央重大决策部署以及防范化解地方政府隐性债务风险、专项债券和超长期特别国债使用、财政收入情况、转移支付资金、落实过紧日子要求、国有资产管理、财务造假和会计评估舞弊等重点领域，加大监管力度，推动以查促改、以改促治。二是</span><span>优化监督方式，加强全链条监督和定期复检。</span><span>完善事前事中事后全链条监督机制，推动日常监督与专项监督融合促进，持续优化财会监督检查组织方式，建立重大监督事项台账管理制度和阶段性定期复检评估机制。三是</span><span>抓牢问题整改，强化追责问责和通报曝光。</span><span>加强财会监督与审计监督等各类监督的深度融合、高效联动，从严从实抓好问题整改，加大问题线索移送力度，依规依纪依法严肃追责问责。强化问题和典型案例通报曝光，推动各方面切实管好用好财政资金。</span><span></span>&nbsp;</p><p>　　<b><span>（五）增强财政运行可持续性。</span></b><span>坚持统筹发展和安全，强化底线思维，以财政的平稳、可持续运行，为高质量发展提供安全保障。一是</span><span>有效防范化解地方政府债务风险。</span><span>加快化解存量隐性债务</span><span>，</span><span>分类有序推动融资平台改革转型。构建同高质量发展相适应的政府债务管理长效机制。二是</span><span>确保基层财政平稳运行。</span><span>严格落实</span><span>“县级为主、市级帮扶（兜底）、省级兜底”的</span><span><span>分级责任体系，加强地方财政运行监测预警，筑牢兜实基层</span><span>“三保”底线。建立健全增收节支机制。</span></span><span>继续加大一般性转移支付力度，完善促进高质量发展激励约束机制。</span><span></span>&nbsp;</p><p>　　<b><span>四、全力保障财政科学管理落地见效</span></b></p><p>　　<span>财政科学管理是一项复杂的系统性工程，必须坚持系统集成、协同高效，以上下贯通、严密顺畅的工作机制为保障，以高素质专业化的干部队伍为支撑，更多运用信息化数字化智能化工具为财政管理赋能，切实把科学管理理念转化为治理效能，确保财政科学管理各项任务落实落细。</span><span></span>&nbsp;</p><p>　　<b><span>（一）凝聚财政科学管理强大合力。</span></b><span>财政科学管理涉及主体多、工作链条长，必须广泛凝聚共识，坚持高位推动与协同联动相结合。</span><span>纵向上，从中央到地方要上下贯通、一贯到底，强化对收支全链条、工作各环节的管理；横向上，推动管理要求向各主管部门、各级预算单位全面延伸，确保应管尽管。要充分发挥党总揽全局、协同各方的领导核心作用，建立</span><span>健全</span><span>党委领导、政府主导、</span><span>财政部门牵头抓总、各预算单位协同配合的工作机制，推动形成更大工作合力</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（二）加强专业人才队伍建设。</span></b><span>聚焦夯实人才队伍根基，着力打造政治过硬、业务精湛、作风优良的财政财务会计资产干部队伍。紧密结合财税改革、收支管理、财会监督等职能，完善干部教育培训长效机制，加强财政科学管理专题培训，持续提升干部综合素质和专业素养。切实发挥财政部专家工作室、人才库等</span><span>的</span><span>研究攻坚和人才培养双重作用，为财政科学管理提供坚强人才保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）</span></b><b><span>强化信息化数智化支撑</span></b><b><span>。</span></b><span>加快推进财政数字化建设，运用现代信息技术为财政管理赋能。完善预算管理一体化系统，持续拓展系统功能</span><span>，拓宽财政数据资源，推进财政部门与相关部门信息共享共用</span><span>。</span><span><span>积极探索</span><span>“人工智能</span><span>+</span><span>”财政科学管理模式，辅助开展智能审核、动态监控、趋势研判等工作，全面提升财政资源配置效率与风险预警能力。</span></span><span></span>&nbsp;</p>"
   },
   {
     "id": "x-hot-20261229-2137698443720032305",
@@ -3325,40 +3684,6 @@
     "context": "在英伟达算力供应紧张、各家争抢芯片的背景下，SpaceX 锁定特殊合作通道将直接影响 AI 算力竞争格局。",
     "contentHtml": "<p>　　埃隆・马斯克或许为他的 SpaceX 找到了终极 AI 捷径：与英伟达建立一种截然不同的合作关系。</p><p>　　《纽约时报》最新报道称，SpaceX 预计将在 2027 年采购价值约 <strong>2500 亿美元</strong>的英伟达芯片，约占英伟达预计销售额的三分之一。</p><p>　　真正值得关注的并不是订单规模，而是马斯克据称获得的交易条件。</p><p>　　《纽约时报》报道，英伟达向 SpaceX 提供折扣、更快交付以及零部件优先供应权。在最近几个季度，SpaceX 获得的返点据报超过英伟达所有其他客户的总和。</p><p>　　在 AI 热潮中，这对马斯克和 SpaceX 而言是一项重大竞争优势。</p><p>　　Evercore ISI 分析师库特贡・马拉尔认为，这带来两大好处：当其他买家争抢供应时，SpaceX 更有机会拿到所需硬件；同时，马斯克规划的大规模数据中心建设也能获得更优的经济性。</p><p>　　时机至关重要。AI 基础设施正在变成一场残酷竞争：谁能拿到芯片、建成算力并率先产生收入，谁就能占据优势。</p><p>　　马斯克可能比竞争对手更早起步，并获得更有吸引力的条件。他需要尽可能多的优势。</p><p>　　马拉尔估算，SpaceX 2027 年可能在地面计算基础设施上投入约 <strong>3360 亿美元</strong>。该公司的融资需求可能非常庞大，债务规模或接近 <strong>4000 亿美元</strong>。</p><p>　　即使对全球首富而言，这也不是一笔零花钱。</p><p>　　SpaceX 仍需找到愿意为这些算力付费的客户，并把高性能英伟达芯片转化为能够产生足够现金流的业务，以支撑这笔惊人投资。</p><p>　　这种合作关系植根于马斯克与英伟达创始人黄仁勋的长期关系，可能让这项工作更容易，但不会让巨额账单消失。</p><p>　　投资者应当关注，因为这不止是一笔巨额芯片订单。英伟达的供应关系可能决定哪些公司能赢得 AI 基础设施竞赛，哪些公司只能等待硬件。</p><p>　　马斯克多年来一直在寻找超越竞争对手的方法。如今，全球最有价值的芯片制造商或许正在帮助他实现这一点。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
     "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261229-mof-news-592b0564",
-    "title": "《学习与研究》杂志刊发财政部部长蓝佛安署名文章：大力加强财政科学管理",
-    "originalTitle": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
-    "summary": "财政部党组书记、部长蓝佛安在《学习与研究》杂志发表署名文章，题为《大力加强财政科学管理》。财政部官网财政要闻栏目同步刊载了该文章。",
-    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261228_4007566.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-29",
-    "fetchedAt": "2026-12-29T02:05:22.149Z",
-    "score": 76,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "部委政策",
-      "宏观经济",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "蓝佛安",
-      "财政科学管理",
-      "署名文章"
-    ],
-    "context": "财政部长在核心理论期刊发表署名文章，通常被视为下阶段财政管理政策取向的重要信号。",
-    "contentHtml": "<p>　　<span><b>一、深刻认识加强财政科学管理的重要意义</b></span><span></span>&nbsp;</p><p>　　<span>财政科学管理是一项系统性变革，需要遵循经济社会发展客观规律，运用现代管理理念、方法和技术，对财政运行进行全流程、全链条、全方位优化，</span><span>不断提高财政资源配置效率和资金使用效益</span><span>。党中央科学把握党和国家事业发展历史方位、着眼中国式现代化全局，审时度势、通盘考虑作出加强财政科学管理的重大决策</span><span>，具有重要意义。</span><span></span>&nbsp;</p><p>　　<b><span>（一）</span></b><b><span><span>加强财政科学管理是贯彻落实习近平总书记</span></span></b><b><span>重要</span></b><b><span><span>要求的</span></span></b><b><span>关键</span></b><b><span><span>举措。</span></span></b><span><span>党的十八大以来，习近平总书记从战略和全局的高度</span></span><span>，</span><span><span>对事关财政</span></span><span>改革</span><span><span>发展的重大长远问题作出一系列重要指示批示。特别是近年来，面对财政运行中的新形势新挑战，习近平总书记多次强调，</span></span><span>“党政机关要坚持过紧日子”，要“强化监管”“严肃财经纪律”，这为推动财政事业高质量发展提供了根本遵循和科学指引。做好财政工作，首先也是最根本的一条，就是要坚决做到“两个维护”</span><span><span>，以高度的政治自觉和强烈的使命担当，</span></span><span>不折不扣落实好习近平总书记重要指示精神和</span><span><span>党中央决策部署</span></span><span>，</span><span><span>确保</span></span><span><span>财政改革发展各项工作始终沿着正确的政治方向前进。加强财政科学管理是</span><span>“当家理财”的重要抓手，</span></span><span><span>在</span></span><span>研究</span><span><span>预算安排、政策制定、资金使用</span></span><span>、财会监督等过程</span><span><span>中</span></span><span>，需要时时与党中央要求对标对表，</span><span><span>以铁的纪律、铁的规矩、铁的担当、铁的作风，</span></span><span>用更高标准、更严要求提升财政管理水平</span><span><span>。</span></span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span>加强财政科学管理是提升财政治理效能、</span></b><b><span>更好服务</span></b><b><span><span>保障</span></span></b><b><span>中国式现代化建设的</span></b><b><span>客观要求</span></b><b><span>。</span></b><span>当前，我国正处在基本实现社会主义现代化夯实基础、全面发力的关键时期。党的二十届三中全会对进一步全面深化改革、推进中国式现代化作出系统部署，党的二十届四中全会对未来五年国民经济和社会发展进行了科学谋划和战略安排，这些都对发挥财政职能作用提出了更高要求。财税体制深刻影响资源配置，财政政策是宏观调控的重要工具，走好全面建设社会主义现代化国家新征程，必须统筹考虑需要与可能、局部与全局、发展与安全，做好财政政策设计和制度安排，在多元目标中寻求动态平衡，加快构建新发展格局，更好服务党和国家发展大局。这就要求加强财政科学管理，紧紧围绕构建高水平社会主义市场经济体制、推动高质量发展、完善宏观调控、保障和改善民生、推进美丽中国建设等重点领域，优化体制机制，强化管理监督，不断提升财政治理效能，为中国式现代化建设提供坚实财力支撑和政策保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）加强财政科学管理是应对当前财政经济运行新形势、释放更大发展空间的</span></b><b><span>现实</span></b><b><span><span>需要</span></span></b><b><span>。</span></b><span>我国经济基础稳、优势多、韧性强、潜能大，长期向好的支撑条件和基本趋势没有变，同时产业结构、商业模式、人口结构、财富分配等发生深刻变化，对财政运行产生深远影响，</span><span>给财政管理带来前所未有的挑战</span><span>。从财政自身来看，一方面，财政收入增长承压；另一方面，国家建设、民生保障等刚性支出需求不减，财政紧平衡状态仍将持续，一些地方收支矛盾比较突出。应对新形势新挑战迫切需要通过加强财政科学管理，系统谋划财政增收、节支、提效、化险等工作，实施好更加积极的财政政策，加强逆周期和跨周期调节，推动经济实现质的有效提升和量的合理增长，以高水平财政管理有力促进高质量发展</span><span>。</span><span></span>&nbsp;</p><p>　　<span><b>二、以试点探路不断深化对财政科学管理的规律性认识</b></span></p><p>　　<span>按照党中央、国务院决策部署，</span><span>中央和地方通过试点先行，不断探索推进财政科学管理的</span><span><span>有效路径</span></span><span>。</span><span><span>中央层面，自编制</span><span>2025</span><span>年预算起启动零基预算改革试点，并持续扩大试点范围，不断完善改革举措，目前中央一级预算单位已基本实现零基预算改革全覆盖。地方层面，组织</span></span><span>12<span>个</span></span><span>试点</span><span>省份围绕加强财政资源和预算统筹、深化零基预算改革等</span><span>11<span>项任务</span></span><span>开展财政科学管理试点，其他非试点省份也积极主动开展相关探索</span><span>。总的来看，中央和地方坚持目标引领、问题导向，立足当前、着眼长远，重点突破、全面推进，试点取得阶段性成效，科学管理的理念深入人心</span><span>，财政资源统筹能力进一步增强，优化预算分配方式和财政支出管理迈出坚实步伐，财政资金使用绩效持续提高，财政管理系统化、精细化、标准化、法治化水平全面提升。这些成绩的</span><span>取得</span><span><span>，是新时代党的创新理论在财政领域的生动实践，</span></span><span>也进一步</span><span><span>深化了</span></span><span>各方面</span><span><span>对</span></span><span>加强财政科学管理</span><span><span>的</span></span><span>规律性</span><span><span>认识。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）坚持全盘谋划、系统推进。</span></b><span>财政科学管理涉及面广、关系全局</span><span>，需要加强整体谋划、通盘考虑。坚持系统化管理，就是要</span><span>将财政科学管理要求从资金源头贯通到使用末端，既</span><span>要抓收入组织、</span><span>预算统筹、零基预算，解决钱从哪里来、钱该怎么用的问题，又要强化支出流程把控、绩效结果运用、资产盘活利用等，解决钱用得怎么样、怎样用得更好的问题。同时，横向上打破部门壁垒，覆盖到各行业、各领域、各部门和预算单位；纵向上穿透行政层级，从中央和省级层面延伸到市县、乡镇基层，加快建立健全横向到边、纵向到底的财政管理体系，最终实现财政科学管理全领域覆盖、全链条衔接、全方位发力。</span><span></span>&nbsp;</p><p>　　<b><span>（二）坚持精准把控、精细管理。</span></b><span><span>党中央决策部署的落地见效、财政职能作用的充分发挥，最终都需要通过扎实具体的工作去推进落实。坚持精细化管理，就是要把开源节流、量入为出的理念贯穿</span><span>“当家理财”全过程，实现精准配置资源、精准约束行为。要将精打细算、务实精准的要求全面体现到预算管理全过程，逐笔逐项审核预算，有保有压调整结构，分类分档压减开支，探索运用大数据、人工智能等技术手段提升监管效能，切实提高财政资金使用效益，推动财政资金更好地用在发展紧要处和民生急需上。</span></span><span></span>&nbsp;</p><p>　　<b><span>（三）坚持标准引领、规范运行。</span></b><span>科学管理的一个重要方面，是通过一套严格的标准，强化刚性约束，实现管理目标、控制标准、工作程序和操作方法的有机统一，提高管理效率。坚持标准化管理，就是要突出标准先行、强化按规则办事，确保每一笔支出都有据可依、流向清晰，花得合规、用得有效。要健全科学合理的标准体系，完善动态调整机制，充分发挥标准在财政管理中的基础性约束作用。构建清晰统一的工作流程，针对收、支、管、用各个环节，形成可遵循、可操作的行为准则。强化有效制衡的内控机制，</span><span>确保财政资金分配规则、业务流程和岗位职责有效匹配。通过定标准、立规矩，最大程度减少自由裁量空间，让财政权力在阳光下运行</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（四）坚持法治保障、依法理财。</span></b><span>法治是治国理政的基本方式，也是财政科学管理的重要保障</span><span>。坚持法治化管理，就是要</span><span>牢固</span><span>树立依法行政理念，</span><span>在法治轨道上深化改革、强化管理、提升水平</span><span><span>。要持续完善财政法律法规制度体系，厘清各方管理权责，规范政府收支行为。推动各方增强</span><span>“花钱必问效、无效必问责”意识</span></span><span>，把绩效理念和方法融入财政管理全过程，强化事前事中事后预算绩效闭环管理</span><span>。加强财会监督，严肃财经纪律，加大问责力度，不断增强财经纪律约束力和震慑力。</span><span></span>&nbsp;</p><p>　　<span><b>三、准确把握纵深推进财政科学管理的重点任务</b></span><span></span>&nbsp;</p><p>　　<span><span>加强财政科学管理是党中央交给财政部门的一项重要政治任务，也是新征程推动财政高质量发展必须完成的光荣使命，要以久久为功的战略定力，突出重点、与时俱进，在持续攻坚中积小胜为大胜。</span><span>“十五五”时期，我们将深入学习贯彻习近平总书记重要指示批示精神，认真落实党中央、国务院决策部署，把财政科学管理摆在更加突出的位置，聚焦加强财政资源统筹，用好零基预算这个有力抓手，强化压力传导和责任落实，推动财政科学管理由点及面、向纵深发展，更好发挥财政职能作用，为服务保障强国建设、民族复兴伟业作出新的更大贡献。</span></span><span></span>&nbsp;</p><p>　　<b><span>（一）加强财政资源和预算统筹。</span></b><span>坚持</span><span>多渠道充实财力，集中力量保障国家重大战略任务和基本民生。一是</span><span>加强预算统筹。</span><span><span>坚持</span><span>“收入一个盘子”，将依托行政权力、政府信用、国有资源资产获取的各类收入全部纳入政府预算管理，加强一般公共预算与政府性基金预算、国有资本经营预算统筹衔接。二是</span></span><span>强化存量国有资源资产统筹。</span><span>将盘活国有资产与深化国有企业改革、推动地方政府融资平台转型等结合起来协同推进，充分用好全国行政事业单位国有资产调剂共享平台，强化对财政资本性支出形成资产的全面管理，切实提升国有资产整体运营效益。三是</span><span>注重各类政策工具统筹。</span><span>深化财政金融协同联动，拓展财政资金投入方式，</span><span>综合运用贷款贴息、融资担保、风险补偿等工具，提升财政资金对重点领域的增信、引导与撬动作用</span><span>，实现有限公共资源与政策目标的有效匹配。</span><span></span>&nbsp;</p><p>　　<b><span>（二）</span></b><b><span><span>深化零基预算改革。</span></span></b><span>将零基预算理念贯穿预算管理全流程，推动优化财政支出结构，构建应保必保、该省尽省、有保有压、讲求绩效的预算分配机制。一是</span><span>优化预算编制管理。</span><span><span>严格审核年度预算资金安排，强化预算评审功能，做好与绩效评估、财政承受能力评估的有效衔接。打破支出固化格局，改变</span><span>“基数</span><span>+</span><span>增长”的预算编制逻辑，从“零”审视所有支出需求，合理确定年度预算重点支出领域和投入方向，切实做到“小钱小气、大钱大方”。</span></span><span>建立健全分类保障机制，</span><span>根据轻重缓急对支出进行分类和排序。二是</span><span>完善项目库管理。</span><span><span>坚持</span><span>“先评估后入库”，做实做细项目储备、申报、立项与实施等工作。按照常态储备、滚动管理、有进有出的要求，加强部门项目库管理，实现部门项目库与预算项目库有效衔接。严格项目审核和预算安排，强化项目和资金全流程管理。三是</span></span><span>健全支出标准体系。</span><span>将支出标准作为预算编制的基本依据，逐步建立健全覆盖基本支出和项目支出、贯通财政标准和部门内部标准的多层次支出标准体系及动态调整机制，为深化零基预算改革提供有力支撑。四是</span><span>强化预算执行刚性约束。</span><span>严格执行人大批准的预算，非经法定程序不得调整，严禁超预算、无预算安排支出，严控预算调剂和追加事项。强化预算执行常态化跟踪，以预算执行刚性约束有力保障零基预算改革落地见效。</span><span></span>&nbsp;</p><p>　　<b><span>（三）注重预算绩效管理。</span></b><span>健全全过程预算绩效管理机制，</span><span><span>推动预算管理向</span><span>“重绩效、强管理”转变。一是</span></span><span>做实事前绩效评估。</span><span>压实部门评估主体责任，加强财政审核力度，开展重大项目事前绩效评估，</span><span><span>加强成本效益分析，</span></span><span>严把政策制定、项目立项关。二是</span><span>强化绩效目标管理和事中绩效监控。</span><span><span>将</span></span><span>科学合理设定绩效目标作为编制预算的重要要求，增强绩效目标与支出内容的关联性、与预算金额的匹配性，更好体现项目主要产出和核心效果。依托预算管理一体化系统，扎实开展绩效运行监控，及时发现和纠正绩效运行偏差。三是</span><span>加强事后绩效评价。</span><span>提高项目绩效自评质量，督促部门加大重点履职项目评价力度</span><span><span>，</span></span><span>优化</span><span><span>财政</span></span><span>重点评价工作机制，强化重大财税政策落实情况跟踪问效。健全绩效评价结果与预算安排、完善政策等挂钩机制，充分发挥绩效管理的激励约束作用。</span><span></span>&nbsp;</p><p>　　<b><span>（四）提升财会监督工作质效。</span></b><span>进一步健全完善财会监督体系机制，强化财经纪律约束，确保财政运行更加规范有序</span><span>。一是</span><span>紧盯重点领域，严厉纠治突出问题。</span><span>聚焦习近平总书记重要指示批示、党中央重大决策部署以及防范化解地方政府隐性债务风险、专项债券和超长期特别国债使用、财政收入情况、转移支付资金、落实过紧日子要求、国有资产管理、财务造假和会计评估舞弊等重点领域，加大监管力度，推动以查促改、以改促治。二是</span><span>优化监督方式，加强全链条监督和定期复检。</span><span>完善事前事中事后全链条监督机制，推动日常监督与专项监督融合促进，持续优化财会监督检查组织方式，建立重大监督事项台账管理制度和阶段性定期复检评估机制。三是</span><span>抓牢问题整改，强化追责问责和通报曝光。</span><span>加强财会监督与审计监督等各类监督的深度融合、高效联动，从严从实抓好问题整改，加大问题线索移送力度，依规依纪依法严肃追责问责。强化问题和典型案例通报曝光，推动各方面切实管好用好财政资金。</span><span></span>&nbsp;</p><p>　　<b><span>（五）增强财政运行可持续性。</span></b><span>坚持统筹发展和安全，强化底线思维，以财政的平稳、可持续运行，为高质量发展提供安全保障。一是</span><span>有效防范化解地方政府债务风险。</span><span>加快化解存量隐性债务</span><span>，</span><span>分类有序推动融资平台改革转型。构建同高质量发展相适应的政府债务管理长效机制。二是</span><span>确保基层财政平稳运行。</span><span>严格落实</span><span>“县级为主、市级帮扶（兜底）、省级兜底”的</span><span><span>分级责任体系，加强地方财政运行监测预警，筑牢兜实基层</span><span>“三保”底线。建立健全增收节支机制。</span></span><span>继续加大一般性转移支付力度，完善促进高质量发展激励约束机制。</span><span></span>&nbsp;</p><p>　　<b><span>四、全力保障财政科学管理落地见效</span></b></p><p>　　<span>财政科学管理是一项复杂的系统性工程，必须坚持系统集成、协同高效，以上下贯通、严密顺畅的工作机制为保障，以高素质专业化的干部队伍为支撑，更多运用信息化数字化智能化工具为财政管理赋能，切实把科学管理理念转化为治理效能，确保财政科学管理各项任务落实落细。</span><span></span>&nbsp;</p><p>　　<b><span>（一）凝聚财政科学管理强大合力。</span></b><span>财政科学管理涉及主体多、工作链条长，必须广泛凝聚共识，坚持高位推动与协同联动相结合。</span><span>纵向上，从中央到地方要上下贯通、一贯到底，强化对收支全链条、工作各环节的管理；横向上，推动管理要求向各主管部门、各级预算单位全面延伸，确保应管尽管。要充分发挥党总揽全局、协同各方的领导核心作用，建立</span><span>健全</span><span>党委领导、政府主导、</span><span>财政部门牵头抓总、各预算单位协同配合的工作机制，推动形成更大工作合力</span><span>。</span><span></span>&nbsp;</p><p>　　<b><span>（二）加强专业人才队伍建设。</span></b><span>聚焦夯实人才队伍根基，着力打造政治过硬、业务精湛、作风优良的财政财务会计资产干部队伍。紧密结合财税改革、收支管理、财会监督等职能，完善干部教育培训长效机制，加强财政科学管理专题培训，持续提升干部综合素质和专业素养。切实发挥财政部专家工作室、人才库等</span><span>的</span><span>研究攻坚和人才培养双重作用，为财政科学管理提供坚强人才保障。</span><span></span>&nbsp;</p><p>　　<b><span>（三）</span></b><b><span>强化信息化数智化支撑</span></b><b><span>。</span></b><span>加快推进财政数字化建设，运用现代信息技术为财政管理赋能。完善预算管理一体化系统，持续拓展系统功能</span><span>，拓宽财政数据资源，推进财政部门与相关部门信息共享共用</span><span>。</span><span><span>积极探索</span><span>“人工智能</span><span>+</span><span>”财政科学管理模式，辅助开展智能审核、动态监控、趋势研判等工作，全面提升财政资源配置效率与风险预警能力。</span></span><span></span>&nbsp;</p>"
   },
   {
     "id": "aihot-20261228-github-ai-17563e7e",
@@ -15940,331 +16265,5 @@
     ],
     "context": "AI 模型在实用性与安全风险之间的权衡持续受关注，头部厂商的护栏调整具有风向标意义。",
     "contentHtml": "<p>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-4632449e",
-    "title": "英国移动通信巨头沃达丰表示公司数字业务遭到网络攻击",
-    "originalTitle": "英国移动通信巨头沃达丰表示 公司数字业务遭到网络攻击",
-    "summary": "沃达丰表示，公司数字业务遭到网络攻击，部分客户的少量信息被获取。公司已于周日通过邮件通知受影响用户。",
-    "url": "https://finance.eastmoney.com/a/202612283965336038.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T19:30:09.000Z",
-    "fetchedAt": "2026-12-27T19:43:24.184Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "网络安全",
-      "海外动态",
-      "电信",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "沃达丰",
-      "网络攻击",
-      "数据安全",
-      "海外快讯"
-    ],
-    "context": "沃达丰是英国主要移动通信运营商，此次事件涉及客户信息获取，数据安全后续进展值得关注。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-4245b49c",
-    "title": "公募基金行业年内高管变更超过300人次",
-    "originalTitle": "公募行业年内高管 变更超过300人次",
-    "summary": "公募基金行业年内迎来高管变更潮：据同花顺数据，截至12月24日，今年以来公募基金高级管理人员变更达342人次，共涉及297人、115家公募机构。变更覆盖面广、人数众多，为观察行业人事与治理变化提供了重要年度数据。",
-    "url": "https://finance.eastmoney.com/a/202612283965334284.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T19:10:53.000Z",
-    "fetchedAt": "2026-12-27T20:46:32.849Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "公募基金",
-      "高管变更",
-      "行业数据"
-    ],
-    "context": "超300人次高管变动覆盖115家公募机构，反映年内基金行业人事调整规模明显。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-6f05800e",
-    "title": "胡塞武装称沙特方面袭击也门首都萨那",
-    "summary": "胡塞武装方面称，当地时间27日沙特方面对其控制的也门首都萨那发起袭击。该消息目前出自胡塞武装单方面通报，沙特方面暂未回应。事件属中东地缘冲突动态，后续进展值得留意。",
-    "url": "https://finance.eastmoney.com/a/202612283965336159.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T18:50:44.000Z",
-    "fetchedAt": "2026-12-27T19:43:24.184Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际要闻",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "也门",
-      "胡塞武装",
-      "中东局势",
-      "地缘政治"
-    ],
-    "context": "中东地缘局势类快讯，消息源自单方通报尚待证实，此类冲突动态通常牵动原油及风险资产市场情绪。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-02e99ec6",
-    "title": "伊拉克北部一处伊朗库尔德反对派营地遭袭",
-    "summary": "当地时间27日晚，一架无人机袭击了伊拉克北部库尔德自治区首府埃尔比勒西北部的一处伊朗库尔德反对派组织营地。该消息由伊库区安全部门消息人士披露。",
-    "url": "https://finance.eastmoney.com/a/202612283965336232.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T18:40:39.000Z",
-    "fetchedAt": "2026-12-27T19:43:24.184Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际地缘政治",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "中东局势",
-      "伊拉克",
-      "地缘政治",
-      "无人机袭击"
-    ],
-    "context": "事件发生在伊拉克库尔德自治区，中东地缘安全局势动向持续受全球市场关注。"
-  },
-  {
-    "id": "aihot-20261227-the-decoder-921b9855",
-    "title": "Google DeepMind 推出新安全防护，阻止 Gemini 协助破解加密",
-    "originalTitle": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-    "author": "Matthias Bastian",
-    "summary": "Google DeepMind 正为其最新 Gemini 模型 Carbon 和 Neon 推出新的安全防护措施，并计划更新使用政策。公司表示，AI 正在增加针对广泛使用的加密方法的攻击风险。美国 NSA 和 CISA 已呼吁加快向抗量子加密迁移。",
-    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-27T18:35:03.000Z",
-    "fetchedAt": "2026-12-27T18:57:08.750Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "政策监管",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "Google DeepMind",
-      "Gemini",
-      "AI安全",
-      "加密"
-    ],
-    "context": "前沿模型能力增强带来的加密攻击风险，正成为头部 AI 实验室安全策略与政策更新的重点议题。",
-    "contentHtml": "<p><strong>Google Deepmind is restricting the use of Gemini to break encryption.</strong> The company has begun rolling out safeguards for its latest models, Carbon and Neon, and plans to update its usage policy accordingly.</p><p>Some common encryption methods are \"not as secure as previously thought\" against attackers using AI or quantum computers, <a href=\"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\">according to Google Deepmind</a>. The risk is rising particularly quickly as attackers bring AI to cryptanalysis, the practice of trying to break encryption, the company says. The safeguards are designed to prevent people from using Gemini to break widely used cryptographic schemes or undermine the mathematical assumptions those schemes rely on.</p><p>Developers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs, as well as to help with the transition to quantum-resistant cryptography, Google DeepMind says. The company expects the safeguards to affect only \"a limited number of very specific requests,\" though it acknowledges that Gemini may \"occasionally\" turn down legitimate ones.</p><p>US agencies including the <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">NSA and CISA</a> have already urged a faster transition to quantum-resistant encryption, likely prompted in part by findings from Anthropic and OpenAI. Back in December, <a href=\"https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/\">the two companies issued a joint statement announcing stricter safeguards for cryptanalysis</a>.</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>Google Deepmind 正在限制使用 Gemini 来破解加密。</strong>该公司已开始为其最新模型 Carbon 和 Neon 推出防护措施，并计划相应更新其使用政策。</p><p>\", \"</p><p><a href=\"https://the-decoder.com/%22https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini//%22\">据 Google Deepmind 称</a>，面对使用 AI 或量子计算机的攻击者，一些常见的加密方法“并不像之前认为的那么安全”。该公司表示，随着攻击者将 AI 引入密码分析（即试图破解加密的做法），这一风险上升得尤为迅速。这些防护措施旨在防止人们利用 Gemini 破解广泛使用的加密方案，或破坏这些方案所依赖的数学假设。</p><p>\", \"</p><p>Google DeepMind 表示，开发人员和研究人员仍然可以使用 Gemini 开展防御性安全工作、教学和数学证明，以及协助向抗量子密码学的过渡。该公司预计这些防护措施只会影响“少数非常特定的请求”，但也承认 Gemini 可能会“偶尔”拒绝一些正当请求。</p><p>\", \"</p><p>包括 <a href=\"https://the-decoder.com/%22https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography//%22\">NSA 和 CISA</a> 在内的美国机构已经敦促加快向抗量子加密的过渡，这在一定程度上可能是受到 Anthropic 和 OpenAI 研究发现的推动。早在 12 月，<a href=\"https://the-decoder.com/%22https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade//%22\">这两家公司就发布了联合声明，宣布对密码分析实施更严格的防护措施</a>。</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-3fa32174",
-    "title": "黎巴嫩军方否认遭以军空袭建筑内有军事设施",
-    "originalTitle": "黎军方否认遭以军袭击建筑内有军事设施",
-    "summary": "当地时间12月27日，黎巴嫩军方发表声明称，以军空袭了黎巴嫩巴勒贝克地区纳比希特镇的民宅，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥以方关于屋内设有军事设施的说法，强调遭袭建筑均无任何军事用途。",
-    "url": "https://finance.eastmoney.com/a/202612283965335265.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T18:33:13.000Z",
-    "fetchedAt": "2026-12-27T18:38:14.681Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际地缘政治",
-      "宏观动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "黎巴嫩",
-      "以色列",
-      "中东局势",
-      "地缘政治"
-    ],
-    "context": "黎以围绕空袭目标性质各执一词，反映当地紧张局势仍在延续，地缘风险动向值得关注。"
-  },
-  {
-    "id": "x-hot-20261228-2137254455926194288",
-    "title": "端侧小模型公司 Liquid AI 公布 2026 业绩：营收暴增 10 倍、合同额破 1 亿美元，仅 120 人团队",
-    "originalTitle": "我一直很好奇，像Liquid AI这种天天研究怎么把模型做得更小，让所有人都能在本地免费跑模型的公司，到底靠什么赚钱？",
-    "author": "@MaxForAI (Max For AI)",
-    "summary": "博主 @MaxForAI 解读 Liquid AI CEO Ramin Hasani 公布的 2026 经营数据：这家主打端侧小模型的公司营收同比增长 10 倍，签约合同总额突破 1 亿美元，全球团队仅 120 人。奔驰离线车载语音与 Shopify 20 毫秒级商品搜索证明，替硬件和电商巨头省下算力与内存成本是一门极稳的生意。",
-    "url": "https://x.com/MaxForAI/status/2137254455926194288",
-    "source": "X",
-    "publishedAt": "2026-12-27T18:29:05.000Z",
-    "fetchedAt": "2026-12-28T00:02:04.007Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "端侧AI",
-      "小模型",
-      "AI商业化"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "LiquidAI",
-      "小模型",
-      "AI商业化",
-      "端侧部署"
-    ],
-    "context": "在超大参数模型烧钱军备竞赛之外，聚焦低延迟、低内存占用的端侧与专用小模型正跑出清晰的 B2B 盈利闭环。",
-    "contentHtml": "<p>很多人好奇专攻端侧小模型的公司到底怎么赚钱。Liquid AI CEO Ramin Hasani 最新披露的 2026 年经营数据给出了明确答案：全年营收达到去年的 10 倍，签下的客户合同总额超过 1 亿美元，而全公司只有 120 人，月烧钱规模控制在数百万美元级别。</p>\n<p>@MaxForAI 拆解了它的两类代表客户：一是奔驰，需要在无网环境下直接跑在现有车机硬件上的语音助手；二是 Shopify，签下数百万美元多年期合同来做耗时不到 20 毫秒的商品搜索。对年出货数百万台的硬件厂商来说，花几百万美元把模型压小、省下每台设备几十美元的内存成本，是一笔极其划算的账。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-28 02:29（北京时间）</p>\n<p>我一直很好奇，像Liquid AI这种天天研究怎么把模型做得更小，让所有人都能在本地免费跑模型的公司，到底靠什么赚钱？<br><br>昨天，他们的CEO Ramin Hasani公布了2026年的经营数据。<br><br>营收是去年的10倍，签下的客户合同总额已经超过了1亿美元。<br><br>而且整个公司在全球只有120个人，每个月的烧钱规模也只有几百万美元。<br><br>看了一下他们的客户，我大概理解了这门生意。<br><br>比如奔驰。<br><br>奔驰希望自己的车载语音助手能够在没有网络的情况下正常工作，同时又希望模型能够直接运行在汽车现有的硬件上。<br><br>再比如Shopify。<br><br>去年Shopify就和Liquid AI签下了一份数百万美元的多年期合同，双方合作上线的第一个模型用来做商品搜索，单次搜索耗时不到20毫秒。<br><br>这两个需求有一个共同点，就是客户对模型的智能水平有要求，但同时对推理速度、内存占用和推理成本有非常明确的限制。<br><br>这也是为什么我最近越来越看好小模型这个方向。<br><br>我这两天为了在本地跑更大的模型，还在二手平台上到处找128GB内存的Mac。<br><br>但对于一家每年要生产几百万台设备的硬件厂商来说，哪怕每台设备只需要额外增加几十美元的硬件成本，一年下来都是一笔上亿美元的开支。<br><br>这么一想，花几百万美元找一家模型公司，帮自己把模型做小一点，还真挺划算的。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2137254455926194288\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2137254455926194288</a> ｜ 互动数据：82 赞 · 11 转发 · 65 书签 · 18 评论</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-3fbb70b2",
-    "title": "多部门协同联动促资本市场稳健发展",
-    "summary": "完善资本市场稳市机制的部署接连出台，多部门将协同联动维护市场稳定。11月27日国务院常务会议提出持续完善资本市场稳市机制，实施好存量政策、谋划出台增量政策。12月中旬中央财办详解2026年中央经济工作会议精神时表示，要优化货币、财税、国资、金融监管等政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境。",
-    "url": "https://finance.eastmoney.com/a/202612283965323319.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T18:20:30.000Z",
-    "fetchedAt": "2026-12-27T18:38:14.681Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "A股",
-      "宏观经济",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "资本市场",
-      "稳市机制",
-      "政策协同"
-    ],
-    "context": "多部门政策协同被密集重申，释放维稳资本市场的政策信号，对A股市场预期具有指引意义。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-9318ed57",
-    "title": "2026年全球AI网络攻击事件达970起，Gartner预计2027年AI网络安全支出达860亿美元",
-    "originalTitle": "2026年AI网络攻击已达近千起！AI网络安全支出2027年预计将达860亿美元",
-    "summary": "2026年全球公开披露的AI参与网络攻击事件已达970起，较去年全年增长15.7倍。Gartner预计2027年全球AI网络安全支出将达到860亿美元，危机的另一面是一个高速增长的新赛道正在打开。",
-    "url": "https://finance.eastmoney.com/a/202612283965312198.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T18:12:10.000Z",
-    "fetchedAt": "2026-12-27T18:38:14.681Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "网络安全",
-      "AI产业",
-      "市场动态",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "AI安全",
-      "网络安全",
-      "Gartner",
-      "行业数据"
-    ],
-    "context": "攻击激增与安全投入预测同步披露，AI网络安全赛道扩容，对A股网络安全相关板块具有参考意义。"
-  },
-  {
-    "id": "aihot-20261227-sina-finance-20bc09d3",
-    "title": "以色列媒体爆料：万斯与贝森特向伊朗发送密信提议直接谈判",
-    "originalTitle": "以色列媒体爆料：万斯与贝森特向伊朗发送密信",
-    "summary": "以色列媒体报道，约两周前美国副总统万斯与财长贝森特向伊朗发送一份秘密书面信息，提议“在数日内”举行直接谈判，以防止局势升级。",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreux0503395.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-27T18:09:05.000Z",
-    "fetchedAt": "2026-12-27T18:38:14.681Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美国",
-      "伊朗",
-      "地缘政治",
-      "中东局势"
-    ],
-    "context": "美伊秘密沟通渠道动向关乎中东局势与油价、避险情绪，后续进展值得持续跟踪。"
   }
 ]
