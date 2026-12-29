@@ -1,0 +1,20 @@
+{
+  "slug": "vitalik-more-benefits-of-private-aa",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2156,
+  "chunks": 1,
+  "duration_ms": 429048,
+  "duration": "07:09",
+  "cache_hash": "18e6949153dd41c1",
+  "highlights": [
+    "策略不透明性：账户策略无需暴露单签或多签、活跃签名者及 leanSPHINCS 或格基后量子方案，使观察者无法从公开信息识别控制结构与签名体系。",
+    "恢复关系隐匿：守护人无法查看资产的社交恢复安排，因而不会获知哪些资产需要恢复及由谁兜底，在保留恢复能力的同时减少参与方隐私暴露。",
+    "统一策略跨域控权：同一密钥或同一策略可控制参与机制的 L2 账户与隐私票据，并一次轮换全部资产密钥，避免公开账户与票据之间的关联图。",
+    "复杂度与Gas解耦：账户策略无论多复杂仍维持低 Gas，leanPCS 约需 20–40k，最终采用 leanSTARK 后可能仅需约 5k，表明策略复杂度不必转化为高执行成本。",
+    "标准叠加适配边界：隐私 AA 可作为 EIP-8141 与 EIP-8288 的通用扩展，但需将状态根写入缓冲区以兼容 8141 mempool，统一控制各类隐私票据仍以协议兼容为前提。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -11,6 +11,9 @@ tags:
   - "Vitalik Buterin"
 categories:
   - 翻译
+audio: /uploads/vitalik-more-benefits-of-private-aa/audio.mp3
+audio_mode: podcast
+audio_duration: "07:09"
 ---
 中文翻译｜原作者 [vitalik.eth](https://x.com/VitalikButerin)
 
