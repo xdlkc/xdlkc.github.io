@@ -1,0 +1,20 @@
+{
+  "slug": "quant-crypto-arbitrage-16-must-read-posts",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2221,
+  "chunks": 1,
+  "duration_ms": 425556,
+  "duration": "07:06",
+  "cache_hash": "69b472cb21127c4e",
+  "highlights": [
+    "回测复合偏差：同一均线真实亏损由10000美元降至5709美元，叠加4个常规捷径却造出123万美元与1.59夏普；38,242组因子、75亿笔成交长期达标仍为0，漂亮回测常是泄漏与过拟合产物",
+    "资金费时点套利：270万次币安资金费结算实测显示，结算后1分钟价格瞬跳1.01倍资金费；卡点平仓看似逃费，价差却会被手续费与滑点吞噬，不能把结算跳变直接当无风险收益",
+    "做市利润重心迁移：经典AS改版做市已难获利，真正收益转向XEMM跨所做市与中频；Wintermute在Hyperliquid购买50至60毫秒优先读取权，成本壁垒高出中小玩家55倍，价差先被延迟与竞价侵蚀",
+    "套利并非暴利：BSC原子套利约98%毛利被Builder抽走，L2 Top15过半单笔毛利不足2美分；跨所须核对标的映射、单边回滚及决议源，86.26%一致率也会击穿1:1对冲",
+    "工程与数据防线：免费万亿行预测盘口可用DuckDB直查并保留签名Order Intent，币安退市合约须补齐165个；post-only须用独立Key规避nonce卡死撤单，101个热门项目检出2个木马。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

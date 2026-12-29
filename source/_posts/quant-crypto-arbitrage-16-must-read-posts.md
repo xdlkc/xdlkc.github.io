@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/rHVhrZQNQB30834/status/2134872636689879168
 original_title: "X 平台上压箱底的 16 条量化与加密套利高含金量原帖合集"
 canonical_original: true
+audio: /uploads/quant-crypto-arbitrage-16-must-read-posts/audio.mp3
+audio_mode: podcast
+audio_duration: "07:06"
 ---
 x 平台上我压箱底的 16 条量化与加密套利高含金量原帖，直接放链接 ↓
 
