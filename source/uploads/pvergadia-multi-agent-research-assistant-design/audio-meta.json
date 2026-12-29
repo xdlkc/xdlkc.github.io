@@ -1,0 +1,20 @@
+{
+  "slug": "pvergadia-multi-agent-research-assistant-design",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1879,
+  "chunks": 1,
+  "duration_ms": 367596,
+  "duration": "06:08",
+  "cache_hash": "3c787890738eea23",
+  "highlights": [
+    "六路并行编排：编排器将简报拆成六个工作流，六个子 Agent 各自隔离上下文、数据源与预算，解决单 Agent 串行阅读约一小时无法满足二十分钟 P95 的矛盾。",
+    "发现即证据链：子 Agent 不返回松散摘要，而把 Claim、精确原文引述、已归档源文件副本及页码共同写入共享存储，使论断从生成起就与出处绑定，避免摘要链路截断证据。",
+    "逐句引用核验：撰写器只消费结构化 Findings，交付前由引用核验器把每句话与对应引述逐一比对；97% 的总体准确率仍会留下错误事实句，不能替代逐句可核验。",
+    "外部预算硬截断：时间与 Token 预算由模型外代码强制执行，P95 端到端目标为二十分钟以内；超时不追求完整性，而是按时交付并显式列出尚未覆盖的 Gaps。",
+    "双模式统一治理：二十分钟快速模式用于判断是否值得深挖，夜间一小时模式只改变预算参数；两者都须硬截断、披露缺口，并禁止跨交易项目取数及输出投资建议。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

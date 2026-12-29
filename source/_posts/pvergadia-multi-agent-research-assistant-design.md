@@ -11,6 +11,9 @@ tags:
   - "系统设计"
 categories:
   - 翻译
+audio: /uploads/pvergadia-multi-agent-research-assistant-design/audio.mp3
+audio_mode: podcast
+audio_duration: "06:08"
 ---
 中文翻译｜原作者 [Priyanka Vergadia](https://x.com/pvergadia)
 
