@@ -11,6 +11,9 @@ tags:
   - "学习"
 categories:
   - 翻译
+audio: /uploads/rvaniaaaa-100-github-repos-better-than-youtube/audio.mp3
+audio_mode: podcast
+audio_duration: "06:17"
 ---
 中文翻译｜原作者 [rvaniaaaa](https://x.com/rvaniaaaa)
 

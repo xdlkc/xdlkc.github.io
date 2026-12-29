@@ -1,0 +1,37 @@
+嗨，欢迎收听本期的技术精读。今天带大家精读一篇来自海外技术社区的中文译文，原作者 rvaniaaaa。标题很直接：《比看 100 小时 YouTube 学得更多的 100 个 GitHub 仓库》。
+
+想象一下，你收藏了几十条 Agent 教程，浏览器开了十几个标签，真动手时却连一个能跑的 Agent 都搭不起来。作者说，这不是你不够努力，而是把学习误当成看信息；可运行代码，才能让你拆开、修改、跑通。
+
+这份清单也不是仓库大杂烩，而是被排成一条学习路线。前半段拿成熟项目尽快看到结果，后半段再补记忆、代码图谱、Harness、评测与生产安全这些硬骨头。
+
+如果你只想先跑起来，就从 anthropics/claude-code 起步，让它修 Bug、写脚本。再加 andrej-karpathy-skills 约束它别过度设计，用官方 anthropics/skills 教它复用标准任务，闭环很快就能搭出来。
+
+想看原理，就拆 shareAI-lab/learn-claude-code，亲手复刻迷你 Agent Loop；想系统补课，就选微软的 ai-agents-for-beginners 或 generative-ai-for-beginners。Context7 补最新文档，MarkItDown 清洗资料，Ollama 让你在本机跑开源模型。
+
+等 Claude Code 成了日常搭档，再逐层加装备。ECC 提供技能与规则，gstack 拦截危险命令，caveman 减少 Token，github/spec-kit 先写规范再施工；关键是每次只加一个组件。
+
+会话一关就失忆，是 Agent 最大的断点。claude-mem 会把做过的事带回下一次，mem0 和 Letta 提供通用记忆层，claude-obsidian、obsidian-wiki 等项目则把笔记变成 Agent 持续维护的第二大脑。
+
+再往上一层，是给代码库画地图。Graphify、codegraph、Understand Anything 和 codebase-memory-mcp，像地铁图一样标出文件、函数与调用关系，让 Agent 不用满仓库 grep 碰运气，也能回答“改这里会影响谁”。
+
+文章里最硬核的是 Harness 工程。它不是 Agent 本身，而是模型外面的驾驶系统：管上下文、安排工具循环、处理失败。learn-harness-engineering 帮你找地图，headroom 压缩日志和输出，browser-harness 则让 Agent 操作真实浏览器。
+
+接下来是选框架。终端编程 Agent 有 Claude Code、OpenCode、Codex、Gemini CLI，以及跑在 VS Code 里的 Cline。它们都能在终端或编辑器里替你读写代码，但权限模型和模型绑定并不相同，适合挑一个横向体验。
+
+应用开发这一层，LangGraph 擅长显式流程，CrewAI 擅长角色分工，Dify 和 n8n 偏低代码自动化，Firecrawl 负责抓网页，DeerFlow 偏深度研究。别被名字绕晕，先看你需不需要循环、人工审批或强类型输出。
+
+Demo 能跑，不等于能交付。Langfuse 记录每次运行的成本、延迟和失败，像飞行黑匣子；promptfoo 把提示词当代码测试，还能做红队攻击。RAGFlow、LlamaIndex 负责文档检索，Archestra 这类网关负责权限和工具管控。
+
+如果 Agent 能改代码、跑命令甚至碰线上环境，安全边界就得单独设计。Anthropic 的安全 Harness 会扫描、分诊和修补漏洞；自己的环境也要最小权限、人工审批、可回滚，不能因为它聪明就全放开。
+
+想搞懂底层，还有进阶课程。ai-engineering-from-scratch、hello-agents 和 ai-engineering-hub 像连续课；GenAI_Agents、RAG_Techniques 用 Notebook 拆解模式。最有效的学法，是跟着敲一遍，再换成自己的任务重做。
+
+第二部分专门讲缺失的那一层：怎样让 Agent 连续工作几小时，而不是三句话后就迷路。Continuous-Claude-v3 用 Hook 跨会话保存状态，ouroboros 先访谈并钉死目标，ClawProBench 再用基准测试判断它是否真的把活干完。
+
+文章最后还介绍了 Jev 工程。LLM 负责写内容，Jev 这个轻量决策模型负责二选一、打分和拍板，普通代码负责执行动作；浏览器里点哪个按钮，先让便宜快速的 Jev 决定，只有需要组织语言时才叫大模型出场。
+
+这套思路既省钱，也更容易加安全闸门。browser-use/jev-ultrafast 展示极速模式，typesafe-ai/skills 教你接入；方向虽新，最好先在旁路项目试验，再让它碰核心流程。
+
+还有个省时间的小窍门。把整份清单交给 Agent，让它按你的目标只挑三到五个仓库，并给出每个仓库第一条启动命令。这样清单不是让你从头看到尾，而是让 Agent 替你规划路线；顺序通常比数量更重要。
+
+不过别把热门等同于可信。安装前读 README，确认维护状态、权限和官方渠道；遇到 Hook、Skill、浏览器和自动执行时，先在小仓库试。真正值得带走的不是 100 个名字，而是一条从能跑、会记、看得懂，到稳定交付的学习顺序。

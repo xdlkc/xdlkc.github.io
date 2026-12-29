@@ -1,0 +1,20 @@
+{
+  "slug": "rvaniaaaa-100-github-repos-better-than-youtube",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2276,
+  "chunks": 1,
+  "duration_ms": 376776,
+  "duration": "06:17",
+  "cache_hash": "10b88c7733a4369c",
+  "highlights": [
+    "仓库驱动替代被动学习：100个GitHub仓库按热门经典到小众宝藏排序，以可运行代码、课程与Notebook替代只看不练；还可让Agent从全文筛出最相关3至5个项目及首条命令。",
+    "上下文与记忆治理：工具输出入模前先压缩，Context7注入最新文档避免旧API，会话记忆跨会话回喂，Obsidian或SQLite承载跨项目知识；降低Token成本同时维持连续性。",
+    "长时执行显式化：LangGraph以图表达循环、条件分支和人工审批，Ralph编排器用检查点维持自主运行，评审后的Spec作为施工契约，降低会话中断与失控风险。",
+    "生产可靠性闭环：Langfuse追踪每次运行的调用成本、延迟与失败原因，Promptfoo以断言和红队测试Agent行为，安全Harness自动扫描分诊并修补漏洞。",
+    "决策生成执行分层：Jev以低成本快速模型负责点击、评分和是否判断，LLM仅处理文字生成，普通代码执行动作；该范式已进入Browser Use极速模式，但生态仍处早期。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
