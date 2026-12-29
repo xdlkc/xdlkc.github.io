@@ -1,0 +1,20 @@
+{
+  "slug": "microcodor-anthropic-ai-agent-textbook-20-articles",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2300,
+  "chunks": 1,
+  "duration_ms": 429480,
+  "duration": "07:09",
+  "cache_hash": "073f25c6780fd882",
+  "highlights": [
+    "工作流优先选择：固定路径编排可预测、易调试，只有开放任务才交由模型动态决策；提示链、路由、并行化等模式应从最简单方案渐进扩展，而非默认多 Agent。",
+    "上下文预算治理：系统提示、工具定义、历史与外部数据需联合压缩；用摘要、结构化笔记和子 Agent 隔离上下文噪声，并行子 Agent 在广度优先研究中较单 Agent 的内部评估提升约90%。",
+    "工具调用代码化：将 MCP 工具转为代码 API，Agent 写代码调用而非逐次直调；工具定义按需加载，中间结果留在代码中处理，token 从约15万降至2千，降幅98.7%。",
+    "运行控制分层：harness 决策与容器执行解耦，支持规模化部署；OS 级文件与网络沙箱叠加模型分类器、提示约束与人类监督，用户批准约93%提示后由分类器自动审核风险操作。",
+    "规模收益须可验证：Messages API 从 Python 迁移至 Rust，经逐 diff 验证无停机切换，CPU 降约70%、首 token 延迟降约20%；评估须隔离 CPU、内存与超时等基础设施噪声。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

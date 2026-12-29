@@ -15,6 +15,9 @@ original_url: https://x.com/microcodor/status/2133728558946328654
 original_title: "Anthropic 工程师发布的「AI Agent 构建教科书」20 篇免费文章精华速览"
 canonical_original: true
 cover: /uploads/microcodor-anthropic-ai-agent-textbook-20-articles/cover.jpg
+audio: /uploads/microcodor-anthropic-ai-agent-textbook-20-articles/audio.mp3
+audio_mode: podcast
+audio_duration: "07:09"
 ---
 ![](/uploads/microcodor-anthropic-ai-agent-textbook-20-articles/cover.jpg)
 
