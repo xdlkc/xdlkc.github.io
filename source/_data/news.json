@@ -1265,6 +1265,38 @@
     "contentHtml": "<p>开源社区分享了用原生 Rust 编写的桌面控制工具 DeskDive，定位为 OpenAI Skydive 的轻量级开源替代方案。其精简安装包体积控制在 14.8 到 19.5 MiB 之间，不依赖 Electron 等浏览器壳体也不强制要求独显，在 Linux X11 下 1080p 截屏耗时不到 6 毫秒。</p>\n<p>该工具支持通过 MCP 协议直接对接 Claude Code、Codex、OpenCode、Cursor、Antigravity 与 GitHub Copilot，也可连接本地 Ollama 或 DeepSeek 运行。设计上将安全阀放在模型之外：用户动一下鼠标或按键即可在约 11 毫秒内暂停接管，高危操作则强制停在本机弹窗确认，且支持实时语音与只看不点的屏幕标注引导模式。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GitHub_Daily（GitHubDaily） · 2026-12-29 21:30（北京时间）</p>\n<p>DeskDive 是 OpenAI Skydive 的原生 Rust 开源替代方案，单个不到 25 MiB 的独立程序，就能给任意大模型或编码 Agent 接上桌面视觉和操控能力。</p>\n<p>官方精简程序包在 14.8 到 19.5 MiB 之间，不带浏览器壳体也不强制显卡，Linux X11 下 1080p 截屏不到 6 毫秒，停止按键响应约 11 毫秒。</p>\n<p>能通过 MCP 一键接入 Claude Code、Codex、OpenCode、Cursor、Antigravity 和 GitHub Copilot 6 款工具，也能直接搭本地 Ollama 或 DeepSeek 跑。</p>\n<p>GitHub：https://t.co/7WMQhAWsRZ</p>\n<p>安全阀放在模型外面这点让人放心，动一下鼠标或按键就立刻暂停并松开键位，高危操作停在本机确认框，MCP 工具自己点不了也绕不过去。</p>\n<p>自带实时语音、屏幕标注和只看不点的引导模式，方便让 AI 先在屏幕上圈出设置位置，确认无误再决定要不要交出操作权。</p>\n<p>支持 Linux、macOS 和 Windows，没有内置数据统计上传，想在本地稳妥试水 AI 操作电脑的可以装来跑一圈。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GitHub_Daily/status/2137903995771621397\" target=\"_blank\" rel=\"noopener\">https://x.com/GitHub_Daily/status/2137903995771621397</a> ｜ 互动数据：6 赞 / 0 转发 / 10 书签 / 715 浏览</p>"
   },
   {
+    "id": "aihot-20261229-gnews-ashare-7eae2c6e",
+    "title": "沪深两市2元以下个股达160只，国资委部署央企回购增持",
+    "originalTitle": "沪深两市2元以下个股达160只国资委部署央企回购增持_公司新闻_财经 - 证券之星",
+    "summary": "沪深两市股价低于2元的个股数量达到160只，国资委已部署中央企业开展回购与增持。两项信息同时指向A股低价股规模扩大与国资层面的维稳动作。",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81eU9LcjdyQWpwTmc1cXlEdGljRW1KYllqaUotM2JyVDl4RENiTU1LNmFneE91ekhiUjM0V0k5WjRYek80OVcxOGpFbURTSk4yaE1Ma2tHUFlNNmZzSWhKWg?oc=5",
+    "source": "Google News · A股市场",
+    "publishedAt": "2026-12-29T13:26:00.000Z",
+    "fetchedAt": "2026-12-29T16:29:18.997Z",
+    "score": 74,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股市场",
+      "市场政策",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "A股",
+      "低价股",
+      "央企回购增持",
+      "国资委"
+    ],
+    "context": "低价股数量是衡量市场情绪的直观指标，央企回购增持则常被视为政策托底信号，二者叠加值得投资者关注。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE81eU9LcjdyQWpwTmc1cXlEdGljRW1KYllqaUotM2JyVDl4RENiTU1LNmFneE91ekhiUjM0V0k5WjRYek80OVcxOGpFbURTSk4yaE1Ma2tHUFlNNmZzSWhKWg?oc=5\" target=\"_blank\">沪深两市2元以下个股达160只国资委部署央企回购增持_公司新闻_财经</a>  <font color=\"#6f6f6f\">证券之星</font></p>"
+  },
+  {
     "id": "aihot-20261229-gnews-hkstock-b3aa1e34",
     "title": "港股风向标：多重因素制约增量资金入场，机构称行情信号仍需等待",
     "originalTitle": "港股风向标｜多重因素制约增量资金入场 机构称行情信号仍需等待 - 21财经",
@@ -5228,6 +5260,38 @@
     "contentHtml": "<p>Uniswap 公布 Robinhood Chain 接入后的阶段性数据：上线不足半年，链上 DEX 总交易量已突破 1195 亿美元，股票代币（Stock Token）成交额达到 188 亿美元。</p>\n<p>同时该生态已初始化 3.49 万个 Uniswap Hooks，显示券商流量与可编程流动性池结合后，链上股票与加密资产融合正加速起量。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Uniswap（Uniswap） · 2026-12-29 15:32（北京时间）</p>\n<p>Robinhood Chain on Uniswap, by the numbers:</p>\n<p>$119.5B DEX volume<br>$18.8B Stock Token volume<br>34.9K Hooks initialized</p>\n<p>All in under six months 🦄 https://t.co/3ygrjukQjQ</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Uniswap/status/2137813950138052727\" target=\"_blank\" rel=\"noopener\">https://x.com/Uniswap/status/2137813950138052727</a> ｜ 互动数据：43 赞 / 4 转发 / 2 书签 / 6989 浏览</p>"
   },
   {
+    "id": "aihot-20261229-gnews-ashare-efdad316",
+    "title": "A股三大指数全日升0.2%至0.4% 内银股靠稳",
+    "originalTitle": "《沪深》A股三大指数全日升0.2%至0.4% 易中天向好内银股靠稳财经新闻Financial News - AASTOCKS.com",
+    "summary": "A股三大指数全日收升0.2%至0.4%，内银股表现靠稳。该条为沪深市场当日盘面常规综述，涨幅温和，无重大个股或政策事件披露。",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTNtRG0yWTJmR2VtQldlMEVFVUpma1VpZXpoZUdIZl9VX0huNFJTU1NpQWo2TTlpZU0zd3V2TC0wTUNyYV81M0dadXlmTVlfUEJNLUs3TVJnSkR1ZXA2WVBiM0NIdHdHUkE1OHFTemN3TEtESHVhN3JSY2o0TGpiOUpMNlVCQQ?oc=5",
+    "source": "Google News · A股市场",
+    "publishedAt": "2026-12-29T07:24:00.000Z",
+    "fetchedAt": "2026-12-29T16:29:18.997Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股",
+      "市场动态",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "A股",
+      "三大指数",
+      "内银股",
+      "市场综述"
+    ],
+    "context": "沪深市场当日盘面综述，三大指数温和收涨，银行板块持稳，属日常市场快讯。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTNtRG0yWTJmR2VtQldlMEVFVUpma1VpZXpoZUdIZl9VX0huNFJTU1NpQWo2TTlpZU0zd3V2TC0wTUNyYV81M0dadXlmTVlfUEJNLUs3TVJnSkR1ZXA2WVBiM0NIdHdHUkE1OHFTemN3TEtESHVhN3JSY2o0TGpiOUpMNlVCQQ?oc=5\" target=\"_blank\">《沪深》A股三大指数全日升0.2%至0.4% 易中天向好内银股靠稳财经新闻Financial News</a>  <font color=\"#6f6f6f\">AASTOCKS.com</font></p>"
+  },
+  {
     "id": "aihot-20261229-eastmoney-724-95c6ad05",
     "title": "外交部回应美国打击古巴：美方应当立即停止军事行动",
     "originalTitle": "外交部：美方应当立即停止对古巴的军事行动",
@@ -7305,6 +7369,38 @@
     "context": "美方旅行警示与对古旅游限制叠加，赴古巴出行安排面临不确定性，属于外围政策动态。"
   },
   {
+    "id": "aihot-20261229-gnews-hkstock-86187414",
+    "title": "港股午评：恒生指数涨0.98%，恒生科技指数涨1.57%",
+    "originalTitle": "港股午评：恒生指数涨0.98% 恒生科技指数涨1.57% - 东方财富",
+    "summary": "港股午盘收盘，恒生指数涨0.98%，恒生科技指数涨1.57%，科技板块表现强于大盘。东方财富午评仅披露两大指数涨幅，未涉及成交额及个股详情。",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NldKdWdUNTZNUTJNZURXakR5eU1PWXQyRTFGQmhGRVYwZWxOZG1raXY4OW9qMkZEMzY5NG9hdUhXLWlNWVA2WVRRNHkyQW5PTWh0ck1WeWVCTy05RlR0aQ?oc=5",
+    "source": "Google News · 港股动态",
+    "publishedAt": "2026-12-29T04:19:20.000Z",
+    "fetchedAt": "2026-12-29T16:29:18.997Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "港股",
+      "市场行情",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "港股",
+      "恒生指数",
+      "恒生科技指数",
+      "行情速览"
+    ],
+    "context": "例行午盘行情速览，可快速了解当日港股大盘与科技板块整体走势。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NldKdWdUNTZNUTJNZURXakR5eU1PWXQyRTFGQmhGRVYwZWxOZG1raXY4OW9qMkZEMzY5NG9hdUhXLWlNWVA2WVRRNHkyQW5PTWh0ck1WeWVCTy05RlR0aQ?oc=5\" target=\"_blank\">港股午评：恒生指数涨0.98% 恒生科技指数涨1.57%</a>  <font color=\"#6f6f6f\">东方财富</font></p>"
+  },
+  {
     "id": "aihot-20261229-gnews-hkstock-71fa0ad3",
     "title": "12月29日港股午盘：恒指涨0.98%，联想集团领涨成分股",
     "originalTitle": "12月29日港股午盘：恒指涨0.98% 联想集团领涨成分股 - 东方财富",
@@ -8828,6 +8924,39 @@
     ],
     "context": "多智能体并发调用对模型吞吐和显存 KV 缓存提出极高要求，推理速度与开源权重节奏正成为国产大模型竞争的关键筹码。",
     "contentHtml": "<p>MiniMax 官方账号公布了 MiniMax M4 在英伟达 GB300 NVL72 集群上的推理实测数据：单用户会话速度达到约 900 tok/s，即便拉到 960 路并发，单用户吞吐依然保持在 130 tok/s 以上。</p>\n<p>官方表示该模型结合 MSA2 与 MFlashKV 技术，专门面向高并发 Agent 场景优化，并致谢 SemiAnalysis、SGLang 和 vLLM 团队协助完成评测，同时预告开源权重很快上线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MiniMax__AI（MiniMax (official)） · 2026-12-29 09:38（北京时间）</p>\n<p>MiniMax M4 on https://t.co/1r7afWDbJg</p>\n<p>~900 tok/s/user on a single session, and 130+ tok/s/user at 960 concurrent sessions on GB300 NVL72.</p>\n<p>Built for high-concurrency agentic workloads with MSA2 and MFlashKV. Thanks @SemiAnalysis_ @sgl_project @vllm_project  for the benchmark — open weights are up next.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MiniMax__AI/status/2137724823216517544\" target=\"_blank\" rel=\"noopener\">https://x.com/MiniMax__AI/status/2137724823216517544</a> ｜ 互动数据：41 赞 / 1 转发 / 3 书签 / 2656 浏览</p>"
+  },
+  {
+    "id": "aihot-20261229-gnews-ashare-28c4310e",
+    "title": "A股三大指数集体高开0.02%至0.3%",
+    "originalTitle": "《沪深》A股三大指数高开0.02%至0.3% 易中天靠稳财经新闻Financial News - AASTOCKS.com",
+    "summary": "A股三大指数开盘集体走高，高开幅度介于0.02%至0.3%之间。该条为AASTOCKS常规盘面快讯，正文仅重复开盘数据，无 additional 细节或分析。",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTlzcVVlZ2hPN3ZTTXlRakEzc2xkeTRLVUs5elgtYVUyLXVGYndXdXJ2ZUNRWXZqcEdOeXFTb3lIU2V0VnVteFNhVHdMREMxQm1HVmhmT1NFTWhJNnZqUXRMN2RIT1c4ZGF1cWw1YWZGREJ0WEtkYUpNeHZrcXNGYVlYTzJTZw?oc=5",
+    "source": "Google News · A股市场",
+    "publishedAt": "2026-12-29T01:37:00.000Z",
+    "fetchedAt": "2026-12-29T16:29:18.997Z",
+    "score": 45,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "A股市场",
+      "市场动态",
+      "A股",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "A股",
+      "三大指数",
+      "开盘行情",
+      "沪深"
+    ],
+    "context": "开盘涨跌幅属日内常规行情数据，信息量有限，反映当日A股小幅高开的整体盘面状态。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTlzcVVlZ2hPN3ZTTXlRakEzc2xkeTRLVUs5elgtYVUyLXVGYndXdXJ2ZUNRWXZqcEdOeXFTb3lIU2V0VnVteFNhVHdMREMxQm1HVmhmT1NFTWhJNnZqUXRMN2RIT1c4ZGF1cWw1YWZGREJ0WEtkYUpNeHZrcXNGYVlYTzJTZw?oc=5\" target=\"_blank\">《沪深》A股三大指数高开0.02%至0.3% 易中天靠稳财经新闻Financial News</a>  <font color=\"#6f6f6f\">AASTOCKS.com</font></p>"
   },
   {
     "id": "aihot-20261229-sina-finance-d4bc6439",
@@ -16162,136 +16291,5 @@
       "美军袭击"
     ],
     "context": "美古冲突骤然升级的重大地缘政治事件，对全球避险情绪与风险资产定价的冲击值得密切关注。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-f02a0277",
-    "title": "美邦服饰（002269）录得7连跌停收报0.50元 创始人直播喊话：不要如此悲观，想做服装界的胖东来",
-    "originalTitle": "002269，7连跌停！创始人直播喊话：不要如此悲观，想做服装界的胖东来",
-    "summary": "12月28日，美特斯邦威（证券简称：美邦服饰，代码：002269）再度跌停，收盘报0.50元/股，已连续7个交易日跌停。创始人当日直播喊话称，如果持续悲观、持续恐慌下去会很遗憾，并表示想做服装界的胖东来。",
-    "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsswc5196674.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T10:12:03.000Z",
-    "fetchedAt": "2026-12-28T10:26:05.066Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "公司动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美邦服饰",
-      "7连跌停",
-      "A股",
-      "创始人喊话"
-    ],
-    "context": "知名服装品牌美邦服饰股价跌至0.50元且连续跌停，创始人罕见公开直播回应市场恐慌情绪，动向值得关注。",
-    "contentHtml": "<blockquote><p>　　炒股就看<a href=\"https://finance.sina.com.cn/stock/reportch/jinqilin.shtml\">金麒麟分析师研报</a>，权威，专业，及时，全面，助您挖掘潜力主题机会！</p></blockquote><p>　　“如果持续悲观，持续恐慌下去，你们会很遗憾，我也会很遗憾的。”</p><p>　　12月28日，美特斯邦威（证券简称：<span><a href=\"https://finance.sina.com.cn/realstock/company/sz002269/nc.shtml\">美邦服饰</a></span><span></span>，代码：002269）再度跌停，收盘报0.50元/股。这是自12月18日以来，公司连续第7个交易日跌停。</p><p>　　截至最新收盘日，公司总市值约12.6亿元，收盘仍有封单逾197万手。随着股价持续跌停，这家老牌服饰公司已经来到面值退市的悬崖边。</p><p><img src=\"https://n.sinaimg.cn/finance/crawl/787/w550h237/20261228/4006-fd2b41f2ff6dfcbee0e6ffb70f6c6d47.png\" alt=\"\"><span></span></p><p>　　创始人直播喊话</p><p>　　股价持续跌停之际，美特斯邦威创始人周成建于12月27日晚及12月28日早上在抖音开了两场直播。</p><p>　　直播之前，周成建发布了直播预告，表示将在直播中回应近期争议，“还有件重要的事，要在直播间亲口跟大家说”。</p><p>　　两场直播中，近期的股价走势和公司的经营问题，成了最受关注的话题。周成建并未回避这些问题。他表示，“我非常抱歉，非常遗憾，也非常内疚，给社会造成那么多的困惑，那么多的疑问。”</p><p><img src=\"https://n.sinaimg.cn/finance/crawl/130/w361h569/20261228/47a5-a4cb6a04f9604204af053424935375b5.png\" alt=\"\"><span></span></p><p>　　过去的一周，美特斯邦威股价持续大跌。12月18日，公司收盘价跌破1元，此后又连续跌停，逼近面值退市关口，公司已就此发布多份风险提示公告。</p><p>　　“我知道过去的一周大家很煎熬，很无助，很绝望。但我期待大家不要如此悲观，美邦的真实情况应该是乐观的。只要几十万亲密的美邦朋友们能更理性，更有序，大家能看到黎明即将到来，曙光很快就能看到。”周成建说。</p><p>　　“如果持续悲观，持续恐慌下去，你们会很遗憾，我也会很遗憾的。”周成建表示。</p><p>　　直播中，周成建回顾了美特斯邦威的发展史。他表示，美特斯邦威门店数量最多时超过五千家，“我相信80后、90后没穿过美特斯邦威衣服的的确不多。”</p><p>　　美特斯邦威于2008年在深交所上市，是“A股休闲服饰第一股”。2011年，公司营业收入一度逼近百亿元，净利润超过12亿元。2012年起，公司营业收入掉头向下，2015年出现上市后首次亏损。</p><p>　　周成建是美特斯邦威创始人。2016年11月，周成建辞任公司董事长、总裁，由女儿胡佳佳接任。2023年下半年，周成建重回业务一线、主导电商转型；2024年1月，他重新出任董事长兼总裁，并开始大刀阔斧的改革。但改革短期内并未见效，2025年，美特斯邦威营业收入降至4.5亿元，亏损2.49亿元。</p><p>　　要做服装界的胖东来</p><p>　　“我们目前还是在非常积极地做事情，尽一切可能。”周成建表示，美特斯邦威目前一是要把历史遗留问题解决好；二是公司过去多年不盈利，挑战较大，要思考如何降本；三是如何增效。</p><p>　　在降成本方面，美特斯邦威此前已公告，启动组织变革，提升效率的同时，大幅压降成本，预计每年可直接节约各项成本超过5000万元。</p><p>　　周成建此次直播的另一项任务，是介绍新落成的贵州工厂展厅。美特斯邦威贵州工厂位于贵州毕节大方县，项目预计形成年产600余万件高品质羽绒产品的核心产能，同步布局牛仔、针织、梭织生产线，其他品类年产能可达1000余万件。</p><p>　　贵州工厂展厅于12月28日开业，主打工厂直供货源、微利销售。展厅主销羽绒品类，价签上标明了羽绒服的成本构成。</p><p>　　如一件售价299元的羽绒服，面辅料成本179元，缝制工艺成本54元，营运成本50元，仅有十多元微利。</p><p>　　“展厅是一种尝试，看看我们是否可能做成行业标杆。我希望把它做成贵州服装行业的胖东来。”周成建说。</p><p>　　按照周成建的计划，他希望花一到三年时间，在贵州全省地级城市都开设一个贵州定制的展厅。用一到三年深耕贵州，再用十年左右覆盖全国，把曾经的“步行街之王”转变为“贵州展厅模式之王”。</p><p>　　针对线上业务，周成建坦言，“线上的业务，我们真的不如社会上的主理人团队。我最近一个月至少见过几十家专业的纯做线上的主理人团队，他们随便做做就能做五个亿、十个亿的生意，而我们过去几年都没有做好。”</p><p>　　周成建表示，未来公司将基于品牌授权模式，与主理人开展合作，“把不擅长的交出去”。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：杨红卜 </p>",
-    "author": "e公司"
-  },
-  {
-    "id": "x-hot-20261228-2137490329842733567",
-    "title": "5.2 万 Star 开源本地 AI 网关 Magpie：统一管理 Claude Code、Codex 与 Pi 的模型与额度",
-    "originalTitle": "同时用着 Claude Code、Codex、OpenCode、Pi 这几个工具，痛点很具体：",
-    "author": "@star_flow_ai (星川 ✨ StarFlow)",
-    "summary": "开源项目 Magpie（MIT 协议，GitHub 5.2 万+ Star）提供本地 AI 网关，可在 Claude Code、Codex、OpenCode 与 Pi 等多款 Coding Agent 之间自动转换接口协议、统一管理 API Key 与订阅额度，并在限速或报错时自动切换备用渠道。",
-    "url": "https://x.com/star_flow_ai/status/2137490329842733567",
-    "source": "X",
-    "publishedAt": "2026-12-28T10:06:21.000Z",
-    "fetchedAt": "2026-12-28T12:03:20.851Z",
-    "score": 87,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "Coding Agent",
-      "开源工具",
-      "开发效率"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Magpie",
-      "Claude Code",
-      "Codex",
-      "MCP"
-    ],
-    "context": "同时使用多款 AI 编程助手的开发者普遍面临协议割裂、订阅分散与 MCP/Skills 重复配置痛点，本地统一路由网关正成为高频刚需基础设施。",
-    "contentHtml": "<p>开发者星川详细介绍了一款 MIT 开源本地 AI 网关 Magpie（GitHub 5.2 万+ Star，支持 macOS/Windows/Linux）。它相当于电脑上的“模型智能插线板”，默认监听本地端口，将各家套餐、API Key 和免费额度收口管理，供 Claude Code、Codex、OpenCode、Pi 等所有 Agent 共用。</p>\n<p>Magpie 核心解决三大痛点：一是在 Anthropic Messages、OpenAI Responses 与 Gemini CLI 等协议间做双向自动转换；二是统一管理分散渠道并支持路由组自动故障切换，额度不足或限速时无缝切到下一家；三是顺带打通了用量统计、本地隐私脱敏以及跨工具 MCP/Skills 复用。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@star_flow_ai（星川 ✨ StarFlow） · 2026-12-28 18:06（北京时间）</p>\n<p>同时用着 Claude Code、Codex、OpenCode、Pi 这几个工具，痛点很具体：<br>换模型要改一堆配置，接口格式不对还调不通。手里的订阅和免费额度散在各处，某个供应商额度不足或限速限流就只能干等。换个 Agent，MCP 和 Skills 还得重配一遍。<br>Magpie 就是冲着这些麻烦来的：一套本地网关把模型、额度和工具配置统一管理，所有 Agent 共用，靠智能路由自动调度。 某个供应商额度不够、限速或报错，直接换下一个顶上。<br>不想用了也能干净收尾，一行命令全部还原。<br>先看这篇 10 分钟能带走什么：<br>为什么装它：1 处管所有 Key、自动转接口协议、额度不足或限速自动切换不卡壳<br>同类怎么选：CC Switch、Claude Code Router、Magpie 一张表分清，老配置能直接导进来<br>4 步跑通主流程：安装启动、接供应商、切模型、绑路由组防断流<br>常见避坑与细节：下拉框冒出几十个模型、旧代理冲突、一键还原，以及截图防泄露的「账号打码」<br>至于怎么查高报错坏模型、跨脚本复用额度、统一管 MCP/Skills 和本地脱敏，留到下一篇单独写。<br>一、Magpie 是什么：手动改配置解决不了的 3 件事<br>Magpie 是一个免费开源的原生工具（MIT 协议，GitHub 5.2 万+ Star，支持 macOS、Windows 和 Linux），官网的定位很直接：<br>套餐和数据，都不绑定某个 Agent。Token 自由，数据自主。<br>打个比方，它就像你电脑上的智能插线板（默认地址 127.0.0.1:3425）：一头接着各种模型来源（套餐、API Key、免费额度），一头插着你用的所有 Agent。<br>它没有聊天框，也不替你写代码。请求统一收口再转发出去，哪家额度不够或限速了自动切到下一家，记忆、技能和 MCP 换个 Agent 也能接着用。<br>如果只改一次配置，手动确实很快。但多工具并用时，真正麻烦的是这三件事：<br>各家协议不通，手动填上也容易调不通：Claude Code 只认 Anthropic 的 Messages 接口，Codex 只认 OpenAI 的 Responses 接口，Gemini CLI 又是另一套。Magpie 在中间做双向协议转换，工具和模型随便搭。<br>Key 和渠道散在各处，管起来费神：全部放进 Magpie 统一管理、交给网关智能调度，换 Key 或中转站改一次所有工具同步生效，减少心智负担，整个配置环境也清爽。<br>某个供应商额度不足、限速限流，不想干等：把多个账号或备用渠道编进一个路由组，一个答不了自动切下一个顶上，不打断思路。<br>用量花费统计、跨工具历史会话、本地隐私脱敏、MCP/Skills 分发它也顺带做了。刚上手不用一次配全，先把上面三件事跑通就已经很好用了。<br>二、和 CC Switch、Claude Code Router 怎么选<br>三个都是 MIT 协议的免费开源项目，且目前都保持高频更新（Star 数据截至 12 月 28 日，功能对比参考 Magpie 官方文档）：<br> <br>选型不用纠结，直接对号入座：<br>选 CC Switch：只用两三个工具，习惯手动点一下切服务商、保持直连，不需要跨工具混用订阅或复杂轮换。<br>选 Claude Code Router：偏爱写路由规则，需要按请求特征做精细分流和可编程控制。<br>选 Magpie：同时开着多个 AI 工具，手里散着好几个订阅和 Key，想共用额度、额度不足或限速自动路由，后面还想一起管用量、脱敏和 Skills。<br>老用户不用重头配：之前在用 CC Switch，添加供应商面板自带导入，能直接把 CC Switch、Claude Code、Codex 里的现成配置读进来。两者也不冲突，把 127.0.0.1:3425 填进 CC Switch 当一个服务商就能一起用。<br>三、10 分钟跑通主流程：按顺序点 4 步<br>刚装完 Magpie，一打开界面全是功能，我当时也总想一步到位全设好，越看越容易发懵。后来想明白了：先只管模型供应商 → Magpie → Agent 这条主链路，其他功能用到再探索，思路一下子就清静了。<br>这篇就是写给和我一样，已经装了但还没真正用起来的人。<br> <br>下面按真实上手顺序走一遍，不懂命令行也能跟着点完。<br>1、安装并启动<br>macOS、Windows、Linux 直接去 Magpie 官网 下桌面应用，或在终端跑一行官方脚本（应用和命令行工具一起装好）：<br> <br>想给多台设备共用，官方也有 Docker 镜像 和网页管理界面。<br>装完打开应用，只要菜单栏出现图标，本机网关就已经在后台跑起来了。<br>2、添加模型来源（供应商）<br>打开左侧 供应商 页，点 添加供应商。三种方式，手里有什么选什么：<br>官方厂商 API Key：DeepSeek、智谱 GLM、Kimi、MiniMax、Anthropic、OpenAI、硅基流动都有现成预设。贴上 Key 保存就会自动拉模型列表，记得点一下 测试 确认连通。<br>第三方中转或自定义接口：选 自定义，填名称、接口地址和 Key。OpenAI 兼容填带 /v1 的地址，Anthropic 兼容填根地址；两边都支持就全填上，后面工具会自动挑原生格式走。<br>直接登录已有订阅：支持登录 Claude、ChatGPT、Copilot、Gemini 等账号，也能直接读本机客户端已登录的账号；同一平台可以挂多个号轮着用。<br>风险提醒：直接用官方 API Key 最稳。部分平台没有开放 API，是通过社区插件反代额度接进来的，存在受限或封号风险（面板里标了「有封号风险」），建议控制频率并避开主力号。<br> <br>3、给工具切换模型<br>打开左侧 Agent 页，Magpie 会自动扫出你电脑上装好的 AI 编程工具（Claude Code、Codex、Gemini CLI、OpenCode、Pi 等），每个工具占一行。<br>点对应工具右侧的模型名，就能切到刚加好的单模型或路由组（比如给 Claude Code 配 DeepSeek，给 Codex 配智谱 GLM）。每个工具最右侧还带一个接入开关，关掉就会恢复成接入 Magpie 之前的配置，不会破坏你原配置文件里的注释和其他设置。<br> <br>切换完想确认有没有走通，发一句测试消息，切到左侧 路由 页看一眼就行：能看到请求经过本机网关转发出去（带耗时、缓存命中率和路由决策日志），就说明已经生效。新开会话测试更稳妥，像 Codex App 挑完模型后列表会自动刷新，一般不用重启。<br> <br>4、用好「路由组」和「智能路由组」，遇到报错自动切换<br>只绑单个模型时，如果某个供应商额度不足、限速限流或上游报错，请求就会直接中断。<br>打开左侧 路由组 页，新手最快有三种建法：<br>打开「自动创建路由组」开关：在 路由组 页往下滚到「设置」区域打开这个开关后，Magpie 会把多个供应商里提供的同一个模型自动聚合成 auto/... 智能路由组（如图底部的「magpie 自动发现」），不用手动配就能直接选。<br>点顶部 智能创建：不想自己一个个挑渠道时，点右上角的 智能创建，按需求快速生成一组可用渠道（旁边也提供 模板 和 路由组市场）。<br>点 + 新建组 手动编排：把最稳的主力放第一顺位，后面挂几个便宜或免费渠道兜底，建完回 Agent 页指向这个 group/... 路由组就行。<br>路由组策略在每行右侧直接切换，除了常规的按顺序（order）和轮流（rotate），智能调度常用的几个策略很实用：<br>免费优先 / 免费额度先到期先用：优先消耗免费额度，减少按量扣费。<br>到期前逐个用完：手里有多个按周期重置的订阅时，优先用完最快到期的那个，还能设超时自动换下一个（比如无首字 5 秒切换）。<br>额度优先：优先把请求分发给剩余额度更充足的渠道。<br>开启后，左侧栏底部还会自动统计智能路由帮你省下了多少费用。<br>一个小提醒：手动塞进路由组前，建议先逐个点测试，确认能正常回复对话。有些免费渠道或中转站能拉出模型列表，实际已经没有额度了；如果直接放进组里，每次发消息都要先等它报错再重试，响应会变慢。<br> <br>顺手认识左侧两个基础入口，后面排查和扩展都用得上：<br>用量页（看消耗和费用）：按今天、7 天、30 天汇总 Token、请求数、估算费用、缓存命中率和输出速度，也能按 Agent 或供应商筛选。<br> <br>网关页（查本地接入地址）：汇总了 Base URL、API 密钥 以及一键复制的 curl / Python / Node 调用示例。后面想让脚本或浏览器插件复用同一份额度，来这里复制就行。<br> <br>四、刚上手时最常遇到的 5 个问题与细节<br>跑通主流程后，下面这 5 件事在刚上手时最容易遇到，直接按最短路径解决。<br>1、下拉框一下子冒出几十个模型，找起来很累<br>去 Agent 页展开对应工具的 详情，点「模型列表」右侧的 挑选，只勾平时真用的几个模型或路由组，其余整批隐藏。<br>顺便分清列表里的三种前缀：<br>供应商/模型：单渠道直连，不做自动切换。<br>group/...：你手动或通过「智能创建」建出来的路由组。<br>auto/...：打开「自动创建路由组」开关后自动聚合的智能路由组。<br>如果用不上列表里的 auto/ 自动容灾分组，去 路由组 页关掉即可，列表会清爽很多。<br> <br>2、之前装过别的代理工具，换 Magpie 后不生效<br>两套代理工具不能同时接管一个客户端，不然会互相覆盖配置。<br>先把旧代理恢复默认并彻底停掉，再回 Magpie 重新选一次模型，最后把客户端彻底退出重开。<br>3、怕改乱原配置，不想用了能不能一键还原<br>完全可以，按你的担心程度分三档：<br>单个工具不想走网关：直接在 Agent 页把该工具右侧的接入开关关掉（或在选模型弹窗顶部点 断开 magpie），原配置字段自动恢复。<br>Claude Code 想试一下但不想动原配置：直接在终端跑 claude-magpie 启动，只有当前窗口走网关，平常用的 claude 命令原封不动。<br>彻底不用了：跑一行官方卸载命令，它会先把所有 Agent 恢复成安装前的状态，再卸载程序：<br> <br>4、电脑合盖还能用吗？哪些人其实不用装？<br>所有请求都要经过你本机网关，退出应用或电脑合盖休眠，网关就停了（需要 24 小时在线，用 Docker 挂在常开服务器或 NAS 上）。<br>按需选择就好：如果你平时只用一个 AI 编程工具，官方订阅额度也够用，没有跨工具混用或多账号切换的需求，不装也完全没问题。<br>5、想截图分享配置或排查报错，怕暴露邮箱和中转站地址怎么办<br>Magpie 原生内置了 「账号打码」 功能，专门给截图分享和录屏准备，完全不用截完图再手动涂抹。<br>两个入口都能开：<br>一键快捷切换：在 供应商 页或 路由 页右上角，直接点 账号打码（开启后按钮变为 账号已打码）。<br>设置页开关：打开 设置（⌘,） → 隐私 → 分享 → 账号打码；如果同页开了「脱敏个人信息」，它也会自动一并开启。<br>打开之后，所有页面上的邮箱、账号名，以及你给自定义供应商填写的地址都会被自动模糊（连底层显示字符也会替换为伪随机乱码，不留原字样），而公开的官方 API 域名不受影响。<br> <br>一个常见误区：账号打码管的是软件界面上的截图防泄露；把发给云端厂商的对话和代码里的 API Key、私钥替换掉，是左侧 脱敏 页负责的事，放到下一篇拆。<br>五、先跑通这一篇，下一篇看进阶<br>走完上面 4 步，统一管 Key、跨工具切模型、额度不够自动切换这三件事就已经跑通了。<br>下一篇直接拆进阶场景（每个都附 AI 配置提示词）：<br>路由体检：让 AI 查本地调用日志，筛出持续报错或拖慢响应的失效模型<br>全场景复用：把脚本、浏览器插件和生图都接到 3425 端口，共用同一份额度<br>资源库与按需加载：统一管 MCP、Skills 和共享记忆，给上下文瘦身省 Token<br>本地脱敏：保护 .env 和密钥不发往云端，也不影响正常调试<br>完整步骤和避坑细节都在上面了，遇到具体问题可以在评论区贴出来一起看。<br>我是星川 ✨ StarFlow（@star_flow_ai），下期见。<br> <br> <br>往期精选<br>Antigravity 插件合集｜省额度、汉化、切号、配代理、改文档、双模型协作<br>Gemini 4 Argon 炸场！Antigravity 低成本实操指南：从多账号管理，到榨干额度<br>受够了 X 长文编辑器！我找到开源秒传方案<br>刷了 3 天时间线，我从上百个帖子里筛出了这 26 篇 Muse 爆款干货<br>[译] 马斯克公开表态认同的长文｜2027 年，AI 将迎来 10 倍加速</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/star_flow_ai/status/2137490329842733567\" target=\"_blank\" rel=\"noopener\">https://x.com/star_flow_ai/status/2137490329842733567</a> ｜ 互动数据：13 赞 / 1 转发 / 7 书签 / 1010 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137490295231295510",
-    "title": "设计师拆解 OP Studio 品牌海报 5 种创意手法，附交互练习与可编辑源稿",
-    "originalTitle": "做图没灵感？创意这东西，真能练——我把 OP Studio 品牌海报里的 5 种创意手法全拆了",
-    "author": "@FiniYang (Fini.Yang)",
-    "summary": "视觉设计师 @FiniYang 整理并拆解了 OP Studio 品牌海报中的 5 种核心创意手法，并配套放出交互式练习与可编辑设计源稿，在设计圈引发较高收藏与讨论。",
-    "url": "https://x.com/FiniYang/status/2137490295231295510",
-    "source": "X",
-    "publishedAt": "2026-12-28T10:06:13.000Z",
-    "fetchedAt": "2026-12-28T10:57:02.465Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "视觉设计",
-      "内容生产",
-      "品牌海报"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "品牌海报",
-      "视觉设计",
-      "创意方法",
-      "设计源稿"
-    ],
-    "context": "对于内容创作者与一人公司团队而言，把优秀商业海报拆成可复用的结构化手法并配源稿，能显著提升封面与宣传图产出效率。",
-    "contentHtml": "<p>设计师 @FiniYang 针对「做图没灵感」的常见痛点，系统拆解了 OP Studio 品牌海报中的 5 种创意表达手法。</p>\n<p>除了方法论拆解外，作者还同步提供了配套的交互练习和可编辑设计源稿，方便视觉创作者和自媒体团队直接上手复用。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@FiniYang（Fini.Yang） · 2026-12-28 18:06（北京时间）</p>\n<p>🔥 做图没灵感？创意这东西，真能练<br>我把 OP Studio 品牌海报里的 5 种创意手法全拆了<br>附交互练习和可编辑设计源稿 https://t.co/IqrzQwTLmB</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/FiniYang/status/2137490295231295510\" target=\"_blank\" rel=\"noopener\">https://x.com/FiniYang/status/2137490295231295510</a> ｜ 互动数据：37 赞 / 4 转发 / 13 书签 / 1537 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261228-2137489263998722452",
-    "title": "瑞士央行探索「央行量子货币」，应对 AI 发展带来的伪造风险",
-    "originalTitle": "Swiss National Bank explores \"Central Bank Quantum Currency\" to prevent counterfeiting risks from AI developments.",
-    "author": "@CryptooIndia (Crypto India)",
-    "summary": "据 X 财经账号 Crypto India 援引消息报道，瑞士国家银行（SNB）正在探索「央行量子货币」概念，以防范人工智能技术进步带来的货币伪造与安全风险。",
-    "url": "https://x.com/CryptooIndia/status/2137489263998722452",
-    "source": "X",
-    "publishedAt": "2026-12-28T10:02:07.000Z",
-    "fetchedAt": "2026-12-28T10:57:02.465Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "央行数字货币",
-      "量子计算",
-      "AI安全"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "瑞士央行",
-      "量子货币",
-      "AI风险",
-      "金融科技"
-    ],
-    "context": "随着生成式 AI 与前沿算力演进，各国央行开始把防伪与后量子密码安全纳入下一代货币基础设施的前瞻研究。",
-    "contentHtml": "<p>据 Crypto India 消息，瑞士国家银行正在探索「央行量子货币」（Central Bank Quantum Currency）方案。</p>\n<p>该研究方向旨在提前应对人工智能技术快速发展可能带来的新型货币伪造与金融防伪挑战。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-28 18:02（北京时间）</p>\n<p>JUST IN: 🇨🇭 Swiss National Bank explores &quot;Central Bank Quantum Currency&quot; to prevent counterfeiting risks from AI developments. https://t.co/ltuL5ymof5</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2137489263998722452\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2137489263998722452</a> ｜ 互动数据：21 赞 / 9 转发 / 6 书签 / 4081 浏览</p>"
   }
 ]
