@@ -1,5 +1,39 @@
 [
   {
+    "id": "aihot-20261229-bloomberg-markets-d85881ed",
+    "title": "富达 Timmer：美联储或需将利率推升至中性水平之上",
+    "originalTitle": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+    "summary": "富达全球宏观主管 Jurrien Timmer 表示，美国通胀已多年高于美联储2%目标，目前似乎固化在3%左右，消费者或将继续面临较高成本。他在 Bloomberg Markets 节目中称，即使再加息两次，也可能只是将政策带至中性水平，而非具有限制性。",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2026-12-29T20:47:51.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 64,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "货币政策",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "美联储",
+      "利率",
+      "通胀",
+      "富达"
+    ],
+    "context": "若通胀在3%附近固化，市场对美联储未来利率路径的预期可能需要重新定价。",
+    "contentHtml": "<p>Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloomberg Markets,\" Timmer argues even two additional rate hikes could merely bring policy to neutral, not restrictive. (Source: Bloomberg)</p>"
+  },
+  {
     "id": "aihot-20261229-eastmoney-724-b9134640",
     "title": "国际油价29日收盘下跌",
     "originalTitle": "国际油价29日下跌",
@@ -130,6 +164,73 @@
       "快讯"
     ],
     "context": "外汇市场常规收盘数据，反映美元当日对六大主要货币普遍走强。"
+  },
+  {
+    "id": "aihot-20261229-techcrunch-ai-a118d481",
+    "title": "小鹏CEO：人形机器人有望比汽车业务更赚钱",
+    "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "author": "Kate Park",
+    "summary": "小鹏汽车创始人兼CEO何小鹏在接受TechCrunch采访时表示，公司的人形机器人业务有望在三到四年内产生超过汽车业务的利润。这是他对机器人业务盈利前景的明确预判，目前尚未公布具体财务数字。",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "source": "TechCrunch · AI",
+    "publishedAt": "2026-12-29T20:15:00.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 68,
+    "tier": "T2",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "具身智能",
+      "行业动态",
+      "模型发布",
+      "基础设施"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "小鹏",
+      "人形机器人",
+      "何小鹏"
+    ],
+    "context": "这一预判来自同时布局造车与人形机器人业务的车企掌门人，是观察具身智能商业化的一个风向信号。",
+    "contentHtml": "<p>XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</p>"
+  },
+  {
+    "id": "aihot-20261229-hacker-news-top-49215bd6",
+    "title": "一个存在 26 年的 glibc 漏洞：无需密码即可获得 root 权限",
+    "originalTitle": "A 26-year-old glibc bug that gives you root without a password",
+    "author": "MrFinch",
+    "summary": "glibc 被披露存在一个潜伏 26 年的本地提权漏洞，本地用户无需密码即可获得 root 权限。漏洞详情经 wakefield.co 研究文章披露，在 Hacker News 上引发讨论，获 117 分与 18 条评论。",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-29T20:01:30.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "安全",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "glibc",
+      "漏洞",
+      "提权",
+      "安全"
+    ],
+    "context": "glibc 是 Linux 系统广泛依赖的基础 C 库，一个存活 26 年才被披露的提权漏洞值得安全社区高度关注。",
+    "contentHtml": "<p>We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable.</p><p><a href=\"https://wakefield.co/research/glibc-local-privilege-escalation#who_is_affected\">Are you affected? ↓</a></p><p><a href=\"https://x.com/arg3t\">Yigit Colakoglu</a>, <a href=\"https://github.com/ToonKling\">Toon Kling</a>, <a href=\"https://x.com/kultekin\">Ozgun Kultekin</a>, and <a href=\"https://x.com/tahabiyikli\">Taha Biyikli</a> at Wakefield</p><h2><span>Nov 2026</span> What counts as language</h2><p>In Linux, the <code>LANGUAGE</code> env variable controls the language programs respond with while <code>OUTPUT_CHARSET</code> selects the encoding used when printing. When testing glibc recently, Wakefield agents set <code>LANGUAGE=de</code> and <code>OUTPUT_CHARSET=<span>UTF-7</span></code> on Debian 12, and ran <code>su</code> with invalid arguments.</p><pre>$ OUTPUT_CHARSET='UTF-7//...<span>02656.02657</span>...' LANGUAGE=de su -Z\n+ACU-s: Ung+APw-ltige Option -- +ACU-c\n+AA<span>56.02657.02658.02659...</span></pre><p>The pattern in line 2 came from the marker in <code>OUTPUT_CHARSET</code>. It should not have appeared in the error message.</p><p>Digging into the code, we noticed that an encoding issue inside <strong>glibc</strong> led to attacker-controlled input being used as the second parameter in <code>fprintf</code>. There was a format string vulnerability in glibc itself!</p><p>With this, it took our agents a couple of cents to write an exploit that dropped a root shell on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch.</p><h2><span>1999 → 2000</span> Environment variable handling in glibc</h2><p><code>OUTPUT_CHARSET</code> arrived in glibc in August 1999.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=c90a2db6e0c4\"><span>glibc · c90a2db6 · Aug 22 1999</span><img alt=\"commit c90a2db6, Ulrich Drepper, 22 Aug 1999. Subject: Update. ChangeLog: intl/dcgettext.c (_nl_find_msg): Rewrite to use gconv instead of iconv for glibc.\" height=\"540\" src=\"https://wakefield.co/research/glibc-lpe/r00.webp\" width=\"620\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=c90a2db6e0c4\">Full diff</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=c90a2db6e0c4\">Raw patch</a></p><p>Ulrich Drepper was switching <code>gettext</code>, the part of glibc that looks up translations, over to glibc’s own character converter, <code>gconv</code>. Halfway through <code>intl/loadmsgcat.c</code> there’s a comment explaining what to do if the machine’s locale is set up wrong.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=intl/loadmsgcat.c;hb=c90a2db6e0c4661091a9c5b1454a9beffc611e9e#l255\"><span>glibc · intl/loadmsgcat.c @ c90a2db6</span><img alt=\"The output charset should normally be determined by the locale. But sometimes the locale is not used or not correctly set up so we provide a possibility to override this. outcharset = getenv (&quot;OUTPUT_CHARSET&quot;);\" height=\"165\" src=\"https://wakefield.co/research/glibc-lpe/r01.webp\" width=\"860\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=c90a2db6e0c4661091a9c5b1454a9beffc611e9e\">Commit</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=c90a2db6e0c4661091a9c5b1454a9beffc611e9e\">Full diff</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=c90a2db6e0c4661091a9c5b1454a9beffc611e9e\">Raw patch</a></p><p>glibc's <code>gettext</code> looks up the message, then converts the translation to the character set your terminal uses. <code>OUTPUT_CHARSET</code> overrides that last step.</p><p>Drepper had added a check for <code>LANGUAGE</code> a year earlier, but there’s no equivalent here. Even in a setuid program, glibc just called <code>getenv()</code>. This is the commit the glibc team points to in the <a href=\"https://www.openwall.com/lists/oss-security/2026/12/08/8\">advisory</a>.</p><p>That omission let us choose the encoding of a root process’s error messages.</p><p>There was a second chance to catch it. On September 26, 2000, glibc got a list of environment variables to remove before starting a setuid program.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=sysdeps/generic/unsecvars.h;hb=74955460c5#l8\"><span>glibc · sysdeps/generic/unsecvars.h @ 74955460 · Sep 26 2000</span><img alt=\"Environment variable to be removed for SUID programs: GCONV_PATH, LOCALDOMAIN, LOCPATH, MALLOC_TRACE, NLSPATH, RESOLV_HOST_CONF RES_OPTIONS, TMPDIR, TZDIR\" height=\"197\" src=\"https://wakefield.co/research/glibc-lpe/r02.webp\" width=\"600\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=74955460c5\">Commit</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=74955460c5\">Full diff</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=74955460c5\">Raw patch</a></p><p><code>OUTPUT_CHARSET</code> wasn’t on the list either. It had been around for over a year when glibc 2.2 shipped on November 9, 2000, with the new <span>UTF-7</span> converter.</p><p>In glibc 2.44, the same list has 34 names, each now ending in <code>\\0</code> instead of being separated by commas.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=sysdeps/generic/unsecvars.h;hb=refs/tags/glibc-2.44#l7\"><span>glibc · sysdeps/generic/unsecvars.h @ glibc-2.44</span><img alt=\"the 34-entry UNSECURE_ENVVARS list in glibc 2.44, from GCONV_PATH to TZDIR, without OUTPUT_CHARSET\" height=\"645\" src=\"https://wakefield.co/research/glibc-lpe/r03.webp\" width=\"640\"></a></p><p>Still no <code>OUTPUT_CHARSET</code>.</p><h2><span>Sep 2000</span> <span>UTF-7</span> and null termination</h2><p><span>UTF-7</span> was a workaround for mail systems that could only handle 7-bit ASCII. Bruno Haible added it to glibc in September 2000. Here’s his list of characters that get through unchanged.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=iconvdata/utf-7.c;hb=f6ad47269a#l43\"><span>glibc · iconvdata/utf-7.c @ f6ad4726 · Sep 2000</span><img alt=\"The set of direct characters: A-Z a-z 0-9 ' ( ) , - . / : ? space tab lf cr\" height=\"264\" src=\"https://wakefield.co/research/glibc-lpe/r04.webp\" width=\"620\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=f6ad47269a\">Commit</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=f6ad47269a\">Full diff</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=f6ad47269a\">Raw patch</a></p><p>Most other characters are written in Base64. Here’s the same <code>su</code> error in English and German on Debian 12. For comparison, we also converted “Ungültige Option” to <span>UTF-7</span> with <code>iconv</code>.</p><figure>\n<p><span>Debian 12</span><span>Message encoding</span></p>\n<p><i>01</i> Start with an invalid option</p><pre><b><u>$</u> /usr/bin/su -Z</b>\n/usr/bin/su: invalid option -- 'Z'\nTry 'su --help' for more information.</pre>\n<p><i>02</i> Switch to German</p><pre><b><u>$</u> LANGUAGE=de /usr/bin/su -Z</b>\n/usr/bin/su: Ung<mark>ü</mark>ltige Option -- Z\nTry 'su --help' for more information.</pre>\n<p><i>03</i> Convert just the phrase to <span>UTF-7</span></p><pre><b><u>$</u> echo 'Ungültige Option' | iconv -f UTF-8 -t UTF-7</b>\nUng<mark>+APw-</mark>ltige Option</pre>\n<p>What su printed in our <span>UTF-7</span> test</p><pre>+ACU-s: Ung<mark>+APw-</mark>ltige Option -- +ACU-c\n+AA<em>56.02657.02658.02659...</em></pre>\n</figure><p>The <code>+APw-</code> is just how <span>UTF-7</span> writes <code>ü</code>.</p><p>Now look at the second line. The message should have ended before it. Instead there’s a <code>+AA</code>, followed by a run of numbers. That’s the marker from <code>OUTPUT_CHARSET</code>, and <code>su</code> is printing it back to us.</p><p>The <code>+AA</code> is what’s left of the null terminator. <code>gettext</code> converts it along with the rest of the message. glibc’s <span>UTF-7</span> converter doesn’t pass a null byte through, so it writes it in Base64, just as it did with <code>ü</code>. Base64 turns every six bits into one letter, and six zero bits make an <code>A</code>. The null character is 16 zero bits: two <code>A</code>s, with four bits left over.</p><p>That leaves three printable characters where the message should end. <code>printf</code> doesn’t stop at them. It prints <code>+AA</code>, then keeps going into the next bytes in memory, which hold the marker.</p><p>On its own, this is an out-of-bounds read: <code>su</code> prints whatever happens to follow the message in memory.</p><h2><span>2020</span> Changes introduced in 2020</h2><p>That left the question of why the marker was sitting right after the message. And if all the code so far had shipped by 2000, why did the same test fail on CentOS 7 and Amazon Linux 2, which are far newer than that?</p><p>The answer to both turned out to be in two commits from 2020. The first, from July, fixed an old <code>iconv</code> bug. In it, Arjun Shankar rewrote the parser for character set names. The new parser made a temporary copy of the name on the heap.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=91927b7c76\"><span>glibc · 91927b7c · Jul 2020 · glibc 2.32</span><img alt=\"Rewrite iconv option parsing [BZ #19519]\" height=\"472\" src=\"https://wakefield.co/research/glibc-lpe/r05.webp\" width=\"950\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=91927b7c76\">Full diff</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=91927b7c76\">Raw patch</a></p><p>Two months later, a separate fix taught <code>gettext</code> to use that parser for <code>OUTPUT_CHARSET</code>. People wanted options like <code><span>UTF-8</span>//TRANSLIT</code> to work.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=7d4ec75e11\"><span>glibc · 7d4ec75e · Sep 2020 · glibc 2.33</span><img alt=\"intl: Handle translation output codesets with suffixes [BZ #26383]\" height=\"636\" src=\"https://wakefield.co/research/glibc-lpe/r06.webp\" width=\"950\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=7d4ec75e11\">Full diff</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=7d4ec75e11\">Raw patch</a></p><p>Neither bug report was about translations running past the end of a buffer. But in our tests the translated message sometimes ended up in memory the parser had just used. That’s why the marker, which was part of the character set name, turned up in an error about an invalid option.</p><h2><span>Nov 2026</span> Local privilege escalation</h2><p>The marker showed that the error message extended past the end of the translation into bytes we controlled. That mattered because <code>getopt</code> passed the translated string as the second argument to <code>fprintf</code>: the format string.</p><p>Iván Arce described a related bug on Bugtraq in September 2000. In his report, users could supply the translation catalog themselves. By the time the report appeared, glibc had already tightened catalog loading through <code>catopen</code>.</p><p><a href=\"https://lwn.net/2000/0907/a/locale.php3\"><span>Bugtraq · CORE-090400 · Sep 4 2000</span><img alt=\"By building and installing a custom messages database an attacker can control the output of the message retrieval functions that get feed to the printf(3) functions ... execute arbitrary code as a privileged user (root) using almost any SUID program\" height=\"214\" src=\"https://wakefield.co/research/glibc-lpe/r07.webp\" width=\"910\"></a></p><p>Our translation came straight from Debian’s package. The conversion left it unterminated, and <code>fprintf</code> read past its end. About two hours into the investigation, we had a root shell on Debian 12, before <code>su</code> ever asked for a password.</p><p>That left us with a broader question: how much of this depended on Debian? Our agents <a href=\"https://wakefield.co/research/glibc-local-privilege-escalation#who_is_affected\">tested the same bug across several distributions</a>.</p><h2><span>Dec 8, 2026</span> Patching glibc</h2><p>We sent our report to the glibc security team on November 11, along with a patch for every supported glibc branch.</p><p>There were several places the bug could have been fixed. We chose the earliest one: a setuid program should never have accepted <code>OUTPUT_CHARSET</code> from the user in the first place. That also meant leaving the <span>UTF-7</span> converter alone.</p><p>The patch makes two changes. First, it adds <code>OUTPUT_CHARSET</code> to the list of variables the loader removes before a setuid program starts. This is the list from September 2000.</p><p><b>01</b> <strong>At startup</strong> <span>sysdeps/generic/unsecvars.h</span></p><pre>  \"NIS_PATH\\0\"\n  \"NLSPATH\\0\"\n<span>+ \"OUTPUT_CHARSET\\0\"</span>\n  \"RESOLV_HOST_CONF\\0\"\n  \"RES_OPTIONS\\0\"</pre><p><b>Added to the list</b> The program starts without the override.</p><p>That only covers the environment at startup. A program can set the variable again while it runs, so the second change makes <code>gettext</code> ignore <code>OUTPUT_CHARSET</code> whenever the program is in secure mode.</p><p><b>02</b> <strong>At lookup</strong> <span>intl/dcigettext.c</span></p><pre><span>- getenv (\"OUTPUT_CHARSET\")</span>\n<span>+ __libc_secure_getenv (\"OUTPUT_CHARSET\")</span></pre><p><b>Ordinary execution</b> Value if set <br><b>Secure execution</b> NULL</p><p>Our German error message still reads “Ungültige Option”.</p><p>After reviewing the patch, the glibc team worked with the distributions to release it on December 8.</p><p>You can <a href=\"https://github.com/bminor/glibc/commit/360590d3b2339f1418e82806c334a3dffc7313e7\">read the full patch on GitHub</a>. The original commit is below.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2\"><span>glibc · 360590d3 · Dec 8 2026</span><img alt=\"diff: getenv (&quot;OUTPUT_CHARSET&quot;) becomes __libc_secure_getenv (&quot;OUTPUT_CHARSET&quot;), and OUTPUT_CHARSET is added to unsecvars.h\" height=\"612\" src=\"https://wakefield.co/research/glibc-lpe/r08.webp\" width=\"740\"></a></p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=360590d3b2\">Commit</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=360590d3b2\">Raw patch</a></p><h2><span>1998 → 2026</span> Prior research</h2><p>On May 19, 1998, Drepper checked in a patch that changed how <code>gettext</code> handled <code>LANGUAGE</code>.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=3081378bb2\">glibc · ChangeLog · May 19, 1998</a></p><pre>* intl/dcgettext.c: In SUID binaries don't let language part of\n  locale value contain path elements.</pre><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=3081378bb2\"><span>glibc · ChangeLog · May 19, 1998</span><img alt=\"Ulrich Drepper’s commit and the May 19 ChangeLog entry\" height=\"518\" src=\"https://wakefield.co/research/glibc-lpe/r09.webp\" width=\"820\"></a></p><p>You could give <code>gettext</code> a list of languages in order of preference. If a setuid program came across a language name with a slash in it, it would now skip that entry and try the next one.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=intl/dcgettext.c;h=777dd31d04ae8636d841f7ea45fb6e1567917f46;hb=3081378bb2#l368\">intl/dcgettext.c · 3081378bb2 · May 19, 1998</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=3081378bb2\">Commit</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=3081378bb2\">Full diff · 28 files</a>   ·   <a href=\"https://sourceware.org/git/?p=glibc.git;a=commitdiff_plain;h=3081378bb2\">Raw patch</a></p><pre>@@ -343,6 +364,15 @@ DCGETTEXT (domainname, msgid, category)\n      while (categoryvalue[0] != '\\0' &amp;&amp; categoryvalue[0] != ':')\n        *cp++ = *categoryvalue++;\n      *cp = '\\0';\n<span>+</span>\n<span>+     /* When this is a SUID binary we must not allow accessing files</span>\n<span>+        outside the dedicated directories.  */</span>\n<span>+     if (ENABLE_SECURE</span>\n<span>+         &amp;&amp; (memchr (single_locale, '/',</span>\n<span>+             _nl_find_language (single_locale) - single_locale)</span>\n<span>+         != NULL))</span>\n<span>+       /* Ingore this entry.  */</span>\n<span>+       continue;</span>\n    }\n \n       /* If the current locale value is C (or POSIX) we don't load a</pre><p>We also checked older glibc patches and security reports to see if anyone else had noticed the problem. In 2022, glibc added the IMAP variant of <span>UTF-7</span>. It had the same problem with the end of the message.</p><p>In 2023, Qualys published Looney Tunables, another way to get root through an environment variable that reached setuid programs.</p><p><a href=\"https://www.qualys.com/2023/10/03/cve-2023-4911/looney-tunables-local-privilege-escalation-glibc-ld-so.txt\"><span>Qualys · CVE-2023-4911 · Oct 3 2023</span><img alt=\"Qualys advisory for Looney Tunables, CVE-2023-4911\" height=\"290\" src=\"https://wakefield.co/research/glibc-lpe/r10.webp\" width=\"980\"></a></p><p>Then in 2024 Charles Fol found an overflow in glibc’s ISO-2022-CN-EXT converter. His write-up caught our eye because it mentioned <code>pkexec</code>, a setuid program we’d been looking at too.</p><p><a href=\"https://www.ambionics.io/blog/iconv-cve-2024-2961-p1\"><span>Lexfo · iconv CVE-2024-2961 · Apr 2024</span><img alt=\"Another interesting target was pkexec, a setuid binary present in many linux distros. The binary lets you pick the charset for every message it outputs, by setting the CHARSET environment variable.\" height=\"178\" src=\"https://wakefield.co/research/glibc-lpe/r11.webp\" width=\"1200\"></a></p><p>Someone on Hacker News asked about setuid programs. A glibc maintainer pointed out that no locale used that encoding.</p><p><a href=\"https://news.ycombinator.com/item?id=40103188\"><span>Hacker News · Apr 21 2024</span><img alt=\"The charset in question does not have a locale associated with it (it's not even ASCII-transparent), so I don't think it's usable in a local context together with SUID/SGID/AT_SECURE programs.\" height=\"97\" src=\"https://wakefield.co/research/glibc-lpe/r12.webp\" width=\"1200\"></a></p><p>But the point of <code>OUTPUT_CHARSET</code> is to let you override the locale’s choice.</p><p>The closest match we found was in a February 2026 discussion on oss-security about the environment <code>telnetd</code> passed to <code>login</code>. Justin Swartz had already spotted the connection between <code>LANGUAGE</code>, <code>OUTPUT_CHARSET</code> and <code>iconv</code>.</p><p><a href=\"https://www.openwall.com/lists/oss-security/2026/02/24/1\"><span>oss-security · Feb 24 2026</span><img alt=\"by injecting OUTPUT_CHARSET and LANGUAGE, an attacker can persuade gettext that a character set conversion is necessary. This forces gettext to call libc's iconv_open(), and because AT_SECURE is 0, iconv_open() will use an injected GCONV_PATH\" height=\"190\" src=\"https://wakefield.co/research/glibc-lpe/r13.webp\" width=\"1200\"></a></p><p>The bit that mattered for his example was “because AT_SECURE is 0.” In our tests it was 1. glibc had already removed <code>GCONV_PATH</code>, but we could still see <code>OUTPUT_CHARSET</code> in the environment.</p><p>In October 2026, just a month before we reported our bug, glibc published an advisory about paths in <code>LANGUAGE</code>. It explained why this particular bug didn’t affect setuid programs.</p><p><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=advisories/GLIBC-SA-2026-0025;hb=HEAD\"><span>glibc · GLIBC-SA-2026-0025</span><img alt=\"GLIBC-SA-2026-0025: accept LANGUAGE environment variable entries that contain '/' ... unless the program is setuid or setgid (AT_SECURE)\" height=\"245\" src=\"https://wakefield.co/research/glibc-lpe/r14.webp\" width=\"700\"></a></p><p>The check it described was the one Drepper added in 1998.</p><p>When we wrote about <a href=\"https://sshhole.com/\">*sshole</a>, we started with an asterisk Bill Joy put in a password file in 1980. Our favourite part of the job is digging through old commits to see what people were trying to fix. In this case, the 1999 commit that read <code>OUTPUT_CHARSET</code> unchecked and the 2020 parser rewrite were 21 years apart. Each made sense on its own.</p><h2><span>Interactive demonstration</span> String termination</h2><p>Switch to <span>UTF-8</span> and see where <code>printf</code> stops.</p><p>OUTPUT_CHARSET</p><p>What printf reads, as root</p><p>We left out about 16 KB of padding.</p><h2>Affected Linux distributions</h2><p>The attack works when all of these are true:</p><ul>\n<li>The system uses glibc. Debian, Ubuntu, RHEL, Fedora, Amazon Linux, SUSE and Arch all do.</li>\n<li>The glibc version has the two changes the attack relies on, from glibc 2.32 and 2.33. RHEL 8 and Debian 11 have them as backports. Every currently supported distribution we tested has them.</li>\n<li>Translations for at least one language are installed. Desktop installs have them, and so do many servers.</li>\n</ul><p>We got root on the systems below. Unless otherwise noted, we used official images with their default settings.</p><table>\n<thead><tr><th>System</th><th>Program</th><th>Tries until root</th></tr></thead>\n<tbody>\n<tr><td>Debian 12</td><td><code>su</code></td><td>About 1 in 2</td></tr>\n<tr><td>Debian 11</td><td><code>chfn</code></td><td>About 1 in 9</td></tr>\n<tr><td>Debian 13, with any non-C locale</td><td><code>su</code></td><td>About 1 in 13</td></tr>\n<tr><td>Ubuntu 20.04 desktop</td><td><code>chfn</code></td><td>About 1 in 5</td></tr>\n<tr><td>Ubuntu 22.04 desktop</td><td><code>sudo</code></td><td>About 1 in 2</td></tr>\n<tr><td>Ubuntu 24.04 and 26.04 desktop</td><td><code>su</code></td><td>About 1 in 170 to 260, a few seconds</td></tr>\n<tr><td>Amazon Linux 2023</td><td><code>su</code>, <code>umount</code></td><td>About 1 in 2 in a container, 1 in 150 to 500 on a real VM</td></tr>\n<tr><td>RHEL 8 family, English install</td><td><code>su</code></td><td>About 1 in 2</td></tr>\n<tr><td>RHEL 9 family, English install</td><td><code>umount</code></td><td>About 1 in 2 in a container, about 1 in 1,500 on a real VM</td></tr>\n<tr><td>Fedora 45 Workstation</td><td><code>su</code>, <code>passwd</code></td><td>About 1 in 25</td></tr>\n<tr><td>Arch</td><td><code>su</code>, <code>passwd</code></td><td>About 1 in 35</td></tr>\n<tr><td>openSUSE Leap 15.6, with <code>glibc-lang</code></td><td><code>su</code></td><td>About 1 in 20</td></tr>\n</tbody></table><p>A failed try just crashes the program, and the attacker runs it again. On Ubuntu each try takes tens of milliseconds, so even 1 in 250 means root within seconds. The slowest case, RHEL 9 on a real VM, takes about half an hour on average.</p><p>On RHEL and its rebuilds, glibc's own translations aren't needed. <code>su</code> and <code>umount</code> ship their own, inside the signed util-linux package, and that's enough.</p><p><strong>Not affected:</strong></p><ul>\n<li>Alpine and other musl-based systems. (After <a href=\"https://sshhole.com/\">*sshole</a>, we figured Alpine deserved a break.)</li>\n<li>Ubuntu server and cloud images, unless someone installed a language pack.</li>\n<li>Most container images, which strip translations. One exception we found in our lab: the official <code>postgres</code> and <code>postgis</code> Docker images install them. There, the database user, or anyone who can run <code>COPY ... TO PROGRAM</code> from SQL, becomes root inside the container.</li>\n<li>Amazon Linux 2 and CentOS 7, whose glibc versions are too old for our technique. Amazon still ships the fix for Amazon Linux 2, and you should install it.</li>\n</ul><h2>Mitigation</h2><p><strong>Update glibc</strong> using your distribution’s package manager. The fix was released on December 8, 2026.</p><h2>Also see:</h2><ul>\n<li><a href=\"https://sshhole.com/\">Our earlier research: OpenSSH password bypass on musl Linux</a></li>\n<li><a href=\"https://sourceware.org/git/?p=glibc.git;a=blob;f=advisories/GLIBC-SA-2026-0033;hb=HEAD\">glibc advisory GLIBC-SA-2026-0033</a></li>\n<li><a href=\"https://sourceware.org/git/?p=glibc.git;a=commit;h=360590d3b2339f1418e82806c334a3dffc7313e7\">The fix: intl: Ignore OUTPUT_CHARSET in AT_SECURE programs</a></li>\n<li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/08/8\">Announcement on oss-security</a></li>\n<li><a href=\"https://github.com/bminor/glibc/commit/360590d3b2339f1418e82806c334a3dffc7313e7\">Browse the two files changed by the patch on GitHub</a></li>\n</ul><p>For questions about the research, <a href=\"https://signal.me/#eu/Bahm1vIx9On-spFJGkPJceaYcprfYCmPDbw4y_rcSCmRbNuVXuJI4bRh4uMc7ey1\">message us on Signal</a>.</p>"
   },
   {
     "id": "aihot-20261229-eastmoney-724-92bafc3d",
@@ -1224,6 +1325,41 @@
     ],
     "context": "抵制以改用MITNC许可协议的方式集中体现，上万仓库的参与规模显示开发者社区与头部AI公司的矛盾正在公开化。",
     "contentHtml": "<p>据第三方统计，截至12月28日，全球知名代码托管平台上已有超过1.7万个公开代码仓库采用MITNC许可协议，美国人工智能公司Anthropic及其研发的大模型Claude近期遭到全球开发者社区抵制。（央视新闻）</p>"
+  },
+  {
+    "id": "aihot-20261229-aws-ml-ee89f2f0",
+    "title": "AWS 解析 Reuse Layer 架构：AI 工程师离场后哪些成果能持续沉淀复用",
+    "originalTitle": "Reuse Layer: What compounds when AI engineers leave the room",
+    "author": "Sabine Khan",
+    "summary": "AWS 在机器学习博客阐述 Reuse Layer 架构，核心是一个治理型目录，按意图摄取、富化并呈现经过验证的构建模块。它针对前置部署 AI 工程师轮换离场时，其调优的提示词、流水线与评审成果随之流失的问题，让工程师和 AI 代理都能找到、信任并复用已有资产。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+    "source": "AWS Machine Learning Blog",
+    "publishedAt": "2026-12-29T16:52:04.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "企业AI",
+      "基础设施",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "AWS",
+      "工程实践",
+      "架构设计",
+      "AI资产复用"
+    ],
+    "context": "AI 工程师经验资产随人员流动流失是行业普遍痛点，此文给出了可参考的资产治理架构设计。",
+    "contentHtml": "<p>Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days. The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, not only the one who did the work. In practice, when engineers rotate off, most of what they learned leaves with them. The next team rebuilds a frontend, authentication, an API layer, an agent runtime, memory, observability, and a security review before writing a single line of business logic. Not because a reusable starting point didn’t exist, but because they couldn’t find it, verify it was security-reviewed, or confirm it fit their use case. AI coding agents didn’t help either. They generate code without security review or cross-project consistency. In a recent post, <a href=\"https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/\">Accelerating generative AI delivery with reusable assets</a>, we introduced a catalog of 23 open source building blocks that have helped companies like DoorDash and Ricoh compress delivery timelines from months to weeks. This post lays out the architecture we built, the AWS services we chose and why, and lessons learned so you can build a Reuse Layer for your own organization.</p><p>The question isn’t whether to build AI reusable assets. It’s whether you have a system that makes them compound. How do you surface the right asset by intent, not keyword? How do you know builders are reusing what exists? How do you measure whether reuse is driving revenue? We built what we call a Reuse Layer: a governed system that ingests assets from wherever they’re built, enriches them with trust metadata like security-review status, summaries, and usage history, and makes them discoverable by intent for both human engineers and AI agents. With this approach, we can manage over 100 assets across our catalog, measure and maintain a high reuse rate, and trace the revenue influenced by each reusable asset back to the engagements that used it. Our AI-native discovery and recommendation system matches customer opportunities to the right asset with high accuracy, scored by comparing recommendations against actual assets selected by engineers. Each engagement builds on the last instead of repeating it.</p><h2>How to build a Reuse Layer: the architecture</h2><p>The Reuse Layer we built is a governed catalog and discovery system. It ingests assets from wherever they’re built and enriches them with trust metadata, such as security-review status, summaries, and usage history. It makes assets discoverable by intent and recommends the right asset for a given use case, while enforcing access control throughout.</p><p>With <a href=\"https://aws.amazon.com/servicecatalog/\">AWS Service Catalog</a>, you can govern and share approved Infrastructure as Code products, and it works well when your reusable assets are products that you provision. A Reuse Layer addresses a broader set of assets, including agent frameworks, prompt libraries, and evaluation datasets, and adds discovery by intent, trust metadata, and access for AI agents. You can still use AWS Service Catalog to provision the IaC assets that your Reuse Layer recommends.</p><p>The architecture has four layers, each with a distinct job. Authorization is enforced in the API, not by a model.</p><p>The following diagram shows the Reuse Layer architecture as a left-to-right flow across four layers, with a feedback loop that returns usage data to the catalog.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-1-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-1-1.png\" alt=\"Architecture diagram of the Reuse Layer: four layers (Sources and ingestion, Intelligence, Discovery and recommendation, Access and consumption) flow left to right, with a dashed usage and outcomes feedback path from Access and consumption back to Intelligence.\" width=\"800\"></a></p><p>Figure 1: The Reuse Layer architecture</p><p>In the diagram, assets move from left to right through four layers. In the Sources and Ingestion layer, repositories, code artifacts, and registries flow through an Ingestion Pipeline into a Metadata store. In the Intelligence layer, the catalog adds summarization, embeddings and vectors, and classification and tagging. In the Discovery and Recommendation layer, hybrid retrieval combines BM25 keyword search, approximate nearest neighbor (ANN) search, and filters. Ranking and scoring then weigh relevance, freshness, and security, and asset understanding lets builders examine a recommendation in detail. In the Access and Consumption layer, a Catalog UI, an API, Model Context Protocol (MCP) servers, and agent skills pass through an authorization step before they serve engineers, reviewers, and AI agents. A dashed Feedback Path returns usage, outcome, and adoption data from the Access and Consumption layer to classification and tagging.</p><h3>Sources, ingestion, and the metadata foundation</h3><p>The system ingests assets from internal and external open source repositories. The system ingests additional metadata from CRMs, wikis, internal catalogs, Sales Playbooks, customer references and engagements to provide full context to both builders and agents. A scheduled Ingestion Pipeline using Amazon EventBridge, AWS Step Functions, and AWS Lambda pulls from each source, normalizes records, and lands them in the catalog. Ingestion should be lightweight and decoupled, so a slow source doesn’t block the rest.</p><p>The Metadata Foundation uses polyglot storage. Amazon DynamoDB holds core asset records with flexible schemas. Amazon Simple Storage Service (Amazon S3) holds larger artifacts, such as readmes, diagrams, and deployment packages. Amazon OpenSearch Service handles faceted queries over asset metadata. Event-driven enrichment using Amazon Simple Queue Service (Amazon SQS) and Lambda handles scoring and summarization asynchronously, so writes are not blocked on a model call.</p><h3>Intelligence layer</h3><p>This layer makes the catalog understand what it holds. It has three jobs:</p><h4>Summarization</h4><p>Amazon Bedrock generates natural-language summaries through multi-pass processing: file level to module level to asset level, with structured metadata extraction covering tech stacks, design patterns, and dependency graphs alongside prose summaries.</p><h4>Semantic embeddings</h4><p>Foundation model embeddings go into a Vector Store (Amazon Bedrock Knowledge Bases, Amazon OpenSearch Serverless, or Amazon Aurora pgvector). This makes assets findable by intent, such as “a conversational agent with memory and a secure frontend,” not only by keyword. With chunk-level embeddings and hierarchical retrieval, you can find the right asset and then the right part of it.</p><h4>Classification</h4><p>Automated tagging assigns assets to taxonomies by domain, pattern, and maturity. Amazon Comprehend handles entity extraction. Amazon Bedrock-powered classifiers cover domain-specific taxonomies.</p><p>All three feed back into the metadata layer, enriching records continuously.</p><p>Model availability and AWS Region support vary. Before you choose models for summarization, embeddings, and classification, check the Amazon Bedrock documentation to confirm which models are available in your Region.</p><h3>Discovery and recommendation, including asset understanding and detailed examination</h3><p>This layer answers the question every builder has: “What’s the best validated starting point for the thing I’m about to build?”</p><p>The following diagram shows the AWS services that power intent-based asset discovery.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-2-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-2-1.png\" alt=\"Discovery engine architecture: clients authenticate through Amazon Cognito to Amazon API Gateway and AWS Lambda, which reach an Amazon Bedrock AgentCore tier running an Advisor Agent that calls search tools backed by Amazon Kendra and Amazon Bedrock Knowledge Bases, fed by an ingestion pipeline of Amazon S3, Amazon EventBridge, AWS Lambda, and Amazon DynamoDB.\" width=\"800\"></a></p><p>Figure 2: Building the discovery engine: AWS services that power intent-based asset discovery</p><p>In the diagram, clients (a web app, CLI, IDE, MCP, and chat) authenticate through Amazon Cognito and reach Amazon API Gateway and AWS Lambda. Requests then reach an AgentCore intelligence and discovery tier. In this tier, an Advisor Agent built with Strands Agents runs on AgentCore runtime. The agent works with AgentCore memory, Amazon Bedrock Guardrails, and Amazon Bedrock model inference, specifically Anthropic’s Claude Sonnet and Amazon Nova Lite. It also calls agent tools for asset search, knowledge base search, document search, marketplace, and MCP. AgentCore runtime and AgentCore memory are capabilities of Amazon Bedrock AgentCore. The tools query Amazon Kendra for lexical search and Amazon Bedrock Knowledge Bases for semantic retrieval, which uses Amazon Titan Text Embeddings V2. Both draw on an ingestion and enrichment pipeline. In that pipeline, sources land in Amazon S3, Amazon EventBridge triggers a Lambda function that enriches and summarizes each asset, and the results land in Amazon DynamoDB as asset metadata.</p><h4>Retrieval</h4><p>Hybrid retrieval combines lexical search, semantic vector search, and structured filters. In the architecture in Figure 2, Amazon Bedrock Knowledge Bases provides hybrid retrieval, combining lexical and semantic search natively. If you prefer to manage your own search index, you can use BM25 keyword search and approximate nearest neighbor (ANN) search in Amazon OpenSearch Service instead. Amazon Bedrock runs two parallel searches on your query and merges their results based on score and ranking before sending the top chunks to the model.</p><h4>Ranking</h4><p>A Scoring Function combines semantic relevance, freshness, security posture, reuse count, and outcome data. Start with weighted scoring and evolve toward learned-to-rank Amazon Personalize or Amazon SageMaker as usage data accumulates. Ranking should be transparent because builders need to understand why the Reuse Layer recommended an asset.</p><h4>Recommendation</h4><p>The system proactively recommends assets when a builder starts an engagement, or a coding agent begins scaffolding. An Advisor Agent, built with Strands Agents and running on AgentCore runtime, orchestrates a multi-step workflow. It parses intent, retrieves candidates, compares them against requirements, and returns a ranked shortlist with explanations.</p><h4>Asset understanding and detailed examination</h4><p>A recommendation is only useful if the builder can interrogate what’s being recommended. This means a system that reads an entire codebase and its project artifacts, builds a structured index, and answers natural-language questions grounded in actual code. It handles multi-file reasoning, detects drift between documentation and actual implementation, and serves both technical and non-technical users.</p><h3>Access, consumption, and the trust boundary</h3><p>A React Catalog UI (Amazon CloudFront and Amazon S3) and an API (Amazon API Gateway and Lambda) serve both people and AI agents. See Figure 3. The API enforces authorization through Amazon Cognito and SigV4. The model does not decide access.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-3-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22059-3-1.png\" alt=\"Screenshot of the intelligent advisor interface interpreting a user’s request and recommending matching reusable assets from the catalog.\" width=\"800\"></a></p><p>Figure 3: Example of an intelligent advisor that understands your needs and connects you with reusable assets. Our open source asset links: FAST and Agentic Chatbot</p><p>Three properties separate a Reuse Layer from a shared drive:</p><ol>\n        <li>The catalog is machine-readable. Agents query it the same way people browse it. If it isn’t queryable by agents, they regenerate scaffolding each time, which defeats the purpose.</li>\n        <li>Governance is baked in, not bolted on. Security-review status, test coverage, and compliance certifications are first-class metadata. A builder decides in seconds whether an asset is ready to use.</li>\n        <li>A feedback loop keeps it alive. Usage and outcomes flow back into ranking. Frequently reused assets surface first. Stale assets drop naturally. Without this, the catalog decays into a graveyard of links.</li>\n       </ol><h3>Responsible AI considerations</h3><p>The Reuse Layer uses generative AI to summarize, classify, and recommend assets, so apply responsible AI practices to those components from the start.</p><ul>\n        <li>Evaluate before you trust. Test summaries, classifications, and recommendations against a labeled sample of your own assets and repeat the evaluation when you change models or prompts.</li>\n        <li>Apply guardrails from the beginning. Use Amazon Bedrock Guardrails on the Advisor Agent’s inputs and outputs to filter harmful content and help protect sensitive information.</li>\n        <li>Keep people in the loop. Treat model-generated summaries and tags as advisory. Have a human reviewer set security-review status instead of deriving it from model output and show builders how each recommendation was ranked so they can verify it.</li>\n       </ul><h2>How the Reuse Layer works in practice</h2><p>Here is how the Reuse Layer works in practice across engagements.</p><h3>Finding the right starting point</h3><p>When one of our engineers starts a new engagement that needs a production agent with a secure frontend, authentication, memory, and tool access, they query the Reuse Layer. The discovery layer returns the best match, an asset like <a href=\"https://github.com/awslabs/fullstack-solution-template-for-agentcore\">FAST (Full Stack AgentCore Solution Template).</a> FAST is a security-reviewed baseline with a React frontend, Amazon Cognito authentication, AgentCore runtime, AgentCore memory, AgentCore Gateway (a capability of Amazon Bedrock AgentCore), and AWS Cloud Development Kit (AWS CDK) and Terraform deployment.</p><h3>Understanding before building</h3><p>The engineer starts a detailed examination of the asset. Within minutes, they query the CDK stacks, Cognito config, and Cedar policies. “How does frontend auth connect to the AgentCore Gateway?” is answered with file paths and line references. The security reviewer asks, “What IAM permissions does this template grant?” in a browser, with no terminal needed. The team understands the asset before writing custom code.</p><h3>The reuse payoff</h3><p>The engineer deploys the baseline and writes only the engagement-specific logic. Customer-specific code stays with the customer. What flows back into the catalog are improvements to the shared foundation: bug fixes, security patches, and hardened configurations that are not tied to any single customer’s data or business logic. When the next engineer on a different engagement queries the Reuse Layer, they get a template that reflects every upstream improvement, same runtime, same auth, same deployment pattern, but more proven in production. With the Reuse Layer tracking reuse and outcomes, every deployment makes the next one faster.</p><h3>The assets that compound</h3><p>The Reuse Layer’s value shows up when the same building block drives results across multiple engagements. The GenAI IDP Accelerator is one example. It provides serverless document processing with Amazon Textract OCR, Amazon Bedrock classification and extraction, and human-in-the-loop review. Five different customers built production systems on the same accelerator, each with different document types and business logic, but the same security-reviewed foundation to start with, hardened with learnings from each engagement along the way:</p><ul>\n        <li><a href=\"https://aws.amazon.com/blogs/machine-learning/how-ricoh-built-a-scalable-intelligent-document-processing-solution-on-aws/\">Ricoh</a> built a scalable intelligent document processing solution.</li>\n        <li><a href=\"https://aws.amazon.com/blogs/machine-learning/how-myriad-genetics-achieved-fast-accurate-and-cost-efficient-document-processing-using-the-aws-open-source-generative-ai-intelligent-document-processing-accelerator/\">Myriad Genetics</a> achieved fast, accurate, and cost-efficient document processing.</li>\n        <li><a href=\"https://aws.amazon.com/blogs/machine-learning/how-associa-transforms-document-classification-with-the-genai-idp-accelerator-and-amazon-bedrock/\">Associa</a> transformed document classification.</li>\n        <li><a href=\"https://aws.amazon.com/blogs/machine-learning/built-technologies-builds-an-ai-powered-document-intelligence-solution-on-aws-to-power-agents-across-real-estate-finance/\">Built Technologies</a> built an AI-powered document intelligence solution across real estate finance.</li>\n        <li><a href=\"https://aws.amazon.com/blogs/industries/how-wellrithms-achieved-30-times-faster-bill-processing-with-aws/\">WellRithms</a> achieved 30 times faster bill processing.</li>\n       </ul><p>That is one asset, five engagements having the same building blocks. Without a shared starting point, each team would have rebuilt the same document processing infrastructure independently. The same pattern repeats across our catalog with assets like FAST (Full Stack AgentCore Solution Template), Agentic Chatbot Accelerator, AgentCore Deep Research, and IRIS (Indexed Repository Intelligence System), each described earlier in this post or in detail in our related post: <a href=\"https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/\">Accelerating generative AI delivery with reusable assets</a>.</p><p>These assets are built on Amazon Bedrock AgentCore, a service to build, connect, and optimize agents at scale.</p><h2>Lessons learned</h2><p>Building the Reuse Layer for our own teams taught us three things.</p><p>First, trust metadata matters more than search quality. Builders’ first question was whether an asset had been security-reviewed and deployed in production, not how well it matched their query. Until we made security-review status, deployment history, and maintenance state visible on every asset, adoption stayed flat regardless of how good discovery was.</p><p>Second, centralizing model configuration paid off early. By abstracting model selection into configuration, we can change summarization or embedding models with a configuration change instead of a code change. When a new foundation model launches on Amazon Bedrock, we evaluate and swap it without redeploying the pipeline.</p><p>Third, AI coding agents only reuse validated assets when the catalog is exposed to them. Agents that can’t query the catalog regenerate scaffolding from scratch every time. Exposing the catalog through MCP servers with the same authorization as the API made reuse automatic instead of optional.</p><h3>How to get started</h3><p>To get started building your own reusable asset solution, we recommend building it up in the same four phases we used when building ours. Each phase delivers value on its own, so you can start small and add capability as your catalog grows.</p><ul>\n        <li><strong>Phase 1:</strong> Catalog Foundation – Get your assets into a single searchable registry with consistent metadata: what it does, who built it, last updated, security-reviewed or not. This alone was the single highest-impact change we made. Most rebuilds happened not because an asset didn’t exist, but because no one could find it.</li>\n        <li><strong>Phase 2:</strong> Intelligence and Discovery – Add summarization, embedding, hybrid retrieval, and classification. Assets become findable by intent, not only keyword. Build the ranking function so the catalog recommends, not only lists.</li>\n        <li><strong>Phase 3:</strong> Deep Understanding and Feedback – Add detailed asset examination (modeled after IRIS) and close the feedback loop by feeding usage and outcomes back into ranking. The catalog gets smarter with every engagement.</li>\n        <li><strong>Phase 4:</strong> Agent-native Consumption – Make the catalog machine-readable from ingestion to consumption. AI coding agents query, evaluate, and scaffold on validated assets programmatically through MCP servers or agent skills.</li>\n       </ul><h2>Conclusion</h2><p>Having reusable assets across an organization changes the economics of generative AI delivery. But assets alone don’t compound. They need a system that makes them discoverable, trustworthy, and measurable. A Reuse Layer provides that system: a governed catalog that ingests assets from wherever they’re built, enriches them with trust metadata, surfaces the right one by intent, and tracks whether reuse is actually driving outcomes.</p><p>With this approach, we can manage assets across our catalog, measure and maintain a high reuse rate, and trace the revenue influenced by each reusable asset back to the engagements that used it. Our AI-native discovery and recommendation system matches customer opportunities to the right asset with high accuracy, scored by comparing recommendations against actual assets selected by engineers. Each engagement builds on the last instead of repeating it.</p><p>To get started, explore the open source building blocks in our related post: <a href=\"https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/\">Accelerating generative AI delivery with reusable assets</a>.</p><p>Starting from a shared, security-reviewed foundation that both people and agents can build on lets each engagement build on the last instead of repeating it.</p><p>For expert assistance, reach out to the <a href=\"https://aws.amazon.com/ai/generative-ai/innovation-center/\">AWS Generative AI Innovation Center</a>.</p><hr><h2>About the authors</h2>"
   },
   {
     "id": "aihot-20261229-aws-ml-22f8909a",
@@ -3086,6 +3222,40 @@
     "contentHtml": "<p>开源社区分享了用原生 Rust 编写的桌面控制工具 DeskDive，定位为 OpenAI Skydive 的轻量级开源替代方案。其精简安装包体积控制在 14.8 到 19.5 MiB 之间，不依赖 Electron 等浏览器壳体也不强制要求独显，在 Linux X11 下 1080p 截屏耗时不到 6 毫秒。</p>\n<p>该工具支持通过 MCP 协议直接对接 Claude Code、Codex、OpenCode、Cursor、Antigravity 与 GitHub Copilot，也可连接本地 Ollama 或 DeepSeek 运行。设计上将安全阀放在模型之外：用户动一下鼠标或按键即可在约 11 毫秒内暂停接管，高危操作则强制停在本机弹窗确认，且支持实时语音与只看不点的屏幕标注引导模式。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GitHub_Daily（GitHubDaily） · 2026-12-29 21:30（北京时间）</p>\n<p>DeskDive 是 OpenAI Skydive 的原生 Rust 开源替代方案，单个不到 25 MiB 的独立程序，就能给任意大模型或编码 Agent 接上桌面视觉和操控能力。</p>\n<p>官方精简程序包在 14.8 到 19.5 MiB 之间，不带浏览器壳体也不强制显卡，Linux X11 下 1080p 截屏不到 6 毫秒，停止按键响应约 11 毫秒。</p>\n<p>能通过 MCP 一键接入 Claude Code、Codex、OpenCode、Cursor、Antigravity 和 GitHub Copilot 6 款工具，也能直接搭本地 Ollama 或 DeepSeek 跑。</p>\n<p>GitHub：https://t.co/7WMQhAWsRZ</p>\n<p>安全阀放在模型外面这点让人放心，动一下鼠标或按键就立刻暂停并松开键位，高危操作停在本机确认框，MCP 工具自己点不了也绕不过去。</p>\n<p>自带实时语音、屏幕标注和只看不点的引导模式，方便让 AI 先在屏幕上圈出设置位置，确认无误再决定要不要交出操作权。</p>\n<p>支持 Linux、macOS 和 Windows，没有内置数据统计上传，想在本地稳妥试水 AI 操作电脑的可以装来跑一圈。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GitHub_Daily/status/2137903995771621397\" target=\"_blank\" rel=\"noopener\">https://x.com/GitHub_Daily/status/2137903995771621397</a> ｜ 互动数据：6 赞 / 0 转发 / 10 书签 / 715 浏览</p>"
   },
   {
+    "id": "aihot-20261229-ft-markets-a49dfb3c",
+    "title": "Liberty Global 拟以7.11亿欧元向 Ardian 出售比利时子公司 Wyre 多数股权，为 Ziggo 上市铺路",
+    "originalTitle": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+    "summary": "电信集团 Liberty Global 将把比利时子公司 Wyre 的多数股权出售给法国私募股权公司 Ardian，交易金额为 7.11 亿欧元。该交易安排在 Ziggo 上市之前进行，是 Liberty Global 上市前的重要资产处置动作。",
+    "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-29T13:28:09.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 70,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "欧洲电信",
+      "并购",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "Liberty Global",
+      "Ardian",
+      "并购交易",
+      "电信"
+    ],
+    "context": "出售恰逢 Ziggo 上市前夕，反映 Liberty Global 在推进上市过程中的资产与股权结构调整。",
+    "contentHtml": "<p>Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn</p>"
+  },
+  {
     "id": "aihot-20261229-gnews-ashare-7eae2c6e",
     "title": "沪深两市2元以下个股达160只，国资委部署央企回购增持",
     "originalTitle": "沪深两市2元以下个股达160只国资委部署央企回购增持_公司新闻_财经 - 证券之星",
@@ -4888,6 +5058,40 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p><strong>OpenAI 希望员工更高效地使用其算力，以便将更多容量投入到创收之中。</strong>知情人士告诉<a href=\"https://the-decoder.com/%22https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a/%22\">《金融时报》</a>，该公司仍计划于 2027 年上半年上市。OpenAI 曾于 6 月披露，它已<a href=\"https://the-decoder.com/%22https://the-decoder.com/openai-says-going-public-is-a-complicated-set-of-tradeoffs-and-is-unsure-about-the-timing//%22\">秘密提交了 IPO 申请</a>。</p><p>\", \"</p><p>本月早些时候，OpenAI 总裁 Greg Brockman 告诉员工，营收现在将优先于用户数量。“我们最重要的业务指标将是总营收，而它同样取决于效率——我们的算力效率越高，就能把越多的算力用于创收，”他在《金融时报》看到的一份备忘录中写道。“我们将成为一家上市公司，这意味着我们的业务指标将面临越来越严格的审视，”他补充道。</p><p>\", \"</p><p>知情人士告诉《金融时报》，OpenAI 正指望专用模型、广告业务以及自研芯片来推动 2027 年的营收增长。该公司还计划通过与 Microsoft、Amazon 和 Google 等云合作伙伴扩大销售。竞争对手 Anthropic 也奉行了类似的策略。尽管 Anthropic <a href=\"https://the-decoder.com/%22https://the-decoder.com/anthropics-81-3-billion-ipo-shatters-spacexs-record-as-rising-rates-and-political-headwinds-shake-the-sector//%22\">成功完成了 IPO</a>，它同样面临着证明自身增长潜力的压力。</p><p>\", \"</p><p>一些投资者告诉《金融时报》，他们对 OpenAI 的 IPO 持怀疑态度，并在多位高管离职后质疑该公司的战略重心和领导力。OpenAI 拟定的 1.25 万亿美元估值也招致了批评。作为对比，Anthropic 的估值已从 11 月底 IPO 时的 1.5 万亿美元攀升至如今的 2.1 万亿美元，不过其间波动相当大。</p><p>\"]}</p>"
   },
   {
+    "id": "aihot-20261229-ft-markets-a5584aad",
+    "title": "The US takes a record share of private capital fundraising despite Trump turmoil",
+    "originalTitle": "US takes record share of private capital fundraising despite Trump turbulence",
+    "summary": "Funds based in the US received more than three-fifths of new private capital allocations in 2026, taking a record share. The US-centric fundraising landscape continued to hold despite market turbulence related to Trump.",
+    "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-29T11:00:02.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "macroeconomy",
+      "capital markets",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "private capital",
+      "fundraising",
+      "US market",
+      "macro"
+    ],
+    "context": "The high concentration of private capital allocation in the US market provides a key observation point for judging global capital flow trends.",
+    "contentHtml": "<p>Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026</p>"
+  },
+  {
     "id": "x-hot-20261229-2137865076858355970",
     "title": "2027 年两新政策落地：取消燃油车补贴，清洁机器人与适老化改造首次获国家级支持",
     "originalTitle": "发改委和财政部刚刚发布了关于2027年实施大规模设备更新和消费品以旧换新政策，重心从广泛刺激耐用消费品购买，转向新能源汽车替代、家庭安全与适老化改造，以及更具针对性的设备投资。",
@@ -5669,6 +5873,71 @@
     ],
     "context": "印度延续“重税+反洗钱登记、但不急于立法放开”的加密监管思路，并准备接入跨境加密资产报告框架 CARF。",
     "contentHtml": "<p>印度财政部在联邦院（Rajya Sabha）书面回复中确认，加密资产及稳定币在印度仍处于无专门全面监管框架的状态，短期内不打算单独立法。</p>\n<p>不过，交易所与服务商必须纳入反洗钱（AML/CFT）监管并在 FIU-IND 注册；印度继续坚持 30% 收益税和 1% TDS，无论境内还是海外平台交易均需纳税，申报纳税人数已从 2023-24 财年的 17.5 万增至 2025-26 财年的 69.2 万。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-29 17:41（北京时间）</p>\n<p>🚨 BREAKING: 🇮🇳 Finance Ministry says it has NO plans to introduce a comprehensive regulatory framework for crypto exchanges.</p>\n<p>In a written reply in the Rajya Sabha on December 29, the government clarified:</p>\n<p>- Crypto remains unregulated in India, including stablecoins.</p>\n<p>- Crypto exchanges and service providers are subject to AML/CFT requirements under PMLA and must register with FIU-IND.</p>\n<p>- The government defends the existing 30% tax on crypto gains and 1% TDS, citing volatility, speculative risks and transaction traceability.</p>\n<p>- The number of taxpayers reporting crypto transactions rose from 1.75 lakh in AY 2023-24 to 6.92 lakh in AY 2025-26.</p>\n<p>- Crypto income remains taxable regardless of whether transactions take place on Indian or overseas platforms.</p>\n<p>- India expects the Crypto-Asset Reporting Framework (CARF) to improve visibility into cross-border crypto transactions.</p>\n<p>The government has also confirmed that it has no separate regulatory framework for stablecoins, which remain unregulated.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2137846574353166620\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2137846574353166620</a> ｜ 互动数据：14 赞 / 1 转发 / 9 书签 / 4044 浏览</p>"
+  },
+  {
+    "id": "aihot-20261229-gnews-usstock-0d9ed05e",
+    "title": "BiyaPay研究院观察：美股普涨、芯片股回落，港股AI应用走强，本周关注美联储纪要与PMI",
+    "originalTitle": "BiyaPay研究院观察｜美股普涨、芯片股回落，港股AI应用走强，本周美联储纪要与PMI怎么看？ - 中宏网",
+    "summary": "BiyaPay研究院市场观察指出，美股普涨、芯片股回落，港股AI应用板块走强。文章聚焦本周美联储会议纪要与PMI数据的解读方向。",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMEZCU1Q4SjkySndweFU4TWpFYmVXaWZYQmtFR0NZeUdIWlFuX1FkcDFFSUViTVJrRkNuRkVsUXh0UF9mN25JcTA4THFITzhHQ0xoMFp0MTRTamZNaDhUajl3?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-29T09:39:33.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "港股",
+      "宏观经济",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "港股",
+      "美联储纪要",
+      "PMI"
+    ],
+    "context": "跨市场行情回顾叠加美联储纪要与PMI前瞻，为本周美股和港股交易提供宏观参考。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMEZCU1Q4SjkySndweFU4TWpFYmVXaWZYQmtFR0NZeUdIWlFuX1FkcDFFSUViTVJrRkNuRkVsUXh0UF9mN25JcTA4THFITzhHQ0xoMFp0MTRTamZNaDhUajl3?oc=5\" target=\"_blank\">BiyaPay研究院观察｜美股普涨、芯片股回落，港股AI应用走强，本周美联储纪要与PMI怎么看？</a>  <font color=\"#6f6f6f\">中宏网</font></p>"
+  },
+  {
+    "id": "aihot-20261229-gnews-usstock-ae32d919",
+    "title": "标普500今年有望录得连续第四年上涨，上次更长连涨为金融危机爆发前",
+    "originalTitle": "标普500今年有望录得连续第四年上涨，最近一次更长连涨为金融危机爆发前 - AASTOCKS.com",
+    "summary": "标普500指数今年有望录得连续第四个年度上涨，该指数最近一次更长的年度连涨纪录出现在金融危机爆发前。原报道未提供更多数据或分析细节。",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTW02Q3hxd3YzcXNqZGpYWVpmc0xycXdyWFI3Y0dSemFwTHk5SEV1ZHNaa09hT0hHczhlOFhCOGNIWmx5WkQzRlZzeW8xMFY4cHQzak1HcXhBMjRKQkotY1NRZUxaWk9hRE9vOE4yMWNSQk9IQTV1dlEzZGtPQ3YxbkRQOWp6Rk5HUVE?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-29T09:39:00.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "市场动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "标普500",
+      "市场行情",
+      "年度走势"
+    ],
+    "context": "年末时点回望美股年度走势，连涨年数常被投资者用作观察市场周期位置与情绪的参考指标。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQTW02Q3hxd3YzcXNqZGpYWVpmc0xycXdyWFI3Y0dSemFwTHk5SEV1ZHNaa09hT0hHczhlOFhCOGNIWmx5WkQzRlZzeW8xMFY4cHQzak1HcXhBMjRKQkotY1NRZUxaWk9hRE9vOE4yMWNSQk9IQTV1dlEzZGtPQ3YxbkRQOWp6Rk5HUVE?oc=5\" target=\"_blank\">标普500今年有望录得连续第四年上涨，最近一次更长连涨为金融危机爆发前</a>  <font color=\"#6f6f6f\">AASTOCKS.com</font></p>"
   },
   {
     "id": "aihot-20261229-the-decoder-416e1d5a",
@@ -8700,6 +8969,38 @@
     ],
     "context": "地方政府 AI 政策正从泛泛补贴转向精准押注超节点算力、长程智能体工程与 OPC 创业生态。",
     "contentHtml": "<p>博主 TigerTide 对上海市政府今日发布的《模塑申城》方案原文做了逐条拆解，该文件因量化指标激进且贴近一线工程实践，迅速在海内外 X 社区引发关注。</p>\n<p>除 2028 年 8500 亿产业规模、85% 智能体普及率与 2 万台具身机器人等硬指标外，最值得产业链留意的是三点：一是算力基建明确转向高密度液冷、HVDC 供电与超节点整柜效率；二是直接采纳 Harness、FDE、RaaS、OPC 社区等前沿工程概念；三是推出“算力和语料作价入股”，为初创团队和一人公司降低烧卡门槛。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@TigerTide1024（TigerTide · AI） · 2026-12-29 13:02（北京时间）</p>\n<p>今天上午上海市政府刚发了一份红头文件，海外 X 上不到两小时就刷屏了：攻关 10 万亿参数基础模型，到 2028 年 AI 产业规模冲 8,500 亿元人民币，落地 2 万台具身智能机器人。</p>\n<p>翻完这份《深入推进“模塑申城”加快智能经济发展实施方案》原文，先把核心硬条款理一遍：</p>\n<p>1. 2028 年量化目标：重点领域智能体普及率达到 85%，培育 100 个以上标志性智能原生产品和服务，推动 2 万台具身智能机器人实景应用，孵化 3,000 家以上 AI 企业，多款新型智能终端出货量破千万台，产业规模超 8,500 亿元人民币。</p>\n<p>2. 算力与底座：支持云边端智算芯片及近存、存算一体、光计算等前沿架构；加快标准化超节点研发，点名集成高密度液冷、高压直流供电（HVDC）和集群高速互连协议；建设面向智能体的词元（Token）工厂，培育结果即服务（RaaS）模式。</p>\n<p>3. 模型与工程：启动“攀峰”计划攻关十万亿参数基模，主攻长程推理、低精度训练、超大规模 MoE，探索持续学习、递归自我改进与世界模型；直接点名研发智能体驾驶舱（Harness）、开展前沿部署工程师（FDE）培训、建一人公司（OPC）社区。</p>\n<p>4. 场景与要素：加快 L3/L4 自动驾驶量产应用，具身数据采集明确纳入第一人称视角（Ego-Centric）和通用操作接口（UMI），并在算力券、模型券、语料券之外，推广“算力和语料作价入股”。</p>\n<p>拆开看，这份方案和过去泛泛喊口号的产业规划差别很大，三处产业链信号非常清晰：</p>\n<p>第一，硬件底座的押注方向已经定型。标准化超节点、高密度液冷、高压直流供电（HVDC）和高速互连被同时写进政策，刚好和今天上午摩尔线程发布 256 卡液冷超节点、T1000 词元工厂的时间点重合。国内算力基建已经从拼单卡参数，彻底转向拼整柜密度、供电散热和 Token 生产成本。</p>\n<p>第二，起草班子对一线工程痛点跟得极紧。Harness（智能体驾驶舱）、FDE（前沿部署工程师）、RaaS（结果即服务）、Ego-Centric 和 UMI 这些硅谷与头部 AI Lab 刚跑热半年的一线术语，原封不动进了市政府文件。这意味着后续财政补贴、算力券和标杆场景开放，会更精准地流向真正能跑通长程 Agent 和实景数据闭环的团队，套壳应用越来越难拿资源。</p>\n<p>第三，算力和语料作价入股是一步很务实的棋。大模型和具身智能创业公司现在最缺的是持续烧卡的现金流，用国资算力和高质量语料直接折股，既盘活了地方智算中心闲置产能，也给 3,000 家孵化企业和 OPC 社区留出了低门槛起跑线。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/TigerTide1024/status/2137776258465587493\" target=\"_blank\" rel=\"noopener\">https://x.com/TigerTide1024/status/2137776258465587493</a> ｜ 互动数据：12 赞 / 1 转发 / 10 书签 / 1885 浏览</p>"
+  },
+  {
+    "id": "aihot-20261229-ft-markets-f7178bd6",
+    "title": "欧洲IPO逆全球趋势，2026年发行规模缩水",
+    "originalTitle": "European IPOs buck global trend to shrink in 2026",
+    "summary": "2026年欧洲IPO市场逆全球趋势收缩，许多拟上市公司调整了发行计划。地缘政治波动以及软件、防务等关键行业的动荡，是企业改变上市安排的主要原因。",
+    "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-29T05:00:12.000Z",
+    "fetchedAt": "2026-12-29T21:01:26.540Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观",
+      "市场动态",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "欧洲IPO",
+      "资本市场",
+      "市场动态"
+    ],
+    "context": "IPO发行节奏是观察资本市场信心与融资环境的风向标，欧洲与全球走势分化值得关注。",
+    "contentHtml": "<p>Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence</p>"
   },
   {
     "id": "x-hot-20261229-2137775655228187039",
@@ -16033,304 +16334,5 @@
       "汽车行业"
     ],
     "context": "快讯完整披露三款车型指导价与动力配置，属汽车行业新品上市常规动态。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-e61e65af",
-    "title": "伊藤洋华堂回应中国总部引入中方股东",
-    "summary": "成都伊藤洋华堂方面12月28日确认，伊藤洋华堂（中国）投资有限公司已由日本株式会社伊藤洋华堂单独持股，变更为日本株式会社伊藤洋华堂与北京新辰商业集团共同持股。伊藤洋华堂中国总部引入中方股东一事至此获得官方证实。",
-    "url": "https://finance.eastmoney.com/a/202612283965844526.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T12:34:51.000Z",
-    "fetchedAt": "2026-12-28T12:55:08.401Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "消费零售",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "伊藤洋华堂",
-      "股权变更",
-      "外资零售",
-      "北京新辰商业集团"
-    ],
-    "context": "此次变更发生在伊藤洋华堂中国总部投资主体层面，是外资零售在华股权结构调整的最新动态。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-0f6cee16",
-    "title": "腾讯云推出「AI免费安全体检」计划",
-    "summary": "腾讯云宣布推出「AI免费安全体检」计划，限时向中国内地企业开放AI自主渗透测试产品「无境」的免费体检额度。针对境外网络安全需求，腾讯云还将于近期在香港上线相关免费体检活动，其他国家和地区陆续推进中。",
-    "url": "https://finance.eastmoney.com/a/202612283965845582.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T12:32:54.000Z",
-    "fetchedAt": "2026-12-28T12:55:08.401Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "AI应用",
-      "网络安全",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "腾讯云",
-      "AI安全",
-      "渗透测试",
-      "无境"
-    ],
-    "context": "AI自主渗透测试以免费额度形式开放，降低企业试用门槛，也是腾讯云拓展境内外安全市场的动作。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-f245d01c",
-    "title": "美国袭击古巴后关闭其领空 暂停商业航班通行",
-    "originalTitle": "美国袭击古巴后关闭其领空，暂停商业航班通行",
-    "summary": "美国宣布对古巴发动\"精确打击\"后，美国联邦航空管理局（FAA）随即关闭古巴领空，禁止商业航班通行。此次打击的目标是古巴的无人机和导弹项目。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsxcz5162581.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T12:31:03.000Z",
-    "fetchedAt": "2026-12-28T12:32:25.018Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国际局势",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美国",
-      "古巴",
-      "FAA",
-      "地缘政治"
-    ],
-    "context": "美国对古巴动武属重大地缘政治突发事件，对航空业运行与全球市场避险情绪的影响值得关注。",
-    "contentHtml": "<p>　　美国联邦航空管理局在美国宣布对古巴发动“精确打击”后，关闭了古巴领空，禁止商业航班通行。此次打击的目标是古巴的无人机和导弹项目。</p><p>　　在美国与古巴之间运营航班最多的美国航空公司表示，该公司周一取消了两国之间的24个航班。</p><p>　　美国航空建议当天计划飞往或离开加勒比地区及拉丁美洲的旅客，在前往机场前查询航班状态。</p><p>　　美国航空在一份声明中表示：</p><p>　　“美国航空正在密切关注美国联邦航空管理局发布的古巴领空关闭通知，并根据需要调整航班计划。我们始终将客户和员工的安全与保障放在首位。</p><p>　　“我们正在尽一切努力，尽可能降低此次领空关闭对客户造成的影响，包括迅速调整当时仍在空中的航班路线。”</p><p>　　该航空公司表示，在领空关闭时已经起飞的航班，均已调整航线，绕开关闭区域。</p><p>　　此外，美国航空还免除了旅客更改行程的费用，适用范围不仅包括往返古巴的航班，还包括飞往墨西哥图卢姆和牙买加奥乔里奥斯的航班。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李安桐 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "x-hot-20261228-2137526481798811988",
-    "title": "开源 35.9B 语音模型 Drama-3-Japanese v2 发布：支持无录音音色设计与情绪控速",
-    "originalTitle": "Aratako's Drama-3-Japanese v2 lets you design a voice without a recording, then set its pace and emotion separately.",
-    "author": "@ModelScope2022 (ModelScope)",
-    "summary": "ModelScope 推介开源权重日语语音合成模型 Drama-3-Japanese v2（35.9B 参数），支持无需录音直接通过日英文字描述设计音色，并可独立控制语速、情绪、停顿与耳语标签；其在 JKYB-Parakeet 基准上的读音准确率达 94.81%，高于 Fish Audio Drama 3 的 93.20%。",
-    "url": "https://x.com/ModelScope2022/status/2137526481798811988",
-    "source": "X",
-    "publishedAt": "2026-12-28T12:30:01.000Z",
-    "fetchedAt": "2026-12-28T14:00:39.194Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "语音合成",
-      "开源模型",
-      "内容生产"
-    ],
-    "region": [
-      "英文",
-      "AI精选"
-    ],
-    "tags": [
-      "X热帖",
-      "开源模型",
-      "语音合成",
-      "ModelScope"
-    ],
-    "context": "大参数开源 TTS 模型在可控情绪表达与零样本音色设计上持续突破，适合视频配音与有声内容创作。",
-    "contentHtml": "<p>由 Aratako 推出的 35.9B 开源权重模型 Drama-3-Japanese v2 登陆社区：无需参考音频即可用日语或英语描述直接捏出目标音色，也支持上传最多 3 段带字幕的同人录音做声音克隆。</p>\n<p>模型支持通过 [pause] 控制停顿、用 &lt;whisper&gt; 标签实现轻声耳语，并将语速与情绪解耦调节；在 JKYB-Parakeet 测试中读音准确率达到 94.81%（对比 Fish Audio Drama 3 的 93.20%），采用 Fish Audio Community License 1.0 协议。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ModelScope2022（ModelScope） · 2026-12-28 20:30（北京时间）</p>\n<p>Aratako's Drama-3-Japanese v2 lets you design a voice without a recording, then set its pace and emotion separately. This 35.9B open-weight model turns Japanese text into single-speaker speech.</p>\n<p>🤖 https://t.co/F57iF6x7T3</p>\n<p>• Write the Voice caption in Japanese or English, or clone a voice from up to 3 clips of the same speaker with transcripts.</p>\n<p>• Use [pause] for a beat or wrap a phrase in &lt;whisper&gt; tags.</p>\n<p>• On JKYB-Parakeet, reading accuracy reached 94.81% vs. 93.20% for Fish Audio Drama 3.</p>\n<p>• Fish Audio Community License 1.0 applies. Hosted services require a separate written license.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ModelScope2022/status/2137526481798811988\" target=\"_blank\" rel=\"noopener\">https://x.com/ModelScope2022/status/2137526481798811988</a> ｜ 互动数据：4 赞 / 0 转发 / 6 书签 / 722 浏览</p>"
-  },
-  {
-    "id": "aihot-20261228-the-verge-ai-5ce6d243",
-    "title": "这一年，AI 写作击碎了人们对书面世界的信任",
-    "originalTitle": "The year AI broke our faith in the written world",
-    "author": "Gaby Del Valle",
-    "summary": "The Verge 年度回顾指出，AI 生成文字已渗入同人小说网站、主流大报评论版和各类文学期刊，正在动摇读者对书面内容的信任。出版方已开始撤下作者被可信指控使用 AI 的图书，文学奖也在颁给疑似由大模型生成或辅助完成的作品。",
-    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-    "source": "The Verge · AI",
-    "publishedAt": "2026-12-28T12:30:00.000Z",
-    "fetchedAt": "2026-12-28T12:32:25.018Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "行业观察",
-      "AIGC内容",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "AI写作",
-      "出版业",
-      "文学奖项",
-      "内容信任"
-    ],
-    "context": "主流科技媒体对 AI 写作冲击出版与文学界信任基础的年度盘点，折射出内容真实性危机正在成为行业核心议题。",
-    "contentHtml": "<figure>\n\n<img alt=\"\" data-caption=\"\" data-portal-copyright=\"Image: Kristen Radtke / The Verge; Shutterstock\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100\" />\n\t<figcaption>\n\t\t</figcaption>\n</figure>\n<p class=\"wp-block-paragraph\">AI writing is everywhere: on <a href=\"https://tchotchke.substack.com/p/fanfiction-has-an-ai-problem\">fanfiction websites</a> and the <a href=\"https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/\">opinion pages of major newspapers</a>, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\"</p>\n<p class=\"wp-block-paragraph\">A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured …</p>\n<p><a href=\"https://www.theverge.com/tech/1062023/pangram-ai-writing-2026\">Read the full story at The Verge.</a></p>"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-97e475a6",
-    "title": "欧盟航空安全局建议航空公司不要在古巴领空飞行",
-    "summary": "欧盟航空安全局在其网站发布冲突区域信息公告，建议航空运营商避免在哈瓦那飞行情报区（FIR Habana，MUFH）内任何高度和飞行高度层开展飞行活动，避飞范围包括古巴领空。该公告属于空域安全官方提示，相关航线安排需据此调整。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsxcz5160222.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T12:27:44.000Z",
-    "fetchedAt": "2026-12-28T12:32:25.018Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际财经",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "欧盟航空安全局",
-      "古巴领空",
-      "航空安全",
-      "冲突区域公告"
-    ],
-    "context": "冲突区域信息公告通常在地缘安全风险上升时发布，可作为观察古巴及周边局势和航线影响的信号。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-2e0d1560",
-    "title": "美国袭击古巴引发欧洲政界反弹，法国谴责违反国际法，意大利要求停止军事行动",
-    "summary": "12月28日美国对古巴发动军事打击后，欧洲多国政要相继作出回应。法国总统马克龙谴责美国军事行动违反国际法，意大利政府要求华盛顿停止对古巴的袭击。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsxcz5159418.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T12:26:31.000Z",
-    "fetchedAt": "2026-12-28T12:32:25.018Z",
-    "score": 90,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国际政治",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美国",
-      "古巴",
-      "地缘政治",
-      "欧洲政界"
-    ],
-    "context": "美国对古巴动武引发欧洲盟友公开反对，跨大西洋分歧升温，地缘政治风险事件值得持续关注。",
-    "contentHtml": "<p>　　12月28日，美国对古巴发动军事打击后，欧洲多国政要相继作出回应。法国总统马克龙谴责美国的军事行动违反国际法，意大利政府要求华盛顿停止对古巴的袭击，德国政界则出现明显分歧。欧洲多国担忧美古冲突进一步升级，引发新的国际危机。</p><p>　　<strong><span><strong>法国政界集体谴责美国军事行动</strong></span></strong></p><p>　　马克龙周一在社交平台上发文表示，美国对古巴采取的军事行动违反了国际法，并呼吁美国保持克制。他指出，过去的经验已经表明，军事干预无法带来只有一国人民才能实现的政治变革。古巴人民有追求自由与繁荣的权利，其未来应由古巴人民自行决定。</p><p>　　包括法国前总理爱德华·菲利普、左翼政治领袖让-吕克·梅朗雄以及欧洲议会议员拉斐尔·格吕克斯曼在内的多名法国政要也对美国的军事行动表示谴责。</p><p>　　梅朗雄呼吁法国在联合国采取行动，推动停止美国对古巴的军事行动。格吕克斯曼则认为，美国此次袭击缺乏迫在眉睫的威胁和法律依据，法国及欧洲应明确予以反对。</p><p>　　<strong><span><strong>意大利要求美国停止袭击，披露美古谈判分歧</strong></span></strong></p><p>　　意大利副总理兼外交部长安东尼奥·塔亚尼表示，他已经与总理梅洛尼就古巴局势进行沟通，意大利政府要求美国停止袭击，并希望双方能够继续通过外交谈判解决争端。</p><p>　　塔亚尼同时披露，古巴在与美国的谈判中愿意就扩大美国在古巴的经济活动、释放政治犯等问题作出让步，但拒绝接受政权更迭要求，后者仍是双方谈判中的核心分歧。</p><p>　　塔亚尼还要求欧盟外交与安全政策高级代表卡拉斯将古巴局势列入下一次欧盟外长会议议程，推动欧洲形成共同立场。</p><p>　　“我们不需要另一场国际危机。”塔亚尼表示，冲突是否进一步升级，在很大程度上取决于古巴如何回应美国的军事行动。</p><p>　　<strong><span><strong>德国政界对美国军事行动存在分歧</strong></span></strong></p><p>　　德国基民盟高级议员、联盟党联邦议院党团外交政策发言人于尔根·哈特对美国的安全关切表示理解。他指出，美国总统特朗普已经宣布军事目标达成，因此有理由期待此次袭击是一次性行动，美国全面入侵古巴也并非必然。</p><p>　　德国社会民主党、绿党和左翼党则对美国提出批评。社民党外交政策发言人阿迪斯·艾哈迈托维奇指责特朗普再次奉行强权政治，强调古巴的未来只能由古巴人民决定，并呼吁德国政府及欧盟明确谴责美国的军事行动。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：龙运翔 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-54074ec3",
-    "title": "强势“AI美元”即将迎来2022年以来最佳年度表现",
-    "originalTitle": "强势的“AI 美元”即将迎来2022年以来最佳年度表现",
-    "summary": "衡量美元兑六种主要外币价值的ICE美元指数正接近2022年以来的最佳年度表现，并于12月中旬触及2025年3月以来最高水平。这轮强势美元行情被冠以“AI美元”之称。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsxec0212213.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T12:23:16.000Z",
-    "fetchedAt": "2026-12-28T12:32:25.018Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美元指数",
-      "外汇市场",
-      "强势美元",
-      "宏观"
-    ],
-    "context": "美元走势牵动全球资金流向与人民币、港股等资产估值，是年底宏观交易的核心变量。",
-    "contentHtml": "<p>　　强势美元正接近 2022 年以来的最佳年度表现。</p><p>　　衡量美元兑六种主要外币价值的 ICE 美元指数，在 12 月中旬触及 2025 年 3 月以来最高水平。该指数今年迄今已上涨约 <strong>8%</strong>，有望录得 2022 年以来最佳表现。</p><p>　　策略师对美元涨势能够持续多久存在分歧。<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/BAC.html\">美国银行</a></span><span></span>一项备受关注的基金经理调查显示，做多美元目前被视为华尔街最拥挤的交易。</p><p>　　不过，市场基本一致认为，美国对人工智能的旺盛需求推动了美元在 2026 年的上涨。</p><p>　　美元长期被视为避险资产。2025 年，美联储降息与特朗普政府贸易政策不确定性相互叠加，加之市场普遍担忧美国经济例外论正在消退，美元全年下跌超过 <strong>9%</strong>；而 2026 年的反弹正是在这一背景下出现。</p><p>　　尽管美国经济增<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/CKHUY.html\">长和</a></span><span></span>利率对美元影响最大，但<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/GS.html\">高盛</a></span><span></span>策略师莱克西・坎特上月估算，截至 10 月，AI 热潮贡献了美元 2026 年涨幅的约三分之一。</p><p>　　高盛策略师上周五在给客户的报告中写道：“美元尚未显示出停止上涨的迹象。” 虽然高盛预计，随着 AI 资本开支可能在 2028 年前后出现断崖式下降，美元将在 2027 年走弱，但他们警告称，AI 股票的短期回调可能重新强化美元的避险属性，从而暂时推高美元。</p><p>　　华尔街策略师普遍认可 AI 热潮提振了美元。德意志银行上月提出，数百亿美元涌入美国 AI 投资，可能正在改变外国投资者最初持有美元的原因。</p><p>　　德意志银行外汇主题研究主管马利卡・萨奇德瓦是越来越多美元观察人士之一。她提出 “芯片美元” 或 “AI 美元” 概念：美国对进口半导体、电力设备和关键矿产的需求，使亚洲国家 —— 尤其是韩国和中国台湾地区 —— 形成更大规模贸易顺差；这些财富随后又回流到美国资产。</p><p>　　数十年来，美国与主要石油出口国一直存在这种资本循环关系。但如今的不同之处在于，越来越多外国资本流入美国股票，而非美国国债。</p><p>　　<strong>核心要点</strong></p><ul>\n<li><strong>美元表现</strong>：ICE 美元指数年内涨约 8%，有望创 2022 年以来最佳年度表现。</li>\n<li><strong>交易拥挤度</strong>：做多美元已成为美银调查中华尔街最拥挤的交易。</li>\n<li><strong>AI 贡献</strong>：高盛估算，AI 热潮贡献了截至 10 月美元涨幅的约三分之一。</li>\n<li><strong>短期逻辑</strong>：AI 股回调可能让美元重新获得避险买盘，短期继续走强。</li>\n<li><strong>中期风险</strong>：若 AI 资本开支在 2028 年前后明显放缓，美元可能走弱。</li>\n<li><strong>“AI 美元” 机制</strong>：美国进口芯片、电力设备和关键矿产，使韩国、中国台湾等亚洲经济体积累贸易顺差，再将资金回流美国资产。</li>\n<li><strong>与石油美元的区别</strong>：过去资本循环主要流向美国国债，现在更多流向美国股票。</li>\n</ul><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-19f0e094",
-    "title": "*ST柳化披露并购计划：拟现金收购柳州东城燃气",
-    "originalTitle": "A股公司，抛并购计划！标的业绩亮眼",
-    "summary": "*ST柳化（600423）12月28日晚间披露公告，拟以支付现金方式向柳州产投元成实业投资集团有限公司购买柳州东城燃气发展有限公司。报道称此次并购标的业绩亮眼。",
-    "url": "https://finance.sina.com.cn/stock/s/2026-12-28/doc-inkfsxeh1686842.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T12:21:16.000Z",
-    "fetchedAt": "2026-12-28T12:32:25.018Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "公司动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "A股",
-      "*ST柳化",
-      "并购重组",
-      "现金收购"
-    ],
-    "context": "对处于退市风险警示状态的*ST公司而言，重大资产收购动向历来是市场关注焦点。"
   }
 ]
