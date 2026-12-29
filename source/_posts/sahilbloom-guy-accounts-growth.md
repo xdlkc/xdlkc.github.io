@@ -11,6 +11,9 @@ tags:
   - "X"
 categories:
   - 翻译
+audio: /uploads/sahilbloom-guy-accounts-growth/audio.mp3
+audio_mode: podcast
+audio_duration: "04:30"
 ---
 中文翻译｜原作者 [Sahil Bloom](https://x.com/SahilBloom)
 
