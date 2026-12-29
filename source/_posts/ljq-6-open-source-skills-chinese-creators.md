@@ -15,6 +15,9 @@ original_url: https://x.com/l_ljq94913/status/2132389476706160654
 original_title: "这 6 个开源 Skill，我愿称之为中文自媒体人的外挂"
 canonical_original: true
 cover: /uploads/ljq-6-open-source-skills-chinese-creators/cover.jpg
+audio: /uploads/ljq-6-open-source-skills-chinese-creators/audio.mp3
+audio_mode: podcast
+audio_duration: "07:38"
 ---
 ![](/uploads/ljq-6-open-source-skills-chinese-creators/cover.jpg)
 
