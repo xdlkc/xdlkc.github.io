@@ -11,6 +11,9 @@ tags:
   - "评测"
 categories:
   - 翻译
+audio: /uploads/fhinkel-testing-whether-agent-skill-helps/audio.mp3
+audio_mode: podcast
+audio_duration: "07:10"
 ---
 中文翻译｜原作者 [Franziska Hinkelmann, PhD](https://x.com/fhinkel)
 
