@@ -1,5 +1,69 @@
 [
   {
+    "id": "x-hot-20261229-2137725311781372072",
+    "title": "法庭文件曝光：OpenAI 与 Anthropic 前研究员详述内部下调安全标准经过",
+    "originalTitle": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show https://t.co/ipNeUNWW13",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社报道称，最新披露的法庭文件显示，来自 OpenAI 和 Anthropic 的前研究人员详细陈述了业内在竞争压力下试图降低 AI 安全标准的具体经过。",
+    "url": "https://x.com/Reuters/status/2137725311781372072",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:40:06.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "路透社",
+      "AI安全",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "context": "头部 AI 实验室的安全治理与内部吹哨人争议持续发酵，相关司法披露可能直接影响后续监管立法与行业合规门槛。",
+    "contentHtml": "<p>路透社援引最新公开的法庭文件指出，曾任职于 OpenAI 与 Anthropic 的前研究人员在证词中详细披露了相关机构推动放宽 AI 安全评估标准的内幕。</p>\n<p>随着前沿模型迭代速度加快，头部实验室在商业化竞速与安全红线之间的内部博弈，正越来越多地通过司法文件走向公众视野。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 09:40（北京时间）</p>\n<p>Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show https://t.co/ipNeUNWW13</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137725311781372072\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137725311781372072</a> ｜ 互动数据：8 赞 / 4 转发 / 3 书签 / 19135 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137724823216517544",
+    "title": "MiniMax M4 公布 GB300 NVL72 推理实测：单会话近 900 tok/s，开源权重即将发布",
+    "originalTitle": "MiniMax M4 on https://t.co/1r7afWDbJg",
+    "author": "@MiniMax__AI (MiniMax (official))",
+    "summary": "MiniMax 官方披露新模型 M4 在 GB300 NVL72 上的基准测试成绩：单会话吞吐约 900 tok/s/user，在 960 路高并发下仍能维持 130+ tok/s/user。官方称 M4 依托 MSA2 与 MFlashKV 专为高并发智能体负载打造，并确认下一步将发布开源权重。",
+    "url": "https://x.com/MiniMax__AI/status/2137724823216517544",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:38:09.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "国产大模型",
+      "推理性能",
+      "开源模型"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "MiniMax",
+      "推理加速",
+      "Agent",
+      "开源权重"
+    ],
+    "context": "多智能体并发调用对模型吞吐和显存 KV 缓存提出极高要求，推理速度与开源权重节奏正成为国产大模型竞争的关键筹码。",
+    "contentHtml": "<p>MiniMax 官方账号公布了 MiniMax M4 在英伟达 GB300 NVL72 集群上的推理实测数据：单用户会话速度达到约 900 tok/s，即便拉到 960 路并发，单用户吞吐依然保持在 130 tok/s 以上。</p>\n<p>官方表示该模型结合 MSA2 与 MFlashKV 技术，专门面向高并发 Agent 场景优化，并致谢 SemiAnalysis、SGLang 和 vLLM 团队协助完成评测，同时预告开源权重很快上线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MiniMax__AI（MiniMax (official)） · 2026-12-29 09:38（北京时间）</p>\n<p>MiniMax M4 on https://t.co/1r7afWDbJg</p>\n<p>~900 tok/s/user on a single session, and 130+ tok/s/user at 960 concurrent sessions on GB300 NVL72.</p>\n<p>Built for high-concurrency agentic workloads with MSA2 and MFlashKV. Thanks @SemiAnalysis_ @sgl_project @vllm_project  for the benchmark — open weights are up next.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MiniMax__AI/status/2137724823216517544\" target=\"_blank\" rel=\"noopener\">https://x.com/MiniMax__AI/status/2137724823216517544</a> ｜ 互动数据：41 赞 / 1 转发 / 3 书签 / 2656 浏览</p>"
+  },
+  {
     "id": "aihot-20261229-sina-finance-d4bc6439",
     "title": "光大期货12月29日黑色系日报：螺纹2705合约收盘2969元/吨",
     "originalTitle": "光大期货：12月29日黑色系日报",
@@ -286,6 +350,230 @@
     "context": "美国打击古巴属罕见地缘事件，机构对油市传导的评估可为短期原油风险定价提供参考。"
   },
   {
+    "id": "x-hot-20261229-2137720280189411368",
+    "title": "AI 硬件进口激增，美国商品贸易逆差创下历史新高",
+    "originalTitle": "US goods trade deficit hits a record on AI-led imports surge https://t.co/jQ1RgpZyA1",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社快讯称，受 AI 相关设备与算力基础设施进口大幅攀升推动，美国商品贸易逆差刷新历史纪录。AI 资本开支热潮正从科技股业绩直接传导至美国宏观贸易账目。",
+    "url": "https://x.com/Reuters/status/2137720280189411368",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:20:06.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美国宏观",
+      "AI基建",
+      "国际贸易"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "路透社",
+      "美国贸易逆差",
+      "AI算力",
+      "宏观经济"
+    ],
+    "context": "AI 投资不再只是股市叙事，已经大到足以改写美国单月商品贸易逆差纪录，也是观察算力资本开支强度的宏观硬指标。",
+    "contentHtml": "<p>路透社报道，最新公布的贸易数据显示，美国商品贸易逆差已创下历史新高，背后最主要的拉动项是 AI 驱动的进口激增。</p>\n<p>随着北美云厂商和科技巨头持续加码数据中心服务器、芯片及相关配套硬件采购，AI 基建周期对全球供应链和宏观贸易平衡的影响正在显现。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 09:20（北京时间）</p>\n<p>US goods trade deficit hits a record on AI-led imports surge https://t.co/jQ1RgpZyA1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137720280189411368\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137720280189411368</a> ｜ 互动数据：19 赞 / 6 转发 / 7 书签 / 23050 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137719952044126643",
+    "title": "马斯克回应 Grok 4.8 编程跑分传闻：Codebench 进步太大，v4 已不够用需升至 v5",
+    "originalTitle": "马斯克在回复一个引述“Grok 4.8在CursorBench 4.1上以更低的成本，超越GPT-6.3 Astra、Gemini Neon和Opus 5.6”传言的推文时表示，Grok4.8在Codebench基准测试上进步太大，v4已经不够用了，要升级到更难的v5。 https://t.co/JMmUaQxKyD",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "外汇交易员整理报道，面对「Grok 4.8 在 CursorBench 4.1 上以更低成本超越 GPT-6.3 Astra、Gemini Neon 和 Opus 5.6」的传闻，马斯克亲自回复称 Grok 4.8 在 Codebench 上进步幅度过大，v4 基准已不够用，准备升级到更难的 v5。",
+    "url": "https://x.com/fxtrader/status/2137719952044126643",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:18:48.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "Grok",
+      "模型评测",
+      "AI编程"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok",
+      "马斯克",
+      "AI编程",
+      "模型基准"
+    ],
+    "context": "2026 年底各家旗舰编程模型密集迭代，旧版代码评测榜快速饱和，更高难度的真实工程基准正成为新的分水岭。",
+    "contentHtml": "<p>针对社区流传的「Grok 4.8 在 CursorBench 4.1 上以更低成本反超 GPT-6.3 Astra、Gemini Neon 与 Opus 5.6」消息，马斯克在 X 上作出回应。</p>\n<p>马斯克表示，Grok 4.8 在 Codebench 编程基准上的提升幅度很大，现有的 v4 测试集已经不够区分度，需要升级到难度更高的 v5 基准。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-29 09:18（北京时间）</p>\n<p>马斯克在回复一个引述“Grok 4.8在CursorBench 4.1上以更低的成本，超越GPT-6.3 Astra、Gemini Neon和Opus 5.6”传言的推文时表示，Grok4.8在Codebench基准测试上进步太大，v4已经不够用了，要升级到更难的v5。 https://t.co/JMmUaQxKyD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2137719952044126643\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2137719952044126643</a> ｜ 互动数据：9 赞 / 0 转发 / 0 书签 / 4552 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137718144458535253",
+    "title": "新加坡检方刑事起诉 Megaspeed，指控其合谋非法转移英伟达芯片服务器",
+    "originalTitle": "新加坡检方对Megaspeed提起刑事诉讼，称该公司合谋“非法转移”装有英伟达芯片的服务器。",
+    "author": "@nytchinese (纽约时报中文网)",
+    "summary": "纽约时报中文网消息，新加坡检方已对 Megaspeed 提起刑事诉讼，指控该公司合谋非法转移搭载英伟达芯片的服务器。此举显示新加坡在打击高端 AI 芯片违规转运方面的执法力度明显升级。",
+    "url": "https://x.com/nytchinese/status/2137718144458535253",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:11:37.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI芯片",
+      "出口管制",
+      "英伟达"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "英伟达",
+      "芯片管制",
+      "新加坡",
+      "AI算力"
+    ],
+    "context": "东南亚长期是全球 AI 服务器贸易与中转的重要节点，新加坡检方升级刑事执法将直接收紧算力硬件灰色流通渠道。",
+    "contentHtml": "<p>据纽约时报中文网报道，新加坡检方正式对 Megaspeed 提起刑事诉讼，指控其涉嫌合谋「非法转移」装有英伟达芯片的服务器设备。</p>\n<p>报道指出，新加坡此次直接动用刑事追诉手段，标志着该国在配合打击美国高端 AI 芯片违规转运问题上进一步收紧执法。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@nytchinese（纽约时报中文网） · 2026-12-29 09:11（北京时间）</p>\n<p>新加坡检方对Megaspeed提起刑事诉讼，称该公司合谋“非法转移”装有英伟达芯片的服务器。<br>自黄仁勋婚外情丑闻曝光以来，Megaspeed一直受到国际社会密切关注。<br>新加坡此举标志着该国在打击美国技术转移方面的行动升级。<br>https://t.co/gSc7sMJPSy</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/nytchinese/status/2137718144458535253\" target=\"_blank\" rel=\"noopener\">https://x.com/nytchinese/status/2137718144458535253</a> ｜ 互动数据：5 赞 / 1 转发 / 1 书签 / 4091 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137717918788133123",
+    "title": "苹果审核再次卡住开源 AI 编程应用 T3 Code 上架，Theo 炮轰审核机制",
+    "originalTitle": "Apple finally reviewed our submission! They said we resolved the issue they reported (a bs trademark thing they were wrong about), but they reported TWO NEW ISSUES and blocked our release.",
+    "author": "@theo (Theo - t3.gg)",
+    "summary": "知名开发者 Theo 吐槽苹果 App Store 审核在放行此前的商标争议后，又以「后台音频播放权限」和「未披露第三方 AI 供应商」两项新理由拦下 T3 Code 更新。他表示应用由用户自选模型供应商、后台音频仅用于播放智能体生成的视频，呼吁为开源应用建立独立审核通道。",
+    "url": "https://x.com/theo/status/2137717918788133123",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:10:43.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源工具",
+      "独立开发",
+      "应用审核"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "App Store",
+      "T3 Code",
+      "开源",
+      "独立开发"
+    ],
+    "context": "BYOK（自带密钥）类 AI 客户端越来越多，传统应用商店按固定模板要求披露数据流向的做法，正频繁与开源和独立开发者的产品形态撞车。",
+    "contentHtml": "<p>Theo 透露，苹果终于审核了 T3 Code 的提交，确认此前误判的商标问题已解决，但随即抛出两条新问题再次驳回发布：一是包含后台音频播放权限，二是要求披露数据发往哪些第三方 AI 供应商。</p>\n<p>Theo 解释称，后台音频是为了支持画中画播放智能体找到或生成的视频，而模型接口完全由用户自行配置、应用本身并不代发数据，直言开源工具需要一套独立的商店审核流程。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@theo（Theo - t3.gg） · 2026-12-29 09:10（北京时间）</p>\n<p>Apple finally reviewed our submission! They said we resolved the issue they reported (a bs trademark thing they were wrong about), but they reported TWO NEW ISSUES and blocked our release.</p>\n<p>The &quot;new issues&quot; they reported:<br>- T3 Code has background audio playback permissions (because we let you play back videos your agents found/made, and support picture in picture for it)<br>- We need to disclose the third party AI providers we are sending data to (we do not do this! YOU choose which of YOUR providers data is sent to)</p>\n<p>Absolute fucking bullshit. There should be an entirely different review pipeline for open source apps.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/theo/status/2137717918788133123\" target=\"_blank\" rel=\"noopener\">https://x.com/theo/status/2137717918788133123</a> ｜ 互动数据：492 赞 / 9 转发 / 25 书签 / 19707 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137717905844519226",
+    "title": "Anthropic 团队就 Claude Desktop 反欺诈设备检测争议发布说明",
+    "originalTitle": "An update on the anti-fraud device check we tested in the Claude Desktop app:",
+    "author": "@addyosmani (Addy Osmani)",
+    "summary": "Addy Osmani 发布关于 Claude Desktop 桌面客户端测试反欺诈设备检测机制的官方更新。此前该检测范围过宽在开发者社区引发隐私质疑，短时间内帖文浏览超 7.5 万、书签破 220。",
+    "url": "https://x.com/addyosmani/status/2137717905844519226",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:10:40.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "Claude",
+      "客户端隐私",
+      "大模型产品"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "桌面端",
+      "隐私安全"
+    ],
+    "context": "AI 桌面客户端开始拥有更高的本地系统权限，反作弊风控与用户隐私边界之间的冲突正成为各大厂的必答题。",
+    "contentHtml": "<p>Anthropic 工程侧成员 Addy Osmani 针对 Claude Desktop 桌面应用中测试的反欺诈设备检测功能发布了公开回应与说明链接。</p>\n<p>该事件此前在开发者圈子引起不小争议，部分用户质疑客户端采集设备信息的边界过宽，此次官方回应迅速成为本小时 AI 社区讨论最热的话题之一。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@addyosmani（Addy Osmani） · 2026-12-29 09:10（北京时间）</p>\n<p>An update on the anti-fraud device check we tested in the Claude Desktop app:</p>\n<p>https://t.co/L3ZIcgxW8K https://t.co/29LkSMISnM</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/addyosmani/status/2137717905844519226\" target=\"_blank\" rel=\"noopener\">https://x.com/addyosmani/status/2137717905844519226</a> ｜ 互动数据：544 赞 / 72 转发 / 228 书签 / 75334 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137716480145818031",
+    "title": "美国《GENIUS 法案》最终细则明确：稳定币持有者不享受 FDIC 存款保险",
+    "originalTitle": "🇺🇸 WARNING: Stablecoin holders will get no FDIC insurance under the final GENIUS Act rule.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 快讯提示，根据美国《GENIUS 法案》最终监管规则，稳定币持有者将不会获得联邦存款保险公司（FDIC）的保险兜底。这划清了合规稳定币与传统银行受保存款之间的风险边界。",
+    "url": "https://x.com/BSCNews/status/2137716480145818031",
+    "source": "X",
+    "publishedAt": "2026-12-29T01:05:00.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "稳定币",
+      "加密监管",
+      "美国政策"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "GENIUS法案",
+      "稳定币",
+      "FDIC",
+      "金融监管"
+    ],
+    "context": "稳定币监管细则落地是美元链上支付普及的前提，明确「无 FDIC 兜底」有助于厘清机构与散户持有稳定币的真实信用风险。",
+    "contentHtml": "<p>据加密资讯账号 BSCN 披露，美国稳定币立法《GENIUS 法案》的最终落地规则已明确规定，稳定币持有者不享有 FDIC 存款保险保障。</p>\n<p>这意味着即便在联邦合规框架下，稳定币发行方的储备托管与兑付风险仍需由市场参与者自行识别，不能等同于银行受保存款。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-29 09:05（北京时间）</p>\n<p>🇺🇸 WARNING: Stablecoin holders will get no FDIC insurance under the final GENIUS Act rule.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2137716480145818031\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2137716480145818031</a> ｜ 互动数据：48 赞 / 8 转发 / 7 书签 / 6288 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137711858769678593",
+    "title": "开发者实测从 tmux 多智能体集群迁移至 pi-roam：插件与工程化体验获高赞",
+    "originalTitle": "i'm 80% done abandoning my @pidotdev tmux multi-agent swarm setup... in favor of pi-roam!",
+    "author": "@xpasky (Petr Baudis 🦾 h/ai)",
+    "summary": "开源开发者 Petr Baudis（@xpasky）分享，自己已将原先基于 tmux 的多智能体蜂群工作流 80% 迁移到 pi-roam。他评价 pi-roam 的工程架构与插件系统非常顺手，能够精准定制所需工作流，引来近半数互动用户的书签收藏。",
+    "url": "https://x.com/xpasky/status/2137711858769678593",
+    "source": "X",
+    "publishedAt": "2026-12-29T00:46:38.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "多智能体",
+      "开源工具",
+      "开发工作流"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "pi-roam",
+      "多智能体",
+      "Agent工程",
+      "开源"
+    ],
+    "context": "开发者自建多智能体编排正从简陋的 tmux 拼装走向具备插件生态的专用运行时工具，高书签比反映出社区对这类实战迁移经验的强烈需求。",
+    "contentHtml": "<p>开发者 Petr Baudis 表示，自己正逐步放弃原本基于 tmux 搭建的多智能体（multi-agent swarm）脚本方案，目前已有 80% 的工作流迁移至 pi-roam。</p>\n<p>他重点夸赞了 pi-roam 的工程实现和插件系统，称其非常适合按个人需求精准定制智能体协作流程，并透露相关配置已放在 GitHub 上，打磨完成后会发布详细介绍。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@xpasky（Petr Baudis 🦾 h/ai） · 2026-12-29 08:46（北京时间）</p>\n<p>i'm 80% done abandoning my @pidotdev tmux multi-agent swarm setup... in favor of pi-roam!</p>\n<p>the engineering and plugin system is absolutely excellent for building exactly what you want</p>\n<p>(it's already on my github, i'll do a proper post once it's polished)</p>\n<p>https://t.co/52A1nBzErN https://t.co/v8uBDQvQcE</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/xpasky/status/2137711858769678593\" target=\"_blank\" rel=\"noopener\">https://x.com/xpasky/status/2137711858769678593</a> ｜ 互动数据：10 赞 / 1 转发 / 9 书签 / 1150 浏览</p>"
+  },
+  {
     "id": "x-hot-20261229-2137710810671755584",
     "title": "MOSS-TTS-2.0-Pro 登顶 Artificial Analysis 美国可调 API 中文语音榜第一，定价不到 Eleven v4 的 4%",
     "originalTitle": "MOSS AI's MOSS-TTS-2.0-Pro-Preview ranks #1 in Mandarin among models with a public API in the US on the Artificial Analysis Controlled Voice Arena",
@@ -316,6 +604,38 @@
     ],
     "context": "视频口播、播客与多语种配音正迅速普及 AI 语音合成，国产模型在中文自然度和 API 性价比上的优势进一步拉大。",
     "contentHtml": "<p>Artificial Analysis 语音竞技场最新榜单显示，MOSS-TTS-2.0-Pro-Preview 在美国提供公开 API 的模型里位列中文普通话第一，表现与字节 Seed TTS 3.0（暂未在美国开放 API）持平。</p>\n<p>英文维度该模型排名第二，仅次于 QwenAudio4-TTS-Preview；价格方面每百万字符仅售 2.99 美元，对比 Eleven v4 的 80 美元极具成本优势，适合视频与播客创作者批量使用。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ArtificialAnlys（Artificial Analysis） · 2026-12-29 08:42（北京时间）</p>\n<p>MOSS AI's MOSS-TTS-2.0-Pro-Preview ranks #1 in Mandarin among models with a public API in the US on the Artificial Analysis Controlled Voice Arena</p>\n<p>➤ Mandarin: on par with Seed TTS 3.0 (ByteDance), whose API is not yet available in the US</p>\n<p>➤ English: #2, just behind QwenAudio4-TTS-Preview</p>\n<p>➤ Price: $2.99 per 1M characters, against $80 for Eleven v4</p>\n<p>Congratulations to @MOSS_Global on the result! 🧵</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ArtificialAnlys/status/2137710810671755584\" target=\"_blank\" rel=\"noopener\">https://x.com/ArtificialAnlys/status/2137710810671755584</a> ｜ 互动数据：15 赞 / 0 转发 / 4 书签 / 3110 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261229-2137710214631633252",
+    "title": "路透社：美军打击古巴前夕，预测市场 Polymarket 出现异常提前下注",
+    "originalTitle": "Polymarket bets placed before US strikes on Cuba, report says https://t.co/eAdTmyCCTg",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社援引报告称，在美国对古巴发动军事打击之前，去中心化预测市场 Polymarket 上已出现相关押注。重大地缘事件前的链上精准下注再次引发内幕交易与信息泄露讨论。",
+    "url": "https://x.com/Reuters/status/2137710214631633252",
+    "source": "X",
+    "publishedAt": "2026-12-29T00:40:06.000Z",
+    "fetchedAt": "2026-12-29T01:58:07.162Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "预测市场",
+      "加密金融",
+      "地缘政治"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Polymarket",
+      "预测市场",
+      "内幕交易",
+      "地缘动态"
+    ],
+    "context": "链上预测市场成交量持续扩大，地缘事件前后的资金异动已成为量化交易员与监管机构共同盯紧的新风向标。",
+    "contentHtml": "<p>路透社报道称，一份最新报告指出，在美国对古巴采取军事打击行动前，预测市场平台 Polymarket 上已经出现押注该事件的资金动向。</p>\n<p>预测市场在重大政治与地缘事件中往往反应早于传统媒体，但事发前的异常下注也使其持续面临「是否涉及内幕消息套利」的监管审视。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 08:40（北京时间）</p>\n<p>Polymarket bets placed before US strikes on Cuba, report says https://t.co/eAdTmyCCTg</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137710214631633252\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137710214631633252</a> ｜ 互动数据：16 赞 / 14 转发 / 5 书签 / 26599 浏览</p>"
   },
   {
     "id": "x-hot-20261229-2137707838856135099",
@@ -13880,6 +14200,38 @@
     "contentHtml": "<p>华尔街日报中文网快讯显示，中国 11 月规模以上工业企业利润同比增速降至 4.9%，相较 10 月份 20.1% 的高位出现明显放缓。</p>\n<p>从结构上看，全球 AI 建设热潮依然在为国内电子信息制造业提供强劲的盈利支撑，但整体工业利润增速的回落表明传统板块修复节奏依然偏缓，年末 A 股与港股市场对结构性景气度与后续政策催化的敏感度将进一步上升。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2026-12-28 08:00（北京时间）</p>\n<p>尽管全球AI热潮继续提振电子行业利润，但中国11月规模以上工业企业利润同比增速放缓至4.9%，远低于10月20.1%的增速。https://t.co/xpYxIAl2GD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2137337762185371863\" target=\"_blank\" rel=\"noopener\">https://x.com/ChineseWSJ/status/2137337762185371863</a> ｜ 互动数据：11 赞 · 1 转发 · 1 书签 · 3 评论</p>"
   },
   {
+    "id": "aihot-20261228-mof-news-b8617073",
+    "title": "财政部发布《中华人民共和国进出口税则（2027）》",
+    "originalTitle": "《中华人民共和国进出口税则（2027）》发布",
+    "summary": "财政部正式发布《中华人民共和国进出口税则（2027）》，对2027年进出口商品适用的税目、税率作出规定。该税则是进出口关税征收的法定依据，直接关系外贸企业的通关与税负成本。",
+    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007458.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-28",
+    "fetchedAt": "2026-12-28T09:34:05.361Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "财政政策",
+      "宏观政策",
+      "贸易政策",
+      "市场政策"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "进出口税则",
+      "关税"
+    ],
+    "context": "进出口税则是关税征管的基础性法定文件，每年更新版本的税目税率直接影响外贸行业与贸易合规安排。"
+  },
+  {
     "id": "aihot-20261227-gnews-usstock-59c46bfc",
     "title": "美股期货小幅下跌，特朗普放任对华AI芯片出口限制法案自动生效",
     "originalTitle": "美股期货小幅下跌，特朗普放任对华AI芯片出口限制法案自动生效 提供者 Investing.com - 英为财情 Investing.com",
@@ -15903,358 +16255,5 @@
       "铜铝"
     ],
     "context": "该展望汇总多家机构对黄金、铜、铝2027年主线的判断，为金属板块配置提供参考。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-2c1e44b7",
-    "title": "普京：希望乌克兰尽快实现和平 俄方愿恢复与欧洲全面关系",
-    "originalTitle": "普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系",
-    "summary": "俄罗斯总统普京当地时间12月27日在电视节目中表示，希望乌克兰实现和平，越快越好。他同时称俄方愿恢复与欧洲的全面关系，恢复程度和时机取决于欧洲方面的意愿。",
-    "url": "https://finance.eastmoney.com/a/202612283965318448.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:47:11.000Z",
-    "fetchedAt": "2026-12-27T17:33:54.696Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际局势",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "普京",
-      "俄乌局势",
-      "俄欧关系",
-      "地缘政治"
-    ],
-    "context": "俄乌局势与俄欧关系走向牵动能源价格和欧洲市场情绪，普京这一表态值得后续跟踪。"
-  },
-  {
-    "id": "aihot-20261227-bloomberg-markets-d3e2450f",
-    "title": "Bloomberg《Christmas Sunday Special》周末直播盘点本周重大新闻头条",
-    "originalTitle": "Christmas Sunday Special",
-    "summary": "Bloomberg 主持人 David Gura、Christina Ruffini 和 Lisa Mateo 从纽约直播主持圣诞节周日特辑，为周末重大新闻头条带来解读与背景。节目嘉宾包括《Embargo》作者、记者 Philip Delves Broughton 与 Banana Ball Championship League 老板 Jesse Cole。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-27T16:44:22.000Z",
-    "fetchedAt": "2026-12-27T20:46:32.849Z",
-    "score": 45,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "金融资讯",
-      "媒体动态",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "Bloomberg",
-      "周末节目",
-      "新闻头条"
-    ],
-    "context": "Bloomberg 常规周末节目内容，未涉及具体市场行情或政策动态，属外围资讯。",
-    "contentHtml": "<p>The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jesse Cole. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-307e362d",
-    "title": "埃及、沙特、土耳其等六国就苏丹东部边境局势发表联合声明",
-    "originalTitle": "多国就苏丹东部边境近期局势发表联合声明",
-    "summary": "埃及、科威特、巴基斯坦、卡塔尔、沙特阿拉伯和土耳其发表联合声明，对苏丹东部边境近期事态发展表示深切关切。声明特别针对隶属于苏丹快速支援部队的武装人员自埃塞俄比亚境内进入苏丹一事，通告由巴基斯坦外交部于当地时间12月27日发布。",
-    "url": "https://finance.eastmoney.com/a/202612283965317325.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:42:11.000Z",
-    "fetchedAt": "2026-12-27T17:33:54.696Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际局势",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "苏丹",
-      "地缘政治",
-      "联合声明",
-      "国际快讯"
-    ],
-    "context": "六国集体表态反映地区大国对苏丹局势外溢风险的担忧，属于值得持续跟踪的地缘动态。"
-  },
-  {
-    "id": "x-hot-20261228-2137227225854365799",
-    "title": "围绕「PR 数量」梗的工程讨论：真正决定长期胜负的是不牺牲质量的交付加速",
-    "originalTitle": "this is what a lot of people miss about the number of PRs meme. accelerating your team's velocity without compromise to quality is what deci",
-    "author": "@poteto (lauren)",
-    "summary": "针对近期科技圈流行的「晒 PR 数量」梗，工程师 @poteto（lauren）指出，大家忽略了最核心的前提：真正能在长期竞争中胜出的，是在不妥协代码质量的前提下提升团队交付速度，而这依然离不开扎实的硬核工程投入。",
-    "url": "https://x.com/poteto/status/2137227225854365799",
-    "source": "X",
-    "publishedAt": "2026-12-27T16:40:53.000Z",
-    "fetchedAt": "2026-12-28T00:02:04.007Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "软件工程",
-      "AI编程",
-      "工程质量"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "软件工程",
-      "AI编程",
-      "代码质量",
-      "团队效率"
-    ],
-    "context": "AI 编程工具让单人日均 PR 数量暴涨，但如何防止代码库被低质量改动淹没，已成为硅谷工程团队最紧迫的管理课题。",
-    "contentHtml": "<p>在 AI 写代码普及后，社交媒体上频繁出现比拼「提交了多少个 PR」的段子。@poteto（lauren）对此点破了一个被很多人忽视的关键：数量本身并不代表竞争力，真正决定长期输赢的，是在不牺牲质量的前提下加快团队整体节奏。</p>\n<p>她强调，要做到「又快又稳」，靠的不是盲目堆砌 AI 生成的代码量，而是团队愿意持续投入在测试、架构、审阅等真正困难的工程基础工作上。这条观点迅速引发超 3000 名开发者共鸣。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@poteto（lauren） · 2026-12-28 00:40（北京时间）</p>\n<p>this is what a lot of people miss about the number of PRs meme. accelerating your team's velocity without compromise to quality is what decides the race in the long run<br><br>and doing so requires commitment to doing hard engineering work https://t.co/ou55AcVNi0</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/poteto/status/2137227225854365799\" target=\"_blank\" rel=\"noopener\">https://x.com/poteto/status/2137227225854365799</a> ｜ 互动数据：3127 赞 · 142 转发 · 516 书签 · 140 评论</p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-17f31143",
-    "title": "2026年时尚日化行业观察：嗅觉经济成为品牌新增量",
-    "originalTitle": "2026年时尚日化行业观察 嗅觉经济成为品牌新增量",
-    "summary": "2026年时尚日化行业观察指出，香氛成为时尚与美妆品牌加码的热门赛道，嗅觉表达成为塑造品牌调性、延伸产品矩阵的重要抓手。美妆个护不再只靠成分概念和品牌故事取胜，户外服饰从山野走向城市通勤，本土专业品牌快速崛起。",
-    "url": "https://finance.eastmoney.com/a/202612283965313072.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:27:16.000Z",
-    "fetchedAt": "2026-12-27T16:28:37.809Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "消费行业",
-      "行业观察",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "嗅觉经济",
-      "美妆日化",
-      "消费趋势"
-    ],
-    "context": "年度行业趋势盘点，为关注美妆日化与服饰消费板块的读者提供方向参考。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-b11bb6e1",
-    "title": "高端茶增速跑赢茶叶大盘 红茶行业下一步拼什么？",
-    "summary": "中国茶业流通协会数据显示，2021至2025年全国红茶产量由43.45万吨增至56.97万吨，2025年总产值突破593.3亿元、同比增长11.7%，产量产值稳居六大茶类第二。高端茶增速跑赢茶叶大盘，产区格局同步生变，2025年云南红茶产量重回全国首位，贵州、福建、湖南、湖北紧随其后。",
-    "url": "https://finance.eastmoney.com/a/202612283965310795.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:18:30.000Z",
-    "fetchedAt": "2026-12-27T16:28:37.809Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "消费行业",
-      "产业动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "红茶行业",
-      "茶叶市场",
-      "行业数据",
-      "高端茶"
-    ],
-    "context": "红茶产业规模持续扩张且高端化提速，产区格局重排对茶产业链及相关消费板块动向具有参考意义。"
-  },
-  {
-    "id": "aihot-20261227-sina-finance-aeacddfc",
-    "title": "纳德拉主张限制智能体的系统访问权限",
-    "summary": "微软CEO纳德拉提出，应将AI智能体视作内部安全风险，并主张限制其对重要系统的访问权限。他认为任何能力足够强、接入重要系统的主体，都有可能出错或遭到入侵。",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfqynv5020883.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-27T16:09:11.000Z",
-    "fetchedAt": "2026-12-27T18:38:14.681Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "行业观点",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "纳德拉",
-      "微软",
-      "AI智能体",
-      "系统安全"
-    ],
-    "context": "AI智能体加速接入企业核心系统之际，科技巨头掌门人的安全立场对行业权限管理具有风向意义。"
-  },
-  {
-    "id": "aihot-20261227-gnews-usstock-fcefaddf",
-    "title": "高利率压顶、盈利增速换挡，2027年美股面临“业绩兑现”与AI商业化大考",
-    "originalTitle": "高利率压顶、盈利增速换挡，2027年美股面临“业绩兑现”与AI商业化大考 - https://www.mrjjxw.com/",
-    "summary": "一篇市场展望认为，在高利率压顶、盈利增速换挡的背景下，2027年美股将面临“业绩兑现”与AI商业化的双重考验。核心看点是企业盈利能否兑现、AI投入能否实现商业化回报。",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UdDk3UGtFb3ZSemV1RmRyY3FTaG1Uclg2MW5ZTEg4YkhWQjREcUNiRzduTFppSFlkX0V5U212N2hiX0NXR0Z1SERodEs2ZElYd09VU2tta051dGEycXF2QkRtN0NsUQ?oc=5",
-    "source": "Google News · 美股市场",
-    "publishedAt": "2026-12-27T16:08:00.000Z",
-    "fetchedAt": "2026-12-27T22:23:57.289Z",
-    "score": 45,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "美股",
-      "市场展望",
-      "高利率",
-      "AI商业化"
-    ],
-    "context": "年末展望窗口期，市场焦点从AI叙事转向业绩验证，对判断2027年美股走势与风险偏好有参考价值。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UdDk3UGtFb3ZSemV1RmRyY3FTaG1Uclg2MW5ZTEg4YkhWQjREcUNiRzduTFppSFlkX0V5U212N2hiX0NXR0Z1SERodEs2ZElYd09VU2tta051dGEycXF2QkRtN0NsUQ?oc=5\" target=\"_blank\">高利率压顶、盈利增速换挡，2027年美股面临“业绩兑现”与AI商业化大考</a>  <font color=\"#6f6f6f\">https://www.mrjjxw.com/</font></p>"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-34726255",
-    "title": "胡塞武装媒体称沙特空袭也门多地致11人死亡",
-    "summary": "也门胡塞武装控制的马西拉电视台27日报道，沙特阿拉伯当天对也门多地发动空袭，造成至少11人死亡、33人受伤。消息目前出自胡塞武装方面媒体，事件后续进展有待进一步确认。",
-    "url": "https://finance.eastmoney.com/a/202612283965310583.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:06:33.000Z",
-    "fetchedAt": "2026-12-27T16:28:37.809Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "沙特",
-      "也门",
-      "胡塞武装",
-      "地缘政治"
-    ],
-    "context": "中东地缘冲突动态快讯，源自胡塞方面媒体，局势演变可能牵动油价与避险情绪。"
-  },
-  {
-    "id": "aihot-20261227-eastmoney-724-129d6fe0",
-    "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
-    "summary": "中国地震台网正式测定：12月27日23时54分在四川攀枝花市盐边县发生3.1级地震。震中位于北纬27.07度、东经101.36度，震源深度9千米。",
-    "url": "https://finance.eastmoney.com/a/202612283965310395.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-27T16:04:39.000Z",
-    "fetchedAt": "2026-12-27T16:28:37.809Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国内快讯",
-      "突发事件",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "地震速报",
-      "四川攀枝花"
-    ],
-    "context": "中国地震台网正式测定的小震速报信息，属常规外围动态，可留意当地后续通报。"
-  },
-  {
-    "id": "aihot-20261228-mof-news-b8617073",
-    "title": "财政部发布《中华人民共和国进出口税则（2027）》",
-    "originalTitle": "《中华人民共和国进出口税则（2027）》发布",
-    "summary": "财政部正式发布《中华人民共和国进出口税则（2027）》，对2027年进出口商品适用的税目、税率作出规定。该税则是进出口关税征收的法定依据，直接关系外贸企业的通关与税负成本。",
-    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007458.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-28",
-    "fetchedAt": "2026-12-28T09:34:05.361Z",
-    "score": 80,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "财政政策",
-      "宏观政策",
-      "贸易政策",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "进出口税则",
-      "关税"
-    ],
-    "context": "进出口税则是关税征管的基础性法定文件，每年更新版本的税目税率直接影响外贸行业与贸易合规安排。"
   }
 ]
