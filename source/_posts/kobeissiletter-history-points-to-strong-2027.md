@@ -10,6 +10,9 @@ tags:
   - "市场分析"
 categories:
   - 翻译
+audio: /uploads/kobeissiletter-history-points-to-strong-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "07:03"
 ---
 中文翻译｜原作者 [The Kobeissi Letter](https://x.com/KobeissiLetter)
 
