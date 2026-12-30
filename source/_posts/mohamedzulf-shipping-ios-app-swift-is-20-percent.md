@@ -10,6 +10,9 @@ tags:
   - "独立开发"
 categories:
   - 翻译
+audio: /uploads/mohamedzulf-shipping-ios-app-swift-is-20-percent/audio.mp3
+audio_mode: podcast
+audio_duration: "07:51"
 ---
 中文翻译｜原作者 [Mohamed Zul Fakhar](https://x.com/mohamedzulf)
 
