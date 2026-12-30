@@ -1,0 +1,20 @@
+{
+  "slug": "anstapnever-gpt-63-astra-videos-trailers-games-3d",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2815,
+  "chunks": 1,
+  "duration_ms": 545436,
+  "duration": "09:05",
+  "cache_hash": "5217800de0a043ab",
+  "highlights": [
+    "代码制片而非生成视频：Astra 主要编写 Blender、Unreal、Remotion、WebGPU 与 Shader 代码，再渲染真实工程；优势是逐帧可控、文字与 UI 清晰、源码可复改，代价是仍需工程约束与渲染资源。",
+    "动态自审闭环：通过 video_read 观看成片并回看高帧率片段，曾发现 60fps 画面中混入 24fps 手部动画；因此验收必须覆盖运动、碰撞、音画同步，而非仅看静态截图或抽帧图。",
+    "持久模式时间治理：以 24 小时窗口和 clock 工具自主规划，区别于模型停后再推的 /goal；长任务须给可验证停止条件、禁改文件、独立 git worktree，并防电脑休眠以免并发踩踏。",
+    "引擎原生可复现管线：Unreal 采用 -nullrhi 造资产、1080p 离屏实机测帧率、固定步长录预告片，Geometry Script 幂等更新网格；最终只以 Shipping 包实测，防止编辑器可用而 Cook 失败。",
+    "构建者评审者闭环：单一终态、独立评审与轮次上限驱动持续迭代，真实输入 Bot 禁止直接设置 QuestComplete；边界是网页难承载 Lumen 级画质，且 Persistent 成本高，审美与参考图仍由人负责。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

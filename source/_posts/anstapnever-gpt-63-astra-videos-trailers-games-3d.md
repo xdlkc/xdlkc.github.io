@@ -11,6 +11,9 @@ tags:
   - "视频"
 categories:
   - 翻译
+audio: /uploads/anstapnever-gpt-63-astra-videos-trailers-games-3d/audio.mp3
+audio_mode: podcast
+audio_duration: "09:05"
 ---
 中文翻译｜原作者 [anstap](https://x.com/anstapnever)
 
