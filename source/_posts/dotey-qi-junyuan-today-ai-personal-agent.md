@@ -15,6 +15,9 @@ original_url: https://x.com/dotey/status/2135266792629055938
 original_title: "齐俊元深度访谈：从 Today AI 到个人智能体新网络"
 canonical_original: true
 cover: /uploads/dotey-qi-junyuan-today-ai-personal-agent/cover.jpg
+audio: /uploads/dotey-qi-junyuan-today-ai-personal-agent/audio.mp3
+audio_mode: podcast
+audio_duration: "07:04"
 ---
 ![](/uploads/dotey-qi-junyuan-today-ai-personal-agent/cover.jpg)
 
