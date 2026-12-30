@@ -10,6 +10,9 @@ tags:
   - "Ray Dalio"
 categories:
   - 翻译
+audio: /uploads/raydalio-principles-control-lower-level-emotions/audio.mp3
+audio_mode: podcast
+audio_duration: "07:08"
 ---
 中文翻译｜原作者 [Ray Dalio](https://x.com/RayDalio)
 
