@@ -10,6 +10,9 @@ tags:
   - "写作"
 categories:
   - 翻译
+audio: /uploads/patrick-oshag-jeremy-stern-colossus/audio.mp3
+audio_mode: podcast
+audio_duration: "06:48"
 ---
 中文翻译｜原作者 [Patrick OShaughnessy](https://x.com/patrick_oshag)
 
