@@ -11,6 +11,9 @@ tags:
   - "增长"
 categories:
   - 翻译
+audio: /uploads/k4komaaaal-top-10-startup-marketing-distribution-saves/audio.mp3
+audio_mode: podcast
+audio_duration: "07:04"
 ---
 中文翻译｜原作者 [Komal K](https://x.com/k4komaaaal)
 
