@@ -15,6 +15,9 @@ original_url: https://x.com/dotey/status/2135576585818230996
 original_title: "Google DeepMind 加速复盘：从 28 天连发两代前沿模型，到个人智能体与多智能体集群"
 canonical_original: true
 cover: /uploads/dotey-google-deepmind-acceleration-review/cover.jpg
+audio: /uploads/dotey-google-deepmind-acceleration-review/audio.mp3
+audio_mode: podcast
+audio_duration: "07:04"
 ---
 ![](/uploads/dotey-google-deepmind-acceleration-review/cover.jpg)
 
