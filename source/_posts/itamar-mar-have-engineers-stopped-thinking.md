@@ -10,6 +10,9 @@ tags:
   - "AI编程"
 categories:
   - 翻译
+audio: /uploads/itamar-mar-have-engineers-stopped-thinking/audio.mp3
+audio_mode: podcast
+audio_duration: "06:53"
 ---
 中文翻译｜原作者 [Itamar Friedman](https://x.com/itamar_mar)
 
