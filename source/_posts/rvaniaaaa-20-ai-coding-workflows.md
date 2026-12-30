@@ -11,6 +11,9 @@ tags:
   - "开源"
 categories:
   - 翻译
+audio: /uploads/rvaniaaaa-20-ai-coding-workflows/audio.mp3
+audio_mode: podcast
+audio_duration: "07:09"
 ---
 中文翻译｜原作者 [rvaniaaaa](https://x.com/rvaniaaaa)
 
