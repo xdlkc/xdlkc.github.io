@@ -10,6 +10,9 @@ tags:
   - "思考"
 categories:
   - 翻译
+audio: /uploads/shreyas-ai-look-smart-while-less-smart/audio.mp3
+audio_mode: podcast
+audio_duration: "05:35"
 ---
 中文翻译｜原作者 [Shreyas Doshi](https://x.com/shreyas)
 
