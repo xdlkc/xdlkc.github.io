@@ -15,6 +15,9 @@ original_url: https://x.com/Chenfacai0/status/2126097670338912348
 original_title: "A 股、美股、港股免费开源数据接口整合（支持 AI Agent 接入）"
 canonical_original: true
 cover: /uploads/chenfacai-github-a-us-hk-stock-data-api/media-01.jpg
+audio: /uploads/chenfacai-github-a-us-hk-stock-data-api/audio.mp3
+audio_mode: podcast
+audio_duration: "06:36"
 ---
 ![](/uploads/chenfacai-github-a-us-hk-stock-data-api/media-01.jpg)
 
