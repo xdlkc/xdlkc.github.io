@@ -15,6 +15,9 @@ original_url: https://x.com/ModengSir/status/2132986635335675914
 original_title: "不跑 B 端销售、不接定制外包，个人 FDE 靠什么变现？拆解普通人跑通「内容 + 数字资产 + 轻服务」之路"
 canonical_original: true
 cover: /uploads/modengsir-personal-fde-monetization-path/cover.jpg
+audio: /uploads/modengsir-personal-fde-monetization-path/audio.mp3
+audio_mode: podcast
+audio_duration: "07:22"
 ---
 ![](/uploads/modengsir-personal-fde-monetization-path/cover.jpg)
 
