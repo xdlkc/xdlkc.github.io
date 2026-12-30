@@ -11,6 +11,9 @@ tags:
   - "白银"
 categories:
   - 翻译
+audio: /uploads/tavicosta-miners-outperformance-relative-to-metals/audio.mp3
+audio_mode: podcast
+audio_duration: "05:51"
 ---
 中文翻译｜原作者 [Otavio (Tavi) Costa](https://x.com/TaviCosta)
 
