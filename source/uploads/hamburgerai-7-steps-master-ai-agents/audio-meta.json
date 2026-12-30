@@ -1,0 +1,20 @@
+{
+  "slug": "hamburgerai-7-steps-master-ai-agents",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2095,
+  "chunks": 1,
+  "duration_ms": 437364,
+  "duration": "07:17",
+  "cache_hash": "3a87c5ba69d8e2b2",
+  "highlights": [
+    "模型外围系统护城河：底层模型趋同后，真正差距来自任务简报、长期记忆、技能说明与评测闭环；把个人隐性经验固化为可迁移纯文本，模型或工具换代仍能复用。",
+    "任务上下文双层架构：简报以目标、背景、完成标准、避坑和自检约束输入，并先提问至多5个；brain目录由AGENTS.md调度me、voice、facts与档案，一页handoff用于换窗接棒，避免上下文腐烂。",
+    "单技能单元化沉淀：一项Skill只交付一种成果，以description中的口头触发词、顺序步骤、自检清单和规则原因组成一页说明，并附3份历史佳作；新会话无需补上下文才算毕业。",
+    "评测驱动技能进化：复盘30次会话找4至5类失误，建20题，三分之一为难例；异厂裁判做3至6道PASS/FAIL、每题跑3遍并留5道盲题；自动优化限20轮、单改一文件，涨分提交、降分回滚，95%即停。",
+    "并行自动化安全边界：先以2至3个独立worktree并行，终稿须经taste与Eval筛出；MCP从只读、草稿起步，连续10次原样认可才放开，对外发送、付款、删文件须审批，密钥只进保险库。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

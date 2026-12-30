@@ -15,6 +15,9 @@ original_url: https://x.com/Hamburgerai/status/2129918376109850960
 original_title: "如何把 AI 智能体用到出神入化：7 步实战终极指南【译】"
 canonical_original: true
 cover: /uploads/hamburgerai-7-steps-master-ai-agents/cover.jpg
+audio: /uploads/hamburgerai-7-steps-master-ai-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:17"
 ---
 ![](/uploads/hamburgerai-7-steps-master-ai-agents/cover.jpg)
 
