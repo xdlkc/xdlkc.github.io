@@ -10,6 +10,9 @@ tags:
   - "软件工程"
 categories:
   - 翻译
+audio: /uploads/vijayiyengar-accelerating-engineering-team-with-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "06:48"
 ---
 中文翻译｜原作者 [Vijay Iyengar](https://x.com/vijayiyengar)
 

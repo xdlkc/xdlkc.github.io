@@ -1,0 +1,21 @@
+{
+  "slug": "vijayiyengar-accelerating-engineering-team-with-ai",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2153,
+  "chunks": 1,
+  "duration_ms": 408132,
+  "duration": "06:48",
+  "cache_hash": "a10fd9229054b051",
+  "highlights": [
+    "先造超人而非软件工厂：先让一两人产出比常人快3到10倍，借此论证Token成本的合理回报；模型与工具能力已高度趋同，选型可后置，别让卖Token或卖「软件工厂」的炒作压过验证。",
+    "委派上提一个层级：把交付客户功能这类上层目标而非单个编码任务交给Agent，缺上下文就开放Slack、Drive、Zoom权限；内部工具单建side repo少护栏快发布，规模化后仍需自建底层harness。",
+    "云端Agent当牛群管理：合盖笔记本后代码仍持续生成，多会话并行免worktree折腾，环境可动态拉起销毁而非换机即丢；每个Agent配独立本地测试环境，fixtures外置S3避免共享环境异常卡死。",
+    "验证流水线自动化：CI需快且不flaky，GitHub集成自动修失败与合并冲突；审查Agent给低中高风险分级，首轮意见自动修复可在95%场景消解全部实质问题；截图录屏附PR倒逼端到端测试，人工做元审查捕获意图偏差。",
+    "可测试性投入回报高：让Fable造本地可跑的Slack克隆fakeslack，复刻真实API并录屏验证，一次性约100美元Token成本换来自信发布；此前Ghostwriter等Slack原生集成在开发环境难以充分测试。",
+    "统一SQL收口分析：ClickHouse汇聚数据库、日志、事件与监控，只暴露run_sql一个工具即可关联分析，经MCP接入并按发起者做RBAC鉴权；On-Call频道每条告警即触发Agent初判并直提修复PR，忌定时周报式噪音。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
