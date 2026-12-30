@@ -1,0 +1,20 @@
+{
+  "slug": "xiaomovps-5-minimal-agent-harness-repos",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2283,
+  "chunks": 1,
+  "duration_ms": 406296,
+  "duration": "06:46",
+  "cache_hash": "b71e7a39f8554d24",
+  "highlights": [
+    "外壳优先于模型：大模型只负责推理，Agent Harness 本质是工具循环、上下文治理与权限拦截；learn-claude-code 在根目录以 s01～s17 每课加一机制，前8节可打通工具循环与上下文压缩",
+    "目录差分拆层：awesome-agent-architecture 将四套 Harness 拆成 24 个独立目录层；通过相邻目录差分定位新增机制，无需 API Key 即可离线测试，观察增量代码变化",
+    "单工具线性内核：mini-swe-agent 核心类约100行，仅保留 bash 工具与线性对话历史，命令由独立进程执行；在 SWE-bench Verified 通过率超74%，完整仓库约4000行",
+    "零依赖工作流：PocketFlow 以约100行、不到60KB、零第三方依赖实现节点工作流，并把 RAG、MCP、Agent Skills、后台心跳与评审循环做成拆解食谱，降低 Agent 编排门槛",
+    "缓存保活与审查：mini-harness 1400行，依赖 anthropic、mcp；服务端压缩与只追加缓存用于保活，Jev 权限裁判，/goal 引入独立审查员，但仅兼容 Anthropic 消息格式"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

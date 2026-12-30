@@ -15,6 +15,9 @@ original_url: https://x.com/xiaomovps/status/2127337455141753237
 original_title: "读懂 Agent Harness 源码，拆解这 5 个极简开源库最快"
 canonical_original: true
 cover: /uploads/xiaomovps-5-minimal-agent-harness-repos/media-01.jpg
+audio: /uploads/xiaomovps-5-minimal-agent-harness-repos/audio.mp3
+audio_mode: podcast
+audio_duration: "06:46"
 ---
 ![](/uploads/xiaomovps-5-minimal-agent-harness-repos/media-01.jpg)
 
