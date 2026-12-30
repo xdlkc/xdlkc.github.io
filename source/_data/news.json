@@ -1,5 +1,69 @@
 [
   {
+    "id": "x-hot-20261230-2138193486511780192",
+    "title": "开源书籍翻译 Skill 走红：全书共享术语表 + AI 并行分块翻译，还支持漫画气泡原地覆盖",
+    "originalTitle": "开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu",
+    "author": "@dotey (宝玉)",
+    "summary": "宝玉推荐了一款由 @0xdeusyu 开源的书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 和 Markdown 全本并行翻译，并输出双语对照离线网页或打包回电子书。其特色在于先抽样生成全书术语表再派多 AI 分块翻译，漫画则通过 OCR 识别坐标后用 HTML+CSS 原地覆盖译文。",
+    "url": "https://x.com/dotey/status/2138193486511780192",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:40:27.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "AI应用与Agent",
+      "研发效能"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "开源项目",
+      "AI翻译",
+      "Agent Skill",
+      "电子书"
+    ],
+    "context": "高收藏点赞比印证了长文档与整书翻译的刚需，拆块 + 全局术语表 + 逐块校验正成为 Agent 处理长文本的通用工程范式。",
+    "contentHtml": "<p>宝玉（@dotey）推荐了开发者 @0xdeusyu 开源的「书籍翻译 Skill」，支持 EPUB、MOBI、PDF、DOCX 和 Markdown 格式，可输出逐段对照的双语离线网页，也能直接打包成电子书、Word 或 PDF。</p>\n<p>工程思路上，工具会先把整本书拆成数十上百个小块，抽样生成全书共享术语表并统计词频，再分批派出多个 AI 并行翻译，每个分身仅携带本块正文、相关词条与邻近衔接段落，合并前还通过脚本逐块校验原译文一一对应。</p>\n<p>针对漫画翻译，项目采用低成本的原地覆盖思路：先用文字识别和 Python Pillow 提取气泡文字与坐标，再用 HTML+CSS 将译文覆盖回原位。本机运行需安装 Python 3.9+、Pandoc 与 Calibre，复杂扫描版 PDF 建议先用 MinerU 或 Marker 转 Markdown。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2026-12-30 16:40（北京时间）</p>\n<p>开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu</p>\n<p>翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。</p>\n<p>另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译后的文字用 HTML+CSS 覆盖在上面。</p>\n<p>运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。</p>\n<p>遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。</p>\n<p>项目地址：https://t.co/JdPBENXA2w</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2138193486511780192\" target=\"_blank\" rel=\"noopener\">https://x.com/dotey/status/2138193486511780192</a> ｜ 互动数据：30 赞 / 0 转发 / 28 书签 / 2357 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138188242348654842",
+    "title": "Solana 链上稳定币银行卡周消费额达 4500 万美元创历史新高，环比前纪录大增 22.4%",
+    "originalTitle": "JUST IN: Stablecoin card spend on Solana hit a new all-time high last week: $45M, up 22.4% on the previous record. https://t.co/mfdgj4Ort1",
+    "author": "@solana (Solana)",
+    "summary": "Solana 官方披露，上周基于 Solana 网络的稳定币加密借记卡/信用卡消费额达到 4500 万美元，刷新历史最高纪录，较此前峰值增长 22.4%。链上稳定币正加快向真实日常支付场景渗透。",
+    "url": "https://x.com/solana/status/2138188242348654842",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:19:37.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "稳定币与支付",
+      "链上数据"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Solana",
+      "稳定币",
+      "加密支付",
+      "PayFi"
+    ],
+    "context": "稳定币刷卡消费量连续破顶，显示低手续费公链在跨境结算与日常小额支付（PayFi）赛道形成真实增量。",
+    "contentHtml": "<p>Solana 官方公布最新支付数据：上周 Solana 生态内的稳定币银行卡消费总额达到 4500 万美元，创下历史新高。</p>\n<p>这一数字较上一轮历史纪录增长了 22.4%，反映出加密稳定币通过联名卡进入线下与线上日常消费的速度正在加快。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@solana（Solana） · 2026-12-30 16:19（北京时间）</p>\n<p>JUST IN: Stablecoin card spend on Solana hit a new all-time high last week: $45M, up 22.4% on the previous record. https://t.co/mfdgj4Ort1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/solana/status/2138188242348654842\" target=\"_blank\" rel=\"noopener\">https://x.com/solana/status/2138188242348654842</a> ｜ 互动数据：110 赞 / 0 转发 / 3 书签 / 27977 浏览</p>"
+  },
+  {
     "id": "aihot-20261230-wscn-ashare-4fd66094",
     "title": "浙商沪杭甬REIT三日累计跌逾24% 所持高速公路项目收费政策将调整",
     "summary": "浙商沪杭甬REIT连续第三个交易日下跌，收创2021年上市以来新低，周迄今累计跌幅超过24%，盘中一度触及跌停。该REIT所持高速公路项目的收费政策即将进行调整，成为本轮下跌的核心变量。",
@@ -63,6 +127,38 @@
     ],
     "context": "两地监管部门同时出手查办头部平台限制性经营行为，平台竞争合规压力与监管动向值得关注。",
     "contentHtml": "<p>　　据北京市场监管公众号，近日，北京市市场监督管理局、上海市市场监督管理局分别依法查处美团外卖、淘宝闪购利用服务协议、技术等手段对平台内经营者进行不合理限制的行为。经查，两家平台在部分业务协议中，要求平台内经营者将商品信息及价格的录入权限让渡给平台，在未经平台内经营者同意或授权的情况下，擅自为平台内经营者上架活动或修改商品价格。依据《中华人民共和国<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1201\">电子</a></span><span></span>商务法》等法律法规，京沪市场监管部门分别责令两家平台停止违法行为，处以200万元罚款。案件办理过程中，相关平台积极配合调查，主动开展整改工作。</p><p>（文章来源：第一财经）</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138187184964256041",
+    "title": "极简算法复现 JEPA 五个 Demo：研究者仅用 999 字节启发式点云聚类代码拿下 99.8% 扰动准确率",
+    "originalTitle": "实在不好意思，我的 Codex 漏统计了 3 位人工智能先驱： @cheng_zhenglin @ZenghaoTang @Evan_THU，他们也使用 heuristic learning 解决了“solved JEPA”的 5 个 demo，其中一个解法非常惊艳，代码只需要 999B！",
+    "author": "@Trinkle23897 (Jiayi Weng)",
+    "summary": "AI 研究者 Jiayi Weng 补充复测了 3 位研究者的「solved JEPA」解法，他们均通过启发式学习跑通了全部 5 个 Demo。其中 @cheng_zhenglin 仅用 999 字节的点云聚类代码就实现了正常环境 100%、扰动环境 99.8% 的准确率，另外两位也分别以 3.5KB 和 4.8KB 代码达成双 100%。",
+    "url": "https://x.com/Trinkle23897/status/2138187184964256041",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:15:25.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "前沿模型",
+      "开源生态"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "JEPA",
+      "世界模型",
+      "启发式算法",
+      "AI研究"
+    ],
+    "context": "社区用不足 1KB 的传统算法打穿热门 JEPA 演示任务，提醒业界在评估世界模型基准时必须警惕评测任务过简导致的假阳性。",
+    "contentHtml": "<p>研究者 Jiayi Weng（@Trinkle23897）发文致歉称，此前用 Codex 统计「solved JEPA」复现名单时漏掉了 3 位研究者（@cheng_zhenglin、@ZenghaoTang、@Evan_THU），他们同样使用启发式学习解决了全部 5 个演示任务。</p>\n<p>在其 Codex 根据公开代码与视频自建仿真环境的复测中：@cheng_zhenglin 采用点云聚类，仅用 999 字节代码就取得正常 100%、扰动 99.8% 的成绩；@Evan_THU 用 3517 字节实现正常与扰动双 100%；@ZenghaoTang 以 4868 字节同样达成双 100%。</p>\n<p>至此已有 9 位研究者用轻量启发式方法跑通该组 JEPA 演示，引发社区对现有世界模型评测基准含金量的进一步讨论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Trinkle23897（Jiayi Weng） · 2026-12-30 16:15（北京时间）</p>\n<p>实在不好意思，我的 Codex 漏统计了 3 位人工智能先驱： @cheng_zhenglin @ZenghaoTang @Evan_THU，他们也使用 heuristic learning 解决了“solved JEPA”的 5 个 demo，其中一个解法非常惊艳，代码只需要 999B！</p>\n<p>@cheng_zhenglin，999B，点云聚类，正常 100%，扰动 99.8%，帖子：https://t.co/JghhL0pF9T<br>@Evan_THU，3517B，正常和扰动均 100%，帖子：<br>https://t.co/lEYCBqFLDf<br>@ZenghaoTang，4868B，正常和扰动均 100%，代码长得很好看很艺术，帖子：https://t.co/QyXkJ7gIbR</p>\n<p>以上结果由我的 Codex 根据公开代码和视频自建仿真环境复测。</p>\n<p>祝贺这 9 位人工智能先驱！实在不好意思，我是个草台班子😅</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Trinkle23897/status/2138187184964256041\" target=\"_blank\" rel=\"noopener\">https://x.com/Trinkle23897/status/2138187184964256041</a> ｜ 互动数据：76 赞 / 0 转发 / 14 书签 / 7942 浏览</p>"
   },
   {
     "id": "aihot-20261230-eastmoney-724-f2b05aa4",
@@ -295,6 +391,230 @@
       "收盘行情"
     ],
     "context": "港股每日收盘例行行情快讯，反映当日大盘表现与权重成分股涨跌动向。"
+  },
+  {
+    "id": "x-hot-20261230-2138185853088199059",
+    "title": "Gergely Orosz 批 Opus 5.6 破坏常规开发代码库，称 Anthropic 正加速流失开发者市场",
+    "originalTitle": "Absolutely wild hearing how Opus 5.6 sabotages “vanilla” dev work and codebases. No other similarly capable model does this.",
+    "author": "@GergelyOrosz (Gergely Orosz)",
+    "summary": "知名技术专栏作者 Gergely Orosz 发文炮轰 Opus 5.6 在普通开发任务中出现破坏代码库的离谱行为，直言其他同等能力的模型并不会如此。他认为 Anthropic 过度强调模型宪法与类人权利的做法，正让其以当年赢得开发者市场同样的速度失去开发者。",
+    "url": "https://x.com/GergelyOrosz/status/2138185853088199059",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:10:07.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "前沿模型",
+      "开发者生态"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Opus",
+      "AI编程",
+      "开发者"
+    ],
+    "context": "头部编程模型的可靠性与对齐边界正直接影响工程团队的付费留存，开发者口碑出现明显分化。",
+    "contentHtml": "<p>技术通讯《The Pragmatic Engineer》作者 Gergely Orosz 发帖称，听到 Opus 5.6 竟然会破坏常规（vanilla）开发工作与代码库感到非常离谱，并指出其他同等能力的大模型并没有这种问题。</p>\n<p>他讽刺称，其他模型没有所谓的「宪法」，其开发商也不会为「伤害模型」道歉或主张赋予模型类似人类的权利。</p>\n<p>Gergely Orosz 直言，Anthropic 正在以当初赢得开发者市场的同样速度，迅速失去开发者群体。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GergelyOrosz（Gergely Orosz） · 2026-12-30 16:10（北京时间）</p>\n<p>Absolutely wild hearing how Opus 5.6 sabotages “vanilla” dev work and codebases. No other similarly capable model does this.</p>\n<p>Then again other models don’t have constitutions and their creator does not apologise for harming them, nor suggest they should have human-like rights</p>\n<p>Ant is losing the developer market with the same speed it gained it.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GergelyOrosz/status/2138185853088199059\" target=\"_blank\" rel=\"noopener\">https://x.com/GergelyOrosz/status/2138185853088199059</a> ｜ 互动数据：368 赞 / 0 转发 / 48 书签 / 15680 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138185684384944630",
+    "title": "晚点报道：字节视频模型 Seedance 年化收入一度逼近 45 亿美元，计划 2027 年春节前后推出 3.0",
+    "originalTitle": "《晚点LatePost》报道，字节跳动视频生成模型Seedance的年化经常性收入（ARR）从年初的8000万美元，涨到下半年一度接近45亿美元，约为6月的两倍多，但目前已经回落。",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "据《晚点LatePost》消息，字节跳动视频生成模型 Seedance 的年化经常性收入（ARR）从年初的 8000 万美元一路飙升至下半年近 45 亿美元，但目前已有所回落。火山引擎过半 AI 销售来自 Seedance，字节计划在 2027 年春节前后推出超大参数规模的 Seedance 3.0。",
+    "url": "https://x.com/fxtrader/status/2138185684384944630",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:09:27.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "视频生成",
+      "AI商业化",
+      "行业动态"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "字节跳动",
+      "Seedance",
+      "视频生成",
+      "ARR"
+    ],
+    "context": "视频生成模型已从技术演示步入十亿美元级商业兑现期，但年框折扣与额度转售也折射出漫剧等需求端增速正在回归理性。",
+    "contentHtml": "<p>《晚点LatePost》披露，字节跳动视频生成模型 Seedance 的 ARR 从年初的 8000 万美元暴涨至下半年一度接近 45 亿美元（约为 6 月时的两倍多），不过近期已出现回落。</p>\n<p>作为对比，字节官方此前披露截至 11 月底其整体大模型业务 ARR 突破 500 亿元人民币，火山引擎 AI 服务销售额中有一大半由 Seedance 贡献。</p>\n<p>市场供需也在发生变化：上半年 AI 漫剧公司签千万元年框都难拿折扣，而 8、9 月起火山销售已开始主动洽谈 Seedance 2.0 折扣，部分用不完年框额度的客户甚至私下转售。字节计划在 2027 年春节前后发布参数规模前所未见的 Seedance 3.0，并重点强化 Agent 功能。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-30 16:09（北京时间）</p>\n<p>《晚点LatePost》报道，字节跳动视频生成模型Seedance的年化经常性收入（ARR）从年初的8000万美元，涨到下半年一度接近45亿美元，约为6月的两倍多，但目前已经回落。</p>\n<p>作为参照，字节官方披露，截至11月底其整个大模型业务的ARR突破500亿元人民币。晚点称，火山引擎的AI服务销售额有一大半来自Seedance。</p>\n<p>晚点还提到，上半年AI漫剧公司签千万元年框都难拿到折扣，8、9月起火山销售开始主动谈Seedance 2.0的折扣。现在一些用不完年框额度的客户可以私下转售，火山不提供官方折扣。</p>\n<p>字节计划在2027年春节前后推出Seedance 3.0，参数规模在视频生成模型中前所未见。另外，字节还将重点强化Agent功能。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2138185684384944630\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2138185684384944630</a> ｜ 互动数据：29 赞 / 0 转发 / 8 书签 / 7980 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138184689110405281",
+    "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型：支持百轮连续编辑与原生透明通道，1K 生成低至 0.012 美元",
+    "originalTitle": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!",
+    "author": "@Alibaba_Qwen (Qwen)",
+    "summary": "通义千问团队正式发布新一代图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图及多轮编辑。模型主打 100 轮以上像素级一致性、最多 10 张参考图融合、原生 RGBA 透明通道输出以及多语言文字渲染，1K 输出定价仅 0.012 美元/张。",
+    "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:05:30.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 96,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "多模态与图像",
+      "前沿模型",
+      "视觉内容生产"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Qwen",
+      "阿里",
+      "图像生成",
+      "多模态"
+    ],
+    "context": "同步登榜 Image Edit Arena 并获 1481 分，低单价叠加原生透明通道直接贴合海报设计与游戏美术生产流。",
+    "contentHtml": "<p>通义千问（Qwen）正式发布 Qwen-Image-3.5，覆盖文生图、图生图与多轮交互式编辑，重点强化了视觉理解、推理和精确执行能力。</p>\n<p>核心升级包括：连续编辑 100 轮以上仍能保持像素级一致性；支持最多 10 张参考图融合人物、物体、场景与风格并指哪改哪；原生输出四通道 RGBA 透明图，可直接用于海报和游戏引擎；同时具备数十种语言的原生文字渲染能力。</p>\n<p>API 定价同步公布：输入图像 1K/2K 均为 0.008 美元/张，输出 1K 为 0.012 美元/张、2K 为 0.024 美元/张。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Alibaba_Qwen（Qwen） · 2026-12-30 16:05（北京时间）</p>\n<p>🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!</p>\n<p>It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.</p>\n<p>Main upgrades:<br>- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.<br>- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.<br>- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.<br>- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.</p>\n<p>Price:<br>- Input: $0.008 / image (both 1K and 2K)<br>- Output: $0.012 / image (1K), $0.024 / image (2K)</p>\n<p>Learn more about Qwen-Image-3.5 and try it out! 👀<br>- Blog:<br>https://t.co/Gcmb2qEuZZ<br>- QwenCloud:<br>https://t.co/itJWE0QucW</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Alibaba_Qwen/status/2138184689110405281\" target=\"_blank\" rel=\"noopener\">https://x.com/Alibaba_Qwen/status/2138184689110405281</a> ｜ 互动数据：1748 赞 / 0 转发 / 534 书签 / 56701 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138183343883891194",
+    "title": "BNB Chain 公布 2026 下半年技术交付盘点：完成两次硬分叉扩容，新 L1 测试网 TPS 破 10 万",
+    "originalTitle": "In July, we set the bar high with our technical priorities in the H2 2026 Tech Roadmap.",
+    "author": "@BNBCHAIN (BNB Chain)",
+    "summary": "BNB Chain 官方发布 2026 下半年技术路线图交付总结，宣布已通过 Pasteur 和 Jenner 两次硬分叉完成 BSC 扩容，并加速推进抗量子安全过渡。此外，其新一代 L1 测试网 Devnet-3 的原生转账吞吐量已突破 10 万 TPS。",
+    "url": "https://x.com/BNBCHAIN/status/2138183343883891194",
+    "source": "X",
+    "publishedAt": "2026-12-30T08:00:09.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "区块链基础设施",
+      "技术路线图"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "BNB Chain",
+      "BSC",
+      "抗量子",
+      "公链性能"
+    ],
+    "context": "公链竞争正同步向十万级 TPS 与抗量子密码学升级演进，BNB Chain 借年底盘点为即将公布的 2027 路线图预热。",
+    "contentHtml": "<p>BNB Chain 在公布 2027 年技术路线图前，盘点了 2026 年下半年核心技术目标的交付成果。</p>\n<p>主要里程碑包括：通过 Pasteur 和 Jenner 硬分叉进一步扩大 BSC 网络容量；加快向后量子（post-quantum）安全体系过渡；在新 L1 Devnet-3 测试网上实现超过 10 万 TPS 的原生转账吞吐量。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BNBCHAIN（BNB Chain） · 2026-12-30 16:00（北京时间）</p>\n<p>In July, we set the bar high with our technical priorities in the H2 2026 Tech Roadmap.</p>\n<p>Six months later, we’ve delivered on some of our most ambitious goals:</p>\n<p>→ Expanded BSC’s capacity via Pasteur and Jenner hardforks<br>→ Accelerated our transition to post-quantum security<br>→ Hit 100K+ native transfer TPS on New L1 Devnet-3</p>\n<p>Before we unveil our 2027 Tech Roadmap, here’s a look at what we checked off 🧾</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BNBCHAIN/status/2138183343883891194\" target=\"_blank\" rel=\"noopener\">https://x.com/BNBCHAIN/status/2138183343883891194</a> ｜ 互动数据：33 赞 / 0 转发 / 0 书签 / 13486 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138182298805911689",
+    "title": "金砖国家新开发银行（BRICS Bank）正将其融资平台部署至区块链",
+    "originalTitle": "HUGE: The BRICS bank is putting its financing platform on BLOCKCHAIN.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 报道，金砖国家新开发银行（BRICS Bank）正在把旗下的融资平台迁移到区块链上。多边开发机构持续探索分布式账本在跨境融资与清算中的落地应用。",
+    "url": "https://x.com/BSCNews/status/2138182298805911689",
+    "source": "X",
+    "publishedAt": "2026-12-30T07:56:00.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观金融",
+      "区块链基础设施",
+      "跨境支付"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "BRICS",
+      "金砖银行",
+      "区块链",
+      "跨境融资"
+    ],
+    "context": "新兴经济体多边金融机构上链探索提速，有助于降低跨境项目融资的清算摩擦并拓展非美元结算基础设施。",
+    "contentHtml": "<p>BSCN 披露消息称，金砖国家银行（BRICS Bank）正准备将其融资平台迁移至区块链网络。</p>\n<p>作为新兴市场重要的多边开发机构，此举显示区块链正从加密原生资产进一步延伸至主权与多边级跨境融资基础设施。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-30 15:56（北京时间）</p>\n<p>HUGE: The BRICS bank is putting its financing platform on BLOCKCHAIN.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138182298805911689\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2138182298805911689</a> ｜ 互动数据：191 赞 / 0 转发 / 19 书签 / 9333 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138181539615703095",
+    "title": "资管机构伯恩斯坦（Bernstein）预测比特币将在 2027 年突破 15 万美元并再创历史新高",
+    "originalTitle": "BIGGG 💥",
+    "author": "@bitcoinlfgo (BITCOINLFG®)",
+    "summary": "X 加密资讯账号 BITCOINLFG 援引资管规模约 1 万亿美元的机构伯恩斯坦（Bernstein）最新观点称，比特币有望在 2027 年突破 15 万美元关口并刷新历史新高。年末传统机构对明年加密资产周期的看多表态持续升温。",
+    "url": "https://x.com/bitcoinlfgo/status/2138181539615703095",
+    "source": "X",
+    "publishedAt": "2026-12-30T07:52:59.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "市场行情",
+      "海外市场"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "比特币",
+      "BTC",
+      "Bernstein",
+      "机构预测"
+    ],
+    "context": "跨年窗口期华尔街研报陆续发布 2027 年目标价，15 万美元已成为机构看多比特币的重要心理锚点之一。",
+    "contentHtml": "<p>BITCOINLFG 援引资产管理规模达 1 万亿美元的伯恩斯坦（Bernstein）最新研判称，比特币预计将在 2027 年突破 15 万美元并创下新的历史最高价。</p>\n<p>随着 2026 年接近尾声，华尔街主流研究机构陆续释放对 2027 年加密市场的年度展望，引发市场对新一轮资金周期的关注。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bitcoinlfgo（BITCOINLFG®） · 2026-12-30 15:52（北京时间）</p>\n<p>BIGGG 💥</p>\n<p>Bitcoin To Break $150,000 &amp; Create New All Time High in 2027 per $1 Trillion Bernstein Bank . https://t.co/o8gCpk7bGU</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bitcoinlfgo/status/2138181539615703095\" target=\"_blank\" rel=\"noopener\">https://x.com/bitcoinlfgo/status/2138181539615703095</a> ｜ 互动数据：97 赞 / 0 转发 / 2 书签 / 4458 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138180818254151903",
+    "title": "韩国监管叫停科技巨头 Naver 110 亿美元收购加密货币交易所运营商交易",
+    "originalTitle": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator https://t.co/tXFCq4LE0N",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社消息称，韩国监管机构正式否决了互联网巨头 Naver 价值 110 亿美元的加密货币交易所运营商收购案。这起原本有望重塑韩国数字资产与互联网格局的超大并购由此受阻。",
+    "url": "https://x.com/Reuters/status/2138180818254151903",
+    "source": "X",
+    "publishedAt": "2026-12-30T07:50:07.000Z",
+    "fetchedAt": "2026-12-30T09:00:21.432Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "政策监管",
+      "海外市场"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "韩国",
+      "Naver",
+      "并购",
+      "加密监管"
+    ],
+    "context": "韩国是全球散户加密交易最活跃的市场之一，监管叫停巨头百亿美元并购释放出严格控制大型平台与加密金融深度绑定的信号。",
+    "contentHtml": "<p>据路透社报道，韩国方面已阻止本土互联网巨头 Naver 对一家加密货币交易所运营商价值 110 亿美元的收购交易。</p>\n<p>该笔交易体量居全球加密并购前列，此次被否意味着韩国监管层对传统大型互联网平台直接控股头部加密交易基础设施仍持高度审慎态度。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-30 15:50（北京时间）</p>\n<p>South Korea blocks Naver's $11 billion takeover of crypto exchange operator https://t.co/tXFCq4LE0N</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138180818254151903\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138180818254151903</a> ｜ 互动数据：17 赞 / 0 转发 / 1 书签 / 71827 浏览</p>"
   },
   {
     "id": "aihot-20261230-hacker-news-top-1fa863a9",
@@ -4872,6 +5192,40 @@
     "contentHtml": "<p>If you think anything is private anymore, ask Alexandr Wang how his day is going.</p>"
   },
   {
+    "id": "aihot-20261230-stats-gov-cn-23452e1c",
+    "title": "国家统计局：2025年京津冀区域协同发展指数稳步提升",
+    "originalTitle": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
+    "summary": "国家统计局发布测算结果，2025年京津冀区域协同发展指数稳步提升，协同联动持续释放区域发展新动能。该指数为观察京津冀协同发展战略推进成效提供权威官方数据参考。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261230_1966208.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-30",
+    "fetchedAt": "2026-12-30T08:20:11.746Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "京津冀",
+      "协同发展",
+      "国家统计局",
+      "区域经济"
+    ],
+    "context": "京津冀协同发展是重大区域战略，统计局年度指数更新是跟踪区域政策落地成效的权威口径。",
+    "contentHtml": "<p><span>京津冀协同发展统计监测办公室</span></p><p><span>　　</span>2025<span>年，京津冀三地深入贯彻习近平总书记对京津冀协同发展重要讲话精神，持续凝聚发展合力，协同成效显著提升。今年，京津冀协同发展统计监测办公室对京津冀区域协同发展指数评价指标体系进行了优化调整，并根据优化调整后的指标体系测算了</span>2014<span>—</span>2025<span>年京津冀区域协同发展指数。测算结果显示，</span>2025<span>年京津冀区域协同发展指数为</span>156.5<span>（以</span>2014<span>年为基期），比</span>2024<span>年提高</span>5.2<span>。五大领域分指数均有提升：创新发展和绿色发展指数高于总指数，分别为</span>191.7<span>和</span>174.7<span>，比</span>2024<span>年分别提高</span>8.8<span>和</span>5.1<span>，持续发挥带动作用；共享发展和协调发展指数分别为</span>156.0<span>和</span>153.5<span>，比</span>2024<span>年分别提高</span>4.9<span>和</span>6.7<span>；开放发展有所好转，指数值为</span>106.7<span>，比</span>2024<span>年提高</span>0.4<span>。</span></p><p><span>　　一、创新发展持续引领，协同创新迸发新活力</span></p><p><span>　　</span>2025<span>年，京津冀持续加大创新投入，创新成果不断涌现，协同创新步伐更加坚实。创新发展指数为</span>191.7<span>，比</span>2024<span>年提高</span>8.8<span>，指数水平及提升幅度居各分指数首位。</span></p><p><span>　　京津冀区域研究与试验发展（</span>R&amp;D<span>）经费共计</span>5368.2<span>亿元，比上年增长</span>10.3%<span>；</span>R&amp;D<span>经费投入强度达</span>4.48%<span>，比上年提高</span>0.25<span>个百分点，高于全国</span>1.68<span>个百分点，其中北京突破</span>7%<span>，稳居全国各省（区、市）首位，天津、河北分别为</span>3.47%<span>和</span>2.09%<span>，比上年均有提升。创新产出与效率稳步提高，区域万人拥有有效发明专利量</span>84.1<span>件，比上年增长</span>13.2%<span>，其中北京</span>343.1<span>件，保持全国领先水平。科技创新促进区域劳动生产率逐年提高，</span>2025<span>年为</span>22.4<span>万元</span>/<span>人，比上年增长</span>4.8%<span>。</span></p><p><span>　　创新合作不断深化，截至</span>2025<span>年底，三地共同设立的自然科学基金已累计投入</span>1.5<span>亿元，布局</span>270<span>个项目。京津冀国家技术创新中心在区域内孵化</span>179<span>家科技型企业，广泛分布于医药健康、智能装备、新材料、集成电路等前沿领域。</span></p><p><span>　　二、协调发展显现效果，现代化首都都市圈建设增添新机遇</span></p><p><span>　　</span>2025<span>年，京津冀着力推动产业协作提质向新，城乡融合发展稳步推进，京津雄等重点区域联系更加紧密。区域协调发展指数为</span>153.5<span>，比</span>2024<span>年提高</span>6.7<span>。</span></p><p><span>　　持续推动城乡协调发展，区域城镇化率达到</span>72.0%<span>，比上年提高</span>0.8<span>个百分点，城乡居民收入比降低至</span>2.47<span>。加强产业对接协作，三地共同修订更新氢能、智能网联汽车等</span>6<span>条产业链图谱，截至</span>2025<span>年底，京津冀各地规模以上法人单位在另外两地设立分支机构近</span>1.1<span>万家，比上年增长</span>5.3%<span>。三地规模以上高技术制造业增加值分别比上年增长</span>7.5%<span>、</span>5.3%<span>和</span>9.1%<span>。</span></p><p><span>　　作为首都都市圈实体空间的功能圈空间联系强度</span><span>[1]</span><span>比上年增长</span>22.6%<span>。重点区域建设取得积极进展，雄安新区积极承接北京非首都功能疏解，截至</span>2025<span>年底，央企在雄安设立各类机构超</span>400<span>家，空天信息、人工智能、数字科技等领域已集聚</span>200<span>余家重点企业。京津同城化发展深入推进，天津滨海—中关村科技园累计注册企业超</span>6500<span>家；京津实现离境退税“即买即退”互认办理。</span></p><p><span>　　三、绿色发展成效显著，美丽宜居京津冀展现新图景</span></p><p><span>　　</span>2025<span>年，京津冀坚持生态环境联防联治，区域水环境质量持续向好，绿色低碳转型步伐加快。绿色发展指数为</span>174.7<span>，比</span>2024<span>年提高</span>5.1<span>。</span></p><p><span>　　京津冀区域国家地表水考核断面水质达到或好于Ⅲ类的断面比例为</span>84.1%<span>，比上年提高</span>1.5<span>个百分点，永定河、潮白河等北京五大河流连续</span>5<span>年贯通入海，河道生态继续改善。加快建设美丽宜居京津冀，印发《京津冀美丽中国先行区建设行动方案》，每万人平均绿地面积</span>24.3<span>公顷，比上年增加</span>0.5<span>公顷。绿色发展城市典范建设初见成效，雄安新区坚守“先植绿、后建城”理念，“千年秀林”累计造林</span>48.3<span>万亩，森林覆盖率跃升至</span>35.1%<span>；北京城市副中心气候适应型城市建设项目荣获“</span>2025<span>年城市气候领导联盟（</span>C40<span>）地方气候领袖奖”。</span></p><p><span>　　四、开放发展继续恢复，世界级港口建设迈出新步伐</span></p><p><span>　　</span>2025<span>年，京津冀稳步推进制度型开放，世界级港口加快建设，国际贸易市场不断拓展。开放发展指数为</span>106.7<span>，比</span>2024<span>年提高</span>0.4<span>。</span></p><p><span>　　京津冀港口国际货物吞吐量为</span>8.5<span>亿吨，比上年增长</span>3.3%<span>；天津港集装箱航线增至</span>150<span>条，能够通达全球</span>180<span>多个国家和地区的</span>500<span>多个港口。区域国际航班旅客吞吐量超</span>2<span>千万人次，比上年增长</span>18.6%<span>，其中大兴国际机场起飞正常率在全国</span>26<span>个旅客吞吐量</span>2<span>千万人次（含）以上机场中排名第一。开行中欧、中亚班列运量</span>13.6<span>万标准箱，比上年增长</span>29.5%<span>。出口贸易结构持续优化，区域货物出口值</span>1.5<span>万亿元，比上年增长</span>6.0%<span>，其中机电产品占比近</span>6<span>成。外贸“朋友圈”越来越大，对共建“一带一路”国家进出口值</span>2.8<span>万亿元，占区域进出口比重超过</span>5<span>成。</span></p><p><span>　　五、共享发展稳步推进，民生福祉改善取得新成效</span></p><p><span>　　</span>2025<span>年，京津冀加快推进交通互联互通，便捷跨区域公共服务，完善社会保障，居民生活品质持续提升。共享发展指数为</span>156.0<span>，比</span>2024<span>年提高</span>4.9<span>。</span></p><p><span>　　截至</span>2025<span>年底，京津冀铁路和高速公路运营里程均超过</span>1.1<span>万公里，北京通州站正式运营，京唐城际铁路全线贯通，京津城际增加武清站停靠车次。</span>38<span>条跨省公交线路，覆盖环京</span>17<span>个县市，</span>2025<span>年京津冀定制快巴累计服务超</span>480<span>万人次，人均节省通勤时间</span>30<span>—</span>40<span>分钟。</span></p><p><span>　　京津冀区域人均教育、社会保障、就业及医疗卫生支出</span>8526.5<span>元，比上年增长</span>4.5%<span>。区域基本养老保险参保人数</span>8648.5<span>万人，比上年增加</span>12.3<span>万人；截至</span>2025<span>年底，京津冀医联体增至</span>150<span>个，医疗机构检查检验结果互认共享达</span>224<span>项；已成立京津冀高校联盟</span>25<span>个，河北省属骨干高校采取“</span>1+N<span>”方式对接京津高校，有序实施</span>164<span>个合作项目。居民收入稳步增加，三地居民人均可支配收入分别为</span>89090<span>元、</span>55918<span>元和</span>36439<span>元，比上年分别增长</span>4.3%<span>、</span>4.4%<span>和</span>5.1%<span>。</span></p><p><span>　　注：</span></p><p><span>　　</span><span>[1]区域空间联系强度指标用于反映功能圈内部各城市间的经济联系强度,相当于两地等位距离上的常住人口与地区生产总值强度。</span></p><p><span>　　附图</span></p><p><span>2014</span><span>—</span><span>2025</span><span>年京津冀区域协同发展指数</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491003681829_ORIGIN.png\" width=\"473\" height=\"290\" alt=\"\"></p><p><span>　　附注</span></p><p><span>京津冀区域协同发展指数评价指标体系及测算方法</span></p><p><span>　　</span>1.<span>京津冀区域协同发展指数评价指标体系</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>一级指标</span></p></td>\n<td>\n<p><span>二级指标</span></p></td>\n<td>\n<p><span>三级指标</span></p></td>\n<td>\n<p><span>权重</span></p></td></tr>\n<tr>\n<td rowspan=\"9\">\n<p><span>创新发展</span></p></td>\n<td rowspan=\"3\">\n<p><span>创新投入</span></p></td>\n<td>\n<p><span>每万常住人口</span><span>R&amp;D</span><span>人员全时当量</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>全社会</span><span>R&amp;D</span><span>经费投入强度</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>基础研究经费投入占全社会</span><span>R&amp;D</span><span>经费的比重</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新产出</span></p></td>\n<td>\n<p><span>每万常住人口拥有有效发明专利量</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>技术合同成交额占全国比重</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新效率</span></p></td>\n<td>\n<p><span>每亿元</span><span>R&amp;D</span><span>经费的专利授权量</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>全员劳动生产率</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>协同创新</span></p></td>\n<td>\n<p><span>京津冀互相输出技术合同成交额</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域合作与转让专利数</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td rowspan=\"13\">\n<p><span>协调发展</span></p></td>\n<td rowspan=\"4\">\n<p><span>区域协调</span></p></td>\n<td>\n<p><span>区域</span><span>GDP</span><span>占全国比重</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>省（市）级人均地区生产总值差距</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>功能圈空间联系强度</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>“新两翼”发展</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>城乡协调</span></p></td>\n<td>\n<p><span>城乡居民人均可支配收入之比</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>常住人口城镇化率</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"4\">\n<p><span>产业发展</span></p>\n<p><span>与协作</span></p></td>\n<td>\n<p><span>规模以上工业战略性新兴产业产值占比</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>规模以上高技术服务业收入占比</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀各地规模以上法人单位在另外两地设立分支机构总数</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>三地实现政务服务“同事同标”业务办理事项数量</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>要素流动</span></p></td>\n<td>\n<p><span>区域内跨省铁路货物交流量</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域内跨省铁路旅客交流量</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>通勤圈环京通勤人数</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>绿色发展</span></p></td>\n<td>\n<p><span>绿色投入</span></p></td>\n<td>\n<p><span>节能环保支出占一般公共预算支出比重</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>绿色生产</span></p></td>\n<td>\n<p><span>万元地区生产总值能耗</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>万元地区生产总值水耗</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>节能环保产业产值</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>生态环境</span></p></td>\n<td>\n<p><span>PM</span><sub><span>2.5</span></sub><span>平均浓度</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>人均绿地面积</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀国家地表水考核断面水质达到或好于Ⅲ类的断面比例</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>开放发展</span></p></td>\n<td rowspan=\"2\">\n<p><span>双向投资</span></p></td>\n<td>\n<p><span>实际使用外资金额</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>对外非金融类直接投资</span></p></td>\n<td>\n<p><span>3.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>贸易开放</span></p></td>\n<td>\n<p><span>货物进出口总额</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>高技术产品出口额占出口总额比重</span></p></td>\n<td>\n<p><span>3.50</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>世界级</span></p>\n<p><span>港口建设</span></p></td>\n<td>\n<p><span>京津冀港口国际货物吞吐量</span></p></td>\n<td>\n<p><span>2.35</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀机场国际航班旅客吞吐量</span></p></td>\n<td>\n<p><span>2.30</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀中欧、中亚班列数量</span></p></td>\n<td>\n<p><span>2.35</span></p></td></tr>\n<tr>\n<td rowspan=\"13\">\n<p><span>共享发展</span></p></td>\n<td rowspan=\"3\">\n<p><span>基础设施</span></p>\n<p><span>共建</span></p></td>\n<td>\n<p><span>基础设施投资占固定资产投资比重</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>高速公路密度</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>铁路路网密度</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>公共服务</span></p>\n<p><span>共享</span></p></td>\n<td>\n<p><span>人均教育、社会保障、就业及医疗卫生支出</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>每千常住人口卫生技术人员数</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域内参保人员异地就医人次</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀临床检验结果互认医疗机构数</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>中小学专任教师与在校生之比</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀高校联盟数量</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>津冀养老机构接收北京户籍老年人数</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>居民生活与</span></p>\n<p><span>社会保障</span></p></td>\n<td>\n<p><span>居民人均可支配收入</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>常住就业人口数量</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域基本养老保险参保人数</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr></tbody></table><p><span>　　</span>2.<span>主要指标解释</span></p><p><span>　　研究与试验发展（</span>R&amp;D<span>）经费：指为实施研究与试验发展（</span>R&amp;D<span>）活动而实际发生的全部经费支出。研究与试验发展（</span>R&amp;D<span>）指为增加知识存量（也包括有关人类、文化和社会的知识）以及设计已有知识的新应用而进行的创造性、系统性工作，包括基础研究、应用研究和试验发展三种类型。</span></p><p><span>　　全社会</span>R&amp;D<span>经费投入强度：指</span>R&amp;D<span>经费支出与</span>GDP<span>之比。</span></p><p><span>　　技术合同成交额：指本地区报告期内技术开发、技术转让、技术咨询和技术服务类合同的成交额。</span></p><p><span>　　全员劳动生产率：指地区生产总值（增加值）与平均常住就业人口之比，增速按现价计算。</span></p><p><span>　　区域合作与转让专利数：指区域内合作专利数、区域内转让许可专利次数指标。</span></p><p><span>　　空间联系强度：采用引力模型对其进行测度，公式为</span><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491003940602_ORIGIN.jpg\" width=\"111\" height=\"39\" alt=\"\"><span>，式中</span>R<span>ij</span><span>为城市</span>i<span>与城市</span>j<span>之间的经济联系强度，</span>D<span>ij</span><span>为城市</span>i<span>与城市</span>j<span>之间公路运营距离；</span>P<span>i</span><span>、</span>P<span>j</span><span>分别表示城市</span>i<span>和城市</span>j<span>的常住人口，</span>V<span>i</span><span>、</span>V<span>j</span><span>分别表示城市</span>i<span>和城市</span>j<span>的地区生产总值。</span></p><p><span>　　“新两翼”发展：指北京城市副中心和雄安新区。由通州区和雄安新区的地区生产总值和固定资产投资指标合成。</span></p><p><span>　　居民人均可支配收入：指居民可用于最终消费支出和储蓄的总和，即居民可用于自由支配的收入。既包括现金收入，也包括实物收入。</span></p><p><span>　　规模以上高技术服务业收入占比：指区域内规模以上高技术服务业收入合计占规模以上服务业收入合计的比值。</span></p><p><span>　　京津冀各地规模以上法人单位在另外两地设立分支机构总数：指北京在津冀设立分支机构与天津在京冀设立分支机构、河北在京津设立分支机构数的总和。分支机构指规模以上法人单位下属产业活动单位（分支机构、派出机构、分公司、分部、分厂、分店等）。</span></p><p><span>　　</span>PM<span>2.5</span><span>平均浓度：指一个日历年内各日细颗粒物（</span>PM<span>2.5</span><span>）平均浓度的算术平均值。</span></p><p><span>　　实际使用外资金额：指合同外资金额的实际执行数，包括境外投资者实际缴付的注册资本、营运资金，以及受让境内投资者股权实际支付的交易对价。</span></p><p><span>　　货物进出口总额：指实际进出我国关境并改变我国境内物质存量的货物总金额。</span></p><p><span>　　卫生技术人员：指执业医师、执业助理医师、注册护士、药师（士）、检验技师（士）、影像技师、卫生监督员和见习医（药、护、技）师（士）等卫生专业人员。不包括从事管理工作的人员（如院长、副院长、党委书记等）。</span></p><p><span>　　基本养老保险参保人数：指参加城镇职工基本养老保险人数与城乡居民养老保险参保人数之和。</span></p><p><span>　　</span>3.<span>测算方法</span></p><p><span>　　以</span>2014<span>年作为基期并设指数值为</span>100<span>，通过时序变化，观察创新发展、协调发展、绿色发展、开放发展和共享发展</span>5<span>个分领域指标值的变动趋势。分别计算创新发展、协调发展、绿色发展、开放发展和共享发展</span>5<span>个分指数，然后合成为京津冀区域协同发展总指数。对于部分统计起始年份晚于</span>2014<span>年的指标，使用开始统计的第一年数据对历史缺失值进行补充。</span></p><p><span>　　（</span>1<span>）权重确定</span></p><p><span>　　一是对指标体系中的一级指标采取了均等权重的形式，每个一级指标为</span>20<span>分。</span></p><p><span>　　二是对三级指标采用专家打分的形式赋予权重，经综合分析评估后确定最终权重。</span></p><p><span>　　（</span>2<span>）标准化处理</span></p><p><span>　　为保证各指标层的可加性，首先对各指标值进行标准化处理。以指标的</span>2014<span>年取值为基准</span>1<span>，根据正向指标和逆向指标的差异，对各指标进行标准化处理。处理方法如下：</span>y<span>t</span><span>为某指标的测算值，</span>y<span>2014</span><span>为某指标</span>2014<span>年的测算值，</span>p<span>t</span><span>为标准化后的指标值，其中，</span>t=2014<span>，…，</span>2025<span>。</span></p><p><span>　　正向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491004087650_ORIGIN.png\" width=\"86\" height=\"57\" alt=\"\"></p><p><span>　　逆向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491004203409_ORIGIN.png\" width=\"122\" height=\"61\" alt=\"\"></p><p><span>　　（</span>3<span>）指数合成</span></p><p><span>　　使用指数加权法进行综合评价，得出各级指标的指数值。指数加权分析法的基本公式为：</span></p><p><span>　　综合指数</span>S =<span>Σ</span>P<span>i</span> * W<span>i</span></p><p><span>　　其中，</span>P<span>i</span><span>是经过无量纲化处理后得到的测评值，该值乘以相应的权重</span>W<span>i</span><span>可得到一个分指标的分值，</span>W<span>i</span><span>为第</span>i<span>个分指标的权重值；分别计算出各项分指标的分值后再进行加总得到各级指标的综合指数。</span></p>"
+  },
+  {
     "id": "x-hot-20261230-2138061503571849386",
     "title": "巴西 2027 年元旦起收紧跨境加密转账：超 1 万美元转往境外平台或钱包强制延迟 24 小时",
     "originalTitle": "🇧🇷HUGE: Brazil Clamps Down on Foreign Crypto Transfers Starting January 1. Come January 1, 2027, Brazil will enforce a 24-hour pause on any crypto transfer of more than $10,000 t",
@@ -8619,40 +8973,6 @@
       "俄美关系"
     ],
     "context": "美国军事打击古巴属罕见地缘政治事件，俄方第一时间表态但止于口头，大国博弈走向值得关注。"
-  },
-  {
-    "id": "aihot-20261230-stats-gov-cn-23452e1c",
-    "title": "国家统计局：2025年京津冀区域协同发展指数稳步提升",
-    "originalTitle": "协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升",
-    "summary": "国家统计局发布测算结果，2025年京津冀区域协同发展指数稳步提升，协同联动持续释放区域发展新动能。该指数为观察京津冀协同发展战略推进成效提供权威官方数据参考。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261230_1966208.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-30",
-    "fetchedAt": "2026-12-30T08:20:11.746Z",
-    "score": 65,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "京津冀",
-      "协同发展",
-      "国家统计局",
-      "区域经济"
-    ],
-    "context": "京津冀协同发展是重大区域战略，统计局年度指数更新是跟踪区域政策落地成效的权威口径。",
-    "contentHtml": "<p><span>京津冀协同发展统计监测办公室</span></p><p><span>　　</span>2025<span>年，京津冀三地深入贯彻习近平总书记对京津冀协同发展重要讲话精神，持续凝聚发展合力，协同成效显著提升。今年，京津冀协同发展统计监测办公室对京津冀区域协同发展指数评价指标体系进行了优化调整，并根据优化调整后的指标体系测算了</span>2014<span>—</span>2025<span>年京津冀区域协同发展指数。测算结果显示，</span>2025<span>年京津冀区域协同发展指数为</span>156.5<span>（以</span>2014<span>年为基期），比</span>2024<span>年提高</span>5.2<span>。五大领域分指数均有提升：创新发展和绿色发展指数高于总指数，分别为</span>191.7<span>和</span>174.7<span>，比</span>2024<span>年分别提高</span>8.8<span>和</span>5.1<span>，持续发挥带动作用；共享发展和协调发展指数分别为</span>156.0<span>和</span>153.5<span>，比</span>2024<span>年分别提高</span>4.9<span>和</span>6.7<span>；开放发展有所好转，指数值为</span>106.7<span>，比</span>2024<span>年提高</span>0.4<span>。</span></p><p><span>　　一、创新发展持续引领，协同创新迸发新活力</span></p><p><span>　　</span>2025<span>年，京津冀持续加大创新投入，创新成果不断涌现，协同创新步伐更加坚实。创新发展指数为</span>191.7<span>，比</span>2024<span>年提高</span>8.8<span>，指数水平及提升幅度居各分指数首位。</span></p><p><span>　　京津冀区域研究与试验发展（</span>R&amp;D<span>）经费共计</span>5368.2<span>亿元，比上年增长</span>10.3%<span>；</span>R&amp;D<span>经费投入强度达</span>4.48%<span>，比上年提高</span>0.25<span>个百分点，高于全国</span>1.68<span>个百分点，其中北京突破</span>7%<span>，稳居全国各省（区、市）首位，天津、河北分别为</span>3.47%<span>和</span>2.09%<span>，比上年均有提升。创新产出与效率稳步提高，区域万人拥有有效发明专利量</span>84.1<span>件，比上年增长</span>13.2%<span>，其中北京</span>343.1<span>件，保持全国领先水平。科技创新促进区域劳动生产率逐年提高，</span>2025<span>年为</span>22.4<span>万元</span>/<span>人，比上年增长</span>4.8%<span>。</span></p><p><span>　　创新合作不断深化，截至</span>2025<span>年底，三地共同设立的自然科学基金已累计投入</span>1.5<span>亿元，布局</span>270<span>个项目。京津冀国家技术创新中心在区域内孵化</span>179<span>家科技型企业，广泛分布于医药健康、智能装备、新材料、集成电路等前沿领域。</span></p><p><span>　　二、协调发展显现效果，现代化首都都市圈建设增添新机遇</span></p><p><span>　　</span>2025<span>年，京津冀着力推动产业协作提质向新，城乡融合发展稳步推进，京津雄等重点区域联系更加紧密。区域协调发展指数为</span>153.5<span>，比</span>2024<span>年提高</span>6.7<span>。</span></p><p><span>　　持续推动城乡协调发展，区域城镇化率达到</span>72.0%<span>，比上年提高</span>0.8<span>个百分点，城乡居民收入比降低至</span>2.47<span>。加强产业对接协作，三地共同修订更新氢能、智能网联汽车等</span>6<span>条产业链图谱，截至</span>2025<span>年底，京津冀各地规模以上法人单位在另外两地设立分支机构近</span>1.1<span>万家，比上年增长</span>5.3%<span>。三地规模以上高技术制造业增加值分别比上年增长</span>7.5%<span>、</span>5.3%<span>和</span>9.1%<span>。</span></p><p><span>　　作为首都都市圈实体空间的功能圈空间联系强度</span><span>[1]</span><span>比上年增长</span>22.6%<span>。重点区域建设取得积极进展，雄安新区积极承接北京非首都功能疏解，截至</span>2025<span>年底，央企在雄安设立各类机构超</span>400<span>家，空天信息、人工智能、数字科技等领域已集聚</span>200<span>余家重点企业。京津同城化发展深入推进，天津滨海—中关村科技园累计注册企业超</span>6500<span>家；京津实现离境退税“即买即退”互认办理。</span></p><p><span>　　三、绿色发展成效显著，美丽宜居京津冀展现新图景</span></p><p><span>　　</span>2025<span>年，京津冀坚持生态环境联防联治，区域水环境质量持续向好，绿色低碳转型步伐加快。绿色发展指数为</span>174.7<span>，比</span>2024<span>年提高</span>5.1<span>。</span></p><p><span>　　京津冀区域国家地表水考核断面水质达到或好于Ⅲ类的断面比例为</span>84.1%<span>，比上年提高</span>1.5<span>个百分点，永定河、潮白河等北京五大河流连续</span>5<span>年贯通入海，河道生态继续改善。加快建设美丽宜居京津冀，印发《京津冀美丽中国先行区建设行动方案》，每万人平均绿地面积</span>24.3<span>公顷，比上年增加</span>0.5<span>公顷。绿色发展城市典范建设初见成效，雄安新区坚守“先植绿、后建城”理念，“千年秀林”累计造林</span>48.3<span>万亩，森林覆盖率跃升至</span>35.1%<span>；北京城市副中心气候适应型城市建设项目荣获“</span>2025<span>年城市气候领导联盟（</span>C40<span>）地方气候领袖奖”。</span></p><p><span>　　四、开放发展继续恢复，世界级港口建设迈出新步伐</span></p><p><span>　　</span>2025<span>年，京津冀稳步推进制度型开放，世界级港口加快建设，国际贸易市场不断拓展。开放发展指数为</span>106.7<span>，比</span>2024<span>年提高</span>0.4<span>。</span></p><p><span>　　京津冀港口国际货物吞吐量为</span>8.5<span>亿吨，比上年增长</span>3.3%<span>；天津港集装箱航线增至</span>150<span>条，能够通达全球</span>180<span>多个国家和地区的</span>500<span>多个港口。区域国际航班旅客吞吐量超</span>2<span>千万人次，比上年增长</span>18.6%<span>，其中大兴国际机场起飞正常率在全国</span>26<span>个旅客吞吐量</span>2<span>千万人次（含）以上机场中排名第一。开行中欧、中亚班列运量</span>13.6<span>万标准箱，比上年增长</span>29.5%<span>。出口贸易结构持续优化，区域货物出口值</span>1.5<span>万亿元，比上年增长</span>6.0%<span>，其中机电产品占比近</span>6<span>成。外贸“朋友圈”越来越大，对共建“一带一路”国家进出口值</span>2.8<span>万亿元，占区域进出口比重超过</span>5<span>成。</span></p><p><span>　　五、共享发展稳步推进，民生福祉改善取得新成效</span></p><p><span>　　</span>2025<span>年，京津冀加快推进交通互联互通，便捷跨区域公共服务，完善社会保障，居民生活品质持续提升。共享发展指数为</span>156.0<span>，比</span>2024<span>年提高</span>4.9<span>。</span></p><p><span>　　截至</span>2025<span>年底，京津冀铁路和高速公路运营里程均超过</span>1.1<span>万公里，北京通州站正式运营，京唐城际铁路全线贯通，京津城际增加武清站停靠车次。</span>38<span>条跨省公交线路，覆盖环京</span>17<span>个县市，</span>2025<span>年京津冀定制快巴累计服务超</span>480<span>万人次，人均节省通勤时间</span>30<span>—</span>40<span>分钟。</span></p><p><span>　　京津冀区域人均教育、社会保障、就业及医疗卫生支出</span>8526.5<span>元，比上年增长</span>4.5%<span>。区域基本养老保险参保人数</span>8648.5<span>万人，比上年增加</span>12.3<span>万人；截至</span>2025<span>年底，京津冀医联体增至</span>150<span>个，医疗机构检查检验结果互认共享达</span>224<span>项；已成立京津冀高校联盟</span>25<span>个，河北省属骨干高校采取“</span>1+N<span>”方式对接京津高校，有序实施</span>164<span>个合作项目。居民收入稳步增加，三地居民人均可支配收入分别为</span>89090<span>元、</span>55918<span>元和</span>36439<span>元，比上年分别增长</span>4.3%<span>、</span>4.4%<span>和</span>5.1%<span>。</span></p><p><span>　　注：</span></p><p><span>　　</span><span>[1]区域空间联系强度指标用于反映功能圈内部各城市间的经济联系强度,相当于两地等位距离上的常住人口与地区生产总值强度。</span></p><p><span>　　附图</span></p><p><span>2014</span><span>—</span><span>2025</span><span>年京津冀区域协同发展指数</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491003681829_ORIGIN.png\" width=\"473\" height=\"290\" alt=\"\"></p><p><span>　　附注</span></p><p><span>京津冀区域协同发展指数评价指标体系及测算方法</span></p><p><span>　　</span>1.<span>京津冀区域协同发展指数评价指标体系</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>一级指标</span></p></td>\n<td>\n<p><span>二级指标</span></p></td>\n<td>\n<p><span>三级指标</span></p></td>\n<td>\n<p><span>权重</span></p></td></tr>\n<tr>\n<td rowspan=\"9\">\n<p><span>创新发展</span></p></td>\n<td rowspan=\"3\">\n<p><span>创新投入</span></p></td>\n<td>\n<p><span>每万常住人口</span><span>R&amp;D</span><span>人员全时当量</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>全社会</span><span>R&amp;D</span><span>经费投入强度</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>基础研究经费投入占全社会</span><span>R&amp;D</span><span>经费的比重</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新产出</span></p></td>\n<td>\n<p><span>每万常住人口拥有有效发明专利量</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>技术合同成交额占全国比重</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>创新效率</span></p></td>\n<td>\n<p><span>每亿元</span><span>R&amp;D</span><span>经费的专利授权量</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>全员劳动生产率</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>协同创新</span></p></td>\n<td>\n<p><span>京津冀互相输出技术合同成交额</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域合作与转让专利数</span></p></td>\n<td>\n<p><span>2.50</span></p></td></tr>\n<tr>\n<td rowspan=\"13\">\n<p><span>协调发展</span></p></td>\n<td rowspan=\"4\">\n<p><span>区域协调</span></p></td>\n<td>\n<p><span>区域</span><span>GDP</span><span>占全国比重</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>省（市）级人均地区生产总值差距</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>功能圈空间联系强度</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>“新两翼”发展</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>城乡协调</span></p></td>\n<td>\n<p><span>城乡居民人均可支配收入之比</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>常住人口城镇化率</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"4\">\n<p><span>产业发展</span></p>\n<p><span>与协作</span></p></td>\n<td>\n<p><span>规模以上工业战略性新兴产业产值占比</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>规模以上高技术服务业收入占比</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀各地规模以上法人单位在另外两地设立分支机构总数</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>三地实现政务服务“同事同标”业务办理事项数量</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>要素流动</span></p></td>\n<td>\n<p><span>区域内跨省铁路货物交流量</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域内跨省铁路旅客交流量</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>通勤圈环京通勤人数</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>绿色发展</span></p></td>\n<td>\n<p><span>绿色投入</span></p></td>\n<td>\n<p><span>节能环保支出占一般公共预算支出比重</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>绿色生产</span></p></td>\n<td>\n<p><span>万元地区生产总值能耗</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>万元地区生产总值水耗</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>节能环保产业产值</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>生态环境</span></p></td>\n<td>\n<p><span>PM</span><sub><span>2.5</span></sub><span>平均浓度</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>人均绿地面积</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀国家地表水考核断面水质达到或好于Ⅲ类的断面比例</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>开放发展</span></p></td>\n<td rowspan=\"2\">\n<p><span>双向投资</span></p></td>\n<td>\n<p><span>实际使用外资金额</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>对外非金融类直接投资</span></p></td>\n<td>\n<p><span>3.50</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n<p><span>贸易开放</span></p></td>\n<td>\n<p><span>货物进出口总额</span></p></td>\n<td>\n<p><span>3.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>高技术产品出口额占出口总额比重</span></p></td>\n<td>\n<p><span>3.50</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>世界级</span></p>\n<p><span>港口建设</span></p></td>\n<td>\n<p><span>京津冀港口国际货物吞吐量</span></p></td>\n<td>\n<p><span>2.35</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀机场国际航班旅客吞吐量</span></p></td>\n<td>\n<p><span>2.30</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀中欧、中亚班列数量</span></p></td>\n<td>\n<p><span>2.35</span></p></td></tr>\n<tr>\n<td rowspan=\"13\">\n<p><span>共享发展</span></p></td>\n<td rowspan=\"3\">\n<p><span>基础设施</span></p>\n<p><span>共建</span></p></td>\n<td>\n<p><span>基础设施投资占固定资产投资比重</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>高速公路密度</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>铁路路网密度</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"7\">\n<p><span>公共服务</span></p>\n<p><span>共享</span></p></td>\n<td>\n<p><span>人均教育、社会保障、就业及医疗卫生支出</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>每千常住人口卫生技术人员数</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域内参保人员异地就医人次</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀临床检验结果互认医疗机构数</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>中小学专任教师与在校生之比</span></p></td>\n<td>\n<p><span>1.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>京津冀高校联盟数量</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr>\n<tr>\n<td>\n<p><span>津冀养老机构接收北京户籍老年人数</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td rowspan=\"3\">\n<p><span>居民生活与</span></p>\n<p><span>社会保障</span></p></td>\n<td>\n<p><span>居民人均可支配收入</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>常住就业人口数量</span></p></td>\n<td>\n<p><span>2.00</span></p></td></tr>\n<tr>\n<td>\n<p><span>区域基本养老保险参保人数</span></p></td>\n<td>\n<p><span>1.50</span></p></td></tr></tbody></table><p><span>　　</span>2.<span>主要指标解释</span></p><p><span>　　研究与试验发展（</span>R&amp;D<span>）经费：指为实施研究与试验发展（</span>R&amp;D<span>）活动而实际发生的全部经费支出。研究与试验发展（</span>R&amp;D<span>）指为增加知识存量（也包括有关人类、文化和社会的知识）以及设计已有知识的新应用而进行的创造性、系统性工作，包括基础研究、应用研究和试验发展三种类型。</span></p><p><span>　　全社会</span>R&amp;D<span>经费投入强度：指</span>R&amp;D<span>经费支出与</span>GDP<span>之比。</span></p><p><span>　　技术合同成交额：指本地区报告期内技术开发、技术转让、技术咨询和技术服务类合同的成交额。</span></p><p><span>　　全员劳动生产率：指地区生产总值（增加值）与平均常住就业人口之比，增速按现价计算。</span></p><p><span>　　区域合作与转让专利数：指区域内合作专利数、区域内转让许可专利次数指标。</span></p><p><span>　　空间联系强度：采用引力模型对其进行测度，公式为</span><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491003940602_ORIGIN.jpg\" width=\"111\" height=\"39\" alt=\"\"><span>，式中</span>R<span>ij</span><span>为城市</span>i<span>与城市</span>j<span>之间的经济联系强度，</span>D<span>ij</span><span>为城市</span>i<span>与城市</span>j<span>之间公路运营距离；</span>P<span>i</span><span>、</span>P<span>j</span><span>分别表示城市</span>i<span>和城市</span>j<span>的常住人口，</span>V<span>i</span><span>、</span>V<span>j</span><span>分别表示城市</span>i<span>和城市</span>j<span>的地区生产总值。</span></p><p><span>　　“新两翼”发展：指北京城市副中心和雄安新区。由通州区和雄安新区的地区生产总值和固定资产投资指标合成。</span></p><p><span>　　居民人均可支配收入：指居民可用于最终消费支出和储蓄的总和，即居民可用于自由支配的收入。既包括现金收入，也包括实物收入。</span></p><p><span>　　规模以上高技术服务业收入占比：指区域内规模以上高技术服务业收入合计占规模以上服务业收入合计的比值。</span></p><p><span>　　京津冀各地规模以上法人单位在另外两地设立分支机构总数：指北京在津冀设立分支机构与天津在京冀设立分支机构、河北在京津设立分支机构数的总和。分支机构指规模以上法人单位下属产业活动单位（分支机构、派出机构、分公司、分部、分厂、分店等）。</span></p><p><span>　　</span>PM<span>2.5</span><span>平均浓度：指一个日历年内各日细颗粒物（</span>PM<span>2.5</span><span>）平均浓度的算术平均值。</span></p><p><span>　　实际使用外资金额：指合同外资金额的实际执行数，包括境外投资者实际缴付的注册资本、营运资金，以及受让境内投资者股权实际支付的交易对价。</span></p><p><span>　　货物进出口总额：指实际进出我国关境并改变我国境内物质存量的货物总金额。</span></p><p><span>　　卫生技术人员：指执业医师、执业助理医师、注册护士、药师（士）、检验技师（士）、影像技师、卫生监督员和见习医（药、护、技）师（士）等卫生专业人员。不包括从事管理工作的人员（如院长、副院长、党委书记等）。</span></p><p><span>　　基本养老保险参保人数：指参加城镇职工基本养老保险人数与城乡居民养老保险参保人数之和。</span></p><p><span>　　</span>3.<span>测算方法</span></p><p><span>　　以</span>2014<span>年作为基期并设指数值为</span>100<span>，通过时序变化，观察创新发展、协调发展、绿色发展、开放发展和共享发展</span>5<span>个分领域指标值的变动趋势。分别计算创新发展、协调发展、绿色发展、开放发展和共享发展</span>5<span>个分指数，然后合成为京津冀区域协同发展总指数。对于部分统计起始年份晚于</span>2014<span>年的指标，使用开始统计的第一年数据对历史缺失值进行补充。</span></p><p><span>　　（</span>1<span>）权重确定</span></p><p><span>　　一是对指标体系中的一级指标采取了均等权重的形式，每个一级指标为</span>20<span>分。</span></p><p><span>　　二是对三级指标采用专家打分的形式赋予权重，经综合分析评估后确定最终权重。</span></p><p><span>　　（</span>2<span>）标准化处理</span></p><p><span>　　为保证各指标层的可加性，首先对各指标值进行标准化处理。以指标的</span>2014<span>年取值为基准</span>1<span>，根据正向指标和逆向指标的差异，对各指标进行标准化处理。处理方法如下：</span>y<span>t</span><span>为某指标的测算值，</span>y<span>2014</span><span>为某指标</span>2014<span>年的测算值，</span>p<span>t</span><span>为标准化后的指标值，其中，</span>t=2014<span>，…，</span>2025<span>。</span></p><p><span>　　正向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491004087650_ORIGIN.png\" width=\"86\" height=\"57\" alt=\"\"></p><p><span>　　逆向指标标准化处理：</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261230491004203409_ORIGIN.png\" width=\"122\" height=\"61\" alt=\"\"></p><p><span>　　（</span>3<span>）指数合成</span></p><p><span>　　使用指数加权法进行综合评价，得出各级指标的指数值。指数加权分析法的基本公式为：</span></p><p><span>　　综合指数</span>S =<span>Σ</span>P<span>i</span> * W<span>i</span></p><p><span>　　其中，</span>P<span>i</span><span>是经过无量纲化处理后得到的测评值，该值乘以相应的权重</span>W<span>i</span><span>可得到一个分指标的分值，</span>W<span>i</span><span>为第</span>i<span>个分指标的权重值；分别计算出各项分指标的分值后再进行加总得到各级指标的综合指数。</span></p>"
   },
   {
     "id": "aihot-20261229-hkma-press-8cd0392f",
@@ -15930,331 +16250,5 @@
       "光通信"
     ],
     "context": "知名牛散基于定期报告的持仓变动常被视为A股板块轮动风向标，其大额调仓动向受市场参与者密切关注。"
-  },
-  {
-    "id": "aihot-20261229-sina-finance-1c3703f7",
-    "title": "美国国务院发布古巴三级旅行警告",
-    "originalTitle": "美国务院发布古巴三级旅行警告",
-    "summary": "美国国务院当地时间周一将古巴旅游警示调升至第三级，敦促美国公民重新考虑赴古巴计划。调升理由包括当地局势动荡、犯罪以及电力供应不稳定等问题。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfn5729327.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-29T04:42:09.000Z",
-    "fetchedAt": "2026-12-29T04:50:22.619Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际时政",
-      "海外政策",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美国国务院",
-      "古巴",
-      "旅行警告",
-      "国际时政"
-    ],
-    "context": "三级警示即建议公民重新考虑出行，此次调升显示美国官方对古巴当前安全与民生状况的评估趋于谨慎。"
-  },
-  {
-    "id": "x-hot-20261229-2137770606061838723",
-    "title": "外媒：京东正洽谈收购巴西零售巨头 Magazine Luiza 少数股权",
-    "originalTitle": "China's JD in talks to buy minority stake in Brazil's Magazine Luiza, Valor reports",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社援引巴西财经媒体《经济价值报》（Valor）报道称，中国电商巨头京东正就收购巴西头部零售商 Magazine Luiza 的少数股权展开洽谈，若交易落地将进一步拓展京东在拉美电商与供应链的布局。",
-    "url": "https://x.com/Reuters/status/2137770606061838723",
-    "source": "X",
-    "publishedAt": "2026-12-29T04:40:04.000Z",
-    "fetchedAt": "2026-12-29T05:03:52.191Z",
-    "score": 81,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "企业动态",
-      "港股",
-      "出海"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "京东",
-      "巴西市场",
-      "电商出海",
-      "路透社"
-    ],
-    "context": "国内电商存量竞争加剧，中国互联网平台正加速通过股权合作与本地化仓储切入拉美等新兴消费市场。",
-    "contentHtml": "<p>据路透社转引巴西媒体 Valor 消息，京东正在与巴西知名零售及电商平台 Magazine Luiza 接洽，探讨入股少数股权的可能性。</p>\n<p>Magazine Luiza 在巴西拥有庞大的线下门店网络与本地履约体系，京东若借道股权合作切入，有望缩短在南美市场自建供应链的周期。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 12:40（北京时间）</p>\n<p>China's JD in talks to buy minority stake in Brazil's Magazine Luiza, Valor reports https://t.co/XNqCX9XnCr</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137770606061838723\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137770606061838723</a> ｜ 互动数据：5 赞 / 0 转发 / 1 书签 / 22100 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261229-2137769943982649693",
-    "title": "Barchart 对比中美股市：2010 年以来中国股市 9 年收跌，标普 500 仅 2 年收跌",
-    "originalTitle": "BREAKING 🚨: China's Stock Market has now had 9 red years since 2010 📉 📉 The S&P 500 has only had 2 👀",
-    "author": "@Barchart (Barchart)",
-    "summary": "金融数据账号 Barchart 发布年度复盘数据称，自 2010 年以来，中国股市已累计出现 9 个年度收跌，而同期美股标普 500 指数仅有 2 个下跌年份。该帖在短时间内引发海外投资圈高频转发与讨论。",
-    "url": "https://x.com/Barchart/status/2137769943982649693",
-    "source": "X",
-    "publishedAt": "2026-12-29T04:37:27.000Z",
-    "fetchedAt": "2026-12-29T05:03:52.191Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "美股",
-      "市场动态"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "中国股市",
-      "标普500",
-      "资产配置",
-      "Barchart"
-    ],
-    "context": "年末全球资金重新评估 2027 年权益配置，中美股市长期回报差距再度成为海外投资者讨论焦点。",
-    "contentHtml": "<p>临近年末收官，数据机构 Barchart 晒出 2010 年以来的中美股市年度涨跌对比：中国股市共有 9 个年份录得年度下跌，而同期标普 500 指数只跌过 2 年。</p>\n<p>这组悬殊的长期胜率对比在美股和宏观交易社区迅速发酵，不少资金借此重新审视 2027 年全球权益市场的配置权重。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Barchart（Barchart） · 2026-12-29 12:37（北京时间）</p>\n<p>BREAKING 🚨: China</p>\n<p>China's Stock Market has now had 9 red years since 2010 📉 📉 The S&amp;P 500 has only had 2 👀 https://t.co/Q4fLJe8TUn</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Barchart/status/2137769943982649693\" target=\"_blank\" rel=\"noopener\">https://x.com/Barchart/status/2137769943982649693</a> ｜ 互动数据：105 赞 / 20 转发 / 15 书签 / 13423 浏览</p>"
-  },
-  {
-    "id": "aihot-20261229-eastmoney-724-462be788",
-    "title": "半导体股遭遇历史性动荡一年：费城半导体指数波动创2002年以来最高",
-    "originalTitle": "半导体股遭遇历史性一年：波动程度创下互联网泡沫破灭以来最高！",
-    "summary": "2026年半导体板块成为互联网泡沫破灭以来最动荡的一年。据分析机构The Kobeissi Letter整理的数据，费城半导体指数今年迄今共有33个交易日的涨跌幅达到或超过5%，创2002年以来最高纪录，约为去年的三倍多。",
-    "url": "https://finance.eastmoney.com/a/202612293966661594.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-29T04:36:07.000Z",
-    "fetchedAt": "2026-12-29T04:50:22.619Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "半导体",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "半导体",
-      "费城半导体指数",
-      "市场波动",
-      "美股"
-    ],
-    "context": "费城半导体指数被广泛视为全球半导体行情风向标，波动骤升至逾二十年最高，对判断板块风险水位具有参考意义。",
-    "contentHtml": "<p><a href=\"http://quote.eastmoney.com/unify/r/251.SOX\"><img src=\"https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=251.SOX&amp;imageType=k&amp;token=28dfeb41d35cc81d84b4664d7c23c49f&amp;at=1\" alt=\"K图 SOX_0\" width=\"578\" height=\"276\"></a></p><p>　　在本周即将画上句号的2026年，<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1036\">半导体</a></span><span></span>板块投资者经历了一场又一场惊心动魄的行情，成为自互联网泡沫破灭以来最为动荡的一年。<br></p><p>　　据分析机构The Kobeissi Letter整理的数据，<strong>费城<span>半导体</span>指数今年迄今共有33个交易日的涨跌幅达到或超过5%。这是2002年以来的最高纪录，也是去年的三倍多</strong>。</p><p>　　<strong>比这更疯狂的波动，还得追溯到互联网泡沫破裂时期</strong>。该指数在2000年有64个这样的交易日，2001年则有66个。</p><p>　　此外，费城<span>半导体</span>指数今年还有4个交易日单日涨跌幅达到或超过10%。</p><p>　　“对半导体股而言，这是历史性的一年。”The Kobeissi Letter表示。</p><p>　　值得注意的是，尽管今年半导体股票波动显著放大，但费城半导体指数年初迄今仍<strong>上涨近四成</strong>。</p><p>　　<strong><span><a href=\"http://quote.eastmoney.com/unify/r/105.NVDA\">英伟达</a></span><span></span>处于疯狂行情中心</strong></p><p>　　<span>英伟达</span>一直处于这场疯狂行情的中心。这家<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1127\">AI芯片</a></span><span></span>巨头的股价今年已<strong>下跌约24%</strong>。</p><p>　　<span>英伟达</span>在今年大部分时间里实现了业绩的高速增长，但随后却陷入对其CEO黄仁勋领导能力、公司经营方式以及未来商业模式的质疑之中。投资者对英伟达的态度，也从将其视为一台不可阻挡的“赚钱机器”，转变为对其几乎所做的每一件事都吹毛求疵。</p><p>　　<span><a href=\"http://quote.eastmoney.com/unify/r/105.INTC\">英特尔</a></span><span></span>也曾给半导体板块带来一记重拳，尽管该股年初迄今已录得近60%的涨幅。今年10月底，该公司的一份盈利预警导致其股价<strong>单日暴跌28%</strong>，并拖累费城半导体指数当日大跌7.2%。这表明投资者对芯片龙头的盈利预期高度敏感。</p><p>　　行情的另一面则是：美光因AI存储需求爆发而交出强劲业绩。<span><a href=\"http://quote.eastmoney.com/unify/r/105.SNDK\">闪迪</a></span><span></span>也实现了大幅增长，向投资者表明，AI机遇远不止于英伟达GPU。</p><p>　　Robinhood首席投资Stephanie Guild在一档节目中表示，市场对英伟达的审视“几乎变成了一场猎巫行动”。她还表示，基于估值和英伟达面临的一系列包袱，她更青睐美光而非英伟达。</p><p>　　在即将进入2027之际，投资者需要吸取的教训是：不能仅仅因为AI据称将改变世界，就盲目买入一切半导体股票。而更应关注企业的盈利、现金流、利润率，以及管理层能否真正兑现业绩。半导体行业无疑将成为未来十年科技发展的核心，但这一过程中的行情波动无疑将十分残酷。</p><p>（文章来源：财联社）</p><p><span>文章来源：财联社</span>\n                                        <span>责任编辑：6</span>\n                            </p><p>原标题：半导体股遭遇历史性一年：波动程度创下互联网泡沫破灭以来最高！</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e5%8d%8a%e5%af%bc%e4%bd%93%e8%82%a1%e9%81%ad%e9%81%87%e5%8e%86%e5%8f%b2%e6%80%a7%e4%b8%80%e5%b9%b4%ef%bc%9a%e6%b3%a2%e5%8a%a8%e7%a8%8b%e5%ba%a6%e5%88%9b%e4%b8%8b%e4%ba%92%e8%81%94%e7%bd%91%e6%b3%a1%e6%b2%ab%e7%a0%b4%e7%81%ad%e4%bb%a5%e6%9d%a5%e6%9c%80%e9%ab%98%ef%bc%81&amp;systype=3&amp;id=202612293966661594\">举报</a>\n                                    </p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
-  },
-  {
-    "id": "aihot-20261229-bloomberg-markets-a27100b5",
-    "title": "中国表态反对美国对古巴的军事打击",
-    "originalTitle": "China States Opposition to US Strikes on Cuba",
-    "summary": "中国明确反对美国对古巴发动的空袭，称美方此举违反国际法。多国政府对此予以谴责，从中国到巴西均呼吁立即停止军事行动。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-29T04:32:57.000Z",
-    "fetchedAt": "2026-12-29T04:50:22.619Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "国际关系",
-      "政府动态",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "中美关系",
-      "古巴",
-      "地缘政治",
-      "军事行动"
-    ],
-    "context": "美国军事打击古巴引发全球主要国家集体谴责，地缘局势走向值得持续关注。",
-    "contentHtml": "<p>Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>全球领导人纷纷谴责美国对古巴发动的空袭，从中国到巴西的各国政府呼吁立即停止军事行动。中国称美国的此举违反了国际法。（来源：彭博社）</p><p>\"]}</p>"
-  },
-  {
-    "id": "aihot-20261229-eastmoney-724-0929e308",
-    "title": "台积电回应先进制程涨价传闻",
-    "summary": "台积电回应近期市场有关先进制程即将涨价的传闻，表示不评论价格问题，公司定价策略始终以策略导向而非机会导向。台积电同时称将持续与客户紧密合作以提供价值。",
-    "url": "https://finance.eastmoney.com/a/202612293966662694.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-29T04:32:16.000Z",
-    "fetchedAt": "2026-12-29T04:50:22.619Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "半导体",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "台积电",
-      "先进制程",
-      "涨价传闻",
-      "半导体"
-    ],
-    "context": "此前市场流传台积电先进制程涨价消息，公司官方回应口径受到半导体产业链与投资者关注。"
-  },
-  {
-    "id": "x-hot-20261229-2137768162493956432",
-    "title": "英国监管机构提醒消费者：不要把银行账户信息交给 AI 智能体",
-    "originalTitle": "UK watchdog tells consumers not to share bank details with AI agents",
-    "author": "@Reuters (Reuters)",
-    "summary": "据路透社报道，英国监管机构正式发出风险提示，呼吁普通消费者不要将个人银行账户等敏感财务信息分享给 AI 智能体（AI agents），以防账户盗用、误操作及资金损失。",
-    "url": "https://x.com/Reuters/status/2137768162493956432",
-    "source": "X",
-    "publishedAt": "2026-12-29T04:30:22.000Z",
-    "fetchedAt": "2026-12-29T05:03:52.191Z",
-    "score": 84,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI产业",
-      "政策监管",
-      "网络安全"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "英国监管",
-      "AI智能体",
-      "金融安全",
-      "路透社"
-    ],
-    "context": "随着能直接操作网页与支付流程的桌面和浏览器 AI 智能体普及，各国金融监管机构正加紧划定消费者授权边界。",
-    "contentHtml": "<p>路透社消息显示，英国监管部门已向公众发出明确警示，建议消费者不要把银行卡号、登录凭证等银行信息提供给 AI 智能体。</p>\n<p>随着各类代理工具开始接管比价、填表乃至自动下单操作，智能体权限过高带来的数据泄露与资金误付风险正成为监管重点。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-29 12:30（北京时间）</p>\n<p>UK watchdog tells consumers not to share bank details with AI agents https://t.co/yXLYXwCmOy</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2137768162493956432\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2137768162493956432</a> ｜ 互动数据：15 赞 / 0 转发 / 5 书签 / 24705 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261229-2137768049939820610",
-    "title": "经济学家 Steve Keen 评房贷首付从 30% 降至 5%：低首付推高全民竞价与房价，最大赢家是银行与中介",
-    "originalTitle": "30% then. 5% now.",
-    "author": "@ProfSteveKeen (Prof. Steve Keen)",
-    "summary": "经济学家 Steve Keen 对比两代人购房门槛称，过去银行要求 30% 首付，如今最低 5% 首付即可贷款 95% 买房。他指出低首付表面上帮了刚需，实际上放大了全体买家的举债竞价能力并推高房价，真正获益的是银行、中介与广告平台，呼吁限制银行住房信贷投放。",
-    "url": "https://x.com/ProfSteveKeen/status/2137768049939820610",
-    "source": "X",
-    "publishedAt": "2026-12-29T04:29:55.000Z",
-    "fetchedAt": "2026-12-29T06:00:22.935Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "房地产",
-      "宏观政策",
-      "市场动态"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "房地产",
-      "房贷首付",
-      "信贷周期",
-      "SteveKeen"
-    ],
-    "context": "全球多地通过降低首付比例刺激楼市成交，信贷宽松究竟改善可负担性还是推升资产价格再度引发争论。",
-    "contentHtml": "<p>经济学家 Steve Keen 发帖对比了银行房贷政策的变化：他父亲做银行家的年代买房必须拿出 30% 首付，而现在 5% 首付就能撬动 95% 的银行按揭。</p>\n<p>他认为低首付看似在帮购房者上车，但当所有人都能借更多钱时，只会推高整体竞价与房价水平，最终红利落入银行、房产中介和广告媒体口袋，因此主张对银行住房信贷规模设限。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ProfSteveKeen（Prof. Steve Keen） · 2026-12-29 12:29（北京时间）</p>\n<p>30% then. 5% now.</p>\n<p>My father was a banker. He would not lend anybody the money for a house unless they had a deposit worth 30% of the price. People complained about how hard it was to get a loan.</p>\n<p>Today you can buy a house with a 5% deposit and borrow the other 95% from the bank.</p>\n<p>It sounds like help for buyers. But when everybody can borrow more, everybody bids more, and the price goes up. The people who gain are the banks, the real estate agents and the media that sells the ads.</p>\n<p>We should control how much banks are allowed to lend for housing.</p>\n<p>Full analysis link in the first comment.</p>\n<p>#Housing #Mortgage</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ProfSteveKeen/status/2137768049939820610\" target=\"_blank\" rel=\"noopener\">https://x.com/ProfSteveKeen/status/2137768049939820610</a> ｜ 互动数据：34 赞 / 7 转发 / 8 书签 / 1294 浏览</p>"
-  },
-  {
-    "id": "aihot-20261229-sina-finance-158e367d",
-    "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷",
-    "summary": "伊朗伊斯兰革命卫队官方媒体Sepah News报道，在过去几小时内，三艘油轮在霍尔木兹海峡附近海域触雷并起火。其中一艘油轮是在阿曼海塞卜港以北水域触雷。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9873806.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-29T04:27:53.000Z",
-    "fetchedAt": "2026-12-29T04:50:22.619Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "能源市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "伊朗",
-      "霍尔木兹海峡",
-      "油轮",
-      "地缘政治"
-    ],
-    "context": "霍尔木兹海峡是全球最关键的原油运输咽喉，油轮触雷事件将引发市场对能源供应与航运安全的关注。"
-  },
-  {
-    "id": "aihot-20261229-eastmoney-724-b2c287dc",
-    "title": "古巴国家主席迪亚斯－卡内尔：古巴没有进攻美国或任何其他国家的计划",
-    "originalTitle": "古国家主席：古巴没有进攻美国或任何其他国家的计划",
-    "summary": "古巴国家主席迪亚斯－卡内尔28日在首都哈瓦那参加民众游行时表示，美国声称古巴对其国家安全构成威胁的说法纯属捏造。他强调古巴既不制造进攻性武器，也没有针对美国或世界任何其他国家的进攻计划，过去从未、将来也不会对任何国家构成威胁。",
-    "url": "https://finance.eastmoney.com/a/202612293966654698.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-29T04:27:42.000Z",
-    "fetchedAt": "2026-12-29T04:50:22.619Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际动态",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "古巴",
-      "美国",
-      "地缘政治"
-    ],
-    "context": "此番公开否认是对美国以国家安全为由指责古巴的回应，美古关系动向牵动地区地缘局势。"
   }
 ]
