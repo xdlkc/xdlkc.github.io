@@ -15,6 +15,9 @@ original_url: https://x.com/doudouniuto/status/2135339885049610370
 original_title: "教你用 Codex / Antigravity / WorkBuddy 复刻任何爆款视频和爆款图文，一天生产 100 篇爆款内容"
 canonical_original: true
 cover: /uploads/doudouniuto-codex-agy-viral-content-pipeline/cover.jpg
+audio: /uploads/doudouniuto-codex-agy-viral-content-pipeline/audio.mp3
+audio_mode: podcast
+audio_duration: "07:28"
 ---
 ![](/uploads/doudouniuto-codex-agy-viral-content-pipeline/cover.jpg)
 
