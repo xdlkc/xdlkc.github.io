@@ -1,0 +1,20 @@
+{
+  "slug": "saccc-blender-magi2-aigc-video-workflow",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2350,
+  "chunks": 1,
+  "duration_ms": 455976,
+  "duration": "07:36",
+  "cache_hash": "c176d7a1e28e292a",
+  "highlights": [
+    "低成本电影级闭环：15秒1080p赛车电影成本不到1.2美元，关键不是高精角色，而是生成图定外观、Blender定运动与镜头、Higgsfield合成成片。",
+    "多视图校正建模：先在Higgsfield生成场景图，尽量提供多视图，再据此搭建Blender场景；多角度信息可缓解遮挡和透视歧义，使三维结构更贴近参考图。",
+    "智能体调用命令行：Agent依据参考图调用Blender CLI搭建场景，以命令执行承接图像到三维建模，减少手工操作，并让场景资产成为可复用的生成约束。",
+    "角色低精化取舍：人物模型无需精细、简单圆柱体即可，把建模成本让位给运动规律和运镜规则；白模先验证轨迹、镜头与场景关系，再触发成片生成。",
+    "参考约束与演进边界：人物图、场景图和Blender白模共同输入Higgsfield，亦可由Agent调用其API；该链路依赖参考资产一致性，接口化后可扩展为自动编排。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

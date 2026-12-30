@@ -15,6 +15,9 @@ original_url: https://x.com/Saccc_c/status/2125749247203275000
 original_title: "Blender + MAGI-2：低成本 AIGC 电影级视频工作流深度拆解"
 canonical_original: true
 cover: /uploads/saccc-blender-magi2-aigc-video-workflow/media-01.jpg
+audio: /uploads/saccc-blender-magi2-aigc-video-workflow/audio.mp3
+audio_mode: podcast
+audio_duration: "07:36"
 ---
 ![](/uploads/saccc-blender-magi2-aigc-video-workflow/media-01.jpg)
 
