@@ -11,6 +11,9 @@ tags:
   - "Glassnode"
 categories:
   - 翻译
+audio: /uploads/glassnode-a-crisis-of-faith/audio.mp3
+audio_mode: podcast
+audio_duration: "07:31"
 ---
 中文翻译｜原作者 [glassnode](https://x.com/glassnode)
 
