@@ -11,6 +11,9 @@ tags:
   - "前端"
 categories:
   - 翻译
+audio: /uploads/devdsgn-stop-asking-claude-cursor-website-look/audio.mp3
+audio_mode: podcast
+audio_duration: "06:02"
 ---
 中文翻译｜原作者 [Dev Patel](https://x.com/DevDsgn)
 
