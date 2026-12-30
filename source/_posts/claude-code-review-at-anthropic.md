@@ -16,6 +16,9 @@ source_name: Anthropic
 original_url: https://claude.dev/blog/solving-code-review-at-anthropic/
 original_title: How the Claude Code team does code review
 source_sha256: 0eb66d1301fcf3ba6a39473439b972c9524e08256749f51cdacddf66f77e7a2c
+audio: /uploads/claude-code-review-at-anthropic/audio.mp3
+audio_mode: podcast
+audio_duration: "06:30"
 ---
 
 面对智能体生成代码的庞大规模，该如何进行代码审查？在 Claude Code 团队，当我们实现了高覆盖率和深度审查之后，便开始在不增加回滚或故障的前提下，朝着将人工审查时间压缩至最低的目标进行优化。
