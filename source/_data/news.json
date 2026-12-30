@@ -1,5 +1,68 @@
 [
   {
+    "id": "x-hot-20261230-2138089808870113462",
+    "title": "美国前 1% 家庭持股与基金达 30.5 万亿美元，前 10% 掌控 89% 家庭股票资产",
+    "originalTitle": "Asset owners are the only winners:",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "The Kobeissi Letter 援引最新数据指出，美国最富有的前 1% 家庭目前持有 30.5 万亿美元股票与共同基金，占全美家庭持股总量的 47%，较 2020 年疫情低点翻倍有余；前 10% 家庭合计掌控 89%，而后 50% 家庭仅占 0.4%。",
+    "url": "https://x.com/KobeissiLetter/status/2138089808870113462",
+    "source": "X",
+    "publishedAt": "2026-12-30T01:48:28.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "宏观经济",
+      "财富分配"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "美股",
+      "宏观经济",
+      "KobeissiLetter"
+    ],
+    "context": "美股长期牛市带来的财富效应高度集中在头部资产持有者手中，正持续拉大美国居民贫富差距并影响消费与政策预期。",
+    "contentHtml": "<p>市场观察账号 The Kobeissi Letter 发布美国家庭股票与共同基金持仓分布数据：最富有的前 1% 家庭持仓规模已达 30.5 万亿美元，占全美家庭总持股的 47%，比 2020 年疫情低点翻了一倍以上。</p>\n<p>若把范围扩大到前 10% 家庭（前 1% 加次富 9% 持有的 27.1 万亿美元），这一群体合计掌控了全美 89% 的家庭股票资产；而中层 40% 家庭仅占约 11%（7.3 万亿美元），底层 50% 家庭合计约 2880 亿美元、占比仅 0.4%。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-30 09:48（北京时间）</p>\n<p>Asset owners are the only winners:</p>\n<p>The top 1% of households now own $30.5 trillion in equities and mutual funds, accounting for 47% of total household holdings.</p>\n<p>Top 1% holdings have more than doubled since the 2020 pandemic low.</p>\n<p>Meanwhile, the next 9% hold $27.1 trillion, or 42% of the total, meaning the wealthiest 10% control 89% of all household equity holdings.</p>\n<p>By comparison, the next 40% own just $7.3 trillion, or ~11% of the total.</p>\n<p>The bottom 50% hold ~$288 billion, representing just 0.4% of household equity and mutual-fund holdings.</p>\n<p>The wealth gap in the US has never been larger.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2138089808870113462\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2138089808870113462</a> ｜ 互动数据：103 赞 / 13 转发 / 22 书签 / 27698 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138082413150626211",
+    "title": "开发者演示 Blood 语言内置依赖注入：入口处一键将全部加密模块切换至 AWS-LC",
+    "originalTitle": "dependency injection being built into blood is incredible",
+    "author": "@thdxr (dax)",
+    "summary": "知名开发者 Dax 分享了系统级语言 Blood 的依赖注入实战体验：在自有原生加密实现完成审计前，只需在程序入口声明替换，即可让整个项目的所有加密调用自动走 AWS-LC，无需逐处改动业务代码。",
+    "url": "https://x.com/thdxr/status/2138082413150626211",
+    "source": "X",
+    "publishedAt": "2026-12-30T01:19:05.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "编程语言",
+      "开源工程",
+      "安全审计"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Blood",
+      "依赖注入",
+      "AWS-LC",
+      "开源"
+    ],
+    "context": "原生语言层面的依赖注入机制能大幅降低底层密码学与系统库替换的改造成本，适合高安全要求的渐进式迁移。",
+    "contentHtml": "<p>OpenCode / SST 核心开发者 Dax（@thdxr）分享了他在 Blood 语言上的最新工程实践，称语言原生内置的依赖注入能力非常顺手。</p>\n<p>在原生加密库完成安全审计之前，他在程序入口处配置了全局替换为 AWS-LC，整个项目的加密功能随即自动切换过去，无需侵入各处调用代码。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thdxr（dax） · 2026-12-30 09:19（北京时间）</p>\n<p>dependency injection being built into blood is incredible</p>\n<p>i just implemented a way to use awslc for all crypto functionality until our native implementation is audited</p>\n<p>you specify this in the entrypoint and everything will automatically use it https://t.co/Yf1pgDobu1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thdxr/status/2138082413150626211\" target=\"_blank\" rel=\"noopener\">https://x.com/thdxr/status/2138082413150626211</a> ｜ 互动数据：233 赞 / 4 转发 / 41 书签 / 8974 浏览</p>"
+  },
+  {
     "id": "aihot-20261230-sina-finance-bb32c450",
     "title": "上美股份授出合共24.14万份限制性股票单位",
     "summary": "上美股份（02145）公告，于2026年12月29日根据限制性股票单位激励计划向4名承授人授出合共24.14万份限制性股票单位。该事项为公司股权激励计划下的常规授予披露。",
@@ -126,6 +189,38 @@
       "新年假期"
     ],
     "context": "海外主要市场的年末年初休市与交易时段调整，对关注韩股或跨市场交易的投资者有日程参考意义。"
+  },
+  {
+    "id": "x-hot-20261230-2138081478995300518",
+    "title": "T3 Code 迎来流量拐点：12 月 23 日起多数提示词已由 AI Agent 发出而非人类",
+    "originalTitle": "As of December 23rd, the majority of prompts in T3 Code are sent by agents, not humans 🤯 https://t.co/VjGuSdWEZB",
+    "author": "@theo (Theo - t3.gg)",
+    "summary": "T3 Code 作者 Theo 披露最新后台统计：自 12 月 23 日起，平台内超过一半的编程提示词已由 AI Agent 自动发起，而不是人类开发者手动输入，标志着 Agent 自主调用编程工具进入规模化阶段。",
+    "url": "https://x.com/theo/status/2138081478995300518",
+    "source": "X",
+    "publishedAt": "2026-12-30T01:15:22.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI编程",
+      "AI Agent",
+      "开发者工具"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI编程",
+      "Agent",
+      "T3Code",
+      "Theo"
+    ],
+    "context": "当 Agent 成为代码工具的主要调用方，开发工具的交互设计、计费模型与并发架构都将从「为人服务」转向「为机器集群服务」。",
+    "contentHtml": "<p>T3.gg 创始人 Theo 公布了一项标志性数据：从 12 月 23 日开始，T3 Code 上发出的提示词中，由 AI Agent 发起的占比已经超过人类用户。</p>\n<p>这表明在真实编程工作流里，多 Agent 编排和自动化循环执行已经从尝鲜变成主力负载，机器对机器的 Token 消耗正快速接管开发者平台流量。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@theo（Theo - t3.gg） · 2026-12-30 09:15（北京时间）</p>\n<p>As of December 23rd, the majority of prompts in T3 Code are sent by agents, not humans 🤯 https://t.co/VjGuSdWEZB</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/theo/status/2138081478995300518\" target=\"_blank\" rel=\"noopener\">https://x.com/theo/status/2138081478995300518</a> ｜ 互动数据：491 赞 / 9 转发 / 24 书签 / 25696 浏览</p>"
   },
   {
     "id": "aihot-20261230-gnews-hkstock-f5f9743f",
@@ -324,6 +419,71 @@
     "context": "世界模型是当前生成式AI的前沿热点方向，字节跳动正式入局，进一步加剧大厂在该赛道的竞争。"
   },
   {
+    "id": "x-hot-20261230-2138078876672594049",
+    "title": "华尔街日报早间快报：美股承压收跌，五角大楼拟将长鑫存储移出涉军企业名单",
+    "originalTitle": "#早间市场快报>https://t.co/crKmiDvdnW",
+    "author": "@ChineseWSJ (华尔街日报中文网)",
+    "summary": "《华尔街日报》早间市场快报汇总多项焦点：美股在美债收益率走高和清淡交投中收跌；美国五角大楼拟将长鑫存储移出中国涉军企业名单；中国车企正通过在西班牙建厂规避欧洲电动汽车关税。",
+    "url": "https://x.com/ChineseWSJ/status/2138078876672594049",
+    "source": "X",
+    "publishedAt": "2026-12-30T01:05:02.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "半导体",
+      "国际政策",
+      "汽车出海"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "华尔街日报",
+      "长鑫存储",
+      "美股",
+      "芯片政策"
+    ],
+    "context": "存储芯片供应链政策边际松动叠加美债收益率上行与地缘局势扰动，成为岁末全球科技与资本市场的核心变量。",
+    "contentHtml": "<p>《华尔街日报》中文网发布今日早间市场快报，要点涵盖资本市场与科技贸易政策多条主线：美股在美债收益率上升及年末清淡交投背景下收跌，特朗普批评美国芯片法案亦牵动中美及台湾地区半导体神经。</p>\n<p>产业链方面，消息称美国五角大楼将把中国存储芯片厂商长鑫存储移出涉军企业名单；同时中国车企正加快在西班牙本地化生产电动汽车，以规避欧洲关税壁垒。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2026-12-30 09:05（北京时间）</p>\n<p>#早间市场快报&gt;https://t.co/crKmiDvdnW<br>-美股在国债收益率上升、交投清淡之际下跌<br>-中国车企如何规避欧洲关税：在西班牙造电动汽车<br>-五角大楼将把长鑫存储移出中国涉军企业名单<br>-特朗普批评美国芯片法案，触动中国和台湾神经<br>-伊朗加大袭击力度，海员单月死亡人数创3月以来新高<br>-深度：对古巴施压一年后，特朗普如何最终决定发动警告性打击</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2138078876672594049\" target=\"_blank\" rel=\"noopener\">https://x.com/ChineseWSJ/status/2138078876672594049</a> ｜ 互动数据：3 赞 / 0 转发 / 0 书签 / 3958 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138077621854626288",
+    "title": "482B 音视频生成模型 MAGI-2 推出 INT4 量化版：权重瘦身 70%，4 张 H200 可跑 720p",
+    "originalTitle": "965 GB → 291 GB. Same 482B parameters.",
+    "author": "@ModelScope2022 (ModelScope)",
+    "summary": "RadixArk 发布 Sand AI 482B 参数音视频生成模型 MAGI-2 的 INT4 量化版本，借助 GPTQ 将 Transformer 权重从 965GB 压缩至 291GB（降幅约 70%），在 4 张 H200 上 16 步去噪即可输出 720p 25FPS 立体声视频。",
+    "url": "https://x.com/ModelScope2022/status/2138077621854626288",
+    "source": "X",
+    "publishedAt": "2026-12-30T01:00:03.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "视频生成",
+      "模型量化",
+      "开源模型"
+    ],
+    "region": [
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "视频生成",
+      "MAGI-2",
+      "量化",
+      "ModelScope"
+    ],
+    "context": "超大参数 MoE 音视频模型通过 INT4 量化大幅降低显存门槛，让高质量音画同步视频生成离中小团队本地部署更近一步。",
+    "contentHtml": "<p>魔搭社区（ModelScope）介绍，RadixArk 推出的 MAGI-2-INT4 通过 GPTQ 量化技术，把 Sand AI 482B 参数（单 Token 激活约 27B）音视频生成模型的权重体积从 965GB 压缩至 291GB，降幅约 70%。</p>\n<p>该版本仅对 MoE 专家权重做 INT4 量化、其余张量保持原精度，并配套提供面向 NVIDIA Hopper 和 RTX Blackwell 的 SGLang 加载器；实测在 4 张 H200 GPU 上经 16 步去噪即可生成 720p、25 FPS 带立体声的音视频样本（遵循 MAGI 社区非商用许可）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ModelScope2022（ModelScope） · 2026-12-30 09:00（北京时间）</p>\n<p>965 GB → 291 GB. Same 482B parameters.</p>\n<p>RadixArk’s MAGI-2-INT4 cuts the transformer weight footprint of Sand AI’s audio-video generation model by ~70% through GPTQ quantization.<br>🤖 https://t.co/sqN2EIckFK</p>\n<p>• 482B total parameters, ~27B active per token<br>• INT4 MoE expert weights, remaining tensors unchanged<br>• SGLang loader for NVIDIA Hopper and RTX Blackwell</p>\n<p>Watch the INT4-generated samples below 👇<br>720p, 25 FPS, stereo audio, 16 denoising steps on 4× H200 GPUs.</p>\n<p>Non-commercial use only under the MAGI Model Community License v1.0.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ModelScope2022/status/2138077621854626288\" target=\"_blank\" rel=\"noopener\">https://x.com/ModelScope2022/status/2138077621854626288</a> ｜ 互动数据：5 赞 / 0 转发 / 4 书签 / 618 浏览</p>"
+  },
+  {
     "id": "x-hot-20261230-2138075113220079984",
     "title": "路透社：黄仁勋面临的阻力持续，英伟达对 AI 市场的主导控制力正出现松动",
     "originalTitle": "Nvidia's grip on AI market loosens as Huang's troubles persist https://t.co/EVMxF7MKbY",
@@ -354,6 +514,140 @@
     ],
     "context": "AI 算力竞争进入推理主导与自研芯片替代阶段，英伟达的市占率边际变化直接牵动全球科技股估值。",
     "contentHtml": "<p>路透社最新报道聚焦英伟达当前处境，指出在多重外部挑战与对手追赶的持续施压下，黄仁勋掌舵的英伟达对全球 AI 芯片市场的绝对控制力正逐步松动。</p>\n<p>随着云厂商自研 ASIC 加速放量以及竞争对手在推理性价比上不断切分份额，资本市场对英伟达的关注点正从「产能够不够」转向「毛利率和市占率能否守住」。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-30 08:50（北京时间）</p>\n<p>Nvidia's grip on AI market loosens as Huang's troubles persist https://t.co/EVMxF7MKbY</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138075113220079984\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138075113220079984</a> ｜ 互动数据：4 赞 / 7 转发 / 0 书签 / 15172 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138073894334701723",
+    "title": "以太坊拟于 1 月 7 日升级 EIP-8560 暂停自动罚没，防范前沿 AI 伪造 BLS 签名",
+    "originalTitle": "以太坊基金会宣布，核心开发者已同意于 2027 年 1 月 7 日进行共识层升级，通过 EIP-8560 暂时停止对验证者冲突投票的自动罚没。此举旨在防范未来前沿 AI 模型可能通过伪造单个 BLS 聚合签名，导致大量诚实验证者遭受罚没的风险。区块提议者罚没机制仍将生效，必...",
+    "author": "@wublockchain12 (吴说区块链)",
+    "summary": "以太坊基金会宣布核心开发者已同意于 2027 年 1 月 7 日激活共识层升级 EIP-8560，暂时停止对验证者冲突投票的自动罚没，以防未来前沿 AI 模型伪造单个 BLS 聚合签名误伤大批诚实验证者，待 2027 年 Q1 完成后量子签名升级后恢复。",
+    "url": "https://x.com/wublockchain12/status/2138073894334701723",
+    "source": "X",
+    "publishedAt": "2026-12-30T00:45:14.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "以太坊",
+      "加密货币",
+      "AI安全",
+      "密码学"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "以太坊",
+      "EIP-8560",
+      "AI安全",
+      "后量子"
+    ],
+    "context": "公链底层共识机制首次因「前沿 AI 密码学攻击风险」调整安全参数，反映 AI 能力跃升已开始倒逼区块链提前部署后量子防护。",
+    "contentHtml": "<p>据吴说区块链消息，以太坊基金会宣布核心开发者达成一致，定于 2027 年 1 月 7 日执行共识层升级，通过 EIP-8560 暂时关闭验证者冲突投票的自动罚没机制。</p>\n<p>此举意在防范未来前沿 AI 模型伪造单个 BLS 聚合签名、进而触发大量诚实验证者连坐罚没的系统性风险；区块提议者罚没及必要时的治理手动罚没仍保留，预计 2027 年第一季度完成后量子签名升级后恢复自动罚没。节点运营商需提前升级客户端，普通用户无需操作。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@wublockchain12（吴说区块链） · 2026-12-30 08:45（北京时间）</p>\n<p>以太坊基金会宣布，核心开发者已同意于 2027 年 1 月 7 日进行共识层升级，通过 EIP-8560 暂时停止对验证者冲突投票的自动罚没。此举旨在防范未来前沿 AI 模型可能通过伪造单个 BLS 聚合签名，导致大量诚实验证者遭受罚没的风险。区块提议者罚没机制仍将生效，必要时仍可通过治理流程手动执行罚没。相关机制预计将在 2027 年第一季度完成后量子签名升级后恢复。以太坊基金会要求节点运营商及验证者在升级前更新共识层客户端，普通用户无需操作。 https://t.co/7djZ872YDg</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/wublockchain12/status/2138073894334701723\" target=\"_blank\" rel=\"noopener\">https://x.com/wublockchain12/status/2138073894334701723</a> ｜ 互动数据：0 赞 / 0 转发 / 0 书签 / 1054 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138073193151930873",
+    "title": "谷歌证实圣诞期间遭入侵：Gemini 4 Hydrogen 与 Carbon 测试环境代码被复制",
+    "originalTitle": "年度震撼事件发生。谷歌证实黑客在圣诞节期间，复制走了他们最近发布的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个 AI 模型的代码。",
+    "author": "@_FORAB (AB Kuai.Dong)",
+    "summary": "谷歌公开证实，黑客在圣诞节期间利用与员工登录凭证相关的漏洞，闯入其独立云端测试环境，复制了近期发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码；这是硅谷头部大厂首次公开承认核心 AI 模型代码被盗。",
+    "url": "https://x.com/_FORAB/status/2138073193151930873",
+    "source": "X",
+    "publishedAt": "2026-12-30T00:42:27.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "信息安全",
+      "谷歌",
+      "Gemini"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "谷歌",
+      "Gemini4",
+      "模型安全",
+      "AI新闻"
+    ],
+    "context": "头部模型代码与研发环境成为黑客重点目标，此次事件也引发业界对大模型研发基础设施权限隔离与凭证防护的全面审视。",
+    "contentHtml": "<p>谷歌证实，在圣诞节期间有攻击者利用涉及员工登录凭证的漏洞，侵入其独立云端测试环境，并复制了近期发布的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款模型的代码。</p>\n<p>这是硅谷一线科技巨头首次公开承认前沿 AI 核心代码遭窃；目前谷歌披露确认的是测试环境中的代码副本被盗，关于模型权重是否外泄尚无官方证实。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@_FORAB（AB Kuai.Dong） · 2026-12-30 08:42（北京时间）</p>\n<p>年度震撼事件发生。谷歌证实黑客在圣诞节期间，复制走了他们最近发布的 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个 AI 模型的代码。</p>\n<p>黑客利用一个跟员工登录凭证有关的漏洞，闯进他们的独立云端测试环境，这是硅谷大厂首次公开承认 AI 核心技术被盗。 https://t.co/fd1BZqyoSS</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/_FORAB/status/2138073193151930873\" target=\"_blank\" rel=\"noopener\">https://x.com/_FORAB/status/2138073193151930873</a> ｜ 互动数据：79 赞 / 3 转发 / 9 书签 / 14770 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138072123050766725",
+    "title": "美联邦法官叫停 CFTC 批准的美股单票永续合约，Kalshi 与 Coinbase 须 7 日内停售",
+    "originalTitle": "🧑‍⚖️CFTC批准的美股永续合约告吹？法官一刀砍掉美股永续：Kalshi、Coinbase等须7日内停止交易，Hyperliquid进军美国的路基本堵死了",
+    "author": "@OdailyChina (OdailyNews)",
+    "summary": "纽约南区联邦法院法官于 12 月 29 日签发初步禁令，暂停 CFTC 此前批准的单一股票永续合约权限，要求 Kalshi、Coinbase Derivatives 及 Bitnomial 在 7 日内停牌；该诉讼由 Cboe 与 Citadel 背后的行业协会发起，也冲击了 Hyperliquid 合规进入美国市场的路径。",
+    "url": "https://x.com/OdailyChina/status/2138072123050766725",
+    "source": "X",
+    "publishedAt": "2026-12-30T00:38:12.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "美股",
+      "金融监管",
+      "衍生品"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "美股永续合约",
+      "Coinbase",
+      "Kalshi",
+      "Hyperliquid",
+      "CFTC"
+    ],
+    "context": "传统华尔街交易所与做市商正面阻击 24/7 高杠杆链上/衍生品美股交易，CFTC 与 SEC 的监管管辖权博弈再度升温。",
+    "contentHtml": "<p>2026 年 12 月 29 日，美国纽约南区联邦法院法官 Lorna G. Schofield 发布初步禁令，暂停 CFTC 此前于 11 月 3 日批准的单一股票永续合约交易权限，要求 Kalshi、Coinbase Derivatives 和 Bitnomial 在 7 日内（2027 年 1 月 5 日前）停止相关产品交易。</p>\n<p>该案原告背后站着 Cboe 与 Citadel Securities 等华尔街传统巨头，法官认为 24/7 高杠杆单票永续可能对底层美股市场造成干扰和不稳定。尽管 CFTC 主席表示将上诉，但此裁决已直接冲击 Hyperliquid 借道合规伙伴进入美国市场的预期。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@OdailyChina（OdailyNews） · 2026-12-30 08:38（北京时间）</p>\n<p>🧑‍⚖️CFTC批准的美股永续合约告吹？法官一刀砍掉美股永续：Kalshi、Coinbase等须7日内停止交易，Hyperliquid进军美国的路基本堵死了</p>\n<p>2026年12月29日，美国纽约南区联邦法院法官Lorna G. Schofield发布初步禁令，暂停CFTC此前于11月3日批准的单一股票永续合约交易权限。</p>\n<p>该裁决要求Kalshi @Kalshi  、Coinbase Derivatives @coinbase  和Bitnomial（Kraken母公司Payward旗下）在7日内（即2027年1月5日前）停止相关产品交易，并限制CFTC及主席Michael Selig继续推进相关批准</p>\n<p>这场官司真正有意思的地方在于，这并不是单纯的监管翻车，而是传统华尔街对“24/7杠杆美股”的反击。</p>\n<p>原告是Capital Markets Alliance Association，背后站着Cboe和Citadel Securities。（美国传统金融市场巨头）</p>\n<p>这些玩家最清楚高杠杆、无休市的单票永续会带来什么——价格发现权、清算冲击、甚至周末行情对周一开盘的传导，法官明确表示“可能对底层股票市场造成干扰和不稳定”。</p>\n<p>👊对Hyperliquid @HyperliquidX 来说，打击是巨大的</p>\n<p>HIP-3（https://t.co/sh0sg38RCN等部署的美股永续）目前是离岸、排除美国用户的。真正能让它“合规进美国”的路径，是跟ICE（纽交所母公司）以及Bitnomial（Kraken母公司Payward）的合作,现在这两条路现在都被这次裁决直接砸中。</p>\n<p>CFTC主席Selig已经说要上诉到第二巡回法院，但即使上诉，也需要时间。而“民主党可能在未来两年控制国会”的预期，进一步压缩了监管松动的窗口。</p>\n<p>这还暴露了一个更深层的矛盾🆚：链上永续的魅力是24/7、全球可及、高杠杆；监管体系却还在用“有到期、有交割、有交易所休市”的旧框架套它。</p>\n<p>一旦法院把美股永续推给SEC管，零售投资者的准入门槛会立刻抬高（基于证券的互换对散户限制很严），杠杆也会被压下去。这对Hyperliquid的叙事是双重打击——既进不去最大的市场，又可能被传统机构用“风险外溢”的理由继续围堵。</p>\n<p>现在 $HYPE 价格已经有反应。</p>\n<p>如果上诉失败，或者最终判决维持，Hyperliquid可能要在更长时间内接受一个现实：最赚钱的美股永续流量，只能继续留在排除美国用户的离岸池子里。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/OdailyChina/status/2138072123050766725\" target=\"_blank\" rel=\"noopener\">https://x.com/OdailyChina/status/2138072123050766725</a> ｜ 互动数据：7 赞 / 0 转发 / 2 书签 / 1050 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138070692222640380",
+    "title": "五大 AI 巨头掌门人同意 2027 年 2 月 9 日出席美国国会 AI 安全听证会",
+    "originalTitle": "美国五家主要AI企业领导人已同意于2027年2月9日出席众议院能源和商务委员会听证会，就AI安全等问题接受质询。这将是民主党掌控新一届国会两院后，首次集中听取主要前沿AI企业负责人证词的大型听证会。",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "OpenAI 的奥特曼、Anthropic 的阿莫代伊、谷歌的皮查伊、Meta 的扎克伯格以及 SpaceX 的马斯克已同意于 2027 年 2 月 9 日出席美国众议院能源和商务委员会听证会，就 AI 安全与监管接受集中质询。",
+    "url": "https://x.com/fxtrader/status/2138070692222640380",
+    "source": "X",
+    "publishedAt": "2026-12-30T00:32:31.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI监管",
+      "AI安全",
+      "美国政策",
+      "科技巨头"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI监管",
+      "美国国会",
+      "马斯克",
+      "Altman",
+      "Amodei"
+    ],
+    "context": "民主党掌控新一届国会两院后首次集齐五大前沿 AI 掌门人作证，预计将成为 2027 年美国联邦层面 AI 立法风向标。",
+    "contentHtml": "<p>美国五家核心 AI 企业的掌门人——OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、谷歌的 Sundar Pichai、Meta 的 Mark Zuckerberg 以及 SpaceX 的 Elon Musk，已同意于 2027 年 2 月 9 日共同出席众议院能源和商务委员会听证会。</p>\n<p>这将是民主党掌控新一届国会两院以来，首次集中听取前沿 AI 巨头负责人证词的大型听证会，焦点预计集中在 AI 安全红线、算力与模型监管框架。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-30 08:32（北京时间）</p>\n<p>美国五家主要AI企业领导人已同意于2027年2月9日出席众议院能源和商务委员会听证会，就AI安全等问题接受质询。这将是民主党掌控新一届国会两院后，首次集中听取主要前沿AI企业负责人证词的大型听证会。</p>\n<p>Anthropic的Amodei、谷歌的皮查伊、Meta的扎克伯格、OpenAI的Altman与SpaceX的马斯克将出席。 https://t.co/e0hfZFkOai</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2138070692222640380\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2138070692222640380</a> ｜ 互动数据：14 赞 / 0 转发 / 0 书签 / 7386 浏览</p>"
   },
   {
     "id": "x-hot-20261230-2138070510382821494",
@@ -482,6 +776,39 @@
     ],
     "context": "美国稳定币立法进入落地执行期，离岸发行方与本土合规机构之间的牌照博弈将直接影响加密市场流动性底座。",
     "contentHtml": "<p>随着美国《GENIUS 法案》稳定币监管框架推进，全球最大稳定币发行方 Tether 的合规进度备受关注。最新消息显示，尽管 Tether CEO 在 2025 年曾公开表态愿意配合合规，但截至目前 USDT 仍未向美国监管机构完成正式注册。</p>\n<p>按照法案规定的过渡期要求，如果 Tether 最终未能拿到美国合规发行资质，美国本土加密交易所必须在 2028 年 7 月 18 日前停止支持 USDT。在富达、Paxos 等本土合规玩家加速递交申请的背景下，美元稳定币在美国市场的格局或将迎来洗牌。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-30 08:12（北京时间）</p>\n<p>🚨 GENIUS ACT UPDATE: Tether (@Tether_to) has not yet registered $USDT with US regulators, despite its CEO's 2025 pledge to comply. US exchanges must drop $USDT by July 18, 2028 if it doesn't qualify.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138065530326073738\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2138065530326073738</a> ｜ 互动数据：21 赞 / 2 转发 / 3 书签 / 5511 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261230-2138063686925525314",
+    "title": "Telegram 开源 34MB 离线语音模型 TinyASR 登顶 Hugging Face，多项精度胜过 Whisper Large v3",
+    "originalTitle": "卧槽，Telegram刚刚开源了一个语音转文字模型，单个语言包居然只有34MB左右🤯",
+    "author": "@MaxForAI (Max For AI)",
+    "summary": "Telegram 开源自研端侧语音转文字模型 TinyASR，单语言包仅约 34MB、支持 75 种语言并采用 Apache 2.0 协议可免费商用；在 FLEURS 基准 65 种可比语言中有 42 种错误率低于 3.1GB 的 Whisper Large v3，开源后迅速登顶 Hugging Face 热度榜第一。",
+    "url": "https://x.com/MaxForAI/status/2138063686925525314",
+    "source": "X",
+    "publishedAt": "2026-12-30T00:04:40.000Z",
+    "fetchedAt": "2026-12-30T01:58:46.882Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "开源模型",
+      "语音识别",
+      "端侧AI"
+    ],
+    "region": [
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Telegram",
+      "TinyASR",
+      "开源",
+      "语音识别",
+      "端侧AI"
+    ],
+    "context": "几十兆体积实现离线高精度转写且放开 Apache 2.0 商用授权，对 AI 录音硬件、智能眼镜和本地语音输入法生态极具落地价值。",
+    "contentHtml": "<p>Telegram 正式开源自家 App 使用的端侧语音转文字模型 TinyASR，单语言包体积仅约 34MB，支持 75 种语言及文字变体，可在手机等终端完全离线运行，并已将协议切换为支持免费商用的 Apache 2.0，上线后直接冲上 Hugging Face 全站热度榜第一。</p>\n<p>性能方面，官方数据显示转写 1 小时音频在 Galaxy Z Fold7 上耗时 75 秒、在 M5 Pro Mac 上仅需 23 秒；在 FLEURS 基准 65 种可比语言中有 42 种错误率优于 3.1GB 的 Whisper Large v3，中文会议数据集 WenetSpeech Meet 字错率 13.75% 同样明显低于 Whisper Large v3 的 21.23%。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-30 08:04（北京时间）</p>\n<p>卧槽，Telegram刚刚开源了一个语音转文字模型，单个语言包居然只有34MB左右🤯</p>\n<p>这个模型叫TinyASR，原本是Telegram给自家App训练的，结果开源之后直接冲到了Hugging Face全站热度榜第一，排在它后面的是智谱的GLM-5.4。</p>\n<p>支持75种语言及文字变体，完全可以在手机上离线运行，不需要联网，也不需要支付任何API费用。</p>\n<p>按照官方公布的最新数据，转写一小时的录音，在三星Galaxy Z Fold7上只需要75秒，在搭载M5 Pro的Mac上只需要23秒。</p>\n<p>更离谱的是，在FLEURS测试中，65种可对比的语言里，它有42种的识别错误率低于体积3.1GB的Whisper Large v3。</p>\n<p>我特意翻了一下中文的成绩，5个简体中文测试集里居然也赢了4个。</p>\n<p>其中在中文会议录音测试集WenetSpeech Meet上，TinyASR的字错率为13.75%，而Whisper Large v3为21.23%。</p>\n<p>而且昨天Telegram还把开源协议从GPL改成了Apache 2.0，代码和模型权重全部可以免费商用。</p>\n<p>做AI录音卡、AI眼镜和语音输入法的朋友可以看看了。</p>\n<p>现在一段采访录音，可能都比负责转写它的AI模型大了。🤣</p>\n<p>体验地址：https://t.co/pU0Hh6d5PC</p>\n<p>GitHub: https://t.co/09ox3KFwms</p>\n<p>权重：https://t.co/A1yFiLPLm5</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2138063686925525314\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2138063686925525314</a> ｜ 互动数据：14 赞 / 0 转发 / 13 书签 / 1626 浏览</p>"
   },
   {
     "id": "aihot-20261230-techcrunch-ai-098b0766",
@@ -15970,339 +16297,5 @@
     "context": "捐赠此前未被公开披露，此次经文件曝光，凸显盖茨在全球公共事务中的影响力布局新动向。",
     "contentHtml": "<p>　　<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/MSFT.html\">微软</a></span><span></span>联合创始人比尔・盖茨已悄悄向一家全球倡导机构捐赠约100亿美元，这让他介入国际事务的能力达到前所未有的水平。</p><p>　　文件显示，盖茨去年向这家名为盖茨全球慈善公司（Gates Global Philanthropy Inc．）的非营利机构完成捐赠。这笔资金可用于落实盖茨在全球的政策目标，使其更有能力出资游说外国政府，并就气候变化、科学研究等他关切的议题向美国超级政治行动委员会捐款。</p><p>　　盖茨的发言人Bridgitt Arnold在一份声明中表示，这个新实体“不打算支持或反对公职候选人，也不打算参与政治活动”。Arnold称，该组织“是向盖茨优先关注的慈善事业输送资源的又一个渠道”，鉴于其慈善抱负涉及众多“领域”和“规模”，这一渠道是必要的。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李桐 </p>",
     "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-ace124bc",
-    "title": "恒指期货夜盘收涨0.47% 报22463点 高水79点",
-    "summary": "恒指期货夜盘收涨0.47%，报22463点，高水79点。夜盘收盘水平与高水幅度可作为观察港股次日开盘情绪的常规参考数据。",
-    "url": "https://finance.eastmoney.com/a/202612293966095095.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T19:03:36.000Z",
-    "fetchedAt": "2026-12-28T19:57:09.631Z",
-    "score": 46,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场行情",
-      "A股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "恒指期货",
-      "港股",
-      "夜盘",
-      "高水"
-    ],
-    "context": "属于每日例行的期货夜盘收盘快讯，反映隔夜市场对港股的情绪倾向。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-d9447258",
-    "title": "特朗普对古巴发动空袭 威胁谈判无果将采取进一步军事行动",
-    "originalTitle": "特朗普对古巴发动空袭 威胁若谈判无果将采取进一步军事行动",
-    "summary": "美国总统特朗普周一对古巴发动空袭，并威胁若与哈瓦那的谈判未能取得成果，将采取进一步军事行动。特朗普在佛罗里达州海湖庄园举行的新闻发布会上为此次空袭行动辩护。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftpzt4964804.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T18:57:59.000Z",
-    "fetchedAt": "2026-12-28T19:57:09.631Z",
-    "score": 93,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国际局势",
-      "全球市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "特朗普",
-      "古巴",
-      "地缘政治",
-      "军事行动"
-    ],
-    "context": "美国对古巴动武属罕见的地缘政治升级，后续局势走向可能推升避险情绪并扰动全球市场。",
-    "contentHtml": "<p>　　美国总统特朗普周一对古巴发动空袭，并威胁称如果与哈瓦那的谈判未能取得成果，将采取进一步军事行动。</p><p>　　特朗普在佛罗里达州海湖庄园举行的新闻发布会上为袭击古巴海军造船厂辩护，声称哈瓦那政府一直在秘密推进一项武器计划，对“我们的国土构成直接威胁”。</p><p>　　特朗普称此次针对无人机生产设施的行动取得“圆满成功”，他表示美国政府将继续与古巴领导人谈判“一小段时间”，但警告称，“如果结果不能令我们满意，我们的行动就还没有结束。”</p><p>　　此次军事打击与特朗普更具进攻性的外交政策一脉相承，他在第二任期内先后下令袭击委内瑞拉、伊朗、也门和尼日利亚。但华盛顿的政治格局已经发生变化，将在不到一周后掌控国会的民主党议员谴责华府袭击古巴的举动，并誓言阻止进一步军事打击。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/116/w550h366/20261229/c5b8-24a121061dbdbfe8aecc124c8a70c8d5.jpg\" alt=\" 12月28日的哈瓦那 古巴海军基地的一个仓库冒出滚滚浓烟\"><span> 12月28日的哈瓦那 古巴海军基地的一个仓库冒出滚滚浓烟</span></p><p>　　来自古巴的威胁究竟有多大尚不清楚，考虑到古巴武装部队的规模与美军相比微不足道，这一威胁似乎相对有限。今年5月有报道称，哈瓦那从俄罗斯和伊朗获得了数百架军用无人机，并曾讨论利用这些无人机袭击美国目标。</p><p>　　特朗普政府近几天将焦点放在这项据称的无人机威胁上。他周日接受福克斯新闻的电话采访时，指责古巴不断扩充无人机和导弹武器库。此前，他曾警告称，希望消除古巴军队对美国构成的“任何威胁，哪怕是微小威胁”。</p><p>　　特朗普宣布发动军事打击后，美元周一走强，标普500指数下跌。</p><p>　　由总统米格尔·迪亚斯-卡内尔领导、并得到卡斯特罗家族支持的古巴政权谴责特朗普对这个加勒比国家发出的威胁，并宣布与美国断绝外交关系。古巴驻联合国大使否认了特朗普有关双方在军事打击前曾举行谈判的说法。</p><p>　　迪亚斯-卡内尔在社交媒体平台上发帖称，此次袭击规模有限，但“毫无正当理由”，古巴“既没有获取，也没有研发用于攻击美国领土的进攻性武器，未来也不会这样做”。他说，古巴武装部队仍随时准备击退任何袭击。</p><p><img src=\"https://n.sinaimg.cn/finance/transform/116/w550h366/20261229/dd26-fee3a1d84f66d63214a094ccd3f251bb.jpg\" alt=\"\"></p><p>　　包括墨西哥总统辛鲍姆和巴西总统卢拉在内的美洲左翼领导人此前曾批评华盛顿对古巴实施经济封锁，并警告美国不要发动袭击。辛鲍姆表示，墨西哥坚决反对此次军事打击。巴西称此举“公然违反国际法”。</p><p>　　西班牙极右翼政党Vox领导人Santiago Abascal表示，他欢迎此次军事打击，以及“任何限制该政权对其他国家和本国人民发动攻击的能力的行动”。</p><p>　　特朗普的盟友、阿根廷总统米莱在社交媒体平台上仅用一个词作出回应：“太棒了。”据其新闻办公室称，米莱将于周一晚间离开布宜诺斯艾利斯，出席明天在棕榈滩举行的“美洲之盾”（Shield of the Americas）活动。</p><p>　　一位白宫高级官员称，特朗普下令发动军事打击时，国防部长赫格塞思、国务卿鲁比奥、中央情报局局长John Ratcliffe、国家情报总监Jay Clayton和白宫幕僚长Stephen Miller均在他身边。</p><p>　　经济研究观点：</p><p>　　“在总统特朗普连续数月发出威胁后，美国对古巴军事设施和无人机设施发动了打击。美国有能力在必要时发动更多打击，不过我们认为这种可能性不大。此举更应被视为特朗普对哈瓦那的又一次施压。”</p><p>　　分析师Becca Wasser</p><p>　　在美国国内，国会民主党人迅速提出批评。</p><p>　　特朗普表示，他已与部分议员联系，但参议院民主党领袖舒默表示，国会并未受到征询，特朗普事先也没有提供“一丝一毫的证据来证明”此次袭击具有正当性。“总统职位并不意味着可以随心所欲地发动战争，”舒默说。“从1月3日起，特朗普将面对一个截然不同的美国参议院。”</p><p>　　众议院民主党领袖杰弗里斯表示，众议院将“采取行动，制止这种鲁莽且代价高昂的军事冒险主义”。</p><p>　　出生于古巴的佛罗里达州共和党籍众议员Carlos Gimenez表示支持特朗普的行动。他表示：“对这个邪恶独裁政权采取的行动使我们的国家和我们所在的半球更加安全。”</p><p><img src=\"https://n.sinaimg.cn/finance/transform/116/w550h366/20261229/0c12-d3d806e2b80fd025ac950ffb214d0112.jpg\" alt=\" 12月28日，在佛罗里达州迈阿密小哈瓦那社区，居民们挥舞着古巴国旗\"><span> 12月28日，在佛罗里达州迈阿密小哈瓦那社区，居民们挥舞着古巴国旗</span></p><p>　　尽管数十年的制裁已使古巴军事实力大幅削弱，而且自1991年从安哥拉撤军以来，古巴军队一直未参与实战，但仍可能以游击战回应美国的军事打击。古巴海军主要承担近海防御任务，不具备远征作战能力。</p><p>　　美国中央情报局2025年估计，古巴拥有约5万名现役军人，其装备主要依赖老旧的俄罗斯及苏联时期武器。不过，分析人士警告称，古巴还有约100万名准军事和民兵成员，可能对美军展开顽强抵抗。</p><p>　　面对美国的压力，古巴政府虽然采取了一些措施开放经济，允许更多私营企业发展，但仍牢牢掌控政治权力，并坚称该国的政治制度不容谈判。对于包括12月一次释放囚犯行动在内的零星放人举措，古巴政府表示，这些都是基于国家主权作出的自主决定，而非为了安抚华盛顿。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李桐 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-344f6b9e",
-    "title": "古巴国家主席谴责美军事袭击 强调绝不放弃自卫权",
-    "summary": "古巴国家主席迪亚斯-卡内尔当地时间12月28日谴责美国政府“发动卑鄙的军事袭击”，强调古巴绝不会放弃行使自卫的主权权利。据古巴总统府在社交媒体发布的消息，他表示古巴永远不会攻击美国或任何其他国家。",
-    "url": "https://finance.eastmoney.com/a/202612293966094846.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T18:47:52.000Z",
-    "fetchedAt": "2026-12-28T19:57:09.631Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际政治",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "古巴",
-      "美国",
-      "地缘政治",
-      "军事冲突"
-    ],
-    "context": "美国对古巴军事袭击属重大地缘政治事件，古巴最高领导人的表态措辞与立场值得持续关注。"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-5644ce03",
-    "title": "古巴国家主席公开表示愿与美国开展建设性对话",
-    "summary": "古巴国家主席米格尔·迪亚斯-卡内尔在社交媒体发表视频讲话称，愿在平等和相互尊重主权的基础上与美国政府开展建设性对话。他强调，即使处于困难局势下，古巴仍保持这一对话意愿。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftpzw5861028.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T18:45:39.000Z",
-    "fetchedAt": "2026-12-28T19:57:09.631Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际政经",
-      "宏观动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "古巴",
-      "美国",
-      "外交",
-      "国际关系"
-    ],
-    "context": "美古关系长期紧张，古巴最高领导人此番公开表态释放对话信号，值得跟踪后续进展。"
-  },
-  {
-    "id": "aihot-20261228-the-decoder-d13b1547",
-    "title": "Senior SWE-bench 新基准显示：模糊提示词正在拖累 AI 编程 Agent 的表现",
-    "originalTitle": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-    "author": "Matthias Bastian",
-    "summary": "新基准 Senior SWE-bench 只给 18 个领先 AI 模型简短的编程任务指令而非详细提示，表现最好的 Claude Fable 5 在正确性与代码质量合计计算时也仅得 34.6%。测试显示，改用更精确的详细指令可将正确解法的比例平均提升 24.6 个百分点。",
-    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-28T18:41:12.000Z",
-    "fetchedAt": "2026-12-28T19:03:47.146Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI编程",
-      "模型评测",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "SWE-bench",
-      "AI编程",
-      "Prompt工程",
-      "基准测试"
-    ],
-    "context": "在正确性和代码质量双重标准下，顶级模型在模糊任务上的成功率仍不足四成，提示词精确度对 Agent 实战表现影响显著。",
-    "contentHtml": "<p><strong>Vibe coding with vague prompts is all the rage, but on a new benchmark built around realistic tasks for senior developers, AI agents fare far better with specific instructions.</strong></p><p>The researchers behind Senior SWE-bench, published at ICLR 2027, take issue with how much help popular benchmarks like SWE-bench and SWE-Bench Pro give AI agents. Task descriptions include file names, function names, and hints about what's causing a bug. That gives models nearly ideal conditions for getting the code right.</p><p><a href=\"https://arxiv.org/abs/2612.35119\">Senior SWE-bench</a> instead gives agents the kind of terse requirements the researchers say experienced developers routinely work with. The median task description is just 26 percent as long as its counterpart in SWE-Bench Pro. In an experiment involving 30 tasks and five leading models, the researchers added hints about software design and how to diagnose the problem. The share of functionally correct solutions jumped by an average of 24.6 percentage points, but Code quality improved by just 2.3 percentage points.</p><p>Giving models more computing power produced a similar pattern. For models with multiple reasoning settings, going from the lowest to the highest improved functional correctness by an average of 11.6 percentage points. Code quality barely budged, slipping 0.9 percentage points on average.</p><p>All three Anthropic models the team tested earned their best overall scores at an intermediate reasoning setting. Pushing past that sweet spot brought code quality back down.</p><p>Taken together, the two experiments suggest that code quality depends more on the model itself than on how much guidance or computing power it gets, the researchers say. Sparse instructions mainly make it harder to get the code to work.</p><p>One reason to treat the quality scores with caution is that the researchers used two AI models to judge the code: Claude Sonnet 4.6 and GPT-5.4. The models draw on similar training data, so they could reinforce each other's errors and biases. Judging code quality is also inherently subjective to some degree, a limitation the authors acknowledge. To cross-check the AI assessments, they had four software engineers independently review 119 code changes.</p><h2>There's a wide gap between code that works and well-written code</h2><p>In all, the team tested 46 configurations of 18 leading models on 95 tasks, with three independent runs per task. On functional correctness alone, Claude Opus 5 led the field at the <code>xhigh</code> reasoning setting, solving an average of 60.7 percent of tasks. Factor in how clean the code is and how closely it follows the project's conventions, and the top score drops to 34.6 percent. By that measure, Claude Fable 5 takes the lead.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-1.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-1.png\" alt=\"Diagram of the Senior SWE-bench pipeline showing a task comparison, coding agent, prewritten tests, verification agent, and Taste Judge Panel.\" width=\"1193\" height=\"667\"></a><figcaption>Senior SWE-bench gives coding agents much shorter task descriptions than SWE-Bench Pro does. It uses prewritten tests and a new verification agent to check functional correctness, while a panel of AI models judges code quality. | Image: Ehrenberg, Chen et al.</figcaption></figure><p>What gives Fable 5 the edge is the quality of its working code. It solved just 54.1 percent of tasks correctly, but its quality score of 64.0 percent tied for the best in the field. Opus 5's lead on correctness at 60.7 percent came with a much lower quality score of 52.1 percent.</p><p>The tradeoff is even starker for GPT-5.6 Terra (<code>high</code>). It solved just 38.9 percent of tasks, yet its working solutions matched Fable 5's 64.0 percent quality score. Gemini 3.7 Flash (<code>high</code>) did better on correctness at 47.0 percent and considerably worse on quality at 41.5 percent.</p><p>Cost puts the rankings in a different light. Fable 5 ran up $3.80 per task in output tokens. GPT-5.6 Sol (<code>xhigh</code>) earned an overall score of 28.3 percent for $0.98 per task, about a quarter of what Fable 5 cost.</p><p>The researchers also checked how reliably the models could repeat their success. When only tasks a model solved three times in a row counted, even the highest overall score fell to 23.3 percent.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-2.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/senior_swe_bench-2.png\" alt=\"Table of Senior SWE-bench results for 15 models across three tiers, with Overall, Behavioral Correctness, and Taste scores.\" width=\"1152\" height=\"523\"></a><figcaption>Claude Fable 5 leads overall at 34.6 percent, while Claude Opus 5 tops the functional correctness rankings at 60.7 percent. The table shows how widely correctness and code quality scores diverge across all 15 models evaluated. | Image: Ehrenberg, Chen et al.</figcaption></figure><h2>Experience still matters</h2><p>More detailed specifications alone won't cut it. Senior SWE-bench expects agents to do what experienced developers do: infer unwritten standards from the codebase and recognize, for example, when to hook a new interface into an existing authentication system or put a limit on an otherwise unbounded list.</p><p>The benchmark doesn't yet capture how well agents ask follow-up questions when requirements are unclear, review teammates' code, or pick up where they left off on larger projects across multiple sessions. The authors say experienced developers still have an edge precisely where reading between the lines is no longer enough and professional judgment comes into play.</p>"
-  },
-  {
-    "id": "aihot-20261228-sina-finance-9d4e3e90",
-    "title": "日元跌至7月以来最低 美军空袭古巴刺激美元买盘",
-    "summary": "日元周一下跌至7月以来最低水平，一度跌0.6%至162.91兑一美元，美军空袭古巴引发投资者争相买入美元。在交投清淡的市场中，日元随后收窄跌幅。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftpzy1475437.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-28T18:12:42.000Z",
-    "fetchedAt": "2026-12-28T19:57:09.631Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "外汇市场",
-      "国际政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "外汇",
-      "日元",
-      "美元",
-      "地缘政治"
-    ],
-    "context": "地缘突发事件叠加年末交投清淡，日元关键点位与美元避险买盘动向是观察资金流向的最新信号。",
-    "contentHtml": "<p>　　日元周一跌至7月以来最低水平，美国空袭古巴引发投资者争相买入美元。</p><p>　　在交投清淡的市场中，日元一度下跌0.6%，至162.91兑一美元，不过随后收窄跌幅。随着日元逼近今年早些时候美日出手遏制其跌势前触及的水平，交易员密切关注有关官员是否准备再次干预的迹象。</p><p>　　“即便假期交投状况是影响因素之一，市场在年底仍应警惕干预风险，尤其是在汇率走势变得无序的情况下，”<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/BAC.html\">美国银行</a></span><span></span>策略师Alex Cohen表示。“我们预计，在实际干预之前，口头干预的力度将会加大。”</p><p>　　特朗普表示，美国对古巴军事设施发动空袭，以消除其认定的国家安全威胁，多数G10货币周一兑美元下跌。</p><p>　　周一公布的日本央行最近一次政策会议意见摘要显示，数名委员认为日元疲软是物价上涨的风险因素，暗示这是央行加息的原因之一。</p><p>　　“主要驱动因素就是年末市场流动性不足，这使市场更容易出现大幅波动，”<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SMFG.html\">三井住友</a></span><span></span>日兴证券高级外汇和利率策略师Rinto Maruyama表示。“在军事打击的消息传出后，我们看到新一轮美元买盘，美元/日元目前已逼近163关口。”</p><p>　　不过，策略师警告称，鉴于市场预期美联储将进一步收紧货币政策，当局再次干预的效果可能不及今年夏季。</p><p>　　但Maruyama认为，“当局仍有可能通过干预来表明遏制日元跌势的决心，只是鉴于美元/日元最新一轮上涨是由美元流动性需求而非针对日元的抛售所推动，现阶段出手干预的难度不小”。</p><p>　　他补充说，日本央行的意见摘要可能也加剧了日元的疲软，因为官员的部分言论似乎偏鸽派。</p><p>　　“我们仍将164.00视为触发干预的一道红线，”道明证券驻纽约外汇策略师Howard Du表示。美元/日元距离这一水平“还有一点距离”。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李桐 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261228-aws-ml-164fec9c",
-    "title": "WEX 如何基于 Amazon Bedrock AgentCore 构建面向人与智能体的身份感知共享 MCP 网关",
-    "originalTitle": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-    "author": "Dan DeLauro",
-    "summary": "WEX 与 AWS 专业服务团队基于 Amazon Bedrock AgentCore 构建了共享的身份感知 MCP 网关，为近 6,500 名员工及不断增长的 AI 智能体提供经 Okta 认证、受治理的企业系统访问。该网关对接 Jira、GitHub、Splunk 等系统，并确保每个操作都可归因到具体的具名身份。",
-    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-    "source": "AWS Machine Learning Blog",
-    "publishedAt": "2026-12-28T18:05:17.000Z",
-    "fetchedAt": "2026-12-29T01:30:54.500Z",
-    "score": 72,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "工程实践",
-      "企业落地",
-      "智能体",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "工程",
-      "MCP网关",
-      "Amazon Bedrock AgentCore",
-      "智能体身份",
-      "工程实践"
-    ],
-    "context": "该案例展示了企业如何让人和 AI 智能体共用一套受治理、可审计的工具访问通道，是 MCP 规模化落地的参考实践。",
-    "contentHtml": "<p><em>This post is co-written with Dan DeLauro from WEX.</em></p><p>When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer.</p><p>WEX is a global leader in intelligent payment solutions serving the mobility, corporate payments, and benefits industries. Today, nearly 6,500 team members, along with a growing number of AI agents, reach enterprise systems through one shared Model Context Protocol (MCP) service built on Amazon Bedrock AgentCore. AgentCore is a service to build, connect, and optimize agents at scale, with any framework or model. Requests are designed to carry an identity issued by Okta, the WEX enterprise identity provider, and calls that act on a person’s behalf run with that person’s own permissions.</p><p>In this post, we share how WEX and AWS Professional Services built the WEX MCP Gateway on AgentCore gateway, a capability of Amazon Bedrock AgentCore, and AgentCore identity. We cover the architecture, a single governed tool call, how WEX onboards new services, and results and lessons from production.</p><h2>The challenge: From assistants to agents</h2><p>WEX adopted Amazon Bedrock early in its generative AI journey. Two internal assistants anchor that work: ChatGTS, which supports technology operations, and Finn, which supports employee productivity. At AWS re:Invent 2025, WEX showcased how it brought generative AI into those operations and productivity workflows.</p><p>As those assistants, and the teams building on them, moved from answering questions to taking action in enterprise systems, three problems surfaced:</p><ul>\n        <li><strong>Duplicated integration work –</strong>&nbsp;Teams were building their own connections to Jira, GitHub, Google Workspace, and internal services, with inconsistent authentication and personal access tokens on laptops.</li>\n        <li><strong>Many kinds of callers –</strong>&nbsp;Requests come from developers in IDEs, people in web applications and assistants, and agents. Some agents act for a signed-in user. Others act as themselves on an event or schedule.</li>\n        <li><strong>Agents WEX does not centrally control –</strong>&nbsp;Teams build and run agents on their own platforms, so governance has to live at a shared control point rather than inside each agent.</li>\n       </ul><p>WEX needed one place that authenticates every caller, decides what it can do, obtains the right downstream credential, and records the result.</p><h2>Working with AWS Professional Services</h2><p>WEX engaged AWS Professional Services as an early adopter of Amazon Bedrock AgentCore. The team began with discovery and architecture planning across WEX assistants, enterprise systems, and identity requirements, treating authentication and authorization as first-class concerns from the start. Before building shared services, the team validated two agentic patterns that would stress the solution in different ways.</p><h3>Pattern 1: Automated alert resolution</h3><p>The first pattern is a deterministic workflow, where a predefined task graph runs as a single, non-conversational process. An Amazon Elastic Compute Cloud (Amazon EC2) maintenance alert triggers an agent that retrieves the relevant runbooks, assesses severity, connects to the instance through AWS Systems Manager, remediates the issue (for example, by expanding an Amazon Elastic Block Store volume), validates the fix, and documents the incident. It showed that an agent can run a policy-bound operational workflow with the auditing a regulated environment requires.</p><h3>Pattern 2: Accelerated agent building</h3><p>The second pattern is a non-deterministic, multi-agent workflow with user identity propagation. A coordinator agent refines requirements, a specification agent works with source control and issue tracking through MCP servers, and a developer agent produces working code. Because these agents act for a developer across several systems, this pattern made the identity requirement concrete: every downstream call had to run as the person who asked for it.</p><p>Together, the patterns showed that the hard problem was not any single agent. It was governed access to many systems, under an identity a security team could trace. That became the WEX MCP Gateway.</p><p>The engagement also worked in the other direction. As an early adopter, WEX shared enterprise requirements: private connectivity for gateways and targets, a central registry for agents and tools, and identity propagation to downstream systems. These requirements gave AWS early validation for AgentCore capabilities now available to all customers, such as <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/08/aws-agent-registry-generally-available/\">AWS Agent Registry, a capability of Amazon Bedrock AgentCore</a> and <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/04/amazon-bedrock-agentcore/\">on-behalf-of token exchange in AgentCore identity</a>.</p><h2>Why WEX chose AgentCore gateway</h2><p>AgentCore gateway provides WEX the managed capabilities for that control point without operating its own MCP infrastructure:</p><ul>\n        <li>Custom JSON Web Token (JWT) authorization, so Okta is the single inbound trust anchor for people and agents.</li>\n        <li>Flexible targets: MCP servers, including servers on AgentCore runtime, OpenAPI-described REST APIs, and private resources through Amazon VPC Lattice.</li>\n        <li>Request and response interceptors, AWS Lambda functions for identity mapping and consent handling.</li>\n        <li>AgentCore identity, with OAuth 2.0 credential providers and a per-user token vault.</li>\n        <li>AgentCore policy, which evaluates Cedar policies for each tool call outside agent code.</li>\n        <li>Built-in Amazon CloudWatch metrics for every AgentCore gateway, target, and tool.</li>\n       </ul><h2>Solution overview</h2><p>The WEX MCP AgentCore gateway is a shared service: teams across WEX connect their MCP clients and agents to it, and the solution team operates gateways, identity configuration, and targets as code. The following diagram shows the architecture.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png\" alt=\"WEX MCP Gateway architecture on Amazon Bedrock AgentCore\" width=\"800\"></a></p><p>Figure 1: WEX MCP Gateway architecture on Amazon Bedrock AgentCore</p><ol>\n        <li><strong>Get a token –</strong>&nbsp;People sign in to Okta with OpenID Connect (OIDC) and Proof Key for Code Exchange (PKCE). Agents use their own Okta identity, or OAuth 2.0 token exchange to act on behalf of a user.</li>\n        <li><strong>Send the request –</strong>&nbsp;The MCP client calls a service-specific hostname through Amazon CloudFront protected by AWS WAF.</li>\n        <li><strong>Route –</strong>&nbsp;One CloudFront distribution per environment routes each hostname to that service’s gateway. Lambda@Edge serves OAuth metadata so clients discover Okta automatically.</li>\n        <li><strong>Validate and authorize –</strong>&nbsp;The gateway validates the token, runs optional interceptors, and evaluates Cedar policies.</li>\n        <li><strong>Get the credential –</strong>&nbsp;AgentCore identity returns a credential scoped to the caller.</li>\n        <li><strong>Invoke the target –</strong>&nbsp;Targets include FastMCP servers on AgentCore runtime, vendor-hosted MCP servers, OpenAPI targets, and private services through Amazon VPC Lattice.</li>\n        <li><strong>Call the system –</strong>&nbsp;The target calls Jira, GitHub, Google Workspace, or an internal service with that credential.</li>\n        <li><strong>Observe –</strong>&nbsp;Metrics flow to CloudWatch and on to Grafana Cloud for dashboards and alarms.</li>\n       </ol><h3>Key design decisions</h3><p><strong>One gateway per service domain –</strong>&nbsp;Dedicated gateways for Atlassian, GitHub, Google Workspace, Splunk, and others isolate failures and policy changes, keep tool lists focused, and let each domain deploy independently. One CloudFront distribution and one Okta audience per environment keep client setup to one URL per service and one sign-in.</p><p><strong>Separate inbound identity from downstream credentials –</strong>&nbsp;A token the gateway accepts is not a credential that Jira or GitHub accepts. Okta proves who is calling. AgentCore identity supplies the downstream credential. That separation lets one pattern serve developers, web applications, and agents.</p><p><strong>Match the credential model to the system –</strong>&nbsp;Where actions must be attributed to a person, such as in Atlassian, GitHub, Google Workspace, Workday, Snowflake, and Splunk, each user consents once and calls run with that user’s permissions. Read-only solution services such as observability and directory lookups use a scoped, solution-managed credential in AWS Secrets Manager, and the caller’s Okta identity is still validated and recorded.</p><p><strong>Everything as code –</strong>&nbsp;Gateways, credential providers, targets, interceptors, and Cedar policies are Terraform modules in one repository. Policies live next to the targets they govern, so a new tool and its policy ship in the same pull request.</p><h2>Walkthrough: A single governed tool call</h2><p>The following diagram traces one tool call from sign-in to the downstream system.</p><p><a href=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-2-1.png\"><img src=\"https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-2-1.png\" alt=\"Sequence of a single governed tool call through the WEX MCP Gateway\" width=\"800\"></a></p><p>Figure 2: A single governed tool call through AgentCore gateway and AgentCore identity</p><ol>\n        <li><strong>Authenticate –</strong>&nbsp;A person signs in with OIDC and PKCE. An agent acting for that person exchanges the user’s token for one scoped to the MCP audience, and an agent acting as itself uses its own Okta identity. Each receives a short-lived JWT.</li>\n        <li><strong>Call the tool –</strong>&nbsp;The MCP client sends a tools/call request with the JWT.</li>\n        <li><strong>Route –</strong>&nbsp;CloudFront forwards the request to the AgentCore gateway for that service domain.</li>\n        <li><strong>Validate –</strong>&nbsp;The gateway checks the JWT’s signature, issuer, audience, and client before any tool logic runs.</li>\n        <li><strong>Transform (optional) –</strong>&nbsp;A REQUEST interceptor maps verified claims, such as the Okta subject, to trusted headers and drops identity headers supplied by the client.</li>\n        <li><strong>Authorize –</strong>&nbsp;The gateway evaluates Cedar policies over the principal, tool, and inputs. WEX runs them in log-only mode today and is enabling enforcement one service domain at a time.</li>\n        <li><strong>Get the credential –</strong>&nbsp;On first use, AgentCore identity returns a consent URL that a RESPONSE interceptor surfaces to the client. After one consent, the token is stored in the vault and refreshed automatically.</li>\n        <li><strong>Invoke –</strong>&nbsp;The gateway calls the target with the downstream credential.</li>\n        <li><strong>Execute and record –</strong>&nbsp;The enterprise system sees the user, or the agent, as the actor, and the call is recorded in CloudWatch.</li>\n       </ol><p>An action in Jira or GitHub appears under the name of the person who triggered it, with no shared bot account and no personal access tokens on laptops.</p><h2>Adding a new service</h2><p>Because identity, routing, and observability are shared, onboarding a system is mostly configuration: create an AgentCore identity credential provider, deploy a gateway from the shared Terraform module, register its targets, and add the hostname route and a smoke test. WEX also packaged this checklist as a skill for coding agents, so engineers can scaffold a consistent gateway from a prompt.</p><p>For example, onboarding the WEX Copilot Engagement Dashboard took a credential provider for per-user Okta consent, a target pointing at the dashboard’s existing MCP server over VPC Lattice, and a route. The dashboard team wrote no authentication code.</p><h2>Results</h2><ul>\n        <li><strong>Broad adoption –</strong>&nbsp;Nearly 6,500 team members, plus agents built by teams across WEX, use the gateway, both on behalf of users and as themselves.</li>\n        <li><strong>Growing usage –</strong>&nbsp;Production AgentCore gateways have run since May 2026. In the 90 days ending December 1, 2026, production gateways handled about 14.2 million MCP requests, including about 994,000 tool calls. About 691,000 of those came in the last 30 days.</li>\n        <li><strong>Reliability –</strong> AgentCore gateway recorded no system errors in that period. Client-side errors, such as expired tokens or invalid input, were about 2.6 percent of requests.</li>\n        <li><strong>Breadth –</strong>&nbsp;More than 20 production gateways cover Atlassian, GitHub, Google Workspace, Splunk, Grafana, Workday, Snowflake, LaunchDarkly, and internal WEX services. The most-used tools, directory lookup, Google Chat, Jira search, and Gmail, show that the gateway serves everyday work, not only developer tooling.</li>\n        <li><strong>Attributable by design –</strong>&nbsp;Actions in user-delegated systems are attributed to a named person running with their own permissions, with one consent per user per provider.</li>\n        <li><strong>Faster onboarding –</strong>&nbsp;What used to be a custom integration for each team is now a templated deployment. Once the system owner signs off on access and scopes, a new service goes live in production in a couple of hours.</li>\n       </ul><h2>Lessons learned</h2><p><strong>Keep inbound identity and downstream credentials separate –</strong>&nbsp;Never assume that a token the gateway accepts is valid downstream. That rule lets WEX add agent identities without changing how downstream credentials work.</p><p><strong>Split gateways by service domain early –</strong>&nbsp;Independent failures, policies, and tool lists outweighed the cost of running more gateways, especially with one hostname pattern and one Okta audience.</p><p><strong>Roll out policy in log-only mode first –</strong>&nbsp;Log-only Cedar policies showed what enforcement would block before they blocked anything. WEX enables enforcement per domain after defining the Okta custom scopes that policies rely on.</p><p><strong>Make consent a one-time step –</strong>&nbsp;First-run OAuth prompts inside a chat or IDE are easy to miss. Completing consent once, ahead of time, lets every client that shares the user’s Okta identity skip the prompt.</p><p><strong>A pull request is the last mile, not the whole job –</strong>&nbsp;Choosing the access path, scopes, tools, and policy, and agreeing on who maintains the service, takes work with the system owner. Standardizing those decisions per pattern is what will make self-service possible.</p><h2>What’s next: The WEX AI Directory</h2><p>The gateway answers how a caller reaches a system. The next question is which agents, tools, skills, and MCP servers exist at WEX, who owns them, and who can find them. WEX is building the WEX AI Directory, a governed control plane that works as a registry of registries.</p><p>Rather than replacing the places where resources are registered, the Directory ingests records from them. When a resource is published to AWS Agent Registry, an Amazon EventBridge event triggers an ingest function that posts it to the Directory API. The Directory keeps a canonical record with the source of each fact, applies a qualification review, and makes the resource discoverable to the people and agents allowed to see it. Local approval makes a resource valid where it was built. Directory qualification makes it discoverable across the enterprise.</p><p>WEX also plans to enable Cedar enforcement across service domains, expand agent identity patterns, and offer self-service onboarding for standardized integration patterns.</p><h2>Conclusion</h2><p>By putting one shared, identity-aware MCP layer in front of its enterprise systems, WEX gave people and agents governed access to the tools they need, without each team rebuilding authentication, credential handling, and observability. Amazon Bedrock AgentCore gateway and Amazon Bedrock AgentCore identity provide the managed building blocks. WEX adds one gateway per service domain, Okta as the single inbound trust anchor, per-user credentials wherever actions must be attributed, and everything as code.</p><p>To get started, see the <a href=\"https://aws.amazon.com/bedrock/agentcore/\">Amazon Bedrock AgentCore</a> product page, the <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/\">Amazon Bedrock AgentCore Developer Guide</a>, and the <a href=\"https://github.com/awslabs/amazon-bedrock-agentcore-samples\">Amazon Bedrock AgentCore samples</a> on GitHub.</p><hr><h2>About the authors</h2>"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-d6a7eec8",
-    "title": "Claude桌面版被曝内置设备检测模块 账号风控手段引发隐私争议",
-    "summary": "Anthropic旗下Claude桌面应用近日被曝内置设备检测模块，可获取用户电脑的多项信息。Anthropic工程师回应称，该功能旨在防范账号滥用且相关测试已关闭，但其数据收集范围与透明度仍引发争议。",
-    "url": "https://finance.eastmoney.com/a/202612293966077116.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T17:48:23.000Z",
-    "fetchedAt": "2026-12-28T17:51:45.259Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "AI产业",
-      "隐私与安全",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Claude",
-      "Anthropic",
-      "隐私争议",
-      "数据收集"
-    ],
-    "context": "该事件将大模型桌面端应用的数据收集边界与透明度问题推上舆论焦点。"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-2950f4ca",
-    "title": "消费级现货跌价，存储市场呈现结构性分化",
-    "originalTitle": "消费级现货跌价 存储市场呈现结构性分化",
-    "summary": "12月存储市场呈\"冰火两重天\"：截至12月7日的一周内，基准512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元。与此同时原厂长约价仍在上涨，2026年四季度常规DRAM合约价环比上涨10%至15%，现货与合约价走势明显背离。",
-    "url": "https://finance.eastmoney.com/a/202612293966075648.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T17:44:34.000Z",
-    "fetchedAt": "2026-12-28T17:51:45.259Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "半导体",
-      "市场动态",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "存储芯片",
-      "DRAM",
-      "NAND",
-      "价格分化"
-    ],
-    "context": "存储现货与合约价背离是行业重要价格信号，对A股存储产业链公司的市场预期有直接影响。",
-    "contentHtml": "<p>　　进入12月，存储市场呈现“冰火两重天”态势。</p><p>　　一方面，<strong>现货市场明显降温</strong>。据TrendForce统计，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元，加上前一周8.18%的跌幅，两周累计下跌约27%。该价格此前曾接近22美元的峰值。DRAM现货跟着走弱：16Gb DDR5颗粒从10月底的61.50美元高点跌至12月23日的50.17美元，跌幅约18%；DDR4 16Gb从10月高点93.5美元跌至66美元，跌幅约29%。</p><p>　　另一方面，<strong>原厂的长约价仍在上涨</strong>。据TrendForce统计，2026年四季度常规DRAM合约价环比仍上涨10%至15%，含HBM（高带宽存储）在内的全部DRAM合约价涨幅为15%至20%，NAND合约价上涨8%至13%。与此同时，下游客户也在寻求更长期限的供货协议。行业消息显示，多家AI科技公司正在寻求与芯片原厂签订长达7年的供货协议，甚至个别公司提出签订10年期协议，以尽力确保持续、稳定的产能供给。</p><p>　　“手机、PC等消费市场需求疲软，叠加美国收紧出口管制后中国服务器订单减少，现货市场库存上升，引发部分经销商降价抛售。”对于存储市场的“冰火两重天”，有上市公司分销商人士介绍，存储价格此前大幅上涨，终端厂商开始降配、砍单，存储需求随之减少，现货市场随之降价……这样的循环下，部分大容量模组的现货价已跌破合约价。IDC预计，存储成本上升将令2026年、2027年全球智能手机和PC出货量连续下滑。但由于现货价此前已上涨数倍，当前多数下游大客户尤其是企业级客户，仍倾向接受长协价格继续上涨，以锁定产能。不过，有报道称，部分中国科技企业正与供应商重新协商采购数量和价格。</p><p>　　回溯这一轮存储涨价周期。由于AI算力需求持续爆发，自2025年下半年起，全球<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1137\">存储芯片</a></span><span></span>行业迎来波澜壮阔的涨价大潮；2026年1月起，全球存储进入“卖方市场”。在不到两年的时间内，全球存储现货平均涨价约6倍，部分产品甚至涨价10倍。合约价格方面，DRAM涨价约3倍，NAND涨价超过2倍。</p><p>　　展望2027年，存储市场是否能一如既往地景气高涨？多位存储行业人士认为，<strong>存储价格将进入下行通道确定无疑</strong>，只是拐点的时间和幅度还有分歧。不过，鉴于过去一年半价格累计上涨数倍，<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0922\">数据中心</a></span><span></span>需求依然旺盛，以及<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1211\">汽车</a></span><span></span>和工控需求也在回暖等因素，即便存储价格回落，整体仍将处于高位运行，企业级市场会更加坚挺。</p><p>　　多家机构预测，2027年存储将迎来价格拐点。</p><p>　　<span><a href=\"http://quote.eastmoney.com/unify/r/106.GS\">高盛</a></span><span></span>12月报告预计：到2027年第四季度，整体存储产品价格涨幅将大幅放缓至10%至15%；到2028年则将转为下降约15%。分产品来看：2027年NAND闪存价格预计下跌5%，DRAM价格预计上涨12%；到2028年，这两类产品预计将分别下跌13%和17%。<span><a href=\"http://quote.eastmoney.com/unify/r/106.JPM\">摩根大通</a></span><span></span>认为，存储合约价将在2027年上半年见顶，其中NAND最先在二季度失去上涨动能，2028年NAND和DRAM均价预计将分别下跌23%和10%。IDC等机构认为，AI相关多年协议和锁定订单已占用约一半可用产能，存储缓解最早要到2028年下半年。</p><p>　　“<strong>存储价格下降，将利好<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1037\">消费电子</a></span><span></span>回暖</strong>。”上述存储行业人士表示，随着存储价格下降带动整机成本回落，之前受价格抑制的消费需求有望逐步迎来释放。<span><a href=\"http://quote.eastmoney.com/unify/r/105.QCOM\">高通</a></span><span></span>管理层在11月的电话会上表示，最坏的时期已经过去，以<span>数据中心</span>、<span>汽车</span>和AI<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0554\">物联网</a></span><span></span>为代表的非手机业务即将迎来史诗级大爆发。</p><p>　　HBM市场需求、中国存储厂商新增产能爬坡进度等，将是影响存储价格走势的关键变量。</p><p>　　当前，HBM供应依然紧张。三星表示，2027年HBM供应谈判完成、产能全部售罄。NAND和硬盘方面，美光预计2027年、2028年供需持续紧张，其中DRAM的紧张程度超过2026年，NAND与2026年大致持平。部分云厂商的供货协议已签订到2030年前后。<span><a href=\"http://quote.eastmoney.com/unify/r/1.600030\">中信证券</a></span><span></span>认为，HBM供不应求有望延续到2028年及以后。</p><p>（文章来源：上海证券报）</p>"
-  },
-  {
-    "id": "aihot-20261228-eastmoney-724-a19cafd5",
-    "title": "中国债券市场规模站上200万亿元 稳居全球第二",
-    "originalTitle": "规模站上200万亿元 2026债市校准发展“新坐标”",
-    "summary": "我国债券市场托管余额在2026年跨过200万亿元关口，稳居全球第二。20年前市场托管余额不足10万亿元，10年前超过60万亿元，规模持续壮大。",
-    "url": "https://finance.eastmoney.com/a/202612293966076417.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-28T17:39:30.000Z",
-    "fetchedAt": "2026-12-28T17:51:45.259Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "债券市场",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "债券市场",
-      "200万亿元",
-      "全球第二",
-      "宏观金融"
-    ],
-    "context": "债市规模跨过200万亿元是观察中国金融体系扩容与直接融资发展的重要里程碑。",
-    "contentHtml": "<p>　　20年前，我国债券市场托管余额不足10万亿元；10年前，规模超过60万亿元；2026年，跨过<strong>200万亿元</strong>关口，稳居全球第二。</p><p>　　规模只是表象，如今的债券市场，早已不只是机构之间的报价与成交——它一头连着居民的理财账户，行情起伏牵动钱袋子；另一头连着<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1283\">银行</a></span><span></span>、企业和政府的融资账本，影响资金流向哪里、以什么价格融出。当然，债券市场一直是宏观政策传导的通道，利率变化影响到经济运行的各个环节。</p><p>　　2026年，这条通道上的参与者都在作出新选择：理财持有人纠结手里的产品该不该赎回，投资经理在流动性与信用风险之间权衡，<span>银行</span>被动调整贷款与买债的比例，企业在多元融资渠道中寻找合适的资金来源。站在岁末时点来复盘，这些选择折射出债市定价、融资与功能的三重变化。</p><p>　　<strong>定价之变：利率行至低位</strong></p><p>　　回望2026年，10年期国债收益率一度下探至历史低位。利率越低，定价的考题越难：收益从哪里来？风险又如何解？</p><p>　　普通人的困惑最先浮出水面。11月下旬，上海的陈先生打开手机<span>银行</span>，发现自己持有的一款R2级（中低风险）固收理财收益明显缩水。这笔资金是留着明年开春装修用，行情<span><a href=\"http://quote.eastmoney.com/unify/r/106.HSY\">好时</a></span><span></span>浮盈接近3200元，结果十几天下来浮盈不足600元。</p><p>　　“都说国债利率在往下走，国债涨，我的理财怎么反而亏？”他给银行理财客户经理发去消息。</p><p>　　陈先生的疑惑并非个例。<span><a href=\"http://quote.eastmoney.com/unify/r/0.002736\">国信证券</a></span><span></span>统计，截至11月底，银行理财破净率升至<strong>12.38%</strong>。12月15日，10年期国债活跃券收益率盘中探至1.49%，利率债走强，部分理财净值修复却偏慢。</p><p>　　答案藏在持仓结构里。理财买的不只有国债、政策性金融债，还有信用债。发行主体不同，偿债能力、期限、流动性各不相同。国债涨，不等于所有债券都涨。</p><p>　　净值波动引发赎回，压力便从居民账户传导至机构交易室。投资经理每天面临一道选择题：客户要赎回，卖哪只券？利率债好出手，部分弱资质、长久期的信用债却可能因买盘不足而折价变现。</p><p>　　“资金面宽松，不代表所有债券都好卖。”一位固收投资经理说。资金面管的是借钱是否方便，债券流动性看的是具体品种有没有买家、买家出什么价。</p><p>　　更需警惕的是负反馈：多家资管机构如果同时面临赎回压力、集中卖券，价格进一步走低，又引发新一轮赎回。部分机构为增厚收益配置资质偏弱的债券，但这些债券的利差不足以覆盖其信用风险。</p><p>　　短期的流动性压力，折射出的是更深层次的信用定价问题。<span><a href=\"http://quote.eastmoney.com/unify/r/116.01776\">广发证券</a></span>固定收益首席分析师杜渐认为，高收益债市场发展不足是我国债市的突出短板：投资级以下市场存在断层，中型企业、成长型企业发债难；评级分布集中、同板块债券定价趋同，企业个体差异未能充分反映在价格中。他建议加快发展高收益债、资产证券化和信用衍生品，完善违约处置机制，让不同信用风险各得其所、各有其价。</p><p>　　<strong>融资之变：银行的账本在改写</strong></p><p>　　理财账户折射的是定价之难，而银行的资产负债表记录的则是融资格局的位移。</p><p>　　传统认知里，贷款是银行资产扩张的主力，但随着金融投资的迅速增长，银行资产配置正在发生变化。结合上市银行半年报测算，2026年上半年四大行贷款合计较年初增长约5.5%，金融投资增长约9.3%。其中，<span><a href=\"http://quote.eastmoney.com/unify/r/116.01398\">工商银行</a></span>金融投资增量已超过贷款增量。</p><p>　　<span><a href=\"http://quote.eastmoney.com/unify/r/116.01288\">农业银行</a></span>的两项增量同样较为接近。上半年，农行新增本外币贷款1.69万亿元，新增债券投资1.52万亿元。截至6月末，其债券投资余额超过17万亿元，相当于贷款余额的六成有余。</p><p>　　银行的金融投资主要就是投向债券，其中政府债券和政策性银行债券占较大比重。<span><a href=\"http://quote.eastmoney.com/unify/r/116.00939\">建设银行</a></span>上半年新增债券投资约1.02万亿元，主要是加大政府债券投资力度。</p><p>　　银行买债增多，不只是机构的个体选择，其背后是直接融资比重逐步提升、社会融资结构持续优化的深层变化。</p><p>　　中国人民银行的数据印证了这一点。2026年前11个月，对实体经济发放的人民币贷款增加10.99万亿元，同比少增3.95万亿元；同期政府债券净融资<strong>12.78万亿元</strong>，超过社融口径下对实体经济发放的人民币贷款增量；企业债券净融资3.07万亿元，同比多增8286亿元。</p><p>　　贷款少增、债券多增，一减一增之间，融资的天平在倾斜。信贷仍是主渠道，但债券的分量正在加重。</p><p>　　这不等于银行简单地以买债替代放贷。银行既是贷款人，也是债券投资者，还参与承销、做市、托管和结算。融资渠道越多元，银行支持实体经济的“接口”就越多。</p><p>　　从更长周期看，企业融资从信贷独大走向“信贷+债券”并重，是融资结构迈向多元的必经之路。跨过200万亿元之后，债券市场的融资功能仍有提升空间。</p><p>　　<strong>功能之变：从财富配置到宏观调控</strong></p><p>　　随着越来越多资金通过债券市场实现配置，债市承担的功能也在进一步拓展：既可以是居民理财的一项资产，也可以是企业研发的长期资金来源，还可以成为宏观政策传导的载体。</p><p>　　存款利率持续走低，储蓄国债、债券基金、银行理财成为居民财富配置的重要选项。</p><p>　　配置资金如何转化为支持产业的长期资金？科创债是一个窗口。Wind数据显示，截至12月22日，年内科创债新发<strong>1.83万亿元</strong>，存量达3.19万亿元，投向覆盖科技制造、<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0800\">人工智能</a></span><span></span>、算力基础设施、<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0963\">商业航天</a></span><span></span>等领域。11月26日，<span><a href=\"http://quote.eastmoney.com/unify/r/0.000800\">一汽解放</a></span><span></span>发行10亿元科创债，票面利率1.61%，认购倍数3.32倍，募集资金拟用于项目建设、股权投资及置换一年内用于科技创新领域的股权投资，并补充流动资金。一笔债券，衔接起企业投资与经营的不同环节。</p><p>　　债市功能拓展之后，债券市场的稳定发展愈发重要，制度、政策体系也随之不断完善。10月26日，中国人民银行宣布设立债市非银大额赎回互换便利（BNSF）：市场出现系统性压力时，符合条件的理财、公募等机构可借入央票筹资，承接遭遇赎回产品所涉合格债券，缓解被动抛售。从2024年创设证券、基金、保险公司互换便利，到如今设立BNSF，覆盖股市与债市的非银流动性支持工具体系逐步成形。</p><p>　　开放的维度也在延展。从“债券通”到“互换通”，境外资金参与人民币债券市场的通道不断拓宽，配套机制日益完善，这个全球第二大市场正更深地嵌入全球资产配置版图。</p><p>　　在杜渐看来，200万亿元不仅是规模的节点，更标志着中国债市正从“为增长融资”的单一功能，向服务经济转型、风险管理与资源配置等多重功能深化。</p><p>　　债市在2026年校准发展“<span><a href=\"http://quote.eastmoney.com/unify/r/1.603040\">新坐标</a></span><span></span>”，迎来的不只是规模之变，更是定价机制、融资结构与制度体系的深层演进。让风险合理定价，让资金有效配置，让市场稳健运行，这是债市迈上新台阶必须回答的命题。</p><p>（文章来源：上海证券报）</p>"
   }
 ]
