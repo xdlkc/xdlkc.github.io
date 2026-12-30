@@ -334,6 +334,73 @@
     "contentHtml": "<p><strong>ByteDance is launching SeedWorld, a world model designed to generate 3D scenes complete with physics and sound and give users precise control over them. The developers say training in the simulator also improved success rates for real-world robots in early experiments.</strong></p><p>A world model needs to understand how an environment works, not just what it looks like, ByteDance's developers argue. So far, models that rely entirely on text prompts have struggled to get those rules right consistently.</p><p>ByteDance's answer is what it calls a \"programmable world model.\" With SeedWorld, users can lay out a scene, set objects in motion, point cameras where they want them, and specify what triggers an event. The developers eventually plan to offer the same controls as an interface for future generations of world models.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_trailer.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>SeedWorld 1.0 Preview is initially available to corporate partners by invitation only, though anyone can join the waitlist on the <a href=\"https://seed.bytedance.com/seedworld\">model's website</a>. ByteDance plans to gradually expand access based on feedback, <a href=\"https://seed.bytedance.com/en/blog/world-model-seedworld-launch?utm_source=chatgpt.com\">according to its announcement</a>.</p><h2>Separate controls for space, time, and interaction</h2><p>A simulated world can start with a text prompt, an image, a video, a sketch, or a 3D shape, according to ByteDance. Users decide where and when each 3D view, object, and camera appears, with separate controls for viewing angles, movement, and events.</p><p>Using a 3D layout and motion paths, SeedWorld stitches together static scenes into a 4D world, a three-dimensional space that changes over time. To give flat images depth, the model distinguishes foreground from background, estimates distances, and figures out which objects obscure others. In one of ByteDance's demos, a boy steps through a picture frame into a series of famous paintings, each of which opens up into a 3D space he can walk through.</p><figure><video controls=\"\" width=\"1280\" height=\"720\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Seedworld-Demo-1.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Give SeedWorld a video and a camera path, and it can generate new views of the action as it unfolds while keeping the scene consistent. As the camera swings around behind a group of cats in one demonstration, for instance, the model fills in parts of the scene that weren't visible in the original footage.</p><figure><video controls=\"\" width=\"1440\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_demo_cats_moving_camera.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Users can even freeze the action at any point while the camera keeps moving, creating a kind of bullet-time effect.</p><figure><video controls=\"\" width=\"1440\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_demo-8.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>For real-time interactions, SeedWorld combines keyboard and mouse controls with natural language instructions. ByteDance shows a user steering a character across a tabletop with the keyboard until it reaches a teacup. From there, a single sentence is enough to get the character to grab the tea bag string and climb up to the rim.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Seedworld-Demo-6.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>Users can also select an object on the screen and draw a curve for it to follow. In another demo, a user maps out how an egg should roll but gives no instructions to the cat that follows it with its eyes and front paws. ByteDance says SeedWorld figures out how the cat should react from the scene itself.</p><figure><video controls=\"\" width=\"1280\" height=\"720\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_demo-7.mp4\" playsinline=\"\" preload=\"none\"></video></figure><h2>Physics, long-term memory, and sound in a single model</h2><p>When it comes to physics, users need to specify only the initial action, ByteDance says. SeedWorld takes care of the rest, accounting for gravity, inertia, and what happens when objects collide. Drop a ball onto a trampoline, for instance, and the mat dips under its weight before springing back and launching the ball into the air.</p><figure><video controls=\"\" width=\"2560\" height=\"1440\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_demo-5.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>To keep the world consistent over longer interactions, SeedWorld is supposed to remember objects even after they disappear from view.</p><figure><video controls=\"\" width=\"1280\" height=\"720\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Seedworld-Demo-4.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p><em>Demo: Three doors open onto three different settings, a golden mountain forest, a snow-covered mountain village, and a courtyard with a red maple tree. Even after several trips back and forth, the scene behind each door reportedly looks exactly as it did on the first visit.</em></p><p>SeedWorld generates ambient sounds, dialogue, and music alongside the visuals. In a dinner scene, ByteDance says, the speakers' facial expressions and lip movements match the dialogue as the camera cuts between them, while the background noise stays consistent throughout.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Seedworld-Demo-3.mp4\" playsinline=\"\" preload=\"none\"></video></figure><h2>Training in SeedWorld could help robots perform better in the real world</h2><p>Beyond creative applications in design, gaming, augmented reality, and new content formats, ByteDance sees a role for SeedWorld in robotics. The team used a modified version of the model to simulate tasks like making coffee.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Seedworld-Demo-2.mp4\" playsinline=\"\" preload=\"none\"></video></figure><p>To find out whether training in the simulator could help physical robots perform those tasks more reliably, the researchers put vision-language-action (VLA) models in charge of the robots. Each time one of these models, known as VLA policies, chose an action, SeedWorld predicted how it would change the environment. The policy then used that prediction to decide what to do next.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_robotic_benchmarks-scaled-1.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_robotic_benchmarks-scaled-1.png\" alt=\"\" width=\"2560\" height=\"2542\"></a><figcaption>SeedWorld 1.0 Preview leads the field on five public benchmarks covering navigation, physics, camera control, and long-term simulation. | Image: ByteDance</figcaption></figure><p>The researchers used these multistep simulations to train the policies through reinforcement learning. On physical robots, the updated policies achieved higher success rates than the originals, according to the developers. Those gains grew steadily as the team increased the computing power devoted to training from 1× to 64×.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_robotic_benchmarks_realworld-scaled-1.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedworld_robotic_benchmarks_realworld-scaled-1.png\" alt=\"\" width=\"2560\" height=\"1604\"></a><figcaption>As the team devoted more computing power to reinforcement learning in the simulator, success rates for real-world robots climbed steadily above the baseline policy's performance. | Image: ByteDance</figcaption></figure><h2>World models took a big leap in 2026, but their future seems uncertain</h2><p>In 2026, AI world models moved well beyond simple video generators and static panoramas toward interactive simulations that users can control. In November, Google DeepMind made Genie 4, its most advanced world model yet, available to Google AI Ultra subscribers through Project Genie. Users can <a href=\"https://the-decoder.com/google-deepminds-project-genie-update-brings-genie-4-chainable-worlds-and-a-community-gallery-for-remixing/\">modify interactive 3D worlds in real time with text prompts</a>, changing the weather or swapping out characters, for instance.</p><p>Other companies are giving users finer control over individual objects. When Tencent released Hunyuan World Model 1.0 in 2025, its environments felt more like 360-degree panoramas with little room to move around. In <a href=\"https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/\">Tencent's latest AI worlds, users can even rearrange the furniture</a>.</p><p>World Labs <a href=\"https://the-decoder.com/world-labs-unveils-atlas-a-single-ai-model-that-generates-reconstructs-and-simulates-3d-worlds-from-just-a-few-photos/\">unveiled a newer world model of its own, Atlas, in early September</a>, two months before AMD acquired the company in November.</p><p>In robotics, <a href=\"https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/\">startup Embo recently raised $110 million to build AI systems around world models</a>. Researchers in the field see so-called world-action models as the next major shift. The idea is to have a world model generate images of possible futures and feed them into a pretrained robot AI.</p><p>Black Forest Labs, the German AI startup that made its name in image generation, is moving into robotics as well. In September, the company <a href=\"https://the-decoder.com/black-forest-labs-launches-flux-3-action-an-open-robotics-ai-model/\">introduced FLUX 3 Action, an open world-action model with 7 billion parameters for robot control</a>. It uses camera footage and joint positions to predict both video and robot actions. The company followed up in December with the <a href=\"https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/\">acquisition of Zurich-based mimic robotics</a>, whose team will form a new division called Black Forest Labs Robotics.</p><p>But even \"generic\" reasoning models like GPT-6 Astra are making significant strides in robotics, particularly in <a href=\"https://the-decoder.com/researchers-plug-gpt-6-astra-directly-into-a-robot-and-let-it-clean-up-an-unfamiliar-kitchen/\">motion control</a> and <a href=\"https://the-decoder.com/gpt-6-astra-appears-to-show-a-step-change-in-spatial-reasoning-based-on-early-benchmarks/\">3D understanding</a>. OpenAI cited those gains as the reason it <a href=\"https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/\">disbanded its dedicated robotics division</a> and reassigned its researchers to teams developing general-purpose models. Those models are getting better at using external software to <a href=\"https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/\">build simulations</a>, too.</p>"
   },
   {
+    "id": "aihot-20261230-gnews-usstock-fb0d414c",
+    "title": "每经晚参：美股芯片股小幅反弹、网络安全股走强，外卖补贴“十条”落地，字节跳动回应Seedance ARR传闻",
+    "originalTitle": "美股芯片股小幅反弹，网络安全股走强；外卖补贴“十条”落地！不得让商家骑手扛成本；Seedance ARR下半年接近45亿美元？字节跳动回应；坚果手机宣布云相册将停服丨每经晚参 - 每日经济新闻",
+    "summary": "美股芯片股小幅反弹、网络安全股走强；外卖补贴“十条”落地，明确平台不得让商家和骑手扛成本。字节跳动就Seedance下半年ARR接近45亿美元的说法作出回应，坚果手机宣布云相册将停服。",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96akNJTnNjV3RMMm5FajF5QmRRX2p3d1JrYmFLUXR1T2NMb012Tld6ZzBRSXMwNzQ4em9mdjhKLTBrQ2VpVVgzcGI1V2dENXZoeUprTWx0T3ZpY3IyOXBsaVN2NnNMdw?oc=5",
+    "source": "Google News · 美股市场",
+    "publishedAt": "2026-12-30T14:39:00.000Z",
+    "fetchedAt": "2026-12-30T15:19:28.811Z",
+    "score": 58,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "市场动态",
+      "政策监管",
+      "科技公司",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "聚合"
+    ],
+    "tags": [
+      "聚合",
+      "美股",
+      "外卖补贴",
+      "字节跳动",
+      "每日经济新闻"
+    ],
+    "context": "每经晚参汇总当日财经要闻，一揽子覆盖美股行情、平台经济监管与科技公司动态。",
+    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE96akNJTnNjV3RMMm5FajF5QmRRX2p3d1JrYmFLUXR1T2NMb012Tld6ZzBRSXMwNzQ4em9mdjhKLTBrQ2VpVVgzcGI1V2dENXZoeUprTWx0T3ZpY3IyOXBsaVN2NnNMdw?oc=5\" target=\"_blank\">美股芯片股小幅反弹，网络安全股走强；外卖补贴“十条”落地！不得让商家骑手扛成本；Seedance ARR下半年接近45亿美元？字节跳动回应；坚果手机宣布云相册将停服丨每经晚参</a>  <font color=\"#6f6f6f\">每日经济新闻</font></p>"
+  },
+  {
+    "id": "aihot-20261230-hacker-news-top-98b3616e",
+    "title": "破解猫与蛇反应速度的迷思",
+    "originalTitle": "Debunking the cats vs. snakes response time myth",
+    "author": "pombo",
+    "summary": "reptilis.net 刊文对流行的猫与蛇反应速度说法进行辟谣分析，指出其中的常见误解。该文目前在 Hacker News 上获得 10 分和 7 条评论的讨论。",
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "source": "Hacker News Top",
+    "publishedAt": "2026-12-30T14:28:52.000Z",
+    "fetchedAt": "2026-12-30T15:19:28.811Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "社区热点",
+      "科普",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "辟谣",
+      "动物科普",
+      "Hacker News",
+      "社区讨论"
+    ],
+    "context": "属于 Hacker News 社区的趣味科普辟谣讨论，与开源生态和研发效能主线无关，仅作外围热点参考。"
+  },
+  {
     "id": "aihot-20261230-the-verge-ai-51e9d795",
     "title": "FBI 调查 Google Gemini AI 代码遭窃事件",
     "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -16238,72 +16305,5 @@
     ],
     "context": "交易签署的是协议备忘录而非最终协议，价格尚存不确定性，后续尽调进展值得关注。",
     "contentHtml": "<p><a href=\"http://quote.eastmoney.com/sz001246.html\"><img src=\"https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=0.001246&amp;imageType=k&amp;token=28dfeb41d35cc81d84b4664d7c23c49f&amp;at=1\" alt=\"K图 001246_0\" width=\"578\" height=\"276\"></a></p><p>　　<span><a href=\"http://quote.eastmoney.com/unify/r/116.02245\">力勤资源</a></span>(001246.SZ)公告称，公司与Kabanga Nickel Limited签署《协议备忘录》，拟以现金方式收购其控股子公司Tembo Nickel Corporation Limited84%股权，目标公司持有位于坦桑尼亚的卡班加<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1622\">镍</a></span><span></span>矿矿床及相关采矿许可证、矿权、基础设施及资产。按无现金、无负债口径计算的总对价暂定8.31亿美元，最终价格待尽职调查后商定。本次交易尚需完成尽职调查、审计、评估及境内外审批程序，存在重大不确定性。</p><p>（文章来源：财联社）</p>"
-  },
-  {
-    "id": "aihot-20261229-wscn-global-01d849d3",
-    "title": "NAND价格或已见顶，三星、SK海力士据传双双收紧扩产计划",
-    "originalTitle": "NAND价格或已见顶！三星、SK海力士据传双双收紧扩产计划",
-    "author": "李佳",
-    "summary": "三星与SK海力士据传双双收紧NAND扩产计划，NAND价格或已见顶。两大存储原厂同步收缩供给的动向，是观察存储芯片价格周期走向的重要信号。",
-    "url": "https://wallstreetcn.com/articles/3789140",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-29T11:32:32.000Z",
-    "fetchedAt": "2026-12-29T11:43:49.234Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "半导体",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "NAND",
-      "存储芯片",
-      "三星",
-      "SK海力士"
-    ],
-    "context": "存储芯片价格周期牵动半导体产业链与科技硬件成本，两大原厂扩产动向对供应链和投资者具有风向标意义。"
-  },
-  {
-    "id": "aihot-20261229-eastmoney-724-5cc1fb55",
-    "title": "美国10年期国债收益率升至近四周高位5.105%",
-    "originalTitle": "美国10年期国债收益率升至近四周高位",
-    "summary": "美国10年期国债收益率升至5.105%，创近四周以来高位。",
-    "url": "https://finance.eastmoney.com/a/202612293966959095.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-29T11:31:01.000Z",
-    "fetchedAt": "2026-12-29T11:43:49.234Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "海外市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "美债",
-      "收益率",
-      "宏观",
-      "债市"
-    ],
-    "context": "10年期美债收益率是全球风险资产定价的重要锚，升破5.1%关口对股债市场均有指示意义。"
   }
 ]
