@@ -1,0 +1,20 @@
+{
+  "slug": "tgweb3-grok-bot-auto-trading-terminal",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1944,
+  "chunks": 1,
+  "duration_ms": 400968,
+  "duration": "06:41",
+  "cache_hash": "46d6612a02101baa",
+  "highlights": [
+    "暴利叙事存在证据缺口：69.67美元升至13370美元仅展示余额结果，未披露杠杆、手续费、失败订单与最大回撤，且夹带交易平台邀请码，不能视为AI策略有效性的独立证明。",
+    "分层自动化交易链路：Cryptofeed采集全市场成交与盘口，CCXT统一多所下单接口，Freqtrade承载策略和仓位管理，数据、策略与执行职责明确解耦。",
+    "回测优化组合闭环：VectorBT用历史行情检验收益与最大回撤，TA-Lib批量生成RSI、MACD和均线信号，skfolio再权衡仓位、换手与手续费，避免只凭单次实盘调参。",
+    "可观测性支撑复盘：DuckDB沉淀盘口与交易流水，QuantStats统计胜率、波动率和回撤，APScheduler执行定时巡检与日报，Lightweight Charts实时标记开平仓，形成审计链。",
+    "实盘风控必须前置：隔离下单权限并限制单笔仓位和单日亏损，订单未确认禁止重发，先跑完整模拟盘周期，再按净利润、持仓、手续费与失败订单核算真实收益。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

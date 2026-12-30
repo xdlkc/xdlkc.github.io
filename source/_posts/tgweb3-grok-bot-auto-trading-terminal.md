@@ -15,6 +15,9 @@ original_url: https://x.com/TGweb3333/status/2130431949005361191
 original_title: "Grok Bot 全自动交易终端通宵实测拆解"
 canonical_original: true
 cover: /uploads/tgweb3-grok-bot-auto-trading-terminal/media-01.jpg
+audio: /uploads/tgweb3-grok-bot-auto-trading-terminal/audio.mp3
+audio_mode: podcast
+audio_duration: "06:41"
 ---
 ![](/uploads/tgweb3-grok-bot-auto-trading-terminal/media-01.jpg)
 
