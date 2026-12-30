@@ -11,6 +11,9 @@ tags:
   - "Anthropic"
 categories:
   - 翻译
+audio: /uploads/amasad-anthropic-internal-agent-ensembles-metr/audio.mp3
+audio_mode: podcast
+audio_duration: "07:26"
 ---
 中文翻译｜原作者 [Amjad Masad](https://x.com/amasad)
 
