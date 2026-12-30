@@ -15,6 +15,9 @@ original_url: https://x.com/LiEvancool/status/2129431557433934043
 original_title: "100 个免费 Muse Skill 全公开｜9 大场景直查，20 秒写进记忆（附 10 套模板）"
 canonical_original: true
 cover: /uploads/lievancool-100-free-muse-skills-templates/cover.jpg
+audio: /uploads/lievancool-100-free-muse-skills-templates/audio.mp3
+audio_mode: podcast
+audio_duration: "06:29"
 ---
 ![](/uploads/lievancool-100-free-muse-skills-templates/cover.jpg)
 

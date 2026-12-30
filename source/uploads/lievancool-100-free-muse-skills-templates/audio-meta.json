@@ -1,0 +1,20 @@
+{
+  "slug": "lievancool-100-free-muse-skills-templates",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1997,
+  "chunks": 1,
+  "duration_ms": 389340,
+  "duration": "06:29",
+  "cache_hash": "d38f897c3711c3c2",
+  "highlights": [
+    "技能机制辨析：Meta 的 Skills 是云端预装动作，并不存在外部插件商店；所谓导入 SKILL.md，实际写入的是跨对话持久化的文件记忆，两者不能混为一谈。",
+    "四块压缩骨架：把 5～15 KB 原文压成 300～450 字，仅保留触发口令、3～5 步硬流程、固定输出格式与红线禁区；缺参即停下确认，涉及发信、发帖、改数据或付款时必须显式批准。",
+    "记忆容量治理：常驻只留 5～10 条高频规则，超过 10 条先删闲置项；长文全量入库会串味并吞噬免费额度，改完还须在空白 Side Chat 发触发词验证格式与跨对话生效。",
+    "来源质量筛选：优先官方与持续维护仓，而非邀请码搬运集；Anthropic 仓 204,689 星、Apache-2.0，营销仓 64,536 星、MIT，且仅提炼可执行规则，剔除本地 CLI 脚本与科普。",
+    "执行边界分层：低频任务放单次 Side Chat；本地代码、内网数据库或批量 API 交给 Claude Code、Codex 或 OpenClaw，消费版 Muse 无执行权限；先选 3～5 条跑稳一周再扩充。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
