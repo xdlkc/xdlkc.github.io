@@ -15,6 +15,9 @@ original_url: https://x.com/Khazix0918/status/2128706398884348009
 original_title: "实测MiniMax的2.7万亿大模型M4 - 至暗之后，终见曙光。"
 canonical_original: true
 cover: /uploads/khazix-minimax-m4-2-7t-review/cover.jpg
+audio: /uploads/khazix-minimax-m4-2-7t-review/audio.mp3
+audio_mode: podcast
+audio_duration: "07:53"
 ---
 ![](/uploads/khazix-minimax-m4-2-7t-review/cover.jpg)
 

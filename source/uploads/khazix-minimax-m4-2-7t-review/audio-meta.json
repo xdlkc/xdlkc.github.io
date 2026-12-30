@@ -1,0 +1,20 @@
+{
+  "slug": "khazix-minimax-m4-2-7t-review",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2274,
+  "chunks": 1,
+  "duration_ms": 472572,
+  "duration": "07:53",
+  "cache_hash": "e91fcf2bb345eae3",
+  "highlights": [
+    "M4算力破局：2.74T总参数、66B激活的原生多模态MoE，3D、前端、视频审美达第一梯队；关键不在全面胜出，而在国产卡超100Token/s，输入/输出/缓存价5/20/0.3元每百万Token。",
+    "国产卡吞吐突破：昇腾950DT运行M4，单用户100Token/s时每卡吞吐达1589Token/s；其显存、带宽仅GB300一半、FP8理论峰值仅五分之一，仍能追平GB300对照，芯片已触及功耗上限降频。",
+    "稀疏缓存外移：MSA2面对100万Token上下文，每层只精算2048个Token；共享KV把主分支单Token存储压至上一代四分之一，MFlashKV把闲置KV迁至SSD，以廉价容量换显存。",
+    "双层预取掩延迟：68层模型在第10层计算时，索引器已为第12层从SSD预取，以计算掩盖I/O延迟；独立索引芯片并行后时延再降10%，与DeepSeek主要以SSD复用已算KV的路线不同。",
+    "能力边界仍待收敛：M4编码11项中10项第一，但FrontierCode-AA仅33分，落后Fable 5.2的48.8分；Agent测试又易漏看数据后下结论，虽更谨慎，推理可靠性仍未追平GPT与Claude。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
