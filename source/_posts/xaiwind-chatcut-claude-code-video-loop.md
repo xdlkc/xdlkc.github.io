@@ -15,6 +15,9 @@ original_url: https://x.com/xaiwind/status/2130633647950803034
 original_title: "自媒体神器 ChatCut：Claude Code 爆款视频复刻、一键发 9 个平台，跑成内容循环"
 canonical_original: true
 cover: /uploads/xaiwind-chatcut-claude-code-video-loop/cover.jpg
+audio: /uploads/xaiwind-chatcut-claude-code-video-loop/audio.mp3
+audio_mode: podcast
+audio_duration: "07:27"
 ---
 ![](/uploads/xaiwind-chatcut-claude-code-video-loop/cover.jpg)
 
