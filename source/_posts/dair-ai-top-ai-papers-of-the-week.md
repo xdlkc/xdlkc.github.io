@@ -10,6 +10,9 @@ tags:
   - "论文"
 categories:
   - 翻译
+audio: /uploads/dair-ai-top-ai-papers-of-the-week/audio.mp3
+audio_mode: podcast
+audio_duration: "10:01"
 ---
 中文翻译｜原作者 [DAIR.AI](https://x.com/dair_ai)
 
