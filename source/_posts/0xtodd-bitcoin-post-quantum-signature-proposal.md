@@ -15,6 +15,9 @@ original_url: https://x.com/0xTodd/status/2131296537552515375
 original_title: "比特币抗量子签名草案解读：secp256k1 + P-521 + SHRINCS 的中庸之道"
 canonical_original: true
 cover: /uploads/0xtodd-bitcoin-post-quantum-signature-proposal/media-01.jpg
+audio: /uploads/0xtodd-bitcoin-post-quantum-signature-proposal/audio.mp3
+audio_mode: podcast
+audio_duration: "07:12"
 ---
 ![](/uploads/0xtodd-bitcoin-post-quantum-signature-proposal/media-01.jpg)
 

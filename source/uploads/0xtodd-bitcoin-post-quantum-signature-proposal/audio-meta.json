@@ -1,0 +1,20 @@
+{
+  "slug": "0xtodd-bitcoin-post-quantum-signature-proposal",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2153,
+  "chunks": 1,
+  "duration_ms": 431928,
+  "duration": "07:12",
+  "cache_hash": "6500ef6f3365d29f",
+  "highlights": [
+    "渐进式抗量子：方案不强制立即启用 SHRINCS，而是保留原签名并按威胁等级选择 P-521 或 SHRINCS，以软分叉把低概率、高成本风险延后处理。",
+    "三档签名组合：secp256k1 维持最小体积，P-521 用于提升经典安全余量，SHRINCS 作为量子威胁后盾；每个新地址可按风险选择对应签名组合。",
+    "双曲线互兜：若 secp256k1 遭实质经典破解，可单独迁至 P-521，也可并行签用 256+521；两套算法共同保留验证冗余，代价仅是费用小幅上升。",
+    "哈希签名兜底：量子风险兑现时再加入 SHRINCS，由哈希型签名承担抗量子职责；其不依赖椭圆曲线难题，但签名更大、验证更慢且费用显著增加。",
+    "软分叉渐进迁移：方案只需软分叉即可扩展可选签名，旧地址继续沿用 secp256k1；作者估计 99.99% 实操采用双曲线已足，量子风险兑现后再启用 SHRINCS。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
