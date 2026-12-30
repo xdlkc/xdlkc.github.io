@@ -1007,6 +1007,41 @@
     "context": "AI模型使用传闻直接引发股价波动，显示市场对该争议消息反应敏感，后续进展值得跟踪。"
   },
   {
+    "id": "aihot-20261230-github-ai-3b849de8",
+    "title": "GitHub Blog 2026 年度热门博文盘点：编码智能体、自动化与 Git 底层原理",
+    "originalTitle": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "author": "Natalie Guevara",
+    "summary": "GitHub Blog 发布 2026 年度热门博文盘点，回顾读者最关注的编码智能体、自动化与 Git 底层原理相关文章。内容聚焦如何用智能体构建应用以及自动化日常琐事，为年度技术实践提供回顾入口。",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "source": "GitHub Blog · AI & ML",
+    "publishedAt": "2026-12-30T16:00:00.000Z",
+    "fetchedAt": "2026-12-30T19:14:56.504Z",
+    "score": 48,
+    "tier": "T1",
+    "selected": false,
+    "industry": "AI",
+    "topics": [
+      "工程实践",
+      "开发者生态",
+      "Agent 智能体",
+      "开源生态"
+    ],
+    "region": [
+      "AI精选",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "工程",
+      "GitHub",
+      "年度盘点",
+      "编码智能体",
+      "自动化"
+    ],
+    "context": "GitHub 官方博客年终盘点，反映了开发者社区对编码智能体与自动化实践内容的关注热度。",
+    "contentHtml": "<p>When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once?</p>\n<p>As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run through some of our most-read stories of 2026.</p>\n<p>You read about how agents remember what they learn and when it helps to get a second opinion. You also explored Git and Git architecture. Lots of readers returned to the basics.</p>\n<p>Grab a hot beverage and a warm blanket, then let's dig into the stories that stood out this year.</p>\n<h2 id=\"bring-an-agent-into-your-app-or-repository\" tabindex=\"-1\"><span id=\"h-bring-an-agent-into-your-app-or-repository\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/#bring-an-agent-into-your-app-or-repository\">Bring an agent into your app or repository<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>If you're building a tool of your own, the <a href=\"https://blog.github.com/news-insights/company-news/build-an-agent-into-any-app-with-the-github-copilot-sdk/\">GitHub Copilot SDK</a> lets you give it an agent that can plan a task, call tools, and edit files. If the work already happens in a GitHub repository, <a href=\"https://blog.github.com/ai-and-ml/automate-repository-tasks-with-github-agentic-workflows/\">GitHub Agentic Workflows</a> takes a different approach: run a coding agent in GitHub Actions to help with recurring jobs like sorting incoming issues or keeping documentation up to date.</p>\n<h2 id=\"how-coding-agents-work-behind-the-scenes\" tabindex=\"-1\"><span id=\"h-how-coding-agents-work-behind-the-scenes\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/#how-coding-agents-work-behind-the-scenes\">How coding agents work behind the scenes<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>What can an agent learn from one task that will help it on the next? In <a href=\"https://blog.github.com/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/\">Building an agentic memory system for GitHub Copilot</a>, check out how coding agent, CLI, and code review can share what they learn.</p>\n<p>Then, explore what happens when models work together. <a href=\"https://blog.github.com/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/\">Project HydraFusion</a> tested how to split coding work across models.</p>\n<p><a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">Copilot Fusion</a> grew out of Project HydraFusion. It takes the model-selection question a step further by choosing the model, workflow, and reasoning effort as a coding task unfolds. This post explains how the team built it and how it placed first on the Artificial Analysis Coding Agent Index.</p>\n<p>Another example of models working together comes in with <a href=\"https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-combines-model-families-for-a-second-opinion/\">Rubber Duck in GitHub Copilot CLI</a>. This post demonstrates how a model from a different family can review the first one's work.</p>\n<p>Then there was a project that put Copilot to work on Copilot itself. Our <a href=\"https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/\">Copilot runtime migration write-up</a> tells the story of porting the agent runtime to Rust with help from the tool the team was rebuilding.</p>\n<h2 id=\"practical-reads-to-take-into-2027\" tabindex=\"-1\"><span id=\"h-practical-reads-to-take-into-2027\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/#practical-reads-to-take-into-2027\">Practical reads to take into 2027<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<ul>\n<li><a href=\"https://blog.github.com/developer-skills/github/i-automated-my-job-and-it-made-me-a-better-leader/\">I automated my job (and it made me a better leader)</a>. Ashley Willis shares what she hands off to roughly 40 automations, from meeting prep to follow-up reminders, and what she keeps for herself.</li>\n<li><a href=\"https://blog.github.com/developer-skills/github/github-for-beginners-your-roadmap-to-mastering-the-github-essentials/\">GitHub for Beginners: Your roadmap to mastering the GitHub essentials</a>. Start here if you're new to repositories, version control, or pull requests, or pass it along to someone opening their first pull request.</li>\n<li><a href=\"https://blog.github.com/ai-and-ml/github-copilot/what-are-git-worktrees-and-why-should-i-use-them/\">What are git worktrees, and why should I use them?</a> Check out different branches in separate directories so you can switch tasks without stopping to stash your work.</li>\n<li><a href=\"https://blog.github.com/open-source/git/highlights-from-git-2-54/\">Highlights from Git 2.54</a>. Catch up on what's new, including an experimental way to reword or split commits and a way to configure Git hooks without dropping scripts into each repository's hooks directory.</li>\n</ul>\n<h2 id=\"a-deeper-look\" tabindex=\"-1\"><span id=\"h-a-deeper-look\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/#a-deeper-look\">A deeper look<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>What does it take for thousands of agents to push to the same repository? In <a href=\"https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/\">Inside GitHub's new Git storage architecture</a>, take a closer look at the architecture behind the scale. Storing immutable Git objects doesn't require writers to coordinate, but updating a branch or tag does.</p>\n<p>For the bigger picture of how developers built this year, the <a href=\"https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/\">2026 Octoverse report</a> follows the record-setting momentum: 17.9 billion pushes and 34.3 billion commits in the 12 months ending September 30, alongside a sharp rise in agent-led work.</p>\n<h2 id=\"see-you-in-2027\" tabindex=\"-1\"><span id=\"h-see-you-in-2027\"></span><a class=\"heading-link\" href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/#see-you-in-2027\">See you in 2027<span class=\"heading-link-symbol\" aria-hidden=\"true\"></span></a></h2>\n<p>Software development is at its best when building together. Thanks for reading, trying things out, and sharing what worked. We'll be back next year with more practical guides and stories about how the tools you use every day are built.</p>\n<div class=\"ghd-cta\" data-container=\"cta\">\n<p><strong>Stay connected in the New Year!</strong> Check out the <a href=\"https://the-github-podcast.simplecast.com/\">GitHub Podcast</a> for insights, stories, and updates from the world of open source.</p>\n</div>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/\">Coding agents, automation, and Git under the hood: Top blog posts of 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>"
+  },
+  {
     "id": "aihot-20261230-eastmoney-724-7a78cef1",
     "title": "罗素2000指数创一周多新低 最新下跌1%",
     "summary": "罗素2000指数最新下跌1%，创出一周多以来的新低。",
@@ -16296,39 +16331,5 @@
     ],
     "context": "将桌面视觉与操作能力封装成轻量原生 MCP 工具，并把急停与高危确认放到模型外部，正成为本地 Computer Use Agent 的主流安全范式。",
     "contentHtml": "<p>开源社区分享了用原生 Rust 编写的桌面控制工具 DeskDive，定位为 OpenAI Skydive 的轻量级开源替代方案。其精简安装包体积控制在 14.8 到 19.5 MiB 之间，不依赖 Electron 等浏览器壳体也不强制要求独显，在 Linux X11 下 1080p 截屏耗时不到 6 毫秒。</p>\n<p>该工具支持通过 MCP 协议直接对接 Claude Code、Codex、OpenCode、Cursor、Antigravity 与 GitHub Copilot，也可连接本地 Ollama 或 DeepSeek 运行。设计上将安全阀放在模型之外：用户动一下鼠标或按键即可在约 11 毫秒内暂停接管，高危操作则强制停在本机弹窗确认，且支持实时语音与只看不点的屏幕标注引导模式。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GitHub_Daily（GitHubDaily） · 2026-12-29 21:30（北京时间）</p>\n<p>DeskDive 是 OpenAI Skydive 的原生 Rust 开源替代方案，单个不到 25 MiB 的独立程序，就能给任意大模型或编码 Agent 接上桌面视觉和操控能力。</p>\n<p>官方精简程序包在 14.8 到 19.5 MiB 之间，不带浏览器壳体也不强制显卡，Linux X11 下 1080p 截屏不到 6 毫秒，停止按键响应约 11 毫秒。</p>\n<p>能通过 MCP 一键接入 Claude Code、Codex、OpenCode、Cursor、Antigravity 和 GitHub Copilot 6 款工具，也能直接搭本地 Ollama 或 DeepSeek 跑。</p>\n<p>GitHub：https://t.co/7WMQhAWsRZ</p>\n<p>安全阀放在模型外面这点让人放心，动一下鼠标或按键就立刻暂停并松开键位，高危操作停在本机确认框，MCP 工具自己点不了也绕不过去。</p>\n<p>自带实时语音、屏幕标注和只看不点的引导模式，方便让 AI 先在屏幕上圈出设置位置，确认无误再决定要不要交出操作权。</p>\n<p>支持 Linux、macOS 和 Windows，没有内置数据统计上传，想在本地稳妥试水 AI 操作电脑的可以装来跑一圈。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GitHub_Daily/status/2137903995771621397\" target=\"_blank\" rel=\"noopener\">https://x.com/GitHub_Daily/status/2137903995771621397</a> ｜ 互动数据：6 赞 / 0 转发 / 10 书签 / 715 浏览</p>"
-  },
-  {
-    "id": "aihot-20261229-ft-markets-a49dfb3c",
-    "title": "Liberty Global 拟以7.11亿欧元向 Ardian 出售比利时子公司 Wyre 多数股权，为 Ziggo 上市铺路",
-    "originalTitle": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
-    "summary": "电信集团 Liberty Global 将把比利时子公司 Wyre 的多数股权出售给法国私募股权公司 Ardian，交易金额为 7.11 亿欧元。该交易安排在 Ziggo 上市之前进行，是 Liberty Global 上市前的重要资产处置动作。",
-    "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-    "source": "Financial Times · Markets",
-    "publishedAt": "2026-12-29T13:28:09.000Z",
-    "fetchedAt": "2026-12-29T21:01:26.540Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "欧洲电信",
-      "并购",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "宏观",
-      "Liberty Global",
-      "Ardian",
-      "并购交易",
-      "电信"
-    ],
-    "context": "出售恰逢 Ziggo 上市前夕，反映 Liberty Global 在推进上市过程中的资产与股权结构调整。",
-    "contentHtml": "<p>Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn</p>"
   }
 ]
