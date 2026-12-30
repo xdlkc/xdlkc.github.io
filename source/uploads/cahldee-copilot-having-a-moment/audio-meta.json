@@ -1,0 +1,20 @@
+{
+  "slug": "cahldee-copilot-having-a-moment",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2134,
+  "chunks": 1,
+  "duration_ms": 374436,
+  "duration": "06:14",
+  "cache_hash": "58aa98ee5c12e9dd",
+  "highlights": [
+    "组合优于单模型：Copilot Fusion以多模型编排叠加编程Harness形成整体优势，而非押注单一模型；其智能水平略高于此前领跑者，单任务成本却显著更低。",
+    "跨厂商智能路由：Fusion在Anthropic与OpenAI模型之间按请求选择，以动态编排平衡模型能力、调用成本与任务适配，而非固定绑定单一供应商。",
+    "榜首优势有限：编程Agent指数以60分居首，仅领先Gemini 4 Neon 1分，比Devin Fusion和Claude Fable 5.2高2分；来源为Artificial Analysis。",
+    "成本与Token双优：单任务仅4.13美元，较Gemini 4 Neon、Devin Fusion、Opus 5.5分别低40%、53%、67%；每任务消耗770万Token，约为Opus方案的一半。",
+    "基准边界：Terminal-Bench 4.1达71%，但SWE-Atlas-QnA-AA仅63%、落后Devin Fusion的68%，优势随基准变化，落地须按任务重测。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

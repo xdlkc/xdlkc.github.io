@@ -11,6 +11,9 @@ tags:
   - "编程"
 categories:
   - 翻译
+audio: /uploads/cahldee-copilot-having-a-moment/audio.mp3
+audio_mode: podcast
+audio_duration: "06:14"
 ---
 中文翻译｜原作者 [Carl D](https://x.com/CahlDee)
 
