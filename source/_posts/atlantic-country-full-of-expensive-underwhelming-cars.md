@@ -11,6 +11,9 @@ tags:
   - "美国"
 categories:
   - 翻译
+audio: /uploads/atlantic-country-full-of-expensive-underwhelming-cars/audio.mp3
+audio_mode: podcast
+audio_duration: "06:55"
 ---
 中文翻译｜原作者 [Bill Gurley](https://x.com/bgurley)
 
