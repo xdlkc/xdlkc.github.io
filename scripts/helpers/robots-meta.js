@@ -11,7 +11,7 @@ function isPaginated(page = {}) {
 }
 
 function buildRobotsMeta({ page = {} } = {}) {
-  if (isNoindex404(page) || isPaginated(page)) {
+  if (isNoindex404(page) || isPaginated(page) || page.layout === 'search') {
     return 'noindex,follow';
   }
 

@@ -9,6 +9,21 @@ function toDateString(value) {
   return String(value);
 }
 
+// Match the archive's publication day in the configured site timezone.
+function publicationDay(value, timezone) {
+  const raw = toDateString(value);
+  if (!raw || /^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+  const d = new Date(raw);
+  if (!Number.isFinite(d.getTime())) return '';
+  try {
+    const parts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: timezone || 'UTC', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).formatToParts(d);
+    const part = type => parts.find(p => p.type === type)?.value;
+    return [part('year'), part('month'), part('day')].join('-');
+  } catch { return raw.slice(0, 10); }
+}
+
 function normalizeTags(tags) {
   if (!tags) return [];
 
@@ -52,6 +67,7 @@ function normalizePost(post, siteConfig = {}) {
     tags: normalizeTags(post.tags),
     categories: normalizeTags(post.categories),
     date: toDateString(post.date || post.updated),
+    day: publicationDay(post.date || post.updated, siteConfig.timezone),
     excerpt: compactSearchText(post.excerpt),
     content: compactSearchText(post.content)
   };

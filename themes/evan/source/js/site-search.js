@@ -377,7 +377,8 @@
         : (typeof raw.category === 'string' ? [raw.category]
           : (typeof raw.categories === 'string' ? [raw.categories] : [])));
 
-    const date = formatPostDate(raw.date || raw.publishedAt || raw.published_at);
+    const timestamp = raw.date || raw.publishedAt || raw.published_at || '';
+    const date = formatPostDate(raw.day || timestamp);
 
     const excerpt = typeof raw.excerpt === 'string' ? raw.excerpt : '';
     const content = typeof raw.content === 'string' ? raw.content : '';
@@ -419,6 +420,7 @@
       tags: cleanTags,
       categories: cleanCategories,
       date,
+      timestamp,
       excerpt,
       content,
       raw: rawText
@@ -840,6 +842,7 @@
           <input class="site-search-input search-input" data-site-search-input type="search" enterkeyhint="search" placeholder="${i18n.placeholder}" autocomplete="off" />
           <button class="site-search-close" data-site-search-close type="button" aria-label="${i18n.close}">${i18n.close}</button>
         </div>
+        <div class="site-search-page-entry"><a data-site-search-page-link href="/search/">${langMode === 'zh' ? '完整搜索 · 筛选与排序' : 'Full search · Filters & sorting'}</a></div>
         <div class="site-search-body search-results" data-site-search-scroll>
           <div class="site-search-hint" data-site-search-hint>${i18n.hintStart}</div>
           <div class="site-search-results" data-site-search-results></div>
@@ -1569,7 +1572,17 @@
     const input = dialog.querySelector('[data-site-search-input]');
     const closeBtn = dialog.querySelector('[data-site-search-close]');
 
+    function updatePageLink() {
+      const link = dialog.querySelector('[data-site-search-page-link]');
+      if (!link) return;
+      const q = String(input?.value || '').trim();
+      link.href = '/search/' + (q ? '?q=' + encodeURIComponent(q) : '');
+      link.textContent = root.documentElement?.dataset?.langMode === 'zh'
+        ? '完整搜索 · 筛选与排序' : 'Full search · Filters & sorting';
+    }
+
     function applyDialogI18n() {
+      updatePageLink();
       const langMode = root?.documentElement?.dataset?.langMode === 'zh' ? 'zh' : 'en';
       const dialogLabel = langMode === 'zh' ? '站内搜索' : 'Site Search';
       const placeholder = langMode === 'zh' ? '搜索文章与项目…' : 'Search posts and projects...';
@@ -1673,6 +1686,7 @@
     }
 
     function requestSearch({ immediate = false } = {}) {
+      updatePageLink();
       cancelSearch();
       const rev = searchRevision;
       const q = String(input.value || '').trim();
@@ -1777,6 +1791,7 @@
         cancelSearch();
         saveRecentQueries(storageRef, []);
         if (input) input.value = '';
+        updatePageLink();
         renderResults({
           root,
           query: '',
@@ -1797,6 +1812,7 @@
         cancelSearch();
         clearSearchHistory(storageRef);
         if (input) input.value = '';
+        updatePageLink();
         renderResults({
           root,
           query: '',
@@ -2122,6 +2138,8 @@
     suggestSimilarTags,
     scorePost,
     preparePosts,
+    fetchDbJson,
+    extractPostsFromDb,
     searchPosts,
     ensureDialog,
     renderResults,
