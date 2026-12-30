@@ -1130,3 +1130,30 @@ html[data-theme="dark"] .quote-share-toast {
 
 
 
+
+/* Full-search results use the existing journal and archive controls. */
+.site-search-page-entry {
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 13px;
+}
+.site-search-page-entry a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.search-page-query { display: flex; align-items: stretch; gap: 8px; margin-top: 20px; }
+.search-page-query input {
+  min-width: 0; flex: 1; font: inherit; padding: 10px 12px; border-radius: 4px;
+  border: 1px solid var(--hairline-strong); background: var(--bg-surface); color: var(--ink);
+}
+.search-page .archive-refine select { max-width: min(180px, 100%); }
+.search-page-result { padding: 18px 0; border-bottom: 1px solid var(--hairline); overflow-wrap: anywhere; }
+.search-page-result .timeline-title { display: inline-block; font-size: 17px; font-weight: 500; }
+.search-page-result .site-search-meta { margin-top: 6px; color: var(--muted-hover); font-size: 12px; }
+.search-page-result .site-search-snippet { margin: 8px 0; line-height: 1.6; color: var(--muted-hover); }
+.search-page-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.search-page-chips button { max-width: 100%; overflow-wrap: anywhere; }
+.search-page-pagination { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 20px 0; }
+.search-page [hidden] { display: none !important; }
+.search-page-empty { color: var(--muted-hover); padding: 20px 0; }
+.search-page-pagination button:disabled { opacity: .45; cursor: not-allowed; }
+@media (max-width: 420px) {
+  .search-page .archive-refine select { max-width: 100%; }
+}

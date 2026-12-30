@@ -1,0 +1,48 @@
+<%- partial('_partial/header') %>
+<div class="container page-column journal-interior search-page" data-search-page>
+  <header class="section-page-hero">
+    <h1 data-en="Search" data-zh="站内搜索">Search</h1>
+    <form data-search-form role="search" action="<%- url_for('/search/') %>" method="get">
+      <div class="search-page-query">
+        <label class="visually-hidden" for="search-page-query" data-en="Search posts and projects" data-zh="搜索文章与项目">Search posts and projects</label>
+        <input id="search-page-query" name="q" type="search" enterkeyhint="search" autocomplete="off" data-search-query />
+        <button class="archive-kind-btn" type="submit" data-en="Search" data-zh="搜索">Search</button>
+      </div>
+      <div class="archive-refine">
+        <label><span data-en="Type" data-zh="类型">Type</span>
+          <select name="type" data-search-type>
+            <option value="" data-en="All types" data-zh="全部类型">All types</option>
+            <option value="original" data-en="Original" data-zh="原创">Original</option>
+            <option value="translate" data-en="Translation" data-zh="译文">Translation</option>
+            <option value="repost" data-en="Repost" data-zh="转载">Repost</option>
+            <option value="project" data-en="Projects" data-zh="项目">Projects</option>
+          </select>
+        </label>
+        <label><span data-en="Category" data-zh="分类">Category</span><select name="category" data-search-category></select></label>
+        <label><span data-en="Tag" data-zh="标签">Tag</span><select name="tag" data-search-tag></select></label>
+        <label><span data-en="From" data-zh="开始日期">From</span><input type="date" name="from" data-search-from></label>
+        <label><span data-en="To" data-zh="结束日期">To</span><input type="date" name="to" data-search-to></label>
+        <label><span data-en="Sort" data-zh="排序">Sort</span>
+          <select name="sort" data-search-sort>
+            <option value="relevance" data-en="Relevance" data-zh="相关度">Relevance</option>
+            <option value="newest" data-en="Newest first" data-zh="最新优先">Newest first</option>
+            <option value="oldest" data-en="Oldest first" data-zh="最早优先">Oldest first</option>
+          </select>
+        </label>
+        <button type="button" class="archive-kind-btn" data-search-reset data-en="Reset filters" data-zh="重置筛选">Reset filters</button>
+      </div>
+    </form>
+    <p class="archive-result-status timeline-date" data-search-status role="status" aria-live="polite"></p>
+    <button type="button" class="archive-kind-btn" data-search-retry hidden data-en="Retry" data-zh="重试">Retry</button>
+    <noscript><p>Enable JavaScript to search, or <a href="<%- url_for('/archives/') %>">browse archives</a>.</p></noscript>
+  </header>
+  <main id="main-content" class="archive-card" tabindex="-1">
+    <div data-search-results></div>
+    <nav class="search-page-pagination" data-search-pagination hidden aria-label="Search result pages">
+      <button class="archive-kind-btn" type="button" data-search-prev data-en="Previous" data-zh="上一页">Previous</button>
+      <span class="timeline-date" data-search-page-number></span>
+      <button class="archive-kind-btn" type="button" data-search-next data-en="Next" data-zh="下一页">Next</button>
+    </nav>
+  </main>
+</div>
+<script defer src="<%- url_for('/js/search-page.js') %>?v=20261231a"></script>
