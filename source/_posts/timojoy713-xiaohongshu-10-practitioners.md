@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/Timojoy713/status/2126017283659374799
 original_title: "小红书起号与 AI 变现：值得关注的 10 位实战者"
 canonical_original: true
+audio: /uploads/timojoy713-xiaohongshu-10-practitioners/audio.mp3
+audio_mode: podcast
+audio_duration: "05:59"
 ---
 想靠小红书变现、想快点把号做起来，或者打算用 AI 批量冲小红书流量的，可以把这 10 位实战者先看一遍：
 
