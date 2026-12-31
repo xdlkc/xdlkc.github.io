@@ -1,0 +1,20 @@
+{
+  "slug": "dotey-anthropic-2026-software-engineering-interview",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2587,
+  "chunks": 1,
+  "duration_ms": 507060,
+  "duration": "08:27",
+  "cache_hash": "9bf8d9c7b9e026ef",
+  "highlights": [
+    "编码降本不等于工程降本：AI把实现周期压缩到几个月，却把瓶颈推向跨团队对齐、可验证性、安全护栏与系统归属；工程师价值由敲代码转向定义问题、编排智能体并承担结果。",
+    "Rust重写核心API：内外应用共用的Python单区域Messages API在流量洪峰下先撞CPU与云扩容瓶颈；团队跳过Go直达Rust，以C++级性能、内存安全和编译期验收重写，核心小组仅数人，五六个月完成。",
+    "隐私约束下的影子验收：Rust全量镜像Python请求，但不看用户正文，只比对送推理前的结构与返回后的Token数；差异近零后切流，并保留Python自动回退，约80%的智能体PR无需逐行细读。",
+    "托管智能体四解耦：编排器与持久会话状态常驻，命令执行才按需拉起短沙箱；出口代理临末注入凭证，避免密钥入箱，并将平均CPU降至初版约三分之一。",
+    "人的责任边界未消失：产品经理已能借Claude上线功能，核心系统仍由5至10人团队兜底；招聘逐步取消算法手写面，正试验智能体协作题，人的价值转向架构、安全与跨团队协调。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

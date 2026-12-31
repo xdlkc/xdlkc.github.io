@@ -15,6 +15,9 @@ original_url: https://x.com/dotey/status/2136353619955896441
 original_title: "Anthropic 2026 软件工程访谈实录：从 Rust 重写 API 到工程师的身份焦虑"
 canonical_original: true
 cover: /uploads/dotey-anthropic-2026-software-engineering-interview/cover.jpg
+audio: /uploads/dotey-anthropic-2026-software-engineering-interview/audio.mp3
+audio_mode: podcast
+audio_duration: "08:27"
 ---
 
 > 原作者：宝玉（@dotey）｜原文：<https://x.com/dotey/status/2136353619955896441>｜发布时间：2026-12-25 14:49（北京时间）
