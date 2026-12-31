@@ -11,6 +11,9 @@ tags:
   - "Kling"
 categories:
   - 翻译
+audio: /uploads/kling-ai-integrates-dolby-vision/audio.mp3
+audio_mode: podcast
+audio_duration: "06:17"
 ---
 中文翻译｜原作者 [Kling AI](https://x.com/Kling_ai)
 
