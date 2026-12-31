@@ -10,6 +10,9 @@ tags:
   - "美国经济"
 categories:
   - 翻译
+audio: /uploads/kobeissiletter-americans-shopping-online-more/audio.mp3
+audio_mode: podcast
+audio_duration: "06:49"
 ---
 中文翻译｜原作者 [The Kobeissi Letter](https://x.com/KobeissiLetter)
 
