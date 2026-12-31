@@ -15,6 +15,9 @@ original_url: https://x.com/aiwaremax/status/2131270343717532132
 original_title: "Day 01·02｜工欲善其事 必先利其器，万字精解158万浏览纯文本Agent工作台"
 canonical_original: true
 cover: /uploads/aiwaremax-plain-text-agent-workbench-guide/cover.png
+audio: /uploads/aiwaremax-plain-text-agent-workbench-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "07:24"
 ---
 ![](/uploads/aiwaremax-plain-text-agent-workbench-guide/cover.png)
 

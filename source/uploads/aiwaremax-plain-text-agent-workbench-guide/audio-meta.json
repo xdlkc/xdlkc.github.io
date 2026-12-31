@@ -1,0 +1,20 @@
+{
+  "slug": "aiwaremax-plain-text-agent-workbench-guide",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2132,
+  "chunks": 1,
+  "duration_ms": 443952,
+  "duration": "07:24",
+  "cache_hash": "e5ca9736ea8dc6b7",
+  "highlights": [
+    "纯文本唯一真源：真正瓶颈不是模型不够强，而是隐性标准无法跨会话复用；把简报、记忆、技能、评测与品味落成本地 Markdown，云端仅作终端，规避状态脑裂与平台锁定。",
+    "五要素简报派活：用目标、上下文、完成标准、避坑清单、自检要求约束任务，并允许开工前最多追问五题；探索期借此暴露隐含假设，无人值守任务则须写死前提。",
+    "单页记忆待审隔离：核心文件控制在一页约五百至六百字，按需拆分以缓解中间迷失；自动学习先进入 proposed/ 待审区，人工确认后合入，避免临时例外污染长期事实。",
+    "技能评测自进化闭环：从真实协作纠错提炼单页 SKILL.md，用二十个真实案例和异构模型做二元 PASS/FAIL 评测；初跑限五至八轮，只改技能并锁八十行与留出盲测，防止小样本特判和规则膨胀。",
+    "草稿隔离与并行边界：外部邮件和网页仅做只读接入，回复须人工发送、密钥进保险箱；代码任务以 git worktree 隔离施工员，异构模型负责审校，避免多智能体互相覆盖。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
