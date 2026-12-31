@@ -11,6 +11,9 @@ tags:
   - "债券"
 categories:
   - 翻译
+audio: /uploads/bobeunlimited-peak-hawkishness-this-week/audio.mp3
+audio_mode: podcast
+audio_duration: "06:39"
 ---
 中文翻译｜原作者 [Bob Elliott](https://x.com/BobEUnlimited)
 
