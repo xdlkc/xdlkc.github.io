@@ -1,0 +1,20 @@
+{
+  "slug": "testingcatalog-daily-ai-brief-dec-9",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2189,
+  "chunks": 1,
+  "duration_ms": 381852,
+  "duration": "06:22",
+  "cache_hash": "91d05928acdfa05c",
+  "highlights": [
+    "智能体从对话转向执行：产品边界正从回答问题扩展到委派、后台续作与跨应用操作；Claude接入Slack与QuickBooks，Hermes经授权可操作电脑，记忆和例程让任务跨会话延续，模型能力只是执行栈一层。",
+    "权限隔离成为底座：Managed Agents与Claude Tag以工作负载授权为每个智能体配置独立身份，Hermes仅在获权后操作本地电脑；最小权限降低越权风险，却增加凭据、审计与撤销复杂度。",
+    "模型路由走向控制面：Claude按会话自动选择Opus、Sonnet或Haiku，互操作上下文工作组推动Agent跨平台迁移；多场景缓存命中率提升10%以上、全局未命中率约减半，编排层需吸收模型与上下文波动。",
+    "可靠性必须统计验证：Copilot在Terminal-Bench-Science以78.1%领先十个百分点；OpenAI的50万次推演仅40次出现更新感知推理，约0.008%，通用能力与长尾安全须分开评测。",
+    "多模态生成走向可控：Nano Banana 3加入图层、透明背景、Hex色值与字体控制，并支持单元素编辑和风格包；HappyWan可融合70个参考素材生成45秒视频，生成式媒体正转向可编辑、可复用的生产链路。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
