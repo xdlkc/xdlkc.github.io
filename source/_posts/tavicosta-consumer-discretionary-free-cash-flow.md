@@ -10,6 +10,9 @@ tags:
   - "美联储"
 categories:
   - 翻译
+audio: /uploads/tavicosta-consumer-discretionary-free-cash-flow/audio.mp3
+audio_mode: podcast
+audio_duration: "06:59"
 ---
 中文翻译｜原作者 [Otavio (Tavi) Costa](https://x.com/TaviCosta)
 
