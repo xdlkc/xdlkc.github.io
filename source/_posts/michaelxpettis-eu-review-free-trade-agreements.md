@@ -11,6 +11,9 @@ tags:
   - "中国"
 categories:
   - 翻译
+audio: /uploads/michaelxpettis-eu-review-free-trade-agreements/audio.mp3
+audio_mode: podcast
+audio_duration: "06:43"
 ---
 中文翻译｜原作者 [Michael Pettis](https://x.com/michaelxpettis)
 
