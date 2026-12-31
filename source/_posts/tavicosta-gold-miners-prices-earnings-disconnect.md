@@ -11,6 +11,9 @@ tags:
   - "矿业"
 categories:
   - 翻译
+audio: /uploads/tavicosta-gold-miners-prices-earnings-disconnect/audio.mp3
+audio_mode: podcast
+audio_duration: "06:16"
 ---
 中文翻译｜原作者 [Otavio (Tavi) Costa](https://x.com/TaviCosta)
 
