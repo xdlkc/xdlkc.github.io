@@ -13,6 +13,9 @@ tags:
   - "一人公司"
   - "OpenGame"
 cover: /uploads/0xrishi-opengame-ai-native-1-person-epd/cover.jpg
+audio: /uploads/0xrishi-opengame-ai-native-1-person-epd/audio.mp3
+audio_mode: podcast
+audio_duration: "07:08"
 ---
 中文翻译｜原作者 [Rishi](https://x.com/0xRishi)
 

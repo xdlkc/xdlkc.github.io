@@ -1,0 +1,20 @@
+{
+  "slug": "0xrishi-opengame-ai-native-1-person-epd",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2251,
+  "chunks": 1,
+  "duration_ms": 428112,
+  "duration": "07:08",
+  "cache_hash": "e4da992a2c56c3b8",
+  "highlights": [
+    "AI原生并非工具堆叠：真正杠杆是把算力、存储、指令与引导持续供给给Agent，使一人产研设团队能并行驱动产品、游戏、发布与运营，而非亲自逐项操作工具。",
+    "多模型冗余调度：19个Agent账号中，12个Claude Max、3个Codex Ultra承担主力，其余模型补位；每个账号月费200–500美元，以限额隔离和故障切换避免单模型停摆，并动态调整配比。",
+    "云端执行平面：4台Hetzner VPS按2 CPU、2 GPU拆分，每台250–300美元/月；CLIProxyAPI与Tailscale维持跨端接入，20TB Tigris共享素材。",
+    "游戏内容管线：fal生成3D资产，ElevenLabs制作音频；Three.js＋Rapier负责物理，HDR WebGPU负责渲染，Blender、Mixamo负责清理与绑定，云端GPU并行渲染。",
+    "自动化治理闭环：usejog承接CI/CD，Greptile审查代码，测试与安全扫描在生产前拦截缺陷、回滚兜底；Devin处理客服、KPI与异常监控，更新日志仍须人工终审，5TB复核线清理闲置存储。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
