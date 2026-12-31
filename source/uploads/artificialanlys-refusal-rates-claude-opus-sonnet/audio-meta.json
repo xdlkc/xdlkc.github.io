@@ -1,0 +1,20 @@
+{
+  "slug": "artificialanlys-refusal-rates-claude-opus-sonnet",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2097,
+  "chunks": 1,
+  "duration_ms": 399960,
+  "duration": "06:40",
+  "cache_hash": "bb56aabd18b9c5d7",
+  "highlights": [
+    "拒答口径分层：评测将拒答区分为转交其他模型回答的“回退”与当前尝试直接终止的“拦截”，智能指数与编程 Agent 指数需分别解读，不能混为单一安全指标。",
+    "Opus智能拒答上升：在最高强度（max effort）下，Opus 5.6 拒答率由 5.5 系列的 3.0% 升至 3.9%，Sonnet 则由 0.3% 升至 2.9%，通用任务执行意愿出现分化。",
+    "编程拒答方向相反：Coding Agent 指数中，Opus 5.6 拒答率由 8.8% 降至 6.7%，Sonnet 却由 4.5% 升至 5.4%，表明模型在编码代理场景中的自主执行边界不同。",
+    "评测强度影响判断：文中对比均基于 max effort 配置，说明推理预算与运行档位可能改变拒答行为；跨版本比较必须固定强度，否则容易把配置效应误判为模型能力变化。",
+    "拒答不等于安全性：Artificial Analysis 另设 Safety Index 测试模型面对有害与无害请求的响应；任务拒答率与安全评测相互独立，不能直接据此推断模型整体安全水平。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
