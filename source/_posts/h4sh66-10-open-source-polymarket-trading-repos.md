@@ -15,6 +15,9 @@ original_url: https://x.com/H4sh66/status/2132874827224801701
 original_title: "搭建 Polymarket 自动化交易系统：10 个免费 GitHub 开源项目清单"
 canonical_original: true
 cover: /uploads/h4sh66-10-open-source-polymarket-trading-repos/media-01.jpg
+audio: /uploads/h4sh66-10-open-source-polymarket-trading-repos/audio.mp3
+audio_mode: podcast
+audio_duration: "06:29"
 ---
 ![](/uploads/h4sh66-10-open-source-polymarket-trading-repos/media-01.jpg)
 
