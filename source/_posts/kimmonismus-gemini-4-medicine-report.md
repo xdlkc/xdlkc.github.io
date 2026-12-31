@@ -11,6 +11,9 @@ tags:
   - "医疗"
 categories:
   - 翻译
+audio: /uploads/kimmonismus-gemini-4-medicine-report/audio.mp3
+audio_mode: podcast
+audio_duration: "06:30"
 ---
 中文翻译｜原作者 [Chubby♨️](https://x.com/kimmonismus)
 
