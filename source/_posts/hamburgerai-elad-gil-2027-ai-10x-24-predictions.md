@@ -15,6 +15,9 @@ original_url: https://x.com/Hamburgerai/status/2134209554338435518
 original_title: "2027年AI十倍加速：Elad Gil 24条预言【译】"
 canonical_original: true
 cover: /uploads/hamburgerai-elad-gil-2027-ai-10x-24-predictions/cover.jpg
+audio: /uploads/hamburgerai-elad-gil-2027-ai-10x-24-predictions/audio.mp3
+audio_mode: podcast
+audio_duration: "06:39"
 ---
 ![](/uploads/hamburgerai-elad-gil-2027-ai-10x-24-predictions/cover.jpg)
 
