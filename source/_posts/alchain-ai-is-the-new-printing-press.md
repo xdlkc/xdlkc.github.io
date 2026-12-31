@@ -14,6 +14,9 @@ original_url: https://x.com/AlchainHust/status/2136351002714689835
 original_title: "AI是新的印刷术"
 canonical_original: true
 cover: /uploads/alchain-ai-is-the-new-printing-press/cover.jpg
+audio: /uploads/alchain-ai-is-the-new-printing-press/audio.mp3
+audio_mode: podcast
+audio_duration: "10:00"
 ---
 
 > 原作者：花叔（@AlchainHust）｜原文：<https://x.com/AlchainHust/status/2136351002714689835>｜发布时间：2026-12-25 14:39（北京时间）
