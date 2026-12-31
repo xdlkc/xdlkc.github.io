@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/DDDDDDayu/status/2129403445019021747
 original_title: "想做 AI 一人公司的，关注一下这 7 位实战者"
 canonical_original: true
+audio: /uploads/ddddddayu-7-ai-one-person-company-practitioners/audio.mp3
+audio_mode: podcast
+audio_duration: "06:48"
 ---
 很多论调说一人公司已死，但有些经营的还蛮好，想做 AI 一人公司的，关注一下这 7 位实战者：
 
