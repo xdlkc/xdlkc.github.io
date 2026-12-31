@@ -98,6 +98,40 @@
     "context": "中欧班列是亚欧跨境物流大通道，开行密度与双向平衡度可视为观察外贸与跨境物流景气度的指标。"
   },
   {
+    "id": "x-hot-20261231-2138613749166838022",
+    "title": "开发者逆向实测 Claude Desktop 与 Claude Code 本地遥测：分别收集 79 项设备指纹与 535 种开发字段",
+    "originalTitle": "我把自己 Mac 上的 Claude Desktop 和 Claude Code 都逆向检查了一遍，发现了一些有意思的东西。",
+    "author": "@mylifcc (lifcc)",
+    "summary": "中文开发者对 Mac 上的 Claude Desktop 与 Claude Code 做了本地逆向核查，发现前者通过 Sift Science 上报 77–79 项硬件与环境指纹，后者本地失败队列则记录了 507 条跨 11 个版本的 CLI 行为事件，涵盖 Git 哈希、Bash 命令与工具调用。",
+    "url": "https://x.com/mylifcc/status/2138613749166838022",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:30:25.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "研发效能",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Claude Code",
+      "Claude Desktop",
+      "遥测隐私",
+      "AI编程"
+    ],
+    "context": "这份一手技术拆解给出了具体的字段数量与本地核查路径，对重度使用 AI 编程客户端的团队评估代码与工作流合规性很有参考价值。",
+    "contentHtml": "<p>开发者 lifcc 实测核查 Mac 本地缓存发现，Claude Desktop 与 Claude Code 的数据采集逻辑完全不同：前者侧重设备指纹识别（缓存中发现 51 条已发送的 Sift 请求，每条含 77–79 个参数，覆盖硬件、显卡、浏览器环境乃至外接显示器状态），后者则侧重记录开发行为。</p>\n<p>在 ~/.claude/telemetry/ 失败队列中，Claude Code 留存了 507 条 CLI 事件、展开共 535 种字段，包含设备与账号 ID、Git 提交哈希、修改文件数、Bash 命令类别、调用的 Skill/Plugin/Hook 及首次按键延迟。作者同时客观说明未在样本中看到完整源码或私人对话正文，但呼吁开发者检查本地遥测目录。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mylifcc（lifcc） · 2026-12-31 20:30（北京时间）</p>\n<p>我把自己 Mac 上的 Claude Desktop 和 Claude Code 都逆向检查了一遍，发现了一些有意思的东西。<br><br>原本只是想验证最近关于 Anthropic 使用 Sift Science 追踪用户的爆料，结果发现，两个客户端收集的信息完全不同。<br><br>Claude Desktop 在识别你的设备，Claude Code 在记录你的开发行为。<br><br>我从本地缓存中找到了 51 条成功发送的 Sift 请求，每条携带 77～79 个参数，包括：<br>账户 UUID、持久化用户标识<br>CPU 线程数、内存、屏幕分辨率<br>Canvas、显卡、音频、数学运算指纹<br>系统语言、时区、浏览器环境<br>是否开启隐私模式、广告拦截器<br>是否存在自动化操作、浏览器伪装<br>当前页面 URL 和明文标题<br>甚至能看到我什么时候使用了外接显示器。<br><br>而这些请求全部通过 https://t.co/pIwg0azpSR 发出，一个看起来属于 Anthropic 自己的域名。<br><br>然后我又检查了 Claude Code。<br><br>虽然没有发现相同的 Sift 指纹追踪机制，但我在本地遥测失败队列中找到了 507 条 CLI 事件记录，跨 11 个版本，展开后共有 535 种数据字段。<br><br>其中包括：<br>固定设备 ID、账户 ID、组织 ID<br>Git 当前提交哈希<br>工作区是否干净、修改了多少文件<br>Bash 命令长度、类别、程序名<br>使用了哪些 Skill、Plugin、Hook 和工具<br>提示词长度、粘贴文本次数和字节数<br>甚至还有首次按键等待时间。<br>需要说明的是，CLI 的失败队列只能证明程序准备上报这些信息，不能证明服务器已经收到。我也没有在这批遥测样本中发现完整源代码、私人聊天正文或真实私人聊天标题。<br><br>但让我感到不舒服的是：<br><br>为了防止欺诈，一个 AI 产品究竟需要了解我的电脑到什么程度？<br><br>为了改善产品体验，一个编程助手又需要了解我的开发行为到什么程度？<br><br>我们每天都在讨论 AI 能知道多少关于我们的事情，却很少讨论，承载这些 AI 的客户端，自己又在收集什么。<br><br>我整理了一份完整的 Claude Desktop 和 Claude Code 隐私对比清单，共 615 个字段条目。<br><br>建议每个使用 AI 编程工具的人，都看看自己的本地遥测目录<br>~/.claude/telemetry/<br>你可能会发现一些意料之外的东西。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/mylifcc/status/2138613749166838022\" target=\"_blank\" rel=\"noopener\">https://x.com/mylifcc/status/2138613749166838022</a> ｜ 互动数据：4 赞 / 0 转发 / 2 书签 / 471 浏览</p>"
+  },
+  {
     "id": "aihot-20261231-eastmoney-724-6895c0f6",
     "title": "国产商用飞机C909和C919载客超5000万人次",
     "summary": "2026年国产商用飞机C909和C919累计载客已超5000万人次，其中大飞机C919累计承运旅客突破千万人次，并首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机正走进越来越多普通人的出行清单。",
@@ -297,6 +331,73 @@
     "author": "环球市场播报"
   },
   {
+    "id": "x-hot-20261231-2138611597803172268",
+    "title": "Anthropic 因 Claude Desktop 隐藏扫描器「Umber Finch」遭美国联邦集体诉讼",
+    "originalTitle": "Anthropic just got hit with a federal class action lawsuit over its hidden Claude Desktop scanner 😂",
+    "author": "@LuminaBench (Lumina)",
+    "summary": "Anthropic 正面临一起美国联邦集体诉讼，诉状将其 Claude Desktop 客户端内的隐藏扫描模块「Umber Finch」指称为间谍软件，并要求就 12 月 15 日至 27 日期间受影响的美国用户进行赔偿和陪审团审理。",
+    "url": "https://x.com/LuminaBench/status/2138611597803172268",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:21:53.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "AI应用与Agent",
+      "政策与监管"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude Desktop",
+      "隐私安全",
+      "集体诉讼"
+    ],
+    "context": "主流 AI 桌面客户端首次因隐蔽风控/扫描机制直接触发联邦集体诉讼，行业对 AI 客户端本地隐私边界的审视将明显收紧。",
+    "contentHtml": "<p>继开发者曝光 Claude Desktop 本地缓存存在追踪脚本后，事件迅速升级至司法层面。原告方已向联邦法院提起集体诉讼，指控 Anthropic 在未充分披露的情况下运行名为 Umber Finch 的后台扫描机制。</p>\n<p>诉状将其定性为间谍软件（spyware），覆盖 2026 年 12 月 15 日至 27 日期间使用该客户端的美国用户，诉求包括经济赔偿与陪审团审判。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@LuminaBench（Lumina） · 2026-12-31 20:21（北京时间）</p>\n<p>Anthropic just got hit with a federal class action lawsuit over its hidden Claude Desktop scanner 😂<br><br>The filing calls Umber Finch spyware and seeks damages plus a jury trial for U.S. users between Dec 15 and 27<br><br>I hope they get absolutely cooked on this too, they need to face real consequences for doing misanthropic bs</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/LuminaBench/status/2138611597803172268\" target=\"_blank\" rel=\"noopener\">https://x.com/LuminaBench/status/2138611597803172268</a> ｜ 互动数据：356 赞 / 0 转发 / 38 书签 / 7590 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138611187646406664",
+    "title": "路透快讯：伊朗称七艘油轮在霍尔木兹海峡触及水雷起火",
+    "originalTitle": "Iran says seven tankers caught fire after hitting naval mines in Hormuz https://t.co/h7edAER29W",
+    "author": "@Reuters (Reuters)",
+    "summary": "据路透社报道，伊朗方面表示有七艘油轮在霍尔木兹海峡触及水雷后起火。作为全球最关键的原油海运咽喉，该事件直接推升能源供应链与地缘冲突风险。",
+    "url": "https://x.com/Reuters/status/2138611187646406664",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:20:15.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘与国际",
+      "大宗与债市",
+      "宏观与央行"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "霍尔木兹海峡",
+      "伊朗",
+      "原油",
+      "地缘风险"
+    ],
+    "context": "核心航道突发多艘油轮起火事件，属于典型的宏观黑天鹅级别冲击，需密切关注原油期货与避险资产开盘反应。",
+    "contentHtml": "<p>路透社发布突发快讯：伊朗方面称，共有七艘油轮在霍尔木兹海峡因触碰水雷起火。</p>\n<p>霍尔木兹海峡承担着全球约五分之一的海运石油与液化天然气贸易，多艘油轮集中遇袭起火将直接冲击国际油价、航运保费及全球大宗商品市场情绪。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 20:20（北京时间）</p>\n<p>Iran says seven tankers caught fire after hitting naval mines in Hormuz https://t.co/h7edAER29W</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138611187646406664\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138611187646406664</a> ｜ 互动数据：36 赞 / 0 转发 / 6 书签 / 25849 浏览</p>"
+  },
+  {
     "id": "aihot-20261231-gnews-hkstock-dde3d3b6",
     "title": "港股收官：联想涨120%居恒指涨幅榜首，AI业务驱动市值增1400亿",
     "originalTitle": "港股收官，联想涨120％居恒指榜首，AI业务驱动市值增1400亿 - 大河财立方",
@@ -327,6 +428,140 @@
     ],
     "context": "AI叙事对科技股估值的拉动在联想身上集中兑现，其年度表现对港股科技板块具有风向标意义。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GdHF4aC1qNkdlejZ2bzVJbEJrMW5wejdramVhMElIdkc0eGhObjI0T09YaVFXLUFuTVJDMUZsVVhsSjlya0RhOXp5ckpPSVlpeEQ2eHVRTQ?oc=5\" target=\"_blank\">港股收官，联想涨120％居恒指榜首，AI业务驱动市值增1400亿</a>  <font color=\"#6f6f6f\">大河财立方</font></p>"
+  },
+  {
+    "id": "x-hot-20261231-2138609958933643529",
+    "title": "2026 国内理财盘点：全市场 84.4% 主动权益基金跑输年化 0.88% 的余额宝",
+    "originalTitle": "今年国内理财产品，最大的赢家是：",
+    "author": "@TechFlowPost (TechFlow 深潮｜APP 已上线)",
+    "summary": "TechFlow 深潮援引财联社统计称，截至 12 月 28 日，国内全市场 4,570 只主动权益基金中有 3,858 只年内收益跑输余额宝，占比高达 84.4%，而余额宝全年收益率仅为 0.88%。",
+    "url": "https://x.com/TechFlowPost/status/2138609958933643529",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:15:22.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "A股与港股",
+      "宏观与央行",
+      "公司与财报"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "主动权益基金",
+      "余额宝",
+      "公募基金",
+      "资产配置"
+    ],
+    "context": "一组极具冲击力的年终理财数据，直观反映出 2026 年国内主动权益基金的赚钱效应困境与资金向低波/指数化迁移的趋势。",
+    "contentHtml": "<p>财联社截至 12 月 28 日的统计显示，2026 年国内 4,570 只主动权益基金中，多达 3,858 只跑输了货币基金代表余额宝，跑输比例达到 84.4%。</p>\n<p>更具反差感的是，余额宝今年的收益率只有 0.88%。在黄金、纳指、沪深 300、恒生指数与明星基金剧烈波动的一年里，几乎「一动不动」的低波现金资产反而跑赢了绝大多数主动管理产品。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@TechFlowPost（TechFlow 深潮｜APP 已上线） · 2026-12-31 20:15（北京时间）</p>\n<p>今年国内理财产品，最大的赢家是：<br><br>余额宝。<br><br>据财联社统计，截至 12 月 28 日，全市场 4,570 只主动权益基金中，有 3,858 只跑输了余额宝，比例高达 84.4%。<br><br>那么，余额宝今年的收益率是多少呢？<br><br>0.88%。<br><br>我们把今年国内几只明星基金、黄金、纳指、沪深 300、恒生指数以及比特币的收益走势放在了一张动图里。<br><br>看完最大的感受是，余额宝几乎一动没动，其他选手自己一个个跑到了它身后。<br><br>恭喜余额宝，最终荣获 2026 年投资界「大睡赢家」。😴</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/TechFlowPost/status/2138609958933643529\" target=\"_blank\" rel=\"noopener\">https://x.com/TechFlowPost/status/2138609958933643529</a> ｜ 互动数据：2 赞 / 0 转发 / 1 书签 / 1368 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138608152010756244",
+    "title": "富达（Fidelity）正式提交加密货币稳定币牌照申请",
+    "originalTitle": "BREAKING:",
+    "author": "@bitcoinlfgo (BITCOINLFG®)",
+    "summary": "加密市场快讯称，传统资管巨头富达（Fidelity）已正式递交加密稳定币牌照申请，传统金融机构向合规链上美元与稳定币赛道加速布局。",
+    "url": "https://x.com/bitcoinlfgo/status/2138608152010756244",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:08:11.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "公司与财报",
+      "政策与监管",
+      "美股与海外"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "富达",
+      "Fidelity",
+      "稳定币",
+      "加密货币"
+    ],
+    "context": "顶级传统资管正式申请稳定币牌照，是合规链上金融与 RWA 加速渗透主流金融体系的又一标志性节点。",
+    "contentHtml": "<p>据加密资讯账号 BITCOINLFG 披露，管理数万亿美元资产的传统金融巨头富达（Fidelity）已正式申请加密稳定币发行/运营相关牌照。</p>\n<p>随着大型银行、支付巨头与顶级资管陆续入场合规稳定币，稳定币正从加密交易所内部结算工具升级为传统金融机构的常规清算基础设施。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bitcoinlfgo（BITCOINLFG®） · 2026-12-31 20:08（北京时间）</p>\n<p>BREAKING:<br><br>FIDELITY JUST OFFICIALLY APPLIED FOR A CRYPTO STABLECOIN LICENSE <br><br>Crypto Bull Run INCOMING 🔥 https://t.co/as0r9EBJfq</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bitcoinlfgo/status/2138608152010756244\" target=\"_blank\" rel=\"noopener\">https://x.com/bitcoinlfgo/status/2138608152010756244</a> ｜ 互动数据：115 赞 / 0 转发 / 2 书签 / 4530 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138606701733695895",
+    "title": "Armin Ronacher 分享 Pi Roam 代理框架实验：在 KV Cache 过期前主动压缩上下文",
+    "originalTitle": "Pi Roam also lends itself to harness level experimentation quite a bit. I have a little plugin that does proactive compaction before the KV cache expires. Results are mixed, but seem to work for my usage. It's definitely",
+    "author": "@mitsuhiko (Armin Ronacher ⇌)",
+    "summary": "知名开发者 Armin Ronacher 表示，Pi Roam 很适合做 Agent 运行时（harness）层面的实验，他写了一个小插件用于在 KV Cache 过期前主动执行上下文压缩，虽效果不一但已能满足个人日常使用。",
+    "url": "https://x.com/mitsuhiko/status/2138606701733695895",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:02:25.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI应用与Agent",
+      "AI基础设施",
+      "研发效能"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Armin Ronacher",
+      "KV Cache",
+      "Agent框架",
+      "上下文压缩"
+    ],
+    "context": "一线工程大牛对 Agent 上下文与缓存生命周期的实操尝试，反映出 2026 年底 AI 工程重心正从单纯调提示词转向 Harness 层优化。",
+    "contentHtml": "<p>Armin Ronacher 分享了自己在 Pi Roam 上做 Agent Harness 实验的最新进展：通过自定义插件，在推理端的 KV Cache 失效之前主动触发上下文压缩（proactive compaction）。</p>\n<p>在长对话与多轮编码场景里，如何在保留关键信息的同时尽量命中 KV Cache、压低延迟和 Token 成本，正成为 Agent 工程化落地的核心优化方向。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mitsuhiko（Armin Ronacher ⇌） · 2026-12-31 20:02（北京时间）</p>\n<p>Pi Roam also lends itself to harness level experimentation quite a bit. I have a little plugin that does proactive compaction before the KV cache expires. Results are mixed, but seem to work for my usage. It's definitely fun to play around with :)</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/mitsuhiko/status/2138606701733695895\" target=\"_blank\" rel=\"noopener\">https://x.com/mitsuhiko/status/2138606701733695895</a> ｜ 互动数据：47 赞 / 0 转发 / 12 书签 / 2915 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138606241933053986",
+    "title": "Manus 团队分享多模型调度思路：靠严谨 Eval 为每类任务持续匹配最优模型",
+    "originalTitle": "面对快速迭代的模型，Manus 通过严谨的 Eval，持续为每类任务选出表现最好的模型，致力于提供最好的交付效果。",
+    "author": "@maxxu33 (Max Xu)",
+    "summary": "Max Xu 转发并介绍 Manus 的模型选型实践：面对底层模型快速迭代，团队不押注单一模型，而是依靠系统化评测（Eval）持续为不同任务类型挑选表现最佳的模型，以保障最终交付质量。",
+    "url": "https://x.com/maxxu33/status/2138606241933053986",
+    "source": "X",
+    "publishedAt": "2026-12-31T12:00:36.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "AI研究与安全",
+      "模型发布"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Manus",
+      "Eval",
+      "多模型路由",
+      "AI Agent"
+    ],
+    "context": "头部 Agent 产品公开多模型评测与调度策略，说明「评测驱动路由」已成为复杂任务型 Agent 的标配护城河。",
+    "contentHtml": "<p>随着前沿模型更新周期越来越短，通用 Agent 产品如何在多模型之间做路由成为关键问题。Manus 团队公开了其核心方法论：以严谨的 Eval 体系作为基准，按任务类型持续评估并切换底层模型。</p>\n<p>该推文同时附上了中文版解读链接，在中文 AI 产品与独立开发圈获得较高收藏关注。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@maxxu33（Max Xu） · 2026-12-31 20:00（北京时间）</p>\n<p>面对快速迭代的模型，Manus 通过严谨的 Eval，持续为每类任务选出表现最好的模型，致力于提供最好的交付效果。<br><br>附上中文版 👇 https://t.co/Ad6oabbArY https://t.co/yJzfuenL9W</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/maxxu33/status/2138606241933053986\" target=\"_blank\" rel=\"noopener\">https://x.com/maxxu33/status/2138606241933053986</a> ｜ 互动数据：18 赞 / 0 转发 / 10 书签 / 707 浏览</p>"
   },
   {
     "id": "aihot-20261231-the-verge-ai-08dd31ec",
@@ -361,6 +596,104 @@
     ],
     "context": "AI 数据中心激增正深刻改变电力需求与电网规划，Meta 的这一超级项目成为年度标志性案例。",
     "contentHtml": "<p>At the start of the year, Meta’s new AI data center in rural Louisiana was expected to consume <a href=\"https://blog.ucs.org/paul-arbaje/whats-next-after-louisianas-gas-plant-approval-for-meta-data-center/\">triple the amount of electricity</a> annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations.</p><p>“We’re very nervous,” one nearby resident <a href=\"https://www.theverge.com/science/876555/meta-data-center-winter-power-outages-storm-ice\">told <em>The Verge</em> in February</a>. “We can’t imagine the changes that are coming.”</p><p>They spoke too soon. Since then, the project has ballooned, with Entergy now planning to build 10 new gas plants as the data center proposal has grown in scale to a $50 billion project requiring <a href=\"https://ieefa.org/resources/entergys-data-center-driven-natural-gas-buildout\">quadruple</a> the peak electricity demand of New Orleans.</p><p>“We can’t imagine the changes that are coming.”</p><p>It’s emblematic of the changes taking place this year as generative AI drives the construction of massive data centers across the US. Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve. After struggling to reconcile their own climate commitments with their AI ambitions, these tech giants are throwing money at whatever sources of power they can secure, becoming a driving force behind renewable projects and the resurgence of nuclear energy while simultaneously deepening America’s reliance on fossil fuels. Some data center developers are resorting to generating on-site power, creating a kind of shadow grid built purely to serve AI data centers.</p><p>Tech companies are essentially energy companies now, says David Brown, director of Global Integrated Energy Research at Wood Mackenzie. “They’re not just buyers of power anymore.”</p><p>Tech companies have wielded influence on the energy landscape for a long time because they use so much of it. Since fighting climate change became more fashionable around the start of the decade, Meta, Google, Amazon, Microsoft, and other companies made pledges to reach net zero or net negative carbon emissions. To do so, they became some of the <a href=\"https://www.theverge.com/2022/2/1/22912183/big-tech-record-clean-energy-purchases-2021\">biggest corporate purchasers of renewable energy</a>.</p><p>The tech industry has also funded efforts to develop new nuclear technologies in recent years. But next-generation nuclear reactors — designed to be smaller and modular to make them cheaper to build — are likely still <a href=\"https://www.theverge.com/science/889768/bill-gates-terrapower-nuclear-wyoming-reactor\">years away</a> from being commercially viable.</p><p>In the meantime, tech companies are resurrecting shuttered reactors or expanding existing ones. Google announced its <a href=\"https://www.prnewswire.com/news-releases/nextera-energy-and-google-announce-new-collaboration-to-accelerate-nuclear-energy-deployment-in-the-us-302595786.html\">plan</a> in 2025 to revive a nuclear power plant that shut down in 2020 after it was damaged by a storm, for instance. This year, the company said it would work with nuclear power plant operator Constellation Energy to <a href=\"https://www.theverge.com/science/1006082/google-nuclear-energy-power-purchase-agreement-constellation\">modernize 11 reactors</a> at six sites in Illinois, Pennsylvania, and New Jersey. They expect upgrades at each site to collectively lead to 890 megawatts of additional nuclear capacity over the next five years. That’s about how much electricity one large new nuclear reactor or three small modular reactors might produce, the companies say.</p><p>Brown points to Google’s <a href=\"https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx\">acquisition of Intersect</a>, a company that develops energy infrastructure for data centers, as a <a href=\"https://www.latitudemedia.com/news/googles-intersect-deal-is-much-more-than-a-green-power-play/?nab=1\">significant turning point</a> in tech companies becoming energy producers. Google and Intersect first announced a <a href=\"https://www.theverge.com/2024/12/10/24317888/googles-data-center-solar-wind-renewable-energy-intersect-partnership\">partnership</a> in 2024 to develop industrial parks across the US. Intersect would develop, own, and operate clean energy projects co-located with Google data centers. With its acquisition, Google is cutting out the middle man to own and operate the energy infrastructure itself.</p><p>“They own a developer now … They have construction risk in their portfolio. They have fuel and technology risk. So they face a lot of the same [financial] risk that an energy company faces at this point,” Brown says.</p><p>Intersect generates power for data centers “<a href=\"https://bipartisanpolicy.org/explainer/why-data-centers-are-going-behind-the-meter/\">behind the meter</a>,” hooking up directly to facilities rather than sending electrons to the power grid first. It’s another major shift taking place in the US — data center developers are building up a veritable shadow grid of new energy infrastructure built solely to serve themselves.</p><p>Generating power on site is a strategy the industry says it’s taking to avoid putting too much stress on power grids already strained by data centers’ electricity demand. The Data Center Coalition recently <a href=\"https://www.theverge.com/news/1052007/data-center-coalition-standards\">set standards</a> requiring its members to “build, bring, or buy” its own power. The trade group includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave, and other companies that build or lease space in data centers.</p><p>Building behind the meter also allows developers to avoid yearslong wait times to connect to electricity grids. It can take up to seven years to connect a new electricity generation project to the grid in the US. And it might take more than <a href=\"https://www.woodmac.com/blogs/the-edge/speed-to-power-solutions-us-data-centres-challenges/\">four years at best to connect a data center to a power grid</a> in <a href=\"https://www.theverge.com/cs/features/975597/loudoun-county-virginia-data-center-backlash\">Virginia</a>, where many of these facilities are concentrated.</p><p>A recent <a href=\"https://environmentalintegrity.org/wp-content/uploads/2026/12/EIP_Data_Center_Power_Plants_Update-12.16.26.pdf?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=newsletter_axiosgenerate&amp;stream=top&amp;lctg=67a4ee1ec28627c2fe021180\">report</a> by advocacy group Environmental Integrity Project (EIP) identified a total of 130 proposals to build behind-the-meter gas power plants dedicated to data centers in the US in November. That was 76 percent more than were in the pipeline in April. Those 130 gas plants would have the capacity to generate enough electricity to supply more than all the homes in the US over a year, according to EIP — a massive build-out considering behind-the-meter projects have historically made up just a <a href=\"https://www.woodmac.com/press-releases/permitting-reform-is-likely-move-for-democratic-controlled-us-congress/\">small portion</a> of US gas demand.</p><p>In their rush to get online, some data center developers are going off-grid in a more makeshift way. SpaceX boasts that it built its AI training supercomputer, Colossus, in just 122 days in Memphis, Tennessee. “We were told it would take 24 months. We ran the project ourselves, questioned every requirement, removed what wasn’t needed, and finished in four,” SpaceX says on its Colossus <a href=\"https://spacexsi.com/colossus\">webpage</a>.</p><p>The company installed dozens of gas turbines itself — <a href=\"https://www.theverge.com/exclusive/770650/data-center-ai-naacp-guiding-principles\">triggering legal challenges</a> over allegations the company violated the Clean Air Act by running the turbines without proper permits. In April, the <a href=\"https://naacp.org/articles/naacp-sues-xai-illegal-pollution-data-center-power-plant\">NAACP sued the company on similar allegations</a> at its second Colossus data center used to train Grok. A <a href=\"https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208\">study</a> by MIT researchers published in December found that gas turbines used to power Colossus 2 generated plumes of smog-forming NOx emissions <a href=\"https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208\">large enough to be detected by satellite</a>, marking the first time scientists observed data center emissions from space.</p><p><a href=\"https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html\">Emissions spiked</a> after the data center started running on trailer-mounted turbines — many of them without pollution controls — as a way to get up and running quickly. The NAACP alleges that altogether, the turbines make the facility one of the largest industrial sources of NOx pollution in greater Memphis — posing health risks to nearby homes and schools.</p><p>This isn’t the type of gas generation on which much of the US power sector relies. Instead, AI companies are using <a href=\"https://www.wired.com/story/real-reason-data-center-gas-power-plants-are-so-dirty/\">turbines</a> and even <a href=\"https://www.nytimes.com/2026/11/03/climate/jet-engines-ai-data-center-generators-boneyard.html\">repurposed jet engines</a> that can ramp up and ramp down quickly to meet fluctuations in electricity consumption, and that are easier to secure than more efficient turbines. It’s useful for training AI models when the energy consumption of GPUs spikes and falls faster than other sources can keep up with. But it’s a higher-polluting gas technology because it’s less efficient than what is used by most utility-scale US power plants, which combine both a gas turbine and a steam turbine to make use of waste heat.</p><p>Thanks in large part to power-hungry chatbots and AI agents, many companies are backtracking on their climate commitments. <a href=\"https://thehill.com/policy/energy-environment/6233687-meta-reconsiders-net-zero-goal/\">Meta said in November that it’s “re-evaluating” its timeline</a> to reach net zero emissions as it prioritizes AI. The company reported a 45 percent year-over-year increase in climate pollution. <a href=\"https://www.esgdive.com/news/googles-emissions-continue-to-climb-due-to-ai-buildout/824373/\">Google</a>, <a href=\"https://thehill.com/policy/technology/5966327-microsoft-emissions-jump-ai-data/\">Microsoft</a>, and <a href=\"https://www.esgdive.com/news/amazon-2025-emissions-jump-as-ai-brings-momentum-and-complexity-report/825667/\">Amazon</a> have also reported increases in their carbon emissions.</p><p>If AI keeps running on gas, pollution will come roaring back</p><p>Beyond tech companies’ carbon footprints, environmental advocates are concerned that as energy companies build out more gas infrastructure, they further entrench fossil fuel dependence after years of renewables gaining traction.</p><p>The pipeline for energy projects in the US for new fossil fuel infrastructure climbed from just 5 percent of all new capacity in 2024 to 30 percent by the second quarter of 2026, according to an <a href=\"https://www.edf.org/media/report-us-power-pipeline-shifts-toward-more-costly-polluting-fossil-fuels-clean-energy-faces\">analysis</a> by the Environmental Defense Fund, using data from the US Energy Information Administration. Fossil fuels could make up as much as 70 percent of new power capacity coming online in 2030, which hasn’t been the case since the early 2010s.</p><p>Even in the nation’s top gas-producing state, Texas, data center pollution is becoming a big problem. The state also has the <a href=\"https://www.jll.com/en-us/insights/market-dynamics/north-america-data-centers\">most new data center capacity in the pipeline</a> in the US. If all the planned projects plug into the power grid, that could <a href=\"https://www.theverge.com/ai-artificial-intelligence/1015958/data-center-pollution-rising-report\">create enough pollution to wipe out two decades of air quality gains</a> over just the next five years, according to a <a href=\"https://harcresearch.org/research/texas-data-center-air-quality/\">report</a> published in October by the Houston Advanced Research Center. If AI keeps running on gas, pollution will come roaring back.</p><p><a href=\"https://www.eesi.org/articles/view/data-center-power-demands-are-contributing-to-higher-energy-bills\">Higher electricity costs</a> have become another painful <a href=\"https://www.psu.edu/news/research/story/ask-expert-are-data-centers-driving-my-electricity-bills\">side effect</a> of the rush to build new energy infrastructure. Because of outdated policies on how they’re allowed to allocate costs, utilities typically spread the cost of building that new infrastructure among other consumers even when they’re primarily scrambling to serve data centers.</p><p>Data centers only paid for about 38 percent, on average, of the infrastructure costs they incited across four major power grids in the US, Cornell researchers found in a <a href=\"https://news.cornell.edu/stories/2026/11/data-centers-need-power-lower-income-rural-residents-pay-price\">study</a> published in the journal <em>Nature Energy</em> in November. That means the data center industry only paid for about $3.12 billion of the $8.25 billion needed to meet their demand in 2025. Data centers increased wholesale electricity costs, saddling rural and lower-income residents with proportionally higher utility bills as a result, researchers found.</p><p>“So in the end, households are subsidizing the data center sector,” Fengqi You, one of the authors of the study and a professor in energy systems engineering in the Cornell Duffield College of Engineering, tells <em>The Verge</em>. “We do need a better, more fair cost allocation mechanism. We need to make the data center pay for the energy infrastructure they are responsible for, because right now they are not.”</p><p>We might start to see that change next year.</p><p>Households are subsidizing the data center sector</p><p>Facing higher bills — as well as the pollution, noise, and other nuisances — <a href=\"https://www.theverge.com/policy/1026365/data-centers-midterms-results\">voters united in their opposition to data centers</a> during the midterm elections. Dozens of ballot measures restricting data center development passed. In the wake of the midterms, bipartisan lawmakers also managed to pass a <a href=\"https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers\">permitting reform bill</a> that mandates that data centers pay more for infrastructure costs (even as it makes it easier for developers to build these facilities in the first place). California’s new laws requiring data centers to share more information about their energy use also go into effect in 2027.</p><p>The sea change <a href=\"https://www.theverge.com/ai-artificial-intelligence/1018676/data-center-midterm-election-energy-water-texas\">against data centers was huge in Texas</a>, where incoming Democratic Gov. Gina Hinojosa campaigned on a data center moratorium.</p><p>Consumer advocacy group Public Citizen started meeting with groups concerned about data centers in Texas about a year ago. “The number of these communities and the amount of people that show up to these meetings, and the number of facilities that they are fighting — it was just unprecedented, unlike anything that we have seen,” Adrian Shelley, the group’s Texas director, tells <em>The Verge</em>. “The writing was on the wall.”</p><p>In reliably red rural Texas, the fight over data centers became a fight to preserve a way of life for communities where farmers have tended to the land for generations. “They have real community … and now they’re losing it” as data centers move in, Miriam Cobb, who cofounded the Texas Coalition Against Data Centers, told <em>The Verge</em> before election day.</p><p>A data center project is more than a data center, coalition members quickly found. It comes with new transmission lines cutting across properties, noisy gas turbines spewing soot, or even wind turbines and solar panels some see as eyesores in the rural landscape. The physical footprint of AI is rewiring America, one data center at a <span>time.<span></span></span></p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Justine Calma</span></span></span></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
+    "id": "x-hot-20261231-2138604506342629645",
+    "title": "交互式科普长文《How LLMs work》获热捧：从 Bigram 到 Transformer 全程可视化拆解",
+    "originalTitle": "今日阅读：《How LLMs work》",
+    "author": "@vikingmute (Viking)",
+    "summary": "开发者 Viking 推荐了一篇名为《How LLMs work》的交互式大模型原理长文，文章从最基础的 Bigram 语言模型讲起，用极小规模的数字逐步可视化推导出完整 Transformer 架构，单帖收藏数超过点赞数。",
+    "url": "https://x.com/vikingmute/status/2138604506342629645",
+    "source": "X",
+    "publishedAt": "2026-12-31T11:53:42.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "模型发布",
+      "开源生态"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "LLM原理",
+      "Transformer",
+      "交互式教程"
+    ],
+    "context": "高收藏率的底层原理资料，适合作为工程师或非算法背景读者快速建立 Transformer 直觉的参考材料。",
+    "contentHtml": "<p>这篇交互式教程主打「把黑盒算给读者看」：不堆砌抽象公式，而是从最简单的 Bigram 模型出发，用极小数值演示词向量、注意力权重到 Transformer 架构的每一步计算变化。</p>\n<p>该推荐在中文技术圈获得极高的收藏赞比（54 收藏 / 31 赞），说明尽管大模型应用迭代很快，清晰直观的底层原理交互资料依然稀缺。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@vikingmute（Viking） · 2026-12-31 19:53（北京时间）</p>\n<p>今日阅读：《How LLMs work》<br><br>https://t.co/So7autH9IT<br><br>非常好的讲 LLM 原理的文章，全程有交互式的例子，从最简单的 bigram 语言模型开始，逐步推到 Transformer 架构，用极小的数字把每一步都可视化出来。<br><br>不知道现在还有人看这种原理类文章的朋友没有，但是这篇写的通俗易懂，非常的不错，值得收藏好好看下。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/vikingmute/status/2138604506342629645\" target=\"_blank\" rel=\"noopener\">https://x.com/vikingmute/status/2138604506342629645</a> ｜ 互动数据：31 赞 / 0 转发 / 54 书签 / 1528 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138599815218856291",
+    "title": "路透：中国消费补贴热潮逐步退坡，内需提振难题仍待破解",
+    "originalTitle": "China's consumer subsidy boom fades, leaving demand problem unsolved https://t.co/gko14ofq8d",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社报道指出，此前由消费补贴政策拉动的购买热潮正在消退，如何在补贴退坡后持续激活居民内需，依然是 2027 年宏观政策面临的核心考题。",
+    "url": "https://x.com/Reuters/status/2138599815218856291",
+    "source": "X",
+    "publishedAt": "2026-12-31T11:35:03.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "政策与监管",
+      "A股与港股"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "中国宏观",
+      "消费补贴",
+      "内需政策"
+    ],
+    "context": "直接关系到 2027 年国内消费板块盈利预期以及财政与货币政策的加码节奏。",
+    "contentHtml": "<p>路透社年终宏观报道聚焦中国内需走势：以旧换新等消费补贴政策带来的阶段性脉冲正在减弱，终端消费动能回落。</p>\n<p>市场关注焦点正转向 2027 年是否会有更具持续性的居民增收、社保改善或新一轮财政刺激工具接棒，以解决结构性需求不足问题。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 19:35（北京时间）</p>\n<p>China's consumer subsidy boom fades, leaving demand problem unsolved https://t.co/gko14ofq8d</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138599815218856291\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138599815218856291</a> ｜ 互动数据：16 赞 / 0 转发 / 2 书签 / 29766 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138599548763390035",
+    "title": "日本至少 8 家银行将于 1 月 1 日关闭手机 App 或网银服务",
+    "originalTitle": "🇯🇵LATEST: At least 8 Japanese banks will have their app or online banking switched off on January 1.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 快讯称，受相关银行系统安全事件与维护影响，日本至少有 8 家银行将在 2027 年 1 月 1 日起关闭手机银行 App 或在线网银服务。",
+    "url": "https://x.com/BSCNews/status/2138599548763390035",
+    "source": "X",
+    "publishedAt": "2026-12-31T11:34:00.000Z",
+    "fetchedAt": "2026-12-31T13:03:49.875Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策与监管",
+      "宏观与央行",
+      "美股与海外"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "日本银行",
+      "网银停服",
+      "金融安全"
+    ],
+    "context": "多家银行同时在元旦停用线上渠道极为罕见，不仅影响日本本地跨年资金流转，也再次敲响传统金融系统网络安全的警钟。",
+    "contentHtml": "<p>跨年节点日本银行业突发大规模线上服务中断预警：至少 8 家银行的移动端 App 或网银系统将在 1 月 1 日停服。</p>\n<p>同日后续消息还指出，由 SBI Neo Banking System 运营的相关银行应用预计要到 1 月下旬才能恢复，凸显亚洲金融基础设施在网络攻击与系统韧性上的脆弱性。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-31 19:34（北京时间）</p>\n<p>🇯🇵LATEST: At least 8 Japanese banks will have their app or online banking switched off on January 1.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138599548763390035\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2138599548763390035</a> ｜ 互动数据：229 赞 / 0 转发 / 20 书签 / 12185 浏览</p>"
   },
   {
     "id": "x-hot-20261231-2138598297564782658",
@@ -7464,6 +7797,304 @@
     "contentHtml": "<p>博主 Max For AI 整理 Semafor 专访指出，OpenAI 硬件副总裁 Richard Ho 于 12 月 30 日公开表示，绝不排除 OpenAI 未来自己建晶圆厂的可能性，并直言要做到「Full Full Full Vertical」式的彻底垂直整合。</p>\n<p>这让人联想到 2024 年初 Sam Altman 提出的大规模建厂设想；不同的是，OpenAI 今年 6 月已经拿出首款自研推理芯片 Jalapeño（与博通联合设计、台积电代工，9 个月完成流片），如今在算力供应链上的野心正进一步向制造端延伸。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-31 08:03（北京时间）</p>\n<p>时隔2年，OpenAI高层再次表示未来会自建芯片工厂。<br><br>12月30日， @OpenAI  硬件副总裁Richard Ho在接受Semafor采访时，谈到了未来自己建晶圆厂的可能性。<br><br>他的原话是：“当然不会排除这种可能。你懂的，把垂直整合做到底，对吧？”<br><br>这里他一连用了三个Full，Full Full Full Vertical。<br><br>不知道大家还记不记得，2024年初，Sam Altman曾被曝试图筹集高达7万亿美元的资金，用于扩大全球芯片产能和建设AI基础设施，甚至向台积电提出了新建36座晶圆厂的设想。<br><br>当时台积电的高管们觉得这一想法实在是太荒谬了，以至于私下里给Sam Altman起了个外号，叫“播客老哥”（Podcasting Bro）🤣 <br><br>今年6月，OpenAI正式发布了自己的第一款推理芯片Jalapeño，由OpenAI和博通联合设计，台积电负责生产。从设计到流片仅用了9个月。<br><br>如今，OpenAI又开始惦记着自己建厂了。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2138425887095955686\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2138425887095955686</a> ｜ 互动数据：10 赞 / 0 转发 / 3 书签 / 1681 浏览</p>"
   },
   {
+    "id": "aihot-20261231-ndrc-policy-075a0075",
+    "title": "国家发改委印发《广州南沙深化粤港澳全面合作发展规划》",
+    "originalTitle": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
+    "summary": "国家发改委印发《广州南沙深化粤港澳全面合作发展规划》（发改区域〔2026〕1901号），就南沙深化与粤港澳全面合作作出规划部署。文件以部委政策通知形式正式对外公布，全文已通过发改委官网发布。",
+    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
+    "source": "国家发改委 · 政策通知",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T10:43:04.088Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策",
+      "宏观经济",
+      "市场政策",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "政府动态",
+      "粤港澳大湾区",
+      "南沙"
+    ],
+    "context": "南沙是粤港澳重大合作平台，国家级规划的出台对大湾区建设与区域政策走向具有指引意义。"
+  },
+  {
+    "id": "aihot-20261231-mof-news-9bc13bfa",
+    "title": "财政部会计司就发布《企业会计准则第30号——财务报表列报》相关配套文件答记者问",
+    "originalTitle": "财政部会计司有关负责人就发布《企业会计准则第30号——财务报表列报》相关配套文件答记者问",
+    "summary": "财政部会计司有关负责人就发布《企业会计准则第30号——财务报表列报》相关配套文件答记者问，就配套文件的相关安排作出说明。《企业会计准则第30号——财务报表列报》规范企业财务报表列报，配套文件的发布关系企业财务报告编制执行的落地。",
+    "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261230_4007689.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T10:43:04.088Z",
+    "score": 79,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "会计准则",
+      "财务报表列报",
+      "政策解读"
+    ],
+    "context": "财政部为会计准则发布配套文件并作出官方解读，涉及企业财务报表列报，是财会领域的重要政策动态。",
+    "contentHtml": "<p><span><span>2026年12月31日 来源：会计司</span></span>&nbsp;</p><p>　　<span>为更加有效服务经济社会高质量发展，促进提升企业会计信息质量，</span><span>配套</span><span>《企业会计准则第30号——财务报表列报》（财会〔2026〕</span><span>11</span><span>号，以下简称新列报准则）</span><span>落地实施，</span><span>近日，财政部</span><span>发布</span><span>《企业会计准则</span><span>解释第</span><span>21号</span><span>》（财会〔2026〕</span><span>21</span><span>号，以下简称</span><span>解释第</span><span>21号</span><span>）</span><span>、</span><span>《一般企业财务报表格式及编制说明》</span><span>（财会〔2026〕</span><span>22</span><span>号，以下简称</span><span>新</span><span>一般企业财务报表格式</span><span>）</span><span>、《金融企业财务报表格式及编制说明》</span><span>（财会〔2026〕</span><span>23</span><span>号，以下简称</span><span>新</span><span>金融企业财务报表格式</span><span>）</span><span>、《保险公司财务报表格式及编制说明》</span><span>（财会〔2026〕</span><span>24</span><span>号，以下简称</span><span>新</span><span>保险公司财务报表格式</span><span>）</span><span>、《企业会计准则</span><span>——</span><span>会计科目和主要账务处理》</span><span>（财会〔2026〕</span><span>25</span><span>号，以下简称</span><span>新</span><span>会计科目和主要账务处理</span><span>）</span><span>等新列报准则相关</span><span>配套文件</span><span>。财政部会计司有关负责人就</span><span>上述新列报准则</span><span>配套文件</span><span>相关问题回答了记者的提问。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新列报准则相关</span><span>配套文件</span><span>发布</span><span>的</span><span>背景是什么？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>2026年7月24日，财政部发布新列报准则，新列报准则发布后实务</span><span>界</span><span>普遍关注与新列报准则实施密切相关的财务报表格式、会计科目和账务处理以及新列报准则与其他准则衔接等问题。为保障新列报准则高质量落地实施，有必要发布新列报准则相关</span><span>配套文件</span><span>。</span>&nbsp;</p><p>　　<span>一是</span><span>满足实务</span><span>界</span><span>对</span><span>新</span><span>财务报表格式的迫切需求。新列报准则规定</span><span>，</span><span>企业利润表中计入当期损益的收入、费用、利得、损失各项目应当分类为经营、投资、筹资、所得税费用、终止经营五个类别（以下简称损益五分类），并对从事特定主要业务活动的企业规定了特殊的损益分类要求。新列报准则</span><span>引导企业聚焦主责主业、分清利润来源</span><span>，对利润表中当期损益的结构化呈现提出了新的更高要求，企业</span><span>希望就</span><span>执行新列报准则</span><span>时</span><span>如何编制</span><span>新的财务报表加强</span><span>指导。为此，有必要对</span><span>现行</span><span>企业财务报表格式和编制说明进行修订。</span>&nbsp;</p><p>　　<span>二是</span><span>满足实务</span><span>界</span><span>对</span><span>配套</span><span>会计科目和主要账务处理的现实需要。企业执行新列报准则</span><span>时</span><span>需要按照损益五分类的要求对损益类会计科目的核算内容进行细化拆分，以满足新的利润表列报要求。实务中</span><span>，</span><span>企业</span><span>对于</span><span>如何按照新列报准则要求对损益类会计科目进行明细或辅助核算</span><span>，</span><span>特别是</span><span>对于</span><span>涉及多个损益类别</span><span>的</span><span>会计科目如何</span><span>确定其</span><span>具体核算内容</span><span>对应</span><span>的损益类别</span><span>，以及</span><span>如何将会计科目与报表项目进行对应</span><span>等</span><span>，</span><span>希望出台</span><span>细化指导</span><span>规定</span><span>。为此，有必要对</span><span>现行</span><span>会计科目和主要账务处理进行修订。</span>&nbsp;</p><p>　　<span>三是</span><span>做好</span><span>其他准则</span><span>与</span><span>新列报准则衔接的内在要求。国际会计准则理事会（以下简称理事会）发布《国际财务报告准则第18号——财务报表的列示和披露》（以下简称IFRS18）</span><span>的</span><span>同时，对租赁</span><span>、</span><span>现金流量表</span><span>、</span><span>每股收益</span><span>、</span><span>中期财务报告等</span><span>国际准则</span><span>相关内容作出</span><span>了</span><span>同步修订。2026年6月，理事会</span><span>进一步</span><span>发布《对联营企业和合营企业投资的公允价值选择权的修订》，明确了对联营或合营企业投资可使用公允价值选择权的主体范围，以解决IFRS18首次执行相关问题。我部印发与IFRS18趋同的新列报准则后，</span><span>亦面临</span><span>其他准则</span><span>与</span><span>新列报准则</span><span>的</span><span>衔接问题。为此，有必要吸纳国际财务报告</span><span>会计</span><span>准则修订内容，对相关问题作出进一步解释</span><span>，以确保准则体系的内在一致性，便利企业顺畅实施新列报准则</span><span>。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新</span><span>列报准则</span><span>相关</span><span>配套文件</span><span>制定</span><span>主要经历了哪些过程？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>本次新</span><span>列报准则</span><span>相关</span><span>配套文件</span><span>制定</span><span>主要经历了研究起草、公开征求意见、文件发布等阶段。</span>&nbsp;</p><p>　　<span>一是</span><span>研究起草阶段。</span><span>2025年5月以来，</span><span>在起草新列报准则的同时，研究修订配套的新</span><span>财务报表</span><span>格式</span><span>，同步开展会计科目和主要账务处理修订研究工作，并密切跟踪国际财务报告</span><span>会计</span><span>准则修订进展，研究其他准则与新列报准则衔接的修订内容</span><span>。</span><span>在起草形成</span><span>新</span><span>财务报表格式及编制说明、</span><span>新</span><span>会计科目和主要账务处理、解释第</span><span>21号的</span><span>初稿后，就上述内容多次征求实务</span><span>界</span><span>专家意见，并专门</span><span>就</span><span>新</span><span>财务报表</span><span>格式</span><span>和会计科目的衔接事宜</span><span>选取相关企业开展模拟测试。</span>&nbsp;</p><p>　　<span>二是</span><span>征求意见阶段。结合专家反馈意见、模拟测试结果等情况，经过反复论证、修改完善后，形成了新利润表格式以及</span><span>新</span><span>会计科目和主要账务处理、解释第</span><span>21号的征求意见稿，并分别于2025年12月、2026年9月面向社会公开征求意见，同时致函定向征求有关中央部门和单位等意见。</span><span>征求意见稿</span><span>的发布受到了社会各界的广泛关注，</span><span>企业、会计师事务所</span><span>、有关监管机构、专家学者</span><span>等积极反馈意见。反馈意见总体认为新列报准则相关</span><span>配套文件</span><span>能够精准适配新列报准则实施需要、有效指导企业执行新列报准则，有利于进一步规范企业会计核算、统一财务报表列报，对于为经济高质量发展提供更加清晰、有用、</span><span>透明</span><span>的会计信息具有</span><span>重要</span><span>意义。</span>&nbsp;</p><p>　　<span>三是</span><span>文件发布阶段。</span><span>我们对反馈意见认真梳理、逐条分析，并充分吸收采纳，在多轮研讨、沟通协调的基础上，对公开征求意见稿进行了反复修改完善，履行发文程序后，于2026年12月正式印发</span><span>新</span><span>财务报表格式及编制说明、</span><span>新</span><span>会计科目和主要账务处理、解释第</span><span>21号。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新</span><span>列报准则</span><span>相关</span><span>配套文件</span><span>制定主要遵循了哪些原则</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>新列报准则相关</span><span>配套文件</span><span>制定</span><span>主要遵循了以下原则：</span>&nbsp;</p><p>　　<span>一是</span><span>坚持立足国情。</span><span>新</span><span>财务报表格式在</span><span>优化</span><span>损益分类的同时，充分</span><span>考虑了</span><span>我国会计实践</span><span>并与</span><span>有关监管需要</span><span>有机衔接。</span><span>例如，</span><span>新</span><span>利润表继承我国实务中长期以来普遍接受的利润表基本架构，</span><span>并</span><span>保留“税金及附加”、“销售费用”、“管理费用”、“研发费用”、“资产处置收益”、“利润总额”、“净利润”等原报表项目；为满足税收征管等需要，</span><span>在</span><span>附注中</span><span>增加</span><span>“其他经营类收益”、“其他投资类收益”、“其他筹资类收益”、“投资收益”、“终止经营净利润”等新报表项目的细化披露</span><span>要求</span><span>。</span><span>又如，</span><span>修订后的会计科目和主要账务处理充分考虑长期以来我国企业会计人员核算习惯，保留原有的会计科目和主要账务处理体系基本不变，不针对损益五分类</span><span>要求</span><span>专门设置一级会计科目，而是采用</span><span>设置明细科目或辅助核算</span><span>等方式</span><span>实现</span><span>损益五分类</span><span>的要求</span><span>，降低企业执行新列报准则</span><span>的</span><span>成本。</span>&nbsp;</p><p>　　<span>二是</span><span>注重系统思维。统筹考虑新列报准则、会计科目和主要账务处理、解释第21号、财务报表格式之间的联动关系，将准则、解释的原则性要求落实落细在会计科目和主要账务处理、财务报表格式及编制说明中，理顺明晰会计科目和主要账务处理与财务报表</span><span>项目</span><span>之间的衔接对应关系，将新列报准则</span><span>的</span><span>要求全方位体现在本次新列报准则相关</span><span>配套文件</span><span>中。</span><span>同时，</span><span>系统考虑新列报准则与其他相关准则之间的关系，首次探索通过解释</span><span>文件形式</span><span>“一揽子”解决新列报准则与其他相关准则之间的衔接问题，以更及时、全面</span><span>地对相关准则内容进行修订更新，保持准则体系的内在一致性</span><span>。</span>&nbsp;</p><p>　　<span>三是</span><span>强化实操应用。为满足不同类型企业的实务需要，</span><span>落实新列报准则有关</span><span>损益分类</span><span>要求</span><span>，</span><span>本次</span><span>同时</span><span>修订印发了</span><span>一般企业、金融企业、保险公司等不同类型企业的财务报表格式</span><span>，并</span><span>在一般企业财务报表格式中针对运营投资性房地产、对以成本法核算的子公司投资、投资特定金融资产等典型的特定主要业务活动类型提供报表项目列报调整说明。为便于财务报表使用者更好掌握会计科目和报表项目之间的对应关系，本次财务报表格式</span><span>编制说明</span><span>对所有报表项目如何填报、如何与会计科目对应，均作了详细说明</span><span>，为企业编制财务报表提供“一站式”指导</span><span>。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新</span><span>列报准则</span><span>相关配套文件的主要</span><span>修订</span><span>内容有哪些</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>配套</span><span>新列报准则的主要</span><span>修订</span><span>内容</span><span>包括</span><span>：</span>&nbsp;</p><p>　　<span>一是</span><span>新</span><span>财务报表格式及编制说明</span><span>。</span><span>新利润表格式</span><span>有机嵌入</span><span>当期损益</span><span>五分类原则</span><span>，在保留“利润总额”、“净利润”等合计项目基础上，拆分、合并原利润表“财务费用”、“</span><span>投资</span><span>收益”、“公允价值变动收益”、</span><span>“信用减值损失”、“资产减值损失”、</span><span>“营业外收入”、“营业外支出”等报表项目，</span><span>新增“经营利润”、“经营及投资利润”、“持续经营利润”</span><span>、“经营利润及以权益法核算的投资产生的收益”</span><span>等合计</span><span>或总计</span><span>项目，</span><span>并</span><span>特别说明</span><span>从事特定主要业务活动的企业特殊</span><span>调整列示的</span><span>报表项目</span><span>；明确要求对利润表“其他经营类收益”等项目进行附注披露。对于金融企业利润表，以同时将向客户提供融资和投资特定金融资产作为主要业务活动的金融企业为主线作出示例和说明，同时通过在相应报表项目中作特别说明的方式明确仅以向客户提供融资或仅以投资特定金融资产为主要业务活动的金融企业的特殊分类要求。新现金流量表格式</span><span>明确执行新列报准则并将</span><span>投资特定资产</span><span>或向客户提供融资作为主要业务活动的企业收到的股利、收到的利息、支付的利息</span><span>相关现金流量的列示原则和具体要求</span><span>。</span>&nbsp;</p><p>　　<span>二是</span><span>新</span><span>会计科目和主要账务处理</span><span>。按照新列报准则</span><span>规定</span><span>对</span><span>损益类</span><span>科目如何进行</span><span>五分类</span><span>作出逐项说明</span><span>，明确损益类科目下</span><span>“经营类损益”、“投资类损益”、“筹资类损益”、“所得税费用类损益”、“终止经营类损益”</span><span>的</span><span>明细或辅助核算规定。对于同一会计科目涉及多种不同损益分类的情形，结合该科目的具体核算内容分别列举归类；同时，针对将运营投资性房地产、向客户提供融资等作为主要业务活动的企业，说明相关科目的特殊损益分类情况。以“投资收益”科目账务处理为例，区分</span><span>企业是否将</span><span>投资特定金融资产、向客户提供融资、对以成本法核算的子公司投资作为主要业务活动，分别列举该科目下“经营类损益”、“投资类损益”、“筹资类损益”、“终止经营类损益”明细科目的核算内容。</span>&nbsp;</p><p>　　<span>三</span><span>是</span><span>解释第</span><span>21号</span><span>。</span><span>进一步</span><span>明确</span><span>《企业会计准则第</span><span>2号</span><span>——</span><span>长期股权投资</span><span>》</span><span>中允许以公允价值计量的长期股权投资</span><span>的主体范围</span><span>。明确</span><span>执行新列报准则的企业租赁负债的利息费用</span><span>在利润表中的列报原则</span><span>。明确执行新列报准则的企业在财务报表附注中披露按照间接法编制的经营活动现金流量时应当以利润表中的“经营利润”为调节起点</span><span>；明确</span><span>执行新列报准则的企业在编制现金流量表时股利、利息的列报原则</span><span>。明确</span><span>执行新列报准则的企业在编制中期财务报告时应当在财务报表附注中披露符合要求的管理层业绩指标</span><span>。</span><span>明确执行新列报准则的企业持续经营</span><span>及</span><span>终止经营</span><span>的基本每股收益和稀释每股收益的列示和披露要求</span><span>，并明确</span><span>企业可以在附注中披露额外每股业绩指标</span><span>。</span>&nbsp;</p><p>　　<span>除上述与新列报准则相关的内容外，本次发布的配套文件中还根据有关法律法规的变化及实务发展需要等对有关内容进行了修订。</span><span>在新</span><span>财务报表格式及编制说明</span><span>中</span><span>，</span><span>对资产负债表、所有者权益变动表以及对未执行新列报准则的企业利润表格式进行了局部修订，主要包括：</span><span>在</span><span>资产负债表中新增数据资源相关报表项目；在所有者权益变动表中新增资本公积弥补亏损、专项储备及一般风险准备相关报表项目；在未执行新列报准则的企业利润表中将投资收益和公允价值变动损益合并在“投资收益”项目列示，并增加了相关附注披露要求；在一般企业利润表中新增“利息收入”项目等。</span><span>在新</span><span>会计科目和主要账务处理</span><span>中，</span><span>对部分会计科目核算内容进行了更新和完善，主要包括：</span><span>将投资性房地产</span><span>、</span><span>抵债资产的处置损益</span><span>由原在</span><span>其他业务收支</span><span>、</span><span>营业外收支</span><span>核算统一调整至“</span><span>资产处置损益</span><span>”科目核算</span><span>；</span><span>增设“开发支出”、“研发费用”等科目；明确</span><span>合同资产的减值损失</span><span>在“</span><span>信用减值损失</span><span>”科目核算；将一般企业原分散在“财务费用”、“投资收益”等科目核算的各项利息收入统一调整至</span><span>“利息收入”</span><span>科目核算等</span><span>。</span><span>在</span><span>解释第</span><span>21号</span><span>中，</span><span>对</span><span>公积金弥补亏损、专项储备、</span><span>商品经纪商或交易商为交易目的持有的大宗商品、</span><span>权益法下购买利得等实务界普遍关心问题的会计处理进行了规范。</span>&nbsp;</p><p>　<b>　<span>问：新列报准则</span><span>相关配套文件</span><span>的实施步骤和施行时间是如何安排的？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>为保障新列报准则平稳落地，</span><span>新列报准则</span><span>采用分步实施、允许提前实施的安排</span><span>。</span><span>对于本次发布的</span><span>新列报准则</span><span>配套文件中与新列报准则</span><span>相关</span><span>的内容，</span><span>实施步骤和施行时间与企业执行新列报准则的时间保持一致，即企业应当在执行新列报准则的同时，执行本次发布的新列报准则</span><span>配套文件中与新列报准则相关的内容。</span>&nbsp;</p><p>　　<span>对于新一般企业、金融企业和保险公司财务报表格式中与新列报准则无关的其他内容，考虑到该部分修订主要根据有关法律法规变化进行更新，调整内容较少，为保持会计处理的一致性，该部分内容自</span><span>2027年1月1日起施行。</span><span>对于新会计科目和主要账务处理中与新列报准则无关的内容，</span><span>考虑到该部分修订内容主要是整合近年来新发布或修订的会计准则应用指南中已明确的科目，以及适配法律法规更新、新经济新业态发展和实务需要而作的调整、细化和丰富，大部分内容企业在实务中已在执行，实质性修订内容较少且适用范围有限，对企业财务系统和账务处理的影响较小，</span><span>该部分内容自</span><span>2027年1月1日起施行</span><span>。对于解释第</span><span>21号中</span><span>与新列报准则无关的内容，将于</span><span>2027年1月1日起施行，考虑到实务中部分企业已经存在相关业务，允许企业自解释发布年度提前执行</span><span>。</span>&nbsp;</p><p>　　<b><span>问：</span><span>企业等相关单位应当如何贯彻落实新</span><span>列报准则</span><span>相关配套文件</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>新列报准则实施在即，企业等相关单位要认真学习新列报准则及相关</span><span>配套文件要求</span><span>，积极采取有效措施，扎实做好新列报准则及相关</span><span>配套文件</span><span>落地实施工作。</span>&nbsp;</p><p>　　<span>相关企业要以本次新列报准则修订和相关</span><span>配套文件</span><span>发布为契机，建立健全新列报准则下企业会计信息治理架构，及时完善企业会计信息系统，有效适配新列报准则下损益五分类要求；要提早谋划并对接新列报准则及其相关</span><span>配套文件</span><span>的新要求，结合业务实际合理判断新列报准则下特定主要业务活动，对损益类会计科目采用明细或辅助核算等方式，做好会计确认计量和列示披露的有效衔接，夯实新列报准则落地根基。</span>&nbsp;</p><p>　　<span>会计师事务所要切实发挥审计鉴证作用，护航新列报准则落地。相关</span><span>部门</span><span>要加强与财政部门的沟通联动，推动做好相关监管政策与新列报准则实施的配套协调。</span>&nbsp;</p><p>　　<b><span>问：</span><span>财政部下一步还将采取哪些措施持续保障新列报准则及其配套文件的实施</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>我们将把新列报准则及其</span><span>配套文件</span><span>落地实施作为当前和未来一段时间的一项会计管理重点工作，</span><span>持续</span><span>做好实施保障：</span>&nbsp;</p><p>　　<span>一是</span><span>编写新列报准则应用指南。对新列报准则相关内容作进一步阐释说明和示例指引，将重难点问题讲深讲透，为企业执行新列报准则提供系统、细化、一致的操作指引，减少实施偏差，增强会计信息可比性。</span>&nbsp;</p><p>　　<span>二是</span><span>修订</span><span>合并财务报表格式。密切跟踪新列报准则在首批实施企业中的执行情况和存在问题，结合实务需要，在一般企业、金融企业</span><span>、保险公司</span><span>等财务报表格式基础上，研究</span><span>修订</span><span>合并财务报表格式。</span>&nbsp;</p><p>　　<span>三</span><span>是</span><span>加强宣传</span><span>培训。</span><span>充分利用</span><span>全国会计人员统一服务管理</span><span>、三家国家会计学院等平台，</span><span>以及</span><span>中注协、各地财政</span><span>部门</span><span>等</span><span>系统</span><span>培训，点面结合、线上线下开展培训，</span><span>指导各方</span><span>学习、理解、执行新列报准则及其相关</span><span>配套文件</span><span>。</span>&nbsp;</p><p>　　<span>四</span><span>是</span><span>强化</span><span>实务</span><span>指导。</span><span>充分利用企业会计准则闭环工作机制</span><span>，多方收集新列报准则</span><span>及其</span><span>配套文件</span><span>执行过程中的新情况新问题，</span><span>以应用案例、实施问答等多种形式，</span><span>及时加强</span><span>准则实施</span><span>指导。</span>&nbsp;</p>"
+  },
+  {
+    "id": "aihot-20261231-mof-news-b9c7d227",
+    "title": "财政部公布2027年第一季度国债发行安排",
+    "originalTitle": "2027年第一季度国债发行有关安排公布",
+    "summary": "财政部公布2027年第一季度国债发行有关安排，对下一季度国债发行计划作出部署。该安排为市场机构提供一季度政府债券供给节奏的官方参考。",
+    "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261231_4007782.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T10:43:04.088Z",
+    "score": 62,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "市场政策",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "财政部",
+      "国债",
+      "发行安排",
+      "债券市场"
+    ],
+    "context": "季度国债发行安排直接关系政府债券供给节奏与资金面变化，是债券市场的重要前瞻信息。",
+    "contentHtml": "<p><span><span>财办债〔</span>2026<span>〕</span></span><span><span>279号</span></span>&nbsp;</p><p><span><span>记账式国债承销团成员、储蓄国债承销团成员，中央国债登记结算有限责任公司、中国证券登记结算有限责任公司、中国外汇交易中心、上海证券交易所、深圳证券交易所、北京证券交易所</span></span><span>：</span><span></span>&nbsp;</p><p>　　<span>现公布</span><span><span>20</span></span><span><span>27</span></span><span>年</span><span>第一</span><span>季度</span><span>关键期限国债、超长期一般国债、短期国债、储蓄国债</span><span>发行有关安排</span><span>（见附件）。执行中如有变动，以届时国债发行文件为准。</span><span></span>&nbsp;</p><p>　　附件：<span>202</span><span>7</span>年第一季度国债发行有关安排&nbsp;</p><p>　　财政部办公厅</p><p>　　<span>&nbsp;</span><span>&nbsp;</span><span>2026</span><span>年</span><span><span>12</span></span><span>月</span><span>31</span><span>日</span></p><p>相关文章:</p><ul>\n    \n</ul><p><span>发布日期:&nbsp;&nbsp;2026年12月31日</span>\n</p>"
+  },
+  {
+    "id": "aihot-20261231-mof-news-0126e5e5",
+    "title": "国务院关税税则委员会公告调整对原产于加拿大部分进口商品的加征关税措施",
+    "originalTitle": "国务院关税税则委员会发布公告调整对原产于加拿大的部分进口商品加征关税措施",
+    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。此次为对既有对加加征关税安排的调整，具体商品范围与税率以官方公告为准。相关进出口企业与贸易市场需关注落地细节。",
+    "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261231_4007737.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T06:16:36.920Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "关税政策",
+      "中加贸易",
+      "国务院关税税则委员会",
+      "部委公告"
+    ],
+    "context": "对加关税措施调整直接关系中加双边贸易成本与相关进口行业安排，属部委级关键政策动态。",
+    "contentHtml": "<p>2026年12月31日 来源：国务院关税税则委员会办公室</p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，国务院关税税则委员会发布公告，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施，继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。&nbsp;</p><p>　　本次中加调整双边加征关税措施，有利于进一步深化中加经贸合作，更好实现互利共赢。&nbsp;</p>"
+  },
+  {
+    "id": "aihot-20261231-mof-news-0f776cd8",
+    "title": "国务院关税税则委员会公告：调整对原产于加拿大的部分进口商品加征关税措施",
+    "originalTitle": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
+    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。公告已通过财政部网站正式发布，涉及的进口商品范围与具体税率以公告全文为准。",
+    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:16:08.952Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "关税调整",
+      "国务院关税税则委员会",
+      "中加贸易"
+    ],
+    "context": "对加关税措施调整属官方贸易政策动向，直接影响相关自加拿大进口商品的通关成本与中加经贸往来。",
+    "contentHtml": "<p><b>税委会公告2026年第9号</b></p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施。有关事项如下：</p><p>　　一、继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，具体商品范围见附件1。</p><p>　　二、不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税，具体商品范围见附件2。</p><p>　　附件：1.调整加征关税措施商品清单一</p><p>　　2.调整加征关税措施商品清单二</p><p>国务院关税税则委员会</p><p>2026年12月31日</p>"
+  },
+  {
+    "id": "aihot-20261231-stats-gov-cn-6a4fdf0b",
+    "title": "国家统计局发布2025年全国专利密集型产业增加值数据公告",
+    "originalTitle": "2025年全国专利密集型产业增加值数据公告",
+    "summary": "国家统计局发布2025年全国专利密集型产业增加值数据公告，公布该年度全国专利密集型产业增加值的官方统计结果。该数据为按年度发布的权威宏观经济核算，可用于跟踪专利密集型产业的规模变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 66,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "专利密集型产业",
+      "宏观数据"
+    ],
+    "context": "专利密集型产业增加值是国家统计局年度核算的官方指标，是观察创新相关经济体量的权威依据。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
+  },
+  {
+    "id": "aihot-20261231-stats-gov-cn-3c240186",
+    "title": "国家统计局发布2025年全国体育产业总规模与增加值数据公告",
+    "originalTitle": "2025年全国体育产业总规模与增加值数据公告",
+    "summary": "国家统计局发布2025年全国体育产业总规模与增加值数据公告，公布2025年度全国体育产业总规模与增加值两项核心统计指标。这是体育产业规模的年度权威官方数据，可用于跟踪体育产业发展与增长态势。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "金融与政策",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "体育产业",
+      "国家统计局",
+      "宏观经济"
+    ],
+    "context": "体育产业年度统计公告按年发布，是衡量体育经济规模与增速的官方基准数据。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p>"
+  },
+  {
+    "id": "aihot-20261231-stats-gov-cn-ef206536",
+    "title": "国家统计局发布2026年12月中国采购经理指数运行情况",
+    "originalTitle": "2026年12月中国采购经理指数运行情况",
+    "summary": "国家统计局于2026年12月31日发布2026年12月中国采购经理指数（PMI）运行情况，披露当月PMI官方数据。该数据为观察当月经济景气变化的权威月度指标。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 68,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "PMI",
+      "宏观数据",
+      "国家统计局"
+    ],
+    "context": "PMI是宏观经济的先行指标，每月官方发布受到市场与政策面的高度关注。",
+    "contentHtml": "<p><span>国家统计局服务业调查中心</span></p><p><span>中国物流与采购联合会</span></p><p><span>　　一、中国制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，制造业采购经理指数（</span><span>PMI</span><span>）为</span><span>49.5%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，制造业景气水平略有回升。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482121224_ORIGIN.png\" width=\"554\" height=\"349\" alt=\"\"></p><p><span>　　从企业规模看，大型企业</span><span>PMI</span><span>为</span><span>50.8%</span><span>，比上月上升</span><span>1.2</span><span>个百分点，高于临界点；中、小型企业</span><span>PMI</span><span>分别为</span><span>48.1%</span><span>和</span><span>47.0%</span><span>，比上月下降</span><span>1.7</span><span>个和</span><span>0.8</span><span>个百分点，低于临界点。</span></p><p><span>　　从分类指数看，构成制造业</span><span>PMI</span><span>的</span><span>5</span><span>个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。</span></p><p><span>　　生产指数为</span><span>51.2%</span><span>，比上月上升</span><span>0.7</span><span>个百分点，表明制造业生产保持扩张。</span></p><p><span>　　新订单指数为</span><span>49.3%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业市场需求景气水平有所回落。</span></p><p><span>　　原材料库存指数为</span><span>47.6%</span><span>，比上月下降</span><span>0.2</span><span>个百分点，表明制造业企业主要原材料库存量继续减少。</span></p><p><span>　　从业人员指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业企业用工景气度略有下降。</span></p><p><span>　　供应商配送时间指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，表明制造业原材料供应商交货时间继续加快。</span></p><p><span>表</span><span>1 </span><span>中国制造业</span><span>PMI</span><span>及构成指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n</td>\n<td rowspan=\"2\">\n<p><span>PMI</span></p></td>\n<td colspan=\"5\">\n</td></tr>\n<tr>\n<td>\n<p><span>生产</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>原材料</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>供应商</span></p>\n<p><span>配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.8</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>47.4</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.6</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr></tbody></table><p><span>　　</span><span>点击下载：</span><span><a href=\"https://www.stats.gov.cn/sj/zxfb/202612/P020261231312483223950.xls\" title=\"相关数据表\">相关数据表</a></span></p><p><span>表</span><span>2 </span><span>中国制造业</span><span>PMI</span><span>其他相关指标情况（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"9\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>进口</span></p></td>\n<td>\n<p><span>采购量</span></p></td>\n<td>\n<p><span>主要原材料购进价格</span></p></td>\n<td>\n<p><span>出厂</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>产成品</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>在手</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>生产经营</span></p>\n<p><span>活动预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>53.1</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>56.1</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>54.8</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>44.0</span></p></td>\n<td>\n<p><span>53.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>63.9</span></p></td>\n<td>\n<p><span>55.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>63.7</span></p></td>\n<td>\n<p><span>55.1</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>46.2</span></p></td>\n<td>\n<p><span>54.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>60.5</span></p></td>\n<td>\n<p><span>51.9</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>53.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>54.2</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>54.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>53.2</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>56.6</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>51.0</span></p></td>\n<td>\n<p><span>60.8</span></p></td>\n<td>\n<p><span>54.0</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>56.8</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>53.1</span></p></td></tr></tbody></table><p><span>　　二、中国非制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，非制造业商务活动指数为</span><span>50.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，升至临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482364766_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　分行业看，建筑业商务活动指数为</span><span>48.8%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业商务活动指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。从服务业行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于</span><span>55.0%</span><span>以上较高景气区间；零售、餐饮、房地产等行业商务活动指数均低于临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482539563_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482694494_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　新订单指数为</span><span>45.6%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业市场需求景气度略有回落。分行业看，建筑业新订单指数为</span><span>41.9%</span><span>，比上月下降</span><span>3.6</span><span>个百分点；服务业新订单指数为</span><span>46.3%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。</span></p><p><span>　　投入品价格指数为</span><span>48.3%</span><span>，比上月下降</span><span>0.8</span><span>个百分点，表明非制造业企业用于经营活动的投入品价格总体水平继续下降。分行业看，建筑业投入品价格指数为</span><span>43.0%</span><span>，比上月下降</span><span>5.5</span><span>个百分点；服务业投入品价格指数为</span><span>49.2%</span><span>，与上月持平。</span></p><p><span>　　销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，表明非制造业企业销售价格总体水平降幅收窄。分行业看，建筑业销售价格指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.2</span><span>个百分点；服务业销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.4</span><span>个百分点。</span></p><p><span>　　从业人员指数为</span><span>45.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业企业用工景气水平略有下降。分行业看，建筑业从业人员指数为</span><span>42.7%</span><span>，比上月上升</span><span>0.9</span><span>个百分点；服务业从业人员指数为</span><span>46.3%</span><span>，比上月下降</span><span>0.2</span><span>个百分点。</span></p><p><span>　　业务活动预期指数为</span><span>54.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，仍高于临界点，表明非制造业企业对市场发展预期总体稳定。分行业看，建筑业业务活动预期指数为</span><span>53.5%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业业务活动预期指数为</span><span>54.9%</span><span>，与上月持平。</span></p><p><span>表</span><span>3 </span><span>中国非制造业主要分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>商务活动</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>投入品</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>销售价格</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>业务活动</span></p>\n<p><span>预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.3</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>54.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>44.3</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.2</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>55.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>52.5</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>45.9</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr></tbody></table><p><span>表</span><span>4 </span><span>中国非制造业其他分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"5\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口订单</span></p></td>\n<td>\n<p><span>在手订单</span></p></td>\n<td>\n<p><span>存货</span></p></td>\n<td>\n<p><span>供应商配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>46.9</span></p></td>\n<td>\n<p><span>42.5</span></p></td>\n<td>\n<p><span>44.8</span></p></td>\n<td>\n<p><span>51.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>42.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>43.2</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>51.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>42.4</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>44.2</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.3</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>42.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>50.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.4</span></p></td>\n<td>\n<p><span>44.9</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr></tbody></table><p><span>　　三、中国综合</span><span>PMI</span><span>产出指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，综合</span><span>PMI</span><span>产出指数为</span><span>50.4%</span><span>，比上月上升</span><span>0.4</span><span>个百分点，表明我国企业生产经营活动总体较上月扩张。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482896366_ORIGIN.png\" width=\"554\" height=\"345\" alt=\"\"></p><p><span>　　附注</span></p><p><span>　　</span><span>1.</span><span>主要指标解释</span></p><p><span>　　采购经理指数（</span><span>PMI</span><span>），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。综合</span><span>PMI</span><span>产出指数是</span><span>PMI</span><span>指标体系中反映当期全行业（制造业和非制造业）产出变化情况的综合指数。</span><span>PMI</span><span>高于</span><span>50%</span><span>时，反映经济总体较上月扩张；低于</span><span>50%</span><span>，则反映经济总体较上月收缩。</span></p><p><span>　　</span><span>2.</span><span>调查范围</span></p><p><span>　　涉及《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中制造业的</span><span>31</span><span>个行业大类，</span><span>3200</span><span>家调查样本；非制造业的</span><span>43</span><span>个行业大类，</span><span>4300</span><span>家调查样本。</span></p><p><span>　　</span><span>3.</span><span>调查方法</span></p><p><span>　　采购经理调查采用</span><span>PPS</span><span>（</span><span>Probability Proportional to Size</span><span>）抽样方法，以制造业或非制造业行业大类为层，行业样本量按其增加值占全部制造业或非制造业增加值的比重分配，层内样本使用与企业主营业务收入成比例的概率抽取。</span></p><p><span>　　本调查由国家统计局直属调查队具体组织实施，利用国家统计联网直报系统对企业采购经理进行月度问卷调查。</span></p><p><span>　　</span><span>4.</span><span>计算方法</span></p><p><span>　　（</span><span>1</span><span>）分类指数的计算方法。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等</span><span>13</span><span>个分类指数。非制造业采购经理调查指标体系包括商务活动、新订单、新出口订单、在手订单、存货、投入品价格、销售价格、从业人员、供应商配送时间、业务活动预期等</span><span>10</span><span>个分类指数。分类指数采用扩散指数计算方法，即正向回答的企业个数百分比加上回答不变的百分比的一半。由于非制造业没有合成指数，国际上通常用商务活动指数反映非制造业经济发展的总体变化情况。</span></p><p><span>　　（</span><span>2</span><span>）制造业</span><span>PMI</span><span>指数的计算方法。制造业</span><span>PMI</span><span>是由</span><span>5</span><span>个扩散指数（分类指数）加权计算而成。</span><span>5</span><span>个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为</span><span>30%</span><span>；生产指数，权数为</span><span>25%</span><span>；从业人员指数，权数为</span><span>20%</span><span>；供应商配送时间指数，权数为</span><span>15%</span><span>；原材料库存指数，权数为</span><span>10%</span><span>。其中，供应商配送时间指数为逆指数，在合成制造业</span><span>PMI</span><span>指数时进行反向运算。</span></p><p><span>　　（</span><span>3</span><span>）综合</span><span>PMI</span><span>产出指数的计算方法。综合</span><span>PMI</span><span>产出指数由制造业生产指数与非制造业商务活动指数加权求和而成，权数分别为制造业和非制造业占</span><span>GDP</span><span>的比重。</span></p><p><span>　　</span><span>5.</span><span>季节调整</span></p><p><span>　　采购经理调查是一项月度调查，受季节因素影响，数据波动较大。现发布的指数均为季节调整后的数据。</span></p>"
+  },
+  {
+    "id": "aihot-20261231-ndrc-policy-f402772c",
+    "title": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号）",
+    "originalTitle": "关于印发《节水型社会建设行动方案》的通知(发改环资〔2026〕1867号)",
+    "summary": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号），就推进节水型社会建设作出部署。通知已通过国家发改委官网正式对外发布。",
+    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410945.html",
+    "source": "国家发改委 · 政策通知",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政府动态",
+      "宏观政策",
+      "市场政策",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "政府动态",
+      "国家发改委",
+      "节水型社会",
+      "政策通知"
+    ],
+    "context": "国家发改委出台的部委级节水政策文件，反映水资源节约与绿色低碳转型的政策方向，值得关注政策与资源环保相关领域的动向。",
+    "contentHtml": "<p><span><strong>国家发展改革委等部门关于印发</strong></span></p><p><strong><span>《节水型社会建设行动方案》的通知</span></strong></p><p>发改环资〔2026〕1867号</p><p><br><span>各省、自治区、直辖市及计划单列市、新疆生产建设兵团发展改革委、水利（水务）厅（局）、住房和城乡建设厅（委、管委、局）、工业和信息化主管部门、农业农村（农牧）厅（局、委），各流域机构：</span><br><span>  为深入贯彻落实习近平生态文明思想，贯彻落实习近平总书记关于节水工作的重要讲话和指示批示精神，持续推进节水型社会建设，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，国家发展改革委、水利部、住房城乡建设部、工业和信息化部、农业农村部组织编制了《节水型社会建设行动方案》。现印发给你们，请结合实际认真贯彻执行，确保各项任务措施落实落细，取得实效。</span></p><p><span>国家发展改革委</span></p><p><span>水  利  部</span></p><p><span><p><span>住房城乡建设部</span></p></span><span><p><span>工业和信息化部</span></p></span><span><p><span>农 业 农 村 部</span></p></span><span><p><span>2026年12月23日</span></p></span></p>"
+  },
+  {
     "id": "x-hot-20261231-2138421135159230594",
     "title": "Alma v0.4.3210 引入「演化搜索」工作流：多 Coding Agent 并行试错、宿主机实测验收",
     "originalTitle": "受 Karpathy 软件工厂（autoresearch / https://t.co/v20p36X0VR）启发，把这套「演化搜索」工作流直接做进了 Alma v0.4.3210 的看板和 Legion 里。",
@@ -10795,304 +11426,6 @@
       "美股"
     ],
     "context": "AI模型使用传闻直接引发股价波动，显示市场对该争议消息反应敏感，后续进展值得跟踪。"
-  },
-  {
-    "id": "aihot-20261231-ndrc-policy-075a0075",
-    "title": "国家发改委印发《广州南沙深化粤港澳全面合作发展规划》",
-    "originalTitle": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
-    "summary": "国家发改委印发《广州南沙深化粤港澳全面合作发展规划》（发改区域〔2026〕1901号），就南沙深化与粤港澳全面合作作出规划部署。文件以部委政策通知形式正式对外公布，全文已通过发改委官网发布。",
-    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
-    "source": "国家发改委 · 政策通知",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T10:43:04.088Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政策",
-      "宏观经济",
-      "市场政策",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "政府动态",
-      "粤港澳大湾区",
-      "南沙"
-    ],
-    "context": "南沙是粤港澳重大合作平台，国家级规划的出台对大湾区建设与区域政策走向具有指引意义。"
-  },
-  {
-    "id": "aihot-20261231-mof-news-9bc13bfa",
-    "title": "财政部会计司就发布《企业会计准则第30号——财务报表列报》相关配套文件答记者问",
-    "originalTitle": "财政部会计司有关负责人就发布《企业会计准则第30号——财务报表列报》相关配套文件答记者问",
-    "summary": "财政部会计司有关负责人就发布《企业会计准则第30号——财务报表列报》相关配套文件答记者问，就配套文件的相关安排作出说明。《企业会计准则第30号——财务报表列报》规范企业财务报表列报，配套文件的发布关系企业财务报告编制执行的落地。",
-    "url": "http://kjs.mof.gov.cn/zhengcejiedu/202612/t20261230_4007689.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T10:43:04.088Z",
-    "score": 79,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "宏观经济",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "会计准则",
-      "财务报表列报",
-      "政策解读"
-    ],
-    "context": "财政部为会计准则发布配套文件并作出官方解读，涉及企业财务报表列报，是财会领域的重要政策动态。",
-    "contentHtml": "<p><span><span>2026年12月31日 来源：会计司</span></span>&nbsp;</p><p>　　<span>为更加有效服务经济社会高质量发展，促进提升企业会计信息质量，</span><span>配套</span><span>《企业会计准则第30号——财务报表列报》（财会〔2026〕</span><span>11</span><span>号，以下简称新列报准则）</span><span>落地实施，</span><span>近日，财政部</span><span>发布</span><span>《企业会计准则</span><span>解释第</span><span>21号</span><span>》（财会〔2026〕</span><span>21</span><span>号，以下简称</span><span>解释第</span><span>21号</span><span>）</span><span>、</span><span>《一般企业财务报表格式及编制说明》</span><span>（财会〔2026〕</span><span>22</span><span>号，以下简称</span><span>新</span><span>一般企业财务报表格式</span><span>）</span><span>、《金融企业财务报表格式及编制说明》</span><span>（财会〔2026〕</span><span>23</span><span>号，以下简称</span><span>新</span><span>金融企业财务报表格式</span><span>）</span><span>、《保险公司财务报表格式及编制说明》</span><span>（财会〔2026〕</span><span>24</span><span>号，以下简称</span><span>新</span><span>保险公司财务报表格式</span><span>）</span><span>、《企业会计准则</span><span>——</span><span>会计科目和主要账务处理》</span><span>（财会〔2026〕</span><span>25</span><span>号，以下简称</span><span>新</span><span>会计科目和主要账务处理</span><span>）</span><span>等新列报准则相关</span><span>配套文件</span><span>。财政部会计司有关负责人就</span><span>上述新列报准则</span><span>配套文件</span><span>相关问题回答了记者的提问。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新列报准则相关</span><span>配套文件</span><span>发布</span><span>的</span><span>背景是什么？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>2026年7月24日，财政部发布新列报准则，新列报准则发布后实务</span><span>界</span><span>普遍关注与新列报准则实施密切相关的财务报表格式、会计科目和账务处理以及新列报准则与其他准则衔接等问题。为保障新列报准则高质量落地实施，有必要发布新列报准则相关</span><span>配套文件</span><span>。</span>&nbsp;</p><p>　　<span>一是</span><span>满足实务</span><span>界</span><span>对</span><span>新</span><span>财务报表格式的迫切需求。新列报准则规定</span><span>，</span><span>企业利润表中计入当期损益的收入、费用、利得、损失各项目应当分类为经营、投资、筹资、所得税费用、终止经营五个类别（以下简称损益五分类），并对从事特定主要业务活动的企业规定了特殊的损益分类要求。新列报准则</span><span>引导企业聚焦主责主业、分清利润来源</span><span>，对利润表中当期损益的结构化呈现提出了新的更高要求，企业</span><span>希望就</span><span>执行新列报准则</span><span>时</span><span>如何编制</span><span>新的财务报表加强</span><span>指导。为此，有必要对</span><span>现行</span><span>企业财务报表格式和编制说明进行修订。</span>&nbsp;</p><p>　　<span>二是</span><span>满足实务</span><span>界</span><span>对</span><span>配套</span><span>会计科目和主要账务处理的现实需要。企业执行新列报准则</span><span>时</span><span>需要按照损益五分类的要求对损益类会计科目的核算内容进行细化拆分，以满足新的利润表列报要求。实务中</span><span>，</span><span>企业</span><span>对于</span><span>如何按照新列报准则要求对损益类会计科目进行明细或辅助核算</span><span>，</span><span>特别是</span><span>对于</span><span>涉及多个损益类别</span><span>的</span><span>会计科目如何</span><span>确定其</span><span>具体核算内容</span><span>对应</span><span>的损益类别</span><span>，以及</span><span>如何将会计科目与报表项目进行对应</span><span>等</span><span>，</span><span>希望出台</span><span>细化指导</span><span>规定</span><span>。为此，有必要对</span><span>现行</span><span>会计科目和主要账务处理进行修订。</span>&nbsp;</p><p>　　<span>三是</span><span>做好</span><span>其他准则</span><span>与</span><span>新列报准则衔接的内在要求。国际会计准则理事会（以下简称理事会）发布《国际财务报告准则第18号——财务报表的列示和披露》（以下简称IFRS18）</span><span>的</span><span>同时，对租赁</span><span>、</span><span>现金流量表</span><span>、</span><span>每股收益</span><span>、</span><span>中期财务报告等</span><span>国际准则</span><span>相关内容作出</span><span>了</span><span>同步修订。2026年6月，理事会</span><span>进一步</span><span>发布《对联营企业和合营企业投资的公允价值选择权的修订》，明确了对联营或合营企业投资可使用公允价值选择权的主体范围，以解决IFRS18首次执行相关问题。我部印发与IFRS18趋同的新列报准则后，</span><span>亦面临</span><span>其他准则</span><span>与</span><span>新列报准则</span><span>的</span><span>衔接问题。为此，有必要吸纳国际财务报告</span><span>会计</span><span>准则修订内容，对相关问题作出进一步解释</span><span>，以确保准则体系的内在一致性，便利企业顺畅实施新列报准则</span><span>。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新</span><span>列报准则</span><span>相关</span><span>配套文件</span><span>制定</span><span>主要经历了哪些过程？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>本次新</span><span>列报准则</span><span>相关</span><span>配套文件</span><span>制定</span><span>主要经历了研究起草、公开征求意见、文件发布等阶段。</span>&nbsp;</p><p>　　<span>一是</span><span>研究起草阶段。</span><span>2025年5月以来，</span><span>在起草新列报准则的同时，研究修订配套的新</span><span>财务报表</span><span>格式</span><span>，同步开展会计科目和主要账务处理修订研究工作，并密切跟踪国际财务报告</span><span>会计</span><span>准则修订进展，研究其他准则与新列报准则衔接的修订内容</span><span>。</span><span>在起草形成</span><span>新</span><span>财务报表格式及编制说明、</span><span>新</span><span>会计科目和主要账务处理、解释第</span><span>21号的</span><span>初稿后，就上述内容多次征求实务</span><span>界</span><span>专家意见，并专门</span><span>就</span><span>新</span><span>财务报表</span><span>格式</span><span>和会计科目的衔接事宜</span><span>选取相关企业开展模拟测试。</span>&nbsp;</p><p>　　<span>二是</span><span>征求意见阶段。结合专家反馈意见、模拟测试结果等情况，经过反复论证、修改完善后，形成了新利润表格式以及</span><span>新</span><span>会计科目和主要账务处理、解释第</span><span>21号的征求意见稿，并分别于2025年12月、2026年9月面向社会公开征求意见，同时致函定向征求有关中央部门和单位等意见。</span><span>征求意见稿</span><span>的发布受到了社会各界的广泛关注，</span><span>企业、会计师事务所</span><span>、有关监管机构、专家学者</span><span>等积极反馈意见。反馈意见总体认为新列报准则相关</span><span>配套文件</span><span>能够精准适配新列报准则实施需要、有效指导企业执行新列报准则，有利于进一步规范企业会计核算、统一财务报表列报，对于为经济高质量发展提供更加清晰、有用、</span><span>透明</span><span>的会计信息具有</span><span>重要</span><span>意义。</span>&nbsp;</p><p>　　<span>三是</span><span>文件发布阶段。</span><span>我们对反馈意见认真梳理、逐条分析，并充分吸收采纳，在多轮研讨、沟通协调的基础上，对公开征求意见稿进行了反复修改完善，履行发文程序后，于2026年12月正式印发</span><span>新</span><span>财务报表格式及编制说明、</span><span>新</span><span>会计科目和主要账务处理、解释第</span><span>21号。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新</span><span>列报准则</span><span>相关</span><span>配套文件</span><span>制定主要遵循了哪些原则</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>新列报准则相关</span><span>配套文件</span><span>制定</span><span>主要遵循了以下原则：</span>&nbsp;</p><p>　　<span>一是</span><span>坚持立足国情。</span><span>新</span><span>财务报表格式在</span><span>优化</span><span>损益分类的同时，充分</span><span>考虑了</span><span>我国会计实践</span><span>并与</span><span>有关监管需要</span><span>有机衔接。</span><span>例如，</span><span>新</span><span>利润表继承我国实务中长期以来普遍接受的利润表基本架构，</span><span>并</span><span>保留“税金及附加”、“销售费用”、“管理费用”、“研发费用”、“资产处置收益”、“利润总额”、“净利润”等原报表项目；为满足税收征管等需要，</span><span>在</span><span>附注中</span><span>增加</span><span>“其他经营类收益”、“其他投资类收益”、“其他筹资类收益”、“投资收益”、“终止经营净利润”等新报表项目的细化披露</span><span>要求</span><span>。</span><span>又如，</span><span>修订后的会计科目和主要账务处理充分考虑长期以来我国企业会计人员核算习惯，保留原有的会计科目和主要账务处理体系基本不变，不针对损益五分类</span><span>要求</span><span>专门设置一级会计科目，而是采用</span><span>设置明细科目或辅助核算</span><span>等方式</span><span>实现</span><span>损益五分类</span><span>的要求</span><span>，降低企业执行新列报准则</span><span>的</span><span>成本。</span>&nbsp;</p><p>　　<span>二是</span><span>注重系统思维。统筹考虑新列报准则、会计科目和主要账务处理、解释第21号、财务报表格式之间的联动关系，将准则、解释的原则性要求落实落细在会计科目和主要账务处理、财务报表格式及编制说明中，理顺明晰会计科目和主要账务处理与财务报表</span><span>项目</span><span>之间的衔接对应关系，将新列报准则</span><span>的</span><span>要求全方位体现在本次新列报准则相关</span><span>配套文件</span><span>中。</span><span>同时，</span><span>系统考虑新列报准则与其他相关准则之间的关系，首次探索通过解释</span><span>文件形式</span><span>“一揽子”解决新列报准则与其他相关准则之间的衔接问题，以更及时、全面</span><span>地对相关准则内容进行修订更新，保持准则体系的内在一致性</span><span>。</span>&nbsp;</p><p>　　<span>三是</span><span>强化实操应用。为满足不同类型企业的实务需要，</span><span>落实新列报准则有关</span><span>损益分类</span><span>要求</span><span>，</span><span>本次</span><span>同时</span><span>修订印发了</span><span>一般企业、金融企业、保险公司等不同类型企业的财务报表格式</span><span>，并</span><span>在一般企业财务报表格式中针对运营投资性房地产、对以成本法核算的子公司投资、投资特定金融资产等典型的特定主要业务活动类型提供报表项目列报调整说明。为便于财务报表使用者更好掌握会计科目和报表项目之间的对应关系，本次财务报表格式</span><span>编制说明</span><span>对所有报表项目如何填报、如何与会计科目对应，均作了详细说明</span><span>，为企业编制财务报表提供“一站式”指导</span><span>。</span>&nbsp;</p><p>　　<b><span>问：</span><span>新</span><span>列报准则</span><span>相关配套文件的主要</span><span>修订</span><span>内容有哪些</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>配套</span><span>新列报准则的主要</span><span>修订</span><span>内容</span><span>包括</span><span>：</span>&nbsp;</p><p>　　<span>一是</span><span>新</span><span>财务报表格式及编制说明</span><span>。</span><span>新利润表格式</span><span>有机嵌入</span><span>当期损益</span><span>五分类原则</span><span>，在保留“利润总额”、“净利润”等合计项目基础上，拆分、合并原利润表“财务费用”、“</span><span>投资</span><span>收益”、“公允价值变动收益”、</span><span>“信用减值损失”、“资产减值损失”、</span><span>“营业外收入”、“营业外支出”等报表项目，</span><span>新增“经营利润”、“经营及投资利润”、“持续经营利润”</span><span>、“经营利润及以权益法核算的投资产生的收益”</span><span>等合计</span><span>或总计</span><span>项目，</span><span>并</span><span>特别说明</span><span>从事特定主要业务活动的企业特殊</span><span>调整列示的</span><span>报表项目</span><span>；明确要求对利润表“其他经营类收益”等项目进行附注披露。对于金融企业利润表，以同时将向客户提供融资和投资特定金融资产作为主要业务活动的金融企业为主线作出示例和说明，同时通过在相应报表项目中作特别说明的方式明确仅以向客户提供融资或仅以投资特定金融资产为主要业务活动的金融企业的特殊分类要求。新现金流量表格式</span><span>明确执行新列报准则并将</span><span>投资特定资产</span><span>或向客户提供融资作为主要业务活动的企业收到的股利、收到的利息、支付的利息</span><span>相关现金流量的列示原则和具体要求</span><span>。</span>&nbsp;</p><p>　　<span>二是</span><span>新</span><span>会计科目和主要账务处理</span><span>。按照新列报准则</span><span>规定</span><span>对</span><span>损益类</span><span>科目如何进行</span><span>五分类</span><span>作出逐项说明</span><span>，明确损益类科目下</span><span>“经营类损益”、“投资类损益”、“筹资类损益”、“所得税费用类损益”、“终止经营类损益”</span><span>的</span><span>明细或辅助核算规定。对于同一会计科目涉及多种不同损益分类的情形，结合该科目的具体核算内容分别列举归类；同时，针对将运营投资性房地产、向客户提供融资等作为主要业务活动的企业，说明相关科目的特殊损益分类情况。以“投资收益”科目账务处理为例，区分</span><span>企业是否将</span><span>投资特定金融资产、向客户提供融资、对以成本法核算的子公司投资作为主要业务活动，分别列举该科目下“经营类损益”、“投资类损益”、“筹资类损益”、“终止经营类损益”明细科目的核算内容。</span>&nbsp;</p><p>　　<span>三</span><span>是</span><span>解释第</span><span>21号</span><span>。</span><span>进一步</span><span>明确</span><span>《企业会计准则第</span><span>2号</span><span>——</span><span>长期股权投资</span><span>》</span><span>中允许以公允价值计量的长期股权投资</span><span>的主体范围</span><span>。明确</span><span>执行新列报准则的企业租赁负债的利息费用</span><span>在利润表中的列报原则</span><span>。明确执行新列报准则的企业在财务报表附注中披露按照间接法编制的经营活动现金流量时应当以利润表中的“经营利润”为调节起点</span><span>；明确</span><span>执行新列报准则的企业在编制现金流量表时股利、利息的列报原则</span><span>。明确</span><span>执行新列报准则的企业在编制中期财务报告时应当在财务报表附注中披露符合要求的管理层业绩指标</span><span>。</span><span>明确执行新列报准则的企业持续经营</span><span>及</span><span>终止经营</span><span>的基本每股收益和稀释每股收益的列示和披露要求</span><span>，并明确</span><span>企业可以在附注中披露额外每股业绩指标</span><span>。</span>&nbsp;</p><p>　　<span>除上述与新列报准则相关的内容外，本次发布的配套文件中还根据有关法律法规的变化及实务发展需要等对有关内容进行了修订。</span><span>在新</span><span>财务报表格式及编制说明</span><span>中</span><span>，</span><span>对资产负债表、所有者权益变动表以及对未执行新列报准则的企业利润表格式进行了局部修订，主要包括：</span><span>在</span><span>资产负债表中新增数据资源相关报表项目；在所有者权益变动表中新增资本公积弥补亏损、专项储备及一般风险准备相关报表项目；在未执行新列报准则的企业利润表中将投资收益和公允价值变动损益合并在“投资收益”项目列示，并增加了相关附注披露要求；在一般企业利润表中新增“利息收入”项目等。</span><span>在新</span><span>会计科目和主要账务处理</span><span>中，</span><span>对部分会计科目核算内容进行了更新和完善，主要包括：</span><span>将投资性房地产</span><span>、</span><span>抵债资产的处置损益</span><span>由原在</span><span>其他业务收支</span><span>、</span><span>营业外收支</span><span>核算统一调整至“</span><span>资产处置损益</span><span>”科目核算</span><span>；</span><span>增设“开发支出”、“研发费用”等科目；明确</span><span>合同资产的减值损失</span><span>在“</span><span>信用减值损失</span><span>”科目核算；将一般企业原分散在“财务费用”、“投资收益”等科目核算的各项利息收入统一调整至</span><span>“利息收入”</span><span>科目核算等</span><span>。</span><span>在</span><span>解释第</span><span>21号</span><span>中，</span><span>对</span><span>公积金弥补亏损、专项储备、</span><span>商品经纪商或交易商为交易目的持有的大宗商品、</span><span>权益法下购买利得等实务界普遍关心问题的会计处理进行了规范。</span>&nbsp;</p><p>　<b>　<span>问：新列报准则</span><span>相关配套文件</span><span>的实施步骤和施行时间是如何安排的？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>为保障新列报准则平稳落地，</span><span>新列报准则</span><span>采用分步实施、允许提前实施的安排</span><span>。</span><span>对于本次发布的</span><span>新列报准则</span><span>配套文件中与新列报准则</span><span>相关</span><span>的内容，</span><span>实施步骤和施行时间与企业执行新列报准则的时间保持一致，即企业应当在执行新列报准则的同时，执行本次发布的新列报准则</span><span>配套文件中与新列报准则相关的内容。</span>&nbsp;</p><p>　　<span>对于新一般企业、金融企业和保险公司财务报表格式中与新列报准则无关的其他内容，考虑到该部分修订主要根据有关法律法规变化进行更新，调整内容较少，为保持会计处理的一致性，该部分内容自</span><span>2027年1月1日起施行。</span><span>对于新会计科目和主要账务处理中与新列报准则无关的内容，</span><span>考虑到该部分修订内容主要是整合近年来新发布或修订的会计准则应用指南中已明确的科目，以及适配法律法规更新、新经济新业态发展和实务需要而作的调整、细化和丰富，大部分内容企业在实务中已在执行，实质性修订内容较少且适用范围有限，对企业财务系统和账务处理的影响较小，</span><span>该部分内容自</span><span>2027年1月1日起施行</span><span>。对于解释第</span><span>21号中</span><span>与新列报准则无关的内容，将于</span><span>2027年1月1日起施行，考虑到实务中部分企业已经存在相关业务，允许企业自解释发布年度提前执行</span><span>。</span>&nbsp;</p><p>　　<b><span>问：</span><span>企业等相关单位应当如何贯彻落实新</span><span>列报准则</span><span>相关配套文件</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>新列报准则实施在即，企业等相关单位要认真学习新列报准则及相关</span><span>配套文件要求</span><span>，积极采取有效措施，扎实做好新列报准则及相关</span><span>配套文件</span><span>落地实施工作。</span>&nbsp;</p><p>　　<span>相关企业要以本次新列报准则修订和相关</span><span>配套文件</span><span>发布为契机，建立健全新列报准则下企业会计信息治理架构，及时完善企业会计信息系统，有效适配新列报准则下损益五分类要求；要提早谋划并对接新列报准则及其相关</span><span>配套文件</span><span>的新要求，结合业务实际合理判断新列报准则下特定主要业务活动，对损益类会计科目采用明细或辅助核算等方式，做好会计确认计量和列示披露的有效衔接，夯实新列报准则落地根基。</span>&nbsp;</p><p>　　<span>会计师事务所要切实发挥审计鉴证作用，护航新列报准则落地。相关</span><span>部门</span><span>要加强与财政部门的沟通联动，推动做好相关监管政策与新列报准则实施的配套协调。</span>&nbsp;</p><p>　　<b><span>问：</span><span>财政部下一步还将采取哪些措施持续保障新列报准则及其配套文件的实施</span><span>？</span>&nbsp;</b></p><p><b>　　<span>答：</span></b><span>我们将把新列报准则及其</span><span>配套文件</span><span>落地实施作为当前和未来一段时间的一项会计管理重点工作，</span><span>持续</span><span>做好实施保障：</span>&nbsp;</p><p>　　<span>一是</span><span>编写新列报准则应用指南。对新列报准则相关内容作进一步阐释说明和示例指引，将重难点问题讲深讲透，为企业执行新列报准则提供系统、细化、一致的操作指引，减少实施偏差，增强会计信息可比性。</span>&nbsp;</p><p>　　<span>二是</span><span>修订</span><span>合并财务报表格式。密切跟踪新列报准则在首批实施企业中的执行情况和存在问题，结合实务需要，在一般企业、金融企业</span><span>、保险公司</span><span>等财务报表格式基础上，研究</span><span>修订</span><span>合并财务报表格式。</span>&nbsp;</p><p>　　<span>三</span><span>是</span><span>加强宣传</span><span>培训。</span><span>充分利用</span><span>全国会计人员统一服务管理</span><span>、三家国家会计学院等平台，</span><span>以及</span><span>中注协、各地财政</span><span>部门</span><span>等</span><span>系统</span><span>培训，点面结合、线上线下开展培训，</span><span>指导各方</span><span>学习、理解、执行新列报准则及其相关</span><span>配套文件</span><span>。</span>&nbsp;</p><p>　　<span>四</span><span>是</span><span>强化</span><span>实务</span><span>指导。</span><span>充分利用企业会计准则闭环工作机制</span><span>，多方收集新列报准则</span><span>及其</span><span>配套文件</span><span>执行过程中的新情况新问题，</span><span>以应用案例、实施问答等多种形式，</span><span>及时加强</span><span>准则实施</span><span>指导。</span>&nbsp;</p>"
-  },
-  {
-    "id": "aihot-20261231-mof-news-b9c7d227",
-    "title": "财政部公布2027年第一季度国债发行安排",
-    "originalTitle": "2027年第一季度国债发行有关安排公布",
-    "summary": "财政部公布2027年第一季度国债发行有关安排，对下一季度国债发行计划作出部署。该安排为市场机构提供一季度政府债券供给节奏的官方参考。",
-    "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261231_4007782.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T10:43:04.088Z",
-    "score": 62,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "市场政策",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "财政部",
-      "国债",
-      "发行安排",
-      "债券市场"
-    ],
-    "context": "季度国债发行安排直接关系政府债券供给节奏与资金面变化，是债券市场的重要前瞻信息。",
-    "contentHtml": "<p><span><span>财办债〔</span>2026<span>〕</span></span><span><span>279号</span></span>&nbsp;</p><p><span><span>记账式国债承销团成员、储蓄国债承销团成员，中央国债登记结算有限责任公司、中国证券登记结算有限责任公司、中国外汇交易中心、上海证券交易所、深圳证券交易所、北京证券交易所</span></span><span>：</span><span></span>&nbsp;</p><p>　　<span>现公布</span><span><span>20</span></span><span><span>27</span></span><span>年</span><span>第一</span><span>季度</span><span>关键期限国债、超长期一般国债、短期国债、储蓄国债</span><span>发行有关安排</span><span>（见附件）。执行中如有变动，以届时国债发行文件为准。</span><span></span>&nbsp;</p><p>　　附件：<span>202</span><span>7</span>年第一季度国债发行有关安排&nbsp;</p><p>　　财政部办公厅</p><p>　　<span>&nbsp;</span><span>&nbsp;</span><span>2026</span><span>年</span><span><span>12</span></span><span>月</span><span>31</span><span>日</span></p><p>相关文章:</p><ul>\n    \n</ul><p><span>发布日期:&nbsp;&nbsp;2026年12月31日</span>\n</p>"
-  },
-  {
-    "id": "aihot-20261231-mof-news-0126e5e5",
-    "title": "国务院关税税则委员会公告调整对原产于加拿大部分进口商品的加征关税措施",
-    "originalTitle": "国务院关税税则委员会发布公告调整对原产于加拿大的部分进口商品加征关税措施",
-    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。此次为对既有对加加征关税安排的调整，具体商品范围与税率以官方公告为准。相关进出口企业与贸易市场需关注落地细节。",
-    "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261231_4007737.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T06:16:36.920Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "宏观经济",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "关税政策",
-      "中加贸易",
-      "国务院关税税则委员会",
-      "部委公告"
-    ],
-    "context": "对加关税措施调整直接关系中加双边贸易成本与相关进口行业安排，属部委级关键政策动态。",
-    "contentHtml": "<p>2026年12月31日 来源：国务院关税税则委员会办公室</p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，国务院关税税则委员会发布公告，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施，继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。&nbsp;</p><p>　　本次中加调整双边加征关税措施，有利于进一步深化中加经贸合作，更好实现互利共赢。&nbsp;</p>"
-  },
-  {
-    "id": "aihot-20261231-mof-news-0f776cd8",
-    "title": "国务院关税税则委员会公告：调整对原产于加拿大的部分进口商品加征关税措施",
-    "originalTitle": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
-    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。公告已通过财政部网站正式发布，涉及的进口商品范围与具体税率以公告全文为准。",
-    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T04:16:08.952Z",
-    "score": 78,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "宏观经济",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "关税调整",
-      "国务院关税税则委员会",
-      "中加贸易"
-    ],
-    "context": "对加关税措施调整属官方贸易政策动向，直接影响相关自加拿大进口商品的通关成本与中加经贸往来。",
-    "contentHtml": "<p><b>税委会公告2026年第9号</b></p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施。有关事项如下：</p><p>　　一、继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，具体商品范围见附件1。</p><p>　　二、不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税，具体商品范围见附件2。</p><p>　　附件：1.调整加征关税措施商品清单一</p><p>　　2.调整加征关税措施商品清单二</p><p>国务院关税税则委员会</p><p>2026年12月31日</p>"
-  },
-  {
-    "id": "aihot-20261231-stats-gov-cn-6a4fdf0b",
-    "title": "国家统计局发布2025年全国专利密集型产业增加值数据公告",
-    "originalTitle": "2025年全国专利密集型产业增加值数据公告",
-    "summary": "国家统计局发布2025年全国专利密集型产业增加值数据公告，公布该年度全国专利密集型产业增加值的官方统计结果。该数据为按年度发布的权威宏观经济核算，可用于跟踪专利密集型产业的规模变化。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 66,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "专利密集型产业",
-      "宏观数据"
-    ],
-    "context": "专利密集型产业增加值是国家统计局年度核算的官方指标，是观察创新相关经济体量的权威依据。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
-  },
-  {
-    "id": "aihot-20261231-stats-gov-cn-3c240186",
-    "title": "国家统计局发布2025年全国体育产业总规模与增加值数据公告",
-    "originalTitle": "2025年全国体育产业总规模与增加值数据公告",
-    "summary": "国家统计局发布2025年全国体育产业总规模与增加值数据公告，公布2025年度全国体育产业总规模与增加值两项核心统计指标。这是体育产业规模的年度权威官方数据，可用于跟踪体育产业发展与增长态势。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 65,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "金融与政策",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "体育产业",
-      "国家统计局",
-      "宏观经济"
-    ],
-    "context": "体育产业年度统计公告按年发布，是衡量体育经济规模与增速的官方基准数据。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p>"
-  },
-  {
-    "id": "aihot-20261231-stats-gov-cn-ef206536",
-    "title": "国家统计局发布2026年12月中国采购经理指数运行情况",
-    "originalTitle": "2026年12月中国采购经理指数运行情况",
-    "summary": "国家统计局于2026年12月31日发布2026年12月中国采购经理指数（PMI）运行情况，披露当月PMI官方数据。该数据为观察当月经济景气变化的权威月度指标。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 68,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "PMI",
-      "宏观数据",
-      "国家统计局"
-    ],
-    "context": "PMI是宏观经济的先行指标，每月官方发布受到市场与政策面的高度关注。",
-    "contentHtml": "<p><span>国家统计局服务业调查中心</span></p><p><span>中国物流与采购联合会</span></p><p><span>　　一、中国制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，制造业采购经理指数（</span><span>PMI</span><span>）为</span><span>49.5%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，制造业景气水平略有回升。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482121224_ORIGIN.png\" width=\"554\" height=\"349\" alt=\"\"></p><p><span>　　从企业规模看，大型企业</span><span>PMI</span><span>为</span><span>50.8%</span><span>，比上月上升</span><span>1.2</span><span>个百分点，高于临界点；中、小型企业</span><span>PMI</span><span>分别为</span><span>48.1%</span><span>和</span><span>47.0%</span><span>，比上月下降</span><span>1.7</span><span>个和</span><span>0.8</span><span>个百分点，低于临界点。</span></p><p><span>　　从分类指数看，构成制造业</span><span>PMI</span><span>的</span><span>5</span><span>个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。</span></p><p><span>　　生产指数为</span><span>51.2%</span><span>，比上月上升</span><span>0.7</span><span>个百分点，表明制造业生产保持扩张。</span></p><p><span>　　新订单指数为</span><span>49.3%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业市场需求景气水平有所回落。</span></p><p><span>　　原材料库存指数为</span><span>47.6%</span><span>，比上月下降</span><span>0.2</span><span>个百分点，表明制造业企业主要原材料库存量继续减少。</span></p><p><span>　　从业人员指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业企业用工景气度略有下降。</span></p><p><span>　　供应商配送时间指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，表明制造业原材料供应商交货时间继续加快。</span></p><p><span>表</span><span>1 </span><span>中国制造业</span><span>PMI</span><span>及构成指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n</td>\n<td rowspan=\"2\">\n<p><span>PMI</span></p></td>\n<td colspan=\"5\">\n</td></tr>\n<tr>\n<td>\n<p><span>生产</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>原材料</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>供应商</span></p>\n<p><span>配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.8</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>47.4</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.6</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr></tbody></table><p><span>　　</span><span>点击下载：</span><span><a href=\"https://www.stats.gov.cn/sj/zxfb/202612/P020261231312483223950.xls\" title=\"相关数据表\">相关数据表</a></span></p><p><span>表</span><span>2 </span><span>中国制造业</span><span>PMI</span><span>其他相关指标情况（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"9\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>进口</span></p></td>\n<td>\n<p><span>采购量</span></p></td>\n<td>\n<p><span>主要原材料购进价格</span></p></td>\n<td>\n<p><span>出厂</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>产成品</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>在手</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>生产经营</span></p>\n<p><span>活动预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>53.1</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>56.1</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>54.8</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>44.0</span></p></td>\n<td>\n<p><span>53.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>63.9</span></p></td>\n<td>\n<p><span>55.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>63.7</span></p></td>\n<td>\n<p><span>55.1</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>46.2</span></p></td>\n<td>\n<p><span>54.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>60.5</span></p></td>\n<td>\n<p><span>51.9</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>53.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>54.2</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>54.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>53.2</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>56.6</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>51.0</span></p></td>\n<td>\n<p><span>60.8</span></p></td>\n<td>\n<p><span>54.0</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>56.8</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>53.1</span></p></td></tr></tbody></table><p><span>　　二、中国非制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，非制造业商务活动指数为</span><span>50.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，升至临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482364766_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　分行业看，建筑业商务活动指数为</span><span>48.8%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业商务活动指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。从服务业行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于</span><span>55.0%</span><span>以上较高景气区间；零售、餐饮、房地产等行业商务活动指数均低于临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482539563_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482694494_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　新订单指数为</span><span>45.6%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业市场需求景气度略有回落。分行业看，建筑业新订单指数为</span><span>41.9%</span><span>，比上月下降</span><span>3.6</span><span>个百分点；服务业新订单指数为</span><span>46.3%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。</span></p><p><span>　　投入品价格指数为</span><span>48.3%</span><span>，比上月下降</span><span>0.8</span><span>个百分点，表明非制造业企业用于经营活动的投入品价格总体水平继续下降。分行业看，建筑业投入品价格指数为</span><span>43.0%</span><span>，比上月下降</span><span>5.5</span><span>个百分点；服务业投入品价格指数为</span><span>49.2%</span><span>，与上月持平。</span></p><p><span>　　销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，表明非制造业企业销售价格总体水平降幅收窄。分行业看，建筑业销售价格指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.2</span><span>个百分点；服务业销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.4</span><span>个百分点。</span></p><p><span>　　从业人员指数为</span><span>45.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业企业用工景气水平略有下降。分行业看，建筑业从业人员指数为</span><span>42.7%</span><span>，比上月上升</span><span>0.9</span><span>个百分点；服务业从业人员指数为</span><span>46.3%</span><span>，比上月下降</span><span>0.2</span><span>个百分点。</span></p><p><span>　　业务活动预期指数为</span><span>54.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，仍高于临界点，表明非制造业企业对市场发展预期总体稳定。分行业看，建筑业业务活动预期指数为</span><span>53.5%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业业务活动预期指数为</span><span>54.9%</span><span>，与上月持平。</span></p><p><span>表</span><span>3 </span><span>中国非制造业主要分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>商务活动</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>投入品</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>销售价格</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>业务活动</span></p>\n<p><span>预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.3</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>54.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>44.3</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.2</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>55.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>52.5</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>45.9</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr></tbody></table><p><span>表</span><span>4 </span><span>中国非制造业其他分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"5\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口订单</span></p></td>\n<td>\n<p><span>在手订单</span></p></td>\n<td>\n<p><span>存货</span></p></td>\n<td>\n<p><span>供应商配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>46.9</span></p></td>\n<td>\n<p><span>42.5</span></p></td>\n<td>\n<p><span>44.8</span></p></td>\n<td>\n<p><span>51.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>42.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>43.2</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>51.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>42.4</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>44.2</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.3</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>42.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>50.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.4</span></p></td>\n<td>\n<p><span>44.9</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr></tbody></table><p><span>　　三、中国综合</span><span>PMI</span><span>产出指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，综合</span><span>PMI</span><span>产出指数为</span><span>50.4%</span><span>，比上月上升</span><span>0.4</span><span>个百分点，表明我国企业生产经营活动总体较上月扩张。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482896366_ORIGIN.png\" width=\"554\" height=\"345\" alt=\"\"></p><p><span>　　附注</span></p><p><span>　　</span><span>1.</span><span>主要指标解释</span></p><p><span>　　采购经理指数（</span><span>PMI</span><span>），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。综合</span><span>PMI</span><span>产出指数是</span><span>PMI</span><span>指标体系中反映当期全行业（制造业和非制造业）产出变化情况的综合指数。</span><span>PMI</span><span>高于</span><span>50%</span><span>时，反映经济总体较上月扩张；低于</span><span>50%</span><span>，则反映经济总体较上月收缩。</span></p><p><span>　　</span><span>2.</span><span>调查范围</span></p><p><span>　　涉及《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中制造业的</span><span>31</span><span>个行业大类，</span><span>3200</span><span>家调查样本；非制造业的</span><span>43</span><span>个行业大类，</span><span>4300</span><span>家调查样本。</span></p><p><span>　　</span><span>3.</span><span>调查方法</span></p><p><span>　　采购经理调查采用</span><span>PPS</span><span>（</span><span>Probability Proportional to Size</span><span>）抽样方法，以制造业或非制造业行业大类为层，行业样本量按其增加值占全部制造业或非制造业增加值的比重分配，层内样本使用与企业主营业务收入成比例的概率抽取。</span></p><p><span>　　本调查由国家统计局直属调查队具体组织实施，利用国家统计联网直报系统对企业采购经理进行月度问卷调查。</span></p><p><span>　　</span><span>4.</span><span>计算方法</span></p><p><span>　　（</span><span>1</span><span>）分类指数的计算方法。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等</span><span>13</span><span>个分类指数。非制造业采购经理调查指标体系包括商务活动、新订单、新出口订单、在手订单、存货、投入品价格、销售价格、从业人员、供应商配送时间、业务活动预期等</span><span>10</span><span>个分类指数。分类指数采用扩散指数计算方法，即正向回答的企业个数百分比加上回答不变的百分比的一半。由于非制造业没有合成指数，国际上通常用商务活动指数反映非制造业经济发展的总体变化情况。</span></p><p><span>　　（</span><span>2</span><span>）制造业</span><span>PMI</span><span>指数的计算方法。制造业</span><span>PMI</span><span>是由</span><span>5</span><span>个扩散指数（分类指数）加权计算而成。</span><span>5</span><span>个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为</span><span>30%</span><span>；生产指数，权数为</span><span>25%</span><span>；从业人员指数，权数为</span><span>20%</span><span>；供应商配送时间指数，权数为</span><span>15%</span><span>；原材料库存指数，权数为</span><span>10%</span><span>。其中，供应商配送时间指数为逆指数，在合成制造业</span><span>PMI</span><span>指数时进行反向运算。</span></p><p><span>　　（</span><span>3</span><span>）综合</span><span>PMI</span><span>产出指数的计算方法。综合</span><span>PMI</span><span>产出指数由制造业生产指数与非制造业商务活动指数加权求和而成，权数分别为制造业和非制造业占</span><span>GDP</span><span>的比重。</span></p><p><span>　　</span><span>5.</span><span>季节调整</span></p><p><span>　　采购经理调查是一项月度调查，受季节因素影响，数据波动较大。现发布的指数均为季节调整后的数据。</span></p>"
-  },
-  {
-    "id": "aihot-20261231-ndrc-policy-f402772c",
-    "title": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号）",
-    "originalTitle": "关于印发《节水型社会建设行动方案》的通知(发改环资〔2026〕1867号)",
-    "summary": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号），就推进节水型社会建设作出部署。通知已通过国家发改委官网正式对外发布。",
-    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410945.html",
-    "source": "国家发改委 · 政策通知",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "宏观政策",
-      "市场政策",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "政府动态",
-      "国家发改委",
-      "节水型社会",
-      "政策通知"
-    ],
-    "context": "国家发改委出台的部委级节水政策文件，反映水资源节约与绿色低碳转型的政策方向，值得关注政策与资源环保相关领域的动向。",
-    "contentHtml": "<p><span><strong>国家发展改革委等部门关于印发</strong></span></p><p><strong><span>《节水型社会建设行动方案》的通知</span></strong></p><p>发改环资〔2026〕1867号</p><p><br><span>各省、自治区、直辖市及计划单列市、新疆生产建设兵团发展改革委、水利（水务）厅（局）、住房和城乡建设厅（委、管委、局）、工业和信息化主管部门、农业农村（农牧）厅（局、委），各流域机构：</span><br><span>  为深入贯彻落实习近平生态文明思想，贯彻落实习近平总书记关于节水工作的重要讲话和指示批示精神，持续推进节水型社会建设，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，国家发展改革委、水利部、住房城乡建设部、工业和信息化部、农业农村部组织编制了《节水型社会建设行动方案》。现印发给你们，请结合实际认真贯彻执行，确保各项任务措施落实落细，取得实效。</span></p><p><span>国家发展改革委</span></p><p><span>水  利  部</span></p><p><span><p><span>住房城乡建设部</span></p></span><span><p><span>工业和信息化部</span></p></span><span><p><span>农 业 农 村 部</span></p></span><span><p><span>2026年12月23日</span></p></span></p>"
   },
   {
     "id": "aihot-20261230-hkma-press-9434f0aa",
@@ -16248,326 +16581,5 @@
     ],
     "context": "头部模型厂商通过高额度免费订阅绑定核心开源维护者，既能扩大编程场景的真实反馈，也是争夺开发者心智的直接手段。",
     "contentHtml": "<p>科技博主 @shelleymaeph 分享了 Anthropic 面向开源社区的「Claude for Open Source」扶持计划：符合资格的开源贡献者可获赠 6 个月免费的 Claude Ultra 订阅，该档位常规售价为每月 200 美元。</p>\n<p>据介绍，该计划提供高级 Claude 模型能力与更充裕的编码开发额度，帮助维护者应对高强度研发工作流；对于未完全符合标准门槛的开发者，Anthropic 也开放了补充说明通道，可陈述所维护项目的重要性来申请。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@shelleymaeph（Shelley） · 2026-12-30 16:01（北京时间）</p>\n<p>🔥 Anthropic is giving eligible open-source contributors 6 months of free Claude Ultra!</p>\n<p>Yes, Claude Ultra, normally priced at $200/month.</p>\n<p>The Claude for Open Source program offers:<br>• 6 months of Claude Ultra<br>• Access to advanced Claude capabilities<br>• More room for coding and development workflows</p>\n<p>Don't quite fit the criteria? Anthropic says you can still apply and explain your project's importance.</p>\n<p>Link in cs</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/shelleymaeph/status/2138183557994754301\" target=\"_blank\" rel=\"noopener\">https://x.com/shelleymaeph/status/2138183557994754301</a> ｜ 互动数据：16 赞 / 2 转发 / 2 书签 / 759 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138183343883891194",
-    "title": "BNB Chain 公布 2026 下半年技术交付盘点：完成两次硬分叉扩容，新 L1 测试网 TPS 破 10 万",
-    "originalTitle": "In July, we set the bar high with our technical priorities in the H2 2026 Tech Roadmap.",
-    "author": "@BNBCHAIN (BNB Chain)",
-    "summary": "BNB Chain 官方发布 2026 下半年技术路线图交付总结，宣布已通过 Pasteur 和 Jenner 两次硬分叉完成 BSC 扩容，并加速推进抗量子安全过渡。此外，其新一代 L1 测试网 Devnet-3 的原生转账吞吐量已突破 10 万 TPS。",
-    "url": "https://x.com/BNBCHAIN/status/2138183343883891194",
-    "source": "X",
-    "publishedAt": "2026-12-30T08:00:09.000Z",
-    "fetchedAt": "2026-12-30T09:00:21.432Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "区块链基础设施",
-      "技术路线图"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "BNB Chain",
-      "BSC",
-      "抗量子",
-      "公链性能"
-    ],
-    "context": "公链竞争正同步向十万级 TPS 与抗量子密码学升级演进，BNB Chain 借年底盘点为即将公布的 2027 路线图预热。",
-    "contentHtml": "<p>BNB Chain 在公布 2027 年技术路线图前，盘点了 2026 年下半年核心技术目标的交付成果。</p>\n<p>主要里程碑包括：通过 Pasteur 和 Jenner 硬分叉进一步扩大 BSC 网络容量；加快向后量子（post-quantum）安全体系过渡；在新 L1 Devnet-3 测试网上实现超过 10 万 TPS 的原生转账吞吐量。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BNBCHAIN（BNB Chain） · 2026-12-30 16:00（北京时间）</p>\n<p>In July, we set the bar high with our technical priorities in the H2 2026 Tech Roadmap.</p>\n<p>Six months later, we’ve delivered on some of our most ambitious goals:</p>\n<p>→ Expanded BSC’s capacity via Pasteur and Jenner hardforks<br>→ Accelerated our transition to post-quantum security<br>→ Hit 100K+ native transfer TPS on New L1 Devnet-3</p>\n<p>Before we unveil our 2027 Tech Roadmap, here’s a look at what we checked off 🧾</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BNBCHAIN/status/2138183343883891194\" target=\"_blank\" rel=\"noopener\">https://x.com/BNBCHAIN/status/2138183343883891194</a> ｜ 互动数据：33 赞 / 0 转发 / 0 书签 / 13486 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138182298805911689",
-    "title": "金砖国家新开发银行（BRICS Bank）正将其融资平台部署至区块链",
-    "originalTitle": "HUGE: The BRICS bank is putting its financing platform on BLOCKCHAIN.",
-    "author": "@BSCNews (BSCN)",
-    "summary": "据 BSCN 报道，金砖国家新开发银行（BRICS Bank）正在把旗下的融资平台迁移到区块链上。多边开发机构持续探索分布式账本在跨境融资与清算中的落地应用。",
-    "url": "https://x.com/BSCNews/status/2138182298805911689",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:56:00.000Z",
-    "fetchedAt": "2026-12-30T09:00:21.432Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观金融",
-      "区块链基础设施",
-      "跨境支付"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "BRICS",
-      "金砖银行",
-      "区块链",
-      "跨境融资"
-    ],
-    "context": "新兴经济体多边金融机构上链探索提速，有助于降低跨境项目融资的清算摩擦并拓展非美元结算基础设施。",
-    "contentHtml": "<p>BSCN 披露消息称，金砖国家银行（BRICS Bank）正准备将其融资平台迁移至区块链网络。</p>\n<p>作为新兴市场重要的多边开发机构，此举显示区块链正从加密原生资产进一步延伸至主权与多边级跨境融资基础设施。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-30 15:56（北京时间）</p>\n<p>HUGE: The BRICS bank is putting its financing platform on BLOCKCHAIN.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138182298805911689\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2138182298805911689</a> ｜ 互动数据：191 赞 / 0 转发 / 19 书签 / 9333 浏览</p>"
-  },
-  {
-    "id": "aihot-20261230-hacker-news-top-8a191de1",
-    "title": "一个快速、经形式化验证且值得信赖的 Wasm 编译器（arXiv 论文）",
-    "originalTitle": "A fast, formally verified, and trustworthy Wasm compiler",
-    "author": "matt_d",
-    "summary": "一篇提出快速、经形式化验证且值得信赖的 Wasm 编译器的 arXiv 论文登上 Hacker News 热榜，获得 66 分和 17 条评论。该工作将编译性能与形式化验证结合，目标是让 WebAssembly 编译更快、结果更可信。",
-    "url": "https://arxiv.org/abs/2612.42643",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-30T07:55:12.000Z",
-    "fetchedAt": "2026-12-30T10:49:27.183Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "Rust & 系统",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "Wasm",
-      "编译器",
-      "形式化验证",
-      "论文"
-    ],
-    "context": "Wasm 编译器是 Web 与云原生底层基础设施的关键环节，形式化验证为编译正确性提供了更强的可信保证。",
-    "contentHtml": "<p><a href=\"https://arxiv.org/pdf/2612.42643\">View PDF</a>\n    <a href=\"https://arxiv.org/html/2612.42643v1\">HTML (experimental)</a></p><blockquote>\n            <span>Abstract:</span>We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI agents to develop its proof. Unlike these efforts, however, we write the specifications ourselves. Our initial attempt took a wholly agent-driven approach and produced a compiler with a mechanically checked 100KLOC proof that passed all Wasm specification tests, but whose seemingly reasonable specifications were subtly wrong. Instead, we build on trustworthy semantics from WasmCert-Coq and CompCert, write our own ~2.4 KLOC specification, and implement the compiler in ~4 KLOC. This simplifies the proof (we generate a ~50 KLOC proof in roughly 20 hours) and lets agents optimize the compiler without compromising correctness. Unute implements Wasm 1.0 to spec and is fast: on SPEC 2006, it matches production wasm2c (compiled with Clang) and is more than twice as fast as vWasm, even with CompCert as its backend, while providing much stronger guarantees.\n    </blockquote><table><tbody><tr>\n          <td>Subjects:</td>\n          <td>\n            <span>Programming Languages (cs.PL)</span></td>\n        </tr><tr>\n          <td>Cite as:</td>\n          <td><span><a href=\"https://arxiv.org/abs/2612.42643\">arXiv:2612.42643</a> [cs.PL]</span></td>\n        </tr>\n        <tr>\n          <td>&nbsp;</td>\n          <td>(or <span>\n              <a href=\"https://arxiv.org/abs/2612.42643v1\">arXiv:2612.42643v1</a> [cs.PL]</span> for this version)\n          </td>\n        </tr>\n        <tr>\n          <td>&nbsp;</td>\n          <td>              <a href=\"https://doi.org/10.48550/arXiv.2612.42643\">https://doi.org/10.48550/arXiv.2612.42643</a><p><span></span>                  arXiv-issued DOI via DataCite (pending registration)</p>\n            \n          </td>\n        </tr></tbody></table><h2>Submission history</h2><p> From: Shun Kashiwa [<a href=\"https://arxiv.org/show-email/7fefb414/2612.42643\">view email</a>]      <br>    <strong>[v1]</strong>\n        Sat, 26 Dec 2026 08:39:07 UTC (106 KB)<br>\n</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138181539615703095",
-    "title": "资管机构伯恩斯坦（Bernstein）预测比特币将在 2027 年突破 15 万美元并再创历史新高",
-    "originalTitle": "BIGGG 💥",
-    "author": "@bitcoinlfgo (BITCOINLFG®)",
-    "summary": "X 加密资讯账号 BITCOINLFG 援引资管规模约 1 万亿美元的机构伯恩斯坦（Bernstein）最新观点称，比特币有望在 2027 年突破 15 万美元关口并刷新历史新高。年末传统机构对明年加密资产周期的看多表态持续升温。",
-    "url": "https://x.com/bitcoinlfgo/status/2138181539615703095",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:52:59.000Z",
-    "fetchedAt": "2026-12-30T09:00:21.432Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "市场行情",
-      "海外市场"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "比特币",
-      "BTC",
-      "Bernstein",
-      "机构预测"
-    ],
-    "context": "跨年窗口期华尔街研报陆续发布 2027 年目标价，15 万美元已成为机构看多比特币的重要心理锚点之一。",
-    "contentHtml": "<p>BITCOINLFG 援引资产管理规模达 1 万亿美元的伯恩斯坦（Bernstein）最新研判称，比特币预计将在 2027 年突破 15 万美元并创下新的历史最高价。</p>\n<p>随着 2026 年接近尾声，华尔街主流研究机构陆续释放对 2027 年加密市场的年度展望，引发市场对新一轮资金周期的关注。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bitcoinlfgo（BITCOINLFG®） · 2026-12-30 15:52（北京时间）</p>\n<p>BIGGG 💥</p>\n<p>Bitcoin To Break $150,000 &amp; Create New All Time High in 2027 per $1 Trillion Bernstein Bank . https://t.co/o8gCpk7bGU</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bitcoinlfgo/status/2138181539615703095\" target=\"_blank\" rel=\"noopener\">https://x.com/bitcoinlfgo/status/2138181539615703095</a> ｜ 互动数据：97 赞 / 0 转发 / 2 书签 / 4458 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138180818254151903",
-    "title": "韩国监管叫停科技巨头 Naver 110 亿美元收购加密货币交易所运营商交易",
-    "originalTitle": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator https://t.co/tXFCq4LE0N",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社消息称，韩国监管机构正式否决了互联网巨头 Naver 价值 110 亿美元的加密货币交易所运营商收购案。这起原本有望重塑韩国数字资产与互联网格局的超大并购由此受阻。",
-    "url": "https://x.com/Reuters/status/2138180818254151903",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:50:07.000Z",
-    "fetchedAt": "2026-12-30T09:00:21.432Z",
-    "score": 91,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "政策监管",
-      "海外市场"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "韩国",
-      "Naver",
-      "并购",
-      "加密监管"
-    ],
-    "context": "韩国是全球散户加密交易最活跃的市场之一，监管叫停巨头百亿美元并购释放出严格控制大型平台与加密金融深度绑定的信号。",
-    "contentHtml": "<p>据路透社报道，韩国方面已阻止本土互联网巨头 Naver 对一家加密货币交易所运营商价值 110 亿美元的收购交易。</p>\n<p>该笔交易体量居全球加密并购前列，此次被否意味着韩国监管层对传统大型互联网平台直接控股头部加密交易基础设施仍持高度审慎态度。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-30 15:50（北京时间）</p>\n<p>South Korea blocks Naver's $11 billion takeover of crypto exchange operator https://t.co/tXFCq4LE0N</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138180818254151903\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138180818254151903</a> ｜ 互动数据：17 赞 / 0 转发 / 1 书签 / 71827 浏览</p>"
-  },
-  {
-    "id": "aihot-20261230-hacker-news-top-1fa863a9",
-    "title": "《经济学人》：电力投资激增正在改变全球南方的生活",
-    "originalTitle": "Surging electricity investment is transforming life in the global south",
-    "author": "andsoitis",
-    "summary": "《经济学人》刊文分析，激增的电力投资正在改变全球南方地区的生活。该文目前在 Hacker News 上获得 23 分和 5 条评论。",
-    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-30T07:44:12.000Z",
-    "fetchedAt": "2026-12-30T08:39:03.780Z",
-    "score": 45,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "行业动态",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "电力投资",
-      "全球南方",
-      "能源基建"
-    ],
-    "context": "电力基础设施投资对发展中地区民生的带动效应，是能源与基建领域的值得关注视角。"
-  },
-  {
-    "id": "x-hot-20261230-2138179237979058193",
-    "title": "Bittensor 疑似遭黑客攻击：单地址抛售逾 1236 万美元 TAO/WTAO，WTAO 暴跌 77% 且出块中断超一小时",
-    "originalTitle": "🚨 NEW: Bittensor suspected of being HACKED.",
-    "author": "@CryptooIndia (Crypto India)",
-    "summary": "链上监测显示，去中心化 AI 网络 Bittensor 疑似遭遇黑客攻击。一个钱包将 139,204 枚 WTAO 和 19,049 枚 TAO 集中抛售换成 7,871 枚 ETH（约合 1236 万美元），引发 TAO 跌超 10%、WTAO 闪崩 77%，Bittensor 网络也已停止出块超过一小时。",
-    "url": "https://x.com/CryptooIndia/status/2138179237979058193",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:43:50.000Z",
-    "fetchedAt": "2026-12-30T08:02:48.275Z",
-    "score": 91,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "区块链安全",
-      "AI基础设施"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Bittensor",
-      "TAO",
-      "黑客攻击",
-      "安全事件"
-    ],
-    "context": "作为市值领先的去中心化 AI 网络，停链与跨链封装资产剧烈脱锚将直接冲击 AI 加密赛道信心。",
-    "contentHtml": "<p>链上数据显示，一个可疑钱包集中抛售了 139,204 枚 WTAO 和 19,049 枚 TAO，换得 7,871 枚 ETH，按当前价格折合约 1236 万美元。</p>\n<p>受大额抛压和被盗传闻影响，TAO 短时下跌超过 10%，封装代币 WTAO 更是暴跌 77%。</p>\n<p>与此同时，Bittensor 主网已停止产生新区块超过一小时，社区正高度关注官方调查与停链处置进展。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-30 15:43（北京时间）</p>\n<p>🚨 NEW: Bittensor suspected of being HACKED.</p>\n<p>• A wallet sold 139,204 WTAO and 19,049 TAO for 7,871 ETH ($12.36M), according to on-chain data.</p>\n<p>• TAO plunged over 10%, while WTAO crashed 77%.</p>\n<p>• Bittensor has stopped producing new blocks for over an hour. https://t.co/RZbtXFt5J3</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2138179237979058193\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2138179237979058193</a> ｜ 互动数据：11 赞 / 0 转发 / 0 书签 / 3820 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138177191901110612",
-    "title": "印度执法局指控加密平台 CoinSwitch 涉嫌违反外汇管理法，涉案跨境交易约 50 亿美元",
-    "originalTitle": "BREAKING: 🇮🇳 ED accuses CoinSwitch of conducting ₹47,000 crore ($5 billion) in cross-border crypto transactions allegedly violating FEMA.",
-    "author": "@CryptooIndia (Crypto India)",
-    "summary": "印度执法局（ED）指控当地加密交易平台 CoinSwitch 涉嫌进行约 4.7 万亿卢比（折合约 50 亿美元）的跨境加密货币交易，违反印度《外汇管理法》（FEMA）。这是印度监管部门近期针对本土加密合规开出的又一重磅调查动作。",
-    "url": "https://x.com/CryptooIndia/status/2138177191901110612",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:35:42.000Z",
-    "fetchedAt": "2026-12-30T08:02:48.275Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "政策监管",
-      "海外市场"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "印度",
-      "CoinSwitch",
-      "FEMA",
-      "加密监管"
-    ],
-    "context": "印度在维持 30% 加密资本利得税的同时强化外汇执法，本土交易所跨境资金通道合规压力陡增。",
-    "contentHtml": "<p>印度执法局（ED）正式指控加密交易所 CoinSwitch 涉嫌开展规模高达 4.7 万亿卢比（约 50 亿美元）的跨境加密交易。</p>\n<p>监管方认为相关交易涉嫌违反印度《外汇管理法》（FEMA）关于跨境资金流动的严格规定。</p>\n<p>在印度维持高额加密税率且暂未出台全面监管立法的背景下，外汇合规已成为当地加密平台面临的最大执法红线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-30 15:35（北京时间）</p>\n<p>BREAKING: 🇮🇳 ED accuses CoinSwitch of conducting ₹47,000 crore ($5 billion) in cross-border crypto transactions allegedly violating FEMA. https://t.co/tgIvXH9lKS</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2138177191901110612\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2138177191901110612</a> ｜ 互动数据：27 赞 / 0 转发 / 6 书签 / 4342 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138170804777238689",
-    "title": "Coinbase 总监最新测算：中本聪或持有 111.6 万枚比特币，估值 533 亿美元",
-    "originalTitle": "Satoshi Nakamoto may hold 1.116 million BTC worth $53.3 billion, nearly $1 billion more than previously estimated.",
-    "author": "@CryptooIndia (Crypto India)",
-    "summary": "Coinbase 总监 Conor Grogan 发布最新链上测算称，比特币创始人中本聪可能持有约 111.6 万枚 BTC，按当前价格计算价值约 533 亿美元。这一持仓估值比市场此前普遍估计的水平多出近 10 亿美元。",
-    "url": "https://x.com/CryptooIndia/status/2138170804777238689",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:10:19.000Z",
-    "fetchedAt": "2026-12-30T08:02:48.275Z",
-    "score": 81,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "市场动态"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "比特币",
-      "中本聪",
-      "Coinbase",
-      "链上数据"
-    ],
-    "context": "中本聪早期休眠地址的规模与归属一直是加密市场衡量比特币实际流通筹码的重要参考。",
-    "contentHtml": "<p>Coinbase 总监 Conor Grogan 指出，中本聪实际控制的比特币数量可能达到 111.6 万枚。</p>\n<p>按当前市价计算，这批早期休眠资产总价值约 533 亿美元，比此前行业主流测算高出近 10 亿美元。</p>\n<p>这一更新再次引发加密社区对早期矿工地址归属及比特币真实流通供应量的讨论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-30 15:10（北京时间）</p>\n<p>Satoshi Nakamoto may hold 1.116 million BTC worth $53.3 billion, nearly $1 billion more than previously estimated.</p>\n<p>– Conor Grogan, Coinbase director https://t.co/bAOEHw9Nx3</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2138170804777238689\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2138170804777238689</a> ｜ 互动数据：42 赞 / 0 转发 / 0 书签 / 4412 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138169467624739221",
-    "title": "FBI 介入调查谷歌两款主力 AI 模型代码遭黑客窃取事件",
-    "originalTitle": "BREAKING: 🇺🇸 FBI investigates hack that stole code from two of Google's most powerful AI models.",
-    "author": "@CryptooIndia (Crypto India)",
-    "summary": "据最新消息，美国联邦调查局（FBI）已正式介入调查针对谷歌的黑客入侵事件，该事件导致谷歌两款最强 AI 模型的相关代码被窃取。随着联邦执法机构下场，前沿大模型研发环境的安全防护升级为国家级关注议题。",
-    "url": "https://x.com/CryptooIndia/status/2138169467624739221",
-    "source": "X",
-    "publishedAt": "2026-12-30T07:05:01.000Z",
-    "fetchedAt": "2026-12-30T08:02:48.275Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "网络安全",
-      "Google"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "FBI",
-      "谷歌",
-      "Gemini",
-      "AI安全"
-    ],
-    "context": "此前谷歌已确认圣诞期间 Gemini 4 测试环境代码被复制，FBI 介入意味着调查进入联邦刑事执法层面。",
-    "contentHtml": "<p>美国联邦调查局（FBI）已针对谷歌两款主力 AI 模型代码遭窃事件展开正式调查。</p>\n<p>此前 Alphabet 披露圣诞假期期间有入侵者借员工凭证复制了 Gemini 4 相关测试环境代码，但否认客户数据受损。</p>\n<p>联邦执法机构介入凸显前沿大模型的源码与训练基建已成为高价值网络攻击目标。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-30 15:05（北京时间）</p>\n<p>BREAKING: 🇺🇸 FBI investigates hack that stole code from two of Google's most powerful AI models. https://t.co/rEUGLQvuc1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2138169467624739221\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2138169467624739221</a> ｜ 互动数据：15 赞 / 0 转发 / 1 书签 / 3754 浏览</p>"
   }
 ]
