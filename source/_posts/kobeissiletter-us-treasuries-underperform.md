@@ -10,6 +10,9 @@ tags:
   - "宏观"
 categories:
   - 翻译
+audio: /uploads/kobeissiletter-us-treasuries-underperform/audio.mp3
+audio_mode: podcast
+audio_duration: "06:55"
 ---
 中文翻译｜原作者 [The Kobeissi Letter](https://x.com/KobeissiLetter)
 
