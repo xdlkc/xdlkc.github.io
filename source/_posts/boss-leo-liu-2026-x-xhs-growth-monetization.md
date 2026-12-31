@@ -15,6 +15,9 @@ original_url: https://x.com/boss_leo_liu/status/2135212633037176998
 original_title: "2026 年底 X 与小红书起号、爆款工作流与变现实战合集"
 canonical_original: true
 cover: /uploads/boss-leo-liu-2026-x-xhs-growth-monetization/cover.jpg
+audio: /uploads/boss-leo-liu-2026-x-xhs-growth-monetization/audio.mp3
+audio_mode: podcast
+audio_duration: "11:43"
 ---
 ![](/uploads/boss-leo-liu-2026-x-xhs-growth-monetization/cover.jpg)
 
