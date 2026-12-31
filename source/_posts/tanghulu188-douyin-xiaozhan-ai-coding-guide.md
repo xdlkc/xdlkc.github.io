@@ -15,6 +15,9 @@ original_url: https://x.com/Tanghulu188/status/2135684591373684861
 original_title: "抖音小站来了：AI 编程新流量入口保姆级教程"
 canonical_original: true
 cover: /uploads/tanghulu188-douyin-xiaozhan-ai-coding-guide/media-01.jpg
+audio: /uploads/tanghulu188-douyin-xiaozhan-ai-coding-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "06:45"
 ---
 ![](/uploads/tanghulu188-douyin-xiaozhan-ai-coding-guide/media-01.jpg)
 
