@@ -9,8 +9,26 @@
   "higherIsBetter": true,
   "sourceName": "SWE-bench Official",
   "sourceUrl": "https://www.swebench.com/",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "entries": [
+    {
+      "model": "MiniMax-M2.5",
+      "provider": "MiniMax",
+      "openWeights": true,
+      "reasoning": true,
+      "score": 81.2,
+      "releaseDate": "2026-03-27",
+      "notes": "Agent: Lingxi"
+    },
+    {
+      "model": "Claude 4.5 Sonnet",
+      "provider": "Anthropic",
+      "openWeights": false,
+      "reasoning": false,
+      "score": 79.4,
+      "releaseDate": "2025-10-29",
+      "notes": "Agent: InfCode"
+    },
     {
       "model": "Claude 4.5 Opus",
       "provider": "Anthropic",
@@ -30,6 +48,15 @@
       "notes": "Agent: TRAE"
     },
     {
+      "model": "Claude Opus 4.5",
+      "provider": "Anthropic",
+      "openWeights": false,
+      "reasoning": true,
+      "score": 77.6,
+      "releaseDate": "2025-11-27",
+      "notes": "Agent: OpenHands"
+    },
+    {
       "model": "Gemini 3 Pro Preview",
       "provider": "Google",
       "openWeights": false,
@@ -46,6 +73,15 @@
       "score": 76.8,
       "releaseDate": "2025-08-04",
       "notes": "Agent: EPAM AI/Run Developer Agent"
+    },
+    {
+      "model": "KAT-Coder",
+      "provider": "Kwaipilot",
+      "openWeights": false,
+      "reasoning": false,
+      "score": 76.4,
+      "releaseDate": "2025-09-16",
+      "notes": "Agent: SWE-agent"
     },
     {
       "model": "Gemini 3 Flash",
@@ -84,15 +120,6 @@
       "notes": "Agent: Harness AI"
     },
     {
-      "model": "Claude 4.5 Sonnet",
-      "provider": "Anthropic",
-      "openWeights": false,
-      "reasoning": false,
-      "score": 74.8,
-      "releaseDate": "2025-11-03",
-      "notes": "Agent: Sonar Foundation Agent"
-    },
-    {
       "model": "GPT-5",
       "provider": "OpenAI",
       "openWeights": false,
@@ -118,33 +145,6 @@
       "score": 72.8,
       "releaseDate": "2026-02-17",
       "notes": "Agent: mini-SWE-agent"
-    },
-    {
-      "model": "GPT 5.2",
-      "provider": "OpenAI",
-      "openWeights": false,
-      "reasoning": false,
-      "score": 72.8,
-      "releaseDate": "2026-02-17",
-      "notes": "Agent: mini-SWE-agent"
-    },
-    {
-      "model": "GPT 5.2 Codex",
-      "provider": "OpenAI",
-      "openWeights": false,
-      "reasoning": false,
-      "score": 72.8,
-      "releaseDate": "2026-02-19",
-      "notes": "Agent: mini-SWE-agent"
-    },
-    {
-      "model": "Kimi K2",
-      "provider": "Moonshot AI",
-      "openWeights": false,
-      "reasoning": false,
-      "score": 71.2,
-      "releaseDate": "2025-10-14",
-      "notes": "Agent: Lingxi v1.5"
     }
   ]
 }
