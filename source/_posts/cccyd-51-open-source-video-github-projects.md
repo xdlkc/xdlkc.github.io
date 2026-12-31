@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/cccyd_qwq/status/2127721094463528993
 original_title: "51 个 GitHub 开源免费做视频的项目合集"
 canonical_original: true
+audio: /uploads/cccyd-51-open-source-video-github-projects/audio.mp3
+audio_mode: podcast
+audio_duration: "10:38"
 ---
 GitHub 上开源、免费做视频的项目合集
 
