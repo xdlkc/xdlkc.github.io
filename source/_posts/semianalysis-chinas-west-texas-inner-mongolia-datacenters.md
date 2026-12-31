@@ -11,6 +11,9 @@ tags:
   - "SemiAnalysis"
 categories:
   - 翻译
+audio: /uploads/semianalysis-chinas-west-texas-inner-mongolia-datacenters/audio.mp3
+audio_mode: podcast
+audio_duration: "07:55"
 ---
 中文翻译｜原作者 [SemiAnalysis](https://x.com/SemiAnalysis_)
 
