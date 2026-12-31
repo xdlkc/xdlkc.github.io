@@ -10,6 +10,9 @@ tags:
   - "日报"
 categories:
   - 翻译
+audio: /uploads/testingcatalog-daily-ai-brief-dec-10/audio.mp3
+audio_mode: podcast
+audio_duration: "07:17"
 ---
 中文翻译｜原作者 [🚨 AI News | TestingCatalog](https://x.com/testingcatalog)
 
