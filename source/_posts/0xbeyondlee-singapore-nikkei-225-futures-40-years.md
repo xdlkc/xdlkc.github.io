@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/0xBeyondLee/status/2136382983363822043
 original_title: "40 年前，全球第一个推出日经 225 指数期货的国家，居然是新加坡 🇸🇬"
 canonical_original: true
+audio: /uploads/0xbeyondlee-singapore-nikkei-225-futures-40-years/audio.mp3
+audio_mode: podcast
+audio_duration: "07:39"
 ---
 
 > 原作者：解构师 Beyond（@0xBeyondLee）｜原文：<https://x.com/0xBeyondLee/status/2136382983363822043>｜发布时间：2026-12-25 16:46（北京时间）
