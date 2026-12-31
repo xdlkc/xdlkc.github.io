@@ -1,0 +1,20 @@
+{
+  "slug": "artificialanlys-vials-aa-v2-handshake",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2114,
+  "chunks": 1,
+  "duration_ms": 400104,
+  "duration": "06:40",
+  "cache_hash": "f9c51af24a91a74a",
+  "highlights": [
+    "科研图表推理：VIALS 要求模型从凝胶印迹、流式细胞术图谱、质粒图谱及系统发育树中提取证据并形成具体科学结论，评测的是图表到结论的证据链，而非泛化的图像描述能力。",
+    "公私双集评测：VIALS-AA v2 在161项公开任务上新增50项私有任务，总量达211项；私有集保持子领域与问题类型一致，并沿用pass^3统一汇总且分集报告。",
+    "榜首并非显著：Gemini 4 Neon以71%领先GPT-6.3 Astra的70%，Claude Fable 5.2与Sonnet 5.6同为69%；前四仅差约2点，且均用最高推理强度。",
+    "私有集检验泛化：头部十模型相对公开集平均高约12点，其余十四模型平均低约1点；六模型反而降分，DeepSeek V4.1 Flash 1017(max)与Qwen4 Max各降约10点。",
+    "能效选型边界：GPT-6.3 Astra每题用3.6k输出token、9轮交互、10次工具调用和1.0分钟；三款对比模型输出量约7～20倍。该比较仅覆盖生命科学图表任务，不能直接外推通用科研代理。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

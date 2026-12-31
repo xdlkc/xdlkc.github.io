@@ -10,6 +10,9 @@ tags:
   - "模型评测"
 categories:
   - 翻译
+audio: /uploads/artificialanlys-vials-aa-v2-handshake/audio.mp3
+audio_mode: podcast
+audio_duration: "06:40"
 ---
 中文翻译｜原作者 [Artificial Analysis](https://x.com/ArtificialAnlys)
 
