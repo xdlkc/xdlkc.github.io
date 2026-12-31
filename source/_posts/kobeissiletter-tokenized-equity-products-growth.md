@@ -11,6 +11,9 @@ tags:
   - "代币化"
 categories:
   - 翻译
+audio: /uploads/kobeissiletter-tokenized-equity-products-growth/audio.mp3
+audio_mode: podcast
+audio_duration: "05:49"
 ---
 中文翻译｜原作者 [The Kobeissi Letter](https://x.com/KobeissiLetter)
 
