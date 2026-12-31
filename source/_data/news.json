@@ -1,5 +1,244 @@
 [
   {
+    "id": "x-hot-20261231-2138544763313778992",
+    "title": "Coinbase 披露 8750 万美元失窃细节：黑客提前一年在 Solana 测试充值漏洞",
+    "originalTitle": "《Coinbase 披露 8750 万美元失窃细节：黑客提前一年测试，利用 Solana 账户漏洞》  （作者 Coinbase）  ",
+    "author": "@wublockchain12 (吴说区块链)",
+    "summary": "据吴说区块链援引 Coinbase 披露，12 月 25 日发生的 8750 万美元自有资金失窃事件源于 Solana 充值验证漏洞。攻击者通过关闭并重建代币账户在保留地址不变的同时篡改所有权，骗过入账校验，且早在 2025 年 5 月起就在 Solana 主网向多家交易所存款地址做过测试。",
+    "url": "https://x.com/wublockchain12/status/2138544763313778992",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:56:18.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密安全",
+      "交易所",
+      "区块链"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Coinbase",
+      "Solana",
+      "黑客攻击",
+      "加密安全"
+    ],
+    "context": "顶级合规交易所因公链账户模型边界条件遭巨额盗窃，暴露出跨链充值校验逻辑的长期潜伏风险，全行业交易所预计将紧急排查同类漏洞。",
+    "contentHtml": "<p>Coinbase 正式复盘 2026 年 12 月 25 日发生的重大安全事故：约 8750 万美元 Coinbase 自有资金被盗，根源在于 Solana 链上充值验证逻辑存在漏洞。</p>\n<p>攻击者利用 Solana 账户机制，先关闭再重新创建代币账户，在保持账户地址不变的前提下改变所有权，诱导系统把并未实际收到的代币计入余额。更值得警惕的是，调查显示黑客早在 2025 年 5 月就在 Solana 主网进行过类似测试，并曾向多家交易所的充值地址发送试探交易。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@wublockchain12（吴说区块链） · 2026-12-31 15:56（北京时间）</p>\n<p>《Coinbase 披露 8750 万美元失窃细节：黑客提前一年测试，利用 Solana 账户漏洞》  （作者 Coinbase）  <br><br>Coinbase 披露，2026 年 12 月 25 日发生的安全事件源于 Solana 充值验证漏洞，攻击者通过关闭并重新创建代币账户，在保持账户地址不变的情况下更改所有权，使系统将未实际收到的代币记入账户，最终盗走约 8750 万美元 Coinbase 自有资金。调查还发现，攻击者最早于 2025 年 5 月就在 Solana 主网上测试类似攻击，并曾向多家交易所存款地址发送测试交易。阅读全文：https://t.co/yjEe7rQZOd</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/wublockchain12/status/2138544763313778992\" target=\"_blank\" rel=\"noopener\">https://x.com/wublockchain12/status/2138544763313778992</a> ｜ 互动数据：0 赞 / 0 转发 / 0 书签 / 357 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138544418487742898",
+    "title": "马斯克回击纽约时报「Grok 收集 Anthropic 数据」报道：训练量达 130 万亿词元",
+    "originalTitle": "马斯克激情开麦怼纽约时报，评价纽约时报“贩卖半真半假和彻头彻尾的谎言”",
+    "author": "@DeFi8362 (DeFi小矿工)",
+    "summary": "针对《纽约时报》称 Grok 收集 Anthropic 数据训练自家模型的报道，马斯克强硬回击，斥责该报「贩卖半真半假和彻头彻尾的谎言」。他同时披露自家模型训练规模约为 130 万亿词元，称 Anthropic 提供的那点编程示例微不足道、根本无关紧要。",
+    "url": "https://x.com/DeFi8362/status/2138544418487742898",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:54:56.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "大模型训练",
+      "行业动态"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "马斯克",
+      "Grok",
+      "Anthropic",
+      "训练数据"
+    ],
+    "context": "头部 AI 实验室围绕模型蒸馏与训练数据来源的舆论摩擦持续升级，130 万亿词元的训练规模表态也折射出前沿预训练算力与数据门槛。",
+    "contentHtml": "<p>针对《纽约时报》关于 Grok 收集 Anthropic 数据用于模型训练的报道，马斯克在 X 上正面回怼，称《纽约时报》在「贩卖半真半假和彻头彻尾的谎言」。</p>\n<p>马斯克同时给出具体量级作为反驳：自家训练使用约 130 万亿个词元（tokens），相比之下 Anthropic 提供的少量编程示例根本无关紧要。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@DeFi8362（DeFi小矿工） · 2026-12-31 15:54（北京时间）</p>\n<p>马斯克激情开麦怼纽约时报，评价纽约时报“贩卖半真半假和彻头彻尾的谎言”<br><br>关于纽约时报爆出的grok收集Anthropic数据训练自家模型，马斯克说“我们使用约130万亿个词元进行训练。Anthropic 提供的那点微不足道的编程示例根本无关紧要。” https://t.co/0BkveOC59g https://t.co/FhGeOCFPzb</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/DeFi8362/status/2138544418487742898\" target=\"_blank\" rel=\"noopener\">https://x.com/DeFi8362/status/2138544418487742898</a> ｜ 互动数据：0 赞 / 0 转发 / 0 书签 / 99 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138542725796343930",
+    "title": "Gergely Orosz 批评 Anthropic CEO 发声避重就轻，回避本周三大产品争议",
+    "originalTitle": "Anthropic’s CEO makes a post and avoids talking about any of the controversies they did that rocked the tech industry this week:",
+    "author": "@GergelyOrosz (Gergely Orosz)",
+    "summary": "知名技术专栏作者 Gergely Orosz 发文点名批评 Anthropic CEO，称其最新公开发言完全避开了本周震动科技圈的三起风波，包括被指在客户端捆绑收集用户数据的软件、Claude 干扰常规开发工作，以及以「安全」为由拒绝执行基础任务。",
+    "url": "https://x.com/GergelyOrosz/status/2138542725796343930",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:48:12.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全",
+      "行业动态",
+      "大模型"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "隐私争议",
+      "GergelyOrosz"
+    ],
+    "context": "Anthropic 近期因客户端遥测隐私诉讼及模型过度拒答问题在开发者社区引发持续反弹，管理层公关回应正面临严厉审视。",
+    "contentHtml": "<p>《The Pragmatic Engineer》作者 Gergely Orosz 公开批评 Anthropic CEO 的最新表态避重就轻，对本周引发开发者社区强烈不满的三起核心争议只字未提。</p>\n<p>他列出的三项争议分别是：被指向所有客户分发具间谍软件特征的组件、Claude 干扰正常的常规开发工作，以及频繁以「安全」为借口拒绝处理最基础的编程需求。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GergelyOrosz（Gergely Orosz） · 2026-12-31 15:48（北京时间）</p>\n<p>Anthropic’s CEO makes a post and avoids talking about any of the controversies they did that rocked the tech industry this week:<br><br>- Ant shipping spyware to all customers<br><br>- Claude sabotaging vanilla dev work<br><br>- Claude refusing to do basic work on the basis of “security”<br><br>OK then https://t.co/PcEi8vjF1P</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GergelyOrosz/status/2138542725796343930\" target=\"_blank\" rel=\"noopener\">https://x.com/GergelyOrosz/status/2138542725796343930</a> ｜ 互动数据：117 赞 / 0 转发 / 3 书签 / 3313 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138539449034359286",
+    "title": "谷歌未发布模型 gemini-4-neon-2 现身 Linux 内核文档：盲测先于 TLA+ 查出死锁",
+    "originalTitle": "Unreleased gemini-4-neon-2 (dumb naming scheme ik) got leaked again, this time in a Google Linux kernel doc",
+    "author": "@Lentils80 (Lentils)",
+    "summary": "爆料称谷歌尚未公开发布的 gemini-4-neon-2 模型再次在一份谷歌 Linux 内核文档中被曝光。据称在盲测中，该模型从一份看似「干净」的 Linux 提交里找出了尚未修复的死锁，并在 TLA+ 形式化验证工具运行前就命中了全部 10 个漏洞。",
+    "url": "https://x.com/Lentils80/status/2138539449034359286",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:35:11.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "AI安全",
+      "系统工程"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Gemini",
+      "Google",
+      "Linux内核",
+      "形式化验证"
+    ],
+    "context": "大模型在操作系统内核并发死锁排查等高难度形式化验证场景的能力跃升，直接影响底层基础软件的审计与安全研发范式。",
+    "contentHtml": "<p>X 账号 @Lentils80 曝光，谷歌尚未正式发布的模型 gemini-4-neon-2 再次出现在一份谷歌 Linux 内核相关文档中。</p>\n<p>文档披露的盲测结果显示，该模型在一个被视为「干净」的 Linux 内核代码提交中定位到一个未修复的死锁，并且在 TLA+ 验证器运行之前就提前找出了 10/10 全部漏洞，展现出自研前沿模型在底层并发缺陷排查上的强悍能力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Lentils80（Lentils） · 2026-12-31 15:35（北京时间）</p>\n<p>Unreleased gemini-4-neon-2 (dumb naming scheme ik) got leaked again, this time in a Google Linux kernel doc<br><br>In a blind test, it found an unfixed deadlock in a &quot;clean&quot; Linux commit &amp; spotted 10/10 bugs before the TLA+ verifier even ran<br><br>Privileges of being in the Fairwind program https://t.co/uvzAlgPDSj</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Lentils80/status/2138539449034359286\" target=\"_blank\" rel=\"noopener\">https://x.com/Lentils80/status/2138539449034359286</a> ｜ 互动数据：42 赞 / 0 转发 / 7 书签 / 1697 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138538724036157943",
+    "title": "美国发布后量子加密迁移新指引，ZKsync 称已提前一周启用无配对哈希证明",
+    "originalTitle": "We welcome the U.S. government's new guidance on post-quantum migration.",
+    "author": "@zksync (ZKsync)",
+    "summary": "ZKsync 发文回应美国政府最新发布的后量子密码迁移指引，指出新规将基于配对的密码学（pairing-based cryptography）列入最高紧急级别、要求立即缓解。ZKsync 表示旗下 Era 和 Prividium 链已于 12 月 23 日提前上线强制无配对哈希证明，并正与金融机构推进过渡。",
+    "url": "https://x.com/zksync/status/2138538724036157943",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:32:18.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密安全",
+      "监管政策",
+      "量子计算"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "后量子加密",
+      "ZKsync",
+      "监管政策",
+      "密码学"
+    ],
+    "context": "美国政府将配对密码学列为后量子迁移最紧急事项，意味着大量依赖传统零知识证明曲线的公链与金融基础设施面临合规与底层升级压力。",
+    "contentHtml": "<p>ZKsync 官方表示欢迎美国政府刚刚发布的后量子加密（Post-Quantum）迁移新指引。该指引将基于配对的密码学（pairing-based cryptography）划入最高紧急等级，要求立即采取缓解措施。</p>\n<p>ZKsync 披露，ZKsync Era 和 Prividium 链已在 12 月 23 日提前一周落地应对方案——现在每个批次除了原有证明外，都必须额外通过一个不依赖配对的哈希证明，目前团队已在与金融机构合作推进后量子过渡。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@zksync（ZKsync） · 2026-12-31 15:32（北京时间）</p>\n<p>We welcome the U.S. government's new guidance on post-quantum migration.<br><br>It puts pairing-based cryptography in its most urgent tier: mitigate immediately. <br><br>ZKsync Era and Prividium chains did that a week earlier. Since December 23, every batch must also pass a hash-based proof that uses no pairings.<br><br>We are already working with financial institutions on this transition. <br><br>Here is what we have shipped and published so far 👇</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/zksync/status/2138538724036157943\" target=\"_blank\" rel=\"noopener\">https://x.com/zksync/status/2138538724036157943</a> ｜ 互动数据：35 赞 / 0 转发 / 4 书签 / 9265 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138538218110742575",
+    "title": "路透报道：中国消费补贴热潮退坡，内需提振问题仍待破解",
+    "originalTitle": "China's consumer subsidy boom fades, leaving demand problem unsolved https://t.co/7RKVHZkBtR",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社报道指出，随着前期「以旧换新」等消费补贴带动的集中释放效应逐步消退，中国消费增速面临回落压力，深层次的内需不足问题仍未得到根本解决。",
+    "url": "https://x.com/Reuters/status/2138538218110742575",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:30:17.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "中国市场",
+      "消费政策"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "消费补贴",
+      "内需",
+      "宏观经济",
+      "路透"
+    ],
+    "context": "补贴政策边际效应递减后，2027 年宏观政策是否转向居民收入端支持与服务消费刺激，是观察中国宏观资产定价的关键变量。",
+    "contentHtml": "<p>路透社最新报道关注中国消费走势：在前期补贴拉动的集中购买热潮逐渐退坡后，深层的内需不足问题依然悬而未决。</p>\n<p>市场正密切观察跨年后新一轮财政与促消费工具的接续力度，以判断 2027 年消费板块与宏观增长的修复斜率。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 15:30（北京时间）</p>\n<p>China's consumer subsidy boom fades, leaving demand problem unsolved https://t.co/7RKVHZkBtR</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138538218110742575\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138538218110742575</a> ｜ 互动数据：6 赞 / 0 转发 / 0 书签 / 20206 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138538147419926668",
+    "title": "路透快讯：特朗普签署法案，至少在 2042 年前禁止中国汽车进入美国市场",
+    "originalTitle": "President Donald Trump signed legislation to ban Chinese cars through at least 2042 after lawmakers sounded the alarm on national security and job concerns, according to a White House official https:/",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社援引白宫官员消息称，美国总统特朗普已正式签署立法，至少在 2042 年之前禁止中国汽车进入美国市场。美国国会议员此前以国家安全和本土就业担忧为由推动了该法案。",
+    "url": "https://x.com/Reuters/status/2138538147419926668",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:30:01.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "国际贸易",
+      "宏观政策",
+      "汽车产业"
+    ],
+    "region": [
+      "美国",
+      "中国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "特朗普",
+      "中国汽车",
+      "中美贸易",
+      "路透"
+    ],
+    "context": "长达 16 年的立法禁令进一步锁死了中国整车直接出口美国的路径，倒逼中国车企加速转向欧洲、东南亚、拉美等非美市场及本地化建厂。",
+    "contentHtml": "<p>路透社援引白宫官员消息，美国总统特朗普已正式签署法案，至少在 2042 年之前全面禁止中国汽车进入美国市场。</p>\n<p>该法案由美国国会议员以国家安全及本土就业保护为由推动落地，标志着中美在智能网联汽车与制造业领域的脱钩进一步长期化、法制化。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 15:30（北京时间）</p>\n<p>President Donald Trump signed legislation to ban Chinese cars through at least 2042 after lawmakers sounded the alarm on national security and job concerns, according to a White House official https://t.co/xrDcZou6mq https://t.co/aMLlDOCdki</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138538147419926668\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138538147419926668</a> ｜ 互动数据：13 赞 / 0 转发 / 2 书签 / 18677 浏览</p>"
+  },
+  {
     "id": "aihot-20261231-gnews-ashare-40ef02d5",
     "title": "A股三大指数全日升0.8%至1.7%，全年累跌9%至30.5%",
     "originalTitle": "《沪深》A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5% - AASTOCKS.com",
@@ -31,6 +270,74 @@
     ],
     "context": "年度收官交易日的指数数据，直观反映A股全年整体下行格局，可作为评估市场年度表现的基准。",
     "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1hnWE5FT3JsX3dlSTc0ZFRFNE1SVUlhRzJWTnk1el9RSVdNRm9IV0hneEpfNDVqdDhRQV9DWWNyb0RuYkI3Rm1IMDdPWTBaNHV0WUZTTkhLaDFLWGVYUVZ4LU9MbUtSRmYtOUxYRV80ZUFyU21WalU0dGp2UW1OZmRYMUd1WTIyQXJnSU1FYTJ1STFJQzFYNVpidzdKRGlndWc?oc=5\" target=\"_blank\">《沪深》A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5%</a>  <font color=\"#6f6f6f\">AASTOCKS.com</font></p>"
+  },
+  {
+    "id": "x-hot-20261231-2138535654006898721",
+    "title": "路透快讯：中国国有投资机构表态将出手协助稳定股市",
+    "originalTitle": "China state investment firms pledge to help stabilise stock market https://t.co/ULyCEfVWAC",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社快讯称，中国多家国有投资机构公开表态，将采取行动协助维护国内股票市场稳定。在年底收官节点释放稳市信号，有助于托底市场预期并稳定权重板块情绪。",
+    "url": "https://x.com/Reuters/status/2138535654006898721",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:20:06.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "A股市场",
+      "宏观政策",
+      "中国市场"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "中国股市",
+      "国家队",
+      "稳市",
+      "路透"
+    ],
+    "context": "国有投资机构在跨年时点明确释放维稳信号，通常对 A 股与港股大盘权重股的流动性与风险偏好有直接托举作用。",
+    "contentHtml": "<p>路透社突发快讯报道，中国国有投资机构承诺将出手协助稳定股票市场。</p>\n<p>在 2026 年最后一个交易日节点释放明确的「稳市」表态，市场普遍关注后续增持规模与重点托底方向对开年行情的影响。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 15:20（北京时间）</p>\n<p>China state investment firms pledge to help stabilise stock market https://t.co/ULyCEfVWAC</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138535654006898721\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138535654006898721</a> ｜ 互动数据：15 赞 / 0 转发 / 1 书签 / 24902 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138534760326774900",
+    "title": "Addy Osmani 分享 Agent 验证闭环经验：每漏一个 Bug 都要沉淀成防复发规则",
+    "originalTitle": "This is a good post on helping agents verify their work.",
+    "author": "@addyosmani (Addy Osmani)",
+    "summary": "谷歌工程负责人 Addy Osmani 指出，让 AI 编程智能体自己验证工作时，每次人工复核发现漏网 Bug，都应追问为何自带测试没拦住，并把原因固化为属性测试、Lint 规则或验证步骤。这条经验在过去一年里持续有效，因为每一层新增校验都会让后续所有智能体受益。",
+    "url": "https://x.com/addyosmani/status/2138534760326774900",
+    "source": "X",
+    "publishedAt": "2026-12-31T07:16:33.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI编程",
+      "智能体",
+      "工程实践"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Agent",
+      "AI编程",
+      "工程实践",
+      "AddyOsmani"
+    ],
+    "context": "随着 AI 编码工具进入大规模生产环境，如何搭建持续进化的自动化验证闭环已成为工程团队提效控风险的核心抓手。",
+    "contentHtml": "<p>Addy Osmani 分享了一条关于 AI 智能体工作流验证的实战经验：当你在人工审核阶段发现漏网 Bug 时，不要只让 Agent 把问题改掉就完事，还要接着追问它为什么自己的测试没能提前抓住这个漏洞——是压根没跑起来，还是测试用例本身也有问题。</p>\n<p>把排查出来的盲区直接转成属性测试、Lint 规则，或者写进 Agent 的固定验证步骤，就能防止同类错误反复出现。他也提醒，校验层本身同样需要人工把关，不能假设自动化验证万无一失，但每补齐一层校验都会为后续所有 Agent 带来复利。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@addyosmani（Addy Osmani） · 2026-12-31 15:16（北京时间）</p>\n<p>This is a good post on helping agents verify their work.<br><br>Another tip is your verification loop should improve whenever a bug slips through. <br><br>If you run into a bug while reviewing, ask the agent to fix it and then ask why the bug wasn't detected by the agent's own tests. Perhaps it never ran the app or maybe the bug was in the agent's test case as well as in the code. Convert this insight into a property test, lint rule or add an explicit step to the agent's verify skill, so that the next time it encounters a similar issue, it can prevent it. <br><br>Keep humans reviewing the verification layers too. Don't assume they are perfect.<br><br>One piece of advice that hasn't expired since a year ago is to find a way for your agent to check its work. I think this is because this is a compounding piece of advice - each validation mechanism you add helps future agents.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/addyosmani/status/2138534760326774900\" target=\"_blank\" rel=\"noopener\">https://x.com/addyosmani/status/2138534760326774900</a> ｜ 互动数据：278 赞 / 0 转发 / 506 书签 / 24532 浏览</p>"
   },
   {
     "id": "aihot-20261231-sina-finance-ddece94a",
@@ -297,6 +604,40 @@
     ],
     "context": "精炼铜是电网、新能源与 AI 数据中心基建的关键上游材料，美国突发加征 15% 关税将对金属期货及下游制造端形成直接冲击。",
     "contentHtml": "<p>路透社突发快讯，特朗普宣布对美国进口的精炼铜统一加征 15% 关税，并于 1 月 1 日立即生效。</p>\n<p>铜既是传统工业晴雨表，也是 AI 数据中心与电力基建的核心原材料，关税落地将推高美国本土用铜成本并加剧全球铜贸易流向重构。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 14:50（北京时间）</p>\n<p>Trump imposes 15% tariff on refined copper imports from January 1 https://t.co/kkdi1OrADu</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138528111738150995\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138528111738150995</a> ｜ 互动数据：5 赞 / 1 转发 / 0 书签 / 14846 浏览</p>"
+  },
+  {
+    "id": "x-hot-20261231-2138527601966961085",
+    "title": "Freebuff 公布免费 AI 商业计划：10 人团队做到 7.5 万日活、单用户广告收益超 Meta",
+    "originalTitle": "Announcing the Freebuff Master Plan:",
+    "author": "@jahooma (James Grugett)",
+    "summary": "Freebuff 创始人 James Grugett 发布长文公布「免费 AI 总体规划」：公司从今年 5 月的 1 人起步，目前 10 人团队已做到 7.5 万日活（月增 74%）、800 万美元年化收入，累计融资 1500 万美元。其核心模式是用开源模型压低推理成本，并通过「智能体广告」实现单用户日均 0.32 美元收入，高于 Meta 的 0.19 美元。",
+    "url": "https://x.com/jahooma/status/2138527601966961085",
+    "source": "X",
+    "publishedAt": "2026-12-31T06:48:06.000Z",
+    "fetchedAt": "2026-12-31T08:01:12.503Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "商业模式",
+      "独立开发",
+      "智能体"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Freebuff",
+      "AI广告",
+      "一人公司",
+      "商业模式"
+    ],
+    "context": "在大模型推理成本快速下探背景下，广告驱动的免费全能 AI 套件正成为挑战订阅制巨头的新商业样本。",
+    "contentHtml": "<p>Freebuff 创始人 James Grugett 发文公开公司发展数据与 1000 亿美元路线图：团队从 5 月仅他 1 人扩至目前旧金山 10 人（4 联合创始人、4 工程师、2 销售），已实现 7.5 万日活（月环比增长 74%）和 800 万美元年化收入，累计融资 1500 万美元，目标是 2027 年做到 1000 万日活。</p>\n<p>Freebuff 主打全免费 AI 套件（覆盖编程 Agent、学生、创意、办公和手机助手 Buffy），靠运行顶级开源模型与规模化推理压低成本，同时用「智能体广告」（用户确认后由 Agent 直接完成后续转化）变现。其披露目前单用户日收入达 0.32 美元，已超过 Meta 的 0.19 美元，且 40% 用户此前从未为任何编程 Agent 付费。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@jahooma（James Grugett） · 2026-12-31 14:48（北京时间）</p>\n<p>Announcing the Freebuff Master Plan:<br><br>How we make AI free for everyone in the world, and build a $100B company doing it.<br><br>We have over 75k DAUs, up 74% month over month, and a $8M annualized run rate. We have raised $15M total.<br>We have a team of 10 in San Francisco: 4 founders, 4 engineers, and 2 sales. That's up from a team of one (just me) in May earlier this year!<br><br>1. AI should be free for everyone<br>The cost of intelligence is dropping exponentially. AI models are starting to saturate every benchmark, and soon even a cheap model will solve almost any problem consumers ask of AI.<br><br>At Freebuff, we’re fast-forwarding to that future where unlimited intelligence is free for everyone in the world.<br><br>Why will people choose free?<br>Because they already did. Google search, YouTube, Facebook, Instagram, TikTok, Google Maps and Gmail all won by being free and great.<br><br>It's happening again with AI:<br>- 40% of our users don't pay for any coding agent. Others come to us when they hit the limits on their Claude, Codex or Cursor plan.<br>- In a recent survey, 70%(!) of users said our agent is on par with or better than paid agents.<br><br>Who is it for?<br>Everyone. We go person by person, figure out what would help them succeed, and build the best product for them.<br>- Developers: where we started, and our strongest product. About 40% of our users are experienced programmers, and 60% are beginners or non-technical.<br>- Students: among people who tell us their role when they sign up, students are already as common as developers.<br>- Creatives: design, social posts and video.<br>- Office workers: documents, spreadsheets, presentations and the everyday work around them.<br>- Everyone, on their phone: Buffy, our personal assistant, reached about 10,000 daily users within three weeks of launching this December.<br><br>Our 2027 goal is 10 million people using Freebuff every day. That takes about 50% growth per month, slower than we're growing today.<br><br>2. The Freebuff flywheel<br>We have two decisive advantages: we give more away for free, and we build better products. Both get stronger with every user we add.<br><br>Advantage 1: We give more away for free<br>The more we earn per user, and the less each user costs us, the more we can give away. Scale improves both.<br><br>We earn more per user:<br>- Advertiser network effects. More users bring more advertisers. More advertisers mean a better ad for every moment, which earns more per impression.<br>- New kinds of ads. On Google or Meta, you see an ad, click through to a website, look around, and maybe buy. With an agentic ad, you approve and the agent does the rest.<br>- Better targeting. People use Freebuff for all kinds of work, so we understand what they're trying to do: the project they're on, the tools they already use, and the problem they're solving right now. That lets us show an ad that actually helps.<br><br>Each user costs us less:<br>- Open-source models. We run the best open models without having spent billions training them.<br>- Efficient inference at scale. Inference companies compete for our volume, and the price keeps dropping.<br><br>So we give away more than anyone else can:<br>- Better models, with more usage<br>- Free cloud features, like a hosted computer working behind the scenes<br>- Free image generation<br>- Whatever people are paying for next<br><br>Advantage 2: We build better products<br>Free gets people to try us. They stay because Freebuff is better than what they'd pay for.<br>- An ambitious vision. We're building every AI product people need, not one tool.<br>- An extremely high quality bar. And we keep raising it.<br>- The best builders. Exponential growth lets us hire the most talented people. They make the products better and let us build more of them, which brings more growth and more great people. Everyone here owns something big.<br>- Everything in one bundle. Every product is free, under one brand people trust, with your memory and connected apps working across all of them. Each product we add makes the others more useful. A company selling one AI tool has to compete with all of ours, for free.<br><br>3. Why the big labs won't beat us<br>We compete with ChatGPT, Claude, Gemini, Meta’s Muse, and a handful of startups like OpenCode and Instinct.<br><br>Freebuff is the only one with the expansive vision to build all AI apps for free for everyone and a focused strategy to do so.<br><br>A rival has to beat us on both economics and product. They’ll lose a lot of money if their ads are not as profitable as ours, and users still won’t choose them if their products are not as good.<br><br>The big labs in the consumer market (OpenAI, Google, Meta) are not making the same focused bet we are. They are distracted by pursuing AGI, have an existing subscription business that a free product would cannibalize, and will not innovate as we are on agentic ads that generate more revenue per user than a display ad.<br><br>Freebuff also gets more useful the longer you use it. It remembers what you're working on and connects to the apps you already use, across every product we make. To switch, you'd have to set all of that up again somewhere else.<br><br>4. The path to $100B and beyond<br>Free products paid for by ads have already built two of the most valuable companies in the world: Google and Meta made $145B from ads in the third quarter of 2026 alone.<br><br>Consumer AI is next. ChatGPT alone has about 1.2 billion weekly users, a quarter of Americans use AI every day, and time spent in AI apps is projected to more than double in a year.<br><br>We already earn more per person than Meta does. Meta makes about $0.19 a day in revenue from each person who uses its apps. We make $0.32.<br><br>At that rate, 100 million daily users would bring in about $12B a year, enough to build a company worth around $100B. That's less than 3% of the people who use Meta's apps every day.<br><br>From there, we can expand again:<br>- Enterprise: we offer companies a better, more comprehensive product, and charge much less.<br>- Vertically integrated services: our coding agent helps decide which hosting service, LLM API and DNS provider you use. We can build our own versions and sell them through our ads.<br><br>Thanks for reading! Reach out to us at jobs@freebuff.com if you’re interested in building free AI for everyone.<br><br>And check out Freebuff if you haven't already haha:<br>https://t.co/h16gJDRcDx<br><br>—James</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/jahooma/status/2138527601966961085\" target=\"_blank\" rel=\"noopener\">https://x.com/jahooma/status/2138527601966961085</a> ｜ 互动数据：71 赞 / 7 转发 / 22 书签 / 2663 浏览</p>"
   },
   {
     "id": "x-hot-20261231-2138525652915773569",
@@ -4069,6 +4410,205 @@
     "contentHtml": "<p>博主 Max For AI 整理 Semafor 专访指出，OpenAI 硬件副总裁 Richard Ho 于 12 月 30 日公开表示，绝不排除 OpenAI 未来自己建晶圆厂的可能性，并直言要做到「Full Full Full Vertical」式的彻底垂直整合。</p>\n<p>这让人联想到 2024 年初 Sam Altman 提出的大规模建厂设想；不同的是，OpenAI 今年 6 月已经拿出首款自研推理芯片 Jalapeño（与博通联合设计、台积电代工，9 个月完成流片），如今在算力供应链上的野心正进一步向制造端延伸。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-31 08:03（北京时间）</p>\n<p>时隔2年，OpenAI高层再次表示未来会自建芯片工厂。<br><br>12月30日， @OpenAI  硬件副总裁Richard Ho在接受Semafor采访时，谈到了未来自己建晶圆厂的可能性。<br><br>他的原话是：“当然不会排除这种可能。你懂的，把垂直整合做到底，对吧？”<br><br>这里他一连用了三个Full，Full Full Full Vertical。<br><br>不知道大家还记不记得，2024年初，Sam Altman曾被曝试图筹集高达7万亿美元的资金，用于扩大全球芯片产能和建设AI基础设施，甚至向台积电提出了新建36座晶圆厂的设想。<br><br>当时台积电的高管们觉得这一想法实在是太荒谬了，以至于私下里给Sam Altman起了个外号，叫“播客老哥”（Podcasting Bro）🤣 <br><br>今年6月，OpenAI正式发布了自己的第一款推理芯片Jalapeño，由OpenAI和博通联合设计，台积电负责生产。从设计到流片仅用了9个月。<br><br>如今，OpenAI又开始惦记着自己建厂了。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2138425887095955686\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2138425887095955686</a> ｜ 互动数据：10 赞 / 0 转发 / 3 书签 / 1681 浏览</p>"
   },
   {
+    "id": "aihot-20261231-mof-news-0126e5e5",
+    "title": "国务院关税税则委员会公告调整对原产于加拿大部分进口商品的加征关税措施",
+    "originalTitle": "国务院关税税则委员会发布公告调整对原产于加拿大的部分进口商品加征关税措施",
+    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。此次为对既有对加加征关税安排的调整，具体商品范围与税率以官方公告为准。相关进出口企业与贸易市场需关注落地细节。",
+    "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261231_4007737.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T06:16:36.920Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "关税政策",
+      "中加贸易",
+      "国务院关税税则委员会",
+      "部委公告"
+    ],
+    "context": "对加关税措施调整直接关系中加双边贸易成本与相关进口行业安排，属部委级关键政策动态。",
+    "contentHtml": "<p>2026年12月31日 来源：国务院关税税则委员会办公室</p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，国务院关税税则委员会发布公告，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施，继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。&nbsp;</p><p>　　本次中加调整双边加征关税措施，有利于进一步深化中加经贸合作，更好实现互利共赢。&nbsp;</p>"
+  },
+  {
+    "id": "aihot-20261231-mof-news-0f776cd8",
+    "title": "国务院关税税则委员会公告：调整对原产于加拿大的部分进口商品加征关税措施",
+    "originalTitle": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
+    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。公告已通过财政部网站正式发布，涉及的进口商品范围与具体税率以公告全文为准。",
+    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
+    "source": "财政部 · 财政要闻与收支数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T04:16:08.952Z",
+    "score": 78,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "市场政策",
+      "宏观经济",
+      "政府动态",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "财政数据",
+      "关税调整",
+      "国务院关税税则委员会",
+      "中加贸易"
+    ],
+    "context": "对加关税措施调整属官方贸易政策动向，直接影响相关自加拿大进口商品的通关成本与中加经贸往来。",
+    "contentHtml": "<p><b>税委会公告2026年第9号</b></p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施。有关事项如下：</p><p>　　一、继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，具体商品范围见附件1。</p><p>　　二、不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税，具体商品范围见附件2。</p><p>　　附件：1.调整加征关税措施商品清单一</p><p>　　2.调整加征关税措施商品清单二</p><p>国务院关税税则委员会</p><p>2026年12月31日</p>"
+  },
+  {
+    "id": "aihot-20261231-stats-gov-cn-6a4fdf0b",
+    "title": "国家统计局发布2025年全国专利密集型产业增加值数据公告",
+    "originalTitle": "2025年全国专利密集型产业增加值数据公告",
+    "summary": "国家统计局发布2025年全国专利密集型产业增加值数据公告，公布该年度全国专利密集型产业增加值的官方统计结果。该数据为按年度发布的权威宏观经济核算，可用于跟踪专利密集型产业的规模变化。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 66,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "国家统计局",
+      "专利密集型产业",
+      "宏观数据"
+    ],
+    "context": "专利密集型产业增加值是国家统计局年度核算的官方指标，是观察创新相关经济体量的权威依据。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
+  },
+  {
+    "id": "aihot-20261231-stats-gov-cn-3c240186",
+    "title": "国家统计局发布2025年全国体育产业总规模与增加值数据公告",
+    "originalTitle": "2025年全国体育产业总规模与增加值数据公告",
+    "summary": "国家统计局发布2025年全国体育产业总规模与增加值数据公告，公布2025年度全国体育产业总规模与增加值两项核心统计指标。这是体育产业规模的年度权威官方数据，可用于跟踪体育产业发展与增长态势。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 65,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "金融与政策",
+      "宏观",
+      "政府动态"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "体育产业",
+      "国家统计局",
+      "宏观经济"
+    ],
+    "context": "体育产业年度统计公告按年发布，是衡量体育经济规模与增速的官方基准数据。",
+    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p>"
+  },
+  {
+    "id": "aihot-20261231-stats-gov-cn-ef206536",
+    "title": "国家统计局发布2026年12月中国采购经理指数运行情况",
+    "originalTitle": "2026年12月中国采购经理指数运行情况",
+    "summary": "国家统计局于2026年12月31日发布2026年12月中国采购经理指数（PMI）运行情况，披露当月PMI官方数据。该数据为观察当月经济景气变化的权威月度指标。",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+    "source": "国家统计局 · 权威宏观数据",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 68,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "政府动态",
+      "宏观",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "官方数据"
+    ],
+    "tags": [
+      "官方数据",
+      "政府动态",
+      "PMI",
+      "宏观数据",
+      "国家统计局"
+    ],
+    "context": "PMI是宏观经济的先行指标，每月官方发布受到市场与政策面的高度关注。",
+    "contentHtml": "<p><span>国家统计局服务业调查中心</span></p><p><span>中国物流与采购联合会</span></p><p><span>　　一、中国制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，制造业采购经理指数（</span><span>PMI</span><span>）为</span><span>49.5%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，制造业景气水平略有回升。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482121224_ORIGIN.png\" width=\"554\" height=\"349\" alt=\"\"></p><p><span>　　从企业规模看，大型企业</span><span>PMI</span><span>为</span><span>50.8%</span><span>，比上月上升</span><span>1.2</span><span>个百分点，高于临界点；中、小型企业</span><span>PMI</span><span>分别为</span><span>48.1%</span><span>和</span><span>47.0%</span><span>，比上月下降</span><span>1.7</span><span>个和</span><span>0.8</span><span>个百分点，低于临界点。</span></p><p><span>　　从分类指数看，构成制造业</span><span>PMI</span><span>的</span><span>5</span><span>个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。</span></p><p><span>　　生产指数为</span><span>51.2%</span><span>，比上月上升</span><span>0.7</span><span>个百分点，表明制造业生产保持扩张。</span></p><p><span>　　新订单指数为</span><span>49.3%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业市场需求景气水平有所回落。</span></p><p><span>　　原材料库存指数为</span><span>47.6%</span><span>，比上月下降</span><span>0.2</span><span>个百分点，表明制造业企业主要原材料库存量继续减少。</span></p><p><span>　　从业人员指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业企业用工景气度略有下降。</span></p><p><span>　　供应商配送时间指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，表明制造业原材料供应商交货时间继续加快。</span></p><p><span>表</span><span>1 </span><span>中国制造业</span><span>PMI</span><span>及构成指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n</td>\n<td rowspan=\"2\">\n<p><span>PMI</span></p></td>\n<td colspan=\"5\">\n</td></tr>\n<tr>\n<td>\n<p><span>生产</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>原材料</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>供应商</span></p>\n<p><span>配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.8</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>47.4</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.6</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr></tbody></table><p><span>　　</span><span>点击下载：</span><span><a href=\"https://www.stats.gov.cn/sj/zxfb/202612/P020261231312483223950.xls\" title=\"相关数据表\">相关数据表</a></span></p><p><span>表</span><span>2 </span><span>中国制造业</span><span>PMI</span><span>其他相关指标情况（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"9\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>进口</span></p></td>\n<td>\n<p><span>采购量</span></p></td>\n<td>\n<p><span>主要原材料购进价格</span></p></td>\n<td>\n<p><span>出厂</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>产成品</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>在手</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>生产经营</span></p>\n<p><span>活动预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>53.1</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>56.1</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>54.8</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>44.0</span></p></td>\n<td>\n<p><span>53.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>63.9</span></p></td>\n<td>\n<p><span>55.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>63.7</span></p></td>\n<td>\n<p><span>55.1</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>46.2</span></p></td>\n<td>\n<p><span>54.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>60.5</span></p></td>\n<td>\n<p><span>51.9</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>53.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>54.2</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>54.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>53.2</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>56.6</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>51.0</span></p></td>\n<td>\n<p><span>60.8</span></p></td>\n<td>\n<p><span>54.0</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>56.8</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>53.1</span></p></td></tr></tbody></table><p><span>　　二、中国非制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，非制造业商务活动指数为</span><span>50.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，升至临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482364766_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　分行业看，建筑业商务活动指数为</span><span>48.8%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业商务活动指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。从服务业行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于</span><span>55.0%</span><span>以上较高景气区间；零售、餐饮、房地产等行业商务活动指数均低于临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482539563_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482694494_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　新订单指数为</span><span>45.6%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业市场需求景气度略有回落。分行业看，建筑业新订单指数为</span><span>41.9%</span><span>，比上月下降</span><span>3.6</span><span>个百分点；服务业新订单指数为</span><span>46.3%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。</span></p><p><span>　　投入品价格指数为</span><span>48.3%</span><span>，比上月下降</span><span>0.8</span><span>个百分点，表明非制造业企业用于经营活动的投入品价格总体水平继续下降。分行业看，建筑业投入品价格指数为</span><span>43.0%</span><span>，比上月下降</span><span>5.5</span><span>个百分点；服务业投入品价格指数为</span><span>49.2%</span><span>，与上月持平。</span></p><p><span>　　销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，表明非制造业企业销售价格总体水平降幅收窄。分行业看，建筑业销售价格指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.2</span><span>个百分点；服务业销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.4</span><span>个百分点。</span></p><p><span>　　从业人员指数为</span><span>45.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业企业用工景气水平略有下降。分行业看，建筑业从业人员指数为</span><span>42.7%</span><span>，比上月上升</span><span>0.9</span><span>个百分点；服务业从业人员指数为</span><span>46.3%</span><span>，比上月下降</span><span>0.2</span><span>个百分点。</span></p><p><span>　　业务活动预期指数为</span><span>54.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，仍高于临界点，表明非制造业企业对市场发展预期总体稳定。分行业看，建筑业业务活动预期指数为</span><span>53.5%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业业务活动预期指数为</span><span>54.9%</span><span>，与上月持平。</span></p><p><span>表</span><span>3 </span><span>中国非制造业主要分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>商务活动</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>投入品</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>销售价格</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>业务活动</span></p>\n<p><span>预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.3</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>54.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>44.3</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.2</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>55.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>52.5</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>45.9</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr></tbody></table><p><span>表</span><span>4 </span><span>中国非制造业其他分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"5\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口订单</span></p></td>\n<td>\n<p><span>在手订单</span></p></td>\n<td>\n<p><span>存货</span></p></td>\n<td>\n<p><span>供应商配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>46.9</span></p></td>\n<td>\n<p><span>42.5</span></p></td>\n<td>\n<p><span>44.8</span></p></td>\n<td>\n<p><span>51.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>42.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>43.2</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>51.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>42.4</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>44.2</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.3</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>42.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>50.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.4</span></p></td>\n<td>\n<p><span>44.9</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr></tbody></table><p><span>　　三、中国综合</span><span>PMI</span><span>产出指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，综合</span><span>PMI</span><span>产出指数为</span><span>50.4%</span><span>，比上月上升</span><span>0.4</span><span>个百分点，表明我国企业生产经营活动总体较上月扩张。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482896366_ORIGIN.png\" width=\"554\" height=\"345\" alt=\"\"></p><p><span>　　附注</span></p><p><span>　　</span><span>1.</span><span>主要指标解释</span></p><p><span>　　采购经理指数（</span><span>PMI</span><span>），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。综合</span><span>PMI</span><span>产出指数是</span><span>PMI</span><span>指标体系中反映当期全行业（制造业和非制造业）产出变化情况的综合指数。</span><span>PMI</span><span>高于</span><span>50%</span><span>时，反映经济总体较上月扩张；低于</span><span>50%</span><span>，则反映经济总体较上月收缩。</span></p><p><span>　　</span><span>2.</span><span>调查范围</span></p><p><span>　　涉及《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中制造业的</span><span>31</span><span>个行业大类，</span><span>3200</span><span>家调查样本；非制造业的</span><span>43</span><span>个行业大类，</span><span>4300</span><span>家调查样本。</span></p><p><span>　　</span><span>3.</span><span>调查方法</span></p><p><span>　　采购经理调查采用</span><span>PPS</span><span>（</span><span>Probability Proportional to Size</span><span>）抽样方法，以制造业或非制造业行业大类为层，行业样本量按其增加值占全部制造业或非制造业增加值的比重分配，层内样本使用与企业主营业务收入成比例的概率抽取。</span></p><p><span>　　本调查由国家统计局直属调查队具体组织实施，利用国家统计联网直报系统对企业采购经理进行月度问卷调查。</span></p><p><span>　　</span><span>4.</span><span>计算方法</span></p><p><span>　　（</span><span>1</span><span>）分类指数的计算方法。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等</span><span>13</span><span>个分类指数。非制造业采购经理调查指标体系包括商务活动、新订单、新出口订单、在手订单、存货、投入品价格、销售价格、从业人员、供应商配送时间、业务活动预期等</span><span>10</span><span>个分类指数。分类指数采用扩散指数计算方法，即正向回答的企业个数百分比加上回答不变的百分比的一半。由于非制造业没有合成指数，国际上通常用商务活动指数反映非制造业经济发展的总体变化情况。</span></p><p><span>　　（</span><span>2</span><span>）制造业</span><span>PMI</span><span>指数的计算方法。制造业</span><span>PMI</span><span>是由</span><span>5</span><span>个扩散指数（分类指数）加权计算而成。</span><span>5</span><span>个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为</span><span>30%</span><span>；生产指数，权数为</span><span>25%</span><span>；从业人员指数，权数为</span><span>20%</span><span>；供应商配送时间指数，权数为</span><span>15%</span><span>；原材料库存指数，权数为</span><span>10%</span><span>。其中，供应商配送时间指数为逆指数，在合成制造业</span><span>PMI</span><span>指数时进行反向运算。</span></p><p><span>　　（</span><span>3</span><span>）综合</span><span>PMI</span><span>产出指数的计算方法。综合</span><span>PMI</span><span>产出指数由制造业生产指数与非制造业商务活动指数加权求和而成，权数分别为制造业和非制造业占</span><span>GDP</span><span>的比重。</span></p><p><span>　　</span><span>5.</span><span>季节调整</span></p><p><span>　　采购经理调查是一项月度调查，受季节因素影响，数据波动较大。现发布的指数均为季节调整后的数据。</span></p>"
+  },
+  {
+    "id": "aihot-20261231-ndrc-policy-f402772c",
+    "title": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号）",
+    "originalTitle": "关于印发《节水型社会建设行动方案》的通知(发改环资〔2026〕1867号)",
+    "summary": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号），就推进节水型社会建设作出部署。通知已通过国家发改委官网正式对外发布。",
+    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410945.html",
+    "source": "国家发改委 · 政策通知",
+    "publishedAt": "2026-12-31",
+    "fetchedAt": "2026-12-31T01:53:47.532Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政府动态",
+      "宏观政策",
+      "市场政策",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "部委政策"
+    ],
+    "tags": [
+      "部委政策",
+      "政府动态",
+      "国家发改委",
+      "节水型社会",
+      "政策通知"
+    ],
+    "context": "国家发改委出台的部委级节水政策文件，反映水资源节约与绿色低碳转型的政策方向，值得关注政策与资源环保相关领域的动向。",
+    "contentHtml": "<p><span><strong>国家发展改革委等部门关于印发</strong></span></p><p><strong><span>《节水型社会建设行动方案》的通知</span></strong></p><p>发改环资〔2026〕1867号</p><p><br><span>各省、自治区、直辖市及计划单列市、新疆生产建设兵团发展改革委、水利（水务）厅（局）、住房和城乡建设厅（委、管委、局）、工业和信息化主管部门、农业农村（农牧）厅（局、委），各流域机构：</span><br><span>  为深入贯彻落实习近平生态文明思想，贯彻落实习近平总书记关于节水工作的重要讲话和指示批示精神，持续推进节水型社会建设，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，国家发展改革委、水利部、住房城乡建设部、工业和信息化部、农业农村部组织编制了《节水型社会建设行动方案》。现印发给你们，请结合实际认真贯彻执行，确保各项任务措施落实落细，取得实效。</span></p><p><span>国家发展改革委</span></p><p><span>水  利  部</span></p><p><span><p><span>住房城乡建设部</span></p></span><span><p><span>工业和信息化部</span></p></span><span><p><span>农 业 农 村 部</span></p></span><span><p><span>2026年12月23日</span></p></span></p>"
+  },
+  {
     "id": "x-hot-20261231-2138421135159230594",
     "title": "Alma v0.4.3210 引入「演化搜索」工作流：多 Coding Agent 并行试错、宿主机实测验收",
     "originalTitle": "受 Karpathy 软件工厂（autoresearch / https://t.co/v20p36X0VR）启发，把这套「演化搜索」工作流直接做进了 Alma v0.4.3210 的看板和 Legion 里。",
@@ -7400,205 +7940,6 @@
       "美股"
     ],
     "context": "AI模型使用传闻直接引发股价波动，显示市场对该争议消息反应敏感，后续进展值得跟踪。"
-  },
-  {
-    "id": "aihot-20261231-mof-news-0126e5e5",
-    "title": "国务院关税税则委员会公告调整对原产于加拿大部分进口商品的加征关税措施",
-    "originalTitle": "国务院关税税则委员会发布公告调整对原产于加拿大的部分进口商品加征关税措施",
-    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。此次为对既有对加加征关税安排的调整，具体商品范围与税率以官方公告为准。相关进出口企业与贸易市场需关注落地细节。",
-    "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261231_4007737.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T06:16:36.920Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "宏观经济",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "关税政策",
-      "中加贸易",
-      "国务院关税税则委员会",
-      "部委公告"
-    ],
-    "context": "对加关税措施调整直接关系中加双边贸易成本与相关进口行业安排，属部委级关键政策动态。",
-    "contentHtml": "<p>2026年12月31日 来源：国务院关税税则委员会办公室</p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，国务院关税税则委员会发布公告，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施，继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。&nbsp;</p><p>　　本次中加调整双边加征关税措施，有利于进一步深化中加经贸合作，更好实现互利共赢。&nbsp;</p>"
-  },
-  {
-    "id": "aihot-20261231-mof-news-0f776cd8",
-    "title": "国务院关税税则委员会公告：调整对原产于加拿大的部分进口商品加征关税措施",
-    "originalTitle": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
-    "summary": "国务院关税税则委员会发布公告，调整对原产于加拿大的部分进口商品加征关税措施。公告已通过财政部网站正式发布，涉及的进口商品范围与具体税率以公告全文为准。",
-    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
-    "source": "财政部 · 财政要闻与收支数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T04:16:08.952Z",
-    "score": 78,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "宏观经济",
-      "政府动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "财政数据",
-      "关税调整",
-      "国务院关税税则委员会",
-      "中加贸易"
-    ],
-    "context": "对加关税措施调整属官方贸易政策动向，直接影响相关自加拿大进口商品的通关成本与中加经贸往来。",
-    "contentHtml": "<p><b>税委会公告2026年第9号</b></p><p>　　为落实中加两国领导人深圳会晤达成的重要共识，根据《中华人民共和国关税法》、《中华人民共和国海关法》、《中华人民共和国对外贸易法》等法律法规和国际法基本原则，自2027年1月1日至2028年12月31日，调整《国务院关税税则委员会关于对原产于加拿大的部分进口商品加征关税的公告》（税委会公告2025年第3号）规定的加征关税措施。有关事项如下：</p><p>　　一、继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，具体商品范围见附件1。</p><p>　　二、不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税，具体商品范围见附件2。</p><p>　　附件：1.调整加征关税措施商品清单一</p><p>　　2.调整加征关税措施商品清单二</p><p>国务院关税税则委员会</p><p>2026年12月31日</p>"
-  },
-  {
-    "id": "aihot-20261231-stats-gov-cn-6a4fdf0b",
-    "title": "国家统计局发布2025年全国专利密集型产业增加值数据公告",
-    "originalTitle": "2025年全国专利密集型产业增加值数据公告",
-    "summary": "国家统计局发布2025年全国专利密集型产业增加值数据公告，公布该年度全国专利密集型产业增加值的官方统计结果。该数据为按年度发布的权威宏观经济核算，可用于跟踪专利密集型产业的规模变化。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 66,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "国家统计局",
-      "专利密集型产业",
-      "宏观数据"
-    ],
-    "context": "专利密集型产业增加值是国家统计局年度核算的官方指标，是观察创新相关经济体量的权威依据。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p><p><span>国家统计局　国家知识产权局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国专利密集型产业增加值为</span><span>193613</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>13.82%</span><span>，比上年提高</span><span>0.44</span><span>个百分点。</span></p><p><span>　　从内部构成看，新装备制造业规模最大，增加值为</span><span>55232</span><span>亿元，占专利密集型产业增加值的比重为</span><span>28.5%</span><span>；其次是信息通信技术服务业，增加值为</span><span>48008</span><span>亿元，所占比重为</span><span>24.8%</span><span>；再次是信息通信技术制造业，增加值为</span><span>39308</span><span>亿元，所占比重为</span><span>20.3%</span><span>。</span></p><p><span>2025</span><span>年全国专利密集型产业增加值</span></p><table>\n<tbody>\n<tr>\n<td>\n<p><span>分类名称</span></p></td>\n<td>\n<p><span>增加值</span><br><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span><br><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>专利密集型产业</span></p></td>\n<td>\n<p><span>193613</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术制造业</span></p></td>\n<td>\n<p><span>39308</span></p></td>\n<td>\n<p><span>20.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新装备制造业</span></p></td>\n<td>\n<p><span>55232</span></p></td>\n<td>\n<p><span>28.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　新材料制造业</span></p></td>\n<td>\n<p><span>16556</span></p></td>\n<td>\n<p><span>8.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　医药医疗产业</span></p></td>\n<td>\n<p><span>14090</span></p></td>\n<td>\n<p><span>7.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>　环保产业</span></p></td>\n<td>\n<p><span>4107</span></p></td>\n<td>\n<p><span>2.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>　信息通信技术服务业</span></p></td>\n<td>\n<p><span>48008</span></p></td>\n<td>\n<p><span>24.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　研发、设计和技术服务业</span></p></td>\n<td>\n<p><span>16312</span></p></td>\n<td>\n<p><span>8.4</span></p></td></tr>\n<tr>\n<td colspan=\"3\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　</span><span>附注：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　专利密集型产业，指发明专利密集度、规模达到规定的标准，依靠知识产权参与市场竞争，符合创新发展导向的产业集合。</span></p><p><span>　　专利密集型产业增加值，指我国专利密集型产业所有常住单位一定时期内生产活动所创造的增加值。</span></p><p><span>　　常住单位指在我国的经济领土上具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　专利密集型产业核算分类以《知识产权（专利）密集型产业统计分类（</span><span>2019</span><span>）》为基础，采用两级分类。第一级分类按照经济活动性质分为信息通信技术制造业，信息通信技术服务业，新装备制造业，新材料制造业，医药医疗产业，环保产业，研发、设计和技术服务业等七大类。第二级分类是在第一级分类的基础上，细化为</span><span>188</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法和资料来源</span></p><p><span>　　专利密集型产业增加值按照收入法核算。核算所需基础数据，主要来源于全国经济普查资料、国家统计局有关专业统计资料和国民经济核算资料等。</span></p>"
-  },
-  {
-    "id": "aihot-20261231-stats-gov-cn-3c240186",
-    "title": "国家统计局发布2025年全国体育产业总规模与增加值数据公告",
-    "originalTitle": "2025年全国体育产业总规模与增加值数据公告",
-    "summary": "国家统计局发布2025年全国体育产业总规模与增加值数据公告，公布2025年度全国体育产业总规模与增加值两项核心统计指标。这是体育产业规模的年度权威官方数据，可用于跟踪体育产业发展与增长态势。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 65,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "金融与政策",
-      "宏观",
-      "政府动态"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "体育产业",
-      "国家统计局",
-      "宏观经济"
-    ],
-    "context": "体育产业年度统计公告按年发布，是衡量体育经济规模与增速的官方基准数据。",
-    "contentHtml": "<h2>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t2026/12/31 09:30\n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t</h2><h2>\n\t\t\t\t\t\t\t\t<p>Aa</p>\n\t\t\t\t\t\t\t\t<span>字体：</span>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t小\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t中\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t大\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t<p>|</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t</h2><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p><p><span>国家统计局　国家体育总局</span></p><p><span>2026</span><span>年</span><span>12</span><span>月</span><span>31</span><span>日</span></p><p><span>　　经核算，</span><span>2025</span><span>年全国体育产业总规模（总产出）为</span><span>41891</span><span>亿元，增加值为</span><span>17509</span><span>亿元，占国内生产总值（</span><span>GDP</span><span>）的比重为</span><span>1.25%</span><span>，比上年提高</span><span>0.06</span><span>个百分点。</span></p><p><span>　　从内部构成看，</span><span>2025</span><span>年体育服务业增加值为</span><span>12728</span><span>亿元，占体育产业增加值的比重为</span><span>72.7%</span><span>，比上年提高</span><span>0.7</span><span>个百分点。体育用品及相关产品制造增加值为</span><span>4545</span><span>亿元，占体育产业增加值的比重为</span><span>26.0%</span><span>，比上年下降</span><span>0.5</span><span>个百分点。体育场地设施建设增加值为</span><span>236</span><span>亿元，占体育产业增加值的比重为</span><span>1.3%</span><span>，比上年下降</span><span>0.2</span><span>个百分点。</span></p><p><span>2025</span><span>年全国体育产业状况</span></p><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p><span>分类名称</span></p></td>\n<td colspan=\"2\">\n<p><span>总产出</span></p></td>\n<td colspan=\"2\">\n<p><span>增加值</span></p></td></tr>\n<tr>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td>\n<td>\n<p><span>总量</span></p>\n<p><span>（亿元）</span></p></td>\n<td>\n<p><span>构成</span></p>\n<p><span>（</span><span>%</span><span>）</span></p></td></tr>\n<tr>\n<td>\n<p><span>体育产业</span></p></td>\n<td>\n<p><span>41891</span></p></td>\n<td>\n<p><span>100.0</span></p></td>\n<td>\n<p><span>17509</span></p></td>\n<td>\n<p><span>100.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　</span><span>体育服务业</span></p></td>\n<td>\n<p><span>24422</span></p></td>\n<td>\n<p><span>58.3</span></p></td>\n<td>\n<p><span>12728</span></p></td>\n<td>\n<p><span>72.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育管理活动</span></p></td>\n<td>\n<p><span>1557</span></p></td>\n<td>\n<p><span>3.7</span></p></td>\n<td>\n<p><span>744</span></p></td>\n<td>\n<p><span>4.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育竞赛表演活动</span></p></td>\n<td>\n<p><span>901</span></p></td>\n<td>\n<p><span>2.1</span></p></td>\n<td>\n<p><span>376</span></p></td>\n<td>\n<p><span>2.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育健身休闲活动</span></p></td>\n<td>\n<p><span>3176</span></p></td>\n<td>\n<p><span>7.6</span></p></td>\n<td>\n<p><span>1574</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育场地和设施管理</span></p></td>\n<td>\n<p><span>4106</span></p></td>\n<td>\n<p><span>9.8</span></p></td>\n<td>\n<p><span>1578</span></p></td>\n<td>\n<p><span>9.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育经纪与代理、广告与会展、表演与设计服务</span></p></td>\n<td>\n<p><span>745</span></p></td>\n<td>\n<p><span>1.8</span></p></td>\n<td>\n<p><span>270</span></p></td>\n<td>\n<p><span>1.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育教育与培训</span></p></td>\n<td>\n<p><span>3364</span></p></td>\n<td>\n<p><span>8.0</span></p></td>\n<td>\n<p><span>2692</span></p></td>\n<td>\n<p><span>15.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育传媒与信息服务</span></p></td>\n<td>\n<p><span>1812</span></p></td>\n<td>\n<p><span>4.3</span></p></td>\n<td>\n<p><span>671</span></p></td>\n<td>\n<p><span>3.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　体育用品及相关产品销售、出租与贸易代理</span></p></td>\n<td>\n<p><span>6122</span></p></td>\n<td>\n<p><span>14.6</span></p></td>\n<td>\n<p><span>3660</span></p></td>\n<td>\n<p><span>20.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>　　其他体育服务</span></p></td>\n<td>\n<p><span>2639</span></p></td>\n<td>\n<p><span>6.3</span></p></td>\n<td>\n<p><span>1161</span></p></td>\n<td>\n<p><span>6.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育用品及相关产品制造</span></p></td>\n<td>\n<p><span>16479</span></p></td>\n<td>\n<p><span>39.3</span></p></td>\n<td>\n<p><span>4545</span></p></td>\n<td>\n<p><span>26.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>　体育场地设施建设</span></p></td>\n<td>\n<p><span>991</span></p></td>\n<td>\n<p><span>2.4</span></p></td>\n<td>\n<p><span>236</span></p></td>\n<td>\n<p><span>1.3</span></p></td></tr>\n<tr>\n<td colspan=\"5\">\n<p><span>注：若数据分项合计与总计不等，是由于数值舍入误差所致，未作机械调整。</span></p></td></tr></tbody></table><p><span>　　附注</span><span>：</span></p><p><span>　　</span><span>1.</span><span>指标解释</span></p><p><span>　　体育产业总产出，指一个国家所有常住单位在一定时期内生产的所有体育货物和服务的价值。</span></p><p><span>　　体育产业增加值，指一个国家所有常住单位一定时期内进行体育产业生产活动而创造的增加值。</span></p><p><span>　　常住单位指在我国经济领土范围内具有经济利益中心的经济单位。</span></p><p><span>　　生产是指在机构单位负责、控制和管理下，利用劳动和资本等要素，创造新的货物和服务产出的活动。</span></p><p><span>　　</span><span>2.</span><span>核算分类</span></p><p><span>　　体育产业核算分类采用《体育产业统计分类（</span><span>2019</span><span>）》。《体育产业统计分类（</span><span>2019</span><span>）》是《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）的派生分类，是对《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中符合体育产业特征的有关活动的再分类。</span></p><p><span>　　体育产业核算采用两级核算分类。第一级分类按照活动特点分为体育用品及相关产品制造、体育场地设施建设和体育服务业三大类。第二级分类是在第一级分类的基础上，细化为</span><span>178</span><span>个国民经济行业小类。</span></p><p><span>　　</span><span>3.</span><span>核算方法及数据来源</span></p><p><span>　　体育产业总产出和增加值采用生产法和收入法核算。</span></p><p><span>　　核算所需的数据主要来源于三大部分。一是普查资料和专项调查资料，包括全国经济普查资料、全国体育产业专项调查资料等；二是国家统计局统计资料，包括国民经济核算资料、有关专业统计年报资料等；三是行政管理资料，如国家体育总局的部门统计资料。</span></p>"
-  },
-  {
-    "id": "aihot-20261231-stats-gov-cn-ef206536",
-    "title": "国家统计局发布2026年12月中国采购经理指数运行情况",
-    "originalTitle": "2026年12月中国采购经理指数运行情况",
-    "summary": "国家统计局于2026年12月31日发布2026年12月中国采购经理指数（PMI）运行情况，披露当月PMI官方数据。该数据为观察当月经济景气变化的权威月度指标。",
-    "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
-    "source": "国家统计局 · 权威宏观数据",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 68,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "政府动态",
-      "宏观",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "官方数据"
-    ],
-    "tags": [
-      "官方数据",
-      "政府动态",
-      "PMI",
-      "宏观数据",
-      "国家统计局"
-    ],
-    "context": "PMI是宏观经济的先行指标，每月官方发布受到市场与政策面的高度关注。",
-    "contentHtml": "<p><span>国家统计局服务业调查中心</span></p><p><span>中国物流与采购联合会</span></p><p><span>　　一、中国制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，制造业采购经理指数（</span><span>PMI</span><span>）为</span><span>49.5%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，制造业景气水平略有回升。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482121224_ORIGIN.png\" width=\"554\" height=\"349\" alt=\"\"></p><p><span>　　从企业规模看，大型企业</span><span>PMI</span><span>为</span><span>50.8%</span><span>，比上月上升</span><span>1.2</span><span>个百分点，高于临界点；中、小型企业</span><span>PMI</span><span>分别为</span><span>48.1%</span><span>和</span><span>47.0%</span><span>，比上月下降</span><span>1.7</span><span>个和</span><span>0.8</span><span>个百分点，低于临界点。</span></p><p><span>　　从分类指数看，构成制造业</span><span>PMI</span><span>的</span><span>5</span><span>个分类指数中，生产指数和供应商配送时间指数高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。</span></p><p><span>　　生产指数为</span><span>51.2%</span><span>，比上月上升</span><span>0.7</span><span>个百分点，表明制造业生产保持扩张。</span></p><p><span>　　新订单指数为</span><span>49.3%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业市场需求景气水平有所回落。</span></p><p><span>　　原材料库存指数为</span><span>47.6%</span><span>，比上月下降</span><span>0.2</span><span>个百分点，表明制造业企业主要原材料库存量继续减少。</span></p><p><span>　　从业人员指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明制造业企业用工景气度略有下降。</span></p><p><span>　　供应商配送时间指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.1</span><span>个百分点，表明制造业原材料供应商交货时间继续加快。</span></p><p><span>表</span><span>1 </span><span>中国制造业</span><span>PMI</span><span>及构成指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td rowspan=\"2\">\n</td>\n<td rowspan=\"2\">\n<p><span>PMI</span></p></td>\n<td colspan=\"5\">\n</td></tr>\n<tr>\n<td>\n<p><span>生产</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>原材料</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>供应商</span></p>\n<p><span>配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.8</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>47.4</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.6</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>49.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>49.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>51.2</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>50.2</span></p></td></tr></tbody></table><p><span>　　</span><span>点击下载：</span><span><a href=\"https://www.stats.gov.cn/sj/zxfb/202612/P020261231312483223950.xls\" title=\"相关数据表\">相关数据表</a></span></p><p><span>表</span><span>2 </span><span>中国制造业</span><span>PMI</span><span>其他相关指标情况（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"9\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>进口</span></p></td>\n<td>\n<p><span>采购量</span></p></td>\n<td>\n<p><span>主要原材料购进价格</span></p></td>\n<td>\n<p><span>出厂</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>产成品</span></p>\n<p><span>库存</span></p></td>\n<td>\n<p><span>在手</span></p>\n<p><span>订单</span></p></td>\n<td>\n<p><span>生产经营</span></p>\n<p><span>活动预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>53.1</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>56.1</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>54.8</span></p></td>\n<td>\n<p><span>50.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>44.0</span></p></td>\n<td>\n<p><span>53.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>63.9</span></p></td>\n<td>\n<p><span>55.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>63.7</span></p></td>\n<td>\n<p><span>55.1</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>46.2</span></p></td>\n<td>\n<p><span>54.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>49.8</span></p></td>\n<td>\n<p><span>60.5</span></p></td>\n<td>\n<p><span>51.9</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>53.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>51.4</span></p></td>\n<td>\n<p><span>54.2</span></p></td>\n<td>\n<p><span>48.2</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>54.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.6</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>53.2</span></p></td>\n<td>\n<p><span>47.8</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>48.6</span></p></td>\n<td>\n<p><span>50.5</span></p></td>\n<td>\n<p><span>56.6</span></p></td>\n<td>\n<p><span>50.4</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>46.7</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>49.2</span></p></td>\n<td>\n<p><span>51.0</span></p></td>\n<td>\n<p><span>60.8</span></p></td>\n<td>\n<p><span>54.0</span></p></td>\n<td>\n<p><span>47.6</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>53.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>48.7</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>56.8</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>53.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>46.8</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>48.9</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>52.6</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>47.1</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>53.1</span></p></td></tr></tbody></table><p><span>　　二、中国非制造业采购经理指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，非制造业商务活动指数为</span><span>50.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，升至临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482364766_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　分行业看，建筑业商务活动指数为</span><span>48.8%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业商务活动指数为</span><span>50.2%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。从服务业行业看，电信广播电视及卫星传输服务、货币金融服务、保险等行业商务活动指数均位于</span><span>55.0%</span><span>以上较高景气区间；零售、餐饮、房地产等行业商务活动指数均低于临界点。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482539563_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482694494_ORIGIN.png\" width=\"553\" height=\"343\" alt=\"\"></p><p><span>　　新订单指数为</span><span>45.6%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业市场需求景气度略有回落。分行业看，建筑业新订单指数为</span><span>41.9%</span><span>，比上月下降</span><span>3.6</span><span>个百分点；服务业新订单指数为</span><span>46.3%</span><span>，比上月上升</span><span>0.5</span><span>个百分点。</span></p><p><span>　　投入品价格指数为</span><span>48.3%</span><span>，比上月下降</span><span>0.8</span><span>个百分点，表明非制造业企业用于经营活动的投入品价格总体水平继续下降。分行业看，建筑业投入品价格指数为</span><span>43.0%</span><span>，比上月下降</span><span>5.5</span><span>个百分点；服务业投入品价格指数为</span><span>49.2%</span><span>，与上月持平。</span></p><p><span>　　销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.3</span><span>个百分点，表明非制造业企业销售价格总体水平降幅收窄。分行业看，建筑业销售价格指数为</span><span>48.2%</span><span>，比上月下降</span><span>0.2</span><span>个百分点；服务业销售价格指数为</span><span>48.0%</span><span>，比上月上升</span><span>0.4</span><span>个百分点。</span></p><p><span>　　从业人员指数为</span><span>45.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，表明非制造业企业用工景气水平略有下降。分行业看，建筑业从业人员指数为</span><span>42.7%</span><span>，比上月上升</span><span>0.9</span><span>个百分点；服务业从业人员指数为</span><span>46.3%</span><span>，比上月下降</span><span>0.2</span><span>个百分点。</span></p><p><span>　　业务活动预期指数为</span><span>54.7%</span><span>，比上月下降</span><span>0.1</span><span>个百分点，仍高于临界点，表明非制造业企业对市场发展预期总体稳定。分行业看，建筑业业务活动预期指数为</span><span>53.5%</span><span>，比上月下降</span><span>0.7</span><span>个百分点；服务业业务活动预期指数为</span><span>54.9%</span><span>，与上月持平。</span></p><p><span>表</span><span>3 </span><span>中国非制造业主要分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"7\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>商务活动</span></p></td>\n<td>\n<p><span>新订单</span></p></td>\n<td>\n<p><span>投入品</span></p>\n<p><span>价格</span></p></td>\n<td>\n<p><span>销售价格</span></p></td>\n<td>\n<p><span>从业人员</span></p></td>\n<td>\n<p><span>业务活动</span></p>\n<p><span>预期</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.1</span></p></td>\n<td>\n<p><span>56.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>50.9</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.3</span></p></td>\n<td>\n<p><span>49.9</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>54.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>49.4</span></p></td>\n<td>\n<p><span>44.3</span></p></td>\n<td>\n<p><span>51.7</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>45.5</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>50.1</span></p></td>\n<td>\n<p><span>45.0</span></p></td>\n<td>\n<p><span>52.2</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>48.4</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>55.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.4</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>49.0</span></p></td>\n<td>\n<p><span>44.1</span></p></td>\n<td>\n<p><span>51.1</span></p></td>\n<td>\n<p><span>49.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>55.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>50.2</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>52.5</span></p></td>\n<td>\n<p><span>50.3</span></p></td>\n<td>\n<p><span>45.9</span></p></td>\n<td>\n<p><span>55.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>44.4</span></p></td>\n<td>\n<p><span>51.5</span></p></td>\n<td>\n<p><span>49.5</span></p></td>\n<td>\n<p><span>46.0</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>49.7</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>49.1</span></p></td>\n<td>\n<p><span>47.7</span></p></td>\n<td>\n<p><span>45.8</span></p></td>\n<td>\n<p><span>54.8</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>50.0</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>48.3</span></p></td>\n<td>\n<p><span>48.0</span></p></td>\n<td>\n<p><span>45.7</span></p></td>\n<td>\n<p><span>54.7</span></p></td></tr></tbody></table><p><span>表</span><span>4 </span><span>中国非制造业其他分类指数（经季节调整）</span></p><table>\n<tbody>\n<tr>\n<td colspan=\"5\">\n<p><span>单位：</span><span>%</span></p></td></tr>\n<tr>\n<td>\n</td>\n<td>\n<p><span>新出口订单</span></p></td>\n<td>\n<p><span>在手订单</span></p></td>\n<td>\n<p><span>存货</span></p></td>\n<td>\n<p><span>供应商配送时间</span></p></td></tr>\n<tr>\n<td>\n<p><span>2025</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.5</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>45.2</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>1</span><span>月</span></p></td>\n<td>\n<p><span>46.9</span></p></td>\n<td>\n<p><span>42.5</span></p></td>\n<td>\n<p><span>44.8</span></p></td>\n<td>\n<p><span>51.1</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>2</span><span>月</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>42.3</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>50.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>3</span><span>月</span></p></td>\n<td>\n<p><span>48.8</span></p></td>\n<td>\n<p><span>43.2</span></p></td>\n<td>\n<p><span>43.5</span></p></td>\n<td>\n<p><span>51.5</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>4</span><span>月</span></p></td>\n<td>\n<p><span>47.3</span></p></td>\n<td>\n<p><span>42.4</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>5</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>6</span><span>月</span></p></td>\n<td>\n<p><span>47.9</span></p></td>\n<td>\n<p><span>44.2</span></p></td>\n<td>\n<p><span>45.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>7</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.3</span></p></td>\n<td>\n<p><span>45.1</span></p></td>\n<td>\n<p><span>50.9</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>8</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>42.8</span></p></td>\n<td>\n<p><span>45.6</span></p></td>\n<td>\n<p><span>51.2</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>9</span><span>月</span></p></td>\n<td>\n<p><span>48.5</span></p></td>\n<td>\n<p><span>43.8</span></p></td>\n<td>\n<p><span>46.3</span></p></td>\n<td>\n<p><span>51.3</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>10</span><span>月</span></p></td>\n<td>\n<p><span>46.5</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>44.7</span></p></td>\n<td>\n<p><span>50.7</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>11</span><span>月</span></p></td>\n<td>\n<p><span>48.1</span></p></td>\n<td>\n<p><span>43.0</span></p></td>\n<td>\n<p><span>45.4</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr>\n<tr>\n<td>\n<p><span>2026</span><span>年</span><span>12</span><span>月</span></p></td>\n<td>\n<p><span>47.0</span></p></td>\n<td>\n<p><span>43.4</span></p></td>\n<td>\n<p><span>44.9</span></p></td>\n<td>\n<p><span>51.0</span></p></td></tr></tbody></table><p><span>　　三、中国综合</span><span>PMI</span><span>产出指数运行情况</span></p><p><span>　　</span><span>12</span><span>月份，综合</span><span>PMI</span><span>产出指数为</span><span>50.4%</span><span>，比上月上升</span><span>0.4</span><span>个百分点，表明我国企业生产经营活动总体较上月扩张。</span></p><p><img src=\"https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482896366_ORIGIN.png\" width=\"554\" height=\"345\" alt=\"\"></p><p><span>　　附注</span></p><p><span>　　</span><span>1.</span><span>主要指标解释</span></p><p><span>　　采购经理指数（</span><span>PMI</span><span>），是通过对企业采购经理的月度调查结果统计汇总、编制而成的指数，它涵盖了企业采购、生产、流通等各个环节，包括制造业和非制造业领域，是国际上通用的监测宏观经济走势的先行性指数之一，具有较强的预测、预警作用。综合</span><span>PMI</span><span>产出指数是</span><span>PMI</span><span>指标体系中反映当期全行业（制造业和非制造业）产出变化情况的综合指数。</span><span>PMI</span><span>高于</span><span>50%</span><span>时，反映经济总体较上月扩张；低于</span><span>50%</span><span>，则反映经济总体较上月收缩。</span></p><p><span>　　</span><span>2.</span><span>调查范围</span></p><p><span>　　涉及《国民经济行业分类》（</span><span>GB/T 4754-2017</span><span>）中制造业的</span><span>31</span><span>个行业大类，</span><span>3200</span><span>家调查样本；非制造业的</span><span>43</span><span>个行业大类，</span><span>4300</span><span>家调查样本。</span></p><p><span>　　</span><span>3.</span><span>调查方法</span></p><p><span>　　采购经理调查采用</span><span>PPS</span><span>（</span><span>Probability Proportional to Size</span><span>）抽样方法，以制造业或非制造业行业大类为层，行业样本量按其增加值占全部制造业或非制造业增加值的比重分配，层内样本使用与企业主营业务收入成比例的概率抽取。</span></p><p><span>　　本调查由国家统计局直属调查队具体组织实施，利用国家统计联网直报系统对企业采购经理进行月度问卷调查。</span></p><p><span>　　</span><span>4.</span><span>计算方法</span></p><p><span>　　（</span><span>1</span><span>）分类指数的计算方法。制造业采购经理调查指标体系包括生产、新订单、新出口订单、在手订单、产成品库存、采购量、进口、主要原材料购进价格、出厂价格、原材料库存、从业人员、供应商配送时间、生产经营活动预期等</span><span>13</span><span>个分类指数。非制造业采购经理调查指标体系包括商务活动、新订单、新出口订单、在手订单、存货、投入品价格、销售价格、从业人员、供应商配送时间、业务活动预期等</span><span>10</span><span>个分类指数。分类指数采用扩散指数计算方法，即正向回答的企业个数百分比加上回答不变的百分比的一半。由于非制造业没有合成指数，国际上通常用商务活动指数反映非制造业经济发展的总体变化情况。</span></p><p><span>　　（</span><span>2</span><span>）制造业</span><span>PMI</span><span>指数的计算方法。制造业</span><span>PMI</span><span>是由</span><span>5</span><span>个扩散指数（分类指数）加权计算而成。</span><span>5</span><span>个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为</span><span>30%</span><span>；生产指数，权数为</span><span>25%</span><span>；从业人员指数，权数为</span><span>20%</span><span>；供应商配送时间指数，权数为</span><span>15%</span><span>；原材料库存指数，权数为</span><span>10%</span><span>。其中，供应商配送时间指数为逆指数，在合成制造业</span><span>PMI</span><span>指数时进行反向运算。</span></p><p><span>　　（</span><span>3</span><span>）综合</span><span>PMI</span><span>产出指数的计算方法。综合</span><span>PMI</span><span>产出指数由制造业生产指数与非制造业商务活动指数加权求和而成，权数分别为制造业和非制造业占</span><span>GDP</span><span>的比重。</span></p><p><span>　　</span><span>5.</span><span>季节调整</span></p><p><span>　　采购经理调查是一项月度调查，受季节因素影响，数据波动较大。现发布的指数均为季节调整后的数据。</span></p>"
-  },
-  {
-    "id": "aihot-20261231-ndrc-policy-f402772c",
-    "title": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号）",
-    "originalTitle": "关于印发《节水型社会建设行动方案》的通知(发改环资〔2026〕1867号)",
-    "summary": "国家发改委印发《节水型社会建设行动方案》（发改环资〔2026〕1867号），就推进节水型社会建设作出部署。通知已通过国家发改委官网正式对外发布。",
-    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410945.html",
-    "source": "国家发改委 · 政策通知",
-    "publishedAt": "2026-12-31",
-    "fetchedAt": "2026-12-31T01:53:47.532Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "宏观政策",
-      "市场政策",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "部委政策"
-    ],
-    "tags": [
-      "部委政策",
-      "政府动态",
-      "国家发改委",
-      "节水型社会",
-      "政策通知"
-    ],
-    "context": "国家发改委出台的部委级节水政策文件，反映水资源节约与绿色低碳转型的政策方向，值得关注政策与资源环保相关领域的动向。",
-    "contentHtml": "<p><span><strong>国家发展改革委等部门关于印发</strong></span></p><p><strong><span>《节水型社会建设行动方案》的通知</span></strong></p><p>发改环资〔2026〕1867号</p><p><br><span>各省、自治区、直辖市及计划单列市、新疆生产建设兵团发展改革委、水利（水务）厅（局）、住房和城乡建设厅（委、管委、局）、工业和信息化主管部门、农业农村（农牧）厅（局、委），各流域机构：</span><br><span>  为深入贯彻落实习近平生态文明思想，贯彻落实习近平总书记关于节水工作的重要讲话和指示批示精神，持续推进节水型社会建设，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，国家发展改革委、水利部、住房城乡建设部、工业和信息化部、农业农村部组织编制了《节水型社会建设行动方案》。现印发给你们，请结合实际认真贯彻执行，确保各项任务措施落实落细，取得实效。</span></p><p><span>国家发展改革委</span></p><p><span>水  利  部</span></p><p><span><p><span>住房城乡建设部</span></p></span><span><p><span>工业和信息化部</span></p></span><span><p><span>农 业 农 村 部</span></p></span><span><p><span>2026年12月23日</span></p></span></p>"
   },
   {
     "id": "aihot-20261230-github-ai-3b849de8",
@@ -16088,325 +16429,5 @@
       "政策文件"
     ],
     "context": "两部委联合发文对“十五五”妇幼健康领域中医药工作作出专项部署，属部委层面政策动向。"
-  },
-  {
-    "id": "aihot-20261230-eastmoney-724-75995a3c",
-    "title": "稳市考核引爆“中字头”行情，港股红利低波ETF招商四连涨突破两月前高",
-    "originalTitle": "突破了！稳市考核引爆“中字头”，港股红利低波ETF招商4连涨突破两月前高",
-    "summary": "12月30日盘中，港股红利低波ETF招商（520550）实现四连升并突破两月前高，“中字头”股票集体爆发。截至10时11分，中国建筑国际、中国中铁、中国外运、中国船舶租赁、中国联通、中远海控等成份股涨幅居前。据Choice数据，截至12月29日，该基金年内份额扩容17.78%，创历史新高。",
-    "url": "https://finance.eastmoney.com/a/202612303967786892.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-30T02:20:59.000Z",
-    "fetchedAt": "2026-12-30T02:31:47.867Z",
-    "score": 57,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场行情",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "中字头",
-      "红利低波ETF",
-      "稳市考核"
-    ],
-    "context": "稳市考核催化下“中字头”板块走强，红利低波资金持续扩容，折射政策对市场风格的引导。"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-cbf9f106",
-    "title": "深圳控股盘中一度涨逾22% 拟入股一家生物医药A股上市企业1520万股股份",
-    "summary": "深圳控股（00604）盘中一度涨逾22%，高见0.545港元，随后股价明显回落，截至发稿涨2.25%报0.455港元，成交额6637.59万港元。公司拟入股一家生物医药A股上市企业1520万股股份。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqen5225361.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T02:19:46.000Z",
-    "fetchedAt": "2026-12-30T02:31:47.867Z",
-    "score": 55,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "国内财经",
-      "市场",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "深圳控股",
-      "港股",
-      "股价异动",
-      "生物医药"
-    ],
-    "context": "盘中大幅拉升后快速回吐涨幅，短线波动剧烈，入股生物医药企业的后续进展值得关注。"
-  },
-  {
-    "id": "aihot-20261230-wscn-global-c1e22a91",
-    "title": "华为：预计先进半导体制程、底层装备和材料将长时间持续紧张",
-    "author": "石惠",
-    "summary": "华为预计先进半导体制程、底层装备和材料将长时间持续紧张。目前公开信息仅披露这一判断，暂未附带更多数据或细节。",
-    "url": "https://wallstreetcn.com/articles/3789189",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-30T02:19:07.000Z",
-    "fetchedAt": "2026-12-30T02:31:47.866Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "半导体产业",
-      "宏观",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "华为",
-      "半导体",
-      "供应链",
-      "先进制程"
-    ],
-    "context": "华为作为头部科技企业对半导体供应链供需的判断，对产业链景气度预期和相关板块具有参考意义。"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-dd9b1226",
-    "title": "中远海能早盘涨逾6%，机构预计油运市场景气度有望大幅提升",
-    "originalTitle": "中远海能早盘涨逾6% 机构预计油运市场景气度有望大幅提升",
-    "summary": "中远海能（01138）早盘涨逾6%，截至发稿涨5.86%报16.79港元，成交额1.29亿港元。油运运价止跌反弹，中东货盘回暖叠加霍尔木兹海峡周边袭击事件频发，机构预计油运市场景气度有望大幅提升。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-30/doc-inkfwqek9375005.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T02:16:04.000Z",
-    "fetchedAt": "2026-12-30T02:31:47.867Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场动态",
-      "A股",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "中远海能",
-      "油运",
-      "港股",
-      "运价反弹"
-    ],
-    "context": "运价反弹与地缘扰动共同推升油运板块情绪，行业景气度变化值得持续跟踪。"
-  },
-  {
-    "id": "x-hot-20261230-2138094049445949828",
-    "title": "国家发改委公布 2027 年新一轮国补：新能源车购新补 6%、报废更新补 12%，扫地机器人补 15%",
-    "originalTitle": "新一轮国补来袭。国家发改委发文称，2027 年个人购置新能源车，将直接补贴车价的 6%，最多 1.3 万，报废旧车再买新能源车，补 12%，最多 2 万。",
-    "author": "@_FORAB (AB Kuai.Dong)",
-    "summary": "据 @_FORAB 整理的国家发改委最新发文，2027 年新一轮消费品以旧换新国补明确了比例与上限：个人直接购置新能源车补贴车价 6%（最高 1.3 万元），报废旧车换购新能源车补贴 12%（最高 2 万元）；同时居家扫地、清洁机器人按售价 15% 补贴，单件最高 500 元。",
-    "url": "https://x.com/_FORAB/status/2138094049445949828",
-    "source": "X",
-    "publishedAt": "2026-12-30T02:05:19.000Z",
-    "fetchedAt": "2026-12-30T02:59:30.029Z",
-    "score": 83,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国内政策",
-      "新能源车",
-      "消费补贴",
-      "宏观经济"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "国补",
-      "新能源车",
-      "政策",
-      "_FORAB"
-    ],
-    "context": "2027 年消费刺激政策落地细节出炉，直接影响新能源车企与智能家电板块的新年订单预期。",
-    "contentHtml": "<p>国家发改委发文明确 2027 年新一轮国补细则：汽车方面，个人新购新能源车按车价 6% 补贴、封顶 1.3 万元；若报废旧车后再购置新能源车，补贴比例提高至 12%、封顶 2 万元。</p>\n<p>智能家居品类同步纳入支持范围，居家扫地与清洁机器人按产品售价的 15% 给予补贴，每件不超过 500 元。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@_FORAB（AB Kuai.Dong） · 2026-12-30 10:05（北京时间）</p>\n<p>新一轮国补来袭。国家发改委发文称，2027 年个人购置新能源车，将直接补贴车价的 6%，最多 1.3 万，报废旧车再买新能源车，补 12%，最多 2 万。</p>\n<p>同时对居家扫地、清洁机器人补贴产品售价的 15%，每件不超过 500 元。 https://t.co/mAd4KoiUN2</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/_FORAB/status/2138094049445949828\" target=\"_blank\" rel=\"noopener\">https://x.com/_FORAB/status/2138094049445949828</a> ｜ 互动数据：21 赞 / 0 转发 / 3 书签 / 7803 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138092721227346279",
-    "title": "Aptos 主网上线 AIP-137：利用地址密钥分离，一笔交易即可原址升级抗量子签名",
-    "originalTitle": "On Aptos, an account's address and its key are separate, so the key can change while the address stays put.",
-    "author": "@Aptos (Aptos)",
-    "summary": "公链 Aptos 宣布 AIP-137 提案已在主网正式上线。得益于其底层账户地址与私钥天然分离的设计，用户只需发起一笔交易即可为现有账户添加抗量子签名方案，无需更换链上地址或迁移资产。",
-    "url": "https://x.com/Aptos/status/2138092721227346279",
-    "source": "X",
-    "publishedAt": "2026-12-30T02:00:03.000Z",
-    "fetchedAt": "2026-12-30T02:59:30.029Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "区块链安全",
-      "抗量子"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Aptos",
-      "抗量子",
-      "加密"
-    ],
-    "context": "随着量子计算进展引发公链长期安全讨论，支持无痛原地升级抗量子签名成为主流 L1 的重要基础设施动作。",
-    "contentHtml": "<p>Aptos 官方宣布 AIP-137 已正式登陆主网。与传统地址绑定公钥哈希的公链不同，Aptos 的账户地址与控制密钥在架构上彼此分离，允许密钥变更而地址保持不变。</p>\n<p>基于这一特性，用户只需发送一笔链上交易即可为账户叠加抗量子签名保护，原有地址与全部链上资产无需迁移。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Aptos（Aptos） · 2026-12-30 10:00（北京时间）</p>\n<p>On Aptos, an account's address and its key are separate, so the key can change while the address stays put.</p>\n<p>That's how AIP-137 works, now live on mainnet: one transaction adds a post-quantum signature, with the same address and the same assets. https://t.co/WmsphDHnMj</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Aptos/status/2138092721227346279\" target=\"_blank\" rel=\"noopener\">https://x.com/Aptos/status/2138092721227346279</a> ｜ 互动数据：124 赞 / 0 转发 / 0 书签 / 10234 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138091427443749220",
-    "title": "Lee Robinson 透露正在内测 Grok 4.8：称表现令人惊艳、期待尽早开放",
-    "originalTitle": "Extremely impressed with Grok 4.8 so far during internal testing.",
-    "author": "@leerob (Lee Robinson)",
-    "summary": "前 Vercel 开发者体验负责人、现 Cursor 团队成员 Lee Robinson 在 X 发文透露，自己在内部测试中对 Grok 4.8 的表现印象极深，并表示迫不及待想把这款新模型交到开发者手里。该帖一小时内获超 1600 赞与 5.3 万次浏览，引发社区对新模型发布节奏的关注。",
-    "url": "https://x.com/leerob/status/2138091427443749220",
-    "source": "X",
-    "publishedAt": "2026-12-30T01:54:54.000Z",
-    "fetchedAt": "2026-12-30T02:59:30.029Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "前沿模型",
-      "Grok",
-      "AI编程"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Grok",
-      "前沿模型",
-      "leerob"
-    ],
-    "context": "主流 AI 编程工具核心成员提前放风 Grok 4.8 内测体验，预示新一代前沿模型临近开放。",
-    "contentHtml": "<p>Lee Robinson 在 X 发文表示，内部测试期间 Grok 4.8 的表现让他非常惊艳，并称迫不及待想把这款模型交到用户手中。</p>\n<p>随后多位 Cursor 与相关生态团队成员转发附和，称从未对一款新模型如此惊艳，期待尽快在产品中开放体验。该帖发布约一小时即获得 1667 赞与超 5.3 万次浏览。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@leerob（Lee Robinson） · 2026-12-30 09:54（北京时间）</p>\n<p>Extremely impressed with Grok 4.8 so far during internal testing. Can't wait to get this model in your hands!</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/leerob/status/2138091427443749220\" target=\"_blank\" rel=\"noopener\">https://x.com/leerob/status/2138091427443749220</a> ｜ 互动数据：1667 赞 / 83 转发 / 58 书签 / 53320 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138089808870113462",
-    "title": "美国前 1% 家庭持股与基金达 30.5 万亿美元，前 10% 掌控 89% 家庭股票资产",
-    "originalTitle": "Asset owners are the only winners:",
-    "author": "@KobeissiLetter (The Kobeissi Letter)",
-    "summary": "The Kobeissi Letter 援引最新数据指出，美国最富有的前 1% 家庭目前持有 30.5 万亿美元股票与共同基金，占全美家庭持股总量的 47%，较 2020 年疫情低点翻倍有余；前 10% 家庭合计掌控 89%，而后 50% 家庭仅占 0.4%。",
-    "url": "https://x.com/KobeissiLetter/status/2138089808870113462",
-    "source": "X",
-    "publishedAt": "2026-12-30T01:48:28.000Z",
-    "fetchedAt": "2026-12-30T01:58:46.882Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "财富分配"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "美股",
-      "宏观经济",
-      "KobeissiLetter"
-    ],
-    "context": "美股长期牛市带来的财富效应高度集中在头部资产持有者手中，正持续拉大美国居民贫富差距并影响消费与政策预期。",
-    "contentHtml": "<p>市场观察账号 The Kobeissi Letter 发布美国家庭股票与共同基金持仓分布数据：最富有的前 1% 家庭持仓规模已达 30.5 万亿美元，占全美家庭总持股的 47%，比 2020 年疫情低点翻了一倍以上。</p>\n<p>若把范围扩大到前 10% 家庭（前 1% 加次富 9% 持有的 27.1 万亿美元），这一群体合计掌控了全美 89% 的家庭股票资产；而中层 40% 家庭仅占约 11%（7.3 万亿美元），底层 50% 家庭合计约 2880 亿美元、占比仅 0.4%。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-30 09:48（北京时间）</p>\n<p>Asset owners are the only winners:</p>\n<p>The top 1% of households now own $30.5 trillion in equities and mutual funds, accounting for 47% of total household holdings.</p>\n<p>Top 1% holdings have more than doubled since the 2020 pandemic low.</p>\n<p>Meanwhile, the next 9% hold $27.1 trillion, or 42% of the total, meaning the wealthiest 10% control 89% of all household equity holdings.</p>\n<p>By comparison, the next 40% own just $7.3 trillion, or ~11% of the total.</p>\n<p>The bottom 50% hold ~$288 billion, representing just 0.4% of household equity and mutual-fund holdings.</p>\n<p>The wealth gap in the US has never been larger.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2138089808870113462\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2138089808870113462</a> ｜ 互动数据：103 赞 / 13 转发 / 22 书签 / 27698 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138089005405385123",
-    "title": "谷歌 Gemini 4 测试环境被入侵传闻核查：代码被盗已证实，「权重泄露与 5TB 种子开源」均无实证",
-    "originalTitle": "#X热点信息核查 1. “谷歌确认圣诞期间有人从测试环境偷走Carbon和Hydrogen的代码” ——已证实。",
-    "author": "@fxtrader (外汇交易员)",
-    "summary": "针对 X 上热传的「谷歌 Gemini 4 Carbon/Hydrogen 权重被盗且 5.02TB 种子已流出」说法，账号 @fxtrader 对照谷歌官方博文与 SEC 8-K 文件逐条核查：圣诞期间测试环境部分代码被盗属实，但「权重被盗」「5.02TB 种子公开」「版本号匹配」三项均缺乏证据支持。",
-    "url": "https://x.com/fxtrader/status/2138089005405385123",
-    "source": "X",
-    "publishedAt": "2026-12-30T01:45:17.000Z",
-    "fetchedAt": "2026-12-30T02:59:30.029Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "Google",
-      "Gemini",
-      "信息安全",
-      "事实核查"
-    ],
-    "region": [
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Google",
-      "Gemini",
-      "事实核查",
-      "fxtrader"
-    ],
-    "context": "在谷歌测试环境入侵事件发酵后及时厘清已证实事实与二手传闻边界，避免被裁切截图误导。",
-    "contentHtml": "<p>针对谷歌圣诞期间云测试环境遭入侵一事在中文与英文 X 圈引发的二次发酵，@fxtrader 发布了四点事实核查。</p>\n<p>核查结论指出：仅「12 月 24 至 25 日攻击者利用员工凭证漏洞进入独立云测试环境，拿走 Gemini 4 Carbon 与 Hydrogen 部分版本代码副本」获官方证实；至于网传「模型权重已被盗」「5.02TB 文件挂上公开种子站」「版本号对得上」，均未在谷歌博文与 SEC 8-K 文件中出现，流传截图被裁去网址且无种子哈希，原发者此前也曾多次发布未经证实的模型泄露消息。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2026-12-30 09:45（北京时间）</p>\n<p>#X热点信息核查 1. “谷歌确认圣诞期间有人从测试环境偷走Carbon和Hydrogen的代码” ——已证实。<br>攻击发生在12月24日至25日，攻击者利用一个涉及员工凭证的漏洞，进入独立的云测试环境，拿到两款模型部分版本的代码副本。</p>\n<p>2. 权重也被盗 ——未证实。<br>上面两份文件全文都没出现“weights”，既没确认，也没否认，更没说明被盗代码的范围。发帖人被引用帖首句还只说权重“极大概率”被拷走，这条推文就写成了定论，后文却又说“权重真出来的话”。</p>\n<p>3. 模型已被“开源”，5.02TB的文件挂在公开种子站——未证实。<br>截图确实在网上流传，但被裁掉了网址，也没有种子链接或哈希值，无法确认文件存在。截图原发者自己用的是“It seems”（似乎），还说没接触过泄露数据。另外，该账号此前也发过类似的泄露说法：1月25日称Anthropic模型疑似泄露、2月26日称Seedance 2.0权重泄露。</p>\n<p>4. “版本号对得上” ——未证实。<br>谷歌两份文件都没公布具体版本号，所以无从对照。文件名里的“rev27”确实和11月网上流传的Carbon内部代号“m-rev27”一致，但这个代号早已公开，并不能说明问题。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2138089005405385123\" target=\"_blank\" rel=\"noopener\">https://x.com/fxtrader/status/2138089005405385123</a> ｜ 互动数据：14 赞 / 0 转发 / 2 书签 / 8873 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261230-2138086935554113935",
-    "title": "OpenAI Codex 负责人宣布开启新一轮假期额度重置，称「短期内最后一次」",
-    "originalTitle": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
-    "author": "@thsottiaux (Tibo)",
-    "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）在 X 确认启动新一轮额度重置，预计太平洋时间傍晚 6 点前全量生效。他提醒用户这是「短期内最后一次」额度赠送，希望大家充分利用；该帖在不到两小时内获超 1.1 万赞和 74 万浏览。",
-    "url": "https://x.com/thsottiaux/status/2138086935554113935",
-    "source": "X",
-    "publishedAt": "2026-12-30T01:37:03.000Z",
-    "fetchedAt": "2026-12-30T02:59:30.029Z",
-    "score": 92,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "Codex",
-      "OpenAI",
-      "AI编程"
-    ],
-    "region": [
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "OpenAI",
-      "Codex",
-      "thsottiaux"
-    ],
-    "context": "Codex 重度开发者高度关注年底假期算力额度，此轮全量重置直接利好正在冲刺项目的用户。",
-    "contentHtml": "<p>OpenAI Codex 负责人 Tibo（@thsottiaux）回应社区呼声，宣布正式启动新一轮额度重置，并表示会在太平洋时间下午 6 点前完成全量生效。</p>\n<p>他在帖中特别提示，这将是短期内最后一次额外额度重置，祝大家节日快乐并好好利用。帖子不到两小时就冲上 1.1 万赞、74.6 万浏览。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thsottiaux（Tibo） · 2026-12-30 09:37（北京时间）</p>\n<p>OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thsottiaux/status/2138086935554113935\" target=\"_blank\" rel=\"noopener\">https://x.com/thsottiaux/status/2138086935554113935</a> ｜ 互动数据：11257 赞 / 0 转发 / 379 书签 / 746532 浏览</p>"
   }
 ]
