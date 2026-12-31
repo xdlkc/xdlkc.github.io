@@ -15,6 +15,9 @@ original_url: https://x.com/sera00111/status/2131255154922111169
 original_title: "一套量化策略从研究到实盘，究竟会在哪些地方亏钱？"
 canonical_original: true
 cover: /uploads/sera00111-quant-strategy-failure-library/media-01.jpg
+audio: /uploads/sera00111-quant-strategy-failure-library/audio.mp3
+audio_mode: podcast
+audio_duration: "06:39"
 ---
 ![](/uploads/sera00111-quant-strategy-failure-library/media-01.jpg)
 
