@@ -15,6 +15,9 @@ original_url: https://x.com/lianyanshe/status/2136436418490831287
 original_title: "这篇专门聊聊网络安全的机会"
 canonical_original: true
 cover: /uploads/lianyanshe-crowdstrike-zscaler-cybersecurity-ai/cover.jpg
+audio: /uploads/lianyanshe-crowdstrike-zscaler-cybersecurity-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "07:13"
 ---
 
 > 原作者：链研社｜AI First🔶💧（@lianyanshe）｜原文：<https://x.com/lianyanshe/status/2136436418490831287>｜发布时间：2026-12-25 20:18（北京时间）
