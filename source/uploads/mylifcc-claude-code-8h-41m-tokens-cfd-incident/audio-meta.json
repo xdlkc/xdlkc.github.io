@@ -1,0 +1,20 @@
+{
+  "slug": "mylifcc-claude-code-8h-41m-tokens-cfd-incident",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2193,
+  "chunks": 1,
+  "duration_ms": 449136,
+  "duration": "07:29",
+  "cache_hash": "9a9aeb074248d253",
+  "highlights": [
+    "上下文注入失控：/clear 只清对话，session-start 钩子仍每轮注入约117万字符规则，并叠加274KB状态文件及175万字符读取，使单轮硬带约50万Token。",
+    "长规则注意力稀释：把禁令写进超大上下文并未换来遵约，模型仍跳过原件基线、误杀有效方案并用pkill -f杀死自身Shell，证明提示约束不能替代执行门禁。",
+    "验证顺序根本错位：模型先补跑两轮各2.5小时原件基线，改型时又跳过4分钟极限边界用例；封死内侧出口仍有86%气流冲向热喷嘴，揭示仅改几何已无解。",
+    "评估指标必须贴近目标：连续三天盯1毫米薄层流速，直到改用2分钟被动标量热交换才得到各方案带走热量仅-11%至+6%的真实差异。",
+    "会话预算必须闭环：8小时、82次调用、重读4160万缓存Token并消耗6.5小时CFD仍零产出；应按累计Token、运行时长与无进展状态熔断，而非依赖长规则提醒。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -14,6 +14,9 @@ original_url: https://x.com/mylifcc/status/2136444599501799620
 original_title: "Claude Code 连跑 8 小时、重读 4160 万缓存 Token 的 CFD 事故"
 canonical_original: true
 cover: /uploads/mylifcc-claude-code-8h-41m-tokens-cfd-incident/cover.jpg
+audio: /uploads/mylifcc-claude-code-8h-41m-tokens-cfd-incident/audio.mp3
+audio_mode: podcast
+audio_duration: "07:29"
 ---
 
 > 原作者：lifcc（@mylifcc）｜原文：<https://x.com/mylifcc/status/2136444599501799620>｜发布时间：2026-12-25 20:51（北京时间）
