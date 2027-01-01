@@ -15,6 +15,9 @@ source_name: "Dario Amodei"
 original_url: https://www.darioamodei.com/essay/machines-of-loving-grace
 original_title: "Machines of Loving Grace: How AI Could Transform the World for the Better"
 canonical_original: true
+audio: /uploads/dario-amodei-machines-of-loving-grace/audio.mp3
+audio_mode: podcast
+audio_duration: "07:03"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Dario Amodei｜来源：Dario Amodei（2024-10）｜原文：<https://www.darioamodei.com/essay/machines-of-loving-grace>
