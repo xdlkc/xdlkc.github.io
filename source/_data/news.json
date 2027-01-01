@@ -1,5 +1,269 @@
 [
   {
+    "id": "x-hot-20270101-2138824894683271242",
+    "title": "YC 掌门 Garry Tan 分享 Agent 工程心得：大幅精简 gstack，只保留评测跑赢裸模型的上下文",
+    "originalTitle": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs",
+    "author": "@garrytan (Garry Tan)",
+    "summary": "Y Combinator 总裁 Garry Tan 透露，过去一个月他大幅削减了自家 Agent 工具栈 gstack 的体量，并用评测（evals）做硬门禁——只有能明确跑赢无技能裸模型（bare no-skill）的上下文才会保留下来。",
+    "url": "https://x.com/garrytan/status/2138824894683271242",
+    "source": "X",
+    "publishedAt": "2027-01-01T02:29:26.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "研发效能",
+      "模型评测"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "GarryTan",
+      "Agent工程",
+      "Evals",
+      "Context"
+    ],
+    "context": "随着前沿基座模型能力跃升，堆砌冗长提示词和技能包反而可能拖累表现，用自动化评测给上下文做减法成为主流实践。",
+    "contentHtml": "<p>Garry Tan 给当前做 Agent 和 Skill 开发的团队提了个很实在的醒：过去一个月他把 gstack 砍瘦了一大截，留不留某段提示词或技能，不靠感觉，全看 evals 能不能真正跑赢不带任何技能的裸模型。</p>\n<p>模型越强，多余的脚手架越容易变成噪音。对做个人 Agent 工作流或独立产品的开发者来说，定期用对照组评测给 prompt 和工具栈做减法，比一味往上叠规则更管用。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@garrytan（Garry Tan） · 2027-01-01 10:29（北京时间）</p>\n<p>I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/garrytan/status/2138824894683271242\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/garrytan/status/2138824894683271242</a> ｜ 互动数据：赞 50 · 转发 0 · 收藏 19 · 回复 25 · 浏览 4,680</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138824279114539183",
+    "title": "数据快讯：XRP Ledger 链上 RWA 资产规模年内暴增 1,091%，跃居全球第四大 RWA 公链",
+    "originalTitle": "INSANE: XRP Ledger's RWA Supply Grew +1,091% This Year",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据行业追踪数据，Ripple 旗下 XRP Ledger 过去一年的现实世界资产（RWA）代币化供应量暴增 1,091%（超 10 倍），目前已超越 Stellar 与 Avalanche，升至全球第四大 RWA 公链。",
+    "url": "https://x.com/BSCNews/status/2138824279114539183",
+    "source": "X",
+    "publishedAt": "2027-01-01T02:27:00.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 77,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "RWA",
+      "市场动态"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "XRP",
+      "RWA",
+      "链上数据"
+    ],
+    "context": "在投机性 DeFi 锁仓整体承压的背景下，以美债、票据和机构资产为代表的链上 RWA 成为加密行业增长最快的实质赛道。",
+    "contentHtml": "<p>加密市场 2026 年整体不好过，但现实世界资产上链（RWA）这条线却在闷声狂奔。最新数据显示，Ripple 的 XRP Ledger 链上 RWA 供应量一年暴涨了 1,091%，直接翻了十倍多。</p>\n<p>借着这波增长，XRP Ledger 已经超过 Stellar 和 Avalanche，排到全球第四大 RWA 公链。机构资金在链上更看重合规结算和真实生息资产，分化越来越明显。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 10:27（北京时间）</p>\n<p>🚨INSANE: XRP Ledger's RWA Supply Grew +1,091% This Year</p>\n<p>The supply of RWAs on @Ripple's $XRP Ledger exploded more than 10x this year.</p>\n<p>It is now the 4th largest RWA chain, ahead of even @StellarOrg and @Avax. https://t.co/SEGd9EKcU1</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138824279114539183\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138824279114539183</a> ｜ 互动数据：赞 47 · 转发 4 · 收藏 1 · 回复 5 · 浏览 5,211</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138823938050531431",
+    "title": "首批实测反馈刷屏：体验者称 Grok 5 重回当前前沿梯队，且未见降智与过度审查",
+    "originalTitle": "just got my hands on grok 5 and daayyyyuum seeing google make a comeback was wild but grok is literally the frontier right now",
+    "author": "@iruletheworldmo (🍓🍓🍓)",
+    "summary": "多位拿到 Grok 5 早期访问权的社区大号晒出上手反馈，称尽管此前 Google 强势反击令人意外，但 Grok 5 实测已站在当前最前沿，且在保持输出稳定、不随意限流降智与少拒答方面体验突出。",
+    "url": "https://x.com/iruletheworldmo/status/2138823938050531431",
+    "source": "X",
+    "publishedAt": "2027-01-01T02:25:38.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "Grok 5",
+      "前沿模型",
+      "模型评测"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok5",
+      "xAI",
+      "实测反馈"
+    ],
+    "context": "Grok 5 元旦上线后在 X 社区引发密集实测，用户对其真实推理体感与提示词自由度的关注度正快速转化为口碑传播。",
+    "contentHtml": "<p>Grok 5 刚放开测试，X 上拿到资格的活跃用户开始集中交作业。这条获赞近 300 的实测短评很有代表性：作者直言之前觉得 Google 反扑已经够猛，但真正用上 Grok 5 才发现它现在就是最前沿。</p>\n<p>除了硬实力，用户专门点名夸了两点：一是没有悄悄降智，二是不动辄限制提示词内容。这也是近期不少开发者对其他闭源旗舰抱怨最多的痛点。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@iruletheworldmo（🍓🍓🍓） · 2027-01-01 10:25（北京时间）</p>\n<p>just got my hands on grok 5 and</p>\n<p>daayyyyuum</p>\n<p>seeing google make a comeback was wild but grok is literally the frontier right now</p>\n<p>im blown away</p>\n<p>and they don’t degrade their models or tell you what you’re allowed to prompt</p>\n<p>lfg chat</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/iruletheworldmo/status/2138823938050531431\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/iruletheworldmo/status/2138823938050531431</a> ｜ 互动数据：赞 282 · 转发 18 · 收藏 15 · 回复 19 · 浏览 5,489</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138823724597948788",
+    "title": "Anthropic 工程负责人就近期两起用户隐私事件公开致歉，承诺全面审计供应商与数据采集",
+    "originalTitle": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days.",
+    "author": "@AnthropicAI (Anthropic)",
+    "summary": "Anthropic 工程负责人 Rahul Patil 在跨年夜通过官方账号公开致歉，承认团队在近期两起用户隐私与反欺诈系统事件中存在失误且披露过慢。他同时给出四项整改承诺：发布用户隐私准则、审计全部供应商、清理不必要的数据采集并增加隐私安全投入。",
+    "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+    "source": "X",
+    "publishedAt": "2027-01-01T02:24:48.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 94,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "AI安全与隐私",
+      "公司动态"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "用户隐私",
+      "官方回应"
+    ],
+    "context": "近期社区连续曝光 Anthropic 反欺诈检测与数据采集引发的隐私争议，官方此次由工程一号位出面灭火并列出审计时间表。",
+    "contentHtml": "<p>Anthropic 工程负责人 Rahul Patil 赶在 2026 年最后时刻亲自发长文道歉，直面过去一周爆发的两起用户隐私事件。他承认用户往往是从外部渠道先看到消息，官方沟通明显慢了半拍。</p>\n<p>接下来几周 Anthropic 会落地四件事：公布可被外界监督的用户隐私准则、审计所有外部供应商并公开结果、盘点并删除不必要的内部数据采集项，同时加大隐私合规团队和基础设施投入。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@AnthropicAI（Anthropic） · 2027-01-01 10:24（北京时间）</p>\n<p>Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.</p>\n<p>My personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.</p>\n<p>Here's what you can expect from us over the next few days and weeks:</p>\n<p>- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.<br/>- We’re auditing all our vendor relationships right now, and will report any findings.<br/>- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.<br/>- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.</p>\n<p>It’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/AnthropicAI/status/2138823724597948788\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/AnthropicAI/status/2138823724597948788</a> ｜ 互动数据：赞 1,855 · 转发 176 · 收藏 605 · 回复 1,082 · 浏览 177,807</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138820840946913692",
+    "title": "PewDiePie 开源本地 AI Agent 套件：协同微调 Qwen 9B 与自研 0.8B 路由模型",
+    "originalTitle": "we somehow ended up in an alternate reality where PewDiePie is optimizing local AI harnesses and getting banned for model distillation",
+    "author": "@Hesamation (hesam)",
+    "summary": "社区热议知名博主 PewDiePie 深度折腾本地开源 AI：在多次遭 OpenAI 封号后，他将 Qwen 9B 与自研 Agent 框架协同优化，额外训练了一个 0.8B 小模型负责动态工具选择与推理，完成多轮微调和量化优化并全部开源。",
+    "url": "https://x.com/Hesamation/status/2138820840946913692",
+    "source": "X",
+    "publishedAt": "2027-01-01T02:13:20.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源模型",
+      "AI应用与Agent",
+      "本地部署"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Qwen",
+      "本地AI",
+      "开源项目",
+      "模型量化"
+    ],
+    "context": "头部创作者下场做小参数本地 Agent 协同优化并全套开源，折射出开发者对本地可控模型与低成本工具调用架构的强烈兴趣。",
+    "contentHtml": "<p>科技圈出现一个挺魔幻又挺励志的画面：顶流博主 PewDiePie 因为疑似模型蒸馏被 OpenAI 封了十几次号之后，干脆自己动手搞起了全套本地开源 AI。</p>\n<p>他的工程思路很扎实：把 Qwen 9B 和自研 Agent 运行框架一起联合调优，再单独训一个 0.8B 小模型专门做动态工具选择与推理路由，经过多轮微调和量化压缩后全部开源，方便普通人直接在本地跑起来。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Hesamation（hesam） · 2027-01-01 10:13（北京时间）</p>\n<p>we somehow ended up in an alternate reality where PewDiePie is optimizing local AI harnesses and getting banned for model distillation:<br/>&gt; OpenAI banned him at least a dozen more times<br/>&gt; co-optimized Qwen 9B + his own agent harness<br/>&gt; trained a separate 0.8B model for dynamic tool selection and reasoning<br/>&gt; fine tuned the model multiple rounds and optimized the quantization<br/>&gt; open source it all for people to run locally<br/>man it’s so nice to see people like him fighting for open AI.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Hesamation/status/2138820840946913692\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Hesamation/status/2138820840946913692</a> ｜ 互动数据：赞 15 · 转发 2 · 收藏 3 · 回复 3 · 浏览 885</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138817485789155416",
+    "title": "开发者实录：用 AI 自建开源工具替代 CapCut、Remotion、HyperFrames 等 9 款常用软件",
+    "originalTitle": "I quit CapCut this year, and AI built my replacement for it. It was one of over nine apps I stopped using.",
+    "author": "@techfren (Tech Friend AJ)",
+    "summary": "海外开发者 Tech Friend AJ 盘点过去一年彻底弃用的 9 款以上商业与常用软件，其中多款直接由 AI 生成开源替代品：用 gmclip 替代 CapCut 和 Screen Studio，用 motion-js 替代 Remotion 和 HyperFrames，用 MacOSVimium 替代 Homerow，核心诉求是代码可控且能让自家 Agent 直接修改。",
+    "url": "https://x.com/techfren/status/2138817485789155416",
+    "source": "X",
+    "publishedAt": "2027-01-01T02:00:00.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "独立开发",
+      "内容生产与视频",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "AI编程",
+      "开源替代",
+      "视频工具",
+      "独立开发"
+    ],
+    "context": "AI 编程把个人自造软件的成本打到极低，越来越多创作者与独立开发者开始用自研开源小工具替代付费订阅软件，并把“可被 Agent 修改”作为新标准。",
+    "contentHtml": "<p>开发者 Tech Friend AJ 晒出了自己的年度“去商业软件清单”：一年里停用了 9 款以上常用工具，包括剪辑录屏用的 CapCut/Screen Studio、程序化视频框架 Remotion/HyperFrames，以及 Homerow、Playwright、OBS 等。</p>\n<p>前几个替代品直接让 AI 写完并开源了（gmclip、motion-js、MacOSVimium）。他点出了一个很新的消费逻辑：不只是为了省订阅费，而是想清楚知道电脑上到底在跑什么代码，并且让自己的 AI Agent 随时能上手改。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@techfren（Tech Friend AJ） · 2027-01-01 10:00（北京时间）</p>\n<p>I quit CapCut this year, and AI built my replacement for it.</p>\n<p>It was one of over nine apps I stopped using.<br/>- gmclip replaced CapCut and Screen Studio.<br/>- motion-js replaced Remotion and HyperFrames.<br/>- MacOSVimium replaced Homerow.<br/>- Cua Driver replaced Playwright and the AI browser agents.<br/>- OBS Rust replaced OBS.<br/>- The bb app, with Claude Code inside it, replaced the Codex app.</p>\n<p>AI built the first three for me, and they're free and open source.<br/>I want to see exactly what runs on my computer, and I want my agents to be able to change it.</p>\n<p>Which app would you get AI to rebuild for you?</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/techfren/status/2138817485789155416\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/techfren/status/2138817485789155416</a> ｜ 互动数据：赞 6 · 转发 1 · 收藏 3 · 回复 3 · 浏览 217</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138816709234458942",
+    "title": "OpenAI 研究员 Will Depue 2027 新年短评：未来三年高度路径依赖，人类选择仍具决定性",
+    "originalTitle": "happy new year all! a short note as we go into 2027. there is great tension between the inevitability of capital/evolution/optimization <> the massive path dependency to what we do over the next 3 years",
+    "author": "@willdepue (will depue)",
+    "summary": "OpenAI 研究员 Will Depue 发布 2027 年新年寄语，指出资本与技术优化的演进趋势与未来三年人类具体行动之间存在巨大张力。他强调技术奇点并非宿命论，未来三年的路径依赖极强，每个参与者都握有远超想象的主动权。",
+    "url": "https://x.com/willdepue/status/2138816709234458942",
+    "source": "X",
+    "publishedAt": "2027-01-01T01:56:55.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "AI趋势",
+      "行业观点"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "OpenAI",
+      "2027展望",
+      "行业思考"
+    ],
+    "context": "站在 2027 年开端，硅谷一线模型研究者对未来三年技术走向与社会治理窗口期的判断受到广泛收藏转发。",
+    "contentHtml": "<p>OpenAI 研究员 Will Depue 在跨年节点写了一段被高频收藏的短评：很多人觉得在资本和算力优化的推动下，技术走向早已注定，但实际上未来三年我们怎么选、怎么做，存在极强的路径依赖。</p>\n<p>他的核心意思很明确：别把自己当成旁观者，所谓奇点只有在无限次重复试验里才是必然的，在现实世界里，未来三年行业会走向哪条分叉，取决于一线建设者当下负起多少责任。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@willdepue（will depue） · 2027-01-01 09:56（北京时间）</p>\n<p>happy new year all!</p>\n<p>a short note as we go into 2027. there is great tension between the inevitability of capital/evolution/optimization &lt;&gt; the massive path dependency to what we do over the next 3 years</p>\n<p>remember: the Landian singularity is only truly inevitable in the limit of trials. you are far more in control of our future than you admit. take responsibility! we all carry tremendous agency with respect to the world we end up in</p>\n<p>we are truly all in this together</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/willdepue/status/2138816709234458942\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/willdepue/status/2138816709234458942</a> ｜ 互动数据：赞 268 · 转发 15 · 收藏 65 · 回复 13 · 浏览 7,496</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138814967633588652",
+    "title": "伊朗授予央行加密货币绝对监管权，所有中心化交易所须向央行申请牌照",
+    "originalTitle": "HUGE: Iran Gives Central Bank ABSOLUTE POWER Over Crypto. The Central Bank of Iran now has exclusive authority to regulate crypto in the country.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "伊朗正式授予伊朗中央银行对国内加密货币行业的独家监管权。按新规，伊朗境内所有中心化加密货币交易所（CEX）都必须向央行申请合规牌照，接受央行统一监管。",
+    "url": "https://x.com/BSCNews/status/2138814967633588652",
+    "source": "X",
+    "publishedAt": "2027-01-01T01:50:00.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "监管政策",
+      "宏观与央行"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "伊朗央行",
+      "加密监管",
+      "CEX牌照"
+    ],
+    "context": "2027 年元旦前后多国密集收紧加密资产合规框架，伊朗将加密交易所全面纳入央行牌照体系，强化外汇与资本流动管控。",
+    "contentHtml": "<p>伊朗在加密监管上直接收口：伊朗央行正式拿到国内加密行业的独家监管权，所有中心化交易所（CEX）以后都得向央行申领牌照才能运营。</p>\n<p>结合元旦同步生效的加拿大加密税务上报新规，2027 年开年全球加密市场的主旋律很清楚——野蛮生长的空间继续收缩，各国央行和税务部门都在把交易所通道牢牢攥在手里。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 09:50（北京时间）</p>\n<p>🇮🇷HUGE: Iran Gives Central Bank ABSOLUTE POWER Over Crypto.</p>\n<p>The Central Bank of Iran now has exclusive authority to regulate crypto in the country.</p>\n<p>All CEXs must now apply for licensing with the central bank. https://t.co/9t5nV3XsnL</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138814967633588652\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138814967633588652</a> ｜ 互动数据：赞 94 · 转发 15 · 收藏 6 · 回复 7 · 浏览 7,570</p>"
+  },
+  {
     "id": "aihot-20270101-eastmoney-724-8b7af75f",
     "title": "古巴遭袭后劳尔·卡斯特罗发声：坚信团结的古巴将克服一切障碍",
     "summary": "当地时间2026年12月31日，古巴革命领导人劳尔·卡斯特罗在美国对哈瓦那军事设施发动军事袭击后发表简短致辞，表示坚信团结的古巴将继续前进并克服一切障碍。他在讲话中祝贺古巴人民新年快乐及革命胜利68周年，并表达古巴能够克服困难的信心。",
@@ -428,6 +692,40 @@
     "contentHtml": "<p>OpenAI 团队成员 Tibo 在元旦送出“全量用量配额重置”福利，面向欧洲、亚洲并逐步覆盖全球用户。</p>\n<p>在重度 AI 编程和 Agent 消耗越来越高的当下，这种直接清空限额的做法最对开发者胃口，短时间内互动量迅速破万。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thsottiaux（Tibo） · 2027-01-01 09:10（北京时间）</p>\n<p>Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thsottiaux/status/2138805081932001443\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/thsottiaux/status/2138805081932001443</a> ｜ 互动数据：赞 12,680 · 转发 0 · 收藏 236 · 回复 1,929 · 浏览 289,928</p>"
   },
   {
+    "id": "x-hot-20270101-2138804395513090354",
+    "title": "Qwen 开发团队点赞 3D 空间推理与长程 Agent 评测基准 GRAIL-small",
+    "originalTitle": "It's cool to see more evals exploring spatial reasoning and long-horizon agentic tasks in 3D environments.",
+    "author": "@QwenDevs (Qwen Developers)",
+    "summary": "通义千问官方开发者账号 Qwen Developers 发文关注 Copula Lab 推出的 3D 环境评测基准 GRAIL-small，称很高兴看到更多评测聚焦三维空间推理与长程 Agent 任务，并表示团队会深入研究学习。",
+    "url": "https://x.com/QwenDevs/status/2138804395513090354",
+    "source": "X",
+    "publishedAt": "2027-01-01T01:07:59.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型评测",
+      "AI应用与Agent",
+      "多模态"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Qwen",
+      "空间推理",
+      "3D评测",
+      "Agent"
+    ],
+    "context": "纯文本与代码榜单逐渐饱和后，具身智能相关的 3D 空间推理与长程多步任务评测正成为一线大模型团队的新焦点。",
+    "contentHtml": "<p>Qwen 官方开发团队专门发帖点赞了 Copula Lab 做的 GRAIL-small 基准，重点肯定它把评测方向拉向了 3D 环境里的空间推理和长程 Agent 任务。</p>\n<p>从大模型团队的动向能看出来，2027 年拼完纯文本和常规编程跑分之后，谁能在复杂三维空间里稳稳做长链条规划，会是下一阶段的硬指标。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@QwenDevs（Qwen Developers） · 2027-01-01 09:07（北京时间）</p>\n<p>It's cool to see more evals exploring spatial reasoning and long-horizon agentic tasks in 3D environments. Really appreciate the work the @Copula_Lab team has put into GRAIL-small. Lots for us to learn from this, definitely worth digging into! https://t.co/lcnPrXbusb</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/QwenDevs/status/2138804395513090354\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/QwenDevs/status/2138804395513090354</a> ｜ 互动数据：赞 39 · 转发 0 · 收藏 7 · 回复 6 · 浏览 2,783</p>"
+  },
+  {
     "id": "aihot-20270101-sina-finance-9bbac632",
     "title": "美国30年期固定抵押贷款利率升至7.25% 创6周来最高值",
     "originalTitle": "美国30年期贷款利率升至7.25% 创6周来最高值",
@@ -459,6 +757,40 @@
       "海外市场"
     ],
     "context": "美国房贷利率触及近六周高位，是观察美债长端利率走向与住房融资成本变化的常用参考指标。"
+  },
+  {
+    "id": "x-hot-20270101-2138801704237940897",
+    "title": "River AI 4人团队60天训出开放权重模型 River-1-Base，声称用半数算力超越 DeepSeek-V4-Pro-Base",
+    "originalTitle": "US open-source model beats DeepSeek-V4-Pro-Base on coding and math with roughly half the pretraining compute.",
+    "author": "@0x0SojalSec (Md Ismail Šojal 🕷️)",
+    "summary": "由 xAI 联合创始人 Igor Babuschkin 创办的 River AI 发布开放权重基座模型 River-1-Base。该模型由 4 人团队耗时 60 天在 2,304 张 GB300 上完成训练，激活参数 52.8B、支持 1M 上下文，声称以约一半预训练算力在 SWE-bench 和 MATH 上超越 DeepSeek-V4-Pro-Base。",
+    "url": "https://x.com/0x0SojalSec/status/2138801704237940897",
+    "source": "X",
+    "publishedAt": "2027-01-01T00:57:17.000Z",
+    "fetchedAt": "2027-01-01T02:59:41.533Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "模型发布",
+      "开源模型"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "RiverAI",
+      "开源大模型",
+      "MoE",
+      "算力效率"
+    ],
+    "context": "小团队依托新一代 GB300 集群与高效 MoE 架构快速追平甚至反超头部开源基座，中美开源大模型效率竞赛进一步提速。",
+    "contentHtml": "<p>由 xAI 联创 Igor Babuschkin 创立的 River AI 放出新开源基座 River-1-Base：4 个人、60 天、2,304 块 GB300 训出来，单 token 激活参数 52.8B，原生支持 100 万上下文。</p>\n<p>根据披露数据，它在 SWE-bench 编程和 MATH 数学基准上超过了 DeepSeek-V4-Pro-Base，且预训练算力大约只有对手的一半。如果社区复现成立，意味着顶级基座模型的研发门槛正被小而精的团队继续拉低。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@0x0SojalSec（Md Ismail Šojal 🕷️） · 2027-01-01 08:57（北京时间）</p>\n<p>US open-source model beats DeepSeek-V4-Pro-Base on coding and math with roughly half the pretraining compute.</p>\n<p>a 4 person team drop in 60 days :</p>\n<p>- 52.8B active parameters, <br/>- 1M context, <br/>- trained on 2,304 GB300s.</p>\n<p>it already beats DeepSeek-V4-Pro-Base on SWE-bench and MATH with roughly half the pretraining compute.</p>\n<p>This is River-1-Base from River AI (founded by xAI co-founder Igor Babuschkin).</p>\n<p>overall US open-source AI is moving fast.<br/>- https://t.co/BSPaEPzZLl</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/0x0SojalSec/status/2138801704237940897\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/0x0SojalSec/status/2138801704237940897</a> ｜ 互动数据：赞 4 · 转发 0 · 收藏 2 · 回复 0 · 浏览 529</p>"
   },
   {
     "id": "aihot-20270101-gnews-ashare-d99b86df",
@@ -16259,344 +16591,5 @@
       "奢侈品"
     ],
     "context": "头部奢侈品集团掌门人对核心客户的失当表态并致歉，关系品牌声誉与高端客群维系。"
-  },
-  {
-    "id": "aihot-20261230-hacker-news-top-6e730821",
-    "title": "IBM 终止签证担保，要求员工 12 月 31 日前搬迁或离职",
-    "originalTitle": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-    "author": "duhast",
-    "summary": "IBM 宣布终止签证担保，要求受影响员工在 12 月 31 日前完成搬迁或离开公司。该政策涉及签证与绿卡担保，直接关系到依赖雇主担保身份的员工去留，消息已在 Hacker News 上引发讨论。",
-    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-30T17:52:33.000Z",
-    "fetchedAt": "2026-12-30T18:41:28.927Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "行业动态",
-      "人才与职场",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "IBM",
-      "签证担保",
-      "科技就业",
-      "Hacker News"
-    ],
-    "context": "作为大型科技雇主，IBM 在年末给出极短决策窗口，对相关员工的去留影响直接而紧迫。",
-    "contentHtml": "<p><span><span>For employees who hold <span><span><span><span>H-1B Visa</span><span>A United States nonimmigrant visa classification that permits eligible foreign nationals to perform temporary services in qualifying specialty occupations or other designated H-1B employment, generally through a petition filed by a qualifying U.S. employer.</span></span><a href=\"https://www.lawcommentary.com/legalpedia/h-1b-visa\">Read more →</a></span></span>, the end of their U.S. employment does not necessarily mean they must leave the country on December 31. Federal immigration regulations allow qualifying workers and their dependents a discretionary grace period of up to 60 days following the termination of employment, or until their authorized stay expires, whichever comes first. The Department of Homeland Security </span></span><a href=\"https://www.lawcommentary.com/articles/trump-h1b-60-day-grace-period-layoffs?utm_source=chatgpt.com\"><span><span>proposed eliminating the 60-day grace period</span></span></a><span><span> in September, but the existing rule remains in effect.</span></span></p><p><span><span>During that period, eligible H-1B workers may move to another employer that files a petition on their behalf or apply to change to another immigration status. U.S. Citizenship and Immigration Services allows qualifying H-1B workers to begin employment with a new sponsoring company once the required petition has been properly filed, rather than waiting for its approval.</span></span></p><p><span><span>Workers pursuing employment-based green cards face a separate set of immigration rules. Those whose applications for permanent residency have been pending for at least 180 days and who have a valid underlying immigrant petition may be able to continue the process through a new qualifying job in the same or a similar occupation.</span></span></p><p><span><span>An approved immigrant petition may also remain valid after an employer withdraws its sponsorship if certain conditions are met, allowing the worker to retain their place in the green card queue. Depending on the stage of the immigration process, however, a new employer may need to file a new petition or obtain a new labor certification.</span></span></p>"
-  },
-  {
-    "id": "aihot-20261230-bloomberg-markets-8c331c38",
-    "title": "得州独立牛肉加工厂建设推迟，牧场主转向泰森食品",
-    "originalTitle": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
-    "author": "Ilena Peng",
-    "summary": "一座位于得克萨斯州的独立牛肉加工厂在建项目被推迟，因牧场主将有限的牛源转向泰森食品旗下一座现有工厂。这一进展凸显出特朗普政府在挑战美国最大肉类加工企业方面面临的困难。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-30T17:37:02.000Z",
-    "fetchedAt": "2026-12-30T18:21:41.387Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观产业",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "泰森食品",
-      "牛肉加工",
-      "肉类行业",
-      "美国政策"
-    ],
-    "context": "美国肉牛供应趋紧而屠宰加工集中于泰森等巨头，挑战最大肉类加工商的政策难度由此可见一斑。",
-    "contentHtml": "<p>An independent beef plant under construction in Texas is being postponed as ranchers reroute limited cattle to an existing Tyson Foods Inc. facility, highlighting the difficulties the Trump administration faces in challenging the largest meatpackers.</p>"
-  },
-  {
-    "id": "aihot-20261230-the-decoder-af672895",
-    "title": "马斯克的 SpaceX 被曝用 Claude 的回答训练 Grok",
-    "originalTitle": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-    "author": "Matthias Bastian",
-    "summary": "据《纽约时报》报道，马斯克旗下 SpaceX 一年多来秘密使用 Anthropic 的模型（Claude）训练 Grok。Anthropic 切断访问后，SpaceX 工程师改用个人账号和第三方渠道继续训练。在 Anthropic 投诉后，SpaceX 最终关停了涉及数百人的相关训练项目。",
-    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-30T17:35:15.000Z",
-    "fetchedAt": "2026-12-30T18:21:41.387Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "行业动态",
-      "模型训练",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "SpaceX",
-      "Grok",
-      "Anthropic",
-      "Claude"
-    ],
-    "context": "该报道揭示大模型厂商之间借用对手模型输出训练的灰色地带，牵动供应商条款与竞争争议。",
-    "contentHtml": "<p><strong>SpaceX secretly used Anthropic's AI models to train its own chatbot, Grok. That's according to The New York Times, which spoke with more than a dozen current and former SpaceX employees and reviewed internal memos.</strong></p><p>The legal battle between OpenAI and SpaceX had already revealed that <a href=\"https://the-decoder.com/elon-musk-calls-himself-a-fool-for-giving-openai-38-million-that-became-an-800-billion-company/\">Musk's AI company has a penchant for distillation</a>, the practice of training AI models on responses from other companies' systems. Western companies routinely <a href=\"https://the-decoder.com/google-and-openai-complain-about-distillation-attacks-that-clone-their-ai-models-on-the-cheap/\">accuse Chinese labs of doing just that and call it data theft</a>. The link to Anthropic <a href=\"https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/\">first came to light over the summer</a>.</p><h2>SpaceXSI and Anthropic are both rivals and business partners</h2><p><a href=\"https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html\">The Times</a> now reports that SpaceX teams spent more than a year comparing Grok's answers with those from Anthropic's models. Sometimes they went further, using Claude's responses as training data for Grok. Anthropic's terms of service prohibit that kind of training. When Anthropic blocked access, SpaceX engineers turned to personal accounts and third-party providers.</p><p>After Anthropic executives complained, SpaceX cut off access to Anthropic's models and shut down the training projects, which involved hundreds of people. Tesla employees and some SpaceX engineers regained access a few days later, but the team training Grok was locked out for good. Anthropic can now audit how SpaceX uses its models, too.</p><p>One likely reason the dispute never turned into a public feud: Anthropic expects to pay SpaceX $3 billion a month for computing power from Musk's data centers. Musk's AI company would probably rather use that spare capacity itself, but it lacks both the expertise and the customers to do so.</p><p>Anthropic recently said its safeguards had <a href=\"https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/\">cut the extraction of Claude's internal reasoning steps by 90 to 99 percent</a>. The company limits access to that reasoning in the first place, then uses a system of classifiers to detect extraction attempts. It automatically suspends accounts and has already banned tens of thousands of them.</p><p>OpenAI followed suit. In internal tests, <a href=\"https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/\">attempts to extract protected reasoning from earlier queries succeeded 54.0 percent of the time on GPT-6 Astra, compared with just 0.2 percent on GPT-6.2 Astra</a>. For queries still in progress, the success rate fell from 22.9 percent to 0.9 percent. But those safeguards haven't stopped distillation attempts: With Claude and GPT-6 Astra now better protected, <a href=\"https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/\">Chinese AI developers are increasingly turning to Google's Gemini 4 Carbon and Gemini 4 Neon models</a>.</p>",
-    "contentHtmlZh": "<p><strong>SpaceX 秘密使用 Anthropic 的 AI 模型来训练自家聊天机器人 Grok。这一消息来自《纽约时报》，该报采访了十余名 SpaceX 现任和前任员工，并查阅了内部备忘录。</strong></p><p>OpenAI 与 SpaceX 之间的法律诉讼早已揭示，<a href=\"https://the-decoder.com/elon-musk-calls-himself-a-fool-for-giving-openai-38-million-that-became-an-800-billion-company/\">马斯克的 AI 公司对蒸馏情有独钟</a>——即利用其他公司系统的回答来训练 AI 模型的做法。西方公司经常<a href=\"https://the-decoder.com/google-and-openai-complain-about-distillation-attacks-that-clone-their-ai-models-on-the-cheap/\">指责中国实验室正是这样做的，并称之为数据窃取</a>。与 Anthropic 的这层关联<a href=\"https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/\">早在今年夏天就已浮出水面</a>。</p><h2>SpaceXSI 和 Anthropic 既是竞争对手又是商业伙伴</h2><p><a href=\"https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html\">《纽约时报》</a>现在报道称，SpaceX 团队花了一年多时间，将 Grok 的回答与 Anthropic 模型的回答进行对比。有时他们甚至更进一步，把 Claude 的回答用作 Grok 的训练数据。Anthropic 的服务条款禁止此类训练。当 Anthropic 封锁访问后，SpaceX 工程师转而使用个人账户和第三方服务商。</p><p>在 Anthropic 高管提出抗议后，SpaceX 切断了对 Anthropic 模型的访问，并关停了这些涉及数百人的训练项目。特斯拉员工和部分 SpaceX 工程师几天后重新获得了访问权限，但训练 Grok 的团队则被永久拒之门外。如今，Anthropic 还可以审计 SpaceX 对其模型的使用情况。</p><p>这场争端之所以从未演变成公开的骂战，一个可能的原因是：Anthropic 预计每月要向 SpaceX 支付 30 亿美元，以获取马斯克数据中心的算力。马斯克的 AI 公司或许更愿意自己用掉这些闲置算力，但它既缺乏相应的专业能力，也没有足够的客户来消化。</p><p>Anthropic 最近表示，其防护措施已将<a href=\"https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/\">Claude 内部推理步骤被提取的数量减少了 90% 至 99%</a>。该公司首先限制对推理内容的访问，然后再利用一套分类器系统来检测提取企图。系统会自动暂停相关账户，并已封禁了数万个账户。</p><p>OpenAI 也采取了类似措施。在内部测试中，<a href=\"https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/\">针对早期查询提取受保护推理内容的尝试，在</a></p>"
-  },
-  {
-    "id": "aihot-20261230-bloomberg-markets-0908ea4b",
-    "title": "古巴驻联合国大使索贝龙·古斯曼：古美之间未举行过任何会谈",
-    "originalTitle": "Cuba’s UN Ambassador Says No Talks With US Took Place",
-    "summary": "古巴驻联合国大使埃内斯托·索贝龙·古斯曼表示，在他所称的美国对古巴非法袭击之前、期间和之后，古美官员均未进行过对话。被问及此前明确否认有会谈、当前是否有讨论时，他表示古巴不会在压力下谈判。他在彭博市场节目中与Tyler Kendall和Paul Sweeney对谈。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-30T17:30:51.000Z",
-    "fetchedAt": "2026-12-30T18:21:41.387Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "宏观与政策",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "古巴",
-      "美国",
-      "地缘政治",
-      "外交"
-    ],
-    "context": "美古紧张局势下，古方高官公开否认与美接触，其表态是观察局势是否走向谈判的关键信号。",
-    "contentHtml": "<p>Ernesto Soberón Guzmán, Cuba’s ambassador to the United Nations, says that Cuban and US officials have not spoken before, during or after what he called the United States’ illegal attack on Cuba. Asked about his earlier categorical denial that talks had taken place and whether discussions are now underway, he said Cuba does not negotiate under pressure. He speaks with Tyler Kendall & Paul Sweeney on \"Bloomberg Markets.\" (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261230-hacker-news-top-43e3cffa",
-    "title": "个人博客 chuck.is 撰文谈拥抱 USB-C",
-    "originalTitle": "Embracing USB-C",
-    "author": "speckx",
-    "summary": "个人博客 chuck.is 发布随笔《拥抱 USB-C》，记录作者拥抱 USB-C 接口的个人经历与看法。文章登上 Hacker News 热门榜，获 102 分和 35 条评论。",
-    "url": "https://chuck.is/usb-c/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-30T17:21:28.000Z",
-    "fetchedAt": "2026-12-30T18:41:28.927Z",
-    "score": 48,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "工程与开源",
-      "硬件",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "USB-C",
-      "硬件",
-      "社区讨论",
-      "随笔"
-    ],
-    "context": "USB-C 统一接口话题在开发者社区热度不减，这篇引发较多讨论的个人随笔值得一读。"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-2d79ea37",
-    "title": "古巴驻联合国大使：遭美国打击的仓库属于古巴军方",
-    "summary": "古巴驻联合国大使Ernesto Soberón Guzmán表示，遭美国军事打击的仓库属于古巴军方，并称古巴有权自卫。他指出美国没有拿出证据证明古巴构成威胁。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1273876.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T17:21:20.000Z",
-    "fetchedAt": "2026-12-30T18:21:41.387Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国际政治",
-      "宏观动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "古巴",
-      "美国",
-      "联合国",
-      "地缘政治"
-    ],
-    "context": "美国军事打击行动引发古巴在联合国层面的公开回应，地缘局势动向值得持续关注。"
-  },
-  {
-    "id": "aihot-20261230-eastmoney-724-28a720fa",
-    "title": "消费贷财政贴息政策延续至2027年底并扩围提质",
-    "originalTitle": "延续至2027年底！消费贷贴息扩围提质",
-    "summary": "消费贷财政贴息政策近期官宣延续至2027年底，并扩围提质。该政策自2025年9月落地，2026年已历经三轮扩容。其拉动效果、适用边界及普惠与风险的平衡成为市场关注焦点。",
-    "url": "https://finance.eastmoney.com/a/202612313968485183.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-30T17:10:32.000Z",
-    "fetchedAt": "2026-12-30T17:12:01.742Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观政策",
-      "国内快讯",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "消费贷",
-      "财政贴息",
-      "政策延续",
-      "促消费"
-    ],
-    "context": "财政贴息直接降低居民消费信贷成本，延续安排影响银行信贷投放节奏与促消费政策预期。",
-    "contentHtml": "<p>　　<strong>消费贷财政贴息政策自2025年9月落地，在2026年历经三轮扩容，近期又官宣延续至2027年底。政策的拉动效果、适用边界、普惠与风险平衡等方面，如今成为市场关注的焦点。</strong></p><p>　　打开手机<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1283\">银行</a></span><span></span>，一笔笔标注 “财政贴息” 的扣款记录，成为不少居民2026年办理家装、购车、添置家电时真切的政策体验。</p><p>　　自2025年9月落地，消费贷财政贴息政策在2026年迎来三轮扩容，支持范围从个人消费贷拓展至各类信用卡分期，<strong>单人单机构年度贴息上限提升至5000元</strong>。</p><p>　　2026年末，消费贷财政贴息政策再度官宣<strong>延续至2027年12月31日</strong>，给市场“吃下一颗定心丸”。同时消费贷贴息经办机构扩围，普惠红利持续触达普通消费者。</p><p>　　与此同时，政策的拉动效果、适用边界、普惠与风险的平衡，成为市场关注的焦点。</p><p>　　<strong>每月贴息自动入账</strong></p><p>　　置业后的装修费用往往是一笔不小的开支，对于小林（化名）来说，也不例外。</p><p>　　两年前，他买入一套心仪的二手房，面对收房后接踵而至的各项装修开支，为了让资金调度更从容，他办理了一笔消费贷。</p><p>　　“我申请使用的额度总共23.4万元，当时的年化利率是3.30%。”小林告诉记者，他用了先息后本的方式，平时按月付息，到期再归还本金。</p><p>　　看到消费贷贴息的消息，他第一时间打开手机<span>银行</span>，想看看自己的贷款是否符合条件。</p><p>　　申请贴息的流程出乎意料的省心：点开手机<span>银行</span>的贴息专区，点击签署贴息协议，之后便等着银行核算到账，不需要单独提交申请材料，也不用到线下网点走额外的审批流程。</p><p>　　从2025年9月政策实施起，贴息开始单独显示在账户明细中。</p><p>　　在银行一线工作人员小张（化名）看来，消费贷贴息业务落地的一大特点是“无感”。“业务流程依靠系统自动处理，和客户签约沿用常规材料，并没有额外增加操作环节”。</p><p>　　小林起初并不了解贴息的核算规则，以为这笔用于装修的贷款整体都可以享受贴息。而在实际办理过程中，银行依托真实消费流水逐一核验认定，最终核定贷款里符合贴息范围的装修相关消费流水为47800元，大约相当于他通过消费贷账户线下流转付给电器商户的金额。</p><p>　　“2026年一共贴息大概500元，相当于省掉了一个月的利息。”小林说。</p><p>　　按照年化1%测算，从政策启动到2027年消费贷到期，小林可以享受约26个月的贴息，合计贴息金额约为一千元。尽管算不上高额，但稳定的按月抵扣和积少成多，还是让小林挺有获得感。</p><p>　　在小林看来，贴息是一项稳当的减负利好，是对真实消费融资的配套支持，但并不会改变自己的借贷决定和资金安排。“有实际需要才会贷款，不会因为有贴息就多借”。</p><p>　　<strong>年内三次优化续期</strong></p><p>　　回顾政策实施历程，2025年8月，财政部、中国人民银行、国家金融监督管理总局联合发布个人消费贷款财政贴息政策实施方案，确定自当年9月1日起实施，原定截止时间为2026年8月31日，贴息标准为年化1个百分点，且贴息金额不超过合同利率的50%。</p><p>　　政策初期仅覆盖个人消费贷款，不含信用卡业务，按单笔5万元上下划分适用规则。</p><p>　　进入2026年，政策经历了三次展期和优化。</p><p>　　1月，三部门推出第一轮优化。将政策实施期限延长至2026年12月31日，并将信用卡账单分期纳入贴息范围，放开消费领域限制。</p><p>　　与此同时，取消单笔贴息500元、5万元以下消费累计贴息1000元的限额，并将符合条件的地方银行、消费金融公司、<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1211\">汽车</a></span><span></span>金融公司纳入经办名单，单家机构年度贴息上限仍保持3000元不变，进一步拓宽政策触达范围。</p><p>　　8月，政策迎来第二次重要升级。在原有账单分期基础上，专项分期、消费分期、预借现金分期等各类信用卡分期全部纳入贴息范围；借款人在单家机构，消费贷与信用卡分期合并统计的年度贴息上限，<strong>由3000元提高至5000元</strong>。</p><p>　　临近年末，市场围绕消费贷这项“国补”能否延续的讨论持续升温。</p><p>　　12月29日，多部门发布延续优化文件，明确政策实施期限延续至2027年12月31日，更进一步扩大经办机构范围，开展相关信贷业务的银行、消费金融公司、<span>汽车</span>金融公司均可按规定办理。</p><p>　　优化文件同时明确，政策实施期内发生的符合条件消费，可以享受最长一年贴息。自政策推出以来，年化1个百分点的贴息标准始终保持稳定，持续覆盖居民高频小额的分期需求，扩大政策受益面。</p><p>　　据财政部公开数据，2026年前三季度，个人消费贷款贴息等财政金融协同促内需一揽子政策，支持相关领域新发放信贷<strong>超过28万亿元</strong>，同比增长3.1%；累计惠及企业836万家、居民1.47亿人次。</p><p>　　从银行端来看，单独公布消费贷贴息数据的银行并不多。<span><a href=\"http://quote.eastmoney.com/unify/r/116.00939\">建设银行</a></span>曾披露，截至2026年7月末，该行个人消费贷款及信用卡账单分期业务余额超9000亿元，年度新发放金额超7200亿元，贴息金额超2亿元，<strong>惠及客户近690万人</strong>。</p><p>　　部分银行分行也披露了区域落地成效，例如<span><a href=\"http://quote.eastmoney.com/unify/r/116.03988\">中国银行</a></span>宁波市分行披露，截至2026年11月末，该行累计投放消费贷款95.77亿元，近2.05万名客户享受财政贴息优惠，累计节省利息支出超167万元。</p><p>　　在复旦发展研究院助理研究员、复旦平安宏观经济研究中心主任助理石烁看来，在贴息支持力度持续加大的情况下，消费贷需求支持更加精准。</p><p>　　“随着信用卡各类分期业务纳入贴息范围，财政资金能够更精准地对接<span>汽车</span>、家装、家电、文旅等消费场景，缓解了居民短期流动性约束，促进了潜在消费需求释放。消费贷贴息经办机构持续扩容，金融普惠性进一步提升。推动了消费金融服务向县域和农村地区延伸，扩大了政策受益群体。”石烁指出，</p><p>　　“再者，促进银行零售业务转型。消费贷贴息带动银行深化与商户、消费平台的合作，推动信贷、支付、消费优惠等业务协同发展，有助于缓解消费信贷市场的同质化价格竞争，培育银行零售业务新的增长点。”</p><p>　　<strong>政策效能进一步释放</strong></p><p>　　消费贷贴息政策延续，意味着政策红利仍有继续深耕的空间，但政策拉动效果、风险边界、优化方向，仍是业内讨论的重点。</p><p>　　在上海交通大学上海高级金融学院副教授李楠看来，消费对经济增长发挥间接拉动作用，仅仅依靠消费贷贴息刺激消费，传导链条较长，更多偏向短期效应，若配套监管不到位，还潜藏风险。</p><p>　　在消费金融产品中，消费贷并非主流，存在场景受限、资金挪用风险较高、风控难度偏大等问题。相比之下，信用卡业务的场景、风控体系更为成熟。</p><p>　　“消费贷贴息属于稳消费政策组合里的辅助性短期工具，较难形成长期持续效果。从数据表现看，政策推出后，消费贷余额仍出现回落，信用卡透支规模此前也持续下行，后续分期纳入贴息后降幅有所缓和，但政策对消费的拉动效果仍有待观察。”李楠指出。</p><p>　　冠苕咨询创始人、资深金融监管政策专家周毅钦也认为，今年消费贷贴息主要以降低居民融资成本和撬动消费为目标，政策上将信用卡分期纳入范围，上调了贴息上限，在家装、汽车、文旅等场景形成一定拉动效果，但整体效果一般，较难扭转当前消费偏弱的格局。</p><p>　　展望2027年，周毅钦认为，要继续深化各类消费场景，降低居民和商户的参与门槛，向县域、新市民、服务消费等领域倾斜，逐步从短期刺激转向常态化、分层化的普惠支持。同时，要理顺风险分担与绩效机制，坚持财政只承担利息补贴，不兜底信贷坏账，压实金融机构贷后风控主体责任。</p><p>　　李楠则建议，可评估消费贷贴息的存续价值，将重心更多放在信用卡分期贴息上；同时，研究优化住房贷款贴息政策，探索覆盖存量房贷，减轻购房者负担、提振消费信心，减少各类贷款违规置换套利的空间。</p><p>　　“消费贷贴息政策延续实施，政策效能还有进一步提升的空间。”石烁分析道，一方面紧扣消费扩容提质方向，加大服务消费支持，围绕养老、健康、康复护理等需求，创新适配服务周期与家庭收入特点的信贷产品，释放服务消费潜力。另一方面，发挥中小银行区域优势，城商行、农商行依托本地网点与客群资源，联动县域商户、社区机构，挖掘下沉市场潜力，提升金融可得性。与此同时，强化金融宣教，引导居民结合收支、收入预期理性评估偿债能力，充分告知贴息期限、<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1217\">综合</a></span><span></span>融资成本，科学安排跨期消费，防范过度负债，夯实消费增长的可持续性。</p><p>（文章来源：国际金融报）</p>"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-272673c6",
-    "title": "Snapchat 母公司 Snap 将支付最高 5 亿美元，和解各州儿童安全索赔",
-    "originalTitle": "Snapchat母公司Snap将支付最高5亿美元，和解各州儿童安全索赔",
-    "summary": "Snapchat 母公司 Snap 同意向美国 38 个州及哥伦比亚特区支付约 3.5 亿美元，和解儿童安全相关索赔。该和解总金额最高可达 5 亿美元。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9209476.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T16:58:39.000Z",
-    "fetchedAt": "2026-12-30T17:12:01.742Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "监管政策",
-      "美股",
-      "社交媒体",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "Snap",
-      "和解",
-      "儿童安全",
-      "监管"
-    ],
-    "context": "多州联合索赔显示美国监管层对社交平台儿童安全问题的追责压力持续加大。",
-    "contentHtml": "<p>　　<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html\">Snap</a></span><span></span> Inc． 是总部位于圣莫尼卡的 <span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html\">Snapchat</a></span><span></span> 母公司，同意向 38 个州及哥伦比亚特区支付约 <strong>3.5 亿美元</strong>，总金额可能达到 <strong>5 亿美元</strong>。</p><p>　　热门社交媒体平台 Snapchat 的母公司、总部位于圣莫尼卡的 Snap Inc． 已同意支付最高 <strong>5 亿美元</strong>，并推出新的青少年安全和家长控制功能。这是该公司与包括加利福尼亚州在内的近 40 个州官员达成的和解协议的一部分。</p><p>　　各州主张，该平台刻意吸引儿童，却没有提供必要保护措施，包括防范侵害者、数据收集以及其他成人内容。</p><p>　　大约四个月前，Meta 与加利福尼亚州及其他州达成类似的儿童安全和解，支付 <strong>170 亿美元</strong>，并对 Facebook 和 Instagram 进行安全升级。</p><p>　　Snap Inc． 在声明中称，这项仍需各法院批准的和解是在线儿童安全领域 “向前迈出的重要一步”。</p><p>　　公司总法律顾问 Zachary Briers 表示：“今天的协议为青少年提供了更强保护，也让家长拥有更多控制权。我们感谢两党总检察长团队与我们合作达成协议。新的一年，我们将继续与更多州合作，包括即将上任的总检察长所在州，将这些保护措施推广至全美。”</p><p>　　代表加利福尼亚州处理该协议的加州总检察长 Rob Bonta 办公室表示，此前调查发现，Snap “在年轻用户使用平台的安全性方面误导公众”，同时 “允许成年人轻易与青少年成为好友、向成年人显示青少年的实际位置，并允许青少年在缺乏保护的情况下收发裸照”。</p><p>　　Bonta 办公室称，这些功能曾被用于 “骚扰、欺凌和勒索青少年”，并 “导致自杀”，如今必须终止。</p><p>　　Bonta 表示：“我们的和解协议包含许多与 Meta 和解方案相同的变革性措施，例如使用时长限制、屏蔽和禁用有害功能；同时还增加了新的调整，使成年人更难通过应用的消息功能剥削儿童。今天是重要的一步，但我要明确：我们的工作尚未完成。”</p><p>　　Bonta 表示，作为硅谷所在地，加利福尼亚州是抵御伤害儿童产品的 “强大且重要的防线”，并将 “继续要求行业中的每一家公司做得更好”。</p><p>　　他的办公室表示：“轮到 TikTok 和 YouTube 了。”</p><p>　　根据 Snap 周三向美国证券交易委员会提交的文件，该协议与 38 个州及哥伦比亚特区达成。Snap 同意向包括加利福尼亚州在内的参与州合计支付约 <strong>3.5 亿美元</strong>。文件称，如果更多州同意加入和解，总支付金额最高可能增至 <strong>5 亿美元</strong>。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：郭明煜 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261230-eastmoney-724-7c50f36d",
-    "title": "马斯克称未来几年将是柏林超级工厂的重要时期",
-    "summary": "马斯克表示，未来几年将是柏林超级工厂的重要时期。快讯仅一句话披露该表态，未提供具体场合与更多细节。",
-    "url": "https://finance.eastmoney.com/a/202612313968485055.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-30T16:57:48.000Z",
-    "fetchedAt": "2026-12-30T17:12:01.742Z",
-    "score": 45,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "马斯克",
-      "柏林超级工厂",
-      "外围快讯"
-    ],
-    "context": "该快讯信息量极简，属于外围公司动态，柏林工厂后续动向有待进一步消息验证。"
-  },
-  {
-    "id": "aihot-20261230-bloomberg-markets-c9b2a59e",
-    "title": "南非兰特兑美元跌破18，为2025年以来首次",
-    "originalTitle": "South African Rand Hits 18 per Dollar First Time Since 2025",
-    "author": "Mpho Hlakudi",
-    "summary": "南非兰特兑美元跌破18关口，为一年多来首次触及该水平，并创下2025年以来最弱。美元走强是主要推动因素，背后是市场对美联储加息的押注持续升温。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-30T16:51:28.000Z",
-    "fetchedAt": "2026-12-30T17:12:01.742Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "外汇市场",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "南非兰特",
-      "汇率",
-      "美元",
-      "美联储"
-    ],
-    "context": "美联储加息预期推升美元，兰特破位是强美元外溢压力的直接体现，值得留意后续对新兴市场情绪的影响。",
-    "contentHtml": "<p>South Africa’s rand weakened above 18 per dollar for the first time in more than a year, as the US currency advanced amid hardening bets on interest-rate hikes by the Federal Reserve.</p>"
   }
 ]
