@@ -16,6 +16,9 @@ original_url: https://www.forourposterity.com/response-to-tyler-cowen-on-ai-risk
 original_title: "Response to Tyler Cowen on AI risk"
 canonical_original: true
 cover: /uploads/leopold-aschenbrenner-response-to-tyler-cowen-ai-risk/fop2-img1.png
+audio: /uploads/leopold-aschenbrenner-response-to-tyler-cowen-ai-risk/audio.mp3
+audio_mode: podcast
+audio_duration: "07:19"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Leopold Aschenbrenner｜来源：For Our Posterity（2023-05）｜原文：<https://www.forourposterity.com/response-to-tyler-cowen-on-ai-risk/>
