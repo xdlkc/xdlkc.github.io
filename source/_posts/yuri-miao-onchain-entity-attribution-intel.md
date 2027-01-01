@@ -15,6 +15,9 @@ original_url: https://x.com/Yuri_miao/status/2136041161827688592
 original_title: "从手动采集到模式识别，情报人员如何对链上实体进行地址身份归属标记"
 canonical_original: true
 cover: /uploads/yuri-miao-onchain-entity-attribution-intel/cover.jpg
+audio: /uploads/yuri-miao-onchain-entity-attribution-intel/audio.mp3
+audio_mode: podcast
+audio_duration: "08:45"
 ---
 
 > 原作者：香港交易广场天台 (@Yuri_miao)｜原文：<https://x.com/Yuri_miao/status/2136041161827688592>（2026-12-24）
