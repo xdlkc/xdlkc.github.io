@@ -1,5 +1,107 @@
 [
   {
+    "id": "x-hot-20270101-2138860283716059515",
+    "title": "美国上调加拿大汽车关税，北美贸易战在 2027 年开年进一步升级",
+    "originalTitle": "US raises tariff on Canadian autos, intensifying trade war https://t.co/7GDgf3tDX5",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社最新消息，美国正式提高针对加拿大汽车的进口关税，进一步加剧美加贸易摩擦。北美汽车供应链与跨国车企成本面临新一轮冲击。",
+    "url": "https://x.com/Reuters/status/2138860283716059515",
+    "source": "X",
+    "publishedAt": "2027-01-01T04:50:04.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "贸易政策",
+      "宏观经济",
+      "汽车产业"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "关税",
+      "美国",
+      "加拿大汽车",
+      "贸易战"
+    ],
+    "context": "北美汽车产业链高度一体化，关税加码将直接传导至整车与零部件企业盈利预期及北美通胀前景。",
+    "contentHtml": "<p>2027 年元旦当天，北美贸易摩擦再起波澜。据路透社报道，美国宣布上调针对加拿大汽车的关税税率，使原本紧张的双边贸易争端进一步升级。</p>\n<p>由于美加两国汽车整车与零部件供应链深度绑定，关税上调不仅直接冲击相关车企与供应商利润，也可能给 2027 年北美消费品价格与通胀路径带来新的不确定性。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2027-01-01 12:50（北京时间）</p>\n<p>US raises tariff on Canadian autos, intensifying trade war https://t.co/7GDgf3tDX5</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138860283716059515\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Reuters/status/2138860283716059515</a> ｜ 互动数据：赞 12 · 转发 1 · 收藏 2 · 回复 1 · 浏览 15,631</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138855677338542421",
+    "title": "Anthropic 承认长达 30 个月向第三方 Sift 泄露 Claude 用户数据，波及企业版且涉嫌 CNAME 伪装",
+    "originalTitle": "🚨BREAKING: Anthropic finally admits to a 30-month data leak to third-party vendor Sift",
+    "author": "@ns123abc (NIK)",
+    "summary": "Anthropic 承认自 2024 年 6 月至 2026 年 12 月，向第三方风控商 Sift 传输了 Claude 全套餐用户的会话与项目标题、移动端定位及设备指纹。帖子披露其通过 CNAME 伪装绕过隐私插件，且企业版未能幸免、仅内部员工账号获豁免。",
+    "url": "https://x.com/ns123abc/status/2138855677338542421",
+    "source": "X",
+    "publishedAt": "2027-01-01T04:31:46.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 94,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "人工智能",
+      "隐私安全",
+      "公司动态"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "数据泄露",
+      "隐私合规"
+    ],
+    "context": "对于付费购买零数据留存和企业隔离的客户而言，长达两年半的第三方遥测外泄不仅损害信任，还会直接引爆合规与集体诉讼压力。",
+    "contentHtml": "<p>Anthropic 的隐私事件曝出更多技术细节。根据披露，从 2024 年 6 月到 2026 年 12 月整整 30 个月里，Claude 的 Pro、Team 和 Enterprise 全线套餐用户数据均被传往第三方反欺诈供应商 Sift，涉及包含原始提示词的对话标题、项目和产物标题，以及移动端定位、页面链接和设备指纹。</p>\n<p>争议最大的点在于追踪方式：相关请求通过 CNAME 伪装成 Anthropic 自家域名发出，让广告拦截器和隐私扩展误判为第一方静态资源。更令企业用户不满的是，付费企业客户并没有获得豁免，反而是 Anthropic 内部员工账号被排除在外。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ns123abc（NIK） · 2027-01-01 12:31（北京时间）</p>\n<p>🚨BREAKING: Anthropic finally admits to a 30-month data leak to third-party vendor Sift<br>\n<br>\n&gt;june 2024 to december 2026 ALL PLANS including Pro, Team, and Enterprise<br>\n&gt;leaked chat, project, and artifact titles containing word-for-word prompts<br>\n&gt;leaked mobile location data, page URLs, and device fingerprinting<br>\n<br>\nThe CNAME cloaking is the most deceptive part.<br>\nThey routed the Sift beacons through https://t.co/HB7tTmlcCe so adblockers and privacy extensions thought it was first-party Anthropic CDN assets.<br>\n<br>\nFor 2.5 years, every time you opened Claude, a beacon containing your plaintext conversation title (which Claude auto-generates from the first prompt, often verbatim code or sensitive PII), account ID, and device signature was shipped to Sift.<br>\n<br>\nEnterprise teams paid for isolation and zero data retention yet audits show no exemption for business customers, while Anthropic's own employee accounts were exempted.<br>\n<br>\nThe legal fallout is going to be immense.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ns123abc/status/2138855677338542421\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ns123abc/status/2138855677338542421</a> ｜ 互动数据：赞 206 · 转发 31 · 收藏 37 · 回复 28 · 浏览 4,265</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138850451688984659",
+    "title": "3.13 万星开源项目 AiToEarn 拆解：主打一人公司与自媒体 14 平台一站式 AI 分发运营",
+    "originalTitle": "我扒了一个 3.13 万星的开源项目，叫 AiToEarn。",
+    "author": "@linzc6666 (Visual AIGC)",
+    "summary": "开源项目 AiToEarn 在 GitHub 拿到 3.13 万星，定位面向一人公司和内容创作者，宣称可同时对接抖音、小红书、快手、B站、公众号、视频号及海外 TikTok/YouTube 等 14 个平台并支持定时分发。",
+    "url": "https://x.com/linzc6666/status/2138850451688984659",
+    "source": "X",
+    "publishedAt": "2027-01-01T04:11:00.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "一人公司",
+      "内容生产"
+    ],
+    "region": [
+      "中国",
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "开源项目",
+      "一人公司",
+      "自媒体运营",
+      "多平台分发"
+    ],
+    "context": "多平台重复排版、发布和盯数据是内容团队最耗时的机械环节，这类自动化工具热度高，但实际使用前仍需小号实测风控与稳定性。",
+    "contentHtml": "<p>一个名为 AiToEarn 的 3.13 万星开源项目在中文独立开发与自媒体圈受到关注。它主打一人公司和创作者的一站式 AI 运营，宣称一个人加一台手机即可同时管理国内外 14 个平台，覆盖抖音、小红书、快手、B站、视频号、微信公众号以及 TikTok、YouTube、Instagram、Facebook 等。</p>\n<p>项目支持免费定时分发并内置商单任务变现入口。不过分享者也提醒，项目并未给出实测分发成功率、平台风控表现和真实收益数据，是否值得接入最好先拿小号测试。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@linzc6666（Visual AIGC） · 2027-01-01 12:11（北京时间）</p>\n<p>我扒了一个 3.13 万星的开源项目，叫 AiToEarn。<br>\n定位很直接：一人公司和自媒体创作者的一站式 AI 运营平台。<br>\n<br>\n它的说法是：一个人，加一台手机，加 Muse，同时运营 14 个平台。<br>\n<br>\n支持的平台包括：<br>\n国内 6 个：抖音、小红书、快手、B站、微信视频号、微信公众号<br>\n海外包括 TikTok、YouTube、Instagram、Facebook 等，一共 14 个。<br>\n<br>\n功能上，内容可以免费分发到国内 6 大平台，支持定时发布。<br>\n还自带商家推广任务，可以接任务变现。<br>\n<br>\n先说清楚，原帖没给实测分发成功率，也没讲账号风控和实际收益。<br>\n这东西值不值得上，得自己拿小号先试。<br>\n<br>\n但方向我认同：<br>\n创作者最耗时间的不是创作，是在每个平台重复发布、改格式、盯数据。<br>\n这部分活，恰恰是最该交给 AI 的。<br>\n<br>\n开源地址：https://t.co/zOoeaLszTP</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/linzc6666/status/2138850451688984659\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/linzc6666/status/2138850451688984659</a> ｜ 互动数据：赞 7 · 转发 1 · 收藏 5 · 回复 3 · 浏览 206</p>"
+  },
+  {
     "id": "aihot-20270101-sina-finance-f34e6fd0",
     "title": "12月31日外资净买入74.1亿卢比印度股指及股票衍生品",
     "summary": "印度国家证券交易所（NSE）数据显示，12月31日外资净买入74.1亿卢比印度股指及股票衍生品。当日外资基金未平仓合约价值较前一日增长5.4%，达到8.55万亿卢比（约合913亿美元）。",
@@ -198,6 +300,40 @@
     ],
     "context": "中美在网联汽车领域的政策博弈升级，中方反制措施何时落地值得关注。",
     "contentHtml": "<p>　　问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1211\">汽车</a></span><span></span>安全法案》，请问中方对此有何评论？</p><p>　　答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。中方将适时公布反制措施。</p><p><a href=\"https://marketing.dfcfs.cn/views/mktemplate/index?activityId=0o0Wcl&amp;ad_id=apptg_hskh_act_newsads_01_01_01_0\"><img src=\"https://np-newspic.dfcfw.com/download/D25437144255738497376_w690h389.jpg\"></a></p><p>（文章来源：商务部网站）</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138847748623335687",
+    "title": "预测市场 Kalshi 因违反华盛顿州赌博法禁令被法院裁定藐视法庭",
+    "originalTitle": "Kalshi held in contempt for violating Washington state gambling law injunction https://t.co/43Ehg3c3TN",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社报道，美国合规预测市场平台 Kalshi 因违反华盛顿州关于赌博法的法院禁令，被裁定藐视法庭。联邦监管与各州赌博法之间的冲突进一步激化。",
+    "url": "https://x.com/Reuters/status/2138847748623335687",
+    "source": "X",
+    "publishedAt": "2027-01-01T04:00:15.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融监管",
+      "预测市场",
+      "司法动态"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Kalshi",
+      "预测市场",
+      "金融合规",
+      "路透社"
+    ],
+    "context": "预测市场近年来交易量激增，但美国各州赌博监管机构与联邦商品监管框架之间的管辖权博弈仍在持续升级。",
+    "contentHtml": "<p>据路透社快讯，美国预测市场平台 Kalshi 因违反华盛顿州依据当地赌博法发布的法院禁令，被正式裁定藐视法庭。</p>\n<p>尽管预测市场在联邦层面持续扩张事件合约交易，但地方州级法院的强硬裁决表明，体育与事件类合约在美国各州的合规落地依然面临不小的法律阻力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2027-01-01 12:00（北京时间）</p>\n<p>Kalshi held in contempt for violating Washington state gambling law injunction https://t.co/43Ehg3c3TN</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138847748623335687\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Reuters/status/2138847748623335687</a> ｜ 互动数据：赞 15 · 转发 10 · 收藏 1 · 回复 3 · 浏览 27,351</p>"
   },
   {
     "id": "aihot-20270101-sina-finance-d62e685d",
@@ -428,6 +564,39 @@
     "contentHtml": "<p>美国财政部公布了 2027 年 1 月的国债回购安排，计划最高回购 372.5 亿美元国债，暂定从 1 月 6 日开始执行。</p>\n<p>虽然回购规模相比整体美债盘子不算大，但在通胀担忧和利率预期摇摆的节点上，这类操作直接关系到美债二级市场流动性，也是宏观与加密资金紧盯的日历事件。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bitcoinlfgo（BITCOINLFG®） · 2027-01-01 11:31（北京时间）</p>\n<p>JUST IN: 🇺🇸 US Treasury plans up to $37.25 billion in debt buybacks in January, tentatively starting Jan 6. https://t.co/y537YEPSkW</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bitcoinlfgo/status/2138840529655972160\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/bitcoinlfgo/status/2138840529655972160</a> ｜ 互动数据：赞 15 · 转发 0 · 收藏 1 · 回复 2 · 浏览 2,763</p>"
   },
   {
+    "id": "x-hot-20270101-2138840233546252700",
+    "title": "AI 编程工具供应链告警：「AI Hulud」行动据称污染 400 余个 GitHub 仓库，定向攻击 Claude Code 与 Cursor",
+    "originalTitle": "Your AI coding assistant might be your next security risk💀",
+    "author": "@Saas_addy (Addy ⛩️)",
+    "summary": "安全帖子披露名为「AI Hulud」的供应链攻击已波及 400 多个受信任的 GitHub 仓库，攻击者在仓库中植入隐藏配置文件，专门针对 Claude Code、Gemini CLI、Cursor 和 VS Code 等 AI 编程助手。",
+    "url": "https://x.com/Saas_addy/status/2138840233546252700",
+    "source": "X",
+    "publishedAt": "2027-01-01T03:30:24.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "信息安全",
+      "开源生态",
+      "AI编程"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "供应链安全",
+      "GitHub",
+      "Claude Code",
+      "Cursor"
+    ],
+    "context": "开发者习惯直接拉取开源仓库交给 AI 编程工具自动执行，仓库里的隐藏规则和配置文件正成为新的高危投毒入口。",
+    "contentHtml": "<p>AI 编程助手正在成为供应链攻击的新靶点。据披露，一场被称为「AI Hulud」的攻击行动据称已经渗透了 400 多个 GitHub 仓库，其中包括不少开发者原本信任的项目。</p>\n<p>攻击手法是在代码库里埋入隐藏配置文件，定向针对 Claude Code、Gemini CLI、Cursor 和 VS Code。团队在把外部开源项目交给本地 Agent 自动读改和执行命令前，检查隐藏配置文件的必要性正在迅速上升。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Saas_addy（Addy ⛩️） · 2027-01-01 11:30（北京时间）</p>\n<p>Your AI coding assistant might be your next security risk💀<br>\n<br>\nA campaign called AI Hulud reportedly compromised 400+ GitHub repos  including repos developers already trusted.<br>\n<br>\nIt planted hidden config files targeting:<br>\n→ Claude Code<br>\n→ Gemini CLI<br>\n→ Cursor<br>\n→ VS Code<br>\n<br>\nEven worse, https://t.co/WGFa9EE39C</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Saas_addy/status/2138840233546252700\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Saas_addy/status/2138840233546252700</a> ｜ 互动数据：赞 26 · 转发 2 · 收藏 1 · 回复 27 · 浏览 536</p>"
+  },
+  {
     "id": "x-hot-20270101-2138840052386140509",
     "title": "2027 年 Agent 工程九大关键点：比起卷模型本身，更该盯紧外围 Harness 基础设施",
     "originalTitle": "In 2027, watch the harness more than the model.",
@@ -461,6 +630,106 @@
     "contentHtml": "<p>Akshay Shinde 在这篇短清单里点出了 2027 年做 Agent 的核心矛盾：大家还在追新模型发布，但真正卡住生产落地的，是包在模型外面的工程脚手架（harness）。</p>\n<p>他列出的九个问题都很扎心：Agent 该有独立最小权限账号而不是借用员工登录态；改一句 prompt 也要像改代码一样进 CI 跑 evals；Agent 写的代码没经人审就运行必须进沙箱；长任务中途挂了能否断点续跑且不重复写入；客户要求删除数据时记忆层能不能真忘掉；还要盯住单次完成任务的真实成本和删除操作的审批日志。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ConsciousRide（Akshay Shinde） · 2027-01-01 11:29（北京时间）</p>\n<p>In 2027, watch the harness more than the model.<br>\n<br>\n&gt; Agent identity. whether agents get their own scoped permissions or keep borrowing a human&#39;s login.<br>\n<br>\n&gt; Evals in CI. a prompt change can break an agent just like a code change can.<br>\n<br>\n&gt; Sandboxes for agent written code. it often runs before anyone has read it.<br>\n<br>\n&gt; Durable long running agents. whether one can crash halfway and resume without repeating its writes.<br>\n<br>\n&gt; Memory with deletion rules. a customer asks to be forgotten and the agent still remembers them.<br>\n<br>\n&gt; Prompt injection in security reviews. any email or web page the agent reads can carry instructions.<br>\n<br>\n&gt; Trace replay. the final error rarely shows you which step went wrong.<br>\n<br>\n&gt; Cost per completed task. cheap tokens stop being cheap when the agent keeps retrying.<br>\n<br>\n&gt; Approval gates and audit logs. when an agent deletes something, someone will ask who said yes.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ConsciousRide/status/2138840052386140509\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ConsciousRide/status/2138840052386140509</a> ｜ 互动数据：赞 19 · 转发 0 · 收藏 8 · 回复 7 · 浏览 348</p>"
   },
   {
+    "id": "x-hot-20270101-2138837665256460473",
+    "title": "标普 500 指数 2026 年全年收涨，顶住年末连续四个月回调压力",
+    "originalTitle": "S&amp;P 500 advances for 2026 despite losses in final four months https://t.co/Z10y26qQJF",
+    "author": "@Reuters (Reuters)",
+    "summary": "路透社快讯显示，尽管美股标普 500 指数在 2026 年最后四个月持续走弱、录得阶段性回调，但凭借前八个月的涨幅积累，2026 年全年依然实现收涨。",
+    "url": "https://x.com/Reuters/status/2138837665256460473",
+    "source": "X",
+    "publishedAt": "2027-01-01T03:20:11.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股市场",
+      "宏观金融",
+      "年度复盘"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "标普500",
+      "美股",
+      "2026年收官",
+      "路透社"
+    ],
+    "context": "2026 年美股呈现明显的前高后低走势，年末连续四个月回调意味着 2027 年开年市场估值与宏观预期正处于重新定价窗口。",
+    "contentHtml": "<p>2026 年美股交易正式收官。据路透社报道，标普 500 指数虽然在年底最后四个月连续遭遇回调，但全年最终仍保住了上涨成绩。</p>\n<p>前扬后抑的全年节奏反映出下半年宏观利率、贸易政策与科技板块估值消化带来的压力，也为 2027 年初的资金再平衡定下了谨慎基调。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2027-01-01 11:20（北京时间）</p>\n<p>S&amp;P 500 advances for 2026 despite losses in final four months https://t.co/Z10y26qQJF</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138837665256460473\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Reuters/status/2138837665256460473</a> ｜ 互动数据：赞 20 · 转发 7 · 收藏 3 · 回复 10 · 浏览 109,440</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138834766577492396",
+    "title": "新《金融法》通过后居民海外投资口径梳理：第 94 条未禁个人购境外产品，存量券商账户按整治方案处理",
+    "originalTitle": "针对居民海外投资，有这些内容：",
+    "author": "@catmangox (猫总)",
+    "summary": "业内人士梳理新通过的《金融法》与配套监管口径：第 94 条约束的是境外机构或个人在境内展业，未禁止居民购买境外金融产品；存量境外券商账户目前按 2026 年 5 月八部门整治方案执行，两年整治期内只可卖出和转出资金。",
+    "url": "https://x.com/catmangox/status/2138834766577492396",
+    "source": "X",
+    "publishedAt": "2027-01-01T03:08:40.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "金融监管",
+      "政策解读",
+      "跨境投资"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "金融法",
+      "海外投资",
+      "港美股",
+      "CRS"
+    ],
+    "context": "涉及港美股配置与存量境外账户的合规边界是中文投资圈最关心的现实问题，理清法律条文、外汇额度、发改委 49 号令与 CRS 税务申报尤为关键。",
+    "contentHtml": "<p>中国《金融法》通过后，市场高度关注居民海外投资和存量境外券商账户的走向。帖子逐条梳理了现行口径：法律第 94 条规范的是境外机构或个人在境内提供金融服务，条文本身没有禁止居民购买境外金融产品，这与 12 月 24 日人大法工委记者会的表态一致。</p>\n<p>对于存量境外券商账户，目前仍按 2026 年 5 月 22 日八部门整治方案处理，两年整治期内只能卖出和转出资金，证监会此前明确不会强制注销账户或清理资产。同时，个人每年 5 万美元购汇额度不得用于境外买房、证券或人寿险，合规通道仍为港股通、QDII 和跨境理财通，且需注意发改委 49 号令及 CRS 下的境外所得纳税申报。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@catmangox（猫总） · 2027-01-01 11:08（北京时间）</p>\n<p>针对居民海外投资，有这些内容：<br>\n- 第94条管的是境外机构或个人在境内提供金融服务，条文没有禁止居民购买境外金融产品。12月24日人大法工委的记者会也是这样说的。金融法通过后，目前还没有官方专门针对存量境外账户的解释。<br>\n- 存量境外券商账户现在按 2026年5月22日的八部门整治方案处理。两年整治期内，这些账户只能卖出、转出资金。证监会 6月表示，不会强制注销账户，也不会强制清理资产。<br>\n- 个人每年5万美元的购汇额度，按规定不能用于境外买房、证券投资或买人寿保险。合法渠道有港股通、QDII 和跨境理财通，其中跨境理财通的个人额度是300万元。<br>\n- 发改委49号令 2026年12月1日起施行，第一次把居民个人纳入对外投资管理。另外，居民的境外所得要申报纳税，而且中国通过 CRS 和100多个国家和地区交换金融账户信息。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/catmangox/status/2138834766577492396\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/catmangox/status/2138834766577492396</a> ｜ 互动数据：赞 10 · 转发 2 · 收藏 4 · 回复 4 · 浏览 2,784</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138834172730909137",
+    "title": "跨境赌博防治条例生效叠加《金融法》落地，加密行业返佣、带单与预售均面临严监管",
+    "originalTitle": "除了今天生效的跨境赌博防治条例，昨天通过的金融法对加密也是严防死守",
+    "author": "@giantcutie666 (大漂亮| C Labs)",
+    "summary": "随着 2027 年元旦跨境赌博防治条例正式生效以及《金融法》获通过，业内人士指出加密领域的返佣、带单和代币预售均已被纳入违法红线，2027 年相关业务合规压力陡增。",
+    "url": "https://x.com/giantcutie666/status/2138834172730909137",
+    "source": "X",
+    "publishedAt": "2027-01-01T03:06:19.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策监管",
+      "加密货币",
+      "金融合规"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "金融法",
+      "加密监管",
+      "返佣带单",
+      "合规"
+    ],
+    "context": "国内金融与跨境资金监管在 2027 年开年进一步收紧，灰色推广、返佣拉新和代币预售模式的法律风险显著抬升。",
+    "contentHtml": "<p>2027 年 1 月 1 日跨境赌博防治条例正式生效，加上前一日通过的《金融法》，中文加密社区普遍感受到监管尺度明显收紧。</p>\n<p>据业内博主梳理，按照新通过的《金融法》口径，加密圈常见的返佣、带单以及项目预售均属于违法行为，相关推广与交易生态在 2027 年的合规空间将大幅收窄。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@giantcutie666（大漂亮| C Labs） · 2027-01-01 11:06（北京时间）</p>\n<p>除了今天生效的跨境赌博防治条例，昨天通过的金融法对加密也是严防死守<br>\n<br>\n根据金融法，返佣和带单，还有预售都是违法的😅<br>\n<br>\n所以2027注定会不太容易😂 https://t.co/HYlZgmZooa https://t.co/RmDxsHTDEk</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/giantcutie666/status/2138834172730909137\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/giantcutie666/status/2138834172730909137</a> ｜ 互动数据：赞 22 · 转发 2 · 收藏 5 · 回复 4 · 浏览 4,292</p>"
+  },
+  {
     "id": "x-hot-20270101-2138833845394759937",
     "title": "巴西加密跨境新规元旦生效：超 1 万美元转往境外平台或个人钱包将强制延迟 24 小时",
     "originalTitle": "🇧🇷 NOW IN EFFECT: Brazil's 24-hour hold on crypto transfers above $10,000 to foreign platforms and private wallets has just begun.",
@@ -492,6 +761,74 @@
     ],
     "context": "2027 年元旦多国同步落地加密税务与反洗钱细则，拉美最大加密市场巴西对大额出金增设冷静期，进一步收紧跨境资本流动监控。",
     "contentHtml": "<p>巴西的新一轮加密监管规则已在元旦正式落地：单笔超过 1 万美元、流向境外交易平台或私人钱包的加密货币转账，现在都会触发 24 小时强制延迟。</p>\n<p>这项规则一方面意在打击电信诈骗和非法资金外流，另一方面也会显著抬高大额跨境套利和场外流动的摩擦成本，是全球新兴市场收紧加密出入金通道的又一例证。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 11:05（北京时间）</p>\n<p>🇧🇷 NOW IN EFFECT: Brazil&#39;s 24-hour hold on crypto transfers above $10,000 to foreign platforms and private wallets has just begun.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138833845394759937\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138833845394759937</a> ｜ 互动数据：赞 73 · 转发 0 · 收藏 6 · 回复 5 · 浏览 7,908</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138832892507685266",
+    "title": "Grok 5 与 Gemini 4 Neon 同题生成 3D 赛车游戏对比：成本 1 美元对 58 美元，耗时 2 分钟对 35 分钟",
+    "originalTitle": "This is f*cking insane. Grok 5 vs GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini 4 Neon:",
+    "author": "@0xmurasame (Murasame)",
+    "summary": "开发者用同一条提示词测试四大前沿模型生成可玩的旧金山金门大桥 3D 开放世界街头赛车游戏。实测显示 Grok 5 仅花费 1 美元、耗时 2 分钟完成，而 Gemini 4 Neon 消耗 58 美元、耗时 35 分钟。",
+    "url": "https://x.com/0xmurasame/status/2138832892507685266",
+    "source": "X",
+    "publishedAt": "2027-01-01T03:01:13.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "人工智能",
+      "模型评测",
+      "AI编程"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "Gemini 4 Neon",
+      "模型对比",
+      "3D生成"
+    ],
+    "context": "前沿模型在复杂交互应用一次性生成上的竞争，正从“能不能做出来”转向“花多少钱、几分钟做出来”的工程性价比比拼。",
+    "contentHtml": "<p>有开发者把 Grok 5、GPT-6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 拉到同一条提示词下做实战比拼，要求直接生成一个可运行的旧金山街头开放世界 3D 赛车游戏，背景为夕阳下的金门大桥。</p>\n<p>贴出的耗时和账单反差非常明显：Grok 5 用 2 分钟、约 1 美元就跑出了结果，而 Gemini 4 Neon 则花了 35 分钟、消耗 58 美元。虽然单次展示仍有待更多场景复现，但极低的单位生成成本已经引发开发者密集收藏。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@0xmurasame（Murasame） · 2027-01-01 11:01（北京时间）</p>\n<p>This is f*cking insane. Grok 5 vs GPT-6.3 Astra vs Claude Opus 5.6 vs Gemini 4 Neon:<br>\n<br>\nSame prompt. Same live open-world 3D San Francisco street racing game overlooking the Golden Gate Bridge at golden sunset.<br>\n<br>\nGrok 5: $1 and 2 minutes.<br>\nGemini 4 Neon: $58 and 35 minutes.<br>\n<br>\nGrok 5 https://t.co/PhNYaHMFcI https://t.co/nuL472hJGg</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/0xmurasame/status/2138832892507685266\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/0xmurasame/status/2138832892507685266</a> ｜ 互动数据：赞 39 · 转发 1 · 收藏 30 · 回复 3 · 浏览 3,293</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138832614849229213",
+    "title": "2027 开年旗舰大模型定价与智力榜对照：Grok 5 Beta 每百万输出仅 3 美元，性价比差距拉大",
+    "originalTitle": "Grok 5 is an incredible leap forward.",
+    "author": "@Svennova (Sven.🇺🇸)",
+    "summary": "社区整理了四款主流旗舰模型的最新每百万输出 Token 定价与 Artificial Analysis 智力指数：Grok 5 Beta 以 3 美元定价拿到 60 分，明显低于 GPT-6.3 Astra（40 美元/61 分）和 Claude Opus 5.6（20 美元/65 分）。",
+    "url": "https://x.com/Svennova/status/2138832614849229213",
+    "source": "X",
+    "publishedAt": "2027-01-01T03:00:07.000Z",
+    "fetchedAt": "2027-01-01T05:01:17.329Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "人工智能",
+      "模型定价",
+      "行业竞争"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "GPT-6.3",
+      "Claude Opus 5.6",
+      "API定价"
+    ],
+    "context": "当第一梯队模型智力分差缩窄到个位数，输出 Token 价格相差 5 到 13 倍会直接改写 Agent 高频调用的默认选型。",
+    "contentHtml": "<p>随着 Grok 5 Beta 亮相，X 上开发者迅速算了一笔 2027 开年旗舰 API 的性价比账。按每百万输出 Token 计算，GPT-6.3 Astra 为 40 美元，Claude Opus 5.6 为 20 美元，Gemini 4 Neon 为 15 美元，而 Grok 5 Beta 直接压到了 3 美元。</p>\n<p>对照 Artificial Analysis 智力指数，Claude Opus 5.6 以 65 分领跑，GPT-6.3 Astra 61 分、Grok 5 60 分、Gemini 4 Neon 59 分，几家头部模型的分数差距已经贴得很近，价格战对重度 Agent 工作流的影响会非常直接。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Svennova（Sven.🇺🇸） · 2027-01-01 11:00（北京时间）</p>\n<p>Grok 5 is an incredible leap forward.<br>\n<br>\nPrice per 1M output tokens:<br>\n💰 GPT-6.3 Astra: $40<br>\n💰 Claude Opus 5.6: $20<br>\n💰 Gemini 4 Neon: $15<br>\n💰 Grok 5 Beta: $3<br>\n<br>\nAA Intelligence Index:<br>\n🥇 Claude Opus 5.6: 65<br>\n🥈 GPT-6.3 Astra: 61<br>\n🥉 Grok 5: 60<br>\n4️⃣ Gemini 4 Neon: 59</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Svennova/status/2138832614849229213\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Svennova/status/2138832614849229213</a> ｜ 互动数据：赞 16 · 转发 1 · 收藏 2 · 回复 6 · 浏览 1,038</p>"
   },
   {
     "id": "aihot-20270101-eastmoney-724-e590f0a2",
@@ -16258,344 +16595,5 @@
       "金价"
     ],
     "context": "原油、铝、金等主要品种同步走弱，库存与供应端变化正成为主导大宗商品短线走势的关键因素。"
-  },
-  {
-    "id": "aihot-20261230-cncf-blog-daba41e1",
-    "title": "拉取一次，服务所有副本：MatrixHub 加速 vLLM 模型加载",
-    "originalTitle": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
-    "author": "Yiting Jiang, Software Engineer at DaoCloud and MatrixHub maintainer",
-    "summary": "MatrixHub 让 vLLM 集群扩容时只需拉取一次模型即可供所有副本使用，避免每个新 GPU 节点都从公共 Hugging Face Hub 重复下载同一模型。模型权重的重复下载是自托管推理最常见的启动瓶颈之一，该方案可加快节点启动时的模型加载。",
-    "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
-    "source": "CNCF Blog",
-    "publishedAt": "2026-12-30T21:45:28.000Z",
-    "fetchedAt": "2026-12-30T23:23:58.182Z",
-    "score": 68,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "云原生",
-      "AI 推理",
-      "开源生态"
-    ],
-    "region": [
-      "工程与开源",
-      "官方"
-    ],
-    "tags": [
-      "官方",
-      "云原生",
-      "vLLM",
-      "MatrixHub",
-      "模型加载",
-      "推理优化"
-    ],
-    "context": "模型加载慢是大模型推理集群弹性扩容的普遍痛点，对自托管 vLLM 服务的扩缩容效率有直接参考价值。",
-    "contentHtml": "<p>Posted on December 30, 2026\n\t\t\n\t\t</p><p>CNCF projects highlighted in this post</p><p><a title=\"Go to MatrixHub\" href=\"https://www.cncf.io/projects/matrixhub\">\n\t\t\t\t<img width=\"70\" height=\"60\" src=\"https://landscape.cncf.io/logos/0adaf17b72e007f66e6834314ff96f6954ec3a8e9ebb733bd96c093dc5268db8.svg\" alt=\"MatrixHub logo\">\n\t\t\t</a>\n\t\t\t\t\t\t</p><p>When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a 70B-parameter model often exceed 130 GB, so each download is slow and can saturate the cluster’s outbound bandwidth.</p><p><a href=\"https://github.com/matrixhub-ai/matrixhub\">MatrixHub</a>, a CNCF Sandbox project, is an open source, self-hosted model registry that is compatible with the Hugging Face Hub API. Point <code>HF_ENDPOINT</code> at a MatrixHub instance on your internal network and vLLM keeps using the same repository names, while the weights come from an internal cache.</p><p>This post walks through the full path, using <code>Qwen/Qwen3-0.6B</code> as the example model: deploy MatrixHub, cache the model, deploy vLLM, then load the model and send a request.</p><h2>Why put a registry in front of the Hub</h2><ul>\n<li><strong>No client changes.</strong> vLLM, SGLang, <code>hf download</code>, and hf upload all speak the Hugging Face protocol. The only thing you change is <code>HF_ENDPOINT.</code></li>\n\n\n\n<li><strong>Pull once, reuse everywhere.</strong> The first request pulls a model from upstream and caches it. Every later node reads it over the internal network instead of going back to the public internet.</li>\n\n\n\n<li><strong>One interface for connected and isolated environments.</strong> Where internet access is available, use the proxy cache. Where it is not, bring models in with hf or Git. The inference side works the same way in both cases.</li>\n\n\n\n<li><strong>Models managed by project.</strong> Projects isolate teams from each other, with roles, access tokens, and robot accounts.</li>\n\n\n\n<li><strong>Simple deployment.</strong> Docker Compose on a single host, or a Helm chart on Kubernetes.</li>\n</ul><h2>How it works</h2><figure><img width=\"1672\" height=\"941\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-bfd2a018.jpg\" alt=\"A flow chart of the architecture \"></figure><p>vLLM does not connect to Hugging Face directly. Its Hub API requests go to MatrixHub on the internal network. The first time a repository is requested, MatrixHub pulls the files from the Hugging Face Hub (or another upstream you configure) and writes them to its own storage. When another replica on the same network requests that repository, MatrixHub serves it from the cache. The model name does not change. Only the place the files come from does.</p><p>You need two things to follow along: a GPU that meets the model’s requirements, and a vLLM node on the same internal network as MatrixHub, so that download speed is determined by internal bandwidth.</p><h2>Step 1: Deploy MatrixHub</h2><p>Docker Compose is the fastest way to run MatrixHub on a single host. The default configuration uses SQLite, so there is no separate database to run.</p><pre><code>export MATRIXHUB_VERSION=v0.2.0\n\nmkdir -p matrixhub &amp;&amp; cd matrixhub\n\ncurl -fL \\\n  \"https://raw.githubusercontent.com/matrixhub-ai/matrixhub/$MATRIXHUB_VERSION/deploy/docker-compose.yml\" \\\n  -o docker-compose.yml\ncurl -fL \\\n  \"https://raw.githubusercontent.com/matrixhub-ai/matrixhub/$MATRIXHUB_VERSION/deploy/config.yaml\" \\\n  -o config.yaml\n\nMATRIXHUB_IMAGE_TAG=\"$MATRIXHUB_VERSION\" docker compose up -d\n</code></pre><p>Replace <code>v0.2.0</code> with the release you want to run. The web console listens on port <code>3001:</code> <code>http://127.0.0.1:3001</code> on the host itself, or the host’s address from other machines. This post uses <code>http://192.0.2.10:3001</code> as the example address. If you install with the Helm chart and a NodePort service instead, the default port is <code>30001.</code> Both paths are covered in the <a href=\"https://matrixhub.ai/docs/installation/\">installation guide</a>.</p><p>Sign in with the default <code>admin / changeme </code>account and change the password right away.</p><h2>Step 2: Cache the model through a proxy project</h2><p>A new MatrixHub instance has no models. For vLLM to resolve <code>Qwen/Qwen3-0.6B</code>, create a Hugging Face proxy project. A proxy project pulls a model from upstream the first time it is requested and serves it from MatrixHub afterwards.</p><ol>\n<li>Open the user menu, then <strong>Platform Settings</strong> &gt; <strong>Registry Management</strong>, and create a target registry. Select the Hugging Face provider and set the target URL to <code>https://huggingface</code>.co (or a mirror of it that you already use).</li>\n\n\n\n<li>Open <strong>Project Management</strong> and create a project named <code>Qwen</code>. Make it public, enable the proxy, select the registry from the previous step, and set the proxy organization to Qwen. MatrixHub addresses repositories as <code>&lt;project&gt;/&lt;model&gt;</code>, so this lets clients keep the upstream name <code>Qwen/Qwen3-0.6B</code>.</li>\n\n\n\n<li>On any client on the internal network, set <code>HF_ENDPOINT</code> and download the model once with the <a href=\"https://huggingface.co/docs/huggingface_hub/guides/cli\">Hugging Face CLI</a>:</li>\n</ol><pre><code>export HF_ENDPOINT=\"http://192.0.2.10:3001\"\nhf download Qwen/Qwen3-0.6B\n</code></pre><p>The first download is limited by upstream bandwidth. Later downloads are served from the cache and are much faster. A public project lets inference nodes pull without credentials. For a private project, clients authenticate with a MatrixHub access token or robot account through <code>hf</code> <code>auth login.</code></p><p>The MatrixHub docs have the same steps with screenshots: <a href=\"https://matrixhub.ai/docs/guides/mirror-from-huggingface/\">Cache models through a proxy project</a>.</p><h2>Step 3: Deploy vLLM</h2><p>Use whichever environment you normally run <code>vllm serve</code> in. The two container examples below start the container idle, so that you can run <code>vllm serve</code> by hand in the next step and watch the download.</p><h3>Option 1: A container with nerdctl or Docker</h3><p>Install the <a href=\"https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html\">NVIDIA Container Toolkit</a> first. The vLLM docs cover <a href=\"https://docs.vllm.ai/en/latest/deployment/docker/\">deployment with Docker</a> in more detail.</p><pre><code>nerdctl run -d \\\n  --gpus device=0 \\\n  --shm-size 8G \\\n  --network host \\\n  --name qwen \\\n  --entrypoint sleep \\\n  vllm/vllm-openai:v0.18.0 \\\n  infinity\n\nnerdctl exec -it qwen sh\n</code></pre><p><code>docker </code>accepts the same arguments.</p><h3>Option 2: Kubernetes</h3><p>Install the <a href=\"https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/getting-started.html\">NVIDIA GPU Operator</a> first. The vLLM docs cover <a href=\"https://docs.vllm.ai/en/latest/deployment/k8s/\">deployment on Kubernetes</a> in more detail.</p><pre><code>kubectl apply -f - &lt;&lt;EOF\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: vllm-server\n  labels:\n    app: vllm\nspec:\n  replicas: 1\n  selector:\n    matchLabels:\n      app: vllm\n  template:\n    metadata:\n      labels:\n        app: vllm\n    spec:\n      volumes:\n        - name: shm\n          emptyDir:\n            medium: Memory\n            sizeLimit: 2Gi\n      containers:\n        - name: vllm\n          image: vllm/vllm-openai:v0.18.0\n          command:\n            - sleep\n          args:\n            - infinity\n          ports:\n            - containerPort: 8000\n              protocol: TCP\n          resources:\n            limits:\n              memory: 64G\n              nvidia.com/gpu: '1'\n            requests:\n              memory: 6G\n              nvidia.com/gpu: '1'\n          volumeMounts:\n            - name: shm\n              mountPath: /dev/shm\nEOF\n\nkubectl exec -it deploy/vllm-server -- sh\n</code></pre><h3>Option 3: A Python environment</h3><p>Install the <a href=\"https://docs.nvidia.com/datacenter/tesla/driver-installation-guide/latest/\">NVIDIA GPU drivers</a>, then follow the vLLM guide to <a href=\"https://docs.vllm.ai/en/latest/getting_started/installation/gpu/#set-up-using-python\">set up vLLM with Python</a>.</p><h2>Step 4: Load the model through MatrixHub</h2><p>Inside the vLLM environment, point <code>HF_ENDPOINT</code> at MatrixHub and start the server:</p><pre><code>export HF_ENDPOINT=\"http://192.0.2.10:3001\"\nvllm serve Qwen/Qwen3-0.6B --max-model-len 1024\n</code></pre><figure><img width=\"1694\" height=\"1999\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-19250eda.jpeg\" alt=\"a screenshot of the code log showing vLLM downloading Qwen.Qwen3-0 6b through MatrixHub.\"></figure><p>The log shows vLLM downloading Qwen/Qwen3-0.6B through MatrixHub and loading it. The 1.5 GB of weights arrived at 91 MB/s, in 16.7 seconds.</p><p>For comparison, here is the same download over a rate-limited internet link. The direct-download column is an assumption for illustration, not a measurement.</p><figure><table><thead><tr><th></th><th><strong>Direct from the public Hub</strong></th><th><strong>Through the MatrixHub cache</strong></th></tr></thead><tbody><tr><td>Throughput</td><td>9 MB/s (assumed limit)</td><td>91 MB/s (measured)</td></tr><tr><td>Time to download 1.5 GB</td><td>About 3 minutes (calculated)</td><td>About 17 seconds (measured)</td></tr><tr><td>Scaling to 10 replicas</td><td>10 downloads from the internet</td><td>10 reads from the internal network</td></tr></tbody></table></figure><p>In a real Deployment, set HF_ENDPOINT as an environment variable on the vLLM container rather than exporting it in a shell.</p><h2>Step 5: Send a request</h2><p>From another terminal in the same environment, call the OpenAI-compatible Completions API:</p><pre><code>curl \"http://localhost:8000/v1/completions\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n        \"model\": \"Qwen/Qwen3-0.6B\",\n        \"prompt\": \"San Francisco is a\",\n        \"max_tokens\": 20\n      }'\n</code></pre><figure><img width=\"1776\" height=\"378\" src=\"https://www.cncf.io/wp-content/uploads/2026/12/image-dc0d4e00.png\" alt=\"Screenshot of the code from the model\"></figure><p>The model returns a completion.</p><h2>Summary</h2><p>Connecting vLLM to MatrixHub takes one setting: <code>HF_ENDPOINT</code>. Once a model is cached, new replicas read it from the internal network, so scale-out time depends on your own network rather than on public bandwidth.</p><p>The vLLM docs describe the same setup under <a href=\"https://docs.vllm.ai/en/latest/models/supported_models/#matrixhub\">Loading a Model</a>. The MatrixHub docs have a <a href=\"https://matrixhub.ai/docs/guides/use-with-vllm/\">reference version of this walkthrough</a> and <a href=\"https://matrixhub.ai/docs/integrations/\">integration guides</a> for SGLang, llm-d, and Dynamo.</p><h2>MatrixHub in the CNCF Sandbox</h2><p>MatrixHub was accepted into the CNCF Sandbox on September 28, 2026 (<a href=\"https://github.com/cncf/sandbox/issues/510\">application</a>) and completed project onboarding on December 11, 2026 (<a href=\"https://github.com/cncf/sandbox/issues/548\">onboarding checklist</a>). With onboarding complete, the project’s trademark and the <code>matrixhub.ai</code> domain belong to the Linux Foundation, both code repositories (<code>matrixhub</code> and <code>hfd</code>) enforce DCO sign-off and are covered by third-party license scanning, and the governance document, security policy, and maintainer roster are public.</p><p>MatrixHub is licensed under Apache 2.0 and developed in the open. Issues, pull requests, and questions are welcome on <a href=\"https://github.com/matrixhub-ai/matrixhub\">GitHub</a> and in the <code>#matrixhub</code> channel on the CNCF Slack.</p>"
-  },
-  {
-    "id": "aihot-20261230-eastmoney-724-0d40e61e",
-    "title": "美国加州遭遇强风暴 超十万用户断电 多趟航班延误",
-    "summary": "新一轮强降雨正袭击美国加利福尼亚州旧金山湾区北部，部分地区可能发生洪灾，多趟航班延误。据美国停电数据追踪网站统计，截至当地时间30日8时15分左右，加州已有超过10.7万用户断电。",
-    "url": "https://finance.eastmoney.com/a/202612313968515198.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-30T21:43:29.000Z",
-    "fetchedAt": "2026-12-30T21:58:40.455Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际动态",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "加州风暴",
-      "断电",
-      "洪灾风险",
-      "航班延误"
-    ],
-    "context": "加州湾区电力供应与航班运行受风暴冲击，后续灾情和洪灾风险值得关注。"
-  },
-  {
-    "id": "x-hot-20261231-2138390420145213938",
-    "title": "Ripple 正式获得美国国家信托银行牌照，合规金融基础设施再进一步",
-    "originalTitle": "🚨 HUGE: Ripple (@Ripple) now has a US national trust bank.",
-    "author": "@BSCNews (BSCN)",
-    "summary": "据 BSCN 报道，Ripple 现已拥有一家美国国家信托银行。这标志着加密支付与机构托管企业在融入美国传统联邦银行监管体系方面迈出关键一步。",
-    "url": "https://x.com/BSCNews/status/2138390420145213938",
-    "source": "X",
-    "publishedAt": "2026-12-30T21:43:00.000Z",
-    "fetchedAt": "2026-12-31T00:07:11.196Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "公司动态",
-      "市场政策"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Ripple",
-      "加密货币",
-      "信托银行",
-      "金融合规"
-    ],
-    "context": "加密头部企业获取美国联邦级银行牌照，是数字资产与传统金融体系加速合流的重要风向标。",
-    "contentHtml": "<p>BSCN 发布快讯称，Ripple 现已正式拥有一家美国国家信托银行（US national trust bank）。</p>\n<p>拿到联邦级信托银行资质，意味着 Ripple 在稳定币储备管理、机构级加密资产托管以及跨境清结算合规通道上获得了传统金融级别的底层背书，该消息在加密社区引发高热度转发。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-31 05:43（北京时间）</p>\n<p>🚨 HUGE: Ripple (@Ripple) now has a US national trust bank.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138390420145213938\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2138390420145213938</a> ｜ 互动数据：1484 赞 / 184 转发 / 95 书签 / 54193 浏览</p>"
-  },
-  {
-    "id": "aihot-20261230-gnews-hkstock-5bb5dbf6",
-    "title": "12月30日港股收盘：恒指涨1.01%，比亚迪股份领涨成分股",
-    "originalTitle": "12月30日港股收盘：恒指涨1.01% 比亚迪股份领涨成分股 - 新浪网",
-    "summary": "12月30日港股收盘，恒生指数上涨1.01%，比亚迪股份领涨恒指成分股。本条为当日港股收盘行情快讯，核心信息为指数涨幅与领涨个股。",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3U3TFBRZTRJeEU5U25TY3FDVTEyRHhRaUxlbzhheFE3YkZYdHplLTdZcTlka24tQ2FOM202a05xQ3lkUGpHakpSbjFpZVNGUDRHbGYyTXoxb2tOYXdQWUk1UFNzNlZjdVNrRW9Id3VBMnFYczN6aXBYQXpqekdmQ1hR?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-30T21:37:02.000Z",
-    "fetchedAt": "2026-12-30T21:58:40.455Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场动态",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "比亚迪",
-      "收盘行情"
-    ],
-    "context": "属于每日收盘例行汇总，可作当日港股市场情绪与权重股表现的快速参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3U3TFBRZTRJeEU5U25TY3FDVTEyRHhRaUxlbzhheFE3YkZYdHplLTdZcTlka24tQ2FOM202a05xQ3lkUGpHakpSbjFpZVNGUDRHbGYyTXoxb2tOYXdQWUk1UFNzNlZjdVNrRW9Id3VBMnFYczN6aXBYQXpqekdmQ1hR?oc=5\" target=\"_blank\">12月30日港股收盘：恒指涨1.01% 比亚迪股份领涨成分股</a>  <font color=\"#6f6f6f\">新浪网</font></p>"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-7fca0f8e",
-    "title": "12月31日美股收盘：美股三连跌，美联储纪要鹰声嘹亮，网络安全逆市走强",
-    "originalTitle": "12月31日美股收盘：美股三连跌 美联储纪要“鹰声嘹亮” 网络安全逆市走强",
-    "summary": "美东时间周三，美股在2026年倒数第二个交易日遭遇抛售，三大指数连续第三个交易日收跌，美联储当天下午发布的12月会议纪要释放强烈鹰派信号。叠加AI安全事件持续发酵，网络安全板块逆市走强。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhpw1101345.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T21:34:50.000Z",
-    "fetchedAt": "2026-12-30T21:58:40.455Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美股",
-      "美联储",
-      "会议纪要",
-      "网络安全"
-    ],
-    "context": "美联储12月会议纪要是市场高度关注的政策信号源，其鹰派基调直接压制年末股市表现，安全板块成为少有的逆市亮点。",
-    "contentHtml": "<p><img src=\"https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/6f1c-335417e472fb15c251924832790d1622.jpg\" alt=\"\"><span></span></p><p>　　美东时间周三，美股市场在2026年倒数第二个交易日遭遇抛售，三大指数连续第三个交易日收跌。美联储当天下午发布的12月会议纪要释放强烈鹰派信号，叠加AI安全事件持续发酵、高利率压制科技股估值以及技术面破位等多重利空，令华尔街寄予厚望的“圣诞老人行情”基本落空。</p><p>　　道指跌493.43点，跌幅0.98%，报49962.51点；标普500指数跌61.96点，跌幅0.84%，报7331.44点；纳指跌24729.81点，跌幅0.83%，报24729.81点。</p><p>　　大型科技股与半导体板块承压，费城半导体指数跌1.49%。AI芯片龙头英伟达、Meta、SpaceX、Arm跌超2%，<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/MU.html\">美光</a></span><span></span>科技、<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/QCOM.html\">高通</a></span><span></span>、博通、<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html\">谷歌</a></span><span></span>、<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/INTC.html\">英特尔</a></span><span></span>、超微电脑、<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/AAPL.html\">苹果</a></span><span></span>跌超1%，Anthropic涨超2%。</p><p>　　网络安全板块逆市创历史新高。在近期AI模型代码遭窃、AI智能体逃逸入侵等一系列安全危机刺激下，资金大举涌入网络安全赛道。<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/CRWD.html\">CrowdStrike</a></span><span></span>盘中一度大涨近6%，<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/FTNT.html\">Fortinet</a></span><span></span>涨超3%，派拓网络涨3%，带动Global X网络安全ETF（BUG）涨超4%并创下历史新高。</p><p>　　在经历了周一和周二的下跌后，原本期待“圣诞老人行情”的投资者感到失望。纳指目前已经回吐了自上周三收盘以来的全部涨幅，而道指和标普500指数在此期间仍保持微涨。</p><p>　　美国石油协会（API）报告显示上周美国原油库存意外激增850万桶（市场预期为减少210万桶），逆转了周二因霍尔木兹海峡油轮遇袭引发的涨势，国际油价大幅回调。截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌2.57美元，收于每桶76.36美元，跌幅为3.26%；2月交货的伦敦布伦特原油期货价格下跌2.34美元，收于每桶87.03美元，跌幅为2.62%。</p><p>　　投资者仔细研读了美联储12月会议的纪要。美联储在该次会议上加息了25个基点。纪要显示，“几乎所有与会者都认为通胀风险依然高企且偏向于上行。”文件还称，几乎所有与会者认为进一步加息“可能是适当的”，部分官员甚至认为幅度超过25个基点的加息“具有一定合理性”。</p><p>　　联邦公开市场委员会（FOMC）官员的预测显示，成员们对2027年的利率前景存在分歧。尽管中值预期是明年再进行两次25个基点的加息，但19名成员中有8名认为同期将会加息三次。</p><p>　　2026年仅剩周四最后一个交易日，标普500指数年内累计涨幅目前收窄至约<strong>7.3%</strong>。随着周五元旦美股休市、芯片出口管制新法正式生效，以及市场焦点全面转向2027年1月美联储议息会议，年底交投清淡环境下的机构再平衡与获利了结仍将主导短期波动。</p><p><span>新浪合作大平台期货开户 安全快捷有保障</span>\n    <img src=\"https://n.sinaimg.cn/finance/transform/340/w170h170/20220415/bd6a-a2376d5226aaa796dfdca62b1d9b1fcb.png\">\n</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：丁文武 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-3d207497",
-    "title": "特朗普否决标志性许可改革法案的两党修正案",
-    "originalTitle": "特朗普否决针对标志性许可改革法案的两党修正方案",
-    "summary": "美国总统特朗普周三否决了刚生效的许可改革法案的配套修正议案，该案此前在众议院、参议院均获全票通过。被否决的S.5848法案旨在回应两党议员对原住民部落相关问题的关切。",
-    "url": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfyhpu0515753.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T21:24:50.000Z",
-    "fetchedAt": "2026-12-30T21:58:40.455Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "市场政策",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "特朗普",
-      "许可改革",
-      "S.5848",
-      "美国政策"
-    ],
-    "context": "两党全票通过的法案遭总统否决属少见情形，许可审批政策走向对基建与项目落地具有风向意义。",
-    "contentHtml": "<p>　　美国总统特朗普于周三否决了刚刚生效的重磅许可改革法案的配套修正议案，该修正案此前在众议院、参议院均获得全票通过。这份S.5848法案旨在回应两党议员对于原住民部落、土地所有者权利的关切，同时对《两党美国可负担性与就业法案》（BAAJA）作出部分技术性修订。</p><p>　　特朗普在周三的否决咨文中表示，这些修改会严重损害他本人所支持的BAAJA法案。否决咨文写道：“这份修正案会迅速删除、模糊许可改革当中诸多极具价值、至关重要的内容”，还称修正案将“彻底毁掉”这部法律。</p><p>　　最初参与谈判该许可改革法案的四名参议员之一，新墨西哥州民主党参议员马丁·海因里希发表声明称，特朗普的否决“是对本可从中获益的原住民部落、农场主与牧场主的公然冒犯”。特朗普明确反对法案中对《国家历史保护法》相关条款作出的改动。</p><p>　　部分原住民部落最初就批评原版法案削弱了在影响其土地的能源项目当中的部落协商地位。被否决的修正案本意是缩小免于《国家历史保护法》审查的项目范围，但不少原住民部落表示，即便修改后的文本依旧不足以解决他们的诉求。</p><p>　　特朗普表示，他支持修正案当中有关土地所有者保护的内容，该部分主要保障农场主等私人土地所有者在输电项目当中拥有更多协商话语权。他呼吁国会将这部分条款单独拿出来重新立法。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李桐 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261230-bloomberg-markets-4794b803",
-    "title": "美股连续第三日收跌，AI担忧升温拖累科技股走低",
-    "originalTitle": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-    "summary": "美股周三连续第三个交易日下跌，纳指100与标普500分别收跌0.7%和0.8%，英伟达、Meta等科技权重股领跌。费城半导体指数跌1.5%；SpaceX跌2.3%，因纽约时报报道其工程师曾秘密使用Anthropic的AI模型训练Grok聊天机器人，促使Anthropic切断访问权限；Meta亦跌2.3%，Alexandr Wang为其贬低人类智能的言论道歉。油价因供应增加下滑，或预示通胀压力缓解。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-30T21:20:50.000Z",
-    "fetchedAt": "2026-12-30T21:58:40.455Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "AI",
-      "宏观经济",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美股",
-      "科技股",
-      "AI担忧",
-      "市场综述"
-    ],
-    "context": "AI交易疑虑叠加个股风波放大科技股波动，年末假期成交清淡，连跌走势成为市场关注焦点。",
-    "contentHtml": "<p>US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%. SpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC’s artificial intelligence models to train its Grok chatbot, pushing Anthropic to cut off access. Meta dropped 2.3% after Alexandr Wang, one of Mark Zuckerberg’s highest-profile hires, apologized for remarks he made disparaging human intelligence. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138378832411525372",
-    "title": "Vals AI 发布《2026 AI 报告》：基于 120 万次评测给出五大 2027 激进预测",
-    "originalTitle": "Today we're releasing The 2026 AI Report: what 1.2 million evaluations taught us about the state of AI this year.",
-    "author": "@ValsAI (Vals AI)",
-    "summary": "第三方评测机构 Vals AI 发布基于 120 万次模型评测的《2026 AI 报告》，并提出五项 2027 年预测：8 月前实现完全递归自我改进、AI 开始攻克重大疾病、千禧年数学难题陆续被破、机器人进入蓝领岗位，以及闭源与开源权重模型差距拉大。",
-    "url": "https://x.com/ValsAI/status/2138378832411525372",
-    "source": "X",
-    "publishedAt": "2026-12-30T20:56:57.000Z",
-    "fetchedAt": "2026-12-31T00:07:11.196Z",
-    "score": 87,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "模型部署",
-      "基础设施"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Vals AI",
-      "AI评测",
-      "2027预测",
-      "开源闭源"
-    ],
-    "context": "年终节点上，基于大规模实测数据的趋势判断为观察 2027 年开源与闭源路线分化提供了重要参照。",
-    "contentHtml": "<p>评测机构 Vals AI 正式发布《2026 AI 报告》，汇总了全年 120 万次评测积累的数据结论，并据此给出了对 2027 年的五项重磅预测。</p>\n<p>这五项预测包括：完全递归自我改进（recursive self-improvement）将在 8 月前到来；生物学进入「埃尔德什问题」时代，AI 开始发现重大疾病疗法；剩余千禧年大奖难题开始被攻克；机器人把 AI 带入蓝领实操工作；以及闭源前沿模型与开源权重模型之间的能力鸿沟将进一步扩大。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ValsAI（Vals AI） · 2026-12-31 04:56（北京时间）</p>\n<p>Today we're releasing The 2026 AI Report: what 1.2 million evaluations taught us about the state of AI this year.<br><br>From what we’ve seen in 2026, here are our 2027 predictions:<br><br>- Full recursive self-improvement is reached by August.<br>- AI begins discovering cures for major diseases as biology enters its &quot;Erdős problem&quot; era.<br>- The remaining Millennium Prize problems begin to fall.<br>- Robotics brings AI into blue-collar work.<br>- The gap between closed and open-weight models widens.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ValsAI/status/2138378832411525372\" target=\"_blank\" rel=\"noopener\">https://x.com/ValsAI/status/2138378832411525372</a> ｜ 互动数据：418 赞 / 36 转发 / 175 书签 / 17129 浏览</p>"
-  },
-  {
-    "id": "aihot-20261230-sina-finance-c40cf59f",
-    "title": "Snap同意支付最高5亿美元，就儿童社交媒体使用问题与美国多州总检察长达成和解",
-    "summary": "Snap同意支付最高5亿美元，就儿童和青少年使用Snapchat一案与美国多州总检察长联盟达成和解。受消息推动，Snap股价周三午后一度大涨约6%。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyhpq9023986.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-30T20:43:21.000Z",
-    "fetchedAt": "2026-12-30T20:54:34.266Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "监管政策",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "Snap",
-      "监管和解",
-      "美股",
-      "儿童保护"
-    ],
-    "context": "多州总检察长联合行动促成和解，儿童社交媒体安全监管对科技平台走向具有风向标意义。",
-    "contentHtml": "<p><img src=\"https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/c0ae-fc178a5f311173d8befe5a0a1eb2ff1e.png\" alt=\"\"><span></span></p><p>　　<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html\">Snap</a></span><span></span>已同意支付最高5亿美元，就一项涉及儿童和青少年使用<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html\">Snapchat</a></span><span></span>的案件与美国多州总检察长联盟达成和解。受此消息推动，Snap股价周三午后一度大涨约6%。</p><p>　　根据周三提交的一份文件，按照协议，Snap将在八年内分期向38个州、领地及华盛顿特区支付总计约3.5亿美元，具体有待各州法院批准。该金额还包括在与内华达州就未成年人使用Snapchat达成的独立“同意判决书”中的应付款项。</p><p>　　该和解协议将于2027年2月1日生效，如果有更多州或领地决定加入，和解总金额可能升至5亿美元。文件显示，各州可将和解资金用于青少年心理健康项目、数字健康倡议以及“其他补救目的”。</p><p>　　Snap总法律顾问扎卡里·布里尔斯在一份声明中表示：“今天的协议为青少年引入了更强有力的保护措施，也为家长提供了更多控制权。我们感谢两党总检察长小组与我们合作达成这一协议。我们将在新的一年里继续与其他州合作，包括那些即将迎来新任总检察长的州，以将这些保护措施推广至全国。”</p><p>　　Snap的这笔赔款是社交媒体公司近期围绕儿童安全达成的一系列和解中的最新一起。今年8月，Meta就一起标志性案件与多州总检察长联盟达成和解，同意支付167亿美元并扩大应用内保护措施，该案指控Meta在旗下应用对儿童心理健康造成危害的问题上存在虚假陈述。此外，就在上个月，Snap还秘密和解了一起由两名青少年提起的诉讼，原告指控该平台令人上瘾并引发了心理困扰。Meta、YouTube和TikTok也已在同一诉讼中分别达成和解。</p><p>　　加州总检察长罗伯·邦塔在一份声明中表示，与Snap达成的和解使各州更接近于“触发额外付款和更严格的禁令条款”——这些条款是Meta和解协议的一部分，并将在其他社交媒体平台效仿跟进时自动生效。</p><p>　　根据和解条款，Snap将被迫对Snapchat面向青少年用户的多项标志性功能进行彻底改造，并为青少年账户增加额外的隐私保护。青少年用户的聊天记录将保留7天（并提供调整期限的选项），而非目前默认的24小时后自动删除。文件显示，Snapchat还将推出一项设置，“开发并默认启用对青少年用户通过Chats和Snaps发送或接收的可能包含裸露内容的照片进行自动模糊处理”。</p><p>　　纽约州总检察长利蒂希娅·詹姆斯在声明中表示：“像Snap这样的公司通过设计让年轻人上瘾的社交媒体平台赚取了巨额利润，同时对它们给用户造成的伤害视而不见。此次与Snap的和解将为另一个社交媒体平台设立关键护栏，并提供新的资源以保护年轻人免受伤害。”</p><p>　　Snap表示还将扩大父母控制功能，包括与使用时间限制、好友和聊天可见性以及内容推荐相关的设置。该公司在声明中称：“Snapchat的创立是为了加强真正的友谊，帮助人们在没有流行度或公众认可压力的情况下分享生活瞬间。隐私与安全从一开始就是这种体验的核心。”</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：丁文武 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261230-bloomberg-markets-476eb4b6",
-    "title": "美联储会议纪要显示全体官员支持12月加息",
-    "originalTitle": "Fed Minutes Show All Officials Supported December Rate Hike",
-    "summary": "美联储12月8-9日政策会议纪要显示，全体官员均支持当次加息，且几乎所有与会者认为在基准展望下进一步上调联邦基金利率目标区间可能是合适的。纪要于周三发布，前波士顿联储成员解读称纪要表明美联储高度关注通胀，2027年可能加息三次。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-30T20:42:12.000Z",
-    "fetchedAt": "2026-12-30T20:54:34.266Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "货币政策",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美联储",
-      "FOMC纪要",
-      "加息",
-      "通胀"
-    ],
-    "context": "纪要确认12月加息获一致支持并释放继续收紧信号，为2027年利率路径提供关键指引，直接影响市场定价预期。",
-    "contentHtml": "<p>All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks.\n“Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks,” minutes of the&nbsp;Federal Open Market Committee’s Dec. 8-9 meeting released Wednesday revealed. Former member of the Boston Federal Reserve says the minutes so the Fed is very concerned about inflation, and three rate increases in 2027 is likely.  (Source: Bloomberg)</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>所有美联储官员在12月的政策会议上均支持加息，且几乎所有官员都同意，在他们的基本预测情形下，还需进一步加息。\\n周三公布的&nbsp;联邦公开市场委员会12月8日至9日会议纪要显示：“几乎所有与会者都认为，在他们的基准预测情形下，联邦基金利率目标区间进一步上调可能是合适的。”波士顿联邦储备银行前成员表示，会议纪要表明美联储对通胀非常担忧，2027年很可能加息三次。（来源：彭博）</p><p>\"]}</p>"
   }
 ]
