@@ -1,0 +1,20 @@
+{
+  "slug": "nevergone-poteto-agent-learning-guide",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2340,
+  "chunks": 1,
+  "duration_ms": 423072,
+  "duration": "07:03",
+  "cache_hash": "452418957cf8f70b",
+  "highlights": [
+    "说明瘦身与规则外置：给 agent 看的大段说明多是重复代码的冗余，应删掉；把能用检查保证的规则改写成类型、lint 与测试，只留需判断的短说明，再做对照实验验证剩余文字是否真让结果变好。",
+    "妄想式大目标提示：要求可以提得更大而非小修小补——让它快 100 倍、删掉一半代码且不弄坏任何东西、把修过的 bug 转成属性测试、找出隐含约束并证明或构造反例，目标越高探索越深。",
+    "目标与过程分离：先说清最终要得到什么，过程只是到达路径；用语音一次讲完做法、注意事项、可用工具与验收方式，让 bot 先复述确认理解，再让它自行读取反馈并设置自动开工时机。",
+    "验证闭环外化：software factory 的落点是代码库结构、静态分析、测试、形式化验证、运行时检查与反馈回路，把 agent 临场判断变成机器可校验，结果更可预期也更省 token，余下部分才交给规则、skills 与评审。",
+    "精兵 bot 与技能自沉淀：不必养一大队，几个好用的更好管，让 bot 在被教做事时自动把做法写成 skill，长对话更稳；再用 optimistic UI、linearizability 等词汇抬高你能提出的需求上限。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

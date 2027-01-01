@@ -15,6 +15,9 @@ original_url: https://x.com/nevergone53260/status/2136248379479126057
 original_title: "推荐土豆姐：想学 Agent，建议先收藏，花两个小时认真看"
 canonical_original: true
 cover: /uploads/nevergone-poteto-agent-learning-guide/cover.jpg
+audio: /uploads/nevergone-poteto-agent-learning-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "07:03"
 ---
 
 > 原作者：rex (@nevergone53260)｜原文：<https://x.com/nevergone53260/status/2136248379479126057>（2026-12-24）
