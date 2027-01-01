@@ -12,6 +12,9 @@ tags:
   - "AI"
   - "房产经纪人"
 cover: /uploads/mcmullensf-how-real-estate-agents-survive-ai/cover.jpg
+audio: /uploads/mcmullensf-how-real-estate-agents-survive-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "07:20"
 ---
 中文翻译｜原作者 [Tim McMullen](https://x.com/McMullenSF)
 
