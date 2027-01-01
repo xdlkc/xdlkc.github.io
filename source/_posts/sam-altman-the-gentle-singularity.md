@@ -15,6 +15,9 @@ source_name: "Sam Altman Blog"
 original_url: https://blog.samaltman.com/the-gentle-singularity
 original_title: "The Gentle Singularity"
 canonical_original: true
+audio: /uploads/sam-altman-the-gentle-singularity/audio.mp3
+audio_mode: podcast
+audio_duration: "07:22"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Sam Altman｜来源：Sam Altman Blog（2025-06）｜原文：<https://blog.samaltman.com/the-gentle-singularity>
