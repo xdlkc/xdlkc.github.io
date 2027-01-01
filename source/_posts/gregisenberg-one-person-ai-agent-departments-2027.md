@@ -12,6 +12,9 @@ tags:
   - "一人公司"
   - "独立开发"
 cover: /uploads/gregisenberg-one-person-ai-agent-departments-2027/cover.jpg
+audio: /uploads/gregisenberg-one-person-ai-agent-departments-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "00:44"
 ---
 中文翻译｜原作者 [GREG ISENBERG](https://x.com/gregisenberg)
 
