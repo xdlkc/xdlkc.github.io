@@ -15,6 +15,9 @@ original_url: https://x.com/Jackmudr/status/2136129646827872587
 original_title: "别再让AI裸奔做视频了！给 Claude Code 装上这套导演、运镜、剪辑和质检技能，搭建自己的AI视频工作室"
 canonical_original: true
 cover: /uploads/jackmudr-claude-code-ai-video-studio-skills/cover.jpg
+audio: /uploads/jackmudr-claude-code-ai-video-studio-skills/audio.mp3
+audio_mode: podcast
+audio_duration: "07:45"
 ---
 
 > 原作者：Jack (@Jackmudr)｜原文：<https://x.com/Jackmudr/status/2136129646827872587>（2026-12-24）
