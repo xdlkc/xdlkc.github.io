@@ -1,0 +1,20 @@
+{
+  "slug": "vercel-building-vgpu-for-agents",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2160,
+  "chunks": 1,
+  "duration_ms": 428328,
+  "duration": "07:08",
+  "cache_hash": "8707421955494f62",
+  "highlights": [
+    "可测试视觉输出：着色器成功编译仍可能画错方向或颜色；将像素回读为断言，并按阶段渲染光路，才能把视觉故障转为可复现的计算错误。",
+    "无头统一渲染架构：浏览器与 Node.js 共用同一渲染 API，Node 基于 Chrome 的 Dawn 执行而无需打开界面；Linux 可安装 CPU 软件渲染器，在无 GPU 沙盒中完成脚本化验证。",
+    "双格式数值探针：rgba8unorm 下 0.5 蓝通道由 127.5 四舍五入为 128，断言容差为 ±1；rgba32float 保留负方向分量，以六像素承载 xyz，并对 16 组 TypeScript 参考值校验。",
+    "显式输入契约：自动注入 time 与分辨率会因会话压缩导致重复 uniform，原生式初始化又冗长；最终由着色器声明、应用按字段赋值，vgpu 自动配置缓冲区并打包内存布局，测试时可固定 params.time。",
+    "文档发现即接口：匹配已安装版本的文档内置 npm 包并用 npx vgpu 暴露，仍不保证采用；帮助文本优化前，两模型均未运行 vgpu docs，最终均找到发布清单，Terra 还完成性能测量。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

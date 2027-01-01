@@ -15,6 +15,9 @@ source_name: "Vercel Blog"
 original_url: https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents
 original_title: "Building vgpu, a WebGPU library designed by and for agents"
 cover: /uploads/vercel-building-vgpu-for-agents/cover.png
+audio: /uploads/vercel-building-vgpu-for-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:08"
 ---
 
 > 中文翻译｜原作者：Matias Gonzalez Fernandez, Amelia Charles (@vercel_dev)｜原文：<https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents>（2026-12-24）｜X 推荐帖：<https://x.com/vercel_dev/status/2136156187091427839>｜封面图文字已原地汉化。
