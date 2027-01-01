@@ -17,6 +17,9 @@ original_url: https://situational-awareness.ai/the-project/
 original_title: "IV. The Project & V. Parting Thoughts"
 canonical_original: true
 cover: /uploads/leopold-aschenbrenner-situational-awareness-part5-the-project/sa-4-oppenheimer-groves.jpeg
+audio: /uploads/leopold-aschenbrenner-situational-awareness-part5-the-project/audio.mp3
+audio_mode: podcast
+audio_duration: "07:16"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Leopold Aschenbrenner｜来源：Situational Awareness（2024-06）｜原文：<https://situational-awareness.ai/the-project/>
