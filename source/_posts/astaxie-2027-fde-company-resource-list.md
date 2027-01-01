@@ -15,6 +15,9 @@ original_url: https://x.com/astaxie/status/2135903678309843327
 original_title: "2027 年想做 FDE？国内外公司的 FDE 资料，我整理成了一份清单"
 canonical_original: true
 cover: /uploads/astaxie-2027-fde-company-resource-list/cover.jpg
+audio: /uploads/astaxie-2027-fde-company-resource-list/audio.mp3
+audio_mode: podcast
+audio_duration: "09:27"
 ---
 
 > 原作者：astaxie (@astaxie)｜原文：<https://x.com/astaxie/status/2135903678309843327>（2026-12-24）
