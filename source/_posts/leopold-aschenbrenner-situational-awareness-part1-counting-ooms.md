@@ -18,6 +18,9 @@ original_url: https://situational-awareness.ai/from-gpt-4-to-agi/
 original_title: "SITUATIONAL AWARENESS: The Decade Ahead — Introduction & I. From GPT-4 to AGI: Counting the OOMs"
 canonical_original: true
 cover: /uploads/leopold-aschenbrenner-situational-awareness-part1-counting-ooms/sa-1-base-scaleup.png
+audio: /uploads/leopold-aschenbrenner-situational-awareness-part1-counting-ooms/audio.mp3
+audio_mode: podcast
+audio_duration: "06:15"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Leopold Aschenbrenner｜来源：Situational Awareness（2024-06）｜原文：<https://situational-awareness.ai/from-gpt-4-to-agi/>
