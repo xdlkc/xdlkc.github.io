@@ -16,6 +16,9 @@ original_url: https://ia.samaltman.com/
 original_title: "The Intelligence Age"
 canonical_original: true
 cover: /uploads/sam-altman-the-intelligence-age/ia-cover.png
+audio: /uploads/sam-altman-the-intelligence-age/audio.mp3
+audio_mode: podcast
+audio_duration: "07:52"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Sam Altman｜来源：The Intelligence Age（2024-09-23）｜原文：<https://ia.samaltman.com/>
