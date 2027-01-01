@@ -1,0 +1,20 @@
+{
+  "slug": "shuyao-xu-frontier-sft-recipe",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2062,
+  "chunks": 1,
+  "duration_ms": 429516,
+  "duration": "07:10",
+  "cache_hash": "700f92c3883d3b24",
+  "highlights": [
+    "SFT双轴准则：优质轨迹须优于模型自身生成，并尽量保持同策略，否则 SFT 会连带改写陌生决策、损伤无关能力，异策略轨迹也难提供从错误状态恢复的样本。",
+    "任务来源分层：用户查询保持真实分布，逆向生成补稀缺主题并借真实样例将查询中位长度从36词降至26词；设计任务以规格或oracle换可验证性，视觉编程可先按30%真实查询、70%设计任务起步。",
+    "域内上下文多样化：除改写查询，还要变化系统提示、工具schema与运行框架；若各团队只用单一harness，联合训练会出现裂脑，跨域组合任务无法同时激活技能。",
+    "轨迹策略闭环：强教师蒸馏收益最高但初始偏异策略，数据足够则缓解；拒绝采样保持同策略，40次SVG rollout仅8次全项通过；提示蒸馏激活罕发行为却须过滤thinking泄露；流水线交付物仅送中期训练。",
+    "多域合并边界：自然文本预训练模型中期训练至少需1T token轨迹；充分中期训练模型用20B—200B token做SFT，二阶段补薄弱域、留少量他域防遗忘，混合harness抑制裂脑，排查提示迁移冲突。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

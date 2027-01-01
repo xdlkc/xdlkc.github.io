@@ -17,6 +17,9 @@ original_url: https://timxsy.com/blog/frontier-sft/
 original_title: "Frontier SFT Recipe: Make SFT Great Again"
 canonical_original: true
 cover: /uploads/shuyao-xu-frontier-sft-recipe/cover.jpg
+audio: /uploads/shuyao-xu-frontier-sft-recipe/audio.mp3
+audio_mode: podcast
+audio_duration: "07:10"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Shuyao Xu｜来源：Shuyao Xu 个人博客（2026-12-09 发布，2026-12-27 更新）｜原文标题：Frontier SFT Recipe: Make SFT Great Again｜原文：<https://timxsy.com/blog/frontier-sft/>
