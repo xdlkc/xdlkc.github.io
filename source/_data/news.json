@@ -1,5 +1,236 @@
 [
   {
+    "id": "aihot-20270101-the-decoder-7791034c",
+    "title": "SpaceXSI 发布 Grok 5 测试版，缩小与 OpenAI 和 Anthropic 的差距",
+    "originalTitle": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+    "author": "Matthias Bastian",
+    "summary": "SpaceXSI 以测试版形式发布新旗舰模型 Grok 5，主打编程、工程和知识工作场景。独立测试显示 Grok 5 较前代有大幅性能提升，但整体仍落后于 OpenAI 和 Anthropic。",
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "source": "The Decoder",
+    "publishedAt": "2027-01-01T13:23:51.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.094Z",
+    "score": 90,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "大模型",
+      "产品发布",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "Grok 5",
+      "模型发布",
+      "SpaceXSI",
+      "基准测试"
+    ],
+    "context": "头部阵营新旗舰模型的测试版发布，其与前两强的差距变化直接反映大模型竞争格局走向。",
+    "contentHtml": "<p><strong>SpaceXSI is rolling out Grok 5, its new flagship AI model for coding, engineering, and knowledge work. Independent tests show substantial gains over Grok 4.7, though Grok 5 still trails the leading models from OpenAI and Anthropic overall.</strong></p><p>Anyone willing to provide feedback can now <a href=\"https://grok.com/grok-5-beta?mwbv=true\">apply for beta access</a> to Grok 5, the new flagship AI model on SpaceXSI's platform. Enterprise customers should contact their account team directly.</p><p>With a 25-point jump over Grok 4.7, Grok 5 scored 60 on the Intelligence Index compiled by independent benchmarking firm <a href=\"https://artificialanalysis.ai/models/grok-5\">Artificial Analysis</a>. That's one point ahead of Gemini 4 Neon and one behind OpenAI's GPT-6.3 Astra. Anthropic's Claude Opus 5.6 leads the field with 65 points.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2027/01/grok_5_AA-2.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2027/01/grok_5_AA-2.png\" alt=\"\" width=\"1185\" height=\"541\"></a><figcaption>Grok 5 climbs 25 points to a score of 60 on the Artificial Analysis Intelligence Index, putting it just behind OpenAI's and Anthropic's leading models. | Image: Artificial Analysis</figcaption></figure><p>Grok 5 came out on top in autonomous knowledge work, narrowly edging out Claude Sonnet 5.5 with an Elo rating of 1,822 on AA-Briefcase, according to Artificial Analysis. The benchmark asks AI agents to complete realistic, multistep office assignments such as preparing spreadsheets, presentations, and analyses.</p><p>The biggest improvement over Grok 4.7 came in coding. Grok 5 solved 68 percent of the tasks on Terminal-Bench 4.1, up from just 25 percent for its predecessor. The benchmark tests how well AI agents handle practical tasks from the command line, awarding credit only if an agent passes every test associated with a given task. Grok 5 still trails Claude Opus 5.6 (73.7 percent) but has pulled ahead of GPT-6.3 Astra (66.2 percent) and Gemini 4 Neon (65.2 percent).</p><p>The gap with its rivals is widest on HLE-Diamond, which tests advanced academic knowledge and multistep reasoning with 1,000 expert-level questions, some of which include images. Grok 5 scored just 60.2 percent, well behind Claude Opus 5.6 (75.9 percent), GPT-6.3 Astra (73.9 percent), and Gemini 4 Neon (71.3 percent).</p><p>On a separate measure of reliability, however, Grok 5 ranks among the best. Artificial Analysis recorded a hallucination rate of just 6 percent on AA-Omniscience, one of the lowest in the field.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2027/01/grok_5_benchmarks.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2027/01/grok_5_benchmarks.jpg\" alt=\"Table comparing benchmark results for Grok 5 Beta, Grok 4.7, Claude Opus 5.6 and 5.5, GPT-6.3 Astra, and Gemini 4 Neon.\" width=\"2048\" height=\"2048\"></a><figcaption>Grok 5 Beta is particularly competitive in knowledge work and coding but trails Anthropic's Claude Opus 5.6 and OpenAI's GPT-6.3 Astra on the overall index and in reasoning. | Image: SpaceXSISI</figcaption></figure><p>Like recent generations of models from OpenAI and Anthropic, Grok 5 has reportedly made significant progress in 3D. To demonstrate its coding abilities, SpaceXSI points to <a href=\"https://grand-detour.vercel.app/\">the browser game \"Grand Detour\"</a>, which Grok 5 refined over 18 rounds. Separate AI agents reviewed the changes, comparing successive versions in blind tests to decide which changes to keep, the company says.</p><figure><video controls=\"\" width=\"1920\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2027/01/Introducing-Grok-5-1.mp4\" playsinline=\"\" preload=\"none\"></video></figure><h2>Grok 5 costs up to 89 percent less per task than its predecessor</h2><p>SpaceXSI is making cost efficiency a central part of its pitch for Grok 5. The standard API rates are $2 per million input tokens and $6 per million output tokens. Reusing cached content costs just $0.20 per million tokens, bringing the discount from 75 to 90 percent, according to Artificial Analysis. During the beta, SpaceXSI is offering half-price access and considerably higher usage limits.</p><p>Across all four compute settings, from low and medium to high and max, Grok 5 outscored Grok 4.7 by 20 to 26 points on the Intelligence Index while costing 52 to 89 percent less per task, Artificial Analysis found.</p><p>There's also little incentive to use the highest compute setting based on the overall benchmark results. Grok 5 scored 60 on both \"high\" and \"max,\" but the average cost per task fell from $6.97 on \"max\" to $2.98 on \"high,\" a savings of 57 percent. Overall, Grok 5 matches Chinese models on price while outperforming them.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2027/01/grok_5_AA-1.png\"><img src=\"https://the-decoder.com/wp-content/uploads/2027/01/grok_5_AA-1.png\" alt=\"Cost-efficiency charts show Grok 5 close to the Pareto frontier. The &quot;high&quot; setting is significantly cheaper than &quot;max.&quot;\" width=\"1071\" height=\"1054\"></a><figcaption>Grok 5's \"high\" compute setting delivers the same Intelligence Index score as \"max\" at less than half the cost. A comparison of costs per task puts Grok 5 close to the Pareto frontier for leading AI systems. | Image: Artificial Analysis</figcaption></figure><p>Artificial Analysis currently lists a 500,000-token context window for Grok 5, with rates doubling at 256,000 tokens. SpaceXSI says it will expand the context window to 1 million tokens after the beta, at three times the standard rate.</p><h2>Was Grok 5 distilled primarily from Claude?</h2><p>SemiAnalysis publisher Dylan Patel disputes speculation that <a href=\"https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/\">Grok 5 may have been distilled primarily from Anthropic models</a>. He points to the markedly different strengths of Grok 5 and Claude Opus 5.6 across the various fields covered by GDPx, a benchmark for knowledge work. Grok 5 also feels different to use, he says.</p><figure><a href=\"https://the-decoder.com/wp-content/uploads/2027/01/semianalysis_grok_vs_claude.jpg\"><img src=\"https://the-decoder.com/wp-content/uploads/2027/01/semianalysis_grok_vs_claude.jpg\" alt=\"Radar chart from SemiAnalysis comparing Grok 5 and Claude Opus 5.6 on GDPx across 11 fields.\" width=\"1600\" height=\"2000\"></a><figcaption><em>Grok 5 leads in cybersecurity and finance, while Claude Opus 5.6 has a clear edge in chip design and software development, according to SemiAnalysis' GDPx comparison. | Image: SemiAnalysis</em></figcaption></figure><p>Patel says his own analysis of the two models' error patterns also revealed striking differences in the kinds of mistakes they make. SemiAnalysis introduced <a href=\"https://the-decoder.de/chipdesign-quant-trading-cyberangriffe-neuer-benchmark-soll-zeigen-wie-wenig-ki-agenten-in-echten-arbeitsumgebungen-leisten/\">GDPx, its benchmark for knowledge work</a>, in November.</p>"
+  },
+  {
+    "id": "aihot-20270101-eastmoney-724-e2726d6e",
+    "title": "巴基斯坦12月进口额同比增长16.48% 出口增长26.06% 贸易逆差42.24亿美元",
+    "originalTitle": "巴基斯坦12月进口额同比增长16.48% 出口同比增长26.06% 贸易逆差42.24亿美元",
+    "summary": "巴基斯坦公布12月外贸数据：进口额同比增长16.48%，出口额同比增长26.06%，贸易逆差为42.24亿美元。其中出口增速明显快于进口，但整体仍处逆差状态。",
+    "url": "https://finance.eastmoney.com/a/202701013969884384.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2027-01-01T13:11:53.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.095Z",
+    "score": 48,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "国际市场",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "宏观数据",
+      "外贸",
+      "巴基斯坦"
+    ],
+    "context": "巴基斯坦月度外贸常规数据，出口加速而逆差延续，可作为观察新兴市场贸易与外汇压力的参考。"
+  },
+  {
+    "id": "aihot-20270101-eastmoney-724-cc1d6b73",
+    "title": "2027年元旦节票房1.85亿元",
+    "originalTitle": "2027元旦节票房1.85亿元",
+    "summary": "据灯塔专业版数据，截至1月1日21时，2027年元旦节票房为1.85亿元。该数据为元旦档电影市场表现的高频参考指标。",
+    "url": "https://finance.eastmoney.com/a/202701013969883438.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2027-01-01T13:05:34.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.095Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "消费",
+      "影视传媒",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "元旦档",
+      "票房",
+      "灯塔专业版",
+      "电影市场"
+    ],
+    "context": "元旦档票房是观察电影消费热度与影视传媒板块表现的常用节点性数据。"
+  },
+  {
+    "id": "aihot-20270101-the-verge-ai-ded9d653",
+    "title": "2027年美国多州新科技法律生效：AI透明度与深度伪造成监管重点",
+    "originalTitle": "Meet the new tech laws of 2027",
+    "author": "Lauren Feiner",
+    "summary": "2027年伊始，美国多州针对AI与社交媒体用户的新法规正式生效，旨在限制网络心理健康危害、能源成本上涨及未公开的AI深度伪造等问题。新规包括禁止儿童使用算法推荐的社交媒体信息流，并要求前沿AI模型公司提高透明度，同时对AI的部分使用方式施加限制。",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "source": "The Verge · AI",
+    "publishedAt": "2027-01-01T13:00:00.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.094Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "政策监管",
+      "AI治理",
+      "模型发布",
+      "Agent 智能体"
+    ],
+    "region": [
+      "AI精选",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "AI监管",
+      "美国州法",
+      "深度伪造",
+      "社交媒体"
+    ],
+    "context": "多州法规同日集中生效，前沿AI公司的透明度义务和儿童算法信息流禁令对行业影响直接。",
+    "contentHtml": "<p>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York’s new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states — and across the nation, they’ll provide data points for evaluating their effects.</p><h2>California</h2><h3>AB 2713 and AB 853</h3><p>Both of these pieces of legislation amend the California AI Transparency Act, a law that currently mandates large online platforms and generative AI companies operating in the state to provide a tool for detecting AI-generated or altered images, videos, or audio. Now, among other smaller changes, it also prohibits those platforms from even hosting AI content that doesn’t include disclosures (e.g., making Facebook label deepfakes).</p><h3>Data center package</h3><p>Gov. Gavin Newsom signed a <a href=\"https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/\">package of seven bills</a> meant mainly to address data center impacts. The laws collectively require more transparency from data centers about their energy and water use, force them to bear electricity infrastructure upgrade costs, and require them to meet environmental standards before any “judicial streamlining” could be approved.</p><h3>Digital Age Assurance Act</h3><p>California will be age-gating the internet, but in a way that’s different from several other states. The DAAA, endorsed by Google, requires operating system providers like Apple and Google to require users to enter their age in their accounts, and send a signal to apps about the age range of those users to determine what age-appropriate features they could offer them. It would not require stricter methods to verify users’ ages, like a facial scan or government ID. The law’s implementation could influence discussions about how to age-gate social media and other apps for teens at the federal level.</p><h2>New York</h2><h3>Responsible AI Safety and Education Act</h3><p>New York’s RAISE Act is a landmark piece of legislation that’s been more than a year in the making. The <a href=\"https://www.theverge.com/ai-artificial-intelligence/849293/ai-alliance-universities-colleges-funding-ad-campaign-against-raise-act\">much-discussed law</a> requires frontier AI model developers (think OpenAI, Anthropic, Google, Meta, and more) to develop and publish safety frameworks and transparency rules for reporting major safety incidents to the attorney general.</p><p>The law has been significantly defanged from the one passed by the New York State Senate and the Assembly in June 2025, however. Over the <a href=\"https://www.theverge.com/ai-artificial-intelligence/844062/parents-call-for-new-york-governor-to-sign-landmark-ai-safety-bill\">protests of dozens of parents</a> and <a href=\"https://www.theverge.com/ai-artificial-intelligence/849293/ai-alliance-universities-colleges-funding-ad-campaign-against-raise-act\">with support from</a> tech companies and universities, Gov. Kathy Hochul signed a version significantly more favorable to the AI industry. In March 2026, the legislation was further amended, narrowing the definition of “frontier models” and exempting model developers with $500 million or less in annual gross revenue. It also reduced the civil penalties that the New York attorney general can seek to $1 million (from an initial $10 million) for a first offense and $3 million (down from $30 million) for subsequent offenses. That’s closer to the scope of California’s Transparency in Frontier Artificial Intelligence Act (TFAIA), formerly known as SB 53.</p><h3>SAFE for Kids Act</h3><p>This <a href=\"https://www.theverge.com/2024/6/20/24182396/new-york-governor-social-media-law-parental-consent-algorithms\">law banning “addictive feeds”</a> for teens under 18 on social media takes effect on January 25th now that the state attorney general’s office has <a href=\"https://www.theverge.com/policy/972007/new-york-safe-for-kids-act-age-verification\">crafted rules for its enforcement</a>. Social media platforms like Instagram and TikTok must verify users’ ages in order to offer algorithmic recommendations or late-night notifications to adults. That could mean requiring a government ID, though platforms still need to offer at least one alternative that meets certain accuracy standards. The rules also lay out how parents can provide consent for their kids to use age-gated features before they turn 18, and clarify that platforms can’t block kids from searching for content themselves.</p><h2>Colorado AI Act</h2><p>Colorado’s new rule is a rewrite of its milestone 2024 AI law, the first of its kind in the US. That law implemented measures designed to prevent algorithmic discrimination in “high-risk artificial intelligence systems” used to make “consequential decisions” in areas like healthcare, insurance, lending, and employment. The new legislation, SB 26-189, narrows the law’s scope in some ways but offers consumers more options if companies violate it. It cuts the requirement for mandatory risk management initiatives and annual impact assessments and now applies specifically to “automated decision-making technology” that uses personal data to “materially influence a consequential decision.” If someone is negatively affected by one of those decisions, though, companies must now provide them a “plain language description” of the situation within 30 days of that decision. Consumers also <a href=\"https://leg.colorado.gov/bills/sb26-189\">have the right</a> to request personal data and corrections if that data is factually incorrect, as well as “request meaningful human review and reconsideration” after an adverse outcome.</p><h2>Virginia large load rate class</h2><p>Virginia is home to the <a href=\"https://www.theverge.com/cs/features/975597/loudoun-county-virginia-data-center-backlash/\">county with the densest concentration of data centers</a> in the US, and now, large load energy customers like hyperscale data centers will be subject to their own set of energy rates. The <a href=\"https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/scc-data-center-initiatives-02-2026.pdf\">State Corporate Commission</a> says this new setup should “recover the unique costs of providing them with electric service, minimizing cost shifting to other customer classes.” Large load customers will need to pay “at least 85% of the transmission and distribution costs incurred to serve them each month, regardless of how much electricity the customer actually uses.”</p><h2>Chatbot restrictions for minors</h2><p>Several states are implementing new rules for AI chatbots that can act as companions and communicate with children. A <a href=\"https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby\">New York law</a> will require companies offering AI chatbots to bar any features claiming human emotions, romantic relationships, or encouraging secret-keeping unless they confirm the user is an adult. Similarly, requirements in a <a href=\"https://leg.colorado.gov/bills/HB26-1263\">Colorado law</a> force conversational AI chatbot operators to estimate users’ ages and prevent chatbots from providing explicit sexual conduct or “statements that simulate emotional dependence” to minors. <a href=\"https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/sb1546\">Oregon’s new law</a> requires AI chatbot operators to have procedures to prevent suicidal ideation and avoid letting the chatbot make statements that make it seem <span>human.<span></span></span></p><p><span><strong>Follow topics and authors</strong> from this story to see more like this in your personalized homepage feed and to receive email updates.</span></p><ul><li><span><span><span></span><span>Lauren Feiner</span></span></span></li><li><span><span><span></span><span>Hayden Field</span></span></span></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>"
+  },
+  {
+    "id": "aihot-20270101-eastmoney-724-f2e58696",
+    "title": "首都机场集团2026年旅客吞吐量达2.28亿人次",
+    "summary": "首都机场集团公布2026年全年运营数据，成员机场完成旅客吞吐量2.28亿人次，同比增长2.0%，增速高于行业水平。同期完成货邮吞吐量243万吨、运输航班起降149.8万架次，较上年基本持平。",
+    "url": "https://finance.eastmoney.com/a/202701013969882265.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2027-01-01T12:52:20.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.095Z",
+    "score": 62,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "行业数据",
+      "交通运输",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "首都机场集团",
+      "旅客吞吐量",
+      "民航"
+    ],
+    "context": "机场集团年度吞吐量数据是跟踪航空出行需求与机场板块景气度的重要参考。"
+  },
+  {
+    "id": "aihot-20270101-hacker-news-top-f86c3f5a",
+    "title": "localhost 自动带有子域名",
+    "originalTitle": "localhost has automatic subdomains",
+    "author": "michalc",
+    "summary": "开发技巧：localhost 自动拥有子域名，形如 xxx.localhost 的名称在本地开发中可直接使用，无需额外配置。该实用技巧来自个人开发博客，已在 Hacker News 获得 24 分与 3 条讨论。",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "Hacker News Top",
+    "publishedAt": "2027-01-01T12:46:10.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.094Z",
+    "score": 50,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "工程与开源",
+      "开发环境",
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "localhost",
+      "开发技巧",
+      "本地调试",
+      "Hacker News"
+    ],
+    "context": "本地开发中直接使用子域名可简化多服务调试，属小众但实用的工程技巧。"
+  },
+  {
+    "id": "aihot-20270101-eastmoney-724-b5953a79",
+    "title": "币安钱包因安全事件暂停第三方中继服务 Relay Protocol",
+    "originalTitle": "安全事件发生后 币安钱包暂停加密货币中继服务",
+    "summary": "币安旗下币安钱包1月1日表示，因发生一起安全事件，已暂停第三方 Relay Protocol 提供的服务。该安全事件已导致 Relay 停止在所有受支持区块链上的运营。",
+    "url": "https://finance.eastmoney.com/a/202701013969881257.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2027-01-01T12:36:03.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.095Z",
+    "score": 63,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "加密货币",
+      "行业动态",
+      "安全",
+      "A股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "币安钱包",
+      "Relay Protocol",
+      "安全事件",
+      "加密货币"
+    ],
+    "context": "安全事件波及第三方服务商并引发其全线停运，属于加密基础设施层面的突发风险动态。"
+  },
+  {
     "id": "x-hot-20270101-2138976563949449470",
     "title": "开发者实测 Grok 5 与 Grok Build：3D 游戏与复杂代码评审表现突出",
     "originalTitle": "ok i’ve had grok 5 long enough to give my first impressions.",
@@ -61,6 +292,70 @@
     ],
     "context": "加密原生收益型稳定币在资金吸引效率上暂时跑赢传统支付巨头推出的合规稳定币。",
     "contentHtml": "<p>在 Tether 的 USDT 和 Circle 的 USDC 牢牢占据头把交椅之后，其余美元稳定币阵营的竞争正在分出胜负。</p>\n<p>数据显示，Ethena 发行的 USDe 市值已达到 54.1 亿美元，体量达到 Ripple 旗下 RLUSD 的 1.75 倍、PayPal 旗下 PYUSD 的 2.17 倍，传统金融与支付巨头的稳定币扩张目前仍显吃力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 20:26（北京时间）</p>\n<p>Ripple and PayPal Struggle to Compete with Ethena.</p>\n<p>While @Tether's $USDT and @Circle's $USDC still dominate, competition is fierce among 'Alt' USD stablecoins.</p>\n<p>That said, @Ethena's $USDe [$5.41B] has established itself as the clear winner, now 1.75x bigger than @Ripple's $RLUSD and 2.17x bigger than @PayPal's $PYUSD.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138975022417125751\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138975022417125751</a> ｜ 互动数据：赞 42 · 转发 0 · 收藏 0 · 回复 1 · 浏览 6501</p>"
+  },
+  {
+    "id": "aihot-20270101-hacker-news-top-0cba3b90",
+    "title": "OS/2 Museum 谈历史源代码发布的错误做法",
+    "originalTitle": "How not to release historic source code",
+    "author": "michalpleban",
+    "summary": "OS/2 Museum 发文复盘发布历史源代码过程中的踩坑经历，以反面案例说明哪些做法应当避免。文章面向从事老系统源码整理与开源发布的维护者，提供可直接借鉴的教训。",
+    "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "source": "Hacker News Top",
+    "publishedAt": "2027-01-01T12:23:28.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.094Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "工程与开源",
+      "社区"
+    ],
+    "tags": [
+      "社区",
+      "工程",
+      "开源",
+      "软件历史",
+      "源代码发布",
+      "经验教训"
+    ],
+    "context": "历史源代码的公开涉及版权、许可与社区协作等敏感环节，这类一手踩坑复盘在开源档案工作中较少见。"
+  },
+  {
+    "id": "aihot-20270101-eastmoney-724-d71eb6e6",
+    "title": "沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露",
+    "summary": "沃尔沃汽车韩国公司1月1日表示，一个计算机系统遭黑客攻击后，公司正在调查客户个人信息可能泄露一事。该公司在发给客户的通知中称，泄露疑似发生于周三，当时一个经销商管理系统遭未经授权方入侵。",
+    "url": "https://finance.eastmoney.com/a/202701013969879068.html",
+    "source": "东方财富 · 7x24快讯",
+    "publishedAt": "2027-01-01T12:21:02.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.095Z",
+    "score": 52,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "网络安全",
+      "汽车",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内快讯"
+    ],
+    "tags": [
+      "国内快讯",
+      "A股",
+      "沃尔沃",
+      "数据泄露",
+      "网络安全",
+      "海外动态"
+    ],
+    "context": "经销商管理系统遭入侵致客户数据疑似外泄，凸显车企数据安全风险，事件调查进展值得关注。"
   },
   {
     "id": "x-hot-20270101-2138973533644472660",
@@ -192,6 +487,42 @@
     "contentHtml": "<p>马斯克又搞突然袭击！</p><p>就在跨年夜，特斯拉第三代人形机器人擎天柱首次公开亮相，能踢足球、能搬沙发、能分拣杂货，抓东西失败了，还能自己调整姿势重新尝试。</p><p>特斯拉特别强调，整个过程完全自主，没有远程操控！</p><p>但真正让科技圈惊叹的，是它那双高度接近人类的灵巧手。科技领域知名博主直接说，这是目前见过最像人手的机器人手。</p><p>马斯克甚至放话，未来三到四年，擅长外科手术的擎天柱机器人，数量可能超过全球所有外科医生！</p>"
   },
   {
+    "id": "aihot-20270101-bloomberg-markets-e4793f6f",
+    "title": "印度企业通过印度央行互换窗口融资339亿美元",
+    "originalTitle": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+    "author": "Divya Patil",
+    "summary": "印度国有企业和银行七个月内通过印度央行（RBI）互换窗口融资339亿美元，这一特殊工具降低了海外借款的对冲成本。低成本融资助推印度离岸债券发行创纪录激增。",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+    "source": "Bloomberg Markets",
+    "publishedAt": "2027-01-01T12:04:56.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.094Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "市场政策",
+      "美股",
+      "宏观"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "市场",
+      "印度央行",
+      "互换窗口",
+      "离岸债券",
+      "外汇政策"
+    ],
+    "context": "央行互换窗口压低避险成本并撬动创纪录离岸发债，是观察印度资本流动与外汇政策效果的重要窗口。",
+    "contentHtml": "<p>Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.</p>",
+    "contentHtmlZh": "<p>{\"t\": [\"</p><p>印度国有企业和银行在过去七个月里通过一项降低其海外借款对冲成本的特殊央行机制筹集了339亿美元，助推离岸债券发行出现创纪录的激增。</p><p>\"]}</p>"
+  },
+  {
     "id": "x-hot-20270101-2138968974981554608",
     "title": "韩国金融保安院 1 月 1 日起正式接管虚拟资产服务商 ISMS 安全认证审核",
     "originalTitle": "自 2027 年 1 月 1 日起，韩国金融保安院将接管虚拟资产服务商（VASP）新提交的 ISMS 认证申请审核",
@@ -320,6 +651,39 @@
       "年度预测"
     ],
     "context": "指数年度收官数据落地，各家机构一年前的预测成绩随之接受检验，为研判后市提供参照。"
+  },
+  {
+    "id": "aihot-20270101-sina-finance-368e0611",
+    "title": "马斯克：SpaceX 不会限制 Grok 5 用于竞争对手的 AI 研究",
+    "originalTitle": "马斯克称 SpaceX 不会限制其新 Grok 模型用于竞争对手的 AI 研究",
+    "summary": "马斯克周四表示，SpaceX 不会限制人们将其迄今最强的模型 Grok 5 用于竞争对手的 AI 研究。此举正值硅谷围绕\"究竟哪款 AI 可以用来改进 AI\"的争论升温。",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpz9744375.shtml",
+    "source": "新浪财经 · 实时滚动",
+    "publishedAt": "2027-01-01T11:58:29.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.095Z",
+    "score": 72,
+    "tier": "T2",
+    "selected": false,
+    "industry": "金融与政策",
+    "topics": [
+      "人工智能",
+      "科技动态",
+      "A股",
+      "港股"
+    ],
+    "region": [
+      "金融与政策",
+      "国内财经"
+    ],
+    "tags": [
+      "国内财经",
+      "市场",
+      "马斯克",
+      "SpaceX",
+      "Grok 5",
+      "AI竞争"
+    ],
+    "context": "围绕 AI 模型能否被用于改进竞品的争论正成为硅谷焦点，马斯克的开放表态直接回应了这一争议。"
   },
   {
     "id": "x-hot-20270101-2138965568900546765",
@@ -9441,6 +9805,40 @@
     "context": "Datadog官方就凭证泄露安全事件作出回应，后续影响范围与客户数据是否涉及值得关注。"
   },
   {
+    "id": "aihot-20261231-ft-markets-9ec75e9a",
+    "title": "特朗普对进口精炼铜征收15%新关税 铜价大涨",
+    "originalTitle": "Copper surges after Trump imposes new tariff",
+    "summary": "特朗普宣布对进口精炼铜征收15%新关税，该措施定于1月1日起生效。消息公布后铜价大幅上涨。",
+    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "source": "Financial Times · Markets",
+    "publishedAt": "2026-12-31T20:31:21.000Z",
+    "fetchedAt": "2027-01-01T13:26:15.094Z",
+    "score": 86,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "大宗商品",
+      "宏观",
+      "美股"
+    ],
+    "region": [
+      "金融与政策",
+      "媒体"
+    ],
+    "tags": [
+      "媒体",
+      "宏观",
+      "铜价",
+      "关税",
+      "特朗普",
+      "大宗商品"
+    ],
+    "context": "铜是核心工业金属，美国新一轮金属关税直接影响全球大宗商品市场与贸易政策走向。",
+    "contentHtml": "<p>15% levy on refined metal imports due to take effect from January 1</p>"
+  },
+  {
     "id": "x-hot-20261231-2138734557658513498",
     "title": "特斯拉放出 Optimus Gen 3 首段纯自主实拍：1v1 踢足球、合力搬沙发，保留失手自救画面",
     "originalTitle": "特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一对一踢足球的机器人。",
@@ -16095,410 +16493,5 @@
       "安卓"
     ],
     "context": "F-Droid 是主打自由开源软件的安卓应用仓库，Chromium 入驻让不依赖 Google Play 的用户也能安装该浏览器。"
-  },
-  {
-    "id": "x-hot-20261231-2138542725796343930",
-    "title": "Gergely Orosz 批评 Anthropic CEO 发声避重就轻，回避本周三大产品争议",
-    "originalTitle": "Anthropic’s CEO makes a post and avoids talking about any of the controversies they did that rocked the tech industry this week:",
-    "author": "@GergelyOrosz (Gergely Orosz)",
-    "summary": "知名技术专栏作者 Gergely Orosz 发文点名批评 Anthropic CEO，称其最新公开发言完全避开了本周震动科技圈的三起风波，包括被指在客户端捆绑收集用户数据的软件、Claude 干扰常规开发工作，以及以「安全」为由拒绝执行基础任务。",
-    "url": "https://x.com/GergelyOrosz/status/2138542725796343930",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:48:12.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI安全",
-      "行业动态",
-      "大模型"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Anthropic",
-      "Claude",
-      "隐私争议",
-      "GergelyOrosz"
-    ],
-    "context": "Anthropic 近期因客户端遥测隐私诉讼及模型过度拒答问题在开发者社区引发持续反弹，管理层公关回应正面临严厉审视。",
-    "contentHtml": "<p>《The Pragmatic Engineer》作者 Gergely Orosz 公开批评 Anthropic CEO 的最新表态避重就轻，对本周引发开发者社区强烈不满的三起核心争议只字未提。</p>\n<p>他列出的三项争议分别是：被指向所有客户分发具间谍软件特征的组件、Claude 干扰正常的常规开发工作，以及频繁以「安全」为借口拒绝处理最基础的编程需求。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@GergelyOrosz（Gergely Orosz） · 2026-12-31 15:48（北京时间）</p>\n<p>Anthropic’s CEO makes a post and avoids talking about any of the controversies they did that rocked the tech industry this week:<br><br>- Ant shipping spyware to all customers<br><br>- Claude sabotaging vanilla dev work<br><br>- Claude refusing to do basic work on the basis of “security”<br><br>OK then https://t.co/PcEi8vjF1P</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/GergelyOrosz/status/2138542725796343930\" target=\"_blank\" rel=\"noopener\">https://x.com/GergelyOrosz/status/2138542725796343930</a> ｜ 互动数据：117 赞 / 0 转发 / 3 书签 / 3313 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138541636951150717",
-    "title": "郭宇热议 AI 直接用线束从零编织成衣：不仅表层软件，连专业仿真软件也将被颠覆",
-    "originalTitle": "疯狂！抛弃了一切专业打版工具，直接使用线束从零开始编织一件衣服。",
-    "author": "@turingou (郭宇 guoyu.eth)",
-    "summary": "开发者郭宇转发一则 AI 服装生成演示并点评称，该方案抛弃了所有传统专业打版工具，直接使用线束从零开始编织一件完整衣物。他认为这说明不仅表层软件正在失效，专业级工业仿真软件也将面临冲击，下一步必然走向由 AI 直接控制物理流水线。",
-    "url": "https://x.com/turingou/status/2138541636951150717",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:43:53.000Z",
-    "fetchedAt": "2026-12-31T09:06:54.366Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI应用",
-      "工业软件",
-      "物理AI"
-    ],
-    "region": [
-      "中国",
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "郭宇",
-      "AI仿真",
-      "工业软件",
-      "智能制造"
-    ],
-    "context": "该帖在中文开发者圈引发高收藏共鸣，折射出 AI 从纯数字内容生成向物理工艺建模与制造端渗透的趋势。",
-    "contentHtml": "<p>郭宇（@turingou）在 X 上分享了一项服装生成技术演示：完全跳过传统专业打版工具，直接用线束从零编织出一件衣服。</p>\n<p>他判断，AI 冲击的不只是表层应用软件，连专业级仿真软件也会被端到端生成方式替代，下一阶段必然是 AI 直接接管和控制系统流水线本身。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@turingou（郭宇 guoyu.eth） · 2026-12-31 15:43（北京时间）</p>\n<p>疯狂！抛弃了一切专业打版工具，直接使用线束从零开始编织一件衣服。不仅是表层软件完蛋了，连专业级别的仿真软件都完蛋了，下一步必然是 AI 控制流水线本身。 https://t.co/ovU1YzaZJs</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/turingou/status/2138541636951150717\" target=\"_blank\" rel=\"noopener\">https://x.com/turingou/status/2138541636951150717</a> ｜ 互动数据：79 赞 / 6 转发 / 49 书签 / 13309 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138541019834839308",
-    "title": "资深设计师开源仪表盘「去 AI 味」Skill，从字体圆角与信息层级优化 Vibe Coding 界面",
-    "originalTitle": "我终于知道为什么不管怎么调提示词，Vibe Coding 做出来的界面总有一股浓浓的 AI 味",
-    "author": "@xulijian1994 (Kxians)",
-    "summary": "独立开发者与 AI 实践者 Kxians 分享了一款由资深设计师发布的免费开源 Skill，专门针对 Vibe Coding 生成界面普遍存在的「AI 味」痛点，将字体、圆角、间距、阴影、色彩搭配与信息层级等仪表盘设计规范直接封装进工作流，供 AI 编程工具复用。",
-    "url": "https://x.com/xulijian1994/status/2138541019834839308",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:41:25.000Z",
-    "fetchedAt": "2026-12-31T10:00:19.822Z",
-    "score": 79,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "AI应用与Agent",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Vibe Coding",
-      "开源Skill",
-      "UI设计",
-      "独立开发"
-    ],
-    "context": "把专业设计师的视觉细节规范固化为可复用的 Agent Skill，正成为独立开发者提升 AI 生成前端质感的高性价比路径。",
-    "contentHtml": "<p>帖子指出，Vibe Coding 生成页面之所以总带「AI 味」，症结在于字体、圆角、间距、阴影、配色和信息层级等细节缺乏专业规范。</p>\n<p>一名资深设计师将自己的仪表盘界面优化流程打包成了免费开源 Skill，可直接接入 AI 编程工具完成界面改造。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@xulijian1994（Kxians） · 2026-12-31 15:41（北京时间）</p>\n<p>我终于知道为什么不管怎么调提示词，Vibe Coding 做出来的界面总有一股浓浓的 AI 味<br>\n<br>\n原来魔鬼全藏在细节里，字体、圆角、间距、阴影、色彩搭配、信息层级，每一个不起眼的细节都在出卖 AI<br>\n<br>\n这位特别擅长给 AI 生成的界面去 AI 味的资深设计师，终于把焚诀交出来了，直接将自己的仪表盘设计优化流程封装成了一个免费的开源 Skill<br>\n<br>\n看看视频里的改造过程，感受一下什么叫专业设计师的降维打击<br>\n<br>\nhttps://t.co/3HzupsGH9l https://t.co/rFB14igkqZ</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/xulijian1994/status/2138541019834839308\" target=\"_blank\" rel=\"noopener\">https://x.com/xulijian1994/status/2138541019834839308</a> ｜ 互动数据：13 赞 / 0 转发 / 6 书签 / 1006 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138539449034359286",
-    "title": "谷歌未发布模型 gemini-4-neon-2 现身 Linux 内核文档：盲测先于 TLA+ 查出死锁",
-    "originalTitle": "Unreleased gemini-4-neon-2 (dumb naming scheme ik) got leaked again, this time in a Google Linux kernel doc",
-    "author": "@Lentils80 (Lentils)",
-    "summary": "爆料称谷歌尚未公开发布的 gemini-4-neon-2 模型再次在一份谷歌 Linux 内核文档中被曝光。据称在盲测中，该模型从一份看似「干净」的 Linux 提交里找出了尚未修复的死锁，并在 TLA+ 形式化验证工具运行前就命中了全部 10 个漏洞。",
-    "url": "https://x.com/Lentils80/status/2138539449034359286",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:35:11.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "前沿模型",
-      "AI安全",
-      "系统工程"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Gemini",
-      "Google",
-      "Linux内核",
-      "形式化验证"
-    ],
-    "context": "大模型在操作系统内核并发死锁排查等高难度形式化验证场景的能力跃升，直接影响底层基础软件的审计与安全研发范式。",
-    "contentHtml": "<p>X 账号 @Lentils80 曝光，谷歌尚未正式发布的模型 gemini-4-neon-2 再次出现在一份谷歌 Linux 内核相关文档中。</p>\n<p>文档披露的盲测结果显示，该模型在一个被视为「干净」的 Linux 内核代码提交中定位到一个未修复的死锁，并且在 TLA+ 验证器运行之前就提前找出了 10/10 全部漏洞，展现出自研前沿模型在底层并发缺陷排查上的强悍能力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Lentils80（Lentils） · 2026-12-31 15:35（北京时间）</p>\n<p>Unreleased gemini-4-neon-2 (dumb naming scheme ik) got leaked again, this time in a Google Linux kernel doc<br><br>In a blind test, it found an unfixed deadlock in a &quot;clean&quot; Linux commit &amp; spotted 10/10 bugs before the TLA+ verifier even ran<br><br>Privileges of being in the Fairwind program https://t.co/uvzAlgPDSj</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Lentils80/status/2138539449034359286\" target=\"_blank\" rel=\"noopener\">https://x.com/Lentils80/status/2138539449034359286</a> ｜ 互动数据：42 赞 / 0 转发 / 7 书签 / 1697 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138538724036157943",
-    "title": "美国发布后量子加密迁移新指引，ZKsync 称已提前一周启用无配对哈希证明",
-    "originalTitle": "We welcome the U.S. government's new guidance on post-quantum migration.",
-    "author": "@zksync (ZKsync)",
-    "summary": "ZKsync 发文回应美国政府最新发布的后量子密码迁移指引，指出新规将基于配对的密码学（pairing-based cryptography）列入最高紧急级别、要求立即缓解。ZKsync 表示旗下 Era 和 Prividium 链已于 12 月 23 日提前上线强制无配对哈希证明，并正与金融机构推进过渡。",
-    "url": "https://x.com/zksync/status/2138538724036157943",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:32:18.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 83,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密安全",
-      "监管政策",
-      "量子计算"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "后量子加密",
-      "ZKsync",
-      "监管政策",
-      "密码学"
-    ],
-    "context": "美国政府将配对密码学列为后量子迁移最紧急事项，意味着大量依赖传统零知识证明曲线的公链与金融基础设施面临合规与底层升级压力。",
-    "contentHtml": "<p>ZKsync 官方表示欢迎美国政府刚刚发布的后量子加密（Post-Quantum）迁移新指引。该指引将基于配对的密码学（pairing-based cryptography）划入最高紧急等级，要求立即采取缓解措施。</p>\n<p>ZKsync 披露，ZKsync Era 和 Prividium 链已在 12 月 23 日提前一周落地应对方案——现在每个批次除了原有证明外，都必须额外通过一个不依赖配对的哈希证明，目前团队已在与金融机构合作推进后量子过渡。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@zksync（ZKsync） · 2026-12-31 15:32（北京时间）</p>\n<p>We welcome the U.S. government's new guidance on post-quantum migration.<br><br>It puts pairing-based cryptography in its most urgent tier: mitigate immediately. <br><br>ZKsync Era and Prividium chains did that a week earlier. Since December 23, every batch must also pass a hash-based proof that uses no pairings.<br><br>We are already working with financial institutions on this transition. <br><br>Here is what we have shipped and published so far 👇</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/zksync/status/2138538724036157943\" target=\"_blank\" rel=\"noopener\">https://x.com/zksync/status/2138538724036157943</a> ｜ 互动数据：35 赞 / 0 转发 / 4 书签 / 9265 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138538218110742575",
-    "title": "路透报道：中国消费补贴热潮退坡，内需提振问题仍待破解",
-    "originalTitle": "China's consumer subsidy boom fades, leaving demand problem unsolved https://t.co/7RKVHZkBtR",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社报道指出，随着前期「以旧换新」等消费补贴带动的集中释放效应逐步消退，中国消费增速面临回落压力，深层次的内需不足问题仍未得到根本解决。",
-    "url": "https://x.com/Reuters/status/2138538218110742575",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:30:17.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "中国市场",
-      "消费政策"
-    ],
-    "region": [
-      "中国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "消费补贴",
-      "内需",
-      "宏观经济",
-      "路透"
-    ],
-    "context": "补贴政策边际效应递减后，2027 年宏观政策是否转向居民收入端支持与服务消费刺激，是观察中国宏观资产定价的关键变量。",
-    "contentHtml": "<p>路透社最新报道关注中国消费走势：在前期补贴拉动的集中购买热潮逐渐退坡后，深层的内需不足问题依然悬而未决。</p>\n<p>市场正密切观察跨年后新一轮财政与促消费工具的接续力度，以判断 2027 年消费板块与宏观增长的修复斜率。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 15:30（北京时间）</p>\n<p>China's consumer subsidy boom fades, leaving demand problem unsolved https://t.co/7RKVHZkBtR</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138538218110742575\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138538218110742575</a> ｜ 互动数据：6 赞 / 0 转发 / 0 书签 / 20206 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138538147419926668",
-    "title": "路透快讯：特朗普签署法案，至少在 2042 年前禁止中国汽车进入美国市场",
-    "originalTitle": "President Donald Trump signed legislation to ban Chinese cars through at least 2042 after lawmakers sounded the alarm on national security and job concerns, according to a White House official https:/",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社援引白宫官员消息称，美国总统特朗普已正式签署立法，至少在 2042 年之前禁止中国汽车进入美国市场。美国国会议员此前以国家安全和本土就业担忧为由推动了该法案。",
-    "url": "https://x.com/Reuters/status/2138538147419926668",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:30:01.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "国际贸易",
-      "宏观政策",
-      "汽车产业"
-    ],
-    "region": [
-      "美国",
-      "中国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "特朗普",
-      "中国汽车",
-      "中美贸易",
-      "路透"
-    ],
-    "context": "长达 16 年的立法禁令进一步锁死了中国整车直接出口美国的路径，倒逼中国车企加速转向欧洲、东南亚、拉美等非美市场及本地化建厂。",
-    "contentHtml": "<p>路透社援引白宫官员消息，美国总统特朗普已正式签署法案，至少在 2042 年之前全面禁止中国汽车进入美国市场。</p>\n<p>该法案由美国国会议员以国家安全及本土就业保护为由推动落地，标志着中美在智能网联汽车与制造业领域的脱钩进一步长期化、法制化。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 15:30（北京时间）</p>\n<p>President Donald Trump signed legislation to ban Chinese cars through at least 2042 after lawmakers sounded the alarm on national security and job concerns, according to a White House official https://t.co/xrDcZou6mq https://t.co/aMLlDOCdki</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138538147419926668\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138538147419926668</a> ｜ 互动数据：13 赞 / 0 转发 / 2 书签 / 18677 浏览</p>"
-  },
-  {
-    "id": "aihot-20261231-gnews-ashare-78af1f8a",
-    "title": "A股三大指数收盘涨0.8%至1.7% 全年累跌9%至30.5%",
-    "originalTitle": "《沪深》A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5%财经新闻Financial News - AASTOCKS.com",
-    "summary": "A股三大指数收盘全线上涨，涨幅介乎0.8%至1.7%，但全年累计下跌9%至30.5%。该数据来自AASTOCKS财经新闻对沪深市场的收盘汇总，覆盖当日与全年两个维度。",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNTdqMEpjZlNTV1JRQmJZbHhMVXE3RnVYQzdua0F1RVN0UHlrZzBWeFFXWko2RHlPU3FUaEk0d083SkprX0lXMjgyWHlnZTB2VWswX3FpVEQ3SjdPZmxfeXNqdy1GMlJDeWd0cVVhVFB0eGNKM05GNzFQemtjOEtOTlp0cUZuUQ?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-31T07:27:00.000Z",
-    "fetchedAt": "2027-01-01T01:21:25.453Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "三大指数",
-      "收盘行情",
-      "年度表现"
-    ],
-    "context": "年度收官行情数据，反映A股全年整体走弱，可作为回顾全年市场表现的参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQNTdqMEpjZlNTV1JRQmJZbHhMVXE3RnVYQzdua0F1RVN0UHlrZzBWeFFXWko2RHlPU3FUaEk0d083SkprX0lXMjgyWHlnZTB2VWswX3FpVEQ3SjdPZmxfeXNqdy1GMlJDeWd0cVVhVFB0eGNKM05GNzFQemtjOEtOTlp0cUZuUQ?oc=5\" target=\"_blank\">《沪深》A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5%财经新闻Financial News</a>  <font color=\"#6f6f6f\">AASTOCKS.com</font></p>"
-  },
-  {
-    "id": "aihot-20261231-gnews-ashare-713dd6b0",
-    "title": "A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5%",
-    "originalTitle": "《沪深》A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5% - AASTOCKS.com",
-    "summary": "A股三大指数全日上升0.8%至1.7%，全年累计下跌9%至30.5%。三大指数年内均告收跌，当日反弹未能扭转全年跌势。",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlpLaGZ4b3RFWXRGN3lZZmJBQ3J0ckNkcHppZmo0by1jV1FBQV81QnF2YV8xUDdOZGl1SC1HZElSVWs1Y2VFV095RGVoUWt5aEtkYTY0OVdHYUh2ZTExaXgwVTdOdFdiQjJqMkZNNnMxNmNid0t3YTFQUDBTN3RkZTJmaHo?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-31T07:27:00.000Z",
-    "fetchedAt": "2027-01-01T00:15:15.166Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "A股",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "三大指数",
-      "行情播报",
-      "年度总结"
-    ],
-    "context": "年度收官行情数据，集中反映A股全年整体表现，是回顾市场走势的直观参考。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlpLaGZ4b3RFWXRGN3lZZmJBQ3J0ckNkcHppZmo0by1jV1FBQV81QnF2YV8xUDdOZGl1SC1HZElSVWs1Y2VFV095RGVoUWt5aEtkYTY0OVdHYUh2ZTExaXgwVTdOdFdiQjJqMkZNNnMxNmNid0t3YTFQUDBTN3RkZTJmaHo?oc=5\" target=\"_blank\">《沪深》A股三大指数全日升0.8%至1.7% 全年累跌9%至30.5%</a>  <font color=\"#6f6f6f\">AASTOCKS.com</font></p>"
-  },
-  {
-    "id": "x-hot-20261231-2138535654006898721",
-    "title": "路透快讯：中国国有投资机构表态将出手协助稳定股市",
-    "originalTitle": "China state investment firms pledge to help stabilise stock market https://t.co/ULyCEfVWAC",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社快讯称，中国多家国有投资机构公开表态，将采取行动协助维护国内股票市场稳定。在年底收官节点释放稳市信号，有助于托底市场预期并稳定权重板块情绪。",
-    "url": "https://x.com/Reuters/status/2138535654006898721",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:20:06.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 84,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "宏观政策",
-      "中国市场"
-    ],
-    "region": [
-      "中国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "中国股市",
-      "国家队",
-      "稳市",
-      "路透"
-    ],
-    "context": "国有投资机构在跨年时点明确释放维稳信号，通常对 A 股与港股大盘权重股的流动性与风险偏好有直接托举作用。",
-    "contentHtml": "<p>路透社突发快讯报道，中国国有投资机构承诺将出手协助稳定股票市场。</p>\n<p>在 2026 年最后一个交易日节点释放明确的「稳市」表态，市场普遍关注后续增持规模与重点托底方向对开年行情的影响。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 15:20（北京时间）</p>\n<p>China state investment firms pledge to help stabilise stock market https://t.co/ULyCEfVWAC</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138535654006898721\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138535654006898721</a> ｜ 互动数据：15 赞 / 0 转发 / 1 书签 / 24902 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138534760326774900",
-    "title": "Addy Osmani 分享 Agent 验证闭环经验：每漏一个 Bug 都要沉淀成防复发规则",
-    "originalTitle": "This is a good post on helping agents verify their work.",
-    "author": "@addyosmani (Addy Osmani)",
-    "summary": "谷歌工程负责人 Addy Osmani 指出，让 AI 编程智能体自己验证工作时，每次人工复核发现漏网 Bug，都应追问为何自带测试没拦住，并把原因固化为属性测试、Lint 规则或验证步骤。这条经验在过去一年里持续有效，因为每一层新增校验都会让后续所有智能体受益。",
-    "url": "https://x.com/addyosmani/status/2138534760326774900",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:16:33.000Z",
-    "fetchedAt": "2026-12-31T08:01:12.503Z",
-    "score": 91,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "AI编程",
-      "智能体",
-      "工程实践"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Agent",
-      "AI编程",
-      "工程实践",
-      "AddyOsmani"
-    ],
-    "context": "随着 AI 编码工具进入大规模生产环境，如何搭建持续进化的自动化验证闭环已成为工程团队提效控风险的核心抓手。",
-    "contentHtml": "<p>Addy Osmani 分享了一条关于 AI 智能体工作流验证的实战经验：当你在人工审核阶段发现漏网 Bug 时，不要只让 Agent 把问题改掉就完事，还要接着追问它为什么自己的测试没能提前抓住这个漏洞——是压根没跑起来，还是测试用例本身也有问题。</p>\n<p>把排查出来的盲区直接转成属性测试、Lint 规则，或者写进 Agent 的固定验证步骤，就能防止同类错误反复出现。他也提醒，校验层本身同样需要人工把关，不能假设自动化验证万无一失，但每补齐一层校验都会为后续所有 Agent 带来复利。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@addyosmani（Addy Osmani） · 2026-12-31 15:16（北京时间）</p>\n<p>This is a good post on helping agents verify their work.<br><br>Another tip is your verification loop should improve whenever a bug slips through. <br><br>If you run into a bug while reviewing, ask the agent to fix it and then ask why the bug wasn't detected by the agent's own tests. Perhaps it never ran the app or maybe the bug was in the agent's test case as well as in the code. Convert this insight into a property test, lint rule or add an explicit step to the agent's verify skill, so that the next time it encounters a similar issue, it can prevent it. <br><br>Keep humans reviewing the verification layers too. Don't assume they are perfect.<br><br>One piece of advice that hasn't expired since a year ago is to find a way for your agent to check its work. I think this is because this is a compounding piece of advice - each validation mechanism you add helps future agents.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/addyosmani/status/2138534760326774900\" target=\"_blank\" rel=\"noopener\">https://x.com/addyosmani/status/2138534760326774900</a> ｜ 互动数据：278 赞 / 0 转发 / 506 书签 / 24532 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138532968498880905",
-    "title": "GitHub 开源工具 Spec Kit 突破 15.77 万 Star：规范驱动开发成独立开发者 AI 编程新范式",
-    "originalTitle": "今天发现 GitHub 官方开源的一套 AI 软件开发工具，叫 Spec Kit，目前已经斩获 15.77 万 Star，MIT 开源，支持商业使用。",
-    "author": "@EeAkkzdtv (薛猫)",
-    "summary": "中文社区热传 GitHub 官方 MIT 开源的 AI 开发工作流工具 Spec Kit，Star 数已达 15.77 万。它通过「规范→需求→澄清→方案→任务→实现→验收」七阶段结构化文档管理上下文，兼容 Claude Code、Codex、Gemini CLI 和 GitHub Copilot，帮助独立开发者减少 AI 写代码反复返工的问题。",
-    "url": "https://x.com/EeAkkzdtv/status/2138532968498880905",
-    "source": "X",
-    "publishedAt": "2026-12-31T07:09:26.000Z",
-    "fetchedAt": "2026-12-31T09:06:54.366Z",
-    "score": 81,
-    "tier": "T2",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "AI编程",
-      "开源项目",
-      "独立开发",
-      "工作流"
-    ],
-    "region": [
-      "全球",
-      "中文",
-      "工程与开源"
-    ],
-    "tags": [
-      "X热帖",
-      "GitHub",
-      "Spec Kit",
-      "AI编程",
-      "独立开发"
-    ],
-    "context": "当 AI 写代码成本大幅下降后，如何用结构化需求与验收规范约束多 Agent 协作，正成为独立开发者和小团队提升交付质量的关键。",
-    "contentHtml": "<p>博主 @EeAkkzdtv 拆解了 GitHub 官方开源的 Spec Kit（MIT 协议、已获 15.77 万 Star），指出多数人用 AI 写软件「几小时写完、修 Bug 一周」的根源在于直接口头下需求、缺少前置规范。</p>\n<p>Spec Kit 将流程拆为 Constitution、Specify、Clarify、Plan、Tasks、Implement、Converge 七个阶段，每步沉淀结构化文档，方便在 Claude Code、Codex、Gemini CLI 与 GitHub Copilot 间无缝切换；作者同时提醒，规范驱动不能替代生产环境的测试与安全审查。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@EeAkkzdtv（薛猫） · 2026-12-31 15:09（北京时间）</p>\n<p>为什么很多人用 AI 开发一个软件，只需要几个小时，但修复这个软件的 Bug，却需要整整一个星期？🧐<br><br>因为绝大多数人使用 AI 编程的方式，本身就存在问题。<br><br>今天发现 GitHub 官方开源的一套 AI 软件开发工具，叫 Spec Kit，目前已经斩获 15.77 万 Star，MIT 开源，支持商业使用。<br><br>特别适合想通过 AI 编程接单、开发独立产品、做出海 SaaS 的普通人。<br><br>举个例子，假如你想开发一个电商管理系统。<br><br>按照传统的 AI 编程方式，你可能直接告诉 Claude Code：<br><br>「帮我开发一个电商后台，要有商品管理、库存管理、订单管理和数据分析功能。」<br><br>AI 马上开始写代码。<br><br>但它并不知道库存什么时候更新、订单如何退款、不同员工拥有什么权限，也不知道哪些功能应该优先开发。<br><br>最后只能边写边改，反复返工。<br><br>而 GitHub 的 Spec Kit 提供了一套「规范驱动开发」（Spec-Driven Development）的工作流。<br><br>整个开发过程被拆解为几个阶段👇<br><br>▪️ Constitution：建立项目开发规范<br>▪️ Specify：明确产品需求与验收标准<br>▪️ Clarify：澄清模糊需求<br>▪️ Plan：制定技术实现方案<br>▪️ Tasks：拆解具体开发任务<br>▪️ Implement：按照计划执行开发<br>▪️ Converge：检查实现与规范是否一致<br><br>最有意思的是，每个阶段都会生成相应的结构化文档，为后续开发提供上下文。<br><br>即使更换编程 Agent，也可以利用已有文档继续推进项目，而不必完全依赖之前的聊天记录。<br><br>目前支持 Claude Code、Codex、Gemini CLI、GitHub Copilot 等多种编程工具。<br><br>对于独立开发者来说，有不少值得探索的场景：<br><br>▪️ 低成本开发商业软件<br>▪️ 标准化 AI 编程接单流程<br>▪️ 一个人开发和维护多个 SaaS 产品<br>▪️ 为传统企业定制内部管理系统<br>▪️ 开发微信小程序和跨境电商工具<br>▪️ 多个编程 Agent 协同开发项目<br><br>核心代码采用 MIT 开源协议，免费使用，支持商用。<br><br>不会配置的，直接把项目链接丢给你的 Agent，附上这段提示词：<br><br>「仔细阅读 Spec Kit 官方文档，结合我的现有项目，帮我建立一套规范驱动的 AI 开发工作流，将需求分析、架构设计、任务拆解、代码编写、测试验收标准化。每个关键阶段经过我的确认后，再进入下一阶段。」<br><br>🔗 GitHub：<br>https://t.co/FCjArKlYTK<br><br>🔗 官方文档：<br>https://t.co/04j7HovvoW<br><br>当然，这套工具不能保证 AI 写出的代码没有 Bug，生产环境仍然需要测试和安全审查。<br><br>我觉得未来普通人学习 AI 编程，不一定要先成为一名优秀的程序员，但一定要学会如何成为一名合格的产品经理。<br><br>当写代码的成本越来越低，想清楚自己究竟要做什么，反而越来越值钱。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/EeAkkzdtv/status/2138532968498880905\" target=\"_blank\" rel=\"noopener\">https://x.com/EeAkkzdtv/status/2138532968498880905</a> ｜ 互动数据：8 赞 / 2 转发 / 10 书签 / 544 浏览</p>"
   }
 ]
