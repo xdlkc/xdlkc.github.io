@@ -15,6 +15,9 @@ source_name: "Dario Amodei"
 original_url: https://www.darioamodei.com/essay/the-adolescence-of-technology
 original_title: "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI"
 canonical_original: true
+audio: /uploads/dario-amodei-the-adolescence-of-technology/audio.mp3
+audio_mode: podcast
+audio_duration: "07:56"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Dario Amodei｜来源：Dario Amodei（2026-01）｜原文：<https://www.darioamodei.com/essay/the-adolescence-of-technology>
