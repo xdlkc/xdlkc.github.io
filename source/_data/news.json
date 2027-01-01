@@ -1,5 +1,268 @@
 [
   {
+    "id": "x-hot-20270101-2138949817686696135",
+    "title": "跨链桥 Relay Protocol 突发安全事件全链暂停，币安钱包拉黑涉事合约并提醒撤销授权",
+    "originalTitle": "[Security Advisory] Relay Protocol Security Incident",
+    "author": "@BinanceWallet (Binance Wallet)",
+    "summary": "币安钱包发布安全公告称，第三方跨链桥 Relay Protocol 今日发生安全事件，目前已暂停所有支持链上的服务且尚无恢复时间表。币安钱包已第一时间下线 Relay 路由并拉黑涉事合约，经核查受损资金位于 Relay 托管合约，暂未发现币安钱包跨链桥用户资产受损，同时建议曾授权用户及时撤销相关权限。",
+    "url": "https://x.com/BinanceWallet/status/2138949817686696135",
+    "source": "X",
+    "publishedAt": "2027-01-01T10:45:50.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密安全",
+      "跨链桥",
+      "DeFi风控"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Relay Protocol",
+      "币安钱包",
+      "跨链桥安全"
+    ],
+    "context": "跨链桥托管合约仍是链上黑客高频攻击目标，事件发生后及时取消历史合约授权是常规止损动作。",
+    "contentHtml": "<p>币安钱包针对第三方跨链桥 Relay Protocol 今日发生的安全事件发布紧急提醒：目前 Relay 官方已暂停全链服务，恢复时间待定，币安钱包也已同步切断该路由并将涉事合约列入黑名单，阻止新增授权。</p>\n<p>根据币安钱包排查结果，本次被盗资金集中在 Relay 自身托管合约，未波及通过币安钱包跨链桥发起交易的用户资产。不过出于风控考虑，官方仍提醒此前交互并授权过该协议的用户前往「授权管理」及时取消相关合约授权。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BinanceWallet（Binance Wallet） · 2027-01-01 18:45（北京时间）</p>\n<p>[Security Advisory] Relay Protocol Security Incident</p>\n<p>A security incident involving third-party cross-chain bridge service Relay Protocol occurred today.</p>\n<p>🔸 According to Relay Protocol's official statement, Relay services across all supported chains have been suspended, with no confirmed timeline for resumption. Binance Wallet's cross-chain bridge service promptly suspended the route provided by Relay. We have also blacklisted the affected contracts, preventing Binance Wallet users from granting new approvals to them.</p>\n<p>Following our investigation, the funds lost in this incident were held in Relay's custodial contracts. We have not identified any asset losses among users using Binance Wallet's cross-chain bridge service. Binance Wallet will continue to monitor the situation closely.</p>\n<p>⚠️ As a security precaution, if you have previously granted approvals to the above protocol, please go to Binance Wallet → Approval Management to review and revoke any relevant approvals.</p>\n<p>For cross-chain bridges officially announced as Binance partners, our $1 Million Cross-Chain Bridge Protection Program provides an additional layer of protection for users in the event of a security incident, while we work to ensure that third parties fulfill their responsibilities.</p>\n<p>Learn more 👇<br>https://t.co/66tziFWW3Z</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BinanceWallet/status/2138949817686696135\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BinanceWallet/status/2138949817686696135</a> ｜ 互动数据：赞 34 · 转发 0 · 收藏 2 · 回复 7 · 浏览 20467</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138948832776049075",
+    "title": "开发者实测 Grok 5 零引擎生成开放世界宝可梦游戏：单文件 9.7MB 内置物理与化学交互",
+    "originalTitle": "Grok 5 built me an open-world Pokémon game ,",
+    "author": "@chetaslua (Chetaslua)",
+    "summary": "开发者 Chetaslua 分享了用 Grok 5 制作的开放世界宝可梦游戏实测，整个项目打包为单个 9.7MB 的 HTML 文件，未依赖 Three.js、C++ 或任何现成游戏引擎，而是由模型写出自定义渲染器，并实现水灭火、湿润街道导电等真实物理与化学逻辑。",
+    "url": "https://x.com/chetaslua/status/2138948832776049075",
+    "source": "X",
+    "publishedAt": "2027-01-01T10:41:56.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI应用与Agent",
+      "代码生成"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "游戏开发",
+      "代码生成"
+    ],
+    "context": "前沿大模型在单文件复杂交互应用与自研渲染管线上的端到端生成能力正快速突破。",
+    "contentHtml": "<p>开发者 Chetaslua 放出 Grok 5 的实测案例：在仅有限测试的情况下，Grok 5 直接生成了一款可运行的开放世界宝可梦游戏，作者直言这是第一个让他觉得马斯克「反而说保守了」的模型。</p>\n<p>从披露的技术细节看，这款游戏没有调用 Three.js 或传统游戏引擎，而是单靠一个 9.7MB 的纯 HTML 文件与自研渲染器跑通，且内置了水能灭火、潮湿路面会导电等基础物理与化学交互，仅背景音乐由 Higgsfield 生成。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@chetaslua（Chetaslua） · 2027-01-01 18:41（北京时间）</p>\n<p>Grok 5 built me an open-world Pokémon game ,</p>\n<p>With limited testing i can say this model is first model i think @elonmusk undersold lol , this is so good </p>\n<p>&gt; one 9.7 MB html file , no game engine<br>&gt; with real physics , chemistry and logic =water puts out fire , wet streets conduct electricity<br>&gt; no threejs , or c++ it is custom renderer<br>&gt; only music is from Higgsfield</p>\n<p>A great start of year , I will test its cyber capability once I get access directly</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/chetaslua/status/2138948832776049075\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/chetaslua/status/2138948832776049075</a> ｜ 互动数据：赞 69 · 转发 0 · 收藏 8 · 回复 17 · 浏览 2225</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138946327522214270",
+    "title": "波场 TRON 上线 JustGas 能量服务：免质押购买能量，USDT 转账成本直降 80%",
+    "originalTitle": "【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！",
+    "author": "@justinsuntron (H.E. Justin Sun 👨‍🚀 🌞)",
+    "summary": "波场 TRON 正式上线 2027 年首个新服务 JustGas，主打免质押即买即用的能量供应。官方称波场上转一笔 USDT 直接燃烧 TRX 约需 6.5 个，通过 JustGas 买能量仅需约 1.3 个 TRX，能量单价由 36 sun 下调至 20 sun，转账成本降幅达 80%。",
+    "url": "https://x.com/justinsuntron/status/2138946327522214270",
+    "source": "X",
+    "publishedAt": "2027-01-01T10:31:58.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "稳定币",
+      "链上基建",
+      "加密支付"
+    ],
+    "region": [
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "波场",
+      "TRON",
+      "USDT",
+      "JustGas"
+    ],
+    "context": "稳定币转账费率竞争加剧，波场通过官方直营能量池进一步压低 USDT 结算门槛。",
+    "contentHtml": "<p>波场官方宣布上线全新能量服务 JustGas，针对高频 USDT 链上转账成本痛点给出直接降价方案：能量单价从 36 sun 下调至 20 sun，单笔 USDT 转账消耗可从直接烧币的约 6.5 TRX 压到约 1.3 TRX，降幅约 80%。</p>\n<p>该服务不需要用户提前质押 TRX，支持即买即用，官方披露当前能量池供应超过 18 亿，意在巩固波场在稳定币日常结算通道中的费率优势。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@justinsuntron（H.E. Justin Sun 👨‍🚀 🌞） · 2027-01-01 18:31（北京时间）</p>\n<p>【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！</p>\n<p>官方网址：https://t.co/v5dTNyQXvf</p>\n<p>在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！</p>\n<p>能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。</p>\n<p>这是波场新年的第一项惠民服务。走过路过，不要错过。</p>\n<p>转 USDT，先上 JustGas。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/justinsuntron/status/2138946327522214270\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/justinsuntron/status/2138946327522214270</a> ｜ 互动数据：赞 25 · 转发 0 · 收藏 2 · 回复 14 · 浏览 14151</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138945854614491258",
+    "title": "路透社：受益于 AI 热潮拉动，韩国全年出口创半个多世纪以来最佳表现",
+    "originalTitle": "South Korea exports post best year in more than half a century on AI boom https://t.co/ZSthk1fhL3",
+    "author": "@Reuters (Reuters)",
+    "summary": "据路透社报道，在人工智能需求持续爆发的带动下，韩国全年出口录得 50 多年来的最佳成绩。以高带宽内存（HBM）和服务器芯片为代表的半导体出口成为核心增长引擎。",
+    "url": "https://x.com/Reuters/status/2138945854614491258",
+    "source": "X",
+    "publishedAt": "2027-01-01T10:30:06.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "AI基础设施",
+      "宏观经济",
+      "半导体"
+    ],
+    "region": [
+      "韩国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "路透社",
+      "韩国出口",
+      "AI算力"
+    ],
+    "context": "韩国出口数据是全球科技与半导体周期的重要风向标，AI 需求对亚洲硬件出口的拉动仍在延续。",
+    "contentHtml": "<p>路透社快讯显示，受全球 AI 基础设施建设与算力需求拉动，韩国全年出口创下半个多世纪以来最好表现。</p>\n<p>作为全球存储芯片与半导体供应链的核心出口国，韩国外贸数据一直被视作科技周期的先行指标，这一新高直接印证了 AI 硬件资本开支的景气度。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2027-01-01 18:30（北京时间）</p>\n<p>South Korea exports post best year in more than half a century on AI boom https://t.co/ZSthk1fhL3</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138945854614491258\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Reuters/status/2138945854614491258</a> ｜ 互动数据：赞 8 · 转发 0 · 收藏 3 · 回复 2 · 浏览 19731</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138944068302377077",
+    "title": "香港加密税务合规落地：1 月 1 日起强制交易所向税务部门共享用户交易数据",
+    "originalTitle": "🇭🇰Hong Kong Exchanges to Start Sharing User Data with Tax Authorities.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 报道，自 2027 年 1 月 1 日起，香港正式要求加密货币交易平台向税务机关共享用户的交易数据，标志着香港加密资产税收监管与信息披露进入实质执行阶段。",
+    "url": "https://x.com/BSCNews/status/2138944068302377077",
+    "source": "X",
+    "publishedAt": "2027-01-01T10:23:00.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密监管",
+      "税务合规",
+      "香港市场"
+    ],
+    "region": [
+      "中国香港",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "香港",
+      "加密税务",
+      "合规监管"
+    ],
+    "context": "2027 年开年多地加密监管新规集中生效，涉税数据自动交换正成为主流金融中心标配。",
+    "contentHtml": "<p>据 BSCN 快讯，香港自 2027 年 1 月 1 日起正式启动加密平台涉税数据报送要求，当地交易所须向税务部门共享用户的交易记录。</p>\n<p>随着全球加密资产报告框架（CARF）在主要金融中心逐步落地，香港此举意味着合规交易所账户的资金与交易流水将全面纳入税务透明体系。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 18:23（北京时间）</p>\n<p>🇭🇰Hong Kong Exchanges to Start Sharing User Data with Tax Authorities.</p>\n<p>Beginning January 1, 2027, Hong Kong will begin forcing crypto platforms to share user transaction data with tax authorities. https://t.co/t6Wn5Zh5q8</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138944068302377077\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138944068302377077</a> ｜ 互动数据：赞 16 · 转发 0 · 收藏 0 · 回复 4 · 浏览 6428</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138941679625511232",
+    "title": "英伟达开源桌面操控智能体 NOCA：三智能体协作并内置 MCP 支持，宣称 OSWorld 满分 1.0",
+    "originalTitle": "Jensen is coming for openAI and Anthropic.",
+    "author": "@thesupermannx (Superman)",
+    "summary": "X 社区热议英伟达开源的计算机操控智能体 NOCA，该项目采用 Planner → Executor → Assessor 三智能体协作架构，运行于安全沙盒虚拟机内，可自主操作桌面、浏览器与终端，支持接入任意大模型及完整 MCP 协议，帖文称其在 OSWorld 评测中取得 1.0 分。",
+    "url": "https://x.com/thesupermannx/status/2138941679625511232",
+    "source": "X",
+    "publishedAt": "2027-01-01T10:13:30.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "开源项目",
+      "AI研究与安全"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "英伟达",
+      "NOCA",
+      "Computer Use",
+      "OSWorld"
+    ],
+    "context": "开源桌面操控智能体正加速补齐沙盒隔离与多智能体校验机制，与闭源厂商展开正面竞争。",
+    "contentHtml": "<p>英伟达开源的桌面操控智能体 NOCA 在 X 上引发关注。它把操作电脑拆成规划（Planner）、执行（Executor）和评估（Assessor）三个协作角色，统一跑在安全沙盒虚拟机里，能够接管桌面界面、浏览器与命令行终端。</p>\n<p>该项目支持自由替换底层模型（OpenAI、Claude 或本地模型）并原生集成 MCP 协议，发帖者称其在 OSWorld 基准上拿到 1.0 满分，被视作开源阵营对闭源 Computer Use 方案的直接正面回应。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thesupermannx（Superman） · 2027-01-01 18:13（北京时间）</p>\n<p>Jensen is coming for openAI and Anthropic.</p>\n<p>Nvidia quietly open sourced a computer use agent that beats everything OpenAI and Anthropic have shipped..</p>\n<p>And it scored 1.0 on OSWorld</p>\n<p>It’s called NOCA, an open-source AI agent that operates your entire computer on autopilot.</p>\n<p>- Controls your desktop, browser &amp; terminal<br>- Runs inside a secure sandboxed VM<br>- Planner → Executor → Assessor (3 agents working together)<br>- Bring any model you want (OpenAI, Claude, local)<br>- Full MCP support baked in</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thesupermannx/status/2138941679625511232\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/thesupermannx/status/2138941679625511232</a> ｜ 互动数据：赞 20 · 转发 3 · 收藏 15 · 回复 5 · 浏览 754</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138936998283157962",
+    "title": "SpaceXAI 工程师 Lauren Tan 开源 Claude Code 自进化记忆系统 Brainmaxxing",
+    "originalTitle": "Holy f*ck, SpaceXAI engineer Lauren Tan, one of the creators of Grok Bot, open-sourced a self-improving memory system for Claude Code..",
+    "author": "@oliviscusAI (Oliver)",
+    "summary": "SpaceXAI 工程师、Grok Bot 联合创作者之一 Lauren Tan 开源了面向 Claude Code 的自进化记忆系统 Brainmaxxing。该系统能够记住用户的每一次纠正、跨会话复用历史经验，并随使用时间持续优化自身技能，直击编程智能体每次重置上下文都要重复交代背景的痛点。",
+    "url": "https://x.com/oliviscusAI/status/2138936998283157962",
+    "source": "X",
+    "publishedAt": "2027-01-01T09:54:54.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI应用与Agent",
+      "开发工具",
+      "开源项目"
+    ],
+    "region": [
+      "美国",
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Brainmaxxing",
+      "Claude Code",
+      "Agent记忆"
+    ],
+    "context": "跨会话持久记忆与自我迭代技能正在成为编程智能体提升真实工程生产力的关键拼图。",
+    "contentHtml": "<p>SpaceXAI 工程师 Lauren Tan 开源了专为 Claude Code 设计的记忆系统 Brainmaxxing，短时间内在 AI 开发者圈子收获高收藏率。</p>\n<p>它的核心思路是让编程智能体不再「每次新会话都失忆」：自动记录用户给过的纠正、从历史对话里沉淀经验，并逐步改进自身的技能库，减少开发者每天反复重复项目规范和偏好的时间损耗。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@oliviscusAI（Oliver） · 2027-01-01 17:54（北京时间）</p>\n<p>Holy f*ck, SpaceXAI engineer Lauren Tan, one of the creators of Grok Bot, open-sourced a self-improving memory system for Claude Code..</p>\n<p>it's called Brainmaxxing.</p>\n<p>• remembers your corrections<br>• learns from previous sessions<br>• improves its own skills over time</p>\n<p>send this to your AI agent and stop explaining the same thing every morning.</p>\n<p>RIP context resets.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/oliviscusAI/status/2138936998283157962\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/oliviscusAI/status/2138936998283157962</a> ｜ 互动数据：赞 21 · 转发 3 · 收藏 24 · 回复 10 · 浏览 1289</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138935759193382975",
+    "title": "1 月美股与港股关键日历整理：Anthropic 两批解禁、1/8 非农叠智谱解禁及美联储议息",
+    "originalTitle": "1 月炒美股，这 5 个日子先存好，都是北京时间：",
+    "author": "@MarketsAndAI789 (Sayo Alpha)",
+    "summary": "财经博主 Sayo Alpha 整理了 2027 年 1 月（北京时间）五大高波动节点：1 月 5 日与 19 日 Anthropic 将分别迎来最多 3.03 亿股与 3.53 亿股解禁；1 月 8 日晚公布美国非农且同日港股智谱解禁；1 月 13 日公布 CPI，1 月 18 日美股休市，1 月 28 日凌晨美联储公布利率决议。",
+    "url": "https://x.com/MarketsAndAI789/status/2138935759193382975",
+    "source": "X",
+    "publishedAt": "2027-01-01T09:49:59.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股",
+      "港股",
+      "宏观数据"
+    ],
+    "region": [
+      "美国",
+      "中国香港",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "美股日历",
+      "智谱",
+      "Anthropic",
+      "美联储"
+    ],
+    "context": "开年首月叠加明星 AI 公司解禁与非农、CPI、美联储议息三大宏观节点，科技股短期波动易放大。",
+    "contentHtml": "<p>进入 2027 年 1 月，美股与港股 AI 板块迎来密集宏观数据与解禁窗口。博主 Sayo Alpha 汇总了五个需要重点留意的北京时间节点：1 月 5 日和 19 日 Anthropic 均有超 3 亿股规模解禁；1 月 8 日 21:30 公布美国非农数据的同一天，港股上市的智谱也将迎来解禁。</p>\n<p>此外，1 月 13 日 21:30 的美国 CPI 数据将直接影响市场对美联储月底利率走向的定价，1 月 18 日美股休市，1 月 28 日凌晨 3 点美联储将公布最新利率决议，前两周流动性与波动风险集中，提示投资者控制开年仓位节奏。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MarketsAndAI789（Sayo Alpha） · 2027-01-01 17:49（北京时间）</p>\n<p>1 月炒美股，这 5 个日子先存好，都是北京时间：</p>\n<p>1. 1/5 周二：Anthropic 解禁，最多 3.03 亿股能卖。1/19 还有一批，3.53 亿股。</p>\n<p>2. 1/8 周五 21:30：非农。同一天，港股的智谱也解禁。</p>\n<p>3. 1/13 周三 21:30：CPI，美联储月底还加不加息，先看它。</p>\n<p>4. 1/18 周一：美股休市，别傻等开盘。</p>\n<p>5. 1/28 周四凌晨 3 点：美联储公布利率。</p>\n<p>前两周全是雷，别周一一开盘就把子弹打光啊！！</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MarketsAndAI789/status/2138935759193382975\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/MarketsAndAI789/status/2138935759193382975</a> ｜ 互动数据：赞 4 · 转发 0 · 收藏 1 · 回复 2 · 浏览 419</p>"
+  },
+  {
     "id": "aihot-20270101-eastmoney-724-cec9d3cb",
     "title": "加沙地带多地遭以军袭击 造成15人死亡",
     "summary": "当地时间1月1日，据巴勒斯坦方面消息，以军自当天黎明以来对加沙地带多地发动袭击，截至目前已造成15人死亡。",
@@ -225,6 +488,38 @@
     "context": "知识产权试点优势单位认定是北京市层面的官方评价机制，此次扩容反映经开区创新主体知识产权工作持续推进。"
   },
   {
+    "id": "x-hot-20270101-2138925670977683810",
+    "title": "独立开发者分享自研游戏引擎画质迭代心法：先打磨局部室内微观细节再外扩全局",
+    "originalTitle": "Best way to improve the engine is to focus on micro areas and details and then expand to the whole game. Adding micro details, noise, wear, and improving materials’ light interactions to everything th",
+    "author": "@Dimillian (Thomas Ricouard)",
+    "summary": "知名独立开发者 Thomas Ricouard（@Dimillian）分享自研游戏引擎的视觉提升思路：与其一开始大范围铺场景，不如先死磕室内局部区域，集中打磨微观细节、噪点、表面磨损以及材质与光线的交互，待质感过关后再向整个游戏世界扩展。",
+    "url": "https://x.com/Dimillian/status/2138925670977683810",
+    "source": "X",
+    "publishedAt": "2027-01-01T09:09:53.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "图形渲染",
+      "独立开发",
+      "游戏引擎"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "游戏引擎",
+      "3D渲染",
+      "独立开发"
+    ],
+    "context": "小样本局部标杆先行是独立开发者与小团队攻克高质感 3D 渲染工程的常见高效路径。",
+    "contentHtml": "<p>独立开发者 Thomas Ricouard（@Dimillian）在展示自研游戏引擎进展时，给出了一条高收藏率的实操经验：提升引擎画面质感最有效的方法，不是一上来铺大地图，而是先聚焦极小的室内局部区域。</p>\n<p>通过把微小几何细节、表面噪点、使用磨损以及各类材质的光照反射先做到接近真实，再将这套标准与管线复制到整个场景，能大幅降低个人或小团队做 3D 渲染迭代的返工成本。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Dimillian（Thomas Ricouard） · 2027-01-01 17:09（北京时间）</p>\n<p>Best way to improve the engine is to focus on micro areas and details and then expand to the whole game. Adding micro details, noise, wear, and improving materials’ light interactions to everything that's inside the house first. https://t.co/lDOwNQ5QU8</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Dimillian/status/2138925670977683810\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Dimillian/status/2138925670977683810</a> ｜ 互动数据：赞 49 · 转发 0 · 收藏 28 · 回复 9 · 浏览 2376</p>"
+  },
+  {
     "id": "aihot-20270101-eastmoney-724-1dc6c24d",
     "title": "美国情报部门未认定古巴有能威胁美国的导弹",
     "summary": "美国情报部门日前表示，未认定古巴拥有能威胁美国的导弹。这一结论再次令美国政府对古巴动武的理由站不住脚。",
@@ -255,6 +550,39 @@
       "情报"
     ],
     "context": "美古紧张局势下，情报结论与官方动武口径相悖，后续走向值得关注。"
+  },
+  {
+    "id": "x-hot-20270101-2138925514157125701",
+    "title": "8GB 显存本地跑 964GB 视频模型 MAGI-2：开源方案通过 2bit 量化与 MoE 剪枝减重 91%",
+    "originalTitle": "🔥 仅需8GB显存，就能在本地运行原本高达964GB的AI视频生成模型MAGI-2了！",
+    "author": "@AISuperDomain (AI超元域)",
+    "summary": "开发者 JonathanColetti 发布开源方案 MAGI-2-ComfyUI-Turbo，结合 QTIP 2bit 量化与免重训 MoE 专家剪枝（移除 25% 专家网络），把原版 964GB 的 AI 视频模型 MAGI-2 压缩至 87GB，体积缩小 91%。借助 SSD 动态加载权重，最低 8GB NVIDIA 显卡配 32GB 内存即可在 ComfyUI 中生成音画同步视频。",
+    "url": "https://x.com/AISuperDomain/status/2138925514157125701",
+    "source": "X",
+    "publishedAt": "2027-01-01T09:09:16.000Z",
+    "fetchedAt": "2027-01-01T10:58:17.772Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "视频生成",
+      "开源项目",
+      "模型压缩"
+    ],
+    "region": [
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "MAGI-2",
+      "ComfyUI",
+      "2bit量化",
+      "AI视频生成"
+    ],
+    "context": "极致量化与 MoE 剪枝结合 SSD 权重流式加载，正让超大规模视频生成模型加速下沉到消费级桌面显卡。",
+    "contentHtml": "<p>开源社区放出 MAGI-2-ComfyUI-Turbo 方案，把原本需要庞大显存集群、体积高达 964GB 的视频生成模型 MAGI-2，直接拉进了消费级显卡的可用门槛。</p>\n<p>作者采用 QTIP 2bit 量化叠加 MoE 专家剪枝（裁掉 25% 专家且无需重新训练），将模型体积压缩到 87GB（缩小 91%），并配合高速 SSD 动态加载权重。实测在最低 8GB NVIDIA 显卡、32GB 内存和 115GB 可用 SSD 空间的配置下，生成一段 5 秒、640×352 分辨率的音画同步视频耗时约 5 到 9 分钟，虽有轻微语音准确率折损，但大幅降低了本地视频生成实验门槛。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@AISuperDomain（AI超元域） · 2027-01-01 17:09（北京时间）</p>\n<p>🔥 仅需8GB显存，就能在本地运行原本高达964GB的AI视频生成模型MAGI-2了！</p>\n<p>开发者JonathanColetti发布了MAGI-2-ComfyUI-Turbo，通过QTIP 2bit量化和MoE专家剪枝技术，移除25%的专家网络，无需重新训练，就将模型压缩至87GB，体积缩小了91%！</p>\n<p>最低硬件配置：</p>\n<p>- 8GB NVIDIA显卡<br>- 32GB内存<br>- 115GB高速SSD可用空间</p>\n<p>通过SSD动态加载模型权重，支持在ComfyUI中生成音画同步的视频。</p>\n<p>根据实测，生成一段5秒、640×352分辨率的视频仅需5～9分钟。</p>\n<p>虽然语音准确率略有下降，但这个方案确实大幅降低了普通玩家本地部署MAGI-2的门槛！</p>\n<p>项目地址👇<br>https://t.co/1muwHKGIKP</p>\n<p>#MAGI2 #ComfyUI #AI视频生成 #本地部署</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/AISuperDomain/status/2138925514157125701\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/AISuperDomain/status/2138925514157125701</a> ｜ 互动数据：赞 6 · 转发 0 · 收藏 3 · 回复 1 · 浏览 722</p>"
   },
   {
     "id": "x-hot-20270101-2138923891561222176",
@@ -16210,335 +16538,5 @@
     "context": "AGOA是美国对非洲国家的免税贸易安排，两国被移出将影响其对美出口的关税待遇。",
     "contentHtml": "<p>　　美国总统唐纳德·特朗普正在剥夺卢旺达和南非两国在《非洲增长与机遇法案》（AGOA）下享有的免税待遇。</p><p>　　这项决定在白宫周三晚间发布的一份公告中进行了详细说明。此前，由于华盛顿与这两国的关系恶化，美方已于上个月初步宣布了这一决定。</p><p>　　当时，美国贸易代表贾米森·格里尔指责两国“从事了不符合《非洲增长与机遇法案》资格标准的做法”。</p><p>　　格里尔表示：“这些令人担忧且普遍存在的做法包括但不限于破坏美国贸易和投资、对美国国家安全构成威胁的壁垒。”</p><p>　　特朗普在公告中表示，撤销决定将于周五正式生效。</p><p>　　自第一任期以来，特朗普曾多次对南非提出不实指控，称其纵容针对白人阿非利卡（Afrikaner）农民的种族灭绝，并抨击旨在缓解种族隔离制度所造成不平等的《黑人经济振兴法案》。至于卢旺达，美卢关系则因卢旺达介入刚果民主共和国冲突而陷入紧张。</p><p>　　《非洲增长与机遇法案》允许1800多种产品免关税进入美国这一全球最大经济体，自2000年实施以来，一直有助于促进美国与该地区的贸易。</p><p>　　根据美国国际贸易委员会的数据，作为《非洲增长与机遇法案》的最大受益国，南非去年在该协定下向美国出口了价值16.3亿美元的商品，而卢旺达的出口额为148万美元。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：王永生 </p>",
     "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-74d868c0",
-    "title": "网传腾讯“陆军”向“海军”开炮？已有混元相关论文撤稿",
-    "originalTitle": "网传腾讯“陆军”向“海军”开炮？已有相关论文撤稿",
-    "summary": "网络平台近期出现多个帖子，质疑腾讯青云奖学金得主、犀牛鸟基金资助者或腾讯混元作者的论文数据真实性，已有论文在受质疑后撤稿。另有用户称拟用AI扫描混元近两年引进人才所发论文是否存在造假，认为AI对随机数造假非常灵敏。",
-    "url": "https://finance.eastmoney.com/a/202612313969056690.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T04:48:02.000Z",
-    "fetchedAt": "2026-12-31T04:50:20.154Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "公司动态",
-      "国内快讯",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "腾讯",
-      "混元",
-      "论文撤稿",
-      "学术争议"
-    ],
-    "context": "事件指向腾讯混元相关论文的学术诚信争议，目前质疑内容源自网络帖子，撤稿为记者核实到的事实。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-9e2b2700",
-    "title": "现货白银日内大涨4%，现报42.11美元/盎司",
-    "originalTitle": "现货白银日内大涨4%",
-    "summary": "现货白银日内大涨4%，现报42.11美元/盎司。",
-    "url": "https://finance.eastmoney.com/a/202612313969057124.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T04:46:59.000Z",
-    "fetchedAt": "2026-12-31T04:50:20.154Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "商品市场",
-      "宏观与市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "白银",
-      "贵金属",
-      "现货市场",
-      "大宗商品"
-    ],
-    "context": "白银单日涨超4%属明显日内波动，贵金属价格短线动向值得关注。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-cbbaaa9b",
-    "title": "永泰能源将尽快注销已回购全部股份",
-    "originalTitle": "永泰能源：将尽快注销已回购全部股份",
-    "summary": "永泰能源12月31日午间公告，股份回购已完成，实际回购2.28亿股，成交总金额3亿元，回购股份将全部用于注销以减少注册资本，公司将尽快完成注销。公司同时表示生产经营稳定，随着资产负债、经营业务和现金流改善，规划持续回购股份，积极推动股价回归合理水平。",
-    "url": "https://finance.eastmoney.com/a/202612313969057257.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T04:46:00.000Z",
-    "fetchedAt": "2026-12-31T04:50:20.154Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "公司公告",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "永泰能源",
-      "股份回购",
-      "回购注销"
-    ],
-    "context": "回购股份注销可减少注册资本，公司明确规划持续回购以推动股价回归合理水平。"
-  },
-  {
-    "id": "aihot-20261231-wscn-global-8c90dd92",
-    "title": "腾讯发布新年全员信：所有核心业务站上AI前线，开启新一轮创业",
-    "author": "叶桢",
-    "summary": "腾讯发布新年全员信，宣布所有核心业务将站上AI前线，开启新一轮创业。全员信将AI定位为公司各核心业务共同的前线方向，并以此定调新一轮创业周期。",
-    "url": "https://wallstreetcn.com/articles/3789296",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-31T04:45:51.000Z",
-    "fetchedAt": "2026-12-31T04:50:20.154Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "公司动态",
-      "AI战略",
-      "科技巨头",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "腾讯",
-      "AI战略",
-      "全员信",
-      "新年定调"
-    ],
-    "context": "新年全员信通常承担定调全年战略的作用，此次腾讯将AI列为所有核心业务的共同前线，体现其战略优先级。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-4d6de7fb",
-    "title": "Anthropic首席执行官：必须大幅提升防护能力 明年1月将加大安全投入",
-    "summary": "Anthropic首席执行官达里奥·阿莫代伊12月30日在社媒平台发文称，公司虽成功抵御了本周发生的攻击，但能否抵御攻击往往存在很大运气成分，安全防护能力必须大幅提升。他表示Anthropic计划明年1月进一步加大对安全工作的投入。",
-    "url": "https://finance.eastmoney.com/a/202612313969056875.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T04:45:05.000Z",
-    "fetchedAt": "2026-12-31T04:50:20.154Z",
-    "score": 66,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "网络安全",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Anthropic",
-      "AI安全",
-      "网络安全",
-      "达里奥·阿莫代伊"
-    ],
-    "context": "头部AI公司高管公开承认防御攻击存在运气成分并承诺加码安全投入，反映AI行业安全压力上升。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-8a1a31f4",
-    "title": "中国政企合作投资基金原董事长周成跃受贿、滥用职权案一审宣判：获刑十二年",
-    "originalTitle": "中国政企合作投资基金股份有限公司原董事长周成跃受贿、国有公司人员滥用职权案一审宣判",
-    "summary": "北京市第一中级人民法院12月31日一审公开宣判，中国政企合作投资基金股份有限公司原董事长周成跃犯受贿罪、国有公司人员滥用职权罪，被判处有期徒刑十二年，并处罚金人民币一百万元。其受贿犯罪所得依法予以没收，上缴国库。",
-    "url": "https://finance.eastmoney.com/a/202612313969055876.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T04:38:33.000Z",
-    "fetchedAt": "2026-12-31T04:50:20.154Z",
-    "score": 74,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国内快讯",
-      "政策与监管",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "反腐",
-      "司法判决",
-      "国企",
-      "周成跃"
-    ],
-    "context": "国企投资基金原董事长腐败案一审落地，刑期、罚金与违法所得处置结果均已明确。"
-  },
-  {
-    "id": "aihot-20261231-gnews-hkstock-edde6d12",
-    "title": "港股2026年收官：恒指全年跌11%，科指跌36%，中远海能劲升逾95%",
-    "originalTitle": "港股2026收官：年内恒指跌11%，科指跌36%，中远海能劲升逾95% 港美股资讯 - 华盛通",
-    "summary": "2026年港股收官，恒生指数全年下跌11%，恒生科技指数大跌36%，中远海能逆势劲升逾95%。科指跌幅显著大于恒指，科技板块全年表现明显落后于大盘，中远海能成为年内表现最强的个股之一。",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkdDVkM01jbmVyRWY1QW9rbW04MTJVOFlOZXR1YjZIY1BNd3FsbzBkaENDYW1KOGpEQWlLUVhvRUN0Q3VhNmRNeWh0SFNQVV9kb1B6UlBJQU9odXNObXpyRWxB?oc=5",
-    "source": "Google News · 港股动态",
-    "publishedAt": "2026-12-31T04:33:00.000Z",
-    "fetchedAt": "2026-12-31T11:50:37.062Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "市场行情",
-      "年度盘点",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "港股",
-      "恒生指数",
-      "恒生科技指数",
-      "中远海能"
-    ],
-    "context": "年度收官盘点集中呈现港股全年走势与个股极端分化，是回顾2026年市场格局的关键参照。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkdDVkM01jbmVyRWY1QW9rbW04MTJVOFlOZXR1YjZIY1BNd3FsbzBkaENDYW1KOGpEQWlLUVhvRUN0Q3VhNmRNeWh0SFNQVV9kb1B6UlBJQU9odXNObXpyRWxB?oc=5\" target=\"_blank\">港股2026收官：年内恒指跌11%，科指跌36%，中远海能劲升逾95% 港美股资讯</a>  <font color=\"#6f6f6f\">华盛通</font></p>"
-  },
-  {
-    "id": "x-hot-20261231-2138493269567058144",
-    "title": "美国国家安全局（NSA）发声敦促加快向抗量子加密迁移，点名 P-256 与 Ed25519",
-    "originalTitle": "BREAKING: 🇺🇸 US NSA issues new statement urging faster shift to quantum-resistant encryption.",
-    "author": "@CryptooIndia (Crypto India)",
-    "summary": "美国国家安全局（NSA）发布最新声明，呼吁各界加快向抗量子加密算法迁移，并明确点名 P-256、Ed25519 和 Diffie-Hellman 等目前广泛使用的传统加密方案存在长期风险。",
-    "url": "https://x.com/CryptooIndia/status/2138493269567058144",
-    "source": "X",
-    "publishedAt": "2026-12-31T04:31:41.000Z",
-    "fetchedAt": "2026-12-31T05:03:24.551Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "政策监管",
-      "宏观"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "NSA",
-      "抗量子加密",
-      "网络安全",
-      "密码学"
-    ],
-    "context": "量子计算进展让底层公钥体系升级从学术讨论走向监管施压，金融、云厂商与公链生态的协议迁移路线图正加速提上日程。",
-    "contentHtml": "<p>据 Crypto India（@CryptooIndia）援引消息，美国国家安全局（NSA）发布新声明，敦促基础设施与科技行业加快向抗量子密码（PQC）迁移。</p>\n<p>警告明确点名了当前互联网与区块链领域广泛采用的 P-256、Ed25519 以及 Diffie-Hellman 等传统加密算法，呼吁尽早过渡到抗量子替代方案。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@CryptooIndia（Crypto India） · 2026-12-31 12:31（北京时间）</p>\n<p>BREAKING: 🇺🇸 US NSA issues new statement urging faster shift to quantum-resistant encryption.<br><br>The warning specifically flags widely used cryptography like P-256, Ed25519 and Diffie-Hellman, urging a faster shift to quantum-resistant alternatives. https://t.co/Mlpa6fugoo</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/CryptooIndia/status/2138493269567058144\" target=\"_blank\" rel=\"noopener\">https://x.com/CryptooIndia/status/2138493269567058144</a> ｜ 互动数据：19 赞 / 0 转发 / 2 书签 / 3550 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138493207973376212",
-    "title": "开发者实测 Claude Opus 跑定时任务时，拒绝保存任何调侃 Anthropic 或 Dario 的段子",
-    "originalTitle": "i have a daily job that analyses our slack for running jokes we can use in our marketing videos",
-    "author": "@thdxr (dax)",
-    "summary": "知名开发者 dax 分享称，他跑了一个每天自动分析团队 Slack 聊天记录、挑出内部梗用于营销视频的定时任务。结果发现用 Claude Opus 执行该提示词时，模型会主动拒存所有调侃 Anthropic 或其 CEO Dario Amodei 的玩笑。",
-    "url": "https://x.com/thdxr/status/2138493207973376212",
-    "source": "X",
-    "publishedAt": "2026-12-31T04:31:26.000Z",
-    "fetchedAt": "2026-12-31T05:03:24.551Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "AI应用与Agent",
-      "行业动态"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Anthropic",
-      "Claude Opus",
-      "模型对齐",
-      "开发者"
-    ],
-    "context": "当越来越多团队把大模型接入自动化工作流，模型在品牌敏感词和自我审查上的隐性偏好正直接影响真实业务产出。",
-    "contentHtml": "<p>开发者 dax（@thdxr）在 X 分享了一则颇具戏剧性的实测：他搭了个每日自动任务，专门扫描团队 Slack 里的内部梗图和段子，留作后续营销视频素材。</p>\n<p>跑完后他检查输出才发现，Claude Opus 竟然把所有调侃 Anthropic 或 CEO Dario Amodei 的玩笑全过滤掉了，拒绝存入记录，引发开发者圈子对模型“自我保护”与对齐边界的热议。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thdxr（dax） · 2026-12-31 12:31（北京时间）</p>\n<p>i have a daily job that analyses our slack for running jokes we can use in our marketing videos<br><br>ran this prompt it turns out opus was refusing to store any jokes about dario or anthropic https://t.co/CpYA9Z8DRF https://t.co/RCHzsKtjQw</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thdxr/status/2138493207973376212\" target=\"_blank\" rel=\"noopener\">https://x.com/thdxr/status/2138493207973376212</a> ｜ 互动数据：232 赞 / 0 转发 / 30 书签 / 6826 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138492955077873888",
-    "title": "路透：受利率走高拖累，黄金恐录得 2013 年以来最差年度表现",
-    "originalTitle": "Gold heads for worst year since 2013 as rate hikes dim its shine https://t.co/JUNW9yPCiW",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社发布年终市场快讯称，在利率持续走高的压制下，国际金价走势承压，预计将录得自 2013 年以来最糟糕的年度表现。",
-    "url": "https://x.com/Reuters/status/2138492955077873888",
-    "source": "X",
-    "publishedAt": "2026-12-31T04:30:26.000Z",
-    "fetchedAt": "2026-12-31T05:03:24.551Z",
-    "score": 83,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "市场行情",
-      "海外市场"
-    ],
-    "region": [
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "黄金",
-      "大宗商品",
-      "利率",
-      "路透"
-    ],
-    "context": "年终盘点显示高利率环境持续重塑大类资产定价，黄金与风险资产的跷跷板效应值得来年继续跟踪。",
-    "contentHtml": "<p>路透社（@Reuters）在 2026 年最后一个交易日发布大宗商品快讯，指出利率走高压制了无息资产的吸引力，国际黄金正走向自 2013 年以来的最差年度表现。</p>\n<p>在年末资产重估窗口期，利率预期与贵金属走势的分化成为全球宏观交易员关注的焦点之一。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 12:30（北京时间）</p>\n<p>Gold heads for worst year since 2013 as rate hikes dim its shine https://t.co/JUNW9yPCiW</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138492955077873888\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138492955077873888</a> ｜ 互动数据：22 赞 / 0 转发 / 2 书签 / 22605 浏览</p>"
   }
 ]
