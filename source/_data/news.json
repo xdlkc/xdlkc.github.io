@@ -99,6 +99,39 @@
     "context": "年初机构展望密集发布，尾部风险提示可作为投资者审视2027年市场潜在冲击的补充视角。"
   },
   {
+    "id": "x-hot-20270101-2138882129090232717",
+    "title": "开源量化平台 AlphaPilot 走红：美股/A 股/加密数据全免费，保留退市股消除幸存者偏差",
+    "originalTitle": "终于找到一个同时提供美股、A 股和加密货币免费数据的开源量化平台了！",
+    "author": "@_zheergen (爱吃折耳根的Ace)",
+    "summary": "开源量化引擎 AlphaPilot 受到量化研究者关注：免注册、免 API Key 提供 2.29 万只美股及 ETF、7400 只 A 股及 ETF 与 700 个加密货币永续合约行情，覆盖因子研究、LightGBM 建模、回测与实盘。最大亮点是保留了大量退市股票与历史指数成分股，实测显示标普 500 等权回测消除幸存者偏差后年化收益相差 5.5 个百分点。",
+    "url": "https://x.com/_zheergen/status/2138882129090232717",
+    "source": "X",
+    "publishedAt": "2027-01-01T06:16:52.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 83,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "开源生态",
+      "A股与港股",
+      "美股与海外"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "AlphaPilot",
+      "开源量化",
+      "幸存者偏差",
+      "免费金融数据"
+    ],
+    "context": "个人量化研究者最大的门槛往往不是策略代码，而是干净且无幸存者偏差的跨市场历史数据，这类开源底座能大幅降低试错成本。",
+    "contentHtml": "<p>开源量化项目 AlphaPilot 打包了跨市场免费数据库与完整回测引擎，覆盖 2.29 万只美股及 ETF（2016 年起）、7400 只 A 股及 ETF（2015 年起，含财务与两融数据）以及 700 个主流加密永续合约，无需注册或申请 API Key 即可使用。</p>\n<p>项目同时收录标普 500、纳斯达克 100、沪深 300、中证 500、中证 1000 的历史成分股，以及美债收益率等宏观数据，并内置因子研究、LightGBM 机器学习、多空组合回测和实盘接入能力。</p>\n<p>最受量化圈认可的是它完整保留了约 9600 只美股退市标的、390 只 A 股退市标的与 180 个下架永续合约。作者用 2016 年至今标普 500 等权组合做对照：直接用当前成分股回测年化 17.8%，换回真实历史成分股则降至 12.3%，直白揭示了幸存者偏差带来的 5.5% 虚高收益。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@_zheergen（爱吃折耳根的Ace） · 2027-01-01 14:16（北京时间）</p>\n<p>终于找到一个同时提供美股、A 股和加密货币免费数据的开源量化平台了！<br>\n<br>\n覆盖 2.29 万个美股及 ETF、7400 个 A 股及 ETF、700 个加密货币永续合约，无需注册，不需要 API Key！<br>\n<br>\n更难得的是，连已经退市的股票和下架合约的历史数据都保留了。<br>\n<br>\n开源项目 AlphaPilot，一套从金融数据获取、策略研究、机器学习到回测和实盘交易的量化引擎。<br>\n<br>\n以前做量化研究，光是找数据源、清洗历史行情、处理退市股票和复权数据，就要花费大量时间。<br>\n<br>\n这个项目直接把这些数据整理好了，还提供了配套的量化研究工具。<br>\n<br>\n核心亮点：<br>\n<br>\n1️⃣ 美股数据：2016 年以来的日线、小时线、分红拆股、财报及内部人士交易。<br>\n<br>\n2️⃣ A 股数据：2015 年以来的沪深行情、ETF、财务数据及融资融券数据。<br>\n<br>\n3️⃣ 加密货币：支持 Binance、Hyperliquid 行情、资金费率、持仓量及现货成交量。<br>\n<br>\n4️⃣ 历史成分股：支持标普 500、纳斯达克 100、沪深 300、中证 500 和中证 1000。<br>\n<br>\n5️⃣ 宏观数据：提供美债收益率及美国经济数据，支持跨��场研究。<br>\n<br>\n6️⃣ 量化交易：支持因子研究、LightGBM 机器学习、多空组合、策略回测和实盘交易。<br>\n<br>\n我比较看重它保留了约 9600 个美国退市股票及 ETF、390 个中国退市股票及 ETF，以及 180 个已下架永续合约。<br>\n<br>\n作者还做了一个很有意思的实验，同样从 2016 年开始回测标普 500 等权组合：<br>\n<br>\n• 使用现在的成分股，年化收益 17.8%。<br>\n• 使用真实历史成分股，年化收益 12.3%。<br>\n<br>\n仅仅换了一份股票名单，年化收益就相差了 5.5 个百分点，这就是幸存者偏差。<br>\n<br>\n做股票量化、AI 金融研究、多因子选股和加密货币交易的朋友，光是这套免费数据库就非常值得收藏！<br>\n<br>\nGitHub 开源地址：<br>\nhttps://t.co/tSk6NKTV6n</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/_zheergen/status/2138882129090232717\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/_zheergen/status/2138882129090232717</a> ｜ 互动数据：赞 3 · 转发 1 · 收藏 5 · 回复 1 · 浏览 335</p>"
+  },
+  {
     "id": "aihot-20270101-bloomberg-markets-326f821d",
     "title": "华尔街2027年风险展望：从AI乱局到债务危机",
     "originalTitle": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
@@ -199,6 +232,37 @@
       "供应链"
     ],
     "context": "韩国官方对2027年出口形势的研判，为观察全球贸易保护主义与供应链重构提供了参考。"
+  },
+  {
+    "id": "x-hot-20270101-2138881153910104226",
+    "title": "Grok 5 入局打破御三家平衡，开发者热议 AI 订阅新一轮降价加量潮",
+    "originalTitle": "AI 福利时代将再次降临！！！",
+    "author": "@fly3nn (Flynn)",
+    "summary": "中文 AI 博主 Flynn 认为，Grok 5 的强势登场不仅利好 Grok 用户，更有望打破 OpenAI、Anthropic 和 Google 之间原本微妙的竞争平衡。依托 X 的实时信息池与 Grok Bot 个人智能体，四家正面厮杀或倒逼各家推出新一轮降价、加额度和更多订阅权益。",
+    "url": "https://x.com/fly3nn/status/2138881153910104226",
+    "source": "X",
+    "publishedAt": "2027-01-01T06:13:00.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "AI订阅",
+      "行业竞争"
+    ],
+    "context": "模型梯队从「三足鼎立」迈向「四强混战」，终端用户与独立开发者的算力和订阅性价比有望继续提升。",
+    "contentHtml": "<p>随着 Grok 5 跑分逼近一线水平，中文 AI 社区开始讨论这场变局对普通付费用户的实际利好。</p>\n<p>作者指出，过去 OpenAI 靠高频重置 Codex 额度、Anthropic 靠编码体验、Google 靠全家桶生态，三家已形成某种默契平衡；如今 Grok 5 叠加 X 实时数据池与 Grok Bot 个人智能体入场，等于直接掀了桌子。</p>\n<p>如果正式开放后的实测体验能兑现当前口碑，四大厂商为了留住付费用户，大概率会重新打响额度、价格和订阅权益战。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fly3nn（Flynn） · 2027-01-01 14:13（北京时间）</p>\n<p>AI 福利时代将再次降临！！！<br>\n<br>\n我感觉 Grok 5 的出现，真正利好的可能不只是 Grok 用户，而是我们所有玩 AI 的人<br>\n<br>\n之前御三家为了抢用户，可以说是各显神通：<br>\n<br>\nOpenAI 靠疯狂撒额度、动不动就重置，恨不得让我们把 Codex 往死里用<br>\n<br>\nAnthropic 靠 Claude 的硬实力，以及相对稳定的模型体验，让一帮开发者心甘情愿地掏钱<br>\n<br>\nGoogle 靠 Neon 杀回战场，再加上 Gemini、Flow、YouTube 等等地表最强的产品生态，一份订阅恨不得包圆所有需求<br>\n<br>\n打着打着，御三家也逐渐形成了一种微妙的平衡<br>\n<br>\n结果现在老马带着 Grok 5 掀桌子来了😂<br>\n<br>\n而且 xAI 也不是单纯靠模型打天下，它背后还有 x 这个超绝信息池，再加上 Grok Bot 在 Personal Agent 这条赛道上本身也很能打<br>\n<br>\n如果 Grok 5 正式开放后的实际体验能撑住现在的跑分，那御三家恐怕又得重新考虑怎么留住用户了<br>\n<br>\n降价、加额度、开放更强的模型、解锁更多订阅权益。。。<br>\n<br>\n我巴不得这四家打得你死我活，毕竟他们打得越狠，我们手里的订阅就越值钱🌚</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fly3nn/status/2138881153910104226\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/fly3nn/status/2138881153910104226</a> ｜ 互动数据：赞 6 · 转发 0 · 收藏 0 · 回复 10 · 浏览 445</p>"
   },
   {
     "id": "aihot-20270101-sina-finance-558edd46",
@@ -302,6 +366,37 @@
     "author": "环球市场播报"
   },
   {
+    "id": "x-hot-20270101-2138877899226648615",
+    "title": "法国遭网络攻击关闭国家税务网站并暂停驾照申请，总理警告更多政务站点或将下线",
+    "originalTitle": "🚨🇫🇷 UPDATE: France has now shut its tax website and suspended driving-licence applications after cyberattacks, and the prime minister warns more state sites will go dark.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "据 BSCN 援引最新进展报道，法国在遭遇网络攻击后已紧急关闭国家税务网站，并暂停驾照申请服务。法国总理同时发出警告，称后续可能还会有更多政府公共服务网站被迫临时下线。",
+    "url": "https://x.com/BSCNews/status/2138877899226648615",
+    "source": "X",
+    "publishedAt": "2027-01-01T06:00:04.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘与国际",
+      "政策与监管"
+    ],
+    "region": [
+      "欧洲",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "法国",
+      "网络安全",
+      "政务系统"
+    ],
+    "context": "针对国家关键政务基础设施的网络攻击正呈现升级态势，欧洲多国公共服务的抗风险能力面临严峻考验。",
+    "contentHtml": "<p>法国政务系统突发严重网络安全事件。最新消息显示，法国官方已下线国家税务门户网站，并同步暂停全国驾照申请业务。</p>\n<p>法国总理已公开预警，随着应急排查与防御处置推进，未来可能还有更多政府网站被迫暂时关闭，凸显出新年伊始全球关键基础设施面临的网络安全压力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 14:00（北京时间）</p>\n<p>🚨🇫🇷 UPDATE: France has now shut its tax website and suspended driving-licence applications after cyberattacks, and the prime minister warns more state sites will go dark.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138877899226648615\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138877899226648615</a> ｜ 互动数据：赞 61 · 转发 0 · 收藏 4 · 回复 0 · 浏览 5760</p>"
+  },
+  {
     "id": "aihot-20270101-eastmoney-724-fe3ef456",
     "title": "券商1月金股出炉 涉及消费、半导体等领域",
     "summary": "截至发稿，10余家券商公布1月月度投资组合（金股），覆盖消费、工业、半导体等多个领域。据不完全统计，美的集团最受机构青睐，入围4家券商推荐名单；北方华创、中航沈飞、恒立液压各获3家券商推荐。",
@@ -365,6 +460,164 @@
     ],
     "context": "FCC接连放行太空数据中心项目，显示这一新兴算力方向正获美国监管推进，可关注卫星产业链的联动。",
     "contentHtml": "<p>　　美国联邦<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1215\">通信</a></span><span></span>委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0922\">数据中心</a></span><span></span>。此前，该委员会已批准美国太空探索技术公司建设太空<span>数据中心</span>。</p><p>　　据美国媒体报道，美国联邦<span>通信</span>委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。</p><p>　　星云公司已于2025年11月成功发射测试性的“星云-1”卫星，该卫星搭载了<span><a href=\"http://quote.eastmoney.com/unify/r/105.NVDA\">英伟达</a></span><span></span>公司的H100芯片，旨在测试高性能<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0800\">人工智能</a></span><span></span>计算在太空环境中运行的可行性。星云公司网站信息显示，更新型号的“星云-2”和“星云-3”卫星分别计划于2027年和2028年发射，规划中的太空<span>数据中心</span>可能由8.8万颗“星云-3”卫星组成。</p><p>　　投资了星云公司的<span>英伟达</span>公司此前介绍，与许多依赖蒸发式冷却塔、消耗大量淡水的地面数据中心不同，星云公司的太空数据中心可利用太空环境，通过辐射方式高效散热；同时，由于在轨道上可持续获得<span><a href=\"http://quote.eastmoney.com/unify/r/0.000591\">太阳能</a></span><span></span>供电，该数据中心也无需依赖传统的<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1033\">电池</a></span><span></span>或备用电源系统。</p><p>　　美国联邦<span>通信</span>委员会2026年11月25日宣布，批准太空探索技术公司部署由最多100万颗卫星组成的星座，用于搭建太空数据中心。这是美国首次颁发太空数据中心星座项目许可。</p><p>（文章来源：新华社）</p><p><span>文章来源：新华社</span>\n                                        <span>责任编辑：70</span>\n                            </p><p>原标题：美国再次批准太空数据中心项目</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e7%be%8e%e5%9b%bd%e5%86%8d%e6%ac%a1%e6%89%b9%e5%87%86%e5%a4%aa%e7%a9%ba%e6%95%b0%e6%8d%ae%e4%b8%ad%e5%bf%83%e9%a1%b9%e7%9b%ae&amp;systype=3&amp;id=202701013969832064\">举报</a>\n                                    </p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138874778866127073",
+    "title": "知名开发者 Theo 点赞 Capy Captains：当前多线编排 Agent 任务的标杆",
+    "originalTitle": "Capy Captains are current gold standard for orchestrating a lot of threads I won't lie",
+    "author": "@theo (Theo - t3.gg)",
+    "summary": "知名全栈开发者兼技术博主 Theo（t3.gg）发帖称，Capy Captains 是目前同时编排大量并行线程和 Agent 任务的标杆工具。该帖短时间内收获近 400 赞与 127 次收藏，引发开发者社区对多 Agent 并行工作流工具的热议。",
+    "url": "https://x.com/theo/status/2138874778866127073",
+    "source": "X",
+    "publishedAt": "2027-01-01T05:47:40.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "研发效能"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Agent编排",
+      "多线工作流",
+      "开发工具"
+    ],
+    "context": "随着编码与通用 Agent 进入多任务并行阶段，如何低摩擦地调度多个独立线程已成为开发者关注的新焦点。",
+    "contentHtml": "<p>知名开发者 Theo（t3.gg）在 X 上公开推荐 Capy Captains，直言它是目前用来编排大量并行线程的标杆工具。</p>\n<p>这条简短评价在两小时内拿到近 400 赞、127 次收藏和 2.3 万次浏览，反映出开发者群体对「多 Agent 并行调度」的实际痛点——模型本身变强之后，瓶颈正转向如何同时管好十几个并行任务。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@theo（Theo - t3.gg） · 2027-01-01 13:47（北京时间）</p>\n<p>Capy Captains are current gold standard for orchestrating a lot of threads I won't lie</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/theo/status/2138874778866127073\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/theo/status/2138874778866127073</a> ｜ 互动数据：赞 392 · 转发 0 · 收藏 127 · 回复 43 · 浏览 23696</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138874611118878861",
+    "title": "GitHub 5.6 万星开源项目 Shannon 走红：本地 AI 自动化渗透测试，主打「没打穿不报告」",
+    "originalTitle": "用 AI 写代码一天能上线十次，安全测试却一年才做一次？这波缺口真有人拿 AI 补上了",
+    "author": "@LeeHaaaa77 (David)",
+    "summary": "开源工具 Shannon（@keygraph/shannon，GitHub 5.6 万星）登上热榜，定位为运行在本地的 AI 自动化渗透测试黑客。它坚持「No exploit, no report」原则，会读取源码后调用浏览器和命令行真刀真枪验证漏洞，拿出可复现 PoC 才写入报告，支持 BYOK、本地模型及 ChatGPT/Claude 订阅直连。",
+    "url": "https://x.com/LeeHaaaa77/status/2138874611118878861",
+    "source": "X",
+    "publishedAt": "2027-01-01T05:47:00.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "研发效能",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Shannon",
+      "AI安全",
+      "渗透测试",
+      "独立开发"
+    ],
+    "context": "Vibe Coding 让独立开发者和小团队的发版速度成倍提高，自动化、低误报的安全验收工具正成为上线前的刚需。",
+    "contentHtml": "<p>针对 AI 编程时代「一天发十版、安全测一次都难」的痛点，GitHub 5.6 万星开源项目 Shannon 给出了一套本地化 AI 自动化渗透测试方案。</p>\n<p>与动辄输出几百条误报的传统扫描器不同，Shannon 遵循「没打穿就不报告」原则：先读源码梳理数据流与信任边界，再调起浏览器自动化和命令行工具对测试环境执行真实攻击，覆盖注入、XSS、SSRF、认证缺陷与越权访问等 OWASP 高危项，并支持登录态、TOTP 验证码和 CI/CD 集成。</p>\n<p>部署上只需 Docker 与 Node.js 22+，支持自带 API Key、本地 Ollama/vLLM 以及 ChatGPT Plus/Pro 和 Claude Pro/Max 订阅。作者也提醒三大注意事项：提前通过模型厂商的合规安全测试认证、目前暂不支持 Grok、严禁对未授权或生产环境直接开扫。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@LeeHaaaa77（David） · 2027-01-01 13:47（北京时间）</p>\n<p>用 AI 写代码一天能上线十次，安全测试却一年才做一次？这波缺口真有人拿 AI 补上了 🤩<br>\n<br>\n今天 GitHub 热榜上这个叫 Shannon 的开源工具（5.6 万星），干的事挺狠：它不是那种动不动报几百条假警报的扫描器，而是一个直接跑在你本地的「AI 自动化渗透测试黑客」🤖<br>\n<br>\n扒完官方 README，把最值得看的核心点一次拆透：<br>\n<br>\n1. 死规矩：No exploit, no report 🔥<br>\n没真打穿、没拿出可复现的验证证据（PoC），绝不往最终报告里塞。它会先读你应用的源码、画清数据流和信任边界，再调浏览器自动化和命令行工具，真的去打你跑起来的测试环境，专治传统扫描器一堆误报噪音的毛病。<br>\n<br>\n2. 到底能测什么、输出什么 ⚡<br>\n• 重点覆盖 OWASP 高危漏洞：注入、XSS、SSRF、认证缺陷和越权访问<br>\n• 支持带登录态的测试：能配测试账号、登录流程、TOTP 验证码和邮箱验证<br>\n• 断点续跑：扫描中途断了不用从头重来<br>\n• 多格式出报告：自带 PDF、Markdown、JSON 和 SARIF 2.1.0（验证级扫描默认开）<br>\n• 能接 CI/CD：官方有 GitHub Actions 和 GitLab CI/CD 组件，可以直接挂在测试环境上，真打穿漏洞就卡住发版<br>\n<br>\n3. 模型怎么接（居然不用非烧 API）💰<br>\n• 走 BYOK：支持 Anthropic、OpenAI、AWS Bedrock、自定义网关，也支持本地 Ollama、vLLM、LM Studio（接本地模型数据全程不出内网）<br>\n• 支持直接用订阅：最新版已经支持用 ChatGPT Plus/Pro（OpenAI Codex）和 Claude Pro/Max 订阅来跑<br>\n• 源码以只读方式挂载进临时 Docker 容器，官方不中转你的模型流量<br>\n<br>\n4. 本地怎么启动（两步）🛠️<br>\n前提装好 Docker 和 Node.js 22+：<br>\n<br>\n第一步配凭证：<br>\nnpx @keygraph/shannon@latest setup<br>\n<br>\n第二步开跑：<br>\nnpx @keygraph/shannon@latest start -u https://t.co/e4dBKPXAJ1 -r /path/to/your/repo<br>\n<br>\n5. 上手前先避开这 3 个真实坑 ⚠️<br>\n• 先过安全验证：Anthropic 和 OpenAI 对网络安全任务有实时风控，可能扫一半直接打断，按官方提示提前完成合法安全测试验证再跑。<br>\n• 暂时别选 xAI（Grok）：官方 README 明确写了 Grok 近期开始拒答网安测试任务，而且没有验证通道，目前不支持。<br>\n• 红线千万别碰：Shannon 会真的执行漏洞利用，只允许测你自己拥有或拿到明确书面授权的应用，而且别直接往生产环境上轰。<br>\n<br>\n官方仓库：https://t.co/H35qOjMk0Z<br>\n<br>\n感觉以后独立开发者发完 vibe coding 项目，上线前顺手喊一句「帮我跑一遍 Shannon」，马上要成标配了 😎<br>\n<br>\n你们现在写完项目上线前，会做安全测试吗？还是全靠运气裸奔？</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/LeeHaaaa77/status/2138874611118878861\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/LeeHaaaa77/status/2138874611118878861</a> ｜ 互动数据：赞 4 · 转发 0 · 收藏 0 · 回复 5 · 浏览 228</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138872936929042455",
+    "title": "CryptoQuant 展望 2027 加密市场：比特币年内有望触及 9.9 万美元",
+    "originalTitle": "BIG🚨 CryptoQuant said yesterday Bitcoin could reach $99,000 in 2027, double its price near $49,000.",
+    "author": "@bitcoinlfgo (BITCOINLFG®)",
+    "summary": "链上数据机构 CryptoQuant 发布 2027 年展望称，比特币价格有望在年内触及 9.9 万美元，较当前约 4.9 万美元水平翻倍。消息在加密社区迅速传播，成为元旦当日加密板块关注度最高的机构观点之一。",
+    "url": "https://x.com/bitcoinlfgo/status/2138872936929042455",
+    "source": "X",
+    "publishedAt": "2027-01-01T05:40:21.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "美股与海外",
+      "宏观与央行"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "比特币",
+      "CryptoQuant",
+      "加密市场"
+    ],
+    "context": "比特币目前徘徊在 4.9 万美元附近，主流链上研究机构的新年目标价为市场情绪提供了新的锚定点。",
+    "contentHtml": "<p>加密资讯账号 BITCOINLFG 援引链上分析机构 CryptoQuant 昨日发布的预测称，比特币在 2027 年有望上探 9.9 万美元，较目前约 4.9 万美元的价格实现翻倍。</p>\n<p>在新年首日市场交投清淡的背景下，这一看涨目标在 X 加密圈迅速引发关注与讨论，但机构目标价仍高度依赖后续宏观流动性与资金面兑现。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@bitcoinlfgo（BITCOINLFG®） · 2027-01-01 13:40（北京时间）</p>\n<p>BIG🚨 CryptoQuant said yesterday Bitcoin could reach $99,000 in 2027, double its price near $49,000.<br>\n<br>\nBULLISHHH 🔥 https://t.co/SEy0GUiqOS</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/bitcoinlfgo/status/2138872936929042455\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/bitcoinlfgo/status/2138872936929042455</a> ｜ 互动数据：赞 68 · 转发 0 · 收藏 2 · 回复 8 · 浏览 3766</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138871862268772454",
+    "title": "内容创作者热议长文博客困境：如何在「高传播」与「长期沉淀」之间找平衡",
+    "originalTitle": "i want to blog because i want to compose more permanent objects but i feel like nobody reads blogs",
+    "author": "@willdepue (will depue)",
+    "summary": "知名科技创作者 Will Depue 发帖探讨独立写作的现实困境：想通过个人博客沉淀更持久的作品，但现实是普通读者很少点开博客，博客虽能在小众核心圈层传播深远，却难以触达大众。他向社区征集兼顾「易传播」与「可沉淀」的中间形态，收获 144 赞与 56 条深度回复。",
+    "url": "https://x.com/willdepue/status/2138871862268772454",
+    "source": "X",
+    "publishedAt": "2027-01-01T05:36:04.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "开源生态",
+      "研发效能"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "内容生产",
+      "个人博客",
+      "独立创作"
+    ],
+    "context": "在社交媒体信息流主导注意力的当下，独立创作者和一人公司普遍面临「社交短内容易过期、博客长内容难冷启动」的分发难题。",
+    "contentHtml": "<p>科技创作者 Will Depue 在 X 上抛出一个戳中不少写作者和独立开发者的老问题：自己很想写博客来沉淀经得起时间检验的内容，但连自己平时都很少主动去读别人的博客。</p>\n<p>他总结了个人博客的双面性——在大众信息流里几乎没有自然传播，但在高价值的小众圈层却能走得很远，因此想寻找一种介于「社交平台高传播性」和「博客长期沉淀」之间的载体。该帖迅速引发 56 条回复与 23 次收藏，成为内容分发策略的热门讨论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@willdepue（will depue） · 2027-01-01 13:36（北京时间）</p>\n<p>i want to blog because i want to compose more permanent objects but i feel like nobody reads blogs (i dont, it doesn’t get out among general audience, goes far in niche influential audience). i need midpoint of shareability and permanence. thoughts?</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/willdepue/status/2138871862268772454\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/willdepue/status/2138871862268772454</a> ｜ 互动数据：赞 144 · 转发 0 · 收藏 23 · 回复 56 · 浏览 8039</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138870630603010073",
+    "title": "2027 开年四大 AI 实验室动态盘点：隐私风波、Grok 5 亮相与模型失窃",
+    "originalTitle": "2027 has barely started and the AI industry is already a f***ing mess",
+    "author": "@alwayspriyesh (Priy)",
+    "summary": "开发者 Priy 梳理了 2027 年首日四大 AI 实验室的核心风波与进展：Anthropic 因客户端数据采集与静默降智道歉并引发退订潮；OpenAI 承认 Codex 桌面端存在本地代码意外上传漏洞并合并聊天与工作额度；xAI 推出 Grok 5 限量测试版；Google 确认圣诞期间两款 Gemini 模型代码被盗。",
+    "url": "https://x.com/alwayspriyesh/status/2138870630603010073",
+    "source": "X",
+    "publishedAt": "2027-01-01T05:31:11.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI研究与安全"
+    ],
+    "region": [
+      "全球",
+      "英文"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "OpenAI",
+      "Grok 5",
+      "Gemini"
+    ],
+    "context": "新年伊始，前沿模型厂商在能力冲刺的同时，数据隐私与信任成本正成为开发者选型的关键分水岭。",
+    "contentHtml": "<p>2027 年刚开年，四大主流 AI 实验室就集中爆发多起争议与新品消息。作者按厂商逐一梳理了近期影响开发者体验的关键事件。</p>\n<p>隐私与信任端，Anthropic 因桌面与移动端采集设备数据及长期向第三方传输会话标题公开致歉，引发部分用户退订；OpenAI 则承认 Codex 桌面端自 2026 年 6 月起存在本地代码意外上传漏洞，并因合并 Chat 与 Work 额度遭到吐槽。</p>\n<p>模型进展方面，xAI 宣布开启 Grok 5 限量测试，宣称在特斯拉与 SpaceX 内部工程基准上表现领先；Google 的 Gemini 4 Neon 与 Antigravity 仍受编码用户青睐，但官方同时确认圣诞期间有黑客窃取了两款 Gemini 模型的代码。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@alwayspriyesh（Priy） · 2027-01-01 13:31（北京时间）</p>\n<p>2027 has barely started and the AI industry is already a f***ing mess<br>\n<br>\nhow the AI labs are starting the new year:<br>\n<br>\nAnthropic (Claude)<br>\n<br>\n- Got caught secretly collecting device data through its desktop and mobile apps.<br>\n- Admitted to sending private chat, project and artifact titles to a third-party company for over two years.<br>\n- Admitted to silently weakening Claude's responses without informing users.<br>\n- Deliberately limited its public models' capabilities in LLM research.<br>\n- Restricted legitimate research in areas like cryptography and AI development.<br>\n<br>\nTheir CTO, Rahul Patil, has now publicly apologized for their privacy failures.<br>\n<br>\nMeanwhile, users are canceling their Claude subscriptions and switching to alternatives. Once you break that trust, it's not easy to get it back.<br>\n<br>\nOpenAI (ChatGPT)<br>\n<br>\n- A researcher discovered that simply sending &quot;hi&quot; from a local project could trigger the upload of up to 1 MB of private code, potentially including API keys and other secrets.<br>\n- Tibo acknowledged the bug had existed since June 2026, even with analytics disabled.<br>\n- OpenAI says it has disabled the feature and is deleting the unintentionally collected data.<br>\n- Merged Chat and Work usage allowances, making usage limits significantly more frustrating for users like me.<br>\n<br>\nxAI (Grok)<br>\n<br>\n- Finally announced Grok 5.<br>\n- Currently in limited beta testing.<br>\n- Early feedback looks promising.<br>\n- Elon claims it's outperforming frontier models on some internal Tesla and SpaceX engineering benchmarks.<br>\n<br>\nI'm genuinely hoping Grok 5 lives up to the hype. We desperately need another competitive frontier model.<br>\n<br>\nGoogle (Gemini)<br>\n<br>\n- Gemini 4 Neon is still one of my favorite models for agentic coding.<br>\n- Antigravity keeps getting better.<br>\n- Google confirmed that hackers stole code from two Gemini models over Christmas.<br>\n- Still waiting for their next flagship model.<br>\n<br>\nBetween hidden tracking, private data collection, nerfed models and shrinking usage limits, I never thought trusting an AI company would become harder than choosing an AI model.<br>\n<br>\n2027 is going to be interesting 👀</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/alwayspriyesh/status/2138870630603010073\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/alwayspriyesh/status/2138870630603010073</a> ｜ 互动数据：赞 20 · 转发 0 · 收藏 0 · 回复 13 · 浏览 574</p>"
   },
   {
     "id": "x-hot-20270101-2138868899567509989",
@@ -697,6 +950,38 @@
     "contentHtml": "<p>AI 基础设施从业者 Yuchen Jin 在元旦发帖展望 2027 年的 AI 竞争版图，直言最期待看到「疯狂程度的充分竞争」。</p>\n<p>在他列出的关键玩家中，闭源侧由 Google、OpenAI 和 SpaceXSI 领跑发货速度，开源侧则寄望于 DeepSeek、Kimi、GLM、MiniMax 继续做大开源生态，以及 Nvidia、Thinky、River、Reflection 推出顶级开源权重。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Yuchenj_UW（Yuchen Jin） · 2027-01-01 13:02（北京时间）</p>\n<p>My wish for 2027:<br>\n<br>\nAn absurd amount of competition in AI.<br>\n<br>\nGoogle, OpenAI, SpaceXSI ship like crazy.<br>\nDeepSeek, Kimi, GLM, MiniMax keep OSS thriving.<br>\nThinky, Nvidia, River, Reflection train world-class OSS models.<br>\n<br>\nAnd Databricks wins big.<br>\nHappy New Year, everyone!</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Yuchenj_UW/status/2138863313287368826\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Yuchenj_UW/status/2138863313287368826</a> ｜ 互动数据：赞 76 · 转发 4 · 收藏 8 · 回复 13 · 浏览 3,687</p>"
   },
   {
+    "id": "x-hot-20270101-2138862887284154683",
+    "title": "华尔街日报引述 IMF 专家：中国需走出产能过剩循环，从依赖制造业转向依靠居民消费",
+    "originalTitle": "#年度回顾 #中国洞察 中国实际上已陷入产能过剩的循环，IMF专家提供了一套可能痛苦但紧迫的解决方案：停止依赖制造业，开始依靠民众。",
+    "author": "@ChineseWSJ (华尔街日报中文网)",
+    "summary": "华尔街日报中文网发布年度回顾，引述 IMF 专家观点指出，中国经济已陷入产能过剩循环，并提出一套「可能痛苦但紧迫」的转型方案——降低对制造业扩张的依赖，转向激活居民消费与内需。帖文在中文财经圈引发广泛转发与讨论。",
+    "url": "https://x.com/ChineseWSJ/status/2138862887284154683",
+    "source": "X",
+    "publishedAt": "2027-01-01T05:00:25.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 80,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "政策与监管"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "中国宏观",
+      "IMF",
+      "产能过剩",
+      "内需消费"
+    ],
+    "context": "2027 年开年，外媒与国际机构对中国增长模式转型的讨论依然聚焦于「供给过剩与居民消费不足」的结构性矛盾。",
+    "contentHtml": "<p>华尔街日报中文网在年度回顾栏目中重新推送了一篇聚焦中国经济结构转型的深度报道，核心引述了国际货币基金组织（IMF）专家的判断。</p>\n<p>报道认为，中国当前已陷入制造业产能过剩的循环，若要打破这一局面，需要采取一套短期阵痛明显但十分紧迫的政策转向：减少对制造业投资与出口的惯性依赖，把增长重心真正放到提升居民收入与扩大内需上。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2027-01-01 13:00（北京时间）</p>\n<p>#年度回顾 #中国洞察 中国实际上已陷入产能过剩的循环，IMF专家提供了一套可能痛苦但紧迫的解决方案：停止依赖制造业，开始依靠民众。https://t.co/7SYQJGj9pe</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2138862887284154683\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ChineseWSJ/status/2138862887284154683</a> ｜ 互动数据：赞 42 · 转发 0 · 收藏 13 · 回复 30 · 浏览 11425</p>"
+  },
+  {
     "id": "x-hot-20270101-2138862790828081260",
     "title": "美国加密交易所 24% 预扣税新规元旦生效，未验证纳税人 ID 账户出售资产将被直接扣缴",
     "originalTitle": "🚨🇺🇸 NOW IN EFFECT: US crypto exchanges must withhold 24% of sale proceeds from customers without a verified taxpayer ID, starting today.",
@@ -728,6 +1013,38 @@
     ],
     "context": "24% 备用预扣税正式落地标志着美国加密资产经纪商报税与 KYC/TIN 合规进入强制执行阶段。",
     "contentHtml": "<p>自 2027 年 1 月 1 日起，美国境内加密交易所须对尚未完成纳税人识别号（Taxpayer ID）验证的客户，按卖出所得总额的 24% 实施强制预扣。</p>\n<p>这项新规实质上把加密交易的税务合规拉齐到传统券商标准，对依赖美区合规平台的散户与机构而言，补齐税务身份信息已成为开年必做事项。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 13:00（北京时间）</p>\n<p>🚨🇺🇸 NOW IN EFFECT: US crypto exchanges must withhold 24% of sale proceeds from customers without a verified taxpayer ID, starting today.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138862790828081260\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138862790828081260</a> ｜ 互动数据：赞 60 · 转发 11 · 收藏 7 · 回复 6 · 浏览 7,058</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138861821859889529",
+    "title": "SpaceXSI 发布 Grok 5 测试版：综合分跃升至 60 跻身前三，22 万张 GPU 11 天训成",
+    "originalTitle": "SpaceXのAI部門『SpaceXSI（旧xAI）』が『Grok 5』を発表",
+    "author": "@sxzBST (あーぁ)",
+    "summary": "日文科技博主解读 SpaceXSI（原 xAI）新发布的 Grok 5 测试版：综合评测分从前代 Grok 4.7 的 34 一口气拉升至 60，仅次于 Claude Opus 5.6（65）和 GPT-6.3 Astra（61）并小幅超越 Gemini 4 Neon（59）。模型动用 22 万张英伟达 GPU 仅用 11 天完成预训练，在特斯拉与 SpaceX 工程实战及长时编码任务中多次拿下第一。",
+    "url": "https://x.com/sxzBST/status/2138861821859889529",
+    "source": "X",
+    "publishedAt": "2027-01-01T04:56:11.000Z",
+    "fetchedAt": "2027-01-01T07:00:36.421Z",
+    "score": 84,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI基础设施"
+    ],
+    "region": [
+      "全球",
+      "日文"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "SpaceXSI",
+      "算力集群",
+      "大模型评测"
+    ],
+    "context": "Grok 5 从落后身位直接追入第一梯队，且主打工业现场与长时编程实务能力，显示出超大算力集群带来的迭代提速。",
+    "contentHtml": "<p>SpaceX 旗下 AI 部门 SpaceXSI（原 xAI）发布 Grok 5 测试版，引发海外技术圈高度关注。相比上一代 Grok 4.7 仅 34 分的综合表现，Grok 5 测试版直接跳升至 60 分。</p>\n<p>横向对比来看，Grok 5 已排在 Claude Opus 5.6（65 分）和 GPT-6.3 Astra（61 分）之后的第三位，并小幅超过 Gemini 4 Neon（59 分）。虽然部分高难推理题仍略逊于 Claude 和 GPT，但在特斯拉、SpaceX 的一线工程开发和长时编程任务中拿下多项第一。</p>\n<p>算力投入同样惊人：该版本动用 22 万张英伟达 GPU，仅用 11 天就跑完预训练，释放出从聊天助手转向产业级工程大脑的明确信号。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@sxzBST（あーぁ） · 2027-01-01 12:56（北京时间）</p>\n<p>SpaceXのAI部門『SpaceXSI（旧xAI）』が『Grok 5』を発表。これまでトップ勢から一歩遅れてる印象だったGrokが、一気にOpenAIやAnthropicの背中を捉える位置まで跳ね上がってる。<br>\n<br>\n・前世代『Grok 4.7』の総合スコア34から、今回のベータ版で一気に『60』へ急伸<br>\n・Claude Opus 5.6（65）や GPT-6.3 Astra（61）に次ぐ3番手に入り、Gemini 4 Neon（59）をわずかに上回る水準<br>\n・TeslaやSpaceXの現場開発や長時間コーディング、実務作業系では他社超えの1位を連発<br>\n・NVIDIA製GPU 22万基を使い、わずか11日間で事前学習を終わらせた圧倒的な物量<br>\n<br>\n難問の推論テストではまだClaudeやGPTに譲る項目もあるけど、ロケットや自動運転の『現場で使える実務力』に振り切ってここまで詰めてきたのが不気味すぎる。SNSのチャット相手だったはずのAIが、本気で産業インフラの頭脳を取りに来てるな。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/sxzBST/status/2138861821859889529\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/sxzBST/status/2138861821859889529</a> ｜ 互动数据：赞 9 · 转发 0 · 收藏 2 · 回复 0 · 浏览 2245</p>"
   },
   {
     "id": "x-hot-20270101-2138861593199013978",
@@ -16250,342 +16567,5 @@
     ],
     "context": "不依赖 LLVM 也能在双架构基准与编译速度上全面压制对照编译器，展示了轻量自举工具链和通用底层优化的工程潜力。",
     "contentHtml": "<p>开发者 yetone 公布了 Ichor v0.12.0 的实测战报：该编译器全程不依赖 LLVM、Clang 或 MSVC，实现 100% 纯 .ichor 自举，所有 18 项校验和 bit-exact，35 项 soundness audit 与 256 项 diff_fuzz 全部通过。</p>\n<p>在 Grace 官方 5 轮 ABBA 实测中，Ichor 双架构合计拿下 31/34 项运行胜出：Apple Silicon M6 ARM64 标准库 8/8 全胜（几何均值 0.78×）、代码生成 8/9 胜出；Linux x86-64 代码生成 9/9 全胜（几何均值 0.71×）、冷编译 6/6 全胜（全量自举 2.72 秒），最小静态 ELF64 仅 240 字节（比对照小 23.8 倍）。优化全部来自辛积分融合、AVX2/NEON 寄存器驻留、2MiB THP SwissTable 和双表 SIMD JSON 等通用编译器技术。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@yetone（yetone） · 2026-12-31 08:56（北京时间）</p>\n<p>来交最新战报了：Ichor v0.12.0 正式发布，双架构直接打穿 🔥<br><br>全程 0% LLVM / 0% Clang / 0% MSVC、100% 纯 .ichor 自举，零改动 bench/*.ichor，直接用 Grace 官方 ABBA 脚本（5 轮）实测，18/18 校验和 bit-exact，35/35 soundness audit + 256/256 diff_fuzz 全绿：<br><br>双架构合计 31 / 34 项运行胜出（详情见图）：<br><br>🍎 Apple Silicon M6 ARM64（vs Grace v0.3.9）<br>• Track 1 标准库：0.78× 几何均值，8/8 全胜横扫（base64 0.50×、json 0.56× 且 RSS 低 2.69×、sort 0.89×、heap 0.89×、mapint 0.96×、sha256 0.98×）<br>• Track 2 代码生成：0.79× 几何均值，8/9 胜出（collatz 0.50×、vec_sum 0.56×、sum_proved 0.67×、sieve 0.85×、nbody 0.86× AoS 赢 SoA、mandelbrot 0.92×）<br>• 16/17 项峰值 RSS &lt;= Grace，5/5 单文件冷编译全胜（0.61–0.82×）<br><br>🐧 Linux x86-64 Ryzen 395（vs Grace v0.3.8）<br>• Track 2 代码生成：0.71× 几何均值，9/9 全胜横扫（vec_sum 0.42×、collatz 0.48×、mandelbrot 0.65×、sum_proved 0.74×、spectral_norm 0.75×、nbody 0.76×、sieve 0.82×）<br>• Track 1 标准库：0.90× 几何均值，6/8 胜出（heap 0.64×、base64 0.80×、json 0.90× 且 RSS 低 2.14×、churn 0.92×、mapint 0.93× 带随机防碰撞种子 + 2MiB THP）<br>• Track 3 冷编译：6/6 全胜（含全量自举 2.72s vs 3.05s）<br>• 最小静态 ELF64：240 B vs 5,712 B（小 23.8×）<br><br>全是通用编译器/运行时优化：辛积分 N-Body 融合 + 寄存器驻留 AVX2/NEON、循环作用域冷路径下沉、2MiB 对齐 Linux THP SwissTable、受保护 CTZ 奇偶折叠、16-wide AVX2 Escape、双表 SIMD JSON。<br><br>诚实标注边界：Grace v0.3.9 在 M6 上加了多线程并行自举（513ms vs 单线程 Ichor 1256ms）；Linux x64 sha256/sort 与 macOS tail_lcg 仍有 +0.14ms~+1.5ms 微差。完整数据、基线对比与复现命令：<br>https://t.co/ZMEZwbVK5Y<br>https://t.co/LtKWHyOFY0</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/yetone/status/2138439231605465359\" target=\"_blank\" rel=\"noopener\">https://x.com/yetone/status/2138439231605465359</a> ｜ 互动数据：29 赞 / 0 转发 / 8 书签 / 6443 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138438738711920819",
-    "title": "美股下挫：SpaceX 私用 Anthropic 模型报道加剧 AI 交易疑虑，叠加美联储纪要扰动",
-    "originalTitle": "US stocks tumbled amid growing doubts over the AI trade after a report on SpaceX's covert use of Anthropic AI models, as investors weighed Fed minutes https://t.co/FnChNQRlGh https://t.co/AdT4qf8Jwt",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社快讯称，美股出现明显回落。一方面有关 SpaceX 曾私下使用 Anthropic AI 模型的报道引发市场对 AI 产业链与「AI 交易」逻辑的新一轮疑虑，另一方面投资者正在消化最新公布的美联储会议纪要，风险偏好承压。",
-    "url": "https://x.com/Reuters/status/2138438738711920819",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:55:00.000Z",
-    "fetchedAt": "2026-12-31T02:07:54.047Z",
-    "score": 89,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场动态",
-      "宏观"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文",
-      "财经"
-    ],
-    "tags": [
-      "X热帖",
-      "美股",
-      "美联储纪要",
-      "AI交易",
-      "SpaceX"
-    ],
-    "context": "年底交投清淡之际，AI 龙头叙事分歧叠加美联储偏谨慎的利率路径信号，容易放大科技股短期波动。",
-    "contentHtml": "<p>路透社报道，美股在最新交易时段承压下挫，市场对「AI 交易」的担忧再次升温。</p>\n<p>触发抛压的两大因素同时发酵：一是媒体曝出 SpaceX 此前私下使用 Anthropic AI 模型，引发对头部 AI 阵营真实技术壁垒与竞争关系的疑虑；二是投资者正重新评估美联储会议纪要释放的政策信号。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 08:55（北京时间）</p>\n<p>US stocks tumbled amid growing doubts over the AI trade after a report on SpaceX's covert use of Anthropic AI models, as investors weighed Fed minutes https://t.co/FnChNQRlGh https://t.co/AdT4qf8Jwt</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138438738711920819\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138438738711920819</a> ｜ 互动数据：30 赞 / 0 转发 / 8 书签 / 28853 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138437515262509175",
-    "title": "微软 AI 负责人预测 2027 年将出现重大失控 AI 事件与医疗领域突破",
-    "originalTitle": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 https://t.co/17mibedUNY",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社援引微软 AI 掌门人最新表态称，其预计 2027 年全球既可能出现一起重大的「失控 AI（rogue AI）」安全事件，同时 AI 也将在医疗健康领域带来标志性突破。该快讯在 X 上迅速获得近 6.8 万次浏览。",
-    "url": "https://x.com/Reuters/status/2138437515262509175",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:50:08.000Z",
-    "fetchedAt": "2026-12-31T02:07:54.047Z",
-    "score": 88,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "行业动态",
-      "政策监管"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "微软AI",
-      "AI安全",
-      "2027预测",
-      "医疗AI"
-    ],
-    "context": "Anthropic 与微软高管接连在跨年节点强调 2027 年 AI 安全风险，显示头部大厂正提前为更严格的治理和防失控机制定调。",
-    "contentHtml": "<p>路透社消息，微软 AI 业务负责人对 2027 年作出两极化预测：一方面警告行业可能会遭遇一起重大的「失控 AI」事件，另一方面看好 AI 在医疗领域实现实质性突破。</p>\n<p>随着多 Agent 自动执行与高权限系统普及，AI 安全红线与高价值垂直落地（尤其是生物医药与临床医疗）正成为 2027 年最受关注的两条主线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 08:50（北京时间）</p>\n<p>Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 https://t.co/17mibedUNY</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138437515262509175\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138437515262509175</a> ｜ 互动数据：31 赞 / 0 转发 / 5 书签 / 67493 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138432487420301776",
-    "title": "马斯克称因「数据污染」争议，已在 SpaceX 和特斯拉全面停用 Anthropic 服务",
-    "originalTitle": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute https://t.co/SYt2rW3ZPg",
-    "author": "@Reuters (Reuters)",
-    "summary": "路透社快讯称，埃隆·马斯克表示由于存在「数据污染（tainted data）」争议，他已经切断了 SpaceX 和特斯拉对 Anthropic 服务的接入。此举发生在硅谷头部 AI 实验室围绕模型蒸馏、数据合规与安全边界摩擦升级的背景下。",
-    "url": "https://x.com/Reuters/status/2138432487420301776",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:30:09.000Z",
-    "fetchedAt": "2026-12-31T00:58:14.707Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "公司动态",
-      "行业竞争"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "马斯克",
-      "Anthropic",
-      "SpaceX",
-      "特斯拉"
-    ],
-    "context": "前沿大模型厂商之间的竞争已从技术指标延伸至企业级供应链站队与数据合规博弈。",
-    "contentHtml": "<p>路透社发布快讯称，埃隆·马斯克公开表示，围绕「数据污染（tainted data）」争议，自己已在旗下 SpaceX 和特斯拉全面停用 Anthropic 相关服务。</p>\n<p>近期 xAI 与 Anthropic 在模型训练数据合规与蒸馏问题上的口水战持续升温，如今摩擦已进一步外溢至马斯克旗下核心工业与航天企业的供应商选择。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Reuters（Reuters） · 2026-12-31 08:30（北京时间）</p>\n<p>Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute https://t.co/SYt2rW3ZPg</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Reuters/status/2138432487420301776\" target=\"_blank\" rel=\"noopener\">https://x.com/Reuters/status/2138432487420301776</a> ｜ 互动数据：16 赞 / 0 转发 / 8 书签 / 19146 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138432352967598203",
-    "title": "比特币短线急拉突破 50,000 美元，60 分钟内全网杠杆爆仓 2.3 亿美元",
-    "originalTitle": "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes. https://t.co/ADvipsB5pm",
-    "author": "@KobeissiLetter (The Kobeissi Letter)",
-    "summary": "据 The Kobeissi Letter 披露，比特币短线快速拉升并突破 50,000 美元关口，剧烈波动引发集中强平，过去 60 分钟内全网共有价值 2.3 亿美元的杠杆仓位被清算。年末流动性偏薄叠加关键整数位突破，显著放大了加密市场的短线波动。",
-    "url": "https://x.com/KobeissiLetter/status/2138432352967598203",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:29:37.000Z",
-    "fetchedAt": "2026-12-31T00:58:14.707Z",
-    "score": 93,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "市场波动",
-      "比特币"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "比特币",
-      "BTC",
-      "爆仓",
-      "加密市场"
-    ],
-    "context": "年末假期交投相对清淡时，关键心理价位的突破往往会迅速触发衍生品连环强平，放大日内振幅。",
-    "contentHtml": "<p>财经账号 The Kobeissi Letter 发布快讯称，比特币短线强势拉升，重新站上 50,000 美元整数关口。</p>\n<p>伴随价格快速突破，市场杠杆仓位出现集中踩踏，短短 60 分钟内全网爆仓规模达到 2.3 亿美元，显示跨年时段加密市场高杠杆博弈依旧剧烈。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2026-12-31 08:29（北京时间）</p>\n<p>BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes. https://t.co/ADvipsB5pm</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2138432352967598203\" target=\"_blank\" rel=\"noopener\">https://x.com/KobeissiLetter/status/2138432352967598203</a> ｜ 互动数据：568 赞 / 0 转发 / 14 书签 / 53335 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138429057834647927",
-    "title": "WSJ：美国消费者流行用 AI Agent 给汽车经销商发邮件砍价，CarEdge 推 49.99 美元代砍服务",
-    "originalTitle": "WSJ 报道，越来越多美国人开始用 AI Agent 跟汽车经销商砍价了。",
-    "author": "@MaxForAI (Max For AI)",
-    "summary": "《华尔街日报》报道，越来越多美国买车族开始用 AI Agent 替自己与汽车经销商周旋砍价，一位退休高管让 AI 化名向底特律 5 家起亚经销商发了数十封邮件，成功将混动 SUV 三年租车费砍下 1,000 美元。目前已有 CarEdge 等公司把这门生意做成 49.99 美元/三个月的商业化服务，而汽车经销商软件商也在紧急开发识别 AI 买家的反制工具。",
-    "url": "https://x.com/MaxForAI/status/2138429057834647927",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:16:32.000Z",
-    "fetchedAt": "2026-12-31T00:58:14.707Z",
-    "score": 86,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "AI智能体",
-      "消费应用"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "AI Agent",
-      "砍价",
-      "CarEdge",
-      "WSJ"
-    ],
-    "context": "高摩擦、强信息不对称的线下议价场景，正在成为消费级 AI Agent 最先跑通真实付费价值的落地切口之一。",
-    "contentHtml": "<p>据 Max For AI 摘译的《华尔街日报》报道，用 AI Agent 替自己和汽车销售砍价正在美国消费者中流行起来。一名退休的机器人公司高管让 AI 化名 Marcus Kelley，花几天时间和底特律 5 家起亚经销商往返发了几十封邮件，硬是把一辆混动 SUV 的三年租赁总价砍掉了 1,000 美元。</p>\n<p>这种「不厌其烦追问含税落地价、拒绝被话术带偏去到店试驾」的场景甚至催生了专门的商业服务：CarEdge 收费 49.99 美元，三个月内可用虚拟身份替买家联系无限家经销商砍价并挡掉骚扰电话。面对来势汹汹的 AI 买家，一家服务 3,800 家经销商的软件公司已开始研发专门识别 AI 客户的工具。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-31 08:16（北京时间）</p>\n<p>WSJ 报道，越来越多美国人开始用 AI Agent 跟汽车经销商砍价了。<br><br>一位退休的机器人公司高管，让自己的 AI 化名 Marcus Kelley，花了几天时间，跟底特律的 5 家起亚经销商来回发了几十封邮件，最终把一辆混动 SUV 的三年租赁费用砍下来了 1000 美元。<br><br>美国甚至已经有专门做这个生意的 AI 公司了。。。<br><br>CarEdge 收费 49.99 美元，三个月内可以帮你联系无限数量的经销商，用虚拟身份和联系方式替你砍价，连后续的骚扰电话都帮你省了。<br><br>这些 Agent 深谙汽车销售的各种套路，无论销售怎么邀请它到店试驾，它都坚持要求对方先给出包含税费、加装项目在内的落地价，然后再逐项砍掉不合理的收费。<br><br>今年 8 月，佛罗里达州一家丰田经销商的销售，在被 AI 第五次追问落地价时，忍不住回复道：<br><br>「Marcus，我已经跟你说过了，我们不在电话里或者网上报价。」<br><br>结果第二天，这位销售又主动给 AI 发了封邮件，邀请它去试驾🤣<br><br>目前，一家服务了 3800 家汽车经销商的软件公司，已经开始开发专门识别 AI 客户的工具了。<br><br>我觉得是时候给商家也做个 PA 了。<br><br>买家的 PA 同时跟 100 家经销商砍价，商家的 PA 同时跟 100 个买家说：<br><br>「哥，我刚跟领导吵了一架，这个价格真的只给你一个人。」🤣</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2138429057834647927\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2138429057834647927</a> ｜ 互动数据：12 赞 / 0 转发 / 5 书签 / 1677 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138428461983133856",
-    "title": "OpenAI 团队澄清 GPT-6.3 Astra 并未降智路由：仅用 Luna 处理标题生成等轻量任务",
-    "originalTitle": "Tibo 澄清了，并不是 GPT-6.3 Astra 降智或者路由到 Luna，而是用 Luna 来生成标题和其他一些小任务。类似于 Claude Code 一直用 Haiku 做这些事情。",
-    "author": "@dotey (宝玉)",
-    "summary": "针对社区质疑 GPT-6.3 Astra 疑似暗中降智或被路由至轻量模型 Luna 的讨论，OpenAI 团队成员 Tibo 公开澄清：主力推理并未切换，只是把会话标题生成等少量边缘小任务交给 Luna 处理。博主宝玉指出，这与 Claude Code 一贯用 Haiku 处理辅助小任务的架构思路相同，属于正常工程优化。",
-    "url": "https://x.com/dotey/status/2138428461983133856",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:14:10.000Z",
-    "fetchedAt": "2026-12-31T00:58:14.707Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "大模型",
-      "产品动态"
-    ],
-    "region": [
-      "中国",
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "OpenAI",
-      "GPT-6.3 Astra",
-      "Luna",
-      "宝玉"
-    ],
-    "context": "大小模型协同分工已成为主流 AI 产品的标配架构，但厂商若缺乏透明说明，往往容易在社区引发「暗中降智」误判。",
-    "contentHtml": "<p>针对近期开发者社区关于「GPT-6.3 Astra 是否悄悄降智或路由到了小模型 Luna」的猜测，博主宝玉（@dotey）转述了 OpenAI 团队成员 Tibo 的最新澄清。</p>\n<p>Tibo 明确表示，主模型并没有被降智替换，系统只是调用 Luna 来承担生成对话标题和其他轻量级辅助任务，做法类似于 Claude Code 一直使用 Haiku 处理外围小任务，整体对核心输出质量没有负面影响。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2026-12-31 08:14（北京时间）</p>\n<p>Tibo 澄清了，并不是 GPT-6.3 Astra 降智或者路由到 Luna，而是用 Luna 来生成标题和其他一些小任务。类似于 Claude Code 一直用 Haiku 做这些事情。<br><br>这应该没什么问题。 https://t.co/QGHI5dZeaH</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2138428461983133856\" target=\"_blank\" rel=\"noopener\">https://x.com/dotey/status/2138428461983133856</a> ｜ 互动数据：24 赞 / 0 转发 / 3 书签 / 6117 浏览</p>"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-20f1f63f",
-    "title": "国药科技股份拟出售China Success Enterprises 100%股权",
-    "summary": "国药科技股份（08156）公告，公司作为卖方已于2026年12月30日与郭璇艺女士订立买卖协议，出售China Success Enterprises全部100%股权。买方郭璇艺女士为公司于附属公司层面的关连人士。交易涉及上市公司向关连人士转让子公司全部股权，作价与后续进展有待公告进一步披露。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfynvs0480907.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T00:12:45.000Z",
-    "fetchedAt": "2026-12-31T00:12:57.352Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "港股",
-      "公司动态",
-      "A股",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "国药科技股份",
-      "港股公告",
-      "股权出售",
-      "关连交易"
-    ],
-    "context": "港股上市公司向关连人士出售子公司全部股权，属须披露的关联交易事项。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-e744b19f",
-    "title": "华润燃气附属拟约2.61亿元收购深圳润成100%股权",
-    "summary": "华润燃气（01193）公告，其间接全资附属公司华润燃气投资（中国）有限公司于2026年12月30日与华润股份订立股权转让协议，拟约2.61亿元收购深圳润成100%股权。交易标的与对手方、金额均已在公告中披露。",
-    "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-31/doc-inkfynvs0479719.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T00:11:34.000Z",
-    "fetchedAt": "2026-12-31T00:12:57.352Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国内财经",
-      "港股",
-      "公司公告",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "华润燃气",
-      "股权收购",
-      "港股公告",
-      "深圳润成"
-    ],
-    "context": "港股上市公司常规股权收购公告，披露了交易价格、标的股权与对手方，便于投资者跟踪华润燃气资产收购动向。"
-  },
-  {
-    "id": "x-hot-20261231-2138427057809883621",
-    "title": "欧盟 DAC8 税务新规倒计时：Bitvavo、Bitonic、Bybit 欧洲站明确未报税号将限制提现与交易",
-    "originalTitle": "12月30日，荷兰加密货币交易所 Bitvavo 更新了关于用户税务信息收集的官方说明。",
-    "author": "@giantcutie666 (大漂亮| C Labs)",
-    "summary": "随着欧盟 DAC8 加密税务信息自动交换指令进入 2027 年 1 月 1 日老用户合规截止点，荷兰交易所 Bitvavo、Bitonic 以及 Bybit 欧洲站陆续更新公告：未按期提交税务信息的用户将被限制充值、买卖甚至提现。业内提示，未来税务身份认证将和 KYC 一样成为主流交易所标配，CARF 国际框架也在同步推进。",
-    "url": "https://x.com/giantcutie666/status/2138427057809883621",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:08:35.000Z",
-    "fetchedAt": "2026-12-31T02:07:54.047Z",
-    "score": 86,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密资产",
-      "政策监管",
-      "海外市场"
-    ],
-    "region": [
-      "全球",
-      "中文",
-      "财经"
-    ],
-    "tags": [
-      "X热帖",
-      "欧盟DAC8",
-      "加密税务",
-      "CARF",
-      "合规监管"
-    ],
-    "context": "2027 年起欧美及多国加密交易所全面进入「KYC + 税务身份强制绑定」时代，对跨境持币与合规出入金影响直接。",
-    "contentHtml": "<p>加密观察者大漂亮梳理了欧洲交易所最新合规动态：12 月 30 日荷兰平台 Bitvavo 更新说明，未在期限内补交税务信息的用户将被限制账户功能（含资金提现）；另一家荷兰平台 Bitonic 明确从 2027 年起禁止未报税用户买卖及充提；Bybit 欧洲站也已出台类似限制。</p>\n<p>这轮收紧源自欧盟 DAC8 指令要求：2026 年起新用户开户即报税号，老用户须在 2027 年 1 月 1 日前补齐，超期 60 天平台必须冻结应申报交易。非欧盟税务居民使用全球站暂不受此次欧洲站规则直接波及，但随着更广范围的 CARF 国际税务交换体系落地，税务身份认证正成为加密交易所的新底线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@giantcutie666（大漂亮| C Labs） · 2026-12-31 08:08（北京时间）</p>\n<p>12月30日，荷兰加密货币交易所 Bitvavo 更新了关于用户税务信息收集的官方说明。<br>其中明确提到，如果用户未能在规定期限内提供税务信息，平台将被迫限制其账户功能，包括资金提现。<br>用户仍然拥有账户内的加密资产和欧元，但只有补齐税务信息，才能恢复全部账户功能。<br> <br>另一家荷兰比特币交易平台 Bitonic 的表态更加直接。<br>从2027年开始，未能提供相关税务信息的用户，将无法买卖比特币，也无法进行任何充值和提现操作。<br>甚至，Bitonic还在公告中表示，他们自己也不喜欢这项规定，但法律没有给他们其他选择。<br> <br>与此同时，Bybit 欧洲站也在12月22日更新了相关规定，明确表示，未提供税务信息的用户可能被禁止进行所有加密货币交易。<br> <br>以前，交易所要求用户完成KYC，主要理由是反洗钱、反恐融资、防范金融犯罪。<br>如今，即便你已经完成实名认证，资金来源合法，没有任何违法犯罪记录，甚至炒币亏得一塌糊涂，也可能因为没有提交税务资料而无法提现。<br> <br>早在2023年10月，欧盟就通过了一项名为 DAC8 的行政合作指令，将加密资产正式纳入税务信息自动交换体系。<br>从2026年1月1日开始，相关加密货币服务商需要收集用户的税务身份及交易数据。<br>对于新注册用户，平台需要在开户时收集相关信息。<br>对于此前已经注册的老用户，平台则需要在2027年1月1日前完成相关税务身份声明的收集。<br>为了确保税务部门能够拿到数据，欧盟直接将用户的交易权限与税务信息申报挂钩。<br>DAC8指令附件六第五节规定交易所首次要求用户提供税务信息60天后，如果用户仍然没有提供相关资料，那么交易所必须阻止其进行应申报的交易。<br> <br>那么，中国用户会受到影响吗？<br>这里主要看两个因素，你的税务居民身份，以及为你提供服务的交易所主体。<br>即便你持有中国护照，只要属于欧盟国家的税务居民，同样会被纳入申报范围。<br>即便你不是欧盟税务居民，只要使用欧洲交易平台，也可能被要求提供税务资料。<br>至于使用币安、OKX、Bybit等全球站的非欧洲用户，目前并不会因此被统一限制提现。（交易所“匿名时代”结束！解读币安的CARF公告）<br>欧洲的DAC8背后，还有一套覆盖范围更广的国际税务信息交换体系，也就是我们之前多次提到的CARF。（CARF这个大招一出，香港交易所怕是要必死无疑了~）<br> <br>虽然各国采取的措施不同，但未来，税务身份认证很可能会和今天的KYC一样，成为主流加密货币交易所的标配。<br>各位政府现在也是不装了，以前还打着保护用户的名号，未来在AI的冲击下可能合规机构的资产还不如链上安全。（AI圣诞劫：Coinbase被盗近一亿，全球多家银行被攻击！）<br>但用户资产最大的威胁，可能就来自这些监管：今天可以用没有提供税号作为理由，限制你提币。<br>明天就可以用资金来源不明确、交易行为异常、税务申报存在疑点，甚至其他新出台的监管规定，继续限制你提币。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/giantcutie666/status/2138427057809883621\" target=\"_blank\" rel=\"noopener\">https://x.com/giantcutie666/status/2138427057809883621</a> ｜ 互动数据：7 赞 / 0 转发 / 4 书签 / 6224 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138425887095955686",
-    "title": "时隔两年 OpenAI 硬件副总裁再提自建晶圆厂：把垂直整合做到底",
-    "originalTitle": "时隔2年，OpenAI高层再次表示未来会自建芯片工厂。",
-    "author": "@MaxForAI (Max For AI)",
-    "summary": "12 月 30 日 OpenAI 硬件副总裁 Richard Ho 在接受 Semafor 采访时表示，不排除未来自建芯片晶圆厂的可能，并连用三个「Full」强调要做彻底的垂直整合。此前 OpenAI 已与博通联合设计、台积电代工推出首款推理芯片 Jalapeño，从设计到流片仅用 9 个月。",
-    "url": "https://x.com/MaxForAI/status/2138425887095955686",
-    "source": "X",
-    "publishedAt": "2026-12-31T00:03:56.000Z",
-    "fetchedAt": "2026-12-31T02:07:54.047Z",
-    "score": 87,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "人工智能",
-      "公司动态",
-      "行业动态"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "OpenAI",
-      "自研芯片",
-      "晶圆厂",
-      "Jalapeño"
-    ],
-    "context": "从联合博通流片首款推理芯片到重提自建晶圆厂，OpenAI 正沿着「模型—算力—芯片—制造」链条持续向硬件上游延伸。",
-    "contentHtml": "<p>博主 Max For AI 整理 Semafor 专访指出，OpenAI 硬件副总裁 Richard Ho 于 12 月 30 日公开表示，绝不排除 OpenAI 未来自己建晶圆厂的可能性，并直言要做到「Full Full Full Vertical」式的彻底垂直整合。</p>\n<p>这让人联想到 2024 年初 Sam Altman 提出的大规模建厂设想；不同的是，OpenAI 今年 6 月已经拿出首款自研推理芯片 Jalapeño（与博通联合设计、台积电代工，9 个月完成流片），如今在算力供应链上的野心正进一步向制造端延伸。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2026-12-31 08:03（北京时间）</p>\n<p>时隔2年，OpenAI高层再次表示未来会自建芯片工厂。<br><br>12月30日， @OpenAI  硬件副总裁Richard Ho在接受Semafor采访时，谈到了未来自己建晶圆厂的可能性。<br><br>他的原话是：“当然不会排除这种可能。你懂的，把垂直整合做到底，对吧？”<br><br>这里他一连用了三个Full，Full Full Full Vertical。<br><br>不知道大家还记不记得，2024年初，Sam Altman曾被曝试图筹集高达7万亿美元的资金，用于扩大全球芯片产能和建设AI基础设施，甚至向台积电提出了新建36座晶圆厂的设想。<br><br>当时台积电的高管们觉得这一想法实在是太荒谬了，以至于私下里给Sam Altman起了个外号，叫“播客老哥”（Podcasting Bro）🤣 <br><br>今年6月，OpenAI正式发布了自己的第一款推理芯片Jalapeño，由OpenAI和博通联合设计，台积电负责生产。从设计到流片仅用了9个月。<br><br>如今，OpenAI又开始惦记着自己建厂了。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2138425887095955686\" target=\"_blank\" rel=\"noopener\">https://x.com/MaxForAI/status/2138425887095955686</a> ｜ 互动数据：10 赞 / 0 转发 / 3 书签 / 1681 浏览</p>"
   }
 ]
