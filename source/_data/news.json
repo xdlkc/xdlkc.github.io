@@ -3242,6 +3242,40 @@
     "contentHtml": "<p>社区质疑 ChatGPT/Codex 桌面端在关闭隐私开关后仍上传本地代码变更，OpenAI Codex 负责人 Tibo 查码后承认确实踩了坑：6 月发布的版本中，回合结束后处理 Git Diff 的代码走了独立路径，漏掉了分析开关校验，导致关闭分析时仍会把本地变更发往服务器（但服务端未使用）。</p>\n<p>OpenAI 强调，只要关闭了模型训练开关，服务端就会强制不拿用户数据训练模型；目前团队已关闭该上报功能、部署服务端丢弃逻辑，并承诺全面审计客户端遥测项、公开所有分析采集清单，确保用户能关掉除 Agent 正常运行必需之外的全部数据收集。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thsottiaux（Tibo） · 2027-01-01 02:33（北京时间）</p>\n<p>On https://t.co/zSr65Ut903</p>\n<p>First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.</p>\n<p>Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.</p>\n<p>We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.</p>\n<p>As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thsottiaux/status/2138705110570336332\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/thsottiaux/status/2138705110570336332</a> ｜ 互动数据：赞 9,554 · 转发 0 · 收藏 1,994 · 回复 1,411 · 浏览 1,021,543</p>"
   },
   {
+    "id": "aihot-20261231-kubernetes-blog-a197ddfa",
+    "title": "Kubernetes v1.38：支持上报节点 Drain 排水进度",
+    "originalTitle": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "summary": "Kubernetes v1.38 新增 Alpha 能力，让 kubectl drain 通过 DrainInProgress 与 Drained 两个 Node 生命周期条件上报排水是否进行及是否完成。此前管理员只能依赖命令输出和节点被封锁等间接迹象，其他组件难以判断排水状态。这也是 Specialized Lifecycle Management 工作的下一步，为管理员和生态组件提供更好的节点生命周期管理工具。",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "source": "Kubernetes Blog",
+    "publishedAt": "2026-12-31T18:30:00.000Z",
+    "fetchedAt": "2027-01-01T02:12:58.343Z",
+    "score": 68,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "云原生",
+      "开源生态",
+      "工程实践"
+    ],
+    "region": [
+      "工程与开源",
+      "官方"
+    ],
+    "tags": [
+      "官方",
+      "云原生",
+      "Kubernetes",
+      "kubectl drain",
+      "节点生命周期",
+      "Alpha特性"
+    ],
+    "context": "节点排水此前缺少集群内共享信号，新条件可让控制器与生态组件直接感知 drain 进度与完成状态。",
+    "contentHtml": "<p>When a Kubernetes administrator runs <code>kubectl drain</code> on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but there is no clear signal showing\nwhen the command completes or whether a drain is in fact ongoing. Other components\nwould benefit from knowing whether a Node is currently being drained and whether\nits drain criteria have been met.</p><p>Kubernetes v1.38 adds an alpha capability that lets <code>kubectl drain</code> publish that\ncontext through two well-known <a href=\"https://kubernetes.io/docs/reference/node/node-lifecycle-conditions/\">Node lifecycle conditions</a>:\n<code>DrainInProgress</code> and <code>Drained</code>. This is the next step in\n<a href=\"https://www.kubernetes.dev/resources/keps/5683/\">Specialized Lifecycle Management</a>,\na broader effort to give cluster administrators and ecosystem components better\ntools to manage the Node's lifecycle.</p><p>Kubernetes already exposes several signals about a Node. The <code>Ready</code> condition\nreports whether the Node is healthy and ready to accept Pods. The\n<code>unschedulable</code> field and taints influence scheduling and eviction. Pod state\nshows what is running or terminating.</p><p>Those signals are useful, but they do not directly say that an administrator is\ndraining a Node or that the drain criteria selected by that administrator have\nbeen met. A shared lifecycle signal gives dashboards, maintenance controllers,\nand other automation a way to observe that context without reconstructing it\nfrom several resources.</p><p>Node lifecycle conditions also include conditions for planned maintenance,\nactive maintenance, and <em>graceful node shutdown</em> handling:</p><table><thead><tr><th>Condition</th><th>What it reports</th></tr></thead><tbody><tr><td><code>DrainInProgress</code></td><td>The Node is actively being drained according to the selected drain criteria.</td></tr><tr><td><code>Drained</code></td><td>The selected drain criteria have been met.</td></tr><tr><td><code>MaintenancePlanned</code></td><td>The Node is expected to undergo a change in the future.</td></tr><tr><td><code>MaintenanceInProgress</code></td><td>The Node is actively undergoing maintenance.</td></tr><tr><td><code>GracefulNodeShutdownInProgress</code></td><td>A graceful shutdown is in progress on the Node.</td></tr></tbody></table><h2>How kubectl reports drain progress</h2><p>In the alpha release, drain condition reporting is disabled by default. Enable\nit by setting <code>KUBECTL_DRAIN_NODE_CONDITIONS=true</code>:</p><pre><code><span><span><span># This requires kubectl v1.38 or later.</span>\n</span></span><span><span><span>KUBECTL_DRAIN_NODE_CONDITIONS</span><span>=</span><span>true</span> kubectl drain &lt;node-name&gt;\n</span></span></code></pre><p>When enabled, <code>kubectl</code> updates <code>DrainInProgress</code> and <code>Drained</code> as the drain\noperation progresses:</p><table><thead><tr><th>Event</th><th><code>DrainInProgress</code></th><th><code>Drained</code></th><th>Reason</th></tr></thead><tbody><tr><td><code>kubectl drain</code> starts processing the Node</td><td><code>True</code></td><td><code>False</code></td><td><code>KubectlDrainStarted</code></td></tr><tr><td>The selected drain criteria are met</td><td><code>False</code></td><td><code>True</code></td><td><code>KubectlDrainCompleted</code></td></tr><tr><td>The drain fails or times out</td><td><code>False</code></td><td><code>False</code></td><td><code>KubectlDrainFailed</code></td></tr><tr><td><code>kubectl uncordon</code> clears the observations</td><td><code>False</code></td><td><code>False</code></td><td><code>KubectlUncordoned</code></td></tr></tbody></table><p>For example, after a successful drain, an administrator can inspect the\nconditions with:</p><pre><code><span><span>kubectl get node &lt;node-name&gt; <span>\\\n</span></span></span><span><span><span></span>  -o <span>jsonpath</span><span>=</span><span>'{range .status.conditions[?(@.type==\"DrainInProgress\" || @.type==\"Drained\")]}{.type}={.status} reason={.reason}{\"\\n\"}{end}'</span>\n</span></span></code></pre><p>The result includes both the observed state and the reason that <code>kubectl</code>\nreported it:</p><pre><code><span><span>DrainInProgress=False reason=KubectlDrainCompleted\n</span></span><span><span>Drained=True reason=KubectlDrainCompleted\n</span></span></code></pre><p><code>Drained=True</code> has a deliberately narrow meaning. It means that the criteria\nselected by that particular <code>kubectl drain</code> invocation were met. It does not\nnecessarily mean that the Node has no Pods, that another drain implementation\nwould select the same Pods, or that the Node is ready for termination.</p><h2>Returning a Node to service</h2><p>When maintenance is complete, use <code>kubectl uncordon</code> as usual. To clear the\nconditions that <code>kubectl</code> published, enable the same alpha capability for the\nuncordon command:</p><pre><code><span><span><span># This requires kubectl v1.38 or later.</span>\n</span></span><span><span><span>KUBECTL_DRAIN_NODE_CONDITIONS</span><span>=</span><span>true</span> kubectl uncordon &lt;node-name&gt;\n</span></span></code></pre><p>The uncordon operation sets both drain conditions to <code>False</code> with the\n<code>KubectlUncordoned</code> reason.</p><h2>Permissions and failure handling</h2><p>Publishing conditions uses the Node <code>status</code> subresource. The user running\n<code>kubectl</code> needs <code>patch</code> permission on <code>nodes/status</code>; this is separate from the\npermission to update the Node object itself when cordoning a Node.</p><p>Condition reporting is best effort. If a status update fails, <code>kubectl</code> prints\na warning and preserves the original result of the drain operation. A process\nor host failure can leave a stale <code>DrainInProgress=True</code> condition. An\nauthorized administrator can inspect the condition timestamps and correct or\nclear stale state.</p><p>Programs that use the kubectl drain library do not publish these conditions\nautomatically. A library consumer must configure the drain helper's\n<code>ConditionReporter</code> if it wants to publish lifecycle observations.</p><h2>Building on node lifecycle context</h2><p>This alpha capability makes drain progress observable without requiring every\nconsumer to infer it from cordoning, Pod state, and eviction results. Future\nwork can build on the signal to help controllers and lifecycle automation make\nbetter decisions about Nodes undergoing maintenance or removal.</p><p>The conditions themselves do not prescribe those future behaviors. Keeping\nobservation separate from policy lets administrators and the Kubernetes\ncommunity evaluate how different consumers should use lifecycle context.</p><p>Learn more in the <a href=\"https://kubernetes.io/docs/reference/node/node-lifecycle-conditions/\">Node lifecycle conditions reference\ndocumentation</a> and follow\n<a href=\"https://www.kubernetes.dev/resources/keps/5683/\">KEP-5683: Node Lifecycle Conditions</a>\nfor what's next. To discuss this work, join the\n<a href=\"https://github.com/kubernetes/community/tree/main/wg-node-lifecycle\">Node Lifecycle Working Group</a>.</p>",
+    "author": "By Ryan Hallisey (NVIDIA) |\nThursday, December 31, 2026"
+  },
+  {
     "id": "aihot-20261231-techcrunch-ai-29dbf31d",
     "title": "TechCrunch「AI 墓地」名录：盘点失败的 AI 项目与创业公司",
     "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -16570,37 +16604,5 @@
     "context": "和解金额最高达5亿美元，凸显美国各州监管力量对社交平台未成年人保护问题的持续施压。",
     "contentHtml": "<p><img src=\"https://n.sinaimg.cn/tech/transform/59/w550h309/20261231/0c98-d50bb7c6c1e0a5ed90c3ef8d1a2b80ea.png\" alt=\"Snap联合创始人兼首CEO埃文·斯皮格尔\"><span>Snap联合创始人兼首CEO埃文·斯皮格尔</span></p><p>　　<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html\">Snap</a></span><span></span>同意支付最高5亿美元，作为与一个由各州总检察长组成的联盟就涉及儿童和青少年使用<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html\">Snapchat</a></span><span></span>一案达成的和解的一部分。</p><p>　　根据周三提交的一份文件，根据协议，Snap将向38个州、领地以及华盛顿特区支付总计约3.5亿美元，分八年按年分期支付，但须经各州法院批准。该数字还包括与内华达州就未成年人使用Snapchat达成的另一项“同意判决”中应付的金额。</p><p>　　如果更多州或领地决定加入该和解协议，总金额可能升至5亿美元。该协议将于2月1日生效。根据文件，各州可将和解资金用于青少年心理健康项目、数字健康倡议以及“其他补救目的”。</p><p>　　“今天的协议为青少年引入了更强的保护，为家长提供了更多控制权，”Snap总法律顾问扎卡里·布里尔斯在一份新闻稿中表示。“我们感谢两党总检察长团体与我们合作达成这一协议。我们将继续在新的一年与更多州合作，包括那些有新任总检察长上任的州，将这些保护推广至全国。”</p><p>　　Snap的付款是社交媒体公司就儿童安全问题进行的一系列和解中的最新一起。Meta于8月与一个由各州总检察长组成的联盟就一起具有里程碑意义的案件达成和解，同意支付167亿美元，并扩大应用内保护措施，此前有指控称该公司对其应用造成的儿童心理健康危害作出了虚假陈述。上个月，Snap以保密方式和解了一起以两名青少年指控为中心的案件，他们称该平台具有成瘾性并导致了心理困扰。Meta、YouTube和TikTok在同一诉讼中分别达成和解。</p><p>　　作为最新和解的一部分，Snap将被迫全面改革Snapchat面向青少年用户的许多标志性功能，并为青少年账户纳入额外的隐私保护。青少年用户的聊天记录将保留七天，并可选调整该期限，而目前默认设置是在24小时后删除聊天记录。根据文件，Snapchat还将推出一项设置，将“开发并默认启用自动模糊处理青少年用户通过Chats和Snaps发送或接收的可能包含裸体的照片”。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李桐 </p>",
     "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261230-gnews-usstock-83f88195",
-    "title": "美股芯片股深夜跳水，美光科技直线下跌，中概股多数下跌，小鹏汽车大涨，现货黄金失守3570美元",
-    "originalTitle": "美股芯片股深夜跳水，美光科技直线下跌，中概股多数下跌，小鹏汽车大涨，现货黄金失守3570美元 - 新浪网",
-    "summary": "美股芯片股深夜跳水，美光科技直线下跌，中概股多数下跌，小鹏汽车逆势大涨，现货黄金失守3570美元。芯片股与黄金同走弱，而小鹏汽车表现与多数中概股形成反差。该条为行情汇总，未提及具体涨跌原因。",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42anplSGZXelF6OEk3cVFEZUFqRGVYSk4td0VUQnluajhQLVkya0lHVFlIMGpZSWhWN29ZQ1F5cExJa25vTElNV2VoMGpDX0dCRVpkcEc5RXBaMkdKODY1RjdyNTlsS1FwdVhHNGJaY1pRZw?oc=5",
-    "source": "Google News · 美股市场",
-    "publishedAt": "2026-12-30T16:44:00.000Z",
-    "fetchedAt": "2026-12-30T18:41:28.927Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股",
-      "市场行情",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "美股",
-      "芯片股",
-      "中概股",
-      "现货黄金"
-    ],
-    "context": "多类资产同夜变动，芯片股与黄金走弱、中概股内部分化，是观察美股短线情绪波动的窗口。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE42anplSGZXelF6OEk3cVFEZUFqRGVYSk4td0VUQnluajhQLVkya0lHVFlIMGpZSWhWN29ZQ1F5cExJa25vTElNV2VoMGpDX0dCRVpkcEc5RXBaMkdKODY1RjdyNTlsS1FwdVhHNGJaY1pRZw?oc=5\" target=\"_blank\">美股芯片股深夜跳水，美光科技直线下跌，中概股多数下跌，小鹏汽车大涨，现货黄金失守3570美元</a>  <font color=\"#6f6f6f\">新浪网</font></p>"
   }
 ]
