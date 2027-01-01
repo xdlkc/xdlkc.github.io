@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/0xMovez/status/2137649489036951634
 original_title: "Anthropic 50 Open GitHub Repos for Agent Ensembles"
 canonical_original: true
+audio: /uploads/0xmovez-anthropic-50-open-github-repos-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:39"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Movez (@0xMovez)｜原文：<https://x.com/0xMovez/status/2137649489036951634>（2026-12-28）

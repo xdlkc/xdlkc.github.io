@@ -1,0 +1,20 @@
+{
+  "slug": "0xmovez-anthropic-50-open-github-repos-agents",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2631,
+  "chunks": 1,
+  "duration_ms": 459252,
+  "duration": "07:39",
+  "cache_hash": "0389efdb7f2a3940",
+  "highlights": [
+    "编队优先于单体：文章以每月节省 10 万美元、支撑 10,000+ 智能体协同为收益论据，主张用分层模型编队替代单体包办全链路，但节省额仍需按任务基准实测。",
+    "模型分层路由：RULES 统一预载规则，SKILLS 按需加载技能；OPUS 5.6 负责决策与长任务，SONNET 5.6 并行构建，HAIKU 5.5 持续值守，以模型档位匹配任务复杂度与时延成本。",
+    "编排执行解耦：编排器拆解与验收，Worker 在沙箱并行执行；sandbox-runtime 限制文件与网络，devcontainer-features 固化运行环境，Terraform 将集群配置纳管。",
+    "验证门禁闭环：claude-code-security-review 在 PR 阶段自动拦截，Lean 4 对每步推理做机器验证，scone-bench 评测合约漏洞能力，蜜罐凭据发现智能体越权触碰。",
+    "人类保留发布闸门：oncall-kit 让智能体只排查、由人拍板修复；code-migration-kit 将迁移拆分发并行，claude-constitution 约束行为，生产扩展仍须人工授权兜底。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
