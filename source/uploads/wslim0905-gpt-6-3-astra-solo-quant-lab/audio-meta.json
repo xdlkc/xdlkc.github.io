@@ -1,0 +1,20 @@
+{
+  "slug": "wslim0905-gpt-6-3-astra-solo-quant-lab",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2183,
+  "chunks": 1,
+  "duration_ms": 427284,
+  "duration": "07:07",
+  "cache_hash": "7565781e1c93ed76",
+  "highlights": [
+    "人机协作边界：GPT-6.3 Astra 的角色不是预测明日涨跌，而是串联研究、编码、逻辑检查与结果分析；实际计算交给 Python，交易权限始终由用户掌握。",
+    "数据底座构建：以 Bybit Public API 的 REST 与 WebSocket 采集 K 线、订单簿、成交、资金费率与持仓量；DuckDB 配 Parquet 落盘，并加入重连、去重、时间戳校验和异常处理。",
+    "双轨因子研究：时序路径用 ARIMA、动量与均值回归研究单资产收益，横截面路径用因子排名与多空组合比较资产；OFI、TBI 等候选须验证统计价值，而非追求生成百种策略。",
+    "回测执行解耦：自建回测引擎承接因子研究输出，并连接模拟交易和实时监控；GPT 辅助编写代码、核查逻辑与解释结果，Python 执行计算，使策略验证先于真实下单。",
+    "权限渐进演进：初期仅连接 Bybit 公共接口，不触碰真实账户；后续虽可扩展至模拟交易与实时监控，GPT 仍不直接控制资金，实盘权限必须由用户显式掌握与授予。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

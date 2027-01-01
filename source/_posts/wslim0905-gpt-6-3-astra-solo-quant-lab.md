@@ -15,6 +15,9 @@ original_url: https://x.com/wslim0905/status/2136672181614698702
 original_title: "如何用 GPT-6.3 Astra 搭建单人量化交易实验室"
 canonical_original: true
 cover: /uploads/wslim0905-gpt-6-3-astra-solo-quant-lab/cover.jpg
+audio: /uploads/wslim0905-gpt-6-3-astra-solo-quant-lab/audio.mp3
+audio_mode: podcast
+audio_duration: "07:07"
 ---
 
 > 原作者：阿松阿🇲🇾 (@wslim0905)｜原文：<https://x.com/wslim0905/status/2136672181614698702>（2026-12-26）
