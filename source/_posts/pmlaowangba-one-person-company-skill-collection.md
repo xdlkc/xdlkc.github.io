@@ -15,6 +15,9 @@ original_url: https://x.com/pmlaowangba/status/2136803039872987453
 original_title: "一人公司必备的 skill 合集"
 canonical_original: true
 cover: /uploads/pmlaowangba-one-person-company-skill-collection/cover.jpg
+audio: /uploads/pmlaowangba-one-person-company-skill-collection/audio.mp3
+audio_mode: podcast
+audio_duration: "08:39"
 ---
 
 > 原作者：产品经理老王霸 (@pmlaowangba)｜原文：<https://x.com/pmlaowangba/status/2136803039872987453>（2026-12-26）
