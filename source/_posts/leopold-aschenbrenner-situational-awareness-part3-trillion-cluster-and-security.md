@@ -17,6 +17,9 @@ original_url: https://situational-awareness.ai/racing-to-the-trillion-dollar-clu
 original_title: "IIIa. Racing to the Trillion-Dollar Cluster & IIIb. Lock Down the Labs: Security for AGI"
 canonical_original: true
 cover: /uploads/leopold-aschenbrenner-situational-awareness-part3-trillion-cluster-and-security/sa-3a-trillion-dollar-cluster.png
+audio: /uploads/leopold-aschenbrenner-situational-awareness-part3-trillion-cluster-and-security/audio.mp3
+audio_mode: podcast
+audio_duration: "07:20"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Leopold Aschenbrenner｜来源：Situational Awareness（2024-06）｜原文：<https://situational-awareness.ai/racing-to-the-trillion-dollar-cluster/>

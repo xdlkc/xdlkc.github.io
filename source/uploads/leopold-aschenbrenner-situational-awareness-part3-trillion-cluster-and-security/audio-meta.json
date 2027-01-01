@@ -1,0 +1,20 @@
+{
+  "slug": "leopold-aschenbrenner-situational-awareness-part3-trillion-cluster-and-security",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2151,
+  "chunks": 1,
+  "duration_ms": 439812,
+  "duration": "07:20",
+  "cache_hash": "29e26a24fc0148a4",
+  "highlights": [
+    "工业动员主命题：巨头AI产品收入若在2026年逼近年化1000亿美元，将支撑滚动资本开支；训练算力每年约增0.5个OOM，外推2027年年投资1万亿美元、2030年单集群超1万亿美元，竞赛已转为工业动员。",
+    "全拥有成本口径：GPT-4规模的5亿美元估算，应按2.5万张A100运行2至3年，而非只算GPU租金；还须计入InfiniBand、供电、散热与运维，剔除资本成本时Nvidia硬件占比可超60%。",
+    "供给瓶颈错位：台积电逻辑产能可支撑万亿美元集群，瓶颈转向电力、土地与审批；新增40台钻机不到一年可补100GW气源，但100GW燃电站仍需约1000亿美元资本，监管拖延可把两年工期拖至十年。",
+    "双重资产时序：当前最该保密的是RL、自我博弈与合成数据等算法蓝图，未来12至24个月一旦泄露，对手即获10至100倍算力优势；模型权重决定AGI存亡，却需提前3至4年建设专用集群。",
+    "国家级防御纵深：硬件加密挡不住侧信道，DeepMind自评仅0级、距抵御顶级国家行为体所需4级甚远；训练与推理集群均须物理隔离，并配置SCIF、多重密钥签批、供应链审计、NSA渗透测试及政府协作。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
