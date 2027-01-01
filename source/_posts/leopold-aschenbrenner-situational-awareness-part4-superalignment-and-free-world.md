@@ -17,6 +17,9 @@ original_url: https://situational-awareness.ai/superalignment/
 original_title: "IIIc. Superalignment & IIId. The Free World Must Prevail"
 canonical_original: true
 cover: /uploads/leopold-aschenbrenner-situational-awareness-part4-superalignment-and-free-world/sa-3c-superalignment.png
+audio: /uploads/leopold-aschenbrenner-situational-awareness-part4-superalignment-and-free-world/audio.mp3
+audio_mode: podcast
+audio_duration: "07:20"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Leopold Aschenbrenner｜来源：Situational Awareness（2024-06）｜原文：<https://situational-awareness.ai/superalignment/>
