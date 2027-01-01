@@ -17,6 +17,9 @@ original_url: https://situational-awareness.ai/from-agi-to-superintelligence/
 original_title: "II. From AGI to Superintelligence: the Intelligence Explosion"
 canonical_original: true
 cover: /uploads/leopold-aschenbrenner-situational-awareness-part2-intelligence-explosion/sa-2-intelligence-explosion.png
+audio: /uploads/leopold-aschenbrenner-situational-awareness-part2-intelligence-explosion/audio.mp3
+audio_mode: podcast
+audio_duration: "06:27"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Leopold Aschenbrenner｜来源：Situational Awareness（2024-06）｜原文：<https://situational-awareness.ai/from-agi-to-superintelligence/>

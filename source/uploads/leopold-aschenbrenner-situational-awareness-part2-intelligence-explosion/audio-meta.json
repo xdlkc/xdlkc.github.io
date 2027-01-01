@@ -1,0 +1,20 @@
+{
+  "slug": "leopold-aschenbrenner-situational-awareness-part2-intelligence-explosion",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1912,
+  "chunks": 1,
+  "duration_ms": 387072,
+  "duration": "06:27",
+  "cache_hash": "386103fbd16abc25",
+  "highlights": [
+    "研究自动化闭环：无需先自动化机器人或全经济，只需闭环文献阅读、假设生成、实验与结果解释；仅此一项就可把十年算法进步压至一年以内，对应超过5个OOM。",
+    "集群劳动力换算：按数千万张A100、每卡每小时1美元及每美元3.3万token估算，可产出约每小时1万亿token；预留一半实验算力后，仍约等于1亿名人类研究员持续工作。",
+    "并行延迟折损：施耐德估算，k³个并行副本可用速度提高k²的单模型替代；取k≈5并保留初始5倍速度，约100万副本可按人类100倍速度运行。",
+    "实验算力瓶颈：自动化不会令百万研究员等比例提速，真正约束是实验算力；借小规模外推筛选高信息实验并预审代码，可省3至10倍算力，一年内或跑10万次GPT-4级实验。",
+    "阶段演进边界：长尾自动化下，2026/27年提速1.5至2倍，2027/28年覆盖90%、提速3倍，2028/29年超过10倍；向科研、机器人与军事外溢，5个OOM跃升可信，25个OOM受物理上限约束。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
