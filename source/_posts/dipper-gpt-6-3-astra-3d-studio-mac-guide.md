@@ -13,6 +13,9 @@ tags:
   - "3D"
   - "Codex"
 cover: /uploads/dipper-gpt-6-3-astra-3d-studio-mac-guide/cover.jpg
+audio: /uploads/dipper-gpt-6-3-astra-3d-studio-mac-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "07:48"
 ---
 中文翻译｜原作者 [0xDipper](https://x.com/Dipper_pol)
 

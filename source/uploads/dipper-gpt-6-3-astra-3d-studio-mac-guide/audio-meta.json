@@ -1,0 +1,20 @@
+{
+  "slug": "dipper-gpt-6-3-astra-3d-studio-mac-guide",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2357,
+  "chunks": 1,
+  "duration_ms": 467820,
+  "duration": "07:48",
+  "cache_hash": "2da3ebb8c56ce809",
+  "highlights": [
+    "闭环验证优先于生成：Astra搭建场景、运行代码并检查单帧，再按要求展示修改后的同一帧；独立审阅智能体只输出跟丢主体的时间戳与遮挡原因，使生成从一次性产出转为可比较的迭代闭环。",
+    "持久模式分段自治：同一Codex线程可用/persistent或/goal连续预览与修复，调用越多Token越昂贵，须在完整渲染前显式停机；其小时级视频问答准确率90.6%，单次回答0.26美元，渲染另计。",
+    "帧级镜头编排：重构图时保持飞船航迹，仅调整摄像机，并对比第126帧验证间距；24fps下每步15帧，八步正好5秒，白模到线框再到材质灯光的过渡各12帧。",
+    "云端渲染先验算：本地检查构图后，经Higgsfield MCP先查GPU、显存与费率并获上传许可；用480帧×5秒/帧和71积分/小时估算47.33积分，另留环境配置与传输开销，并及时结束实例。",
+    "规模决定算力边界：Whitevale 20秒耗时1小时43分、消耗1.0574亿Token，L40S花66.43积分；Neon的900帧由M3 Metal渲染，云端仅3分40秒、6积分，算力应按任务分层。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
