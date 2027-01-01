@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/0xMovez/status/2135415556492710395
 original_title: "Claude Opus 5.6: how to get 101% of Anthropic best model (full prompting guide)"
 cover: /uploads/0xmovez-claude-opus-5-6-prompting-guide/cover.jpg
+audio: /uploads/0xmovez-claude-opus-5-6-prompting-guide/audio.mp3
+audio_mode: podcast
+audio_duration: "06:14"
 ---
 
 中文翻译｜原作者 [Movez](https://x.com/0xMovez)

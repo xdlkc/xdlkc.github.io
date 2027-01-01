@@ -1,0 +1,20 @@
+{
+  "slug": "0xmovez-claude-opus-5-6-prompting-guide",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1864,
+  "chunks": 1,
+  "duration_ms": 373608,
+  "duration": "06:14",
+  "cache_hash": "b02fa96b80db1a90",
+  "highlights": [
+    "整题闭环能力：5.6并非只会答得更好，而是接下整题、自审并产出第二稿；提供目标、素材、验收标准、停止规则而留空路径，棋类100局胜98局、港口360箱对89箱。",
+    "力度按失败升级：新任务先从medium起步，仅在提示词完善仍失败时升档；某编程基准max多花约9倍成本却未增分，而综合指数max为65、medium为59，算力不能修复含糊目标。",
+    "规则减法与硬门禁：Claude Code适配5系列时砍掉逾80%系统提示词仍无可测性能损失；重复核对与逐调用审核分别增加23%、89%成本且无收益，不可违反项应移入钩子或CI，Stop失败须返回退出码2。",
+    "受控智能体协作：TEAM.md以目录所有权隔离写入，跨文件变更走REQUESTS.md，并要求先交付可运行初版、固定停工且不留破损文件；再加入独立判断，防止团队一天发起61435次许可请求。",
+    "API迁移硬边界：5.6严格校验历史消息、工具定义与系统提示词，擅自改写即返回400；应设max_tokens为128000，xhigh或max下为上下文压缩预留64000token，避免输出截断或摘要失败。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
