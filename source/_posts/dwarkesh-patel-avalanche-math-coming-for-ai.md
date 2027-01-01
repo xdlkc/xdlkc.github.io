@@ -16,6 +16,9 @@ original_url: https://www.dwarkesh.com/p/avalanche-math-ai
 original_title: "The avalanche that hit math is coming for AI development"
 canonical_original: true
 cover: /uploads/dwarkesh-patel-avalanche-math-coming-for-ai/dwarkesh-01.png
+audio: /uploads/dwarkesh-patel-avalanche-math-coming-for-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "08:05"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Dwarkesh Patel｜来源：Dwarkesh Podcast（2026-11-13）｜原文：<https://www.dwarkesh.com/p/avalanche-math-ai>
