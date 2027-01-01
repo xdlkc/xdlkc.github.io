@@ -16,6 +16,9 @@ original_url: https://x.com/maxxu33/status/2136766146883752244
 original_title: "我视野里的下一代存算分离 Agent Sandbox Infra"
 canonical_original: true
 cover: /uploads/maxxu33-next-gen-disaggregated-agent-sandbox-infra/cover.jpg
+audio: /uploads/maxxu33-next-gen-disaggregated-agent-sandbox-infra/audio.mp3
+audio_mode: podcast
+audio_duration: "07:32"
 ---
 
 > 原作者：Max Xu（@maxxu33，Building Agent Infra at @ManusAI）｜原文：<https://x.com/maxxu33/status/2136766146883752244>｜发布时间：2026-12-26 18:08（北京时间）

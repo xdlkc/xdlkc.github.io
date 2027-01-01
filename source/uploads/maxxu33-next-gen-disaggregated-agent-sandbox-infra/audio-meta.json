@@ -1,0 +1,20 @@
+{
+  "slug": "maxxu33-next-gen-disaggregated-agent-sandbox-infra",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2426,
+  "chunks": 1,
+  "duration_ms": 452412,
+  "duration": "07:32",
+  "cache_hash": "4bd8f7d9bd7837af",
+  "highlights": [
+    "存算职责重划：FS 应是常驻 State，OS 是开放的 General Compute；沙箱逾半生命周期 CPU 低于峰值 6%，E2B 一次文件读取仍会唤醒整机并重启至少 5 分钟保活，算力应按 tool call 附着。",
+    "双态原语取舍：Workspace 常驻承载文件 API、快照与 fork，exec 时挂载真实 Linux 工作区；Compute 按需附着并显式选规格，避免 just-bash 的 rg 语义漂移与 Mirage 命令扫描误路由。",
+    "续跑语义拆分：Compute A 暂停时若 Workspace 已由 W@v1 演进到 W@v2，resume(A) 应恢复进程与旧文件视图并在隔离分支续跑；基于新文件则 attach W@v2 起新进程，禁止静默覆盖主干。",
+    "块设备底座取舍：Guest 原生 ext4 可保 POSIX，Modal 的 bun install 从 12.5 秒降至 1.07 秒；但高频 CoW 会拉长快照链、积死块，用户态离线写还须一致维护 inode、位图与日志。",
+    "服务化验收门槛：先看附着延迟，即 exec 到 Linux 首次读到工作区数据；再看交接延迟，即进程退出到结果完整可读且机器可安全释放；两者足够低，Sandbox 才能真正走向 Serverless。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
