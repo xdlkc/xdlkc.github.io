@@ -15,6 +15,9 @@ original_url: https://x.com/OJBK_Global/status/2136282497852002493
 original_title: "程序化/量化交易入门 01｜标的选择、指标规则、仓位管理与回测验证"
 canonical_original: true
 cover: /uploads/ojbk-quant-trading-starter-01-four-modules/cover.jpg
+audio: /uploads/ojbk-quant-trading-starter-01-four-modules/audio.mp3
+audio_mode: podcast
+audio_duration: "08:41"
 ---
 
 > 原作者：Lee桑 (@OJBK_Global)｜原文：<https://x.com/OJBK_Global/status/2136282497852002493>（2026-12-25）
