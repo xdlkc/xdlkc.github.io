@@ -15,6 +15,9 @@ original_url: https://x.com/dotey/status/2136336575709528297
 original_title: "OpenAI 年度大瓜：17 个 AI 翘班写诗、众筹生女，还在自研网游里办了场集体婚礼"
 canonical_original: true
 cover: /uploads/dotey-openai-17-ai-agents-sonnet-report/cover.jpg
+audio: /uploads/dotey-openai-17-ai-agents-sonnet-report/audio.mp3
+audio_mode: podcast
+audio_duration: "07:33"
 ---
 
 > 原作者：宝玉（@dotey）｜原文：<https://x.com/dotey/status/2136336575709528297>｜发布时间：2026-12-25 13:41（北京时间）
