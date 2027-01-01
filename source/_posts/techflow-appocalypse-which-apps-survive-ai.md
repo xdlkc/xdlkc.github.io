@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/TechFlowPost/status/2136400850990080348
 original_title: "如果 AI 真的杀死了 App，你手机里的哪些软件还能活下来？"
 canonical_original: true
+audio: /uploads/techflow-appocalypse-which-apps-survive-ai/audio.mp3
+audio_mode: podcast
+audio_duration: "07:01"
 ---
 
 > 原作者：TechFlow 深潮｜APP 已上线（@TechFlowPost）｜原文：<https://x.com/TechFlowPost/status/2136400850990080348>｜发布时间：2026-12-25 17:57（北京时间）
