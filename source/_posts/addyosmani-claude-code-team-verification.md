@@ -14,6 +14,9 @@ original_url: https://x.com/addyosmani/status/2122590683055993308
 original_title: "How the Claude Code team thinks about verification"
 canonical_original: true
 cover: /uploads/addyosmani-claude-code-team-verification/cover.jpg
+audio: /uploads/addyosmani-claude-code-team-verification/audio.mp3
+audio_mode: podcast
+audio_duration: "06:08"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Addy Osmani (@addyosmani)｜原文：<https://x.com/addyosmani/status/2122590683055993308>（2026-11-17）

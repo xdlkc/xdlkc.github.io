@@ -1,0 +1,20 @@
+{
+  "slug": "addyosmani-claude-code-team-verification",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1845,
+  "chunks": 1,
+  "duration_ms": 368424,
+  "duration": "06:08",
+  "cache_hash": "9fbefc83f6bd53a1",
+  "highlights": [
+    "验证闭环替代人工逐审：约90%代码由Claude编写和审查；结构化文件生成测试中，独立评分器按rubric核验，较标准提示循环使成功率最高提升10个百分点，难题增益最大；闭环可支撑数十至上百Claude并行。",
+    "端到端冒烟优先：E2E覆盖加购至结账等真实流程，完成标准明确且难以被局部实现糊弄；在.claude/skills固化verify技能，用CDP、模拟器或API启动、驱动并检查应用，三轮修复失败即请人介入。",
+    "属性与差分双重证伪：用fast-check、Hypothesis、proptest生成海量输入，检验往返、不变量、幂等性与等价性；差分以旧系统作Oracle，以随机输入比对新旧系统，规范化差异并维护批准变更清单。",
+    "差异触发审查：39项可靠性清单按diff仅触发3至10项；主审查器用REVIEW.md逐轮继承失败上下文，规则始终读取基线分支且结论绑定commit，防止自我改判；新门禁先观察后强制。",
+    "缺陷驱动规则演进：以历史故障与回滚构建评测集，调优集与固定测试集分离，分阶段评估原始检出、验证后及最终召回；规则候选须至少在两个PR复现且可由diff识别，经三个智能体尝试证伪后由人批准，规则也须定期精简。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
