@@ -1,0 +1,20 @@
+{
+  "slug": "addyosmani-hand-claude-code-bigger-work",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1977,
+  "chunks": 1,
+  "duration_ms": 389160,
+  "duration": "06:29",
+  "cache_hash": "afb84cae216449d9",
+  "highlights": [
+    "自我验证闭环：把启动命令、令牌和基础测试沉淀为仓库技能，再用 /verify 启动应用并执行浏览器操作；只有让智能体取得可复核证据，才能从逐个修错升级为端到端解决问题。",
+    "结果契约委派：只规定期望结果、约束和验收标准，让Claude自主寻找实现路径；20,000条CSV导出由3.2秒降至40毫秒，提示只设100毫秒上限并要求输出一致。",
+    "前置澄清门：在长任务计划或编码前，一次只追问会改变方案的关键歧义并附最佳猜测；执行中以implementation-notes.md记录偏离与理由，避免早期误判扩散到数小时工作。",
+    "独立证伪门禁：让全新子智能体实际运行并尝试推翻前一结论，竞态缺陷再以TLA+搜索触发序列；Stop钩子测试失败即返工，连续拦截八次后第九次强制放行。",
+    "自治交付边界：把重复纠正沉淀到CLAUDE.md，并限制在约200行；自动模式用soft_deny、hard_deny和权限规则保护敏感目录，云端定时跑杂务，PR仍须人工审查认证、计费等难回滚改动。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/addyosmani/status/2136723307953262903
 original_title: "How to hand Claude Code bigger work"
 cover: /uploads/addyosmani-hand-claude-code-bigger-work/cover.jpg
+audio: /uploads/addyosmani-hand-claude-code-bigger-work/audio.mp3
+audio_mode: podcast
+audio_duration: "06:29"
 ---
 
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
