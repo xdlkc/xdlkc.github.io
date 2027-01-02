@@ -15,6 +15,9 @@ original_url: https://x.com/addyosmani/status/2066595308629594363
 original_title: "Agentic Code Review"
 canonical_original: true
 cover: /uploads/addyosmani-agentic-code-review/cover.jpg
+audio: /uploads/addyosmani-agentic-code-review/audio.mp3
+audio_mode: podcast
+audio_duration: "09:11"
 ---
 
 > 中文翻译（由 deepseek-flash 译制）｜原作者：Addy Osmani (@addyosmani)｜原文：<https://x.com/addyosmani/status/2066595308629594363>（2026-06-15）
