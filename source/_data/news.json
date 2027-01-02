@@ -1,5 +1,104 @@
 [
   {
+    "id": "x-hot-20270102-2139249762884833362",
+    "title": "Anthropic 遭联邦窃听集体诉讼：被指 30 个月暗中向 Sift Science 传输用户位置与隐私数据",
+    "originalTitle": "🚨BREAKING: ANTHROPIC HIT WITH FEDERAL WIRETAP CLASS ACTION LAWSUIT",
+    "author": "@ns123abc (NIK)",
+    "summary": "Almeida 律所于 1 月 1 日正式对 Anthropic 提起联邦集体诉讼，指控其通过 CNAME 伪装绕过广告拦截器，长达 30 个月将账号 ID、79 项追踪字段与手机 GPS 定位传给风控厂商 Sift Science，甚至在用户删号后仍在发送。起诉书共列 7 项诉由，并援引 Anthropic 跨年夜公开承认「不该发送这些数据」作为违约铁证，寻求加州窃听法全国范围追责。",
+    "url": "https://x.com/ns123abc/status/2139249762884833362",
+    "source": "X",
+    "publishedAt": "2027-01-02T06:37:43.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 94,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI政策与合规",
+      "AI研究与安全",
+      "公司动态"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "Claude",
+      "隐私诉讼",
+      "数据合规"
+    ],
+    "context": "消费级 AI 助手收集大量医疗、情感与财务隐私，该案可能成为大模型行业首例触及联邦与加州窃听法高额法定赔偿的标志性诉讼。",
+    "contentHtml": "<p>Almeida 律所在 2027 年 1 月 1 日向联邦法院起诉 Anthropic，共提出加州窃听法 CIPA（每起违规最高 5000 美元）、联邦窃听法 ECPA、加州计算机数据访问法 CDAFA 等 7 项指控，并要求陪审团审判。</p>\n<p>起诉书直指 Anthropic 的三处软肋：一是用 CNAME 伪装域名绕过拦截器向 Sift Science 发送 79 项追踪信标与定位，删号后仍继续回传；二是 Anthropic 跨年夜自己承认「Sift 不需要这些数据，我们不该发」，等于坐实违反自家隐私政策；三是 Anthropic 自身调研已明知 27% 对话涉及健康医疗，却仍把数据送给明文禁收健康数据且会混用数据建模的第三方，且其用户条款锁定加州法律，反而让原告得以把加州窃听法罚则推向全美。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ns123abc（NIK） · 2027-01-02 14:37（北京时间）</p>\n<p>🚨BREAKING: ANTHROPIC HIT WITH FEDERAL WIRETAP CLASS ACTION LAWSUIT</p>\n<p>Almeida Law Group filed a federal class action against Anthropic Jan. 1 over its 30 month wiretapping &amp; geolocation leak to Sift Science on 7 counts:</p>\n<p>1. CIPA § 631(a) wiretapping ($5,000/violation)<br>2. CIPA § 632 eavesdropping ($5,000/violation)<br>3. Federal Wiretap Act / ECPA ($100/day or $10,000 per class member + punitive)<br>4. CDAFA Cal. Penal Code § 502 (pleading Sift's script as a &quot;computer contaminant&quot;)<br>5. Invasion of Privacy (Cal. Constitution)<br>6. Intrusion Upon Seclusion<br>7. Unjust Enrichment</p>\n<p>Anthropic's Privacy Policy only allowed fraud data sharing if &quot;necessary&quot; – so plaintiffs used Anthropic's own NYE confession (&quot;Sift doesn't need all this data, and we shouldn't have sent it&quot;) as an admission that it broke its own policy and stole USER-OWNED property.</p>\n<p>Plaintiffs cite Anthropic's own Feb 2026 &quot;trusted advisor&quot; anti-ad post + April 2026 1M-chat study (27% health, 12% relationships, 11% finance) showing Anthropic KNEW users were dumping medical secrets into Claude.</p>\n<p>Meanwhile, Sift's own TOS BARS customers from sending health data – meaning Anthropic breached its own vendor's contract.</p>\n<p>Plaintiffs also cite Sift's TOS admitting customer data IS &quot;commingled&quot; to train global profiling models to kill the &quot;passive vendor&quot; shield.</p>\n<p>Almeida also nukes Anthropic's &quot;honest mistake&quot; PR spin by showing Anthropic CNAME-cloaked Sift behind https://t.co/HB7tTmlcCe to bypass adblockers, sending account IDs, 79-field tracking beacons, and mobile GPS straight to Sift – even AFTER users delete their accounts. Then when they got caught, they patched titles to one word (&quot;Claude&quot;) in 24 hours, proving it was trivial on day one.</p>\n<p>And because Anthropic's own Consumer Terms (§ 13) lock disputes into San Francisco courts under California law, plaintiffs are using it to demand CA wiretap penalties NATIONWIDE.</p>\n<p>Jury trial demanded.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ns123abc/status/2139249762884833362\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ns123abc/status/2139249762884833362</a> ｜ 互动数据：赞 135 · 转发 0 · 收藏 15 · 回复 12 · 浏览 2046</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139245863339757592",
+    "title": "实测：华为昇腾 Atlas 650E 深度适配 DeepInfer，跑 DeepSeek-V4.1-Flash 单卡解码破 5200 tokens/s",
+    "originalTitle": "💥厉害了！华为昇腾Atlas 650E深度适配DeepInfer！最新测试DeepSeek-V4.1-Flash单卡解码直接破5000 tokens/s！相比上一版本，纯解码提升最高81.4%，端到端也大幅上涨！",
+    "author": "@NFT_Chen (SuSu_酥酥👅)",
+    "summary": "X 科技博主披露华为昇腾 Atlas 650E 深度适配 DeepInfer 推理框架后的最新 POC 实测数据：运行 DeepSeek-V4.1-Flash 时，16 卡 1P1D 架构在 16K 输入场景下单卡解码速度达 5237 tokens/s，较上版纯解码性能提升最高 81.4%。同时单机 8 卡即可运行完整模型并支持百万级上下文，端到端 QPS 达 12.50，单用户输出超 120 tokens/s。",
+    "url": "https://x.com/NFT_Chen/status/2139245863339757592",
+    "source": "X",
+    "publishedAt": "2027-01-02T06:22:13.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "算力与基础设施",
+      "半导体与芯片",
+      "大模型推理成本"
+    ],
+    "region": [
+      "中国",
+      "亚洲"
+    ],
+    "tags": [
+      "X热帖",
+      "华为昇腾",
+      "Atlas 650E",
+      "DeepSeek",
+      "AI推理"
+    ],
+    "context": "国产芯片与国产前沿 MoE 模型在推理引擎层的软硬协同若能稳定落地正式版，将大幅压低国内百万上下文 AI 应用的部署成本。",
+    "contentHtml": "<p>最新曝光的 POC 实测数据显示，华为昇腾 Atlas 650E 结合 DeepInfer 运行 DeepSeek-V4.1-Flash 后推理吞吐大幅跃升：16 卡 1P1D 架构在 16K 输入场景下，单卡解码突破 5237 tokens/s，纯解码效率较前代版本提升最高达 81.4%。</p>\n<p>在单机部署与长文本体验上，8 卡单机即可跑满完整模型并支撑百万级上下文窗口，端到端 QPS 达 12.50、单用户生成速度超过 120 tokens/s；尽管仍处 POC 阶段，国产算力栈的实用性已明显提速。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@NFT_Chen（SuSu_酥酥👅） · 2027-01-02 14:22（北京时间）</p>\n<p>💥厉害了！华为昇腾Atlas 650E深度适配DeepInfer！最新测试DeepSeek-V4.1-Flash单卡解码直接破5000 tokens/s！相比上一版本，纯解码提升最高81.4%，端到端也大幅上涨！</p>\n<p>关键数据：<br>🔹16卡1P1D架构，16K输入场景单卡解码达5237 tokens/s<br>🔹单机8卡就能跑完整模型，支持百万级上下文<br>🔹端到端QPS达12.50，单用户输出速度超120 tokens/s</p>\n<p>这说明华为昇腾芯片在DeepSeek最新Flash模型上，已经把推理速度和长上下文体验做到了非常能打的水平。</p>\n<p>以前觉得“国产芯片跑大模型慢又贵”的印象，正在被这些实测数据一点点打破。</p>\n<p>华为和DeepSeek的软硬件协同越来越深，从训练到推理都在加速闭环，国产算力的可用性和性价比在快速提升。</p>\n<p>虽然还是POC版本，实际业务会有波动，但这个进度已经足够让人期待正式版了。</p>\n<p>#华为昇腾 #DeepSeek #Atlas650E #国产算力 #AI推理 #DeepSeekV41Flash #昇腾芯片</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/NFT_Chen/status/2139245863339757592\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/NFT_Chen/status/2139245863339757592</a> ｜ 互动数据：赞 9 · 转发 0 · 收藏 0 · 回复 1 · 浏览 1198</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139244800004276512",
+    "title": "美以空袭伊朗之际萨尔瓦多逆势加仓比特币，国家持仓增至 7,883 枚（约 3.72 亿美元）",
+    "originalTitle": "🚨🇸🇻 JUST IN: El Salvador bought more Bitcoin as the US and Israel struck Iran. The country now holds 7,883 $BTC, worth about $372 MILLIO…",
+    "author": "@BSCNews (BSCN)",
+    "summary": "在美以联合打击伊朗导致全球市场避险情绪升温之际，萨尔瓦多政府再次出手增持比特币。目前该国公开持有的比特币总量已达 7,883 枚，按现价计算总价值约 3.72 亿美元。",
+    "url": "https://x.com/BSCNews/status/2139244800004276512",
+    "source": "X",
+    "publishedAt": "2027-01-02T06:18:00.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密市场",
+      "加密资产",
+      "国际局势"
+    ],
+    "region": [
+      "拉美",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "萨尔瓦多",
+      "比特币",
+      "主权持仓",
+      "地缘政治"
+    ],
+    "context": "尽管地缘冲突加剧且美联储释放加息预期，萨尔瓦多仍延续逢跌定投策略，主权级比特币买盘动向持续受市场关注。",
+    "contentHtml": "<p>面对美以空袭伊朗引发的市场剧烈波动，萨尔瓦多选择继续逢低买入比特币，保持其一贯的逆势增持节奏。</p>\n<p>此轮加仓后，萨尔瓦多国库比特币持仓升至 7,883 枚，市值约 3.72 亿美元，成为地缘动荡期少数公开加码加密资产的主权买家。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 14:18（北京时间）</p>\n<p>🚨🇸🇻 JUST IN: El Salvador bought more Bitcoin as the US and Israel struck Iran. The country now holds 7,883 $BTC, worth about $372 MILLION.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139244800004276512\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139244800004276512</a> ｜ 互动数据：赞 15 · 转发 0 · 收藏 1 · 回复 12 · 浏览 6216</p>"
+  },
+  {
     "id": "aihot-20270102-eastmoney-724-58e05573",
     "title": "美驻伊拉克使馆遭无人机袭击，馆区升起浓烟",
     "originalTitle": "美驻伊拉克使馆被无人机袭击",
@@ -65,6 +164,39 @@
     "context": "美伊是否再度开战牵动油价与全球风险偏好，此类高层意图信号值得市场跟踪。"
   },
   {
+    "id": "x-hot-20270102-2139241528836890730",
+    "title": "克罗地亚网安机构证实：黑客已动用 AI 智能体攻击该国多家银行，客户证件号与邮箱遭访问",
+    "originalTitle": "🚨🇭🇷 BANK ALERT: Croatia's cyber agency confirms AI agents were used to attack the country's banks. Privredna banka Zagreb says client ID…",
+    "author": "@BSCNews (BSCN)",
+    "summary": "克罗地亚国家网络安全机构正式确认，近期针对该国银行业的网络攻击中已实际动用了 AI 智能体（AI Agents）。当地大型银行萨格勒布商业银行（Privredna banka Zagreb）表示，攻击者已访问部分客户的身份证件号码与电子邮箱信息。",
+    "url": "https://x.com/BSCNews/status/2139241528836890730",
+    "source": "X",
+    "publishedAt": "2027-01-02T06:05:00.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "AI应用与Agent",
+      "风险事件"
+    ],
+    "region": [
+      "欧洲",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "AI智能体",
+      "网络安全",
+      "银行攻击",
+      "克罗地亚"
+    ],
+    "context": "这是欧洲国家级网安部门罕见公开确认 AI Agent 被投入金融基础设施实战攻击，标志着自动化攻防对抗正式进入生产环境。",
+    "contentHtml": "<p>克罗地亚网络安全机构证实，本轮针对本国金融系统的入侵行动由 AI 智能体参与执行，不再是停留在概念验证阶段的红队演示。</p>\n<p>涉事银行之一 Privredna banka Zagreb 已披露客户身份证号与邮箱遭未授权访问，提醒金融机构必须加快针对自动化智能体扫描与社工攻击的防御升级。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 14:05（北京时间）</p>\n<p>🚨🇭🇷 BANK ALERT: Croatia's cyber agency confirms AI agents were used to attack the country's banks. Privredna banka Zagreb says client ID numbers and emails were accessed.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139241528836890730\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139241528836890730</a> ｜ 互动数据：赞 20 · 转发 0 · 收藏 4 · 回复 9 · 浏览 6467</p>"
+  },
+  {
     "id": "aihot-20270102-eastmoney-724-e75990bb",
     "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
     "summary": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电。两国元首互致贺电纪念中乌建交35周年。",
@@ -93,6 +225,39 @@
       "外交"
     ],
     "context": "元首互致贺电是建交周年节点的外交例行安排，可作为观察中乌双边关系与中亚合作基调的参考。"
+  },
+  {
+    "id": "x-hot-20270102-2139240285657878741",
+    "title": "华尔街日报年度回顾：中国芯片委员会全面部署顶尖攻关团队，强推 AI 芯片国产替代",
+    "originalTitle": "#年度回顾 习近平得力干将丁薛祥挂帅的芯片委员会在各关键领域部署了顶尖的攻关团队，全力推动国产替代以赢得这场AI竞赛。中国AI企业被警告：谁拒绝使用国产芯片，谁就是叛徒。https://t.co/qgfud5mt80",
+    "author": "@ChineseWSJ (华尔街日报中文网)",
+    "summary": "《华尔街日报》中文网发布年度回顾称，由丁薛祥挂帅的芯片委员会已在各关键技术环节部署顶尖攻关团队，全力推进 AI 芯片国产替代以争夺全球 AI 竞赛主动权。报道还提到，国内 AI 企业正面临必须采用国产算力芯片的强力政策导向。",
+    "url": "https://x.com/ChineseWSJ/status/2139240285657878741",
+    "source": "X",
+    "publishedAt": "2027-01-02T06:00:03.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "半导体与芯片",
+      "政策与监管",
+      "AI产业动态"
+    ],
+    "region": [
+      "中国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "国产芯片",
+      "AI算力",
+      "半导体",
+      "华尔街日报"
+    ],
+    "context": "在美国拟立法全面收紧高端 AI 芯片对华出口的背景下，国内算力自主可控的推进力度与执行刚性正在进一步强化。",
+    "contentHtml": "<p>《华尔街日报》在年度回顾中梳理了中国推进 AI 算力自主化的组织架构，指出最高层统筹的芯片委员会已把国内核心研发力量集中投入关键卡脖子环节。</p>\n<p>报道同时反映出国内大模型与云厂商所处的现实约束：在外部高端芯片禁售持续升级的环境下，切换并打磨国产芯片栈已不再是可选项。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2027-01-02 14:00（北京时间）</p>\n<p>#年度回顾 习近平得力干将丁薛祥挂帅的芯片委员会在各关键领域部署了顶尖的攻关团队，全力推动国产替代以赢得这场AI竞赛。中国AI企业被警告：谁拒绝使用国产芯片，谁就是叛徒。https://t.co/qgfud5mt80</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2139240285657878741\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ChineseWSJ/status/2139240285657878741</a> ｜ 互动数据：赞 12 · 转发 0 · 收藏 6 · 回复 8 · 浏览 7609</p>"
   },
   {
     "id": "aihot-20270102-wscn-ashare-debefecd",
@@ -126,6 +291,39 @@
     ],
     "context": "中东突发地缘安全事件，市场或关注其对原油及避险资产情绪的短期影响。",
     "contentHtml": "<p>当地时间2日，位于伊拉克首都巴格达“绿区”的美国驻伊拉克使馆遭无人机袭击，馆区内升起浓烟。（央视新闻）</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139239548077101433",
+    "title": "传英伟达开源 Nemotron 4 内部基准全面击败 Claude Fable 5.2 与 GPT-6.3 Astra，业内对算力差距存疑",
+    "originalTitle": "Lots of rumors on X that Nvidia’s open-weight Nemotron 4 beats Claude Fable 5.2 and GPT-6.3 Astra on every internal benchmark.",
+    "author": "@Yuchenj_UW (Yuchen Jin)",
+    "summary": "X 上热传英伟达开源权重模型 Nemotron 4 在全部内部基准测试中反超 Claude Fable 5.2 和 GPT-6.3 Astra。Hyperbolic 联合创始人 Yuchen Jin 对此泼冷水，称英伟达 Nemotron 团队的训练算力恐怕不到 Anthropic、OpenAI 与 SpaceXSI 的十分之一，除非英伟达打破了缩放定律，否则对此传闻保持怀疑。",
+    "url": "https://x.com/Yuchenj_UW/status/2139239548077101433",
+    "source": "X",
+    "publishedAt": "2027-01-02T05:57:08.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "开源生态",
+      "模型训练"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "英伟达",
+      "Nemotron 4",
+      "开源模型",
+      "缩放定律"
+    ],
+    "context": "英伟达若真在开源旗舰模型上逼近闭源第一梯队，将显著改变大模型算力与开源生态格局，但内部基准与真实泛化能力仍待公开实测检验。",
+    "contentHtml": "<p>近日 X 上流传英伟达开源权重模型 Nemotron 4 在内部评测中全面压过 Claude Fable 5.2 与 GPT-6.3 Astra，引发 AI 社区高度关注。</p>\n<p>业内人士 Yuchen Jin 给出冷静判断：虽然期待英伟达拿出强悍的开源模型，但 Nemotron 团队可调动的训练算力大概率不足头部闭源实验室的十分之一；在没有新证据表明缩放定律被改写之前，对内部跑分传闻仍应持审慎态度。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Yuchenj_UW（Yuchen Jin） · 2027-01-02 13:57（北京时间）</p>\n<p>Lots of rumors on X that Nvidia’s open-weight Nemotron 4 beats Claude Fable 5.2 and GPT-6.3 Astra on every internal benchmark.</p>\n<p>I’m rooting for Nvidia, but it’s worth noting that the Nemotron team probably has less than 1/10th of the training compute to Anthropic, OpenAI, and SpaceXSI.</p>\n<p>Unless Nvidia has figured out how to bend the scaling laws, I’m skeptical. Hope it’s a killer oss model!</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Yuchenj_UW/status/2139239548077101433\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Yuchenj_UW/status/2139239548077101433</a> ｜ 互动数据：赞 468 · 转发 0 · 收藏 46 · 回复 55 · 浏览 20334</p>"
   },
   {
     "id": "aihot-20270102-bloomberg-markets-6e7ea790",
@@ -196,6 +394,72 @@
     ],
     "context": "总统级别的能源外交显示印尼对燃料供应安全的诉求上升，印尼与印度经贸合作有望进一步升温。",
     "contentHtml": "<p>Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139238624369451462",
+    "title": "马斯克回应 Grok 5 评测争议：Grok Max 的智能跃升主要体现在大型游戏与复杂仿真任务",
+    "originalTitle": "@ArtificialAnlys Grok Max now offers major intelligence gains, but they only show up in very complex tasks, like big games and simulations",
+    "author": "@elonmusk (Elon Musk)",
+    "summary": "针对评测机构 Artificial Analysis 指出 Grok 5 高档切 Max 后性价比下滑的实测结论，马斯克亲自回复回应。他表示 Grok Max 现阶段确实带来了大幅智能提升，但这种差距只在大型游戏开发、复杂系统仿真等高难度任务中才会显现。",
+    "url": "https://x.com/elonmusk/status/2139238624369451462",
+    "source": "X",
+    "publishedAt": "2027-01-02T05:53:27.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "前沿模型",
+      "AI产业动态",
+      "人物动态"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "马斯克",
+      "Grok 5",
+      "Grok Max",
+      "模型评测"
+    ],
+    "context": "随着前沿推理模型普遍拉高测试时算力，传统静态跑分越来越难区分超高算力档位的真实价值，复杂长程任务正在成为新的试金石。",
+    "contentHtml": "<p>此前 Artificial Analysis 实测指出 Grok 5 低档位已领先 GPT-6.3 Astra，但切到高档 Max 档位后成本飙升、常规基准边际收益有限。</p>\n<p>马斯克最新回应称，Grok Max 的能力跃升并非体现在常规短题上，而是集中在大型游戏、复杂仿真这类需要长程规划和状态一致性的重度场景。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@elonmusk（Elon Musk） · 2027-01-02 13:53（北京时间）</p>\n<p>@ArtificialAnlys Grok Max now offers major intelligence gains, but they only show up in very complex tasks, like big games and simulations</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/elonmusk/status/2139238624369451462\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/elonmusk/status/2139238624369451462</a> ｜ 互动数据：赞 969 · 转发 0 · 收藏 31 · 回复 148 · 浏览 39549</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139238218117587304",
+    "title": "不用画图模型也能做小红书读书卡：宝玉分享大模型 + SVG 与 Open Artifacts 实战模板",
+    "originalTitle": "如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实用 Claude、Gemini、GPT 这样的大语言模型就可以画出来，其中的插图完全可以用 SVG 替代。",
+    "author": "@dotey (宝玉)",
+    "summary": "开发者宝玉分享了制作小红书风格读书卡的新思路：不必依赖生图模型，直接让 Claude、Gemini、GPT 等大语言模型用 SVG 生成插图与排版即可成图。他还给出了 Open Artifacts 插件的现成模板标识与完整提示词，支持输入书名、链接或主题一键出图。",
+    "url": "https://x.com/dotey/status/2139238218117587304",
+    "source": "X",
+    "publishedAt": "2027-01-02T05:51:50.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "内容生产",
+      "AI应用与Agent",
+      "前端与设计"
+    ],
+    "region": [
+      "中国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "小红书",
+      "SVG",
+      "Open Artifacts",
+      "AI内容生产"
+    ],
+    "context": "相比生图模型常出现的中文字体乱码与排版失控，用文本大模型直出 SVG 卡片在文字精准度、可编辑性和批量复刻上更有优势。",
+    "contentHtml": "<p>很多自媒体做小红书知识卡、读书卡时会优先想到生图模型，但汉字渲染和版式对齐往往不稳定；宝玉指出直接用 Claude、Gemini 或 GPT 结合 SVG 矢量插图就能做出干净的小红书风格读书卡。</p>\n<p>实操上只需安装 Open Artifacts 插件，调用模板 open-artifacts://type/xhs-book-cards@open-artifacts 并附上书名、网页链接或正文内容，即可快速批量生成可二次编辑的视觉卡片。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2027-01-02 13:51（北京时间）</p>\n<p>如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实用 Claude、Gemini、GPT 这样的大语言模型就可以画出来，其中的插图完全可以用 SVG 替代。</p>\n<p>可以试试 Open Artifacts 的小红书读书卡模板，安装好 Open Artifacts 插件后，使用提示词：</p>\n<p>Use the Open Artifacts template “Knowledge &amp; book cards for Xiaohongshu” (open-artifacts://type/xhs-book-cards@open-artifacts).<br>My request: [Book name or URL or Content or Topic...]</p>\n<p>示例：<br>https://t.co/WAJdXkj1o5</p>\n<p>Open Artifacts：https://t.co/dQQSmtTA4A</p>\n<p>模板地址：https://t.co/66kYIE96pd</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2139238218117587304\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dotey/status/2139238218117587304</a> ｜ 互动数据：赞 47 · 转发 0 · 收藏 54 · 回复 22 · 浏览 5411</p>"
   },
   {
     "id": "aihot-20270102-eastmoney-724-bcedfd55",
@@ -393,6 +657,72 @@
     ],
     "context": "消息经由 Hacker News 传播，这位对科技与开源社区影响深远的标志性人物离世值得关注。",
     "contentHtml": "<p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkUgFBv0fYxHBqJUSp9fDyDMgaMHyWn2H9j-VArDf6rVbKKVs6fEFuXwfVcpOuO1RfnV1JkkaopLj3x_yZ90b1PQErAwRpTSS_VE_CwXRtidRs1WX-8Rz_hMYSLIwx5noHu9c1Eab04ze8rV3_olgHu7ZawLVhUa8_kvYf8Mbm3MNEzQnOV2AunCPS6Qw/s2400/NASA-Apollo8-Dec24-Earthrise.jpg\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkUgFBv0fYxHBqJUSp9fDyDMgaMHyWn2H9j-VArDf6rVbKKVs6fEFuXwfVcpOuO1RfnV1JkkaopLj3x_yZ90b1PQErAwRpTSS_VE_CwXRtidRs1WX-8Rz_hMYSLIwx5noHu9c1Eab04ze8rV3_olgHu7ZawLVhUa8_kvYf8Mbm3MNEzQnOV2AunCPS6Qw/s320/NASA-Apollo8-Dec24-Earthrise.jpg\" width=\"320\"></a></p><p>\n\nRevolutions starve when their ideas can't manifest tangibly. You can't eat goodwill, nor a moral precept, and they won't keep the rain out. Counterculture as a movement — let alone its attendant social concerns — could not be practical without products, and that's where the <i>Whole Earth Catalog</i> came in. Such were the tools of culture change, itemised in its intermittently published pages, that you could buy or implement and thus contribute to a global community while simultaneously improving your ability to live in it. Given sufficient knowledge, societal transformation was not only possible, but surely inevitable.\n</p><p>\nThe <i>Catalog</i> aimed to be a source for that knowledge. It and its satellite publications were the brainchild of Stewart Brand, who <a href=\"https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html\">died at age 88</a> today of pulmonary fibrosis, New Year's Day 2027. Brand was many things: biologist, ecologist, writer, editor, wry and candid hippie, technologist. Brand worked with Doug Engelbart on the transformational 1968 Mother of All Demos, based on Engelbart's core conceit that the rapid knowledge gain in the wake of World War II needed to be better managed and wholly democratised to prevent its misuse. This view surely influenced Brand's philosophy. Yet the Demo failed to have the effect that the <i>Catalog</i> did, because despite the initially basic layout and crude typesetting, its thick information-rich issues reached far more people in many more ways that they could directly apply to their own lives, immediately. Perhaps Steve Jobs summed it up best, calling it \"idealistic and overflowing with neat tools and great notions.\"\n</p><p>\nWhile these early issues occasionally featured contemporary personal calculators and computers, most relevant to us in classic computerdom were the <i>Whole Earth Software Review</i> and <i>Whole Earth Software Catalog</i> from 1984-5, and later <i>The Electronic Whole Earth Catalog</i> in 1989, a HyperCard CD-ROM. Commercially the software spinoffs were failures; they lacked the general appeal of, say, <i>Creative Computing</i> or <i>COMPUTE!</i>, or the technical cred of <i>Byte</i> and <i>Dr. Dobb's</i>, though no doubt they provided great fodder for The Whole Earth 'Lectronic Link (WELL) online community, established by Brand and Larry Brilliant in 1985 and <a href=\"http://www.well.com/\">still in operation</a>. But its readers would have <a href=\"https://archive.org/details/wholeearthsoftwa00unse_4\">found detailed articles</a> on terminal programs for getting online, drawing graphics and charts, how to write documents on the Coleco ADAM (by Brand himself, who called it a \"beautifully integrated system\"), a treatise on the Commodore 64 as a \"disposable computer\" (per author John Seward, who also said \"this is a revolutionary computer ... designed to be like a Volkscomputer, and it comes close\"), electronic notebook systems such as the TRS-80 Model 100 and allies, and groundbreaking discussions from users themselves on how those with quadriplegia, low vision and learning challenges could use computers too — and no advertising. Brand merged the ailing <i>Software Review</i> in 1985 with <i>CoEvolution Quarterly</i>, itself evolved from the <i>Whole Earth Supplement</i>, to yield the <i>Whole Earth Review</i>, published until 2003.\n</p><p>\nIn this new AI-suffused world, perhaps we have a need to bring back a publication just as devoted to what is ethically humane in technology. Omar Bradley once commented that ours is a world of nuclear giants and ethical infants, and the modern take should be obvious. Rest in peace, stay hungry, and stay foolish.\n</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139234985349431660",
+    "title": "美联储纪要释放鹰派信号：几乎所有官员预计 2027 年初仍需进一步加息",
+    "originalTitle": "🇺🇸BEARISH: More Interest Hikes Expected From The FED.",
+    "author": "@BSCNews (BSCN)",
+    "summary": "最新披露的美联储会议纪要显示，几乎所有与会官员都预计美联储将在 2027 年初继续上调利率。加息预期重新升温给加密资产与高估值风险资产带来明显抛压。",
+    "url": "https://x.com/BSCNews/status/2139234985349431660",
+    "source": "X",
+    "publishedAt": "2027-01-02T05:39:00.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "宏观经济",
+      "加密市场"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "美联储",
+      "加息",
+      "利率政策",
+      "加密市场"
+    ],
+    "context": "叠加油价因中东局势走高带来的二次通胀担忧，美联储若在 2027 年初重启或延续加息，将直接收紧全球美元流动性。",
+    "contentHtml": "<p>根据最新公开的美联储会议纪要，决策层内部对紧缩路径高度一致，几乎所有官员都认为 2027 年开年仍需要进一步加息以压制通胀。</p>\n<p>这一鹰派表态迅速引发加密社区与风险资产市场警觉，在高利率周期拉长的背景下，比特币及成长股短期估值都将面临更大压力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 13:39（北京时间）</p>\n<p>🇺🇸BEARISH: More Interest Hikes Expected From The FED.</p>\n<p>Recent minutes show that nearly every official is expected the Federal Reserve to further increase interest rates at the start of 2027.</p>\n<p>This is bad news for crypto... https://t.co/T5rs8sp9Dx</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139234985349431660\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139234985349431660</a> ｜ 互动数据：赞 36 · 转发 0 · 收藏 2 · 回复 8 · 浏览 7287</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139232821130752233",
+    "title": "自媒体实战复盘：把 X 选题搬到抖音不是「降维打击」，核心在于「掘金」与二次加工",
+    "originalTitle": "被Q了，也延伸着说一下我的看法",
+    "author": "@dashiAIxz (大师的AI小灶)",
+    "summary": "AI 内容创作者「大师的AI小灶」结合跨平台实操经验指出，做 X 和做抖音的底层逻辑差异很大，直接把 X 爆款搬到抖音能火的极少。他认为用「降维打击」形容跨平台搬运会遮蔽最关键的「掘金」环节，所有海外选题都必须结合抖音语境做二次再加工。",
+    "url": "https://x.com/dashiAIxz/status/2139232821130752233",
+    "source": "X",
+    "publishedAt": "2027-01-02T05:30:24.000Z",
+    "fetchedAt": "2027-01-02T06:58:52.289Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "内容生产",
+      "行业观察",
+      "独立开发"
+    ],
+    "region": [
+      "中国",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "抖音",
+      "自媒体",
+      "选题方法论",
+      "内容运营"
+    ],
+    "context": "对同时运营 X 与中文短视频平台的内容团队而言，信息差只是起点，按平台受众习惯重写叙事节奏与钩子才决定转化上限。",
+    "contentHtml": "<p>不少创作者习惯把从 X 搬选题做抖音看作信息差「降维打击」，但「大师的AI小灶」在复盘中直言，X 原帖原样照搬到抖音几乎很难跑出爆款。</p>\n<p>真正拉开差距的是中间的「掘金」与再加工环节——需要把 X 上偏极客、偏碎片化的海外动态，重新提炼成符合抖音短视频节奏和大众认知门槛的表达。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dashiAIxz（大师的AI小灶） · 2027-01-02 13:30（北京时间）</p>\n<p>被Q了，也延伸着说一下我的看法<br>做X和做抖音有很大区别</p>\n<p>我也经常会从X上捞一些选题去抖音<br>但我认为不能简单的用「降维打击」来形容这件事<br>这个词会天然的遮蔽掉一个重要的环节<br>我称之为「掘金」</p>\n<p>X上直接发到抖音上能火的内容少之又少</p>\n<p>可以这么说，选题都是需要再加工的</p>\n<p>所以，我一般采用三个方法： https://t.co/GoqQziBDia</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dashiAIxz/status/2139232821130752233\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dashiAIxz/status/2139232821130752233</a> ｜ 互动数据：赞 18 · 转发 3 · 收藏 16 · 回复 5 · 浏览 912</p>"
   },
   {
     "id": "x-hot-20270102-2139230203855708174",
@@ -16046,343 +16376,5 @@
       "大风预警"
     ],
     "context": "此轮寒潮覆盖东北、华东至华南、云南多地，0℃线大幅南压，影响范围广。"
-  },
-  {
-    "id": "aihot-20261231-simon-willison-1481a90d",
-    "title": "SpaceX Super Intelligence 发布 Grok 5：1.8 万亿参数、22 万块 GPU 训练 11 天",
-    "originalTitle": "Grok 5 and River-1-Base",
-    "summary": "SpaceX Super Intelligence 在 2026 年最后一天发布 Grok 5，这是一个 1.8 万亿参数的 looped transformer 模型，训练数据达 100 万亿 token，也是其新 C++ 技术栈下的首个模型，在 22 万块 NVIDIA GPU 上训练了 11 天。Artificial Analysis 给出 60 分，与 Gemini 4 Neon 持平，比 SpaceX 上代最强模型 Grok 4.7 高 25 分，仅次于 OpenAI 和 Anthropic 的最佳模型。官方还称其在真实世界 SpaceX 和 Tesla 工程基准上超过所有公开可用模型。",
-    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-    "source": "Simon Willison",
-    "publishedAt": "2026-12-31T23:33:36.000Z",
-    "fetchedAt": "2027-01-01T21:01:13.674Z",
-    "score": 93,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "大模型",
-      "模型发布",
-      "Agent 智能体",
-      "开源生态"
-    ],
-    "region": [
-      "AI精选",
-      "个人"
-    ],
-    "tags": [
-      "个人",
-      "Grok 5",
-      "SpaceX Super Intelligence",
-      "模型发布",
-      "基准测试"
-    ],
-    "context": "官方公告罕见披露了超出一般闭源前沿实验室的技术细节，第三方评测与内部基准的落差值得关注。",
-    "contentHtml": "<p>31st December 2026</p><p>It’s the last day of 2026 and two separate labs are rushing out one last model.</p><p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">“SI” embarrassment</a> by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-12\">on October 12th</a>) just <a href=\"https://spacexsi.com/news/grok-5\">announced Grok 5</a>.</p><p>Their internal benchmarks rank it highly:</p><blockquote>\n<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>\n</blockquote><p>Artificial Analysis <a href=\"https://artificialanalysis.ai/articles/grok-5\">score it equal to Gemini 4 Neon</a>, just behind OpenAI and Anthropic’s best models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7.</p><p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p><blockquote>\n<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>\n<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>\n</blockquote><p>They even talked about their power usage during training:</p><blockquote>\n<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>\n</blockquote><p>I got access to the Grok-5 beta in Grok Build. Here’s <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F7ced94037555476a3e8cdf778839dced#assistant\">a transcript for Generate an SVG of a pelican riding a bicycle</a>.</p><p><img src=\"https://static.simonwillison.net/static/2026/grok-5-pelican.webp\" alt=\"It's very good - legs either side of the pelicans, recognizable pelican, good background.\"></p><h4>And River-1-Base from a former-xAI co-founder</h4><p>In related news, also releasing today is <a href=\"https://river.ai/river-1-base\">River-1-Base</a> from newcomer River. River’s CEO and co-founder is <a href=\"https://twitter.com/ibab\">Igor Babuschkin</a>, who previously co-founded xAI.</p><p>River-1-Base <a href=\"https://twitter.com/river_ai_inc/status/2138699333369495631\">is a</a> “2.66T-parameter open-weight model (52.8B active, 1M context)”:</p><blockquote>\n<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>\n<p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>\n</blockquote><p>2.66T parameters works out as <a href=\"https://huggingface.co/riverai-org/River-1-Base\">5.32 TB</a> on Hugging Face, where it’s released under <a href=\"https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE\">an open weight license</a> that requires that any downstream model clearly carry “River” in its name.</p><p>I haven’t tried River-1 yet—I’m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p><p>It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.</p>",
-    "author": "Simon Willison"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-250a363a",
-    "title": "刚果（金）政府与反政府联盟\"国家重建阵线\"同意实施为期一个月的人道主义停火",
-    "originalTitle": "刚果（金）政府与反政府联盟同意人道主义停火",
-    "summary": "刚果（金）政府12月31日发布声明，宣布与反政府政治军事联盟\"国家重建阵线\"同意实施为期一个月的人道主义停火，经双方同意可延长。停火于刚果（金）东部时间31日22时生效，双方将为受冲突影响地区的人道主义援助提供便利，保障人员及物资自由通行。",
-    "url": "https://finance.eastmoney.com/a/202701013969633421.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T23:30:25.000Z",
-    "fetchedAt": "2026-12-31T23:38:10.454Z",
-    "score": 54,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际地缘政治",
-      "A股",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "刚果金",
-      "人道主义停火",
-      "国际快讯",
-      "地缘政治"
-    ],
-    "context": "刚果（金）东部长期冲突出现缓和迹象，停火为当地人道救援开辟窗口，值得持续关注其延续情况。"
-  },
-  {
-    "id": "aihot-20261231-wscn-global-02ef6fb1",
-    "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
-    "author": "杨宸",
-    "summary": "长江证券认为，黄金牛市尚未终结，行情或在2027年一季度筑底。该机构同时表示，投资者布局黄金不必等待美联储降息。",
-    "url": "https://wallstreetcn.com/articles/3789355",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-31T23:30:20.000Z",
-    "fetchedAt": "2026-12-31T23:38:10.454Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "大宗商品",
-      "市场观点",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "黄金",
-      "长江证券",
-      "美联储",
-      "贵金属"
-    ],
-    "context": "在市场普遍紧盯美联储政策节奏的背景下，这一不依赖降息时点的黄金布局思路值得关注。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-f7a7f22d",
-    "title": "欧核中心确认三个“全粲”四夸克粒子 为检验强相互作用理论提供新路径",
-    "summary": "欧洲核子研究中心紧凑缪子线圈（CMS）合作组发现有力证据，表明存在3个由两个粲夸克和两个反粲夸克组成的“全粲”四夸克粒子。这一成果让科学家对这类奇特粒子有了更清晰的认识，也为探索强相互作用如何将夸克结合成复合粒子提供了新线索。",
-    "url": "https://finance.eastmoney.com/a/202701013969633317.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T23:29:55.000Z",
-    "fetchedAt": "2026-12-31T23:38:10.454Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "科学研究",
-      "科技前沿",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "粒子物理",
-      "欧核中心",
-      "CMS合作组",
-      "基础科学"
-    ],
-    "context": "四夸克粒子是基础物理研究前沿方向，CMS合作组的确认结果为检验强相互作用理论提供了新的实验路径。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-66ecb017",
-    "title": "美规划委员会跨年夜投票批准特朗普在华盛顿兴建锦标赛级高尔夫球场",
-    "summary": "美国国家首都规划委员会（NCPC）当地时间2026年12月31日以7票赞成、4票反对，投票批准特朗普在华盛顿兴建锦标赛级高尔夫球场。该委员会成员中特朗普任命人员及盟友占多数，投票前经历了近5小时的公众反对听证。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawap9976145.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T23:27:15.000Z",
-    "fetchedAt": "2026-12-31T23:38:10.454Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政府动态",
-      "海外",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "特朗普",
-      "NCPC",
-      "华盛顿",
-      "高尔夫球场"
-    ],
-    "context": "由被监督对象任命人员主导的规划机构批准其私人项目，投票前反对声强烈，决定颇具争议。"
-  },
-  {
-    "id": "x-hot-20261231-2138775979669467498",
-    "title": "特朗普将加拿大汽车及零部件关税上调至 35%，1 月 4 日生效",
-    "originalTitle": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th.",
-    "author": "@KobeissiLetter (The Kobeissi Letter)",
-    "summary": "特朗普宣布把来自加拿大的汽车及汽车零部件关税提高至 35%，新税率将于 1 月 4 日正式生效。尽管特朗普本周与加拿大总理马克·卡尼通了话，但据《华尔街日报》报道，美加更广泛的贸易休战谈判仍陷入僵局。",
-    "url": "https://x.com/KobeissiLetter/status/2138775979669467498",
-    "source": "X",
-    "publishedAt": "2026-12-31T23:15:04.000Z",
-    "fetchedAt": "2027-01-01T00:56:40.628Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "关税政策",
-      "美加贸易",
-      "汽车产业链",
-      "宏观政策"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "特朗普",
-      "关税",
-      "加拿大",
-      "贸易战"
-    ],
-    "context": "北美汽车供应链跨美加边境高度耦合，35% 关税落地将扰动整车与零部件企业盈利预期及通胀路径。",
-    "contentHtml": "<p>美加贸易摩擦在 2027 年开年即再度升级，汽车及零部件关税上调至 35% 将直接冲击高度一体化的北美汽车供应链。</p>\n<p>短期内北美车企成本预期与加元汇率将面临新一轮承压，市场也在紧盯 1 月 4 日生效前双方是否还有临时磋商空间。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2027-01-01 07:15（北京时间）</p>\n<p>BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th.</p>\n<p>Trump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain &quot;stuck,&quot; per WSJ.</p>\n<p>The US-Canada trade war is ramping up again.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2138775979669467498\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/KobeissiLetter/status/2138775979669467498</a> ｜ 互动数据：赞 1,081 · 转发 0 · 收藏 62 · 回复 97 · 浏览 140,776</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138774959824748988",
-    "title": "SpaceXSI 发布 Grok 5 Beta：综合智能指数升至 60 分，API 报价低于主流旗舰",
-    "originalTitle": "SpaceXSI 发布了 Grok 5 Beta，主打写代码、工程和办公。在第三方机构 Artificial Analysis 的综合智能指数上，它从上一代 Grok 4.7 的 34 分涨到 60 分，回到第一梯队。",
-    "author": "@dotey (宝玉)",
-    "summary": "博主宝玉整理了 SpaceXSI 发布的 Grok 5 Beta 核心信息：主打写代码、工程与办公，在 Artificial Analysis 综合智能指数上从上一代 Grok 4.7 的 34 分跃升至 60 分，重回第一梯队。API 标价输入 2 美元/百万 Token、输出 6 美元/百万 Token（测试期五折），明显低于 Opus 5.6 和 GPT-6.3 Astra。",
-    "url": "https://x.com/dotey/status/2138774959824748988",
-    "source": "X",
-    "publishedAt": "2026-12-31T23:11:01.000Z",
-    "fetchedAt": "2027-01-01T00:56:40.628Z",
-    "score": 87,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "Grok 5",
-      "大模型定价",
-      "AI编程",
-      "前沿模型"
-    ],
-    "region": [
-      "美国",
-      "中国",
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Grok5",
-      "API定价",
-      "AI编程",
-      "大模型"
-    ],
-    "context": "Grok 5 在智力跑分重返第一梯队的同时给出极具侵略性的 API 报价，将加剧 2027 年编程与工程模型价格战。",
-    "contentHtml": "<p>从榜单站位看，Grok 5（60 分）已紧咬 Claude Opus 5.6（65 分）、Claude Fable 5.2（62 分）与 GPT-6.3 Astra（61 分），略高于 Gemini 4 Neon（59 分）。</p>\n<p>定价和入口策略也很激进：200 美元/月的 Ultra 用户已可直接使用，并支持在编程工具 Grok Build 中试用；API 标价远低于同梯队竞品，但超过 25.6 万 Token 提示词会按两倍计费，百万上下文开放后按三倍计费。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2027-01-01 07:11（北京时间）</p>\n<p>SpaceXSI 发布了 Grok 5 Beta，主打写代码、工程和办公。在第三方机构 Artificial Analysis 的综合智能指数上，它从上一代 Grok 4.7 的 34 分涨到 60 分，回到第一梯队。</p>\n<p>前面还有 Claude Opus 5.6（65 分）、Claude Fable 5.2（62 分）和 GPT-6.3 Astra（61 分），Gemini 4 Neon 以 59 分紧跟在 Grok 5 之后。</p>\n<p>每月 200 美元的 Ultra 用户现在就能用。其他人可以用 Grok 账号在 https://t.co/KSCdorhfe6 申请，等邮件邀请。拿到资格后，也能在编程工具 Grok Build（以前的 Cursor）里试。</p>\n<p>API 目前只给部分企业团队，每百万 Token 输入 2 美元、输出 6 美元，测试期再打五折。对比一下，Opus 5.6 是 4/20 美元，GPT-6.3 Astra 是 8/40 美元，Neon 是 3/15 美元。</p>\n<p>提示词达到 25.6 万 Token，整个请求按两倍计价。100 万 Token 的长上下文要等测试期结束后开放，按标价的三倍收费。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2138774959824748988\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dotey/status/2138774959824748988</a> ｜ 互动数据：赞 20 · 转发 0 · 收藏 7 · 回复 22 · 浏览 10,240</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138774199196110853",
-    "title": "中国将数字人民币写入法律作为法定货币，2027 年 4 月 1 日起境内不得拒收",
-    "originalTitle": "🚨🇨🇳 HUGE: China has written the digital yuan into law as official money that no one in the country may refuse, starting April 1, 2027.",
-    "author": "@BSCNews (BSCN)",
-    "summary": "BSCN 报道称，中国已将数字人民币正式写入法律并确立其法定货币地位，自 2027 年 4 月 1 日起，国内任何单位和个人均不得拒收数字人民币。",
-    "url": "https://x.com/BSCNews/status/2138774199196110853",
-    "source": "X",
-    "publishedAt": "2026-12-31T23:08:00.000Z",
-    "fetchedAt": "2027-01-01T00:56:40.628Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "数字人民币",
-      "央行数字货币",
-      "金融政策"
-    ],
-    "region": [
-      "中国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "数字人民币",
-      "金融监管",
-      "法定货币"
-    ],
-    "context": "法定受理条款落地将显著拓宽数字人民币的真实流通场景，也是全球主要经济体 CBDC 立法的重要节点。",
-    "contentHtml": "<p>数字人民币从长期试点迈入明确的法律强制受理阶段，意味着其在日常零售、公共缴费和商业结算中的法偿地位与现金完全对齐。</p>\n<p>随着 2027 年 4 月 1 日生效节点临近，线下商户收单终端、支付清算系统与银行侧配套改造预计将加速推进。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-01 07:08（北京时间）</p>\n<p>🚨🇨🇳 HUGE: China has written the digital yuan into law as official money that no one in the country may refuse, starting April 1, 2027.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138774199196110853\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2138774199196110853</a> ｜ 互动数据：赞 265 · 转发 0 · 收藏 37 · 回复 4 · 浏览 11,643</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138773078805303424",
-    "title": "OpenAI 跨年夜更新 openai/math，一次性放出 45 篇 AI 数学论文",
-    "originalTitle": "🚨 OpenAI just dropped a nuclear NYE update to openai/math, right before 2027 even started.",
-    "author": "@Lentils80 (Lentils)",
-    "summary": "在 2027 年到来前夕，OpenAI 向 openai/math 仓库集中发布了 45 篇新的 AI 数学论文。涉及题目包括三维无外力 Navier-Stokes 方程爆破、弱/强宇宙监督猜想、西蒙猜想，以及多达 29 篇围绕广义黎曼猜想与朗兰兹纲领的研究。",
-    "url": "https://x.com/Lentils80/status/2138773078805303424",
-    "source": "X",
-    "publishedAt": "2026-12-31T23:03:33.000Z",
-    "fetchedAt": "2027-01-01T00:56:40.628Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "OpenAI",
-      "AI数学",
-      "前沿模型",
-      "科学研究"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "OpenAI",
-      "AI数学",
-      "论文",
-      "前沿模型"
-    ],
-    "context": "AI 自动生成大规模高难数学预印本正在倒逼学界加速引入形式化验证工具。",
-    "contentHtml": "<p>OpenAI 赶在跨年夜集中放出 45 篇高难度数学论文，覆盖流体力学、引力理论以及广义黎曼与朗兰兹纲领等核心领域。</p>\n<p>这批论文目前都属于模型生成的声明性成果，真正价值取决于数学界后续形式化验证和同行评议能通过多少，但 AI 科研产出速度已明显跨入新量级。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Lentils80（Lentils） · 2027-01-01 07:03（北京时间）</p>\n<p>🚨 OpenAI just dropped a nuclear NYE update to openai/math, right before 2027 even started.</p>\n<p>45 new AI papers claiming:</p>\n<p>- Unforced 3D Navier-Stokes blowup<br>- Weak &amp;amp; strong cosmic censorship broken<br>- Simon's conjecture + halting in gravity<br>- Grand Riemann &amp;amp; Langlands (29 papers) https://t.co/1CyQQCRb8O</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Lentils80/status/2138773078805303424\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Lentils80/status/2138773078805303424</a> ｜ 互动数据：赞 167 · 转发 0 · 收藏 17 · 回复 3 · 浏览 5,900</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138771677161066817",
-    "title": "OpenAI 内部模型提交 732 页论文，提出彭罗斯 57 年宇宙监督猜想反例",
-    "originalTitle": "BREAKING: An internal OpenAI model has proposed a counterexample to Roger Penrose’s 57-year-old cosmic censorship conjecture.",
-    "author": "@askalphaxiv (alphaXiv)",
-    "summary": "alphaXiv 披露，OpenAI 一款内部模型发布了一份长达 732 页的论文，声称给出了罗杰·彭罗斯 1969 年提出的“宇宙监督猜想”的反例。论文描述了一种仅靠引力波就能形成“裸奇点”、并让各个方向的远处观测者都能看到的情形。",
-    "url": "https://x.com/askalphaxiv/status/2138771677161066817",
-    "source": "X",
-    "publishedAt": "2026-12-31T22:57:58.000Z",
-    "fetchedAt": "2027-01-01T00:56:40.628Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "OpenAI",
-      "AI科研",
-      "前沿模型",
-      "理论物理"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "OpenAI",
-      "AI科研",
-      "彭罗斯",
-      "宇宙监督猜想"
-    ],
-    "context": "前沿大模型正从辅助写代码向独立挑战数十年未解的数学与物理难题延伸，学界验证结果备受关注。",
-    "contentHtml": "<p>彭罗斯在 1969 年提出的宇宙监督猜想认为，引力坍缩产生的奇点通常会被黑洞事件视界遮挡，不会直接暴露在宇宙中。</p>\n<p>OpenAI 内部模型试图通过 732 页推导构造纯引力波形成裸奇点的反例；不过这类超长 AI 数学物理证明仍需学界同行逐段核验，尚不能直接视为定论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@askalphaxiv（alphaXiv） · 2027-01-01 06:57（北京时间）</p>\n<p>BREAKING: An internal OpenAI model has proposed a counterexample to Roger Penrose’s 57-year-old cosmic censorship conjecture.</p>\n<p>In 1969, Penrose proposed that when gravitational collapse creates a singularity, a black hole should generally form around it, hiding it from the rest of the universe.</p>\n<p>In a 732-page paper, OpenAI describes a scenario in which gravitational waves alone create a “naked singularity” visible to distant observers in every direction.</p>\n<p>https://t.co/LD9yRwsyml</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/askalphaxiv/status/2138771677161066817\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/askalphaxiv/status/2138771677161066817</a> ｜ 互动数据：赞 541 · 转发 0 · 收藏 145 · 回复 17 · 浏览 29,312</p>"
   }
 ]
