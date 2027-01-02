@@ -1,0 +1,20 @@
+{
+  "slug": "0xmovez-software-factories-2027",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 2315,
+  "chunks": 1,
+  "duration_ms": 440208,
+  "duration": "07:20",
+  "cache_hash": "7dc2ce5a644670cd",
+  "highlights": [
+    "智能体失败源于上下文缺失：多数问题不是不会写代码，而是仓库未固化命令与协作契约；AGENTS.md应记录实际运行得到的命令，以及“一张工单、一个worktree、一个PR”，让约束可重复执行而非反复口述。",
+    "工单化编排替代聊天值守：GPT-6.3 Astra规划分派，GPT-6.2 Sol构建且最多并行6个，GPT-6 Luna整理队列；每单绑定文件、测试与停止规则，只信证据，最多退回两次后挂起。",
+    "构建隔离阻断并发破坏：一张工单对应一个worktree和一次性沙箱，codex-universal还原云端环境，crabbox承载测试；通过文件级责任边界，避免两个智能体在同一目录互相覆盖。",
+    "证据审查替代自报完成：合并前须交叉阅读diff、工单、测试输出和截图；4个只读智能体并行审查，认证、计费、数据与迁移强制人工核查，oracle提供异模型第二意见，否则不予批准。",
+    "人控交付以结果衡量：看板汇总状态与成本，CodexBar监控额度，但合并权保留给人；规则与审查层未跑通前禁开夜间自动运行。5个月产出100万行、合并约1500个PR，工程师日均3.5个，前3周合入量增500%。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}

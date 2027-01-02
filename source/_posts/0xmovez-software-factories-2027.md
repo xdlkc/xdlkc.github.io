@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/0xMovez/status/2138386783520112996
 original_title: "i swear to God, if you build your Software Factories like this in 2027, you'll g"
 canonical_original: true
+audio: /uploads/0xmovez-software-factories-2027/audio.mp3
+audio_mode: podcast
+audio_duration: "07:20"
 ---
 
 > 中文翻译（由 agy 译制）｜原作者：Movez (@0xMovez)｜原文：<https://x.com/0xMovez/status/2138386783520112996>（2026-12-30）
