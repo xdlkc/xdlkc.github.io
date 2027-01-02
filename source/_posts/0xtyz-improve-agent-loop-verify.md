@@ -14,6 +14,9 @@ original_url: https://x.com/0xTYZ/status/2138159067067752693
 original_title: "是时候改进 Agent Loop Verify"
 canonical_original: true
 cover: /uploads/0xtyz-improve-agent-loop-verify/cover.png
+audio: /uploads/0xtyz-improve-agent-loop-verify/audio.mp3
+audio_mode: podcast
+audio_duration: "06:49"
 ---
 
 > 原作者：tengyz (@0xTYZ)｜原文：<https://x.com/0xTYZ/status/2138159067067752693>（2026-12-30）
