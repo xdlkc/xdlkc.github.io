@@ -299,6 +299,71 @@
     "contentHtml": "<p>当地时间1月1日晚，美国总统特朗普称，美军袭击了一场据信有伊朗最高领袖和伊朗伊斯兰革命卫队负责人参加的会议。特朗普声称，两人均已死亡的可能性为50%，甚至可能达到70%。特朗普称，预计将在24至48小时内获知结果。（央视新闻）</p>"
   },
   {
+    "id": "x-hot-20270102-2139186732507750551",
+    "title": "426B 模型用上 65 万亿 Token 训练，业内热议重写底层训练与推理栈已成刚需",
+    "originalTitle": "Another great release. And 65 Trillion tokens for about 426B parameters. 🤯",
+    "author": "@gauravisnotme (Gaurav)",
+    "summary": "AI 基础设施观察者 Gaurav 评述近期密集的大模型发布称，426B 参数规模配 65 万亿 Token 训练量背后，真正的核心信号是团队必须彻底砍掉冗余软件层、按自身需求重写训练、推理与强化学习底层栈。",
+    "url": "https://x.com/gauravisnotme/status/2139186732507750551",
+    "source": "X",
+    "publishedAt": "2027-01-02T02:27:15.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "模型训练",
+      "算力与基础设施"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "大模型训练",
+      "AI基础设施",
+      "推理优化",
+      "NCCL"
+    ],
+    "context": "超大 Token 规模与定制化软硬件栈正成为头部模型拉开差距的关键，底层系统工程能力（如重写通信库与编译框架）的稀缺性进一步抬升。",
+    "contentHtml": "<p>近期一批新模型释放出明确信号：在 426B 参数规模上喂入约 65 万亿 Token 训练数据，已经把底层训练、推理与强化学习（RL）系统的效率推向极限。</p>\n<p>作者指出，彻底剔除臃肿软件层、按自身负载重写底层栈（甚至重写类似 NCCL 或 JAX 的组件）不再是可选项，能深入底层排错与纠偏的资深系统工程师正变得前所未有地稀缺。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@gauravisnotme（Gaurav） · 2027-01-02 10:27（北京时间）</p>\n<p>Another great release. And 65 Trillion tokens for about 426B parameters. 🤯</p>\n<p>The message with all the model releases in the last week or so is that rebuilding the stack to fit to your needs, completely nuking all the bloatware - whether that’s inference, training, RL - is essential and no longer a “what if” question.</p>\n<p>This also means that expertise is more valuable than ever because if you are rewriting NCCL or a JAX equivalent, you need to have people who can swarm hard but also debug if things go wrong and course correct as and when needed.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/gauravisnotme/status/2139186732507750551\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/gauravisnotme/status/2139186732507750551</a> ｜ 互动数据：赞 14 · 转发 0 · 收藏 2 · 回复 3 · 浏览 496</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139186703336341905",
+    "title": "英伟达传将开源 2 万亿参数稀疏 MoE 旗舰模型 Nemotron，以开源生态反哺 GPU 算力需求",
+    "originalTitle": "英伟达明年要开源自家旗舰大模型了。",
+    "author": "@gchao111 (华尔街老闲鱼)",
+    "summary": "博主华尔街老闲鱼解读称，英伟达计划开源旗下 2 万亿总参数稀疏 MoE 旗舰模型 Nemotron（单 Token 激活约千亿参数），瞄准 Agent、推理与编码场景，意图通过繁荣本地部署与微调生态继续拉动自家 GPU 集群需求。",
+    "url": "https://x.com/gchao111/status/2139186703336341905",
+    "source": "X",
+    "publishedAt": "2027-01-02T02:27:08.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "开源生态",
+      "算力与基础设施"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "英伟达",
+      "Nemotron",
+      "开源大模型",
+      "MoE"
+    ],
+    "context": "硬件巨头直接下场开源超大参数旗舰模型，既冲击头部闭源模型护城河，也通过放大开源推理和微调工作负载对冲市场对算力过剩的担忧。",
+    "contentHtml": "<p>消息称英伟达正筹备开源旗舰大模型 Nemotron，采用 2 万亿总参数稀疏 MoE 架构、单 Token 激活约 1000 亿参数，主打 Agent、复杂推理与代码生成能力。</p>\n<p>从商业逻辑看，英伟达通过放开高性能开源权重吸引企业和开发者做本地部署与行业微调，能够把软件生态与自家 GPU 集群吞吐需求深度绑定，提前化解“模型压缩导致算力过剩”的市场疑虑。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@gchao111（华尔街老闲鱼） · 2027-01-02 10:27（北京时间）</p>\n<p>英伟达明年要开源自家旗舰大模型了。</p>\n<p>英伟达其实早就在偷偷训练自己的大模型了，而且现在还放话，要开源给全世界用。</p>\n<p>传闻这款旗舰叫Nemotron，目标性能直接对标Anthropic和OpenAI那些头部闭源模型。</p>\n<p>架构是2万亿总参数的稀疏MoE，单token只激活大概1000亿参数，专门冲着Agent、推理、编码这些场景去的。</p>\n<p>很多人之前一直觉得英伟达不就是卖芯片的嘛，结果现在才发现，人家早就下场自己搞模型了，默默把模型层这块拼图也补上了。</p>\n<p>往后模型赛道的竞争肯定会更卷。开源权重一放开，各家企业、实验室都能拿到基础模型去微调、二次开发，闭源模型的护城河肯定会被持续冲击。</p>\n<p>市场一直有个担心：大模型越来越高效、压缩技术越来越强，会不会算力硬件慢慢就过剩了？</p>\n<p>英伟达这次开源旗舰模型，恰恰就是提前把这个预期给化解了。</p>\n<p>它的思路其实挺清晰的，把强能力的模型放出来，吸引全球大量开发者、企业基于这套模型去做本地部署、行业微调、智能体开发。</p>\n<p>模型越好用，想跑起来、想把推理吞吐拉满，就越离不开英伟达自家的GPU集群，等于用模型生态反过来带动硬件的持续需求。</p>\n<p>别人还在担心芯片卖不动的时候，它直接自己下场做模型、还开源模型，把软硬件生态牢牢攥在手里。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/gchao111/status/2139186703336341905\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/gchao111/status/2139186703336341905</a> ｜ 互动数据：赞 3 · 转发 0 · 收藏 1 · 回复 1 · 浏览 88</p>"
+  },
+  {
     "id": "aihot-20270102-sina-finance-f0668501",
     "title": "国际油价暗盘飙升8%：伊朗大规模无人机打击中东美军基地，并向以色列发射约30枚导弹",
     "originalTitle": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹",
@@ -369,6 +434,39 @@
     "contentHtmlZh": "<p>{\"t\": [\"</p><p>美国和以色列再次对伊朗各地发动空袭，重新点燃了这场使该地区陷入动荡、却近一年仍未能迫使德黑兰政府屈服的冲突。(来源：彭博社)</p><p>\"]}</p>"
   },
   {
+    "id": "x-hot-20270102-2139184402047594503",
+    "title": "美国司法部拟没收 800 万美元涉案加密资产，系 2024 年 1.5 亿美元 XRP 盗窃案追赃",
+    "originalTitle": "🚨 $XRP: The US Justice Department is moving to seize $8 MILLION in crypto tied to the $150M XRP theft of 2024. Most of ",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 报道称，美国司法部正推进没收价值 800 万美元的加密资产，这些资金关联 2024 年发生的 1.5 亿美元 XRP 盗窃案，目前大部分已冻结在币安平台。",
+    "url": "https://x.com/BSCNews/status/2139184402047594503",
+    "source": "X",
+    "publishedAt": "2027-01-02T02:18:00.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "加密资产",
+      "政策与监管",
+      "国际快讯"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "XRP",
+      "美国司法部",
+      "加密监管",
+      "币安"
+    ],
+    "context": "针对大额加密盗窃案的跨平台冻结与司法没收持续推进，显示中心化交易所配合执法机构追赃的常态化趋势。",
+    "contentHtml": "<p>美国司法部已启动法律程序，计划没收与 2024 年 1.5 亿美元 XRP 盗窃案相关的 800 万美元加密资产。</p>\n<p>这批涉案资金的绝大部分此前已在币安（Binance）被冻结，后续将按司法程序处理。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 10:18（北京时间）</p>\n<p>🚨 $XRP: The US Justice Department is moving to seize $8 MILLION in crypto tied to the $150M XRP theft of 2024. Most of it was frozen at Binance.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139184402047594503\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139184402047594503</a> ｜ 互动数据：赞 128 · 转发 0 · 收藏 6 · 回复 11 · 浏览 7964</p>"
+  },
+  {
     "id": "aihot-20270102-wscn-global-c2539097",
     "title": "国联民生：银行松绑≠自动买债，2027年难现“总量宽松”，美元流动性迎三大分流",
     "originalTitle": "银行松绑≠自动买债！国联民生：2027年难现“总量宽松”，美元流动性正迎来三大分流",
@@ -401,6 +499,73 @@
       "美元流动性"
     ],
     "context": "作为2027年初的流动性展望，该研判直接关系债市走向与市场对政策宽松预期的定价。"
+  },
+  {
+    "id": "x-hot-20270102-2139182367013245141",
+    "title": "美以对伊朗空袭战况升级：美军出动 B-1 轰炸机、行动预计持续数日，伊朗启动导弹反击",
+    "originalTitle": "美国和以色列对伊朗发动新一轮空袭。",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "外汇交易员综合美媒、新华社与伊朗媒体消息称，数十架美军军机及多架 B-1 轰炸机参与本轮空袭，CNN 称联合行动预计持续数日；伊朗多处桥梁和西北部高速受损，革命卫队已启动代号“明确胜利”的导弹反击。",
+    "url": "https://x.com/fxtrader/status/2139182367013245141",
+    "source": "X",
+    "publishedAt": "2027-01-02T02:09:55.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 85,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘与国际",
+      "国际快讯",
+      "宏观风险"
+    ],
+    "region": [
+      "全球",
+      "中东",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "中东冲突",
+      "伊朗",
+      "美军",
+      "宏观快讯"
+    ],
+    "context": "相较早间初步战讯，本条汇总补充了 B-1/B-2 轰炸机部署、行动预计持续数日、伊朗交通基础设施受损及革命卫队反击代号等关键进展，对原油和避险资产定价具有直接参考价值。",
+    "contentHtml": "<p>据美国官员与 CNN 消息，数十架美军战机及携带重型载荷的 B-1 轰炸机投入本轮对伊朗空袭，B-2 轰炸机处于待命状态，美以联合军事行动预计将持续数日。</p>\n<p>新华社与伊朗媒体披露，马什哈德一处目标遭袭，伊朗多座关键桥梁被毁、西北部主干高速中断；伊朗革命卫队随后宣布启动代号“明确胜利”的首轮导弹反击。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2027-01-02 10:09（北京时间）</p>\n<p>美国和以色列对伊朗发动新一轮空袭。</p>\n<p>美国官员表示，数十架美军军机参与了此次对伊朗的军事行动，这基本上是“史诗之怒”行动的重启。美国在这次行动中出动了多架B-1轰炸机，机上携带了极重的载荷。</p>\n<p>CNN报道称，美国和以色列此次对伊朗发动的联合军事行动预计将持续数日。</p>\n<p>据新华社报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。</p>\n<p>据伊朗媒体报道，伊朗多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。</p>\n<p>伊朗方面已展开反击，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。伊朗伊斯兰革命卫队当天发表声明说，革命卫队已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。</p>\n<p>伊朗最高国家安全委员会秘书处发表声明说，伊朗无意寻求战争，一直努力通过和平途径维护伊朗人民的权利，但同时已为应对美以再次发动袭击做好准备。声明说，伊朗武装力量将给美国、以色列及其支持者一个“历史性的、难以忘记的教训”，并将在抵抗力量的支持下对敌人展开跨境作战。</p>\n<p>特朗普对美国媒体说，对伊朗的军事打击“远未结束”。此次行动动用了B-1轰炸机，B-2轰炸机已准备就绪，如有需要随时出动。他说，打败伊朗比达成协议更容易。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2139182367013245141\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/fxtrader/status/2139182367013245141</a> ｜ 互动数据：赞 16 · 转发 0 · 收藏 2 · 回复 1 · 浏览 8734</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139179879010546057",
+    "title": "美联储 1 月 4 日起向国际支付开放 FedNow，支持跨境汇款美国段即时结算",
+    "originalTitle": "🚨🇺🇸 3 DAYS: On Monday, January 4, the Federal Reserve opens FedNow to international payments. Banks that opt in can s",
+    "author": "@BSCNews (BSCN)",
+    "summary": "加密与金融快讯账号 BSCN 提示，美联储即时支付系统 FedNow 将于 1 月 4 日（周一）正式向国际支付开放，选择接入的银行可即时发送跨境汇款的美国境内段资金。",
+    "url": "https://x.com/BSCNews/status/2139179879010546057",
+    "source": "X",
+    "publishedAt": "2027-01-02T02:00:01.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "政策与监管",
+      "支付基础设施"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "美联储",
+      "FedNow",
+      "跨境支付",
+      "美元结算"
+    ],
+    "context": "FedNow 是美联储推出的实时全额支付网络，向国际支付开放意味着跨境美元清算效率将显著提速，并对传统代理行和稳定币跨境支付格局形成直接影响。",
+    "contentHtml": "<p>美联储实时支付系统 FedNow 将于 1 月 4 日（周一）正式向国际支付场景开放，距离落地仅剩 3 天。</p>\n<p>选择接入该功能的银行可以直接通过 FedNow 即时处理跨境汇款的美国境内段，缩短传统 SWIFT 代理行链路下的资金到账时间。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 10:00（北京时间）</p>\n<p>🚨🇺🇸 3 DAYS: On Monday, January 4, the Federal Reserve opens FedNow to international payments. Banks that opt in can send the US leg of an overseas payment INSTANTLY.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139179879010546057\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139179879010546057</a> ｜ 互动数据：赞 314 · 转发 0 · 收藏 27 · 回复 16 · 浏览 12069</p>"
   },
   {
     "id": "aihot-20270102-eastmoney-724-1d25ff49",
@@ -464,6 +629,39 @@
       "国际快讯"
     ],
     "context": "科威特地处中东产油区，其安全动态是油价与市场避险情绪的敏感变量，后续细节值得跟踪。"
+  },
+  {
+    "id": "x-hot-20270102-2139175090831155630",
+    "title": "免费 AI 学习站 Grok University 走红：13 份资料覆盖大模型基础、Agent 实战与 Vibe Coding",
+    "originalTitle": "全网都在围观 Grok 5 的跑分，结果老马还偷偷办了所免费 AI 大学！",
+    "author": "@guochen622 (投喂猫)",
+    "summary": "中文 AI 博主投喂猫分享了免费学习站点 Grok University，站内整理了 13 份系统学习资料，涵盖大模型基础概念、AI 员工与多智能体实战，以及 Vibe Coding 与 MCP 并行开发。",
+    "url": "https://x.com/guochen622/status/2139175090831155630",
+    "source": "X",
+    "publishedAt": "2027-01-02T01:41:00.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "开发工具",
+      "学习资源"
+    ],
+    "region": [
+      "全球",
+      "中国"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok",
+      "Agent实战",
+      "Vibe Coding",
+      "MCP"
+    ],
+    "context": "随着 Grok 5 关注度飙升，围绕 Agent 搭建、Skills 自动化和 MCP 编程落地的结构化免费教程在中文开发者社区需求旺盛。",
+    "contentHtml": "<p>在全网讨论 Grok 5 评测表现之际，一套名为 Grok University 的免费 AI 学习资料站引发关注，共包含 13 份学习材料。</p>\n<p>内容分为三大模块：大模型与上下文等入门基础、搭建 AI 员工与多智能体协作的 Agent 实战，以及围绕自主编程、MCP 与成本优化的 Vibe Coding 指南。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@guochen622（投喂猫） · 2027-01-02 09:41（北京时间）</p>\n<p>全网都在围观 Grok 5 的跑分，结果老马还偷偷办了所免费 AI 大学！</p>\n<p>Grok University，13 份学习资料，三大学习方向：</p>\n<p>▪️ AI 入门：大模型、Token、上下文、幻觉。</p>\n<p>▪️ Agent 实战：搭建 AI 员工、Skills、自动化、多智能体协作。</p>\n<p>▪️ Vibe Coding：自主编程、MCP、并行开发、成本优化。</p>\n<p>🔗 https://t.co/ni6fpOi8hC</p>\n<p>英文不好就把课程链接丢给 GPT，让它根据你的水平制定学习路线，边学边实战！</p>\n<p>以前嫌 Grok 太笨，懒得研究 xAI 的生态</p>\n<p>现在感觉再不补课，可能真要跟不上老马了😭</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/guochen622/status/2139175090831155630\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/guochen622/status/2139175090831155630</a> ｜ 互动数据：赞 14 · 转发 2 · 收藏 0 · 回复 20 · 浏览 601</p>"
   },
   {
     "id": "aihot-20270102-eastmoney-724-6db92511",
@@ -562,6 +760,37 @@
     ],
     "context": "被视作伊朗防护最强的地下核设施，事件后续进展牵动中东局势与全球避险情绪。",
     "contentHtml": "<p>以色列媒体1月2日称，美军打击了伊朗镐山。镐山位于伊朗中部伊斯法罕省纳坦兹核设施附近，被认为是伊朗最坚固的地下核设施之一。特朗普此前已多次威胁要对镐山地下核设施发动打击。（新华社）</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139173155206017171",
+    "title": "OpenAI CEO Sam Altman 时隔一年半更新私人动态，与伴侣迎来第三个孩子",
+    "originalTitle": "OpenAI 老板 Sam Altman，时隔 1 年半后，更新了他的私人社交动态，他与他的老公，在上周迎来了第 3 个孩子。",
+    "author": "@_FORAB (AB Kuai.Dong)",
+    "summary": "博主 AB Kuai.Dong 关注到，OpenAI 首席执行官 Sam Altman 时隔一年半更新个人社交动态，宣布自己与伴侣在上周迎来第三个孩子，在科技与 AI 社区引发广泛围观。",
+    "url": "https://x.com/_FORAB/status/2139173155206017171",
+    "source": "X",
+    "publishedAt": "2027-01-02T01:33:18.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 76,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI产业动态",
+      "人物动态"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "Sam Altman",
+      "OpenAI",
+      "AI圈动态"
+    ],
+    "context": "Sam Altman 较少在公开社交账号分享家庭生活，此次时隔一年半发声迅速在中文 X 科技圈获得超 6 万浏览与高互动。",
+    "contentHtml": "<p>OpenAI 老板 Sam Altman 时隔一年半更新私人社交账号，透露自己与伴侣已于上周迎来第三个孩子。</p>\n<p>两人于 2024 年 1 月结婚，此前在 2025 年 2 月和 2026 年 6 月先后迎来前两个孩子。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@_FORAB（AB Kuai.Dong） · 2027-01-02 09:33（北京时间）</p>\n<p>OpenAI 老板 Sam Altman，时隔 1 年半后，更新了他的私人社交动态，他与他的老公，在上周迎来了第 3 个孩子。</p>\n<p>两人在 24 年 1 月结婚，之后通过代孕等形式，在 25 年 2 月和 26 年 6 月，先后有了前两个孩子。 https://t.co/9UI1h1IAyE</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/_FORAB/status/2139173155206017171\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/_FORAB/status/2139173155206017171</a> ｜ 互动数据：赞 201 · 转发 0 · 收藏 32 · 回复 62 · 浏览 60851</p>"
   },
   {
     "id": "aihot-20270102-eastmoney-724-e59835f0",
@@ -799,6 +1028,39 @@
     "contentHtml": "<p>据 BSCN 援引 NBC News 最新报道，受美以联合空袭伊朗事件影响，美国原油期货预计将在周日晚间恢复交易后跳空飙升近 10%。</p>\n<p>此次冲突正值周末休市窗口，市场情绪正在加密市场与预测市场率先释放，周一全球股债汇及能源期货开盘面临剧烈重估。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 09:18（北京时间）</p>\n<p>🚨🛢️ MARKETS: US crude oil is set to jump nearly 10% when trading reopens Sunday night after the strikes on Iran, NBC News reports.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139169302691664151\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139169302691664151</a> ｜ 互动数据：赞 57 · 转发 11 · 收藏 3 · 回复 8 · 浏览 6249</p>"
   },
   {
+    "id": "x-hot-20270102-2139166786016920045",
+    "title": "开源量化框架阿布量化（abu）再受关注：覆盖 A 股、港美股、期货与加密市场",
+    "originalTitle": "阿布量化（abu）这套开源量化系统，A股、美股、港股、期货、期权、比特币全都罩得住——这系统你收了吗？特别在哪？",
+    "author": "@Manorgw (Man ting)",
+    "summary": "中文区用户分享了开源量化交易系统阿布量化（abu），该项目支持 A 股、港股、美股、期货、期权及比特币多市场回测，并将缠论、波浪理论、形态识别与机器学习结合用于策略优化。",
+    "url": "https://x.com/Manorgw/status/2139166786016920045",
+    "source": "X",
+    "publishedAt": "2027-01-02T01:08:00.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 75,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "量化交易",
+      "A股与港股"
+    ],
+    "region": [
+      "全球",
+      "中国"
+    ],
+    "tags": [
+      "X热帖",
+      "开源量化",
+      "阿布量化",
+      "多市场回测",
+      "机器学习"
+    ],
+    "context": "开源量化框架在个人投资者与独立策略研究者中持续具备高收藏价值，跨市场覆盖与配套书单降低了入门门槛。",
+    "contentHtml": "<p>开源量化系统阿布量化（abu）在中文 X 社区再次引发收藏热潮，其主要特点是同时覆盖 A 股、美股、港股、期货、期权与比特币等多类资产。</p>\n<p>框架将传统技术分析（缠论、波浪理论、形态识别）与机器学习结合进行策略优化，并配有《量化交易之路》作为系统教程。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Manorgw（Man ting） · 2027-01-02 09:08（北京时间）</p>\n<p>阿布量化（abu）这套开源量化系统，A股、美股、港股、期货、期权、比特币全都罩得住——这系统你收了吗？特别在哪？</p>\n<p>它把缠论、波浪理论、形态识别和机器学习揉一块儿做策略优化，还配了《量化交易之路》这本书。</p>\n<p>🔗https://t.co/kXPXWmtzhT</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Manorgw/status/2139166786016920045\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Manorgw/status/2139166786016920045</a> ｜ 互动数据：赞 2 · 转发 0 · 收藏 5 · 回复 2 · 浏览 298</p>"
+  },
+  {
     "id": "x-hot-20270102-2139166286458630302",
     "title": "OpenCode 展示全新嵌套式子智能体交互界面，多 Agent 协作可视化体验再升级",
     "originalTitle": "new nested subagent ui is cute",
@@ -896,6 +1158,73 @@
     ],
     "context": "在 Anthropic 等厂商收紧“禁止用自家模型开发竞品 AI”条款的背景下，SpaceXSI 放开 Grok 5 用于 AI 研发的口径，直接戳中模型开发者的合规痛点。",
     "contentHtml": "<p>SpaceX Super Intelligence（@SpaceXSI）正式发布条款澄清，表示 Grok 5 本身就是为辅助 AI/SI 研发工作而打造，将很快更新书面条款把权限写清楚。</p>\n<p>更新后，用户可以在 Grok App、Grok Build 以及 API 中调用 Grok 模型来构建自己的 AI 模型与产品；官方仅保留两项限制：一是不得蒸馏或提取 Grok 模型，二是 Grok Bot 以及 Grok Build 内接入的第三方模型因涉及其他厂商协议，仍须遵守不得用于开发竞品的约束。该帖发布不到一小时浏览量突破 27 万、点赞超 4100。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@SpaceXSI（SpaceX Super Intelligence） · 2027-01-02 09:01（北京时间）</p>\n<p>Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.</p>\n<p>You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:</p>\n<p>- No distilling or extracting our models.<br>- The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies' terms.</p>\n<p>We’ll share when the updated terms are live.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/SpaceXSI/status/2139165034978718117\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/SpaceXSI/status/2139165034978718117</a> ｜ 互动数据：赞 4173 · 转发 337 · 收藏 357 · 回复 265 · 浏览 271441</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139164789553430785",
+    "title": "非程序员用好 GitHub 的 6 个组合搜索技巧与 AI 辅助安装提示词",
+    "originalTitle": "说实话，GitHub可能是很多普通人严重低估的一个网站。",
+    "author": "@Kamilteme (Kami)",
+    "summary": "开发者 Kami 整理了一份面向非编程用户的 GitHub 检索指南，结合 stars、language、in:readme、pushed 与 archived:false 等搜索指令，附上 rembg、Whisper、MarkItDown、PaddleOCR 和 ShareX 等开源替代案例及一键让 AI 评估安装的提示词。",
+    "url": "https://x.com/Kamilteme/status/2139164789553430785",
+    "source": "X",
+    "publishedAt": "2027-01-02T01:00:04.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 78,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "研发效能",
+      "独立开发"
+    ],
+    "region": [
+      "全球",
+      "中国"
+    ],
+    "tags": [
+      "X热帖",
+      "GitHub",
+      "开源工具",
+      "AI效率",
+      "独立开发"
+    ],
+    "context": "借助 AI 辅助阅读文档与排查环境，越来越多非专业程序员开始直接用开源工具替代付费软件，这类实用检索方法在一人公司和内容创作者群体中收藏率较高。",
+    "contentHtml": "<p>博主整理了 6 条实用的 GitHub 搜索语法（如 stars:&gt;1000、in:readme、pushed:&gt;2026-12-01、archived:false 及组合检索），并用 rembg 抠图、Whisper 语音转写、MarkItDown 文档转 Markdown、PaddleOCR 和 ShareX 做了场景示范。</p>\n<p>针对普通人不会配置环境的痛点，帖内还附带了一套标准化 AI 提示词，用于让大模型先核查开源项目的系统兼容性、费用、隐私风险与替代方案，再分步指导安装。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Kamilteme（Kami） · 2027-01-02 09:00（北京时间）</p>\n<p>说实话，GitHub可能是很多普通人严重低估的一个网站。</p>\n<p>以前总觉得GitHub是程序员的专属工具。</p>\n<p>但现在有了AI，即使你不会写代码，也可以尝试使用上面大量优秀的开源项目。</p>\n<p>很多你平时需要付费才能使用的功能，在这里都能找到开源解决方案。</p>\n<p>今天分享6个GitHub搜索技巧。</p>\n<p>每个都附上实际案例和项目链接，建议先收藏。</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>01｜通过Star数量寻找热门项目</p>\n<p>搜索指令：</p>\n<p>stars:&gt;1000</p>\n<p>筛选超过1000颗星的项目。</p>\n<p>比如我想找一个能够自动去除图片背景的工具。</p>\n<p>搜索：</p>\n<p>rembg stars:&gt;1000</p>\n<p>就可以找到这个项目：</p>\n<p>🔗 https://t.co/NAOUXLPfPw</p>\n<p>主要功能：</p>\n<p>· AI自动抠图</p>\n<p>· 去除图片背景</p>\n<p>· 批量处理图片</p>\n<p>· 支持本地运行</p>\n<p>做电商、设计、运营的朋友可以了解一下。</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>02｜通过编程语言筛选项目</p>\n<p>搜索指令：</p>\n<p>language:Python</p>\n<p>比如我想找一个能够将录音转换成文字的工具。</p>\n<p>搜索：</p>\n<p>whisper language:Python</p>\n<p>这里推荐OpenAI开源的Whisper。</p>\n<p>🔗 https://t.co/uWx41XflVr</p>\n<p>主要功能：</p>\n<p>· 语音识别</p>\n<p>· 录音转文字</p>\n<p>· 视频字幕制作</p>\n<p>· 多语言识别</p>\n<p>上课录音、会议记录、视频创作都可以用得上。</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>03｜通过README搜索隐藏的功能</p>\n<p>搜索指令：</p>\n<p>in:readme</p>\n<p>很多项目的名字里根本没有你想搜索的关键词。</p>\n<p>但它的使用说明里面可能恰好有你需要的功能。</p>\n<p>比如我想把PDF、Word、PPT转换成方便AI处理的Markdown文件。</p>\n<p>搜索：</p>\n<p>&quot;PDF&quot; &quot;Markdown&quot; in:readme</p>\n<p>这里推荐微软开源的MarkItDown。</p>\n<p>🔗 https://t.co/llJmEv6JSl</p>\n<p>支持转换：</p>\n<p>· PDF</p>\n<p>· Word</p>\n<p>· Excel</p>\n<p>· PowerPoint</p>\n<p>· HTML</p>\n<p>对于经常需要处理论文、课程资料、办公文件的人来说，非常值得研究。</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>04｜通过更新时间寻找近期有维护的项目</p>\n<p>搜索指令：</p>\n<p>pushed:&gt;2026-12-01</p>\n<p>筛选2026年12月1日之后有代码推送的项目。</p>\n<p>比如我想找一个图片文字识别工具。</p>\n<p>搜索：</p>\n<p>OCR pushed:&gt;2026-12-01</p>\n<p>同类项目中，推荐大家了解一下百度开源的PaddleOCR。</p>\n<p>🔗 https://t.co/4P0kLUKnlt</p>\n<p>主要功能：</p>\n<p>· 图片文字识别</p>\n<p>· PDF文档解析</p>\n<p>· 表格识别</p>\n<p>· 多语言文字提取</p>\n<p>学生党整理笔记、办公人员处理大量文档，都可以了解一下。</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>05｜排除已经归档的项目</p>\n<p>搜索指令：</p>\n<p>archived:false</p>\n<p>有些项目虽然曾经非常火，但已经归档，不再接受正常更新。</p>\n<p>我们可以通过这个条件进行初步筛选。</p>\n<p>比如想找一个电脑截图和录屏工具。</p>\n<p>搜索：</p>\n<p>screen capture archived:false</p>\n<p>推荐一个Windows上的开源神器ShareX。</p>\n<p>🔗 https://t.co/HtkQktwPH4</p>\n<p>主要功能：</p>\n<p>· 屏幕截图</p>\n<p>· 屏幕录制</p>\n<p>· GIF录制</p>\n<p>· 滚动截图</p>\n<p>· 图片编辑</p>\n<p>经常做自媒体、教程的朋友可以看看。</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>06｜组合搜索，才是最值得掌握的技巧</p>\n<p>上面的搜索条件全部可以组合使用。</p>\n<p>比如：</p>\n<p>寻找热门AI视频处理项目：</p>\n<p>AI video stars:&gt;1000 archived:false</p>\n<p>寻找Python自动化工具：</p>\n<p>automation language:Python stars:&gt;5000</p>\n<p>寻找开源知识库：</p>\n<p>knowledge base stars:&gt;1000 archived:false</p>\n<p>寻找AI智能体：</p>\n<p>AI agent stars:&gt;1000 pushed:&gt;2026-12-01</p>\n<p>直接复制到GitHub搜索框即可。</p>\n<p>🔗 https://t.co/NqmrFPNqep</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>07｜不会安装这些项目怎么办？</p>\n<p>这才是我今天最想分享的部分。</p>\n<p>找到感兴趣的GitHub项目之后，把链接发给ChatGPT、Claude或者其他能够读取网页的AI。</p>\n<p>然后复制下面这段提示词：</p>\n<p>「请你帮我详细阅读这个GitHub项目的README、官方文档和安装说明。</p>\n<p>我是一名没有编程基础的普通用户。</p>\n<p>请帮我分析：</p>\n<p>1. 这个项目主要解决什么问题？</p>\n<p>2. 有哪些核心功能？</p>\n<p>3. 是否需要付费或调用付费API？</p>\n<p>4. 是否支持Windows？</p>\n<p>5. 对电脑配置有什么要求？</p>\n<p>6. 有没有现成的安装包？</p>\n<p>7. 是否存在安全和隐私风险？</p>\n<p>8. 有没有更简单的替代方案？</p>\n<p>确认适合我使用后，再一步一步指导我安装和运行。</p>\n<p>每完成一步，等待我反馈后再进行下一步。</p>\n<p>无法确认的信息请明确告诉我，不要自行编造。」</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>最后再分享几个值得收藏的入口：</p>\n<p>GitHub热门项目榜单</p>\n<p>https://t.co/C1H1rA7iNb</p>\n<p>GitHub探索页面</p>\n<p>https://t.co/iQl5XUCD0Q</p>\n<p>GitHub项目分类</p>\n<p>https://t.co/3Vdyi0wsg8</p>\n<p>GitHub官方搜索教程</p>\n<p>https://t.co/1bFjnSuDym</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>当然，开源不代表完全免费，Star数量高也不代表绝对安全。</p>\n<p>运行项目之前，记得检查项目来源、使用许可和权限要求。</p>\n<p>我越来越觉得，在AI时代，信息检索能力是一项非常值得培养的技能。</p>\n<p>很多时候，你遇到的问题，世界上可能早就有人解决过了。</p>\n<p>你只是还不知道怎么找到它。</p>\n<p>以后我会持续分享一些真正有用的AI工具、开源项目和独立开发经验。</p>\n<p>大家有没有什么一直想找，却找不到合适替代品的软件？</p>\n<p>可以告诉我，我整理下一期。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Kamilteme/status/2139164789553430785\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Kamilteme/status/2139164789553430785</a> ｜ 互动数据：赞 4 · 转发 1 · 收藏 5 · 回复 7 · 浏览 619</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139164786273243588",
+    "title": "华尔街日报评论：中国贸易顺差持续扩大，世界需要一份推高人民币的新“广场协议”",
+    "originalTitle": "#年度回顾 本报首席经济评论员Greg Ip写道，中国巨大且不断增长的贸易顺差，正威胁着要掏空其贸易伙伴的产业基础。如今世界需要另一份“广场协议”，但这一次的目标不是压低被高估的美元，而是推高被低估的人民币。https://t.co/RYu",
+    "author": "@ChineseWSJ (华尔街日报中文网)",
+    "summary": "华尔街日报首席经济评论员 Greg Ip 撰文指出，中国庞大且持续增长的贸易顺差正对贸易伙伴的产业基础造成冲击，认为全球需要类似“广场协议”的新机制，但目标从压低美元转为推高被低估的人民币。",
+    "url": "https://x.com/ChineseWSJ/status/2139164786273243588",
+    "source": "X",
+    "publishedAt": "2027-01-02T01:00:03.000Z",
+    "fetchedAt": "2027-01-02T03:05:05.326Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "政策与监管",
+      "外汇"
+    ],
+    "region": [
+      "全球",
+      "中国",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "人民币汇率",
+      "贸易顺差",
+      "广场协议",
+      "宏观经济"
+    ],
+    "context": "随着全球制造业竞争与贸易失衡加剧，西方主流财经媒体近期频繁讨论人民币汇率与经常账户顺差议题，释放出新一轮汇率与贸易博弈信号。",
+    "contentHtml": "<p>华尔街日报中文网转发其首席经济评论员 Greg Ip 的年度回顾文章，聚焦中国持续扩大的贸易顺差对贸易伙伴制造业的挤压效应。</p>\n<p>文章提出世界需要一份新的“广场协议”，并强调与 1985 年压低美元不同，此次核心诉求在于推动被低估的人民币升值。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ChineseWSJ（华尔街日报中文网） · 2027-01-02 09:00（北京时间）</p>\n<p>#年度回顾 本报首席经济评论员Greg Ip写道，中国巨大且不断增长的贸易顺差，正威胁着要掏空其贸易伙伴的产业基础。如今世界需要另一份“广场协议”，但这一次的目标不是压低被高估的美元，而是推高被低估的人民币。https://t.co/RYuVYOPdlT</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ChineseWSJ/status/2139164786273243588\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ChineseWSJ/status/2139164786273243588</a> ｜ 互动数据：赞 16 · 转发 0 · 收藏 1 · 回复 5 · 浏览 7609</p>"
   },
   {
     "id": "x-hot-20270102-2139164782058180683",
@@ -16097,340 +16426,5 @@
       "商品行情"
     ],
     "context": "有色金属收盘价是观察全球工业需求与大宗商品市场情绪的高频指标，铜锡同步走强值得跟踪。"
-  },
-  {
-    "id": "aihot-20261231-bloomberg-markets-bc863b28",
-    "title": "美国被曝权衡对伊朗新一轮打击 中东战争风险飙升",
-    "originalTitle": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
-    "summary": "有报道称美国正权衡对伊朗发动新一轮打击，以色列总理加迪·埃森科特（Gadi Eisenkot）周四主持安全内阁会议，德黑兰誓言报复任何新袭击，中东再度爆发战争的风险明显上升。以色列国家安全委员会主任尼赞·阿隆（Nitzan Alon）刚从美国返回并出席会议。前美国大使詹姆斯·杰弗里（James Jeffrey）表示，若不动用地面部队大规模推翻伊朗政权，单纯军事行动难以带来持久解决方案或迫使德黑兰谈判。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-31T17:52:32.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 85,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "地缘政治",
-      "国际关系",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "中东局势",
-      "伊朗",
-      "以色列",
-      "地缘政治"
-    ],
-    "context": "年末地缘局势骤然升级，中东冲突风险是油价与全球风险资产的关键变量。",
-    "contentHtml": "<p>The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli Prime Minister&nbsp;Gadi Eisenkot&nbsp;chaired a security cabinet meeting on Thursday following the return of his National Security Council chief Nitzan Alon from the US, an Israeli official familiar with the matter said, asking not to be identified due to the sensitivity of the situation. Alon was expected to attend, according to a second official. Former ambassador James Jeffrey said that, absent a large-scale assault with ground forces to topple Iran’s regime, military action alone is unlikely to produce a lasting solution or force Tehran to negotiate.  (Source: Bloomberg)</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p>中东面临再度爆发战争的风险：据报道，美国正在考虑对伊朗发动新一轮打击，以色列召集最高安全官员开会，德黑兰则誓言对任何新的袭击进行报复。一位因事态敏感而要求匿名的知情以色列官员表示，以色列总理&nbsp;Gadi Eisenkot&nbsp;周四主持召开了安全内阁会议，此前其国家安全委员会负责人 Nitzan Alon 已从美国返回。据另一位官员称，Alon 预计将出席。前大使 James Jeffrey 表示，除非动用地面部队发动大规模进攻以推翻伊朗政权，否则仅靠军事行动不太可能带来持久的解决方案，也不太可能迫使德黑兰进行谈判。（来源：彭博）</p><p>\"]}</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138693165465182365",
-    "title": "美国战略石油储备（SPR）跌至 2.557 亿桶历史新低，2026 全年消耗达 38%",
-    "originalTitle": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record.",
-    "author": "@KobeissiLetter (The Kobeissi Letter)",
-    "summary": "最新数据显示，美国战略石油储备（SPR）上周再降 370 万桶至 2.557 亿桶，创有记录以来最低水平，已连续 5 周单周降幅超 300 万桶。2026 全年 SPR 累计消耗 1.575 亿桶（降幅 38%），耗油量是 2023–2025 年补库总量的两倍以上。",
-    "url": "https://x.com/KobeissiLetter/status/2138693165465182365",
-    "source": "X",
-    "publishedAt": "2026-12-31T17:46:00.000Z",
-    "fetchedAt": "2027-01-01T00:02:33.735Z",
-    "score": 85,
-    "tier": "T1",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "能源宏观",
-      "原油",
-      "美国政策"
-    ],
-    "region": [
-      "美国",
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "战略石油储备",
-      "原油",
-      "宏观经济",
-      "美国能源"
-    ],
-    "context": "美国带着史上最低的战略原油缓冲进入 2027 年，一旦地缘冲突或供应冲击再起，能源市场对价格波动的承受空间将大幅收窄。",
-    "contentHtml": "<p>过去 40 周里有 39 周都在下降，累计减少 1.593 亿桶；2026 全年消耗 1.575 亿桶（-38%），不仅把 2023 年 8 月至 2025 年 12 月辛苦补回来的库存吞噬殆尽，还多耗掉一倍以上。</p>\n<p>目前 2.557 亿桶的储备量，较 2010 年 7.266 亿桶的历史峰值低了 65%（少 4.709 亿桶），意味着美国将在能源安全垫最薄的状态下开启 2027 年。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2027-01-01 01:46（北京时间）</p>\n<p>BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record.</p>\n<p>This marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels.</p>\n<p>The SPR has now declined in 39 of the last 40 weeks, down by a total of -159.3 million barrels.</p>\n<p>For the full year 2026, the SPR was drawn down by -157.5 million barrels, or -38%.</p>\n<p>This is more than double the amount added back to the SPR during the entire refill period between August 2023 and December 2025.</p>\n<p>The SPR is now -65%, or -470.9 million barrels below its 2010 all-time high of 726.6 million barrels.</p>\n<p>The US is set to begin 2027 with its lowest strategic oil reserves on record.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2138693165465182365\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/KobeissiLetter/status/2138693165465182365</a> ｜ 互动数据：赞 1,082 · 转发 0 · 收藏 108 · 回复 97 · 浏览 140,312</p>"
-  },
-  {
-    "id": "aihot-20261231-bloomberg-markets-562e357a",
-    "title": "埃克森美孚据悉任命油市老将塔克（Matt Tucker）主管天然气与电力交易",
-    "originalTitle": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
-    "author": "Julian Hast, Yongchang Chin and Stephen Stapczynski",
-    "summary": "埃克森美孚据悉将任命资深石油交易员Matt Tucker出任全球天然气与电力交易主管，消息来自直接知情人士。公司正寻求在该业务提升收入并应对较高的人员流失，该任命旨在强化这一重点领域。",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-31T17:43:14.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "公司动态",
-      "能源",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "埃克森美孚",
-      "人事任命",
-      "天然气交易",
-      "电力交易"
-    ],
-    "context": "能源巨头加码天然气与电力交易人才布局，反映其对交易业务的战略重视，值得关注后续对市场竞争格局的影响。",
-    "contentHtml": "<p>ExxonMobil Holdings Corp. is set to name seasoned oil trader Matt Tucker as global head of natural gas and power trading, according to people with direct knowledge of the moves, an area where the company is seeking to boost revenue and tackle high attrition.</p>"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-fef0bcdf",
-    "title": "报道称黑客入侵Datadog系统 获取合作伙伴数据",
-    "originalTitle": "报道称黑客入侵Datadog系统 获取了合作伙伴数据",
-    "summary": "据报道，黑客入侵了Datadog系统并获取了合作伙伴数据。消息传出后，Datadog股价短线跳水跌近4%。",
-    "url": "https://finance.eastmoney.com/a/202701013969605227.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T17:40:05.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "网络安全",
-      "美股科技",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Datadog",
-      "数据泄露",
-      "网络安全",
-      "美股"
-    ],
-    "context": "云监控服务商Datadog发生数据安全事件，市场第一时间以股价下跌作出反应，后续影响待观察。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-78a8abf8",
-    "title": "美国大豆出口激增，芝加哥大豆期货料创六年来最大年度涨幅",
-    "originalTitle": "美国大豆出口激增 芝加哥大豆期货料创六年来最大年度涨幅",
-    "summary": "受美国大豆出口需求持续强劲推动，大豆价格周四上涨，芝加哥大豆期货有望创下六年来最大年度涨幅。尽管当日没有新的销售消息公布，豆价仍获出口需求支撑走高。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4584294.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T17:38:56.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 70,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "大宗商品",
-      "国际市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "大豆期货",
-      "芝加哥期货交易所",
-      "农产品市场",
-      "美国出口"
-    ],
-    "context": "芝加哥大豆期货的年度表现是观察全球农产品供需与美国出口景气的重要风向标。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-ea34be9b",
-    "title": "长江存储科创板IPO审核中止，原因为财报更新",
-    "originalTitle": "长江存储中止IPO审核",
-    "summary": "2026年12月31日，上交所官网显示，长江存储控股股份有限公司（长存控股）首次公开发行股票并在科创板上市的IPO审核状态变更为中止。此次中止原因为财报更新。",
-    "url": "https://finance.eastmoney.com/a/202701013969601474.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T17:35:32.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "半导体",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "长江存储",
-      "科创板",
-      "IPO",
-      "半导体"
-    ],
-    "context": "长江存储为国内主要存储芯片厂商，其科创板IPO审核状态变化受到市场关注。"
-  },
-  {
-    "id": "aihot-20261231-bloomberg-markets-5d4bdceb",
-    "title": "矿业老将弗里德兰谈特朗普对精炼铜加征15%关税的影响",
-    "originalTitle": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
-    "summary": "Ivanhoe Electric 执行主席、矿业老将 Robert Friedland 在彭博访谈中解读特朗普对精炼铜进口加征15%关税对矿业行业的影响。该关税自1月1日起实施。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-31T17:22:01.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 75,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "大宗商品",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "铜关税",
-      "特朗普",
-      "矿业",
-      "大宗商品"
-    ],
-    "context": "美国对精炼铜进口加征关税是影响大宗商品与矿业板块的重要政策变化，资深矿业人物的判断值得关注。",
-    "contentHtml": "<p>President Donald Trump is imposing a 15% tariff on refined copper imports starting Jan. 1. Ivanhoe Electric Executive Chairman Robert Friedland discusses what the tariffs mean for the mining industry. (Source: Bloomberg)</p>"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-9dfa1242",
-    "title": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹",
-    "summary": "据央视记者当地时间12月31日获悉，三名熟悉美国情报评估结果的消息人士称，美国情报机构尚未发现证据表明古巴正在研发能够打击美国本土的导弹。相关情报评估并不支持美国总统特朗普此前的说法。",
-    "url": "https://finance.eastmoney.com/a/202701013969602257.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T17:17:53.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际政治",
-      "地缘政治",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "地缘政治",
-      "美国",
-      "古巴",
-      "国际快讯"
-    ],
-    "context": "该评估与特朗普此前涉古巴导弹的表态相悖，美古关系与地缘风险消息面值得关注。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-50146a3a",
-    "title": "埃克森美孚德州柴油项目预计于2031年竣工",
-    "summary": "埃克森美孚计划在其位于德克萨斯州博蒙特的大型炼油厂新建一座加氢裂化装置，项目耗资至少19亿美元，预计2031年竣工。该项目依据杰斐逊县的一份税收减免协议推进。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0780070.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T17:14:35.000Z",
-    "fetchedAt": "2026-12-31T18:10:01.051Z",
-    "score": 63,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "能源",
-      "公司动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "埃克森美孚",
-      "炼油",
-      "柴油",
-      "德克萨斯"
-    ],
-    "context": "项目细节经当地政府税收减免协议披露，是埃克森美孚炼油板块的大额资本开支动向，值得关注。"
-  },
-  {
-    "id": "aihot-20261231-bloomberg-markets-9dea4fb0",
-    "title": "彭博 Big Take：什么在支撑美国消费者韧性",
-    "originalTitle": "Big Take: What’s driving US consumer resilience",
-    "summary": "彭博 Big Take 节目探讨在高油价、顽固通胀和“低招聘、低裁员”就业市场背景下，美国消费者今年为何仍持续消费。节目走访节日购物者，了解经济感受与个人预算的匹配情况，并由记者解读这些趋势对美国经济状况的信号。",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience",
-    "source": "Bloomberg Markets",
-    "publishedAt": "2026-12-31T17:00:06.000Z",
-    "fetchedAt": "2026-12-31T17:03:11.339Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "美国市场",
-      "美股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "市场",
-      "美国经济",
-      "消费韧性",
-      "通胀",
-      "彭博"
-    ],
-    "context": "高通胀与疲弱就业并存下消费仍具韧性，是年末判断美国经济走向的重要观察窗口。",
-    "contentHtml": "<p>Despite high gas prices, stubborn inflation and a low-hire, low-fire job market, Americans spent this year. Sarah Holder hits the streets to talk to holiday shoppers about how the economic vibes squared with their budgets. And Bloomberg reporters Josyana Joshua and Julia Fanzeres unpack what those trends tell us about the state of the US economy.\n (Source: Bloomberg)</p>"
   }
 ]
