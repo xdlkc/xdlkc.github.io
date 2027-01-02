@@ -14,6 +14,9 @@ original_url: https://x.com/alin_alphapilot/status/2136056969203007627
 original_title: "只持有标普和纳指，10 年从 +378% 做到 +1067% ｜ 策略实验室001"
 canonical_original: true
 cover: /uploads/alin-alphapilot-strategy-lab-001/cover.jpg
+audio: /uploads/alin-alphapilot-strategy-lab-001/audio.mp3
+audio_mode: podcast
+audio_duration: "07:51"
 ---
 
 > 原作者：量化Alin (@alin_alphapilot)｜原文：<https://x.com/alin_alphapilot/status/2136056969203007627>｜发布时间：2026-12-24 19:10（北京时间）
