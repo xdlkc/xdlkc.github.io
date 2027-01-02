@@ -13,6 +13,9 @@ source_name: "X"
 original_url: https://x.com/Aigoodbro/status/2133478734057623769
 original_title: "让AI审代码真正可信！Anthropic官方Code Review搭法与Tessl契约验证4步实战教程"
 canonical_original: true
+audio: /uploads/aigoodbro-anthropic-code-review-tessl-tutorial/audio.mp3
+audio_mode: podcast
+audio_duration: "06:26"
 ---
 
 > 原作者：路飞拉长上下文 (@Aigoodbro)｜原文：<https://x.com/Aigoodbro/status/2133478734057623769>（2026-12-17）

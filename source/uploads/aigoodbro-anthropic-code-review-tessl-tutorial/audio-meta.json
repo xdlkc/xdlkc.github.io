@@ -1,0 +1,20 @@
+{
+  "slug": "aigoodbro-anthropic-code-review-tessl-tutorial",
+  "mode": "podcast",
+  "tts_model": "speech-2.8-hd",
+  "voice_id": "presenter_male",
+  "speed": 1.0,
+  "chars": 1964,
+  "chunks": 1,
+  "duration_ms": 385848,
+  "duration": "06:26",
+  "cache_hash": "74814dc94a577e45",
+  "highlights": [
+    "低误报才可信：以历史线上故障PR作回归题库，不凭提示词观感调参，而以工程师是否采纳建议验收，最终将误报标记率压到1%以下。",
+    "双层独立核验：Finder多智能体并行扫描Diff及周边上下文，专查逻辑、安全与边界回归；Verifier逐条核验真实行为，拦截臆想告警且单轮只看新改动。",
+    "主干规则治理：审查规则独立置于根目录REVIEW.md并强制读取默认主分支，子目录只能加严；跳过格式与生成文件，轻量建议最多5条，防止待审分支篡改规则。",
+    "确定性契约替代互审：把Agent实现视为候选版，先声明requires与ensures，再由机械验证器输出精确反例并打回；第二个大模型仍是概率猜测，人只需审阅意图契约。",
+    "纯函数不变量闭环：隔离纯函数与UI、网络、数据库副作用，splitBill用向下取整加余数承接，守恒且末位非负；LemmaScript零运行时开销，高风险逻辑仍需人工兜底。"
+  ],
+  "highlights_source": "minimax:MiniMax-M3.1-Flash"
+}
