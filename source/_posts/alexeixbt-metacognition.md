@@ -14,6 +14,9 @@ source_name: "X"
 original_url: https://x.com/alexeixbt/status/2088977666636489068
 original_title: "Metacognition: What Happens When You Start Thinking About Your Thinking?"
 cover: /uploads/alexeixbt-metacognition/cover.jpg
+audio: /uploads/alexeixbt-metacognition/audio.mp3
+audio_mode: podcast
+audio_duration: "06:54"
 ---
 
 中文翻译｜原作者 [alexei](https://x.com/alexeixbt)
