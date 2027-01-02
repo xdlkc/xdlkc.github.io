@@ -15,6 +15,9 @@ original_url: https://x.com/alin_alphapilot/status/2134856207735116237
 original_title: "只喂K线给AI，永远写不出赚钱的量化策略"
 canonical_original: true
 cover: /uploads/alin-alphapilot-ai-quant-strategy-beyond-kline/cover.jpg
+audio: /uploads/alin-alphapilot-ai-quant-strategy-beyond-kline/audio.mp3
+audio_mode: podcast
+audio_duration: "07:30"
 ---
 
 > 原作者：量化Alin (@alin_alphapilot)｜原文：<https://x.com/alin_alphapilot/status/2134856207735116237>（2026-12-21）
