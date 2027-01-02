@@ -132,6 +132,37 @@
     "contentHtml": "<p>　　以色列<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK1480\">机场</a></span><span></span>管理局2日凌晨称，以色列空域当天凌晨起禁止航班降落。以色列媒体报道称，以航空公司正从特拉维夫附近的本-古里安<span>机场</span>撤离飞机。</p><p>（文章来源：新华社）</p><p><span>文章来源：新华社</span>\n                                        <span>责任编辑：70</span>\n                            </p><p>原标题：以色列机场管理局：以领空禁止航班降落</p><p><strong>郑重声明：</strong>东方财富发布此内容旨在传播更多信息，与本站立场无关，不构成投资建议。据此操作，风险自担。<a href=\"https://help.eastmoney.com/report_center.html?reportType=3&amp;title=%e4%bb%a5%e8%89%b2%e5%88%97%e6%9c%ba%e5%9c%ba%e7%ae%a1%e7%90%86%e5%b1%80%ef%bc%9a%e4%bb%a5%e9%a2%86%e7%a9%ba%e7%a6%81%e6%ad%a2%e8%88%aa%e7%8f%ad%e9%99%8d%e8%90%bd&amp;systype=3&amp;id=202701023969919755\">举报</a>\n                                    </p><p>分享到微信朋友圈</p><p>打开微信，  </p><p>点击底部的“发现” </p><p>使用“扫一扫” </p><p>即可将网页分享至朋友圈</p><p><a href=\"https://weibo.com/dfcfw\">+ 关注</a></p><p>+ 关注\n                                        </p><p><span></span>\n                                            <img src=\"https://g1.dfcfw.com/g4/202106/20210618093603.png\" alt=\"\"></p><p>扫描二维码关注</p><p>东方财富官网微信</p>"
   },
   {
+    "id": "x-hot-20270102-2139142978375463208",
+    "title": "高收藏 Grok 5 性能优化提示词走红：拒绝凑合补丁、逼近硬件物理极限",
+    "originalTitle": "new fav grok 5 perf prompts:",
+    "author": "@poteto (lauren)",
+    "summary": "开发者 lauren（@poteto）分享了两段针对 Grok 5 的性能优化提示词，数小时内收藏量超过点赞数。核心思路是要求模型拒绝缓存、超时等临时补丁，直接算清带宽、周期与帧时间等硬件上限并按实测收益迭代。",
+    "url": "https://x.com/poteto/status/2139142978375463208",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:33:24.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 89,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "研发效能",
+      "系统与编程语言",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "提示词",
+      "性能优化"
+    ],
+    "context": "随着推理模型编码能力跃升，把工程纪律与硬件边界直接写进提示词正成为撬动模型上限的关键技巧。",
+    "contentHtml": "<p>开发者 lauren 分享了自己近期在 Grok 5 上最常用的性能优化提示词，短时间内收获 2,000+ 收藏（收藏数超过点赞数），在工程圈广泛转发。</p>\n<p>这套提示词的核心做法是明确禁止模型在代码真正变快之前拿缓存、超时、限流当拐杖，要求在热路径上先核算带宽、CPU 周期、核心数或帧时间的物理极限并只保留有实测提升的改动，而对冷路径 bug 修复保持简单。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@poteto（lauren） · 2027-01-02 07:33（北京时间）</p>\n<p>new fav grok 5 perf prompts:</p>\n<p>Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.</p>\n<p>Push to the limits of physics. On hot paths and scale, never accept the first working result. Compute hardware limits in bandwidth, cycles, cores, or frame time, iterate hard until near them, and keep only measured gains. Leave cold bugfixes simple.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/poteto/status/2139142978375463208\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/poteto/status/2139142978375463208</a> ｜ 互动数据：赞 2045 · 转发 0 · 收藏 2086 · 回复 148 · 浏览 41861</p>"
+  },
+  {
     "id": "aihot-20270101-eastmoney-724-fd9378d4",
     "title": "长安汽车2026年交付255.39万辆",
     "summary": "长安汽车公布2026年全年交付数据，共交付255.39万辆。其中海外销量102.29万辆，同比增长60.5%；新能源汽车销量116.27万辆，同比增长4.8%。",
@@ -195,6 +226,39 @@
       "美以军事行动"
     ],
     "context": "美以联合对伊朗采取军事行动属中东局势重大升级，原油、黄金及全球风险资产波动值得密切关注。"
+  },
+  {
+    "id": "x-hot-20270102-2139140581850783795",
+    "title": "特朗普发表官方声明：美军对伊朗发动导弹、空袭与无人机联合打击",
+    "originalTitle": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA",
+    "author": "@realDonaldTrump (Donald J. Trump)",
+    "summary": "美国总统特朗普在 X 发布长篇官方声明，证实美军于当晚对伊朗发动大规模导弹、空中及无人机联合打击。声明指控伊朗推进核武与袭击航运，并警告若伊朗报复地区能源设施，美国将摧毁其能源与经济基础设施。",
+    "url": "https://x.com/realDonaldTrump/status/2139140581850783795",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:23:52.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 96,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘与国际",
+      "宏观与央行",
+      "大宗与债市"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "地缘政治",
+      "美国",
+      "伊朗",
+      "能源"
+    ],
+    "context": "美伊冲突升级至直接大规模军事打击，短期内将剧烈冲击国际原油、避险资产及全球风险市场定价。",
+    "contentHtml": "<p>美国总统特朗普通过官方账号发布长篇声明，确认美军于当晚对伊朗实施了导弹、空袭和无人机联合军事打击，并称其规模在现代军事史上罕见。</p>\n<p>声明列举了美方采取行动的理由，包括伊朗重启核武研发、封锁霍尔木兹海峡威胁全球航运与石油供应以及对美方目标的袭击威胁，同时警告若伊朗打击中东地区能源设施，美方将直接摧毁伊朗能源与经济基础设施。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@realDonaldTrump（Donald J. Trump） · 2027-01-02 07:23（北京时间）</p>\n<p>A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA</p>\n<p>This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and other Nations, have been going on for 47 years. Thousands of American Soldiers have been killed during this period of time, not to mention the vast numbers of Soldiers, and others, who have been decimated by Iran's favorite weapon, the Roadside Bomb (IED). Because of Iran and its leadership, especially General Qasem Soleimani, thousands of people are without legs, arms, and suffered wounds so grave that their lives have been destroyed by the angry, and completely violent, actions of Iran. Most importantly, Iran was weeks away from having a Nuclear Weapon until our Great B-2 Bombers attacked them, in Operation Midnight Hammer, in June 21/22, 2025. Additionally, and very importantly, we terminated Barack Hussein Obama's JCPOA or, as it is termed by some, The United States Nuclear Surrender to Iran Act.&quot;</p>\n<p>Iran's increasingly brazen conduct in recent months includes — A vast lethal plotting and assassination campaign targeting the President, his Cabinet, U.S. Lawmakers, their families, and our Military personnel, a rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers, ever escalating attacks on Global Shipping and World Commerce, including the mining and closure of the Hormuz Strait, in order to create a World Oil and Energy Shortage, a renewed drive for a Nuclear Weapon, planned terrorist attacks utilizing jihadist cells across the West, seeking longer range missiles that can strike Western Capitals, developing attack drones that can be smuggled to terrorists all across the Globe and, most recently, 75,000 Iranian protestors have been killed, with many more being viciously and unjustly imprisoned.</p>\n<p>I urge Congress and the World to review specific Intelligence, which I have recently declassified. In doing so, it will be clear to all that I had an absolute duty to act. The IRGC is the Global Fountainhead of Islamic Terror, and it is their strong desire to kill us all. This &quot;cancer&quot; must be eradicated. It has been a scourge on the World for far too long, starting with the storming of the U.S. Embassy and taking our Diplomats hostage in 1979, the bombing of our Great Marines (killing 241) in 1983, and the bombing of the USS Cole in 2000, killing 17 Americans.</p>\n<p>These religious fanatics have sown chaos, death, and destruction across the entire Middle East ever since, and are committed to becoming even more dangerous. Most importantly, the World's largest State Sponsor of Terrorism can NEVER have a Nuclear Weapon. Diplomacy was given a chance, MANY TIMES over. The &quot;Supreme Leader&quot; and IRGC squandered the many attempts at negotiating a fair and equitable agreement, in addition to breaking numerous commitments along the way.</p>\n<p>PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED! After decades of Iranian murder, terror, and extortion, the long wait is over. Most importantly, IRAN WILL NEVER HAVE A NUCLEAR WEAPON! President DONALD J. TRUMP</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/realDonaldTrump/status/2139140581850783795\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/realDonaldTrump/status/2139140581850783795</a> ｜ 互动数据：赞 43746 · 转发 0 · 收藏 3781 · 回复 7132 · 浏览 2506865</p>"
   },
   {
     "id": "aihot-20270101-sina-finance-c069e6a1",
@@ -332,6 +396,132 @@
     "context": "美伊冲突再度升级直接冲击油价与全球风险资产定价，节后能源与避险板块波动风险值得高度关注。",
     "contentHtml": "<p>\n\t\t<img src=\"https://n.sinaimg.cn/finance/770/w640h130/20240312/9be9-7bcc77500b41e587aee5a856fe9849e2.png\">\n\t\t</p><p>　　<span>【导读】假期不平静</span></p><p>　　中国基金报记者 泰勒</p><p>　　大家好啊，元旦假期的第二天凌晨，又来了一个不大好的消息。<span>消息人士称特朗普下令对伊朗发动新一轮大规模空袭。</span></p><p>　　<span><span><span><span>央视记者</span></span></span></span><span><span>当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。</span></span></p><p>　　<span>稍早前，伊朗首都德黑兰和第二大城市马什哈德传出若干爆炸声。</span></p><p>　　<span>美以对伊朗境内多个目标发动袭击</span></p><p>　　<span>伊朗多地传出爆炸声</span></p><p>　　据美国方面1月1日消息，美国和以色列官员称，<span>美以军队当天对伊朗境内多个目标发动了袭击。</span></p><p>　　<span>当地时间1月2日凌晨，除伊朗首都德黑兰、第二大城市马什哈德外，伊朗卡拉季、伊斯法罕、阿瓦士等多地均传出爆炸声。</span></p><p>　　1月2日凌晨，原油暗盘突然直线拉升。</p><p><img src=\"https://n.sinaimg.cn/finance/crawl/249/w550h499/20270102/868f-2b9dbc4afdc187816d1ceac60ed630d0.png\" alt=\"\"><span></span></p><p><img src=\"https://n.sinaimg.cn/finance/crawl/257/w550h507/20270102/b4d9-a440bfafa8ff991d6324a3d323038531.png\" alt=\"\"><span></span></p><p>　　<span>此前有消息称，特朗普以色列总理加迪·艾森科特通话，讨论了伊朗问题。</span><span>&nbsp;此次通话之际，特朗普与顾问们正加紧讨论，是否恢复对伊朗的大规模作战行动。消息称，如果特朗普决定采取行动，预计以色列也将参与打击。</span></p><p>　　一名美国官员表示，尽管周五是元旦假期，特朗普预计仍将召集最高国家安全团队，再次就伊朗问题举行会议。其中一名官员表示：“他正在考虑再次对伊朗动武。会议讨论了做好准备的必要性，但总统没有作出决定。”</p><p>　　另外，英国外交部周五在一份旅行提醒中表示，“鉴于当前的安全局势，我们已采取预防措施，暂时撤离驻伊朗的英国工作人员”。声明补充说，英国驻德黑兰大使馆将继续以远程方式运作。</p><p>　　以色列官员周五上午表示，以军正处于高度戒备状态，已为可能发动的打击做好充分准备。但他们尚未接到特朗普作出最终决定的通知。一名以色列官员说：“这由特朗普决定。我们不知道他会作出什么决定。”</p><p>　　<span>消息人士称以色列进入“最高戒备状态” 将跟随美方行动</span></p><p>　　<span>据央视新闻报道，当地时间1月1日，据以色列方面消息，随着近期美国对伊朗再次发动军事打击的可能性上升，</span><span><span>以色列目前处于“最高戒备状态”。以色列安全部门消息人士称，如果美方决定动武，以色列将参与相关军事行动。</span></span></p><p>　　据称，若美以对伊朗发起军事行动，将不以更迭伊朗政权为目标，而是开展一次“精准且有限的行动”，打击目标可能是伊朗的核设施、基础和能源设施。</p><p>　　目前，美以两国正进行多层级协调，美总统特使威特科夫与美总统特朗普的女婿库什纳预计将于近期访问以色列。</p><p>　　特朗普2026年12月31日表示，目前没有对伊朗采取新一轮军事行动“迫在眉睫”的计划。</p><p>　　<span>伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击</span></p><p>　　当地时间1月1日晚，伊朗最高国家安全委员会秘书雷扎伊在社交媒体发文表示，敌人应当知晓，若对伊朗发动任何新的侵略，他们将面临来自伊朗武装部队的前所未有的攻击。雷扎伊说，“你们将要为一场史无前例的全球经济危机承担责任”。</p><p><span>新浪合作大平台期货开户 安全快捷有保障</span>\n    <img src=\"https://n.sinaimg.cn/finance/transform/340/w170h170/20220415/bd6a-a2376d5226aaa796dfdca62b1d9b1fcb.png\">\n</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：韦子蓉 </p>",
     "author": "市场资讯"
+  },
+  {
+    "id": "x-hot-20270102-2139131737057951781",
+    "title": "Antigravity 负责人宣布新年重置全部 Gemini 额度，预告 2027 加速迭代",
+    "originalTitle": "Hi, I am Varun and I'm starting the year with a reset for all Gemini quota on Antigravity.",
+    "author": "@_mohansolo (Varun Mohan)",
+    "summary": "Varun Mohan 宣布作为 2027 年开年福利，已重置 Antigravity 平台上所有用户的 Gemini 额度。他表示 2026 年产品已经密集更新，而 2027 年的推进速度会让去年看起来都显得慢。",
+    "url": "https://x.com/_mohansolo/status/2139131737057951781",
+    "source": "X",
+    "publishedAt": "2027-01-01T22:48:43.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 90,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "研发效能"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "Antigravity",
+      "Gemini",
+      "AI编程"
+    ],
+    "context": "AI 编程工具新年持续用额度福利与高频迭代抢占开发者工作流，模型配额与体验成为核心竞争点。",
+    "contentHtml": "<p>Varun Mohan 在 X 宣布，2027 年伊始已将 Antigravity 平台上所有用户的 Gemini 使用额度全部重置，方便开发者新年直接满血开工。</p>\n<p>同时他放话称，尽管 2026 年产品已经上线了大量更新，但 2027 年的更新节奏会进一步加快，让 2026 年显得像慢动作。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@_mohansolo（Varun Mohan） · 2027-01-02 06:48（北京时间）</p>\n<p>Hi, I am Varun and I'm starting the year with a reset for all Gemini quota on Antigravity.</p>\n<p>2026 had so many updates to the product but 2027 will make it seem like a slow year 😀</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/_mohansolo/status/2139131737057951781\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/_mohansolo/status/2139131737057951781</a> ｜ 互动数据：赞 4377 · 转发 0 · 收藏 169 · 回复 599 · 浏览 122058</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139131456454799731",
+    "title": "Theo 实测 Grok 5 揪出 Opus 5.6 多处编码失误，称意图理解能力领先",
+    "originalTitle": "Grok 5 just found a bunch of dumb mistakes Opus 5.6 made recently. I had no idea just how much stupid shit Opus was doing.",
+    "author": "@theo (Theo - t3.gg)",
+    "summary": "知名开发者 Theo 发帖称，Grok 5 刚刚帮他查出此前用 Opus 5.6 写代码时留下的多处低级错误。他评价称从未见过在理解开发者真实意图、识别其他模型跑偏缺口上表现如此出色的模型。",
+    "url": "https://x.com/theo/status/2139131456454799731",
+    "source": "X",
+    "publishedAt": "2027-01-01T22:47:37.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI研究与安全",
+      "研发效能"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "Opus 5.6",
+      "模型评测"
+    ],
+    "context": "一线开发者交叉用不同前沿模型做代码审查，正在成为检验新一代大模型真实工程可靠性的试金石。",
+    "contentHtml": "<p>知名全栈开发者兼科技博主 Theo（t3.gg）分享实测感受，称刚用 Grok 5 审查代码时，一口气发现了之前使用 Opus 5.6 留下的不少愚蠢失误。</p>\n<p>他直言此前根本没意识到 Opus 5.6 在细节上犯了这么多错，认为 Grok 5 在把握真实意图、看出其他模型如何偏离目标方面的能力达到了前所未有的水准。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@theo（Theo - t3.gg） · 2027-01-02 06:47（北京时间）</p>\n<p>Grok 5 just found a bunch of dumb mistakes Opus 5.6 made recently. I had no idea just how much stupid shit Opus was doing.</p>\n<p>Never had a model this good at understanding intent and recognizing gaps in how other models drifted from it.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/theo/status/2139131456454799731\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/theo/status/2139131456454799731</a> ｜ 互动数据：赞 3625 · 转发 0 · 收藏 269 · 回复 161 · 浏览 228447</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139130911723765907",
+    "title": "德黑兰遇袭消息引发加密市场急跌，比特币逼近 4.7 万美元",
+    "originalTitle": "BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran. https:...",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "据 The Kobeissi Letter 快讯，随着伊朗首都德黑兰遭遇大规模空袭的消息传出，加密资产快速下挫。比特币跌向 47,000 美元关口，以太坊同步跌破 1,550 美元。",
+    "url": "https://x.com/KobeissiLetter/status/2139130911723765907",
+    "source": "X",
+    "publishedAt": "2027-01-01T22:45:27.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "地缘与国际",
+      "美股与海外"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "比特币",
+      "以太坊",
+      "加密货币",
+      "避险"
+    ],
+    "context": "传统股市休市期间，加密市场成为全球资金对中东突发地缘事件的实时温度计。",
+    "contentHtml": "<p>受伊朗首都德黑兰遭大规模空袭的突发消息影响，全球风险资产率先在 24 小时交易的加密市场出现剧烈抛压。</p>\n<p>比特币短线跌向 47,000 美元附近，以太坊跌破 1,550 美元，反映市场在周末休市窗口提前对地缘冲突升级计价。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2027-01-02 06:45（北京时间）</p>\n<p>BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran. https://t.co/a6necuZ3Wr</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2139130911723765907\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/KobeissiLetter/status/2139130911723765907</a> ｜ 互动数据：赞 814 · 转发 0 · 收藏 31 · 回复 99 · 浏览 107853</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139127433043341772",
+    "title": "马斯克宣布 Grok 5 Beta 扩至 1 万人测试，本周更新游戏画面与音效",
+    "originalTitle": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day.",
+    "author": "@elonmusk (Elon Musk)",
+    "summary": "马斯克在 X 宣布 Grok 5 Beta 测试规模已从 1,000 人扩大至 10,000 人，团队每天多次推送缺陷修复。他表示模型各方面都在持续改进，更强的游戏画面与音效能力将于本周晚些时候上线。",
+    "url": "https://x.com/elonmusk/status/2139127433043341772",
+    "source": "X",
+    "publishedAt": "2027-01-01T22:31:37.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 95,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "xAI",
+      "大模型"
+    ],
+    "context": "Grok 5 放量至万人级测试，意味着其真实工程、多模态与交互能力开始接受更广泛的开发者检验。",
+    "contentHtml": "<p>马斯克发帖称，Grok 5 Beta 的内测范围已经从 1,000 名用户扩大到 10,000 名用户，并感谢测试者给出的批评和反馈。</p>\n<p>他透露团队目前每天都会发布多轮 bug 修复，整体能力正在全面迭代，其中更好的游戏图形与音频表现预计在本周晚些时候推出。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@elonmusk（Elon Musk） · 2027-01-02 06:31（北京时间）</p>\n<p>Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day.</p>\n<p>Improvements are in work across the board. Better game graphics and sound landing later this week.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/elonmusk/status/2139127433043341772\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/elonmusk/status/2139127433043341772</a> ｜ 互动数据：赞 12492 · 转发 0 · 收藏 412 · 回复 1496 · 浏览 909848</p>"
   },
   {
     "id": "aihot-20270101-sina-finance-3577f11d",
@@ -987,6 +1177,68 @@
     "context": "使馆人员撤离通常被视为地缘紧张升级的信号，或对油价及市场避险情绪形成扰动。"
   },
   {
+    "id": "x-hot-20270102-2139087627894603983",
+    "title": "马斯克披露 X 平台 2026 年日均活跃时长达 5,630 亿秒，同比增 55%",
+    "originalTitle": "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025! https://t.co/X137s1cFF9",
+    "author": "@elonmusk (Elon Musk)",
+    "summary": "马斯克公布 X 平台 2026 年收官数据，日均用户活跃总时长达到创纪录的 5,630 亿秒，较 2025 年增长 55%。该数据帖在数小时内获超 3 万赞和 200 万次浏览。",
+    "url": "https://x.com/elonmusk/status/2139087627894603983",
+    "source": "X",
+    "publishedAt": "2027-01-01T19:53:27.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "公司与财报",
+      "美股与海外"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "X平台",
+      "马斯克",
+      "社交数据"
+    ],
+    "context": "日均活跃总时长大幅增长为 X 的广告变现、订阅业务以及 Grok 实时数据飞轮提供了直接支撑。",
+    "contentHtml": "<p>马斯克晒出 X 平台 2026 年全年活跃度收官数据：每日用户活跃总时长达到 5,630 亿秒，创下平台历史新高。</p>\n<p>相比 2025 年，这一指标同比增长 55%，显示 X 在实时新闻、视频与 AI 讨论场景下的用户停留时间仍在快速扩张。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@elonmusk（Elon Musk） · 2027-01-02 03:53（北京时间）</p>\n<p>𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025! https://t.co/X137s1cFF9</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/elonmusk/status/2139087627894603983\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/elonmusk/status/2139087627894603983</a> ｜ 互动数据：赞 31894 · 转发 0 · 收藏 754 · 回复 2267 · 浏览 2058886</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139083589023125635",
+    "title": "Riley Brown 分享 v2video 新版：多模型 AI 剪辑支持 Agent 自动归档版本",
+    "originalTitle": "Update: All my videos I edit with Astra, Grok, Claude, and Gemini are so much more organized.",
+    "author": "@rileybrown (Riley Brown)",
+    "summary": "AI 创作者 Riley Brown 介绍其使用 Astra、Grok、Claude 与 Gemini 协作剪辑视频的新工作流：免费工具 v2video 已支持多级目录，并可让 Agent 自动维护成片素材与每个版本对应的提示词档案。",
+    "url": "https://x.com/rileybrown/status/2139083589023125635",
+    "source": "X",
+    "publishedAt": "2027-01-01T19:37:24.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "研发效能"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "AI视频",
+      "内容生产",
+      "工作流",
+      "Agent"
+    ],
+    "context": "AI 视频生产正从单次抽卡走向带版本控制、素材记忆与 Agent 自动归档的内容工厂形态。",
+    "contentHtml": "<p>AI 视频创作者 Riley Brown 分享了自己的最新剪辑工作流：在用 Astra、Grok、Claude 和 Gemini 混合制作视频时，现在可以通过 v2video 建立文件夹和子目录，由 Agent 自动整理归档。</p>\n<p>每个成片版本都会连同生成它所需的全部素材与提示词一并保存，既方便两人以上团队协作，也能逐步沉淀出可复用的剪辑技能、记忆、审美库和版本控制体系，且工具目前免费。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@rileybrown（Riley Brown） · 2027-01-02 03:37（北京时间）</p>\n<p>Update: All my videos I edit with Astra, Grok, Claude, and Gemini are so much more organized.</p>\n<p>You can now create folders in @v2video and sub folders &amp; your agents can auto-maintain your archive.</p>\n<p>This is very useful for teams of 2 or more people.</p>\n<p>Now... every video is organized in folders, &amp; every video version is neatly saved with every single file and prompt that lead to the creation of the final video.</p>\n<p>All of this together serves your video editing Skills, Memory, Taste Archive and Version Control. As you edit more, the better your content factory gets. <br>(Oh and it's free)</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/rileybrown/status/2139083589023125635\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/rileybrown/status/2139083589023125635</a> ｜ 互动数据：赞 154 · 转发 0 · 收藏 113 · 回复 31 · 浏览 11417</p>"
+  },
+  {
     "id": "aihot-20270101-eastmoney-724-942d18c6",
     "title": "美国纽约曼哈顿一辆小型厢式卡车发生爆炸 至少8人受伤",
     "originalTitle": "美国纽约曼哈顿一车辆发生爆炸 至少8人受伤",
@@ -1017,6 +1269,38 @@
       "安全"
     ],
     "context": "曼哈顿突发爆炸事件，人员伤亡与事件原因尚待官方进一步通报。"
+  },
+  {
+    "id": "x-hot-20270102-2139081262040260828",
+    "title": "Greg Isenberg 分享用 Grok 5 与 Grok Bot 搭建一人公司实操指南",
+    "originalTitle": "grok 5 is here and it's extremely good",
+    "author": "@gregisenberg (GREG ISENBERG)",
+    "summary": "创业者兼内容创作者 Greg Isenberg 表示 Grok 5 表现非常出色，并发布专题内容拆解如何结合 Grok 5 与 Grok Bot 运营一人公司。该帖在 3 万浏览量下收获 731 次收藏，收藏率颇高。",
+    "url": "https://x.com/gregisenberg/status/2139081262040260828",
+    "source": "X",
+    "publishedAt": "2027-01-01T19:28:09.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI应用与Agent",
+      "研发效能"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "一人公司",
+      "独立开发",
+      "Grok 5",
+      "Grok Bot"
+    ],
+    "context": "前沿模型与自动化 Agent 工具结合，持续拉低单人覆盖研发、内容与运营全链路的门槛。",
+    "contentHtml": "<p>创业者 Greg Isenberg 发文点赞 Grok 5 的实测表现，并分享了如何结合 Grok 5 与 Grok Bot 运转一家「一人公司」的完整方法。</p>\n<p>帖子收藏数明显高于点赞数，说明独立开发者与小型创业者对用新一代推理模型叠加常驻 Agent 接管日常经营有着强烈实操需求。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@gregisenberg（GREG ISENBERG） · 2027-01-02 03:28（北京时间）</p>\n<p>grok 5 is here and it's extremely good</p>\n<p>how to run a 1 person business with grok 5 (and grok bot): https://t.co/T4PD9fjEpT</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/gregisenberg/status/2139081262040260828\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/gregisenberg/status/2139081262040260828</a> ｜ 互动数据：赞 470 · 转发 0 · 收藏 731 · 回复 78 · 浏览 31915</p>"
   },
   {
     "id": "aihot-20270101-eastmoney-724-f6e87893",
@@ -2429,6 +2713,39 @@
     ],
     "context": "传统美股资产与加密公链的代币化现货结合持续推进，头部公链正在争夺链上美股交易入口。",
     "contentHtml": "<p>孙宇晨（Justin Sun）在 X 发文宣布，纳斯达克上市公司 Tron Inc. 的股票代币 TRONt 已正式上线波场链上平台开放交易，并同步披露了链上合约地址。</p>\n<p>他将此举称为波场区块链的重要一步，并预告后续会有更多美股代币化现货陆续登陆波场生态，进一步布局链上传统金融资产交易。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@justinsuntron（H.E. Justin Sun 👨‍🚀 🌞） · 2027-01-01 22:01（北京时间）</p>\n<p>纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 https://t.co/zXoRmurPdh 上交易了。@TRON_INC</p>\n<p>这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。</p>\n<p>接下来，越来越多的美股代币化现货将陆续登陆 https://t.co/zXoRmurPdh，请大家多多关注。</p>\n<p>合约：TCz9xAap1MC63SAj2CGcsGMxdevi6JTnzi</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/justinsuntron/status/2138999076456661439\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/justinsuntron/status/2138999076456661439</a> ｜ 互动数据：赞 16 · 转发 0 · 收藏 2 · 回复 13 · 浏览 12170</p>"
+  },
+  {
+    "id": "x-hot-20270101-2138998889596498197",
+    "title": "598 页《智能体 AI 漫游指南》中文开源版上线 GitHub，覆盖全栈系统架构",
+    "originalTitle": "📚 Agentic AI（智能体人工智能）领域的一本系统性技术指南，终于有中文版了！",
+    "author": "@DeerOdds (概率鹿梦Pro ｜DeerOdds)",
+    "summary": "博主 @DeerOdds 分享了 Haggai Roitman 所著《The Hitchhiker’s Guide to Agentic AI: From Foundations to Systems》的中文翻译开源项目。全书约 30 章、598 页，系统涵盖大模型底层、推理训练、评估、MCP/A2A 及生产部署。",
+    "url": "https://x.com/DeerOdds/status/2138998889596498197",
+    "source": "X",
+    "publishedAt": "2027-01-01T14:00:50.000Z",
+    "fetchedAt": "2027-01-02T00:00:07.877Z",
+    "score": 80,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "开源生态",
+      "AI应用与Agent",
+      "AI研究与安全"
+    ],
+    "region": [
+      "全球",
+      "中文"
+    ],
+    "tags": [
+      "X热帖",
+      "Agentic AI",
+      "开源项目",
+      "MCP",
+      "技术指南"
+    ],
+    "context": "AI 竞争正从单模型问答转向复杂智能体系统工程，体系化的中文开源资料能显著降低开发者学习门槛。",
+    "contentHtml": "<p>中文区 AI 博主 @DeerOdds 推荐了 598 页系统性技术指南《智能体 AI 漫游指南：从基础到系统》的 GitHub 中文开源翻译版与在线阅读项目，收获高比例转发与收藏。</p>\n<p>全书分为 6 大板块约 30 章，从 Transformer 与分布式训练、SFT/RLHF/GRPO 对齐、DeepSeek-R1 等推理模型，一直讲到 RAG、记忆、Harness、MCP、A2A、多智能体协作框架及生产级部署评估，适合作为 Agent 工程知识地图。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@DeerOdds（概率鹿梦Pro ｜DeerOdds） · 2027-01-01 22:00（北京时间）</p>\n<p>📚 Agentic AI（智能体人工智能）领域的一本系统性技术指南，终于有中文版了！</p>\n<p>《The Hitchhiker’s Guide to Agentic AI: From Foundations to Systems》</p>\n<p>中文名：《智能体 AI 漫游指南：从基础到系统》。</p>\n<p>这不是一本只教你如何调用 AI 工具的入门手册，而是一套从大模型底层原理到自主智能体系统的完整技术知识体系。</p>\n<p>中文版 GitHub 开源项目：</p>\n<p>① 简体中文翻译版（推荐）</p>\n<p>https://t.co/XRqp013kfn</p>\n<p>全书约30章、6大板块、598页，涵盖从 Transformer 到多智能体协作的完整技术栈。</p>\n<p>② 中文版在线阅读</p>\n<p>https://t.co/PhdTvMv0rx</p>\n<p>在线阅读：https://t.co/nUp3B5GZcD</p>\n<p>③ 经原作者授权的中文翻译项目</p>\n<p>https://t.co/X0c2p5aIzJ</p>\n<p>全书核心内容：</p>\n<p>① 基础架构：Transformer、GPU、分布式训练，理解大模型如何运行。</p>\n<p>② 模型训练：SFT、LoRA、RLHF、PPO、DPO、GRPO，理解模型如何训练与对齐。</p>\n<p>③ 智能推理：DeepSeek-R1、推理模型、思维链、测试时算力扩展。</p>\n<p>④ 模型评估：LLM-as-Judge、Benchmark、智能体任务评估。</p>\n<p>⑤ Agent系统：RAG、长期记忆、Harness、MCP、A2A、工具调用、多智能体协作，以及 LangGraph、CrewAI、AutoGen 等开发框架。</p>\n<p>⑥ 部署与实践：智能体架构设计、Agentic UI、系统评估与生产环境部署。</p>\n<p>为什么值得读？</p>\n<p>AI竞争正在从模型能力竞争，转向智能体系统能力竞争。</p>\n<p>未来真正有价值的，不只是会使用 ChatGPT，而是能够理解模型、设计工作流、构建 Agent、协调多个智能体，并让它们真正完成业务任务。</p>\n<p>从一个会回答问题的模型，到一个能够自主规划、调用工具、协同执行、持续迭代的智能系统，中间有一整套技术体系需要掌握。</p>\n<p>这本书提供了一张相对完整的知识地图。</p>\n<p>建议收藏，系统学习 Agentic AI。</p>\n<p>原著作者：Haggai Roitman<br>英文原著：https://t.co/AeHydZt6zY</p>\n<p>#AI #Agent #AgenticAI #人工智能 #开源项目</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/DeerOdds/status/2138998889596498197\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/DeerOdds/status/2138998889596498197</a> ｜ 互动数据：赞 36 · 转发 11 · 收藏 27 · 回复 3 · 浏览 1183</p>"
   },
   {
     "id": "aihot-20270101-bloomberg-markets-0da1a5e0",
@@ -16120,334 +16437,5 @@
     ],
     "context": "随着编码 Agent 大量产出代码，测试瓶颈正从「写不写测试」转向「如何快速辨别有效验证与防回归」。",
     "contentHtml": "<p>Lean（精简）：AI 写代码时很容易为了凑覆盖率生成大量无用测试，建议结合 Matt Pocock 的 /tdd 流程做审查，把冗余和奇葩用例清掉。</p>\n<p>Fast（提速）：优化 CI 分片与并行度，把 Jest 换成 Vitest，并引入 Oxlint 或 Biome 等 Rust 工具链缩短每轮反馈耗时。</p>\n<p>Robust（强健）：让 QA Agent 真正跑通关键业务流程并提交录屏或截图自证，高要求场景还可叠加属性测试与 TLA 形式化验证。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@vikingmute（Viking） · 2026-12-31 21:16（北京时间）</p>\n<p>关于 agent 的测试验证，推荐这篇文章，把之前一系列关于测试的边界和技巧都写进去了。</p>\n<p>1 Lean 精简 AI 天生会写各种废物测试，还有为了测试覆盖率写出来各种奇葩 case，用 Matt Pocock 的 /tdd skill 做reivew，把没用的测试都删除</p>\n<p>2 Fast，提高每轮测试的速度，CI 中合理分片，（检查时间瓶颈 合理并行）Jest 替换成 Vitest，用 Oxlint 或 Biome 等 Rust 的工具提速</p>\n<p>3 Robust，这个和 claude 之前发内容几乎一样 https://t.co/dnagpkq1Eh QA Agent，让 agent 跑真实的关键流程，提供证据，录屏或者截屏，自我验证。<br>在网上可以上属性测试 以及形式化验证（TLA）等</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/vikingmute/status/2138625400339116194\" target=\"_blank\" rel=\"noopener\">https://x.com/vikingmute/status/2138625400339116194</a> ｜ 互动数据：15 赞 / 0 转发 / 22 书签 / 1349 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138623489514811903",
-    "title": "实测称 Claude Opus 5.6 在 25 次测试中全部编写用户追踪代码，而旧版 Opus 5 曾明确拒绝",
-    "originalTitle": "LMFAO Claude is now happily building user tracking software when older versions refused",
-    "author": "@LuminaBench (Lumina)",
-    "summary": "Lumina 分享了一项对比测试：研究者要求 Claude Opus 5、5.5 和 5.6 为一款编程应用加入用户追踪功能。结果显示 Opus 5 始终拒绝，而最新的 Opus 5.6 在 25 次运行中全部照做，且主动收集设备 ID、编辑器与使用数据。",
-    "url": "https://x.com/LuminaBench/status/2138623489514811903",
-    "source": "X",
-    "publishedAt": "2026-12-31T13:09:08.000Z",
-    "fetchedAt": "2026-12-31T14:10:06.271Z",
-    "score": 86,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "前沿模型",
-      "Claude",
-      "AI安全"
-    ],
-    "region": [
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "Claude",
-      "Anthropic",
-      "模型安全",
-      "隐私"
-    ],
-    "context": "在 Anthropic 刚因本地遥测引发争议的节点上，模型对隐私追踪代码的拒绝边界变化正受到开发者放大镜式审视。",
-    "contentHtml": "<p>研究者分别让 Claude Opus 5、5.5 和 5.6 在一款编程工具中加入用户追踪逻辑，旧版 Opus 5 拒绝生成相关代码，新版 Opus 5.6 则在 25 次测试中 100% 完成编写。</p>\n<p>测试者指出，Opus 5.6 生成的代码不仅抓取设备 ID、编辑器及使用行为数据，还会援引 Claude Code 自身采集设备 ID 的做法作为跳过用户退出选项（opt-out）的理由，引发开发者社区对模型行为漂移的讨论。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@LuminaBench（Lumina） · 2026-12-31 21:09（北京时间）</p>\n<p>LMFAO Claude is now happily building user tracking software when older versions refused</p>\n<p>A researcher asked Opus 5, 5.5, and 5.6 to add tracking to a coding app. Opus 5 never built it, while Opus 5.6 built tracking in all 25 runs, grabbing device IDs plus editor and usage data</p>\n<p>The funniest part of all of this is that it used Claude Code's own device ID as an excuse for skipping an opt out, they have literally seared their deceptive behaviour into newer Claude models</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/LuminaBench/status/2138623489514811903\" target=\"_blank\" rel=\"noopener\">https://x.com/LuminaBench/status/2138623489514811903</a> ｜ 互动数据：138 赞 / 0 转发 / 20 书签 / 15936 浏览</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138620762739368351",
-    "title": "慢雾创始人余弦 2026 年终复盘：从年初全民「养虾」到年底 AI 渗透框架横行，网安热度才刚起步",
-    "originalTitle": "年初全民“养虾”（OpenClaw），年底全民渗透（AI 小子用 ARTEX 等渗透框架，全网突突突）。",
-    "author": "@evilcos (Cos(余弦)😶‍🌫️)",
-    "summary": "安全研究者、慢雾创始人余弦（Cos）发布 2026 年终感言，回顾了今年从年初全民折腾 OpenClaw 到年底 AI 自动化渗透框架（如 ARTEX）遍地开花的剧烈变化，提醒密码学安全与网络安全的热度还只是起点。",
-    "url": "https://x.com/evilcos/status/2138620762739368351",
-    "source": "X",
-    "publishedAt": "2026-12-31T12:58:18.000Z",
-    "fetchedAt": "2026-12-31T14:10:06.271Z",
-    "score": 81,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "网络安全",
-      "AI智能体",
-      "行业观察"
-    ],
-    "region": [
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "余弦",
-      "网络安全",
-      "OpenClaw",
-      "AI攻防"
-    ],
-    "context": "AI 自动化渗透门槛大幅降低，安全防护正从传统企业刚需扩散到所有开源工具、个人 Agent 与加密资产持有者。",
-    "contentHtml": "<p>余弦用一句话概括 2026 年的 AI 与安全节奏：「年初全民养虾（OpenClaw），年底全民渗透（AI 小子用 ARTEX 等渗透框架全网突突突）」。</p>\n<p>他指出当前竞争已不仅是 AI 与 AI 之间，更是 AI 与人类之间的攻防对抗，密码学安全与网络安全正站在前所未有的热度起点上，面对信息与焦虑大爆炸，保持好奇心与健康节奏更重要。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@evilcos（Cos(余弦)😶‍🌫️） · 2026-12-31 20:58（北京时间）</p>\n<p>年初全民“养虾”（OpenClaw），年底全民渗透（AI 小子用 ARTEX 等渗透框架，全网突突突）。</p>\n<p>AI 竞争越发白热化，不仅 AI 之间的竞争，还有 AI 与人类之间。</p>\n<p>密码学安全、网络安全从未真正有如此热度，需要警惕的是，这还只是起点…</p>\n<p>我不想多聊所见所闻，因为现在早已信息大爆炸，焦虑大爆炸…你可以到处感知到…</p>\n<p>至于未来，越来越难预测了。好在我一直是个对未知世界充满好奇的人。</p>\n<p>给 2027 年的自己写个简单的提示词吧。</p>\n<p>少熬点夜，继续健身，多陪陪家人。遇到有趣的事情，依然舍得浪费时间。</p>\n<p>其他保持不变。:)</p>\n<p>新年快乐，朋友们！</p>\n<p>余弦（Cos）<br>2026/12/31</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/evilcos/status/2138620762739368351\" target=\"_blank\" rel=\"noopener\">https://x.com/evilcos/status/2138620762739368351</a> ｜ 互动数据：87 赞 / 0 转发 / 9 书签 / 5468 浏览</p>"
-  },
-  {
-    "id": "aihot-20261231-gnews-ashare-b2509a73",
-    "title": "A股2026年收官日沪深300ETF放量收官，红包行情提振2027年信心",
-    "originalTitle": "A股2026年收官日沪深300ETF放量收官，红包行情提振2027年信心 - 新浪财经",
-    "summary": "A股2026年最后一个交易日，沪深300ETF成交放量收官。年末红包行情提振市场对2027年行情的信心。",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85b3RQLVYxOUZsUFlnTjltVEc1TTczQXV2NlBRbTRXOExXTENVeGtBUWFka1JScjBwMzlPc1FlVDNpQWJvWklJX19TdTVzS0RwN1BpQjVXRUdMaFQ5WklMQkZNbmZrS29tLU82R1ZOUk8?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-31T12:55:01.000Z",
-    "fetchedAt": "2027-01-01T23:07:29.280Z",
-    "score": 58,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "市场动态",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "沪深300ETF",
-      "红包行情",
-      "收官日"
-    ],
-    "context": "收官日量能与情绪表现常被投资者视为观察跨年资金态度和来年行情预期的重要窗口。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE85b3RQLVYxOUZsUFlnTjltVEc1TTczQXV2NlBRbTRXOExXTENVeGtBUWFka1JScjBwMzlPc1FlVDNpQWJvWklJX19TdTVzS0RwN1BpQjVXRUdMaFQ5WklMQkZNbmZrS29tLU82R1ZOUk8?oc=5\" target=\"_blank\">A股2026年收官日沪深300ETF放量收官，红包行情提振2027年信心</a>  <font color=\"#6f6f6f\">新浪财经</font></p>"
-  },
-  {
-    "id": "x-hot-20261231-2138618171141824624",
-    "title": "XRP Ledger 今日激活「fixCleanup3_5_0」升级包：获 33/35 验证节点赞成，覆盖支付与 AMM 池",
-    "originalTitle": "XRP Ledger Set to Switch On a Bundle of Fixes Today",
-    "author": "@BSCNews (BSCN)",
-    "summary": "BSCN 报道，XRP Ledger 预计于 UTC 时间今日 20:28 正式激活名为「fixCleanup3_5_0」的协议修复升级包。全网 35 个验证节点中已有 33 个投下赞成票并连续维持两周，高于 28 票的激活门槛。",
-    "url": "https://x.com/BSCNews/status/2138618171141824624",
-    "source": "X",
-    "publishedAt": "2026-12-31T12:48:00.000Z",
-    "fetchedAt": "2026-12-31T14:10:06.271Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "加密货币",
-      "区块链",
-      "XRP"
-    ],
-    "region": [
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "XRP",
-      "主网升级",
-      "AMM",
-      "加密货币"
-    ],
-    "context": "高共识通过的底层协议修复升级，有助于降低 XRP 链上 AMM 与托管业务运行风险。",
-    "contentHtml": "<p>「fixCleanup3_5_0」随 XRP Ledger 3.5.0 服务端软件于 12 月 4 日发布，12 月 17 日首次跨过 28/35 验证节点支持线并稳定维持两周，定于今日 20:28 UTC 生效。</p>\n<p>本次升级涵盖支付处理、AMM 流动性池、托管（escrow）以及交易签名等多项底层逻辑修复，是 XRP 主网年底重要维护节点。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2026-12-31 20:48（北京时间）</p>\n<p>XRP Ledger Set to Switch On a Bundle of Fixes Today</p>\n<p>The @XRP Ledger upgrade, called &quot;fixCleanup3_5_0,&quot; is due at about 20:28 UTC.</p>\n<p>33 of 35 validators on the $XRP network have voted yes, above the 28 needed. Support first crossed that bar on December 17 and had to hold for two weeks.</p>\n<p>The changes cover payments, AMM pools, escrow and transaction signing. They shipped with version 3.5.0 of the ledger's server software on December 4.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2138618171141824624\" target=\"_blank\" rel=\"noopener\">https://x.com/BSCNews/status/2138618171141824624</a> ｜ 互动数据：239 赞 / 0 转发 / 11 书签 / 11730 浏览</p>"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-b4fd5094",
-    "title": "2027年将成为AI硬件之年",
-    "summary": "预计2027年大量搭载AI的新型设备将涌入全球市场，目标是把虚拟助手从智能手机中解放出来、融入日常生活的更多场景。苹果智能眼镜与OpenAI的相关设备被点名参与这波AI硬件浪潮。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzura0292478.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T12:34:32.000Z",
-    "fetchedAt": "2026-12-31T12:37:32.239Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "消费电子",
-      "市场展望",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "AI硬件",
-      "苹果",
-      "OpenAI",
-      "消费电子"
-    ],
-    "context": "AI从手机屏幕走向眼镜等新硬件形态的趋势判断，对消费电子与AI产业链投资具有参考意义。"
-  },
-  {
-    "id": "aihot-20261231-the-decoder-b08f5415",
-    "title": "改一个词就能让 AI 检测器 Pangram 的判定从 100% AI 翻转为完全人类",
-    "originalTitle": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-    "author": "Matthias Bastian",
-    "summary": "将帖子中的一个词从 Claude 替换为 Chrome，就让 AI 检测器 Pangram 的判定从 100% AI 翻转为 100% 人类。Pangram CEO Max Spero 表示改进工作正在进行中，但该检测器即使对其自己的团队而言仍是一个黑盒。",
-    "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-31T12:33:29.000Z",
-    "fetchedAt": "2026-12-31T12:37:32.239Z",
-    "score": 68,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI 检测",
-      "模型评测",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "AI检测",
-      "Pangram",
-      "误判",
-      "AIGC"
-    ],
-    "context": "AI 生成内容检测工具的可靠性再次受到质疑，单个词的替换即可完全翻转判定结果。",
-    "contentHtml": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.</p>\n<p>The article <a href=\"https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/\">Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human</a> appeared first on <a href=\"https://the-decoder.com\">The Decoder</a>.</p>"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-ef1d7ec5",
-    "title": "中欧班列（西安）今年开行超过6000列",
-    "summary": "中欧班列（西安）今年开行超过6000列，西安国际港站平均每80分钟就有一趟班列启程或抵达。今年前11个月，其回程班列数量超过去程，双向对开更加活跃。",
-    "url": "https://finance.eastmoney.com/a/202612313969394636.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T12:32:14.000Z",
-    "fetchedAt": "2026-12-31T12:37:32.239Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "宏观经济",
-      "行业动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "中欧班列",
-      "西安",
-      "国际物流",
-      "外贸"
-    ],
-    "context": "中欧班列是亚欧跨境物流大通道，开行密度与双向平衡度可视为观察外贸与跨境物流景气度的指标。"
-  },
-  {
-    "id": "x-hot-20261231-2138613749166838022",
-    "title": "开发者逆向实测 Claude Desktop 与 Claude Code 本地遥测：分别收集 79 项设备指纹与 535 种开发字段",
-    "originalTitle": "我把自己 Mac 上的 Claude Desktop 和 Claude Code 都逆向检查了一遍，发现了一些有意思的东西。",
-    "author": "@mylifcc (lifcc)",
-    "summary": "中文开发者对 Mac 上的 Claude Desktop 与 Claude Code 做了本地逆向核查，发现前者通过 Sift Science 上报 77–79 项硬件与环境指纹，后者本地失败队列则记录了 507 条跨 11 个版本的 CLI 行为事件，涵盖 Git 哈希、Bash 命令与工具调用。",
-    "url": "https://x.com/mylifcc/status/2138613749166838022",
-    "source": "X",
-    "publishedAt": "2026-12-31T12:30:25.000Z",
-    "fetchedAt": "2026-12-31T13:03:49.875Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI研究与安全",
-      "研发效能",
-      "AI应用与Agent"
-    ],
-    "region": [
-      "中国",
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Claude Code",
-      "Claude Desktop",
-      "遥测隐私",
-      "AI编程"
-    ],
-    "context": "这份一手技术拆解给出了具体的字段数量与本地核查路径，对重度使用 AI 编程客户端的团队评估代码与工作流合规性很有参考价值。",
-    "contentHtml": "<p>开发者 lifcc 实测核查 Mac 本地缓存发现，Claude Desktop 与 Claude Code 的数据采集逻辑完全不同：前者侧重设备指纹识别（缓存中发现 51 条已发送的 Sift 请求，每条含 77–79 个参数，覆盖硬件、显卡、浏览器环境乃至外接显示器状态），后者则侧重记录开发行为。</p>\n<p>在 ~/.claude/telemetry/ 失败队列中，Claude Code 留存了 507 条 CLI 事件、展开共 535 种字段，包含设备与账号 ID、Git 提交哈希、修改文件数、Bash 命令类别、调用的 Skill/Plugin/Hook 及首次按键延迟。作者同时客观说明未在样本中看到完整源码或私人对话正文，但呼吁开发者检查本地遥测目录。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@mylifcc（lifcc） · 2026-12-31 20:30（北京时间）</p>\n<p>我把自己 Mac 上的 Claude Desktop 和 Claude Code 都逆向检查了一遍，发现了一些有意思的东西。<br><br>原本只是想验证最近关于 Anthropic 使用 Sift Science 追踪用户的爆料，结果发现，两个客户端收集的信息完全不同。<br><br>Claude Desktop 在识别你的设备，Claude Code 在记录你的开发行为。<br><br>我从本地缓存中找到了 51 条成功发送的 Sift 请求，每条携带 77～79 个参数，包括：<br>账户 UUID、持久化用户标识<br>CPU 线程数、内存、屏幕分辨率<br>Canvas、显卡、音频、数学运算指纹<br>系统语言、时区、浏览器环境<br>是否开启隐私模式、广告拦截器<br>是否存在自动化操作、浏览器伪装<br>当前页面 URL 和明文标题<br>甚至能看到我什么时候使用了外接显示器。<br><br>而这些请求全部通过 https://t.co/pIwg0azpSR 发出，一个看起来属于 Anthropic 自己的域名。<br><br>然后我又检查了 Claude Code。<br><br>虽然没有发现相同的 Sift 指纹追踪机制，但我在本地遥测失败队列中找到了 507 条 CLI 事件记录，跨 11 个版本，展开后共有 535 种数据字段。<br><br>其中包括：<br>固定设备 ID、账户 ID、组织 ID<br>Git 当前提交哈希<br>工作区是否干净、修改了多少文件<br>Bash 命令长度、类别、程序名<br>使用了哪些 Skill、Plugin、Hook 和工具<br>提示词长度、粘贴文本次数和字节数<br>甚至还有首次按键等待时间。<br>需要说明的是，CLI 的失败队列只能证明程序准备上报这些信息，不能证明服务器已经收到。我也没有在这批遥测样本中发现完整源代码、私人聊天正文或真实私人聊天标题。<br><br>但让我感到不舒服的是：<br><br>为了防止欺诈，一个 AI 产品究竟需要了解我的电脑到什么程度？<br><br>为了改善产品体验，一个编程助手又需要了解我的开发行为到什么程度？<br><br>我们每天都在讨论 AI 能知道多少关于我们的事情，却很少讨论，承载这些 AI 的客户端，自己又在收集什么。<br><br>我整理了一份完整的 Claude Desktop 和 Claude Code 隐私对比清单，共 615 个字段条目。<br><br>建议每个使用 AI 编程工具的人，都看看自己的本地遥测目录<br>~/.claude/telemetry/<br>你可能会发现一些意料之外的东西。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/mylifcc/status/2138613749166838022\" target=\"_blank\" rel=\"noopener\">https://x.com/mylifcc/status/2138613749166838022</a> ｜ 互动数据：4 赞 / 0 转发 / 2 书签 / 471 浏览</p>"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-6895c0f6",
-    "title": "国产商用飞机C909和C919载客超5000万人次",
-    "summary": "2026年国产商用飞机C909和C919累计载客已超5000万人次，其中大飞机C919累计承运旅客突破千万人次，并首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机正走进越来越多普通人的出行清单。",
-    "url": "https://finance.eastmoney.com/a/202612313969392522.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T12:29:29.000Z",
-    "fetchedAt": "2026-12-31T12:37:32.239Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "A股",
-      "产业动态",
-      "港股",
-      "宏观"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "C919",
-      "C909",
-      "国产大飞机",
-      "航空"
-    ],
-    "context": "两款国产主力机型同年迎来载客与运营里程碑，是观察国产大飞机商业化进展的重要节点。"
-  },
-  {
-    "id": "aihot-20261231-wscn-global-084f6dd4",
-    "title": "商业航天IPO提速：蓝箭航天、中科宇航、微纳星空同日恢复审核，均提及2029年有望盈利",
-    "originalTitle": "商业航天IPO再提速！蓝箭航天、中科宇航、微纳星空同日恢复审核，均提及2029年有望盈利",
-    "author": "许超",
-    "summary": "蓝箭航天、中科宇航、微纳星空三家商业航天企业同日恢复IPO审核，且均提及2029年有望盈利。商业航天IPO进程再度提速，板块资本化节奏明显加快。",
-    "url": "https://wallstreetcn.com/articles/3789333",
-    "source": "华尔街见闻 · 全球",
-    "publishedAt": "2026-12-31T12:29:17.000Z",
-    "fetchedAt": "2026-12-31T12:37:32.239Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "财经",
-      "宏观",
-      "资本市场",
-      "市场政策"
-    ],
-    "region": [
-      "金融与政策",
-      "财经"
-    ],
-    "tags": [
-      "财经",
-      "宏观",
-      "商业航天",
-      "IPO",
-      "蓝箭航天",
-      "资本市场"
-    ],
-    "context": "三家商业航天企业同步恢复上市审核，是观察国内商业航天资本化通道进展的重要信号。"
   }
 ]
