@@ -1,5 +1,68 @@
 [
   {
+    "id": "x-hot-20270102-2139162924266479635",
+    "title": "前端设计师 Emil Kowalski 分享 AI 编码细节：让智能体默认使用缓动渐变消除生硬边缘",
+    "originalTitle": "Don't forget to ease your gradients in 2027 to avoid hard edges and transitions.",
+    "author": "@emilkowalski (Emil Kowalski)",
+    "summary": "知名界面工程师 Emil Kowalski 提醒开发者，2027 年做 UI 时别忘了给渐变加上缓动曲线（eased gradients）以消除色带和硬边界，只要在提示词里直接要求编码 Agent 使用缓动渐变，模型自己就能写出平滑过渡方案。该帖发出一小时内收藏数与点赞数达到 1:1。",
+    "url": "https://x.com/emilkowalski/status/2139162924266479635",
+    "source": "X",
+    "publishedAt": "2027-01-02T00:52:39.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "前端与设计",
+      "AI编程",
+      "研发效能"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "前端设计",
+      "CSS渐变",
+      "AI编程技巧"
+    ],
+    "context": "当 AI 编码工具承担越来越多前端实现时，把资深设计师的视觉细节浓缩成一句话指令，往往能立刻拉开产品质感差距。",
+    "contentHtml": "<p>前端动效与组件库作者 Emil Kowalski 发帖分享了一条极简但实用的视觉细节建议：制作渐变遮罩或背景时应使用缓动渐变（eased gradients），避免线性渐变常见的生硬断层边缘。</p>\n<p>他指出，现在不需要自己手算多段色标，只要在写界面时明确告诉编码 Agent 使用 eased gradients 即可。该帖发出一小时内收获 41 赞与 41 收藏，高收藏比体现出开发者对这类即用型 UI 提示词的偏爱。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@emilkowalski（Emil Kowalski） · 2027-01-02 08:52（北京时间）</p>\n<p>Don't forget to ease your gradients in 2027 to avoid hard edges and transitions.</p>\n<p>Just tell your agents to use eased gradients whenever you make one, they will know what to do.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/emilkowalski/status/2139162924266479635\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/emilkowalski/status/2139162924266479635</a> ｜ 互动数据：赞 41 · 转发 0 · 收藏 41 · 回复 0 · 浏览 1771</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139162614953279738",
+    "title": "OpenCode 推出 OpenCode Link：基于 P2P 与全球 9 区加密中继实现免账号跨设备协同",
+    "originalTitle": "i'm unifying all our multi-device stuff under a single concept called OpenCode Link",
+    "author": "@thdxr (dax)",
+    "summary": "OpenCode 核心作者 dax（@thdxr）宣布推出 OpenCode Link，将桌面端、移动端及多台机器上的智能体协作统一到同一配对体系下。默认优先走自研 P2P 直连，网络受限时回退至全球 9 个区域的端到端加密中继，全程无需注册账号。",
+    "url": "https://x.com/thdxr/status/2139162614953279738",
+    "source": "X",
+    "publishedAt": "2027-01-02T00:51:25.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI应用与Agent",
+      "开源项目",
+      "开发者工具"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "OpenCode",
+      "P2P",
+      "端到端加密",
+      "多端协同"
+    ],
+    "context": "编码 Agent 正从单机终端走向跨手机、桌面与远程服务器的无缝多端控制，免账号 P2P 加密互联有望成为新标配。",
+    "contentHtml": "<p>OpenCode 维护者 dax 宣布将旗下所有多设备联动能力统一整合为 OpenCode Link，支持把桌面端、手机端以及不同算力机器直接配对到 OpenCode，让 Agent 跨机协同工作。</p>\n<p>底层通信采用全新自研 P2P 服务，大多数场景下设备间直接互联；当 NAT 或网络条件受限时自动切换至部署在全球 9 个区域的端到端加密中继，主打“零账号注册、开箱即用、数据留在自己设备上”。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@thdxr（dax） · 2027-01-02 08:51（北京时间）</p>\n<p>i'm unifying all our multi-device stuff under a single concept called OpenCode Link</p>\n<p>you can pair your devices to opencode - this can be clients like the desktop or mobile app or other machines you want your agents to work across</p>\n<p>this all goes over a new p2p service written in blood. your devices will communicate directly in most cases</p>\n<p>if network conditions make that impossible, they go over our e2e encrypted relay deployed in 9 regions around the world</p>\n<p>end result is everything just works, on your own devices, no accounts or services to sign up for</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/thdxr/status/2139162614953279738\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/thdxr/status/2139162614953279738</a> ｜ 互动数据：赞 59 · 转发 0 · 收藏 17 · 回复 14 · 浏览 1945</p>"
+  },
+  {
     "id": "aihot-20270102-eastmoney-724-3733a906",
     "title": "中国援古巴85兆瓦光伏电站设备项目全部电站并网发电",
     "originalTitle": "中国援古85兆瓦光伏电站设备项目全部电站并网发电",
@@ -162,6 +225,68 @@
     "context": "迪拜系中东金融与航空枢纽，突发安全警报引发的地缘紧张情绪对市场影响值得关注。"
   },
   {
+    "id": "x-hot-20270102-2139155422548500778",
+    "title": "把低端安卓机交给 AI 智能体自动优化性能：应用完整加载从 74 秒压到 8 秒",
+    "originalTitle": "I gave my agents a shitty Android phone to hill climb perf fixes on. I had no idea how slow our app was before 😭",
+    "author": "@theo (Theo - t3.gg)",
+    "summary": "Theo 分享了最新的 Agent 工程实战：给编码智能体配了一台性能很差的旧安卓手机，让它围绕真实设备耗时持续“爬坡”优化应用性能。结果完整加载时间从 74 秒一路压到约 8 秒，下一步目标直指 3 秒以内。",
+    "url": "https://x.com/theo/status/2139155422548500778",
+    "source": "X",
+    "publishedAt": "2027-01-02T00:22:50.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI应用与Agent",
+      "性能优化",
+      "研发效能"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Agent实战",
+      "性能优化",
+      "Android"
+    ],
+    "context": "把真实弱网/低端硬件指标做成可自动测量的反馈闭环，正成为让编码 Agent 自主攻坚性能瓶颈的高效范式。",
+    "contentHtml": "<p>Theo 晒出自己最新的 Agent 工程实验：直接给编码智能体接上一台低配安卓手机，把真实机型的完整加载耗时作为目标函数，让 Agent 自主迭代做性能爬坡。</p>\n<p>实测前他甚至没意识到自家应用在低端机上慢到离谱，经过 Agent 连续定位与改造后，完整加载耗时从 74 秒大幅压低至约 8 秒，且他预计还能继续打到 3 秒以内。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@theo（Theo - t3.gg） · 2027-01-02 08:22（北京时间）</p>\n<p>I gave my agents a shitty Android phone to hill climb perf fixes on. I had no idea how slow our app was before 😭</p>\n<p>Got from 74 second full loads to ~8s. I think I can get it under 3s. https://t.co/qMkoXZMBwh https://t.co/gDeRo99Hvl</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/theo/status/2139155422548500778\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/theo/status/2139155422548500778</a> ｜ 互动数据：赞 223 · 转发 0 · 收藏 17 · 回复 33 · 浏览 12706</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139153995155575254",
+    "title": "Theo 锐评本地部署大模型：为隐私或折腾乐趣值得支持，单为省钱反而不划算",
+    "originalTitle": "If your argument for running local models on your own hardware is \"privacy\", \"fun\" or \"lack of gatekeeping\", I fully sup",
+    "author": "@theo (Theo - t3.gg)",
+    "summary": "知名开发者 Theo（@theo）发帖直言，如果为了隐私、趣味性或摆脱平台审查而在自有硬件上跑本地大模型，他完全支持；但如果指望靠本地部署来省钱，现实账算下来反而很蠢。该观点迅速引发 740+ 点赞和开发者激辩。",
+    "url": "https://x.com/theo/status/2139153995155575254",
+    "source": "X",
+    "publishedAt": "2027-01-02T00:17:10.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "本地部署",
+      "大模型推理成本",
+      "AI基础设施"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "本地模型",
+      "推理成本",
+      "Theo"
+    ],
+    "context": "随着云端前沿模型 API 单价持续下探、高端推理硬件折旧与电费高企，本地部署的经济账正成为工程圈高频争论话题。",
+    "contentHtml": "<p>开发者 Theo 在 X 上抛出直白观点：基于隐私保护、动手乐趣或避免云端审查而自建硬件跑本地模型完全合理，但若把“省钱”当核心理由，其实站不住脚。</p>\n<p>该帖不到一小时收获 740 余点赞与 55 次收藏，评论区围绕消费级显卡采购成本、利用率与云端 API 持续降价展开了激烈对比。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@theo（Theo - t3.gg） · 2027-01-02 08:17（北京时间）</p>\n<p>If your argument for running local models on your own hardware is &quot;privacy&quot;, &quot;fun&quot; or &quot;lack of gatekeeping&quot;, I fully support you.</p>\n<p>If your argument is cost savings, you are genuinely just kinda stupid. https://t.co/A0USn4NAcc</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/theo/status/2139153995155575254\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/theo/status/2139153995155575254</a> ｜ 互动数据：赞 742 · 转发 0 · 收藏 55 · 回复 62 · 浏览 23754</p>"
+  },
+  {
     "id": "aihot-20270102-sina-finance-082851ff",
     "title": "舒默称参议院民主党将动用一切宪法工具制约特朗普",
     "originalTitle": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
@@ -322,6 +447,70 @@
       "中东局势"
     ],
     "context": "伊朗高层对美以军事行动的表态明显升级，中东地缘风险走向牵动原油与避险资产价格。"
+  },
+  {
+    "id": "x-hot-20270102-2139146998918099234",
+    "title": "Anthropic 再遭加州北区联邦诉讼：Ramirez 等人提起新案引发数据合规争议",
+    "originalTitle": "🚨 BREAKING: Anthropic just got hit with another federal lawsuit",
+    "author": "@LuminaBench (Lumina)",
+    "summary": "Lumina 披露 Anthropic 刚刚在加州北区联邦法院遭到新一轮起诉，案号为 Ramirez et al v. Anthropic, PBC。目前起诉书尚未公开，社区普遍猜测案件与近期发酵的聊天数据泄露及客户端遥测争议有关。",
+    "url": "https://x.com/LuminaBench/status/2139146998918099234",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:49:22.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 87,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI安全与合规",
+      "大模型厂商",
+      "法律诉讼"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "Anthropic",
+      "联邦诉讼",
+      "数据隐私"
+    ],
+    "context": "头部 AI 实验室在客户端遥测与用户对话隐私上的风波正迅速转化为实质法律风险。",
+    "contentHtml": "<p>据 Lumina 发布的法庭立案追踪，Anthropic 刚刚在加州北区联邦法院面临新的联邦诉讼（Ramirez et al v. Anthropic, PBC）。</p>\n<p>尽管完整起诉书尚未公开，但结合近期业内对 AI 客户端数据收集与聊天标题泄露的密集质疑，社区普遍认为原告矛头大概率指向隐私与数据泄露问题。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@LuminaBench（Lumina） · 2027-01-02 07:49（北京时间）</p>\n<p>🚨 BREAKING: Anthropic just got hit with another federal lawsuit</p>\n<p>Ramirez et al v. Anthropic, PBC was just filed in Northern California</p>\n<p>The complaint isn't public yet, though I'd bet good money it's over the spyware or chat data leak https://t.co/X6EaJYBtWn</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/LuminaBench/status/2139146998918099234\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/LuminaBench/status/2139146998918099234</a> ｜ 互动数据：赞 288 · 转发 0 · 收藏 25 · 回复 12 · 浏览 7098</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139145898437341262",
+    "title": "日本 Docomo SMTB 网银宣布暂停全部对外转账 72 小时至 1 月 4 日",
+    "originalTitle": "🚨🇯🇵 BANK ALERT: Japan's Docomo SMTB Net Bank has switched off all outgoing transfers for 72 HOURS, until January 4, a",
+    "author": "@BSCNews (BSCN)",
+    "summary": "BSCN 披露，日本 Docomo SMTB Net Bank 已将全部对外转账功能关闭 72 小时，持续至 1 月 4 日，院方称此举属于“预防性措施”。消息在金融与加密圈引发对传统银行节假日风控及流动性受限的广泛讨论。",
+    "url": "https://x.com/BSCNews/status/2139145898437341262",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:45:00.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "银行与支付",
+      "金融风控",
+      "宏观经济"
+    ],
+    "region": [
+      "全球",
+      "日本"
+    ],
+    "tags": [
+      "X热帖",
+      "日本银行",
+      "转账暂停",
+      "金融风控"
+    ],
+    "context": "节假日窗口大型数字银行一刀切暂停对外转账，再次凸显传统清算体系在突发安全或系统风控下的脆弱性。",
+    "contentHtml": "<p>据 BSCN 引述消息，日本 Docomo SMTB Net Bank 已宣布暂停所有对外转账业务 72 小时，预计持续至 1 月 4 日，并定性为“预防性措施”。</p>\n<p>在新年假期叠加地缘风险升温的背景下，这一突发限制迅速引起日本金融圈与加密社区关注，不少人借此对比传统银行清算限制与全天候链上结算的可用性差异。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 07:45（北京时间）</p>\n<p>🚨🇯🇵 BANK ALERT: Japan's Docomo SMTB Net Bank has switched off all outgoing transfers for 72 HOURS, until January 4, as a &quot;preventive measure&quot;.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139145898437341262\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139145898437341262</a> ｜ 互动数据：赞 281 · 转发 0 · 收藏 26 · 回复 10 · 浏览 12355</p>"
   },
   {
     "id": "aihot-20270101-sina-finance-196f5c04",
@@ -619,6 +808,39 @@
     "contentHtml": "<p>1月1日，美国总统特朗普在其社交媒体平台“真实社交”上发表声明，称当天晚间，美国动用导弹、航空力量和无人机对伊朗发动军事打击。特朗普声明称，美国动用导弹、航空力量和无人机，对伊朗发动了袭击，其规模在现代军事史上实属罕见。（央视）</p>"
   },
   {
+    "id": "x-hot-20270102-2139141895779409943",
+    "title": "休市期 24×7 美股永续合约连环崩盘拆解：外部真股源断流引发币安与 Hype 假锚自循环",
+    "originalTitle": "美股休市大门紧锁，纳斯达克连一根 K 线都没动，为什么刚刚 $BTC 一根针砸到 $47,000 附近，币安、Hype 以及其他平台上的 $NVDA、 $MU、 $QQQ 美股合约却跟着全线崩出新低——币安 $NVDA 砸到 $132.56",
+    "author": "@BidaoOfficial (Bidao)",
+    "summary": "交易研究账号 Bidao 深度拆解了美股休市期间 BTC 闪崩带崩币安、Hype 上 NVDA 与 QQQ 等美股永续合约的底层机制。周末外部真股报价接口全部断流后，双所切入内部均线自循环，叠加跨所套利与全仓保证金连坐，放大了薄盘抛压。",
+    "url": "https://x.com/BidaoOfficial/status/2139141895779409943",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:29:05.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 92,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "量化与市场微结构",
+      "加密市场",
+      "美股衍生品"
+    ],
+    "region": [
+      "全球",
+      "美国"
+    ],
+    "tags": [
+      "X热帖",
+      "永续合约",
+      "NVDA",
+      "BTC",
+      "市场微结构"
+    ],
+    "context": "越来越多宏观与量化资金在休市期借道加密交易所 24×7 美股永续合约提前对冲风险，但休市断锚机制极易在突发事件中制造极端基差与流动性踩踏。",
+    "contentHtml": "<p>美伊冲突突发之际，纳斯达克休市未动，但币安和 Hyperliquid（Hype）上的 NVDA、MU、QQQ 等 24×7 美股永续合约却随 BTC 跌至 47,000 美元附近全线砸出新低，Hype 资金费率一度飙升至年化 -346% 至 -459%。</p>\n<p>Bidao 拆解称，平时 99% 以上指数权重来自华尔街真股源，一到周末真股接口断流，系统切回合约自身盘口与 EMA 自循环；币安宽免收带下呈现近 0 费率免费做空，Hype 慢速预言机则爆出极端负费率，套利机器人在两所间“多 Hype 空币安”锁死抛压，叠加全仓保证金连坐与做市商撤单，最终酿成连环杀。</p>\n<p>作者提醒，休市期不能迷信交易所界面显示的基差，应以节前真股收盘价衡量真实缺口，真正的定价检验要等周一早盘外部真股源重新合闸。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BidaoOfficial（Bidao） · 2027-01-02 07:29（北京时间）</p>\n<p>美股休市大门紧锁，纳斯达克连一根 K 线都没动，为什么刚刚 $BTC 一根针砸到 $47,000 附近，币安、Hype 以及其他平台上的 $NVDA、 $MU、 $QQQ 美股合约却跟着全线崩出新低——币安 $NVDA 砸到 $132.56 贴水 52bp 却还是 0 费率，Hype 资金费率直接飙到年化 -346% ~ -459%？</p>\n<p>目前全网 24×7 美股永续合约里，币安 + Hype 两家吃掉了 85% 以上的主力深度（仅 23 只核心科技股两家持仓就超 50.8 亿美元），其他平台（&lt;15%）同样接同一批外部源并跟价这两家。很多人以为它们 24 小时锚定华尔街真股，其实扒开底层接口：一进休市，全网的外部真股锚全都“断电”了。今晚这场连环杀，刚好把休市期“假锚自循环”的原理解释一下👇</p>\n<p>一、04:45–05:20 第一波：华尔街关门遇突发，加密美股合约沦为唯一“泄洪口”<br>凌晨美伊局势升级（随后美以正式对伊朗发动空袭），Hype 原油合约（CL）从 $82.49 飙上 $84.67~$85.33（日内大涨超 +5%），唯一 24×7 开门的 $BTC 从 $48,919 直接跳水跌破 $47,700。<br>此时芝商所期指和纳斯达克全部休市，宏观与量化资金没法卖传统期指对冲，只能涌进币安和 Hype 做空 23 只核心美股永续提前计价缺口。滞后仅 10 分钟，全网美股合约同步跳水， $MU 单根 5 分钟线从 $677.3 砸到 $670.9， $NVDA 跌破 $134.1。</p>\n<p>二、05:20–06:20 第二波：扒开底层接口——99%+ 真股源全断，切入“左脚踩右脚”<br>平时美股开市（24×5），不论币安、Hype 还是其他平台，底层指数 99% 以上权重都接的是 Kaiko、Pyth Pro、dxFeed、Databento 等华尔街真股源（以币安接口为例，5 路真股源占 99.14%，自身合约仅占 0.86%）。盘口只要砸偏几十个基点，做市商 1 毫秒就能在纳斯达克买正股对冲拉平，那叫“现货硬锚”，砸不穿。</p>\n<p>但一进入周末/节假日休市，币安这 5 路真股接口在底层全部返回“-1”（断流），Hype 与其他平台的外部真股源也同步停更。为了 24×7 不断盘，系统自动切进【合约自身盘口价 ⇄ 移动均线 EMA】的内部自循环，两家主场的费率机制刚好劈叉成两极：<br>1. 币安（8 小时结算 + 0 基准利率 + 宽免收缓冲带）：指数跟着自身盘口一路往下滑（币安 $NVDA 指数已从节前 $134.95 滑到 $133.25），且贴水 -20 ~ -52bp 仍落在免收缓冲带内，导致 $NVDA、 $QQQ、 $MU 维持约 0.0% 费率——空头在币安砸盘几乎是“零持仓成本免费做空”；<br>2. Hype（1 小时结算 + 30m 慢速 EMA 预言机）：盘口急跌时慢速预言机还悬在半空，05:20 直接爆出恐怖负费率（$MSTR 年化 -458.7%、$COIN -329.3%、$NVDA -117.6%）；等过 40 分钟到了 06:20，$NVDA 根本没涨回 $135，慢速预言机自己滑下来“迁就”了地板价，一度造出“0 基差”假象；<br>3. 跨所套利把抛压锁死：Hype 一爆出 -300% 以上负费率，套利机器人立刻进场做【Hype 开多收高额费率 + 去币安 0 费率等量砸空对冲】，把币安 $NVDA 压到 $132.56，其他小平台做市商直接跟价双所搬砖，全网假锚同步阶梯下滑，全程没有任何一分钱纳斯达克真股买盘托底。</p>\n<p>三、06:35–07:15 第三波：为什么 BTC 插针反弹时，美股合约反而加速破位？<br>06:40 后 $BTC 插针破 $47,100 又反抽，但币安和 Hype 美股合约反而在 06:40–07:15 砸出新低（币安 $QQQ 跌至 $656.5、Hype 纳指跌穿 27,000、$NVDA 年化负费率再飙至 -346% ~ -356%）。 核心卡在休市另外两个齿轮：<br>• 币安 USDT + Hype USDC 全仓保证金连坐：同一稳定币跨仓池混扛 BTC 与美股合约，BTC 急插瞬间抽干账户权益（某 390 万美元 10 倍篮子大户保证金率顶穿 100.16% 被迫砍仓逾 330 万美元），引发跨品种被动减仓；<br>• 做市商无正股对冲、撤掉 80%+ 深度：休市没法去纳斯达克买正股对冲 Delta，做市商接多单等于裸赌周一开盘，只能大幅撤单，小额卖压就能把薄盘砸穿。</p>\n<p>看懂这套机制，休市盯加密美股合约记住两条铁律：<br>第一，休市别信界面上的基差，各所指数都在跟着盘口滑坡，必须拿节前最后真股收盘价量真实缺口；<br>第二，真正的生死审判在周一早盘（07:00 芝商所期指 → 08:00 首尔芯片正股 → 09:00 美股夜盘外部真股源重新合闸通电）。如果周末宏观利空坐实，正股跳空低开直接认账；如果周末局势缓和证明只是休市薄盘假摔，真股源合闸瞬间会把指数硬拉回真股价，休市地板追空的人会在那一刻被瞬间逼空。</p>\n<p>仅休市跨所微观结构与实盘机制拆解，不构成投资建议。</p>\n<p>$BTC $NVDA $MU $QQQ $BNB $HYPE</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BidaoOfficial/status/2139141895779409943\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BidaoOfficial/status/2139141895779409943</a> ｜ 互动数据：赞 43 · 转发 4 · 收藏 28 · 回复 10 · 浏览 12181</p>"
+  },
+  {
     "id": "x-hot-20270102-2139140581850783795",
     "title": "特朗普发表官方声明：美军对伊朗发动导弹、空袭与无人机联合打击",
     "originalTitle": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA",
@@ -721,6 +943,37 @@
     "contentHtml": "<p>当地时间1月2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。（央视新闻）</p>"
   },
   {
+    "id": "x-hot-20270102-2139138864954421478",
+    "title": "开发者曝 Grok Build CLI 连本地模型并关遥测后，若环境含 xAI 密钥仍会上传前 8KB 提示词",
+    "originalTitle": "Right after Anthropic's chat title leak:",
+    "author": "@Lentils80 (Lentils)",
+    "summary": "开发者 Lentils 实测发现，即便把 Grok Build CLI 指向本地模型并关闭全部遥测开关，只要环境变量里存在 xAI API Key，工具仍会在后台静默把提示词前 8KB 发往 xAI 用于生成会话标题，同时采集 Mac 序列号与硬件 UUID 指纹。",
+    "url": "https://x.com/Lentils80/status/2139138864954421478",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:17:03.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI安全与合规",
+      "开发工具",
+      "隐私审计"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok Build",
+      "CLI隐私",
+      "遥测审计"
+    ],
+    "context": "在 Anthropic 聊天标题泄露风波刚发酵之际，开发者正普遍对各类 AI CLI 工具的隐蔽网络请求与设备指纹行为进行抓包审计。",
+    "contentHtml": "<p>紧随 Anthropic 聊天标题泄露争议之后，开发者 Lentils 公布了对 Grok Build CLI 的抓包结果：即便用户已切换至本地模型并关闭所有遥测选项，只要环境变量中留有 xAI 密钥，客户端仍会悄悄将提示词前 8KB 发往 xAI 服务器以自动命名会话。</p>\n<p>帖子同时指出该工具还会采集 Mac 序列号与硬件 UUID 作为设备指纹，提醒注重代码与提示词隐私的开发者留意环境变量隔离与出站抓包。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Lentils80（Lentils） · 2027-01-02 07:17（北京时间）</p>\n<p>Right after Anthropic's chat title leak:</p>\n<p>Point Grok Build CLI at a local model and turn off every telemetry switch, if an xAI key is in your env it STILL silently sends the first 8k bytes of your prompt to xAI to name the chat</p>\n<p>And it fingerprints your Mac serial + hardware UUID https://t.co/VTuc5LgsAD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Lentils80/status/2139138864954421478\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Lentils80/status/2139138864954421478</a> ｜ 互动数据：赞 78 · 转发 0 · 收藏 19 · 回复 5 · 浏览 3202</p>"
+  },
+  {
     "id": "aihot-20270101-wscn-ashare-fb8bed28",
     "title": "伊朗武装部队已向敌方目标发射导弹",
     "summary": "1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹，央视对此进行了报道。关于打击对象与规模的具体细节暂未见披露，需等待后续消息确认。",
@@ -752,6 +1005,39 @@
     ],
     "context": "地缘冲突升级直接牵动油价、黄金与全球风险偏好，此类突发消息对市场情绪影响立竿见影。",
     "contentHtml": "<p>1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。（央视）</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139137635520032898",
+    "title": "伊朗向以色列发射大规模弹道导弹报复美以空袭，以色列全国进入紧急状态",
+    "originalTitle": "BREAKING: Iran has launched a large wave of ballistic missiles at Israel in retaliation for US and Israeli strikes condu",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "财经快讯账号 The Kobeissi Letter 披露，伊朗已向以色列发射大规模弹道导弹，以报复美以周五晚间的联合空袭。以色列已宣布全国进入紧急状态，中东局势升级正迅速冲击原油与全球风险资产情绪。",
+    "url": "https://x.com/KobeissiLetter/status/2139137635520032898",
+    "source": "X",
+    "publishedAt": "2027-01-01T23:12:10.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 95,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观经济",
+      "地缘政治",
+      "能源与大宗"
+    ],
+    "region": [
+      "全球",
+      "中东"
+    ],
+    "tags": [
+      "X热帖",
+      "伊朗",
+      "以色列",
+      "原油",
+      "地缘冲突"
+    ],
+    "context": "周末美股休市期间中东冲突骤然升级，成为 2027 年开年首个牵动原油、黄金与加密市场剧烈波动的宏观黑天鹅。",
+    "contentHtml": "<p>The Kobeissi Letter 在北京时间早间发布突发快讯称，作为对美以周五晚间联合打击的报复，伊朗已向以色列发射大规模弹道导弹，以色列随即宣布全国进入紧急状态。</p>\n<p>该帖两小时内浏览量突破 34 万、点赞超过 6,700，引发全球宏观与交易社区高度关注。由于传统股指与原油期货处于周末休市窗口，避险情绪已率先在 24×7 交易的加密货币与衍生品市场释放。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2027-01-02 07:12（北京时间）</p>\n<p>BREAKING: Iran has launched a large wave of ballistic missiles at Israel in retaliation for US and Israeli strikes conducted on Friday night.</p>\n<p>Israel has declared a state of emergency across the entire country.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2139137635520032898\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/KobeissiLetter/status/2139137635520032898</a> ｜ 互动数据：赞 6782 · 转发 0 · 收藏 263 · 回复 145 · 浏览 341792</p>"
   },
   {
     "id": "aihot-20270101-sina-finance-65689246",
@@ -882,6 +1168,39 @@
     ],
     "context": "传统股市休市期间，加密市场成为全球资金对中东突发地缘事件的实时温度计。",
     "contentHtml": "<p>受伊朗首都德黑兰遭大规模空袭的突发消息影响，全球风险资产率先在 24 小时交易的加密市场出现剧烈抛压。</p>\n<p>比特币短线跌向 47,000 美元附近，以太坊跌破 1,550 美元，反映市场在周末休市窗口提前对地缘冲突升级计价。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2027-01-02 06:45（北京时间）</p>\n<p>BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran. https://t.co/a6necuZ3Wr</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2139130911723765907\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/KobeissiLetter/status/2139130911723765907</a> ｜ 互动数据：赞 814 · 转发 0 · 收藏 31 · 回复 99 · 浏览 107853</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139128798905880890",
+    "title": "恒大地产破产后热议：2027 年楼市下半场焦点转向中产房贷与负资产压力",
+    "originalTitle": "2027年，中国大概率爆发次贷危机。",
+    "author": "@ZJLCA (周九凌)",
+    "summary": "博主周九凌结合 2026 年底广州中院宣告恒大地产集团破产及建行个人住房贷款不良数据，提出房地产风险正从房企端向居民部门传导。文章重点剖析 2019–2021 年高位购房中产在收入承压与房价回调下的现金流时间差问题。",
+    "url": "https://x.com/ZJLCA/status/2139128798905880890",
+    "source": "X",
+    "publishedAt": "2027-01-01T22:37:03.000Z",
+    "fetchedAt": "2027-01-02T01:05:36.060Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "房地产",
+      "宏观经济",
+      "信贷风险"
+    ],
+    "region": [
+      "中国",
+      "国内财经"
+    ],
+    "tags": [
+      "X热帖",
+      "房地产",
+      "恒大破产",
+      "房贷不良",
+      "负资产"
+    ],
+    "context": "随着头部出险房企陆续进入司法破产清算，市场观察视角正从开发商违约转向居民部门资产负债表与银行按揭质量。",
+    "contentHtml": "<p>在 2026 年底广州中院宣告恒大地产集团破产后，周九凌发文指出，房企破产只是上半场结束，2027 年更值得警惕的是居民部门的房贷偿付压力。</p>\n<p>文章引用建设银行个人住房贷款不良余额（2025 年底 532.69 亿元升至 2026 年 6 月底 575.6 亿元、不良率从 0.89% 升至 0.98%）与二三线二手房同比跌幅，认为银行账面不良率存在滞后性，真正风险在于 2019–2021 年高位上车的中产家庭在经历存款消耗与收入缩水后的第 3–4 年断供窗口。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ZJLCA（周九凌） · 2027-01-02 06:37（北京时间）</p>\n<p>2027年，中国大概率爆发次贷危机。</p>\n<p>中国人可能还没有意识到：自己已经身处这场危机之中。</p>\n<p>2026年的最后一天，广州中院正式宣告恒大地产集团破产。一个曾经年销售额超过7000亿的房地产帝国，就这么完了。</p>\n<p>悲哀的是，恒大的破产，只是中国房地产危机上半场的结束。下半场，轮到居民部门了。</p>\n<p>2008年，美国为什么会爆发次贷危机？美国的银行把钱借给了一大批收入不稳定、信用不佳、缺乏偿债能力的人，赌的是房价会一直上涨。</p>\n<p>而中国的情况可能更糟糕。</p>\n<p>美国是把钱借给了穷人，中国是把钱借给了中产阶级，然后亲眼看他们变成穷人。你需要仔细琢磨一下这个差异。</p>\n<p>举个栗子：2021年，一个35岁的互联网大厂员工，年薪60万，老婆年薪20万，双方父母掏空积蓄，凑了180万首付，在深圳买了一套600万的房子，贷款420万。</p>\n<p>在当年的银行眼里，这是多么优质的客户啊！</p>\n<p>到了2027年，他41岁了。</p>\n<p>假如房子跌到了350万，银行贷款还剩370万，自己又遭遇了裁员，找了一份月薪一万五的工作，老婆所在的公司也开始降薪。</p>\n<p>试问：当年的优质客户，今天还有多优质？</p>\n<p>更讽刺的是，他甚至连卖房止损的资格都快没有了。想把房子卖掉，还得另外凑20万才能还清银行贷款。</p>\n<p>我称之为“中国式次贷危机”。</p>\n<p>有几个数字，与大家分享：</p>\n<p>2025年底，建设银行个人住房贷款不良余额为532.69亿元。到了2026年6月底，这个数字已经增加到575.6亿元，不良率从0.89%升至0.98%。</p>\n<p>短短半年，建行个人住房贷款余额减少了1335亿，不良贷款却增加了近43亿。</p>\n<p>贷款总盘子在缩小，坏账反而在增加。</p>\n<p>这里有一个容易忽略的问题：一个失业两年、已经花光积蓄、正在靠父母养老金维持月供的中年人，只要他昨天按时还了房贷，在银行的统计报表上，他依然可能是一个正常还款的客户。</p>\n<p>你看到的是银行的不良贷款率，你看不到的是这个家庭距离断供还剩几个月。</p>\n<p>2026年11月，尽管一线城市二手房价格同比已经有所回升，二三线城市仍分别同比下跌3.8%和4.7%。</p>\n<p>那么为什么我尤其担心2027年？因为一个家庭从失业到断供，中间是有时间差的。</p>\n<p>第一年，吃存款。</p>\n<p>第二年，花赔偿金，降低生活标准。</p>\n<p>第三年，找父母借钱，刷信用卡，借消费贷。</p>\n<p>第四年呢？去哪里找钱是个问题。</p>\n<p>很多人研究中国房地产，天天盯着库存、成交量、土地出让金，却很少有人去研究一个问题：</p>\n<p>过去几年失业、降薪的那批中产家庭，手里的钱到底还够撑多久？</p>\n<p>尤其是那些在2019年至2021年高位买房的人。如今他们中的不少人已经步入40岁，上有老，下有小，恰好又撞上了AI对办公室白领的大规模冲击。</p>\n<p>房子在贬值，劳动力也在贬值，唯独当年欠银行的债，依然特么的要按照合同偿还。</p>\n<p>一旦断供开始集中出现，银行处置抵押物，低价房源进一步冲击二手房市场，更多家庭陷入负资产，银行又不得不收紧信贷。一种恶性循环。</p>\n<p>没有买房的人也别急着幸灾乐祸。你的工作、工资、生意，都可能受到波及。</p>\n<p>有些人辩解：中国有国有银行，有资本管制，有强大的行政干预能力，完全可以避免美国当年雷曼兄弟倒闭式的金融海啸。（那我们就静观其变，让时间说话）</p>\n<p>我更担心的是另一种结局：银行可以展期，可以重组，可以核销坏账，可以获得国家注资。</p>\n<p>但你只是一个普通人，你有什么招数？</p>\n<p>一个40岁的中年人，失去了工作，亏掉了首付，背着几百万债务，谁来给他注资？谁来重组他的人生？</p>\n<p>所以，2027年，我最担心的经济新闻，已经不是哪家房地产公司又破产了。</p>\n<p>而是当年排着队、托关系、交茶水费、摇号抢房的那批人，开始排着队去银行申请延期还贷。</p>\n<p>现在是2027年年初，立帖为证。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ZJLCA/status/2139128798905880890\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ZJLCA/status/2139128798905880890</a> ｜ 互动数据：赞 52 · 转发 6 · 收藏 29 · 回复 3 · 浏览 13183</p>"
   },
   {
     "id": "x-hot-20270102-2139127433043341772",
@@ -16098,338 +16417,5 @@
       "白银"
     ],
     "context": "钯金、铂金单日涨幅达7%-9%，白银涨近7%，多品种同步大幅拉升的贵金属行情对相关板块和投资者具有直接参考价值。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-27fed191",
-    "title": "美股三大股指低开 迎来2026年最后一个交易日",
-    "originalTitle": "开盘：三大股指低开，交易员蹒跚迎来2026年最后一个交易日",
-    "summary": "周四美股三大股指低开齐跌，迎来2026年最后一个交易日。道指跌0.27%，标普500指数跌0.14%，纳指跌0.22%。尽管最后一周连续三日下跌，华尔街全年仍有望录得上涨。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzywy0238744.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T14:31:15.000Z",
-    "fetchedAt": "2026-12-31T14:49:19.713Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "美股市场",
-      "A股",
-      "港股",
-      "美股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美股",
-      "三大股指",
-      "年末收官",
-      "开盘行情"
-    ],
-    "context": "年末收官日波动有限，三大指数小幅低开，全年涨势基本已成定局。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-fc401f73",
-    "title": "宁波中百筹划现金收购广东洋基构成重大资产重组，今日股价涨停交易所火速出手",
-    "originalTitle": "600857，筹划重大资产重组！今日股价涨停，交易所火速出手",
-    "summary": "12月31日，宁波中百公告拟以现金方式收购广东洋基，交易构成重大资产重组，公司股价当日涨停。公告披露后，交易所火速出手，对重组相关事项予以关注。",
-    "url": "https://finance.sina.com.cn/stock/s/2026-12-31/doc-inkfzyxa0818288.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T14:29:53.000Z",
-    "fetchedAt": "2026-12-31T14:49:19.713Z",
-    "score": 72,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "A股市场",
-      "公司公告",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "宁波中百",
-      "重大资产重组",
-      "涨停",
-      "A股"
-    ],
-    "context": "重大资产重组方案叠加股价涨停与交易所快速介入，交易细节及后续监管进展值得持续跟踪。"
-  },
-  {
-    "id": "aihot-20261231-gnews-ashare-f69c79d5",
-    "title": "沪深交易所明确商品期货LOF、QDII型LOF需终止上市，超百只产品场内规模不足千万元",
-    "originalTitle": "沪深交易所明确商品期货LOF、QDII型LOF需终止上市，超百只产品场内规模不足千万元 - 东方财富",
-    "summary": "沪深交易所明确商品期货LOF和QDII型LOF需终止上市，涉及超百只场内规模不足千万元的产品。交易所此番明确终止上市要求，为相关低规模LOF产品的清退安排划定方向。",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VLXFlVTUzc0JhTzZEMEFBWVltMXpYUks1YXpQVHhVdUpRb2RtUHdaeHh6NVdwQ0dKb1pGVlRqVDJkcHlCajRHUVpqZUlTNmxQalJDQzBwejA1VDNsQzFPYkphV1gwOUZjRnpTZVlEMWg1UQ?oc=5",
-    "source": "Google News · A股市场",
-    "publishedAt": "2026-12-31T14:21:00.000Z",
-    "fetchedAt": "2027-01-01T02:33:12.711Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场政策",
-      "A股"
-    ],
-    "region": [
-      "金融与政策",
-      "聚合"
-    ],
-    "tags": [
-      "聚合",
-      "A股",
-      "沪深交易所",
-      "LOF",
-      "终止上市",
-      "基金监管"
-    ],
-    "context": "涉及超百只迷你LOF的命运，是交易所规范LOF产品市场的重要监管动作，持有人需关注后续安排。",
-    "contentHtml": "<p><a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1VLXFlVTUzc0JhTzZEMEFBWVltMXpYUks1YXpQVHhVdUpRb2RtUHdaeHh6NVdwQ0dKb1pGVlRqVDJkcHlCajRHUVpqZUlTNmxQalJDQzBwejA1VDNsQzFPYkphV1gwOUZjRnpTZVlEMWg1UQ?oc=5\">沪深交易所明确商品期货LOF、QDII型LOF需终止上市，超百只产品场内规模不足千万元</a>  东方财富</p>"
-  },
-  {
-    "id": "aihot-20261231-hacker-news-top-63632546",
-    "title": "在 Mac 上实现\"够用就好\"的本地推理",
-    "originalTitle": "\"Good Enough\" Local Inference on Mac",
-    "author": "nwcs",
-    "summary": "nightwatchcybersecurity 博客刊文，介绍如何在 Mac 上搭建\"够用就好\"（Good Enough）的本地推理方案。文章登上 Hacker News 首页，目前获得 113 分和 64 条评论。",
-    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-31T14:04:36.000Z",
-    "fetchedAt": "2026-12-31T17:03:11.339Z",
-    "score": 64,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "开源生态",
-      "AI 工程",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "本地推理",
-      "Mac",
-      "Hacker News",
-      "工程实践"
-    ],
-    "context": "端侧本地推理是社区热门话题，在消费级 Mac 上不依赖云端跑推理的实践经验引发广泛讨论。"
-  },
-  {
-    "id": "aihot-20261231-the-decoder-2c6dc868",
-    "title": "Anthropic 数学家 Levent Alpöge 用 Claude 证明黎曼猜想，The Decoder 探讨技术可复制时代的思考危机",
-    "originalTitle": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-    "author": "Maximilian Schreiner",
-    "summary": "Anthropic 数学家 Levent Alpöge 借助 Claude 证明了黎曼猜想，但他将这一成就形容为“失去了主要指引之光”。继艺术与代码之后，数学证明如今也只需一次提示即可完成。The Decoder 第6期 Frontier Radar 探讨这一突破为何引发目的感危机，以及谁还有时间思考。",
-    "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-    "source": "The Decoder",
-    "publishedAt": "2026-12-31T13:59:56.000Z",
-    "fetchedAt": "2026-12-31T17:03:11.339Z",
-    "score": 80,
-    "tier": "T2",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "AI与科学",
-      "观点评论",
-      "模型发布",
-      "Agent 智能体"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "黎曼猜想",
-      "Claude",
-      "Anthropic",
-      "AI反思"
-    ],
-    "context": "当最艰深的数学证明也变得触手可及，这一转变对研究者价值感与思考时间的冲击值得关注。",
-    "contentHtml": "<p><img src=\"https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png\" alt=\"Image description\"></p><p><span>GPT-Image-3 prompted by THE DECODER</span>\n\t\t\t\t\t</p><p><strong>Levent Alpöge had wanted to prove the Riemann hypothesis since college. In November, the mathematician and Claude published a formally verified proof. So why does that achievement also feel like a loss to him? And what happens when AI takes over the very work we love doing most?</strong></p><p><em>Six times a year, THE DECODER's editorial team explores a fundamental question about AI in KI-Radar, a newsletter also available here exclusively to <a href=\"https://the-decoder.com/subscription/\">THE DECODER subscribers</a>. Issue #6 is an essay about what artists, programmers, and mathematicians are all going through right now, and who'll still be able to afford the time to think.</em></p><p>\n\t\t\t\t\t\t<span>THE DECODER+</span>\n\t\t</p><h2>Keep reading with THE&nbsp;DECODER+</h2><ul>\n\t\t\t\t\t\t\t\t\t<li><span>Read the full issue and explore the Plus archive</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>No banner ads</span></li>\n\t\t\t\t\t\t\t\t\t<li><span>Six issues of Frontier Radar a year</span></li>\n\t\t\t\t\t\t\t</ul><p>See all benefits</p><ul>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Use Ask AI to explore different perspectives and get answers about any article</span></li>\n\t\t\t\t\t\t\t\t\t\t\t<li><span>Join the discussion in the comments</span></li>\n\t\t\t\t\t\t\t\t\t</ul><p><a href=\"https://the-decoder.com/subscription/#article=44781\">Compare plans and see FAQs →</a></p><p>Prices are in USD before tax. You may be charged in your local currency.</p><p>\n\t\t\t<span>Already a subscriber? <a href=\"https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fthinking-in-the-age-of-its-technological-reproducibility%2F\">Sign in</a></span>\n\t\t\t\t\t\t\t<a href=\"https://the-decoder.com/\">Back to the homepage</a>\n\t\t\t\t\t</p>",
-    "contentHtmlZh": "<p>{\"t\": [\"</p><p><img src=\"https://the-decoder.com/%22https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png/%22\" alt=\"\\&quot;Image\"></p><p><span>GPT-Image-3，提示词由 THE DECODER 提供</span>\\n\\t\\t\\t\\t\\t</p><p><strong>Levent Alpöge 从大学时代起就一直想证明黎曼猜想。今年 11 月，这位数学家与 Claude 共同发表了一个经过形式化验证的证明。那么，为什么这一成就对他而言也像是一种失去？当 AI 接管了我们最爱做的事情，又会发生什么？</strong></p><p><em>每年六期，THE DECODER 编辑团队在 KI-Radar 中探讨一个关于 AI 的根本性问题。KI-Radar 是一份新闻通讯，也在此处独家提供给 <a href=\"https://the-decoder.com/%22https://the-decoder.com/subscription//%22\">THE DECODER 订阅者</a>。第 6 期是一篇文章，讲述艺术家、程序员和数学家当下正在经历的事情，以及谁还能负担得起思考的时间。</em></p><p>\\n\\t\\t\\t\\t\\t\\t<span>THE DECODER+</span>\\n\\t\\t</p><h2>使用 THE&nbsp;DECODER+ 继续阅读</h2><ul>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>阅读完整一期内容并浏览 Plus 存档</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>无横幅广告</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>每年六期 Frontier Radar</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t</ul><p>查看全部权益</p><ul>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>使用 Ask AI 探索不同视角，并获得关于任何文章的解答</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t<li><span>在评论区参与讨论</span></li>\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t</ul><p><a href=\"https://the-decoder.com/%22https://the-decoder.com/subscription/#article=44781\\%22\">比较各方案并查看常见问题 →</a></p><p>价格以税前美元计。我们可能会以您所在地区的货币向您收费。</p><p>\\n\\t\\t\\t<span>已经是订阅者？ <a href=\"https://the-decoder.com/%22https://the-decoder.com/sign-in/?redirect_to=https%3A%2F%2Fthe-decoder.com%2Fthinking-in-the-age-of-its-technological-reproducibility%2F\\%22\">登录</a></span>\\n\\t\\t\\t\\t\\t\\t\\t<a href=\"https://the-decoder.com/%22https://the-decoder.com//%22\">返回首页</a>\\n\\t\\t\\t\\t\\t</p><p>\"]}</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138635337635434920",
-    "title": "开源 AI 设计工具 OP Studio 斩获 8.2k Star：作者盘点 2026 年 6 款 AI 创作工具与 11 篇实战教程",
-    "originalTitle": "2026 年，我和团队做的开源项目，在 GitHub 上攒了 1.2 万多颗星",
-    "author": "@FiniYang (Fini.Yang)",
-    "summary": "AI 应用架构师 Fini.Yang 发布 2026 开源年终复盘：其团队开源项目今年累计获得超 1.2 万 GitHub Star，其中全能 AI 设计工具 OP Studio 独占 8.2k Star。作者一并整理了基于自研 Rust UI 框架的 6 个代表项目、4 个在线站点及 11 篇高收藏实战教程。",
-    "url": "https://x.com/FiniYang/status/2138635337635434920",
-    "source": "X",
-    "publishedAt": "2026-12-31T13:56:13.000Z",
-    "fetchedAt": "2026-12-31T14:10:06.271Z",
-    "score": 82,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "开源工具",
-      "AI设计",
-      "独立开发"
-    ],
-    "region": [
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "OP Studio",
-      "开源项目",
-      "AI设计",
-      "短视频"
-    ],
-    "context": "一套兼顾设计、视频、游戏与多 Agent 协作的中文开源实战合集，对内容创作与独立开发工作流很有直接参考价值。",
-    "contentHtml": "<p>从底层自研 Rust UI 框架「Jian · 简」出发，团队延伸出三款软件：支持 Codex/Claude Code 出图再改图层与导代码的 OP Studio（8.2k Star，兼顾 CAD、3D 与剪辑）、多模型协作游戏引擎 OP Nova，以及可私有部署的协同办公软件 OpenLark。</p>\n<p>年终长文还打包了 Craft Flow（视频分镜生图）、DSH Game Studio（小游戏制作）两款工具，以及涵盖 AI 设计配色、Qwen-Image 2.1 本地部署、Computer Use 自动化、多 Agent 写代码分工与短视频批量制作的 11 篇教程，合计被收藏超 1.2 万次。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@FiniYang（Fini.Yang） · 2026-12-31 21:56（北京时间）</p>\n<p>2026 年，我和团队做的开源项目，在 GitHub 上攒了 1.2 万多颗星</p>\n<p>其中，全能 AI 设计工具 OP Studio 就有 8.2k Star</p>\n<p>我还在 X 上写了 30 多篇长文，下面这 11 篇教程合计被大家收藏了 1.2 万多次</p>\n<p>这一年，写了不少代码，也折腾了不少有意思的东西，还认识了很多大佬兄弟姐妹</p>\n<p>从自己写 UI 框架，到做 AI 设计工具、游戏引擎、协同办公软件，再到用 AI 做设计、剪视频、搭 3D 场景、开发独立游戏</p>\n<p>跨年之际，从 40+ 开源项目中选 6 个有代表性的项目、4 个可以直接体验的网站和这 11 篇教程整理到了一起，给自己的 26 年交份答卷</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>从一套 UI 框架，到三款软件</p>\n<p>我在企业做 AI 应用架构师，今年主导了 Agent 平台的研发，也做了多 Agent 协作和企业级知识库</p>\n<p>工作之外，我喜欢自己写工具，再拿这些工具做点东西</p>\n<p>整理项目的时候，我翻到了 OP Studio 2 月 24 日发的第一版<br>https://t.co/PB2rhB6TOd</p>\n<p>那时候它还叫 OpenPencil，版本号 0.0.1<br>名字挺浪漫（K神起的），Encounter，相遇</p>\n<p>当时的更新日志还在讲怎么画矩形、拉曲线、让几个图层自动排好队</p>\n<p>到了 12 月，我们给它换了个名字，叫 OP Studio</p>\n<p>现在可以让 Codex 或 Claude Code 先画一版界面，自己接着改图层、调布局、做交互，最后导出代码</p>\n<p>还能画 CAD 图、搭 3D 场景、剪视频<br>https://t.co/txt4RyQBiQ</p>\n<p>画图的 OP Studio、做游戏的 OP Nova、写文档的 OpenLark，乍一看好像没什么关系</p>\n<p>翻开源码就会发现，三个项目都用到了 Jian · 简</p>\n<p>这是我们用 Rust 写的 UI 框架，界面、状态和交互都能写在一份 .op 文件里，AI 也能直接操作控件做自动化测试<br>https://t.co/dKaqf9zVFL</p>\n<p>OP Nova · 星启<br>我们做的 2D、3D 游戏引擎</p>\n<p>策划、画图、建模、写脚本，可以分别交给不同的模型，你和 AI 在同一个工程里改玩法、做素材、试玩<br>https://t.co/CwT6kmOHYj</p>\n<p>OpenLark 可以一起写文档、做表格、做演示、画思维导图，还能接入自己选的模型查知识库</p>\n<p>想把数据留在自己手里，也可以部署到自己的服务器上<br>https://t.co/bTB502noZG</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>两个我自己也常用的创作工具</p>\n<p>Craft Flow<br>在 Antigravity 里直接用 Google Flow 生图、做视频，跟 AI 聊着改分镜，生成的素材直接回到本地工程<br>https://t.co/tyWFL1sTzk</p>\n<p>游戏工坊 · DSH Game Studio<br>在 Codex 或 Claude Code 里说说想做个什么小游戏，做完能试玩、换美术，导出网页发给朋友玩，或者打包成微信小游戏<br>https://t.co/WjQUs5CVDa</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>4 个超级棒的网站</p>\n<p>《设计志》<br>10 款小红书封面、5 张创意海报，还有排版练习，手机上就能试改，分层源稿也可以下载<br>https://t.co/9kPhs5Jhbq</p>\n<p>模型实测馆<br>我给 AI 出了 47 道编程题，收到了 89 份答卷<br>同一道题，不同模型写的 3D 场景和交互页面可以并排跑，原始提示词和源码也放出来了<br>https://t.co/1EAw2dckkc</p>\n<p>《山河造物志》<br>我用代码把各地的山河古建搬进了浏览器，可以转着看、放大看，也可以在许愿榜上写下自己的家乡<br>https://t.co/HHRVA46f66</p>\n<p>游盒 · RomDeck<br>我做的小游戏站，手机和电脑打开就能玩<br>今年还在微信上架了《一箱见底》和《一剑清屏》<br>https://t.co/3uqKnS2YUX</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>11 篇实战教程</p>\n<p>一、AI 设计与生图</p>\n<p>做图没灵感？用 5 种方法把普通题材画出新意，附可编辑源稿<br>https://t.co/rGZBeCS16u</p>\n<p>AI 做的界面有点土？试试只改配色，附开源 Skill<br>https://t.co/uw0o4adfqw</p>\n<p>Qwen-Image 2.1 本地部署，N 卡和 Mac 两套教程<br>https://t.co/fhcPrK58T2</p>\n<p>二、AI 编程与自动化</p>\n<p>让 Antigravity 帮你操作电脑，附 Computer Use 配置步骤和提示词<br>https://t.co/57yk8VIJ4g</p>\n<p>多个 Agent 一起写代码，怎么分工才能避免互相改坏？<br>https://t.co/FgsIZvXGJs</p>\n<p>三、个人 IP 漫画与短视频</p>\n<p>让 AI 整页续画漫画，怎么保持角色和画风一致？<br>https://t.co/AA3Gt29QkY</p>\n<p>不出镜怎么批量做短视频？附脚本模板和提示词<br>https://t.co/w8VuCKyXNC</p>\n<p>手机随手拍十几秒，怎么用 AI 剪成一条完整的片子？<br>https://t.co/035SpvA4On</p>\n<p>四、一个人做游戏，从美术到上架</p>\n<p>一个人怎么做 3D 游戏美术？4 步流程和原版提示词<br>https://t.co/esbpK7zMia</p>\n<p>从一张角色立绘到能玩的 3D 动作游戏，绑骨、调动作、双端试玩<br>https://t.co/LLLjG1DSdO</p>\n<p>微信小游戏怎么打包、提审、上线？附 11 张过审截图和填写范本<br>https://t.co/1FU8shtsXQ</p>\n<p>━━━━━━━━━━━━━━</p>\n<p>写到最后，感觉给自己的 2026 写了份 README 😂</p>\n<p>谢谢今年在 GitHub 上给我们提 Issue、交 PR 的朋友，也谢谢在 X 上陪我折腾了一年的各位宝宝，爱你们</p>\n<p>如果你也用这些工具做了点什么，欢迎发在评论区，给我也开开眼</p>\n<p>2027 年见，新年快乐！</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/FiniYang/status/2138635337635434920\" target=\"_blank\" rel=\"noopener\">https://x.com/FiniYang/status/2138635337635434920</a> ｜ 互动数据：9 赞 / 0 转发 / 5 书签 / 268 浏览</p>"
-  },
-  {
-    "id": "aihot-20261231-hacker-news-top-24706775",
-    "title": "9502 种编程语言汇入同一个自我复制循环",
-    "originalTitle": "9,502 programming languages in one self-reproducing loop",
-    "author": "ghuntley",
-    "summary": "ghuntley.com 刊出的一项编程实验将 9502 种编程语言纳入单个自我复制（quine）循环。该帖子目前在 Hacker News 上获得 45 分和 38 条评论讨论。",
-    "url": "https://ghuntley.com/quine/",
-    "source": "Hacker News Top",
-    "publishedAt": "2026-12-31T13:55:13.000Z",
-    "fetchedAt": "2026-12-31T14:49:19.713Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "工程与开源",
-    "topics": [
-      "工程与开源",
-      "编程语言",
-      "开源生态",
-      "研发效能"
-    ],
-    "region": [
-      "工程与开源",
-      "社区"
-    ],
-    "tags": [
-      "社区",
-      "工程",
-      "quine",
-      "编程语言",
-      "Hacker News",
-      "工程趣味"
-    ],
-    "context": "自产生程序（quine）是经典编程挑战，把语言覆盖面推到 9502 种在社区引发关注。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-8977c1ac",
-    "title": "Anthropic被指通过Claude Desktop未经授权收集用户设备信息",
-    "summary": "两名美国用户当地时间12月30日向加利福尼亚州北区联邦地区法院提起集体诉讼，指控Anthropic通过Claude Desktop软件更新未经用户同意收集设备信息。诉讼称Anthropic在更新中植入了名为\"Umber Finch\"的隐藏程序，收集电脑硬件标识、安全设置、VPN使用情况及设备管理信息，并利用相关数据识别关联账户。",
-    "url": "https://finance.eastmoney.com/a/202612313969443176.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T13:42:56.000Z",
-    "fetchedAt": "2026-12-31T13:44:32.745Z",
-    "score": 82,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "人工智能",
-      "法律与监管",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "Anthropic",
-      "Claude Desktop",
-      "集体诉讼",
-      "隐私合规"
-    ],
-    "context": "该诉讼直指主流AI厂商桌面客户端的隐私合规争议，可能引发用户信任受损与监管层面的进一步关注。",
-    "contentHtml": "<p><a href=\"http://quote.eastmoney.com/us/ANT.html\"><img src=\"https://webquoteklinepic.eastmoney.com/GetPic.aspx?nid=105.ANT&amp;imageType=k&amp;token=28dfeb41d35cc81d84b4664d7c23c49f&amp;at=1\" alt=\"K图 ANT_0\" width=\"578\" height=\"276\"></a></p><p>　　当地时间12月30日，两名美国用户向加利福尼亚州北区联邦地区法院提起集体诉讼，指控<span><a href=\"http://quote.eastmoney.com/unify/r/105.ANT\">Anthropic</a></span><span></span>通过Claude Desktop软件更新植入名为“Umber Finch”的隐藏程序，未经用户同意收集电脑硬件标识、安全设置、<span><a href=\"http://quote.eastmoney.com/unify/r/90.BK0885\">VPN</a></span><span></span>使用情况及设备管理信息，并利用相关数据识别关联账户。原告称，<span>Anthropic</span>于2026年12月15日至27日期间开展相关测试，要求法院判令其赔偿损失并停止使用相关数据。<span>Anthropic</span>此前承认，相关测试涉及不足10%的Claude Desktop免费版及付费个人账户，并表示已停止测试，将删除收集的数据。</p><p>（文章来源：界面新闻）</p>"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-cfc4db92",
-    "title": "欧洲股市迈向连续第四年上涨，全年表现有望超越美股",
-    "summary": "欧洲股市在2026年最后一个交易日于历史高位附近震荡，迈向连续第四年年度上涨，全年表现有望超越美股。金融、能源、工业及防御性板块为行情提供支撑，但美联储进一步加息预期及中东局势持续紧张令市场情绪趋于谨慎。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqy4708137.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T13:38:55.000Z",
-    "fetchedAt": "2026-12-31T13:44:32.745Z",
-    "score": 76,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "全球市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "欧洲股市",
-      "美股",
-      "年度行情",
-      "全球市场"
-    ],
-    "context": "欧股连续四年上涨并有望全年跑赢美股，是观察美欧市场相对强弱变化的重要年度信号，对跨区域资产配置有参考价值。",
-    "contentHtml": "<p>　　2026年最后一个交易日，欧洲股市在历史高位附近震荡，美联储进一步加息的预期及中东局势持续紧张令市场情绪趋于谨慎。不过，得益于金融、能源、工业及防御性板块的支撑，欧洲斯托克600指数今年累计上涨近12%，有望连续第四年录得年度涨幅，并跑赢美国标普500指数。</p><p>　　欧洲斯托克600指数此前已连续九个交易日上涨，周三收报663.04点，距离11月创下的历史最高收盘纪录仅差1.10点。截至周三，该指数12月累计上涨约3%，为今年4月以来最佳单月表现，第四季度累计上涨4.4%。</p><p>　　<strong><span><strong>挪威股市全年大涨近30%，英国股市连续六年上涨</strong></span></strong></p><p><img src=\"https://n.sinaimg.cn/tech/transform/242/w550h492/20261231/a6cc-a50374ad38a8f39a003527c4a5c171c6.png\" alt=\"\"></p><p>　　受益于国际能源价格大幅上涨，挪威奥斯陆证券交易所基准指数（OSEBX）全年累计上涨29.8%，最终收报2190.5点，成为今年表现最为亮眼的欧洲股指之一。瑞典OMX斯德哥尔摩30指数全年上涨17.26%，收报3380.71点。</p><p>　　意大利富时MIB指数全年上涨14.99%，收报51683.41点；瑞士SMI指数全年上涨13.85%，收报15105.53点；德国DAX指数全年上涨8.55%，收报26585.06点，连续第四年上涨。</p><p>　　英国富时100指数周四收涨0.05%，最终收于10954点附近，全年累计上涨10.3%，连续第六年录得年度涨幅，追平该指数自1984年创立以来最长的连续年度上涨纪录。</p><p>　　相比之下，法国股市受到国内政治动荡、财政压力以及部分奢侈品企业股价疲软的拖累，年度涨幅不足3%，明显落后于其他欧洲主要市场。</p><p>　　<strong><span><strong>人工智能投资热潮退去，欧洲股市的产业结构优势显现</strong></span></strong></p><p>　　在2026年上半年的人工智能投资热潮中，欧洲股市缺乏能够与美国科技巨头相匹敌的大型企业。然而，随着下半年投资者开始重新审视人工智能企业的高估值、巨额资本支出及盈利前景，欧洲股市对人工智能产业链的依赖程度较低，反而成为其相对于美股的一项优势。</p><p>　　欧洲主要股指在金融、工业、能源、医疗保健以及必需消费品等行业拥有较高权重。当美国科技股遭遇集中抛售时，欧洲市场相对多元的行业结构为投资者提供了分散风险的渠道。</p><p>　　<span><a href=\"https://stock.finance.sina.com.cn/usstock/quotes/JPM.html\">摩根大通</a></span><span></span>资产管理此前公布的研究显示，截至11月9日，若以成分股收益率的中位数衡量，欧洲除英国以外的股票市场表现明显领先于美国等主要市场，反映出欧洲股市的上涨由更广泛的企业所支撑。</p><p>　　与此同时，欧洲企业盈利在经历数年停滞后于2026年恢复增长。德国财政扩张，以及基础设施、国防和能源领域的投资，也为当地工业企业带来了新增需求。</p><p>　　<strong><span><strong>能源价格上涨仍是欧洲经济面临的主要风险</strong></span></strong></p><p>　　国际原油价格周四再度大幅上涨，市场对美国恢复大规模对伊朗军事行动以及沙特能源基础设施遇袭的担忧加剧，布伦特原油期货盘中涨幅达到约6%，年内累计涨幅超过40%，迈向2021年以来最佳年度表现。</p><p>　　能源价格上涨虽然有利于石油和天然气生产商盈利，但也在推高欧洲制造业和家庭的能源成本，并加大欧洲央行控制通胀的难度。</p><p>　　此外，美联储12月会议纪要显示，几乎所有与会官员都认为2027年有必要进一步加息。欧洲股市在2026年实现相对强劲的表现后，明年仍将面临高能源价格、高利率及全球经济增长放缓等挑战。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：龙运翔 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "x-hot-20261231-2138630502382711045",
-    "title": "Fortune 称中国已涌现超 1600 万家一人公司，许多由单人创始人搭配 AI 智能体运营",
-    "originalTitle": "China has over 16 million one-person companies, many run by a solo founder with AI agents, per Fortune.",
-    "author": "@unusual_whales (unusual_whales)",
-    "summary": "unusual_whales 援引《财富》报道称，中国目前已有超过 1600 万家一人公司，其中不少由单人创始人借助 AI 智能体完成日常运营。斯坦福经济学家 Nick Bloom 认为美国传统办公室模式短期内仍会保持稳定，但未来四五年后格局可能改变。",
-    "url": "https://x.com/unusual_whales/status/2138630502382711045",
-    "source": "X",
-    "publishedAt": "2026-12-31T13:37:00.000Z",
-    "fetchedAt": "2026-12-31T14:10:06.271Z",
-    "score": 88,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "一人公司",
-      "AI智能体",
-      "独立开发"
-    ],
-    "region": [
-      "全球",
-      "英文"
-    ],
-    "tags": [
-      "X热帖",
-      "一人公司",
-      "AI智能体",
-      "Fortune",
-      "独立开发"
-    ],
-    "context": "AI 智能体正在把一人公司从极客试验推向规模化商业形态，中美组织形态演进节奏的差异值得持续跟踪。",
-    "contentHtml": "<p>《财富》报道指出，中国一人公司（OPC）数量已突破 1600 万家，借助 AI 智能体把单人团队的产出放大，成为独立创业的新常态。</p>\n<p>斯坦福大学经济学家 Nick Bloom 评价称，美国传统办公模式在未来四到五年内暂时还算安全，但到 2030 年前后情况可能会明显不同。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@unusual_whales（unusual_whales） · 2026-12-31 21:37（北京时间）</p>\n<p>China has over 16 million one-person companies, many run by a solo founder with AI agents, per Fortune.</p>\n<p>Stanford economist Nick Bloom says US offices are safe, for now: &quot;Perhaps in 2030 things will be different. But for the next four or five years...&quot;</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/unusual_whales/status/2138630502382711045\" target=\"_blank\" rel=\"noopener\">https://x.com/unusual_whales/status/2138630502382711045</a> ｜ 互动数据：96 赞 / 11 转发 / 20 书签 / 50456 浏览</p>"
   }
 ]
