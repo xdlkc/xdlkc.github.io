@@ -16,6 +16,9 @@ source_name: "a16z"
 original_url: https://www.a16z.news/p/top-100-consumer-ai-apps-seventh
 original_title: "Top 100 Consumer AI Apps - Seventh Edition"
 cover: /uploads/a16z-top-100-consumer-ai-apps-seventh/img-01.jpg
+audio: /uploads/a16z-top-100-consumer-ai-apps-seventh/audio.mp3
+audio_mode: podcast
+audio_duration: "06:52"
 ---
 
 中文翻译｜原作者 [Olivia Moore](https://www.a16z.news/) / a16z
