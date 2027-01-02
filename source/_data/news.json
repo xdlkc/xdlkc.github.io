@@ -1,5 +1,230 @@
 [
   {
+    "id": "x-hot-20270102-2139223913276051519",
+    "title": "希腊成为欧盟首个禁止 15 岁以下使用社交媒体的国家，违者最高罚全球营收 6%",
+    "originalTitle": "🚨🇬🇷 NOW IN EFFECT: Greece has banned social media for everyone under 15, the first EU country to do so. Platforms face fines of up to 6% ...",
+    "author": "@BSCNews (BSCN)",
+    "summary": "希腊针对 15 岁以下未成年人的社交媒体禁令正式生效，成为欧盟首个落地此类年龄红线的成员国。未能落实年龄核验与准入限制的平台，最高将面临相当于其全球营收 6% 的巨额罚款。",
+    "url": "https://x.com/BSCNews/status/2139223913276051519",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:55:00.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 81,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "政策监管",
+      "政策与监管"
+    ],
+    "region": [
+      "欧洲",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "希腊",
+      "欧盟监管",
+      "社交媒体",
+      "未成年人保护"
+    ],
+    "context": "继澳大利亚之后，欧洲国家也开始用高额营收罚款倒逼科技巨头落地硬性年龄核验机制。",
+    "contentHtml": "<p>希腊面向 15 岁以下人群的社交媒体禁令现已正式生效，在欧盟范围内率先落地强硬的未成年人社媒年龄门槛。</p>\n<p>新规配套高额经济处罚，违规平台最高可被处以全球年营收 6% 的罚款，预计将加速欧洲各国跟进更严格的在线年龄验证监管。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 12:55（北京时间）</p>\n<p>🚨🇬🇷 NOW IN EFFECT: Greece has banned social media for everyone under 15, the first EU country to do so. Platforms face fines of up to 6% of global revenue.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139223913276051519\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139223913276051519</a> ｜ 互动数据：赞 5 · 转发 0 · 收藏 1 · 回复 7 · 浏览 4225</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139217978306466214",
+    "title": "CMU 提出「潜空间编程」LSP：让大模型写代码在生成中途精准操控视频模型",
+    "originalTitle": "前些天我还在想用代码生成视频是不是可以取代视频生成模型生成模型，因为编程带来确定性和准确性，但真实感不足，视频生成模型则是真实但不够准确。但也许现在可以兼顾了。",
+    "author": "@dotey (宝玉)",
+    "summary": "卡内基梅隆大学发布「潜空间编程（Latent Space Programming，LSP）」研究，在不修改视频模型参数、不重新训练的前提下，让 GPT-6 Astra 等大语言模型直接编写代码修改生成中途的潜空间特征，兼顾代码级物理轨迹精度与视频模型的逼真画面。",
+    "url": "https://x.com/dotey/status/2139217978306466214",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:31:25.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 88,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "AI研究与安全",
+      "AI应用与Agent"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "视频生成",
+      "潜空间编程",
+      "CMU",
+      "多模态"
+    ],
+    "context": "大语言模型的程序化推理能力正与扩散/视频生成模型的潜空间融合，可控视频生成迈向工程化。",
+    "contentHtml": "<p>博主宝玉解读了卡内基梅隆大学最新发布的「潜空间编程（LSP）」思路：现有视频生成模型靠文字提示很难控准物理轨迹，而纯代码生成视频又缺真实感；LSP 直接在「潜空间」这一中间草稿层切入，让擅长逻辑与编程的大模型担任导演，在生成中途按代码算出的轨迹局部擦改并让视频模型补全光影细节。</p>\n<p>该方法无需重训或改动底层视频模型权重，有望大幅降低视频生成「反复抽卡」的随机性，为可控影视级 AI 视频制作提供新路线。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2027-01-02 12:31（北京时间）</p>\n<p>前些天我还在想用代码生成视频是不是可以取代视频生成模型生成模型，因为编程带来确定性和准确性，但真实感不足，视频生成模型则是真实但不够准确。但也许现在可以兼顾了。</p>\n<p>卡内基梅隆大学刚发布了一项叫“潜空间编程”（Latent Space Programming，简称 LSP）的研究，换了一种控制思路：<br>在不修改原模型参数、不重新训练的前提下，让擅长逻辑推理和写代码的大语言模型（比如 GPT-6 Astra），直接对视频等生成模型的“潜空间”编程，在画面生成的半途中精准修改内部数据。</p>\n<p>现在的图像、视频和音频生成模型，并不是一上来就在几百万个像素点上直接画，而是先在“内部数字草稿层”里生成。</p>\n<p>如果有参考画面，模型会先把它浓缩成紧凑的数字草稿；如果从零生成，就在草稿层里从噪点出发一步步去噪勾勒。哪一块是人物、朝哪个方向动，哪一块是背景看台、光线从哪边照过来，全都用一组特征数字记在草稿里，最后再解码放大成高清像素画面。</p>\n<p>这个介于“文字指令”和“最终像素”之间的内部草稿层，在人工智能里就叫潜空间（Latent Space）。生成过程中算出来的每一版中间草稿数据，就叫潜状态（也叫潜变量）。</p>\n<p>潜空间正好处在一个黄金中间层。它比文字精确得多，能直接定位到某几帧、某一个角落的物体；同时又比像素高级得多，因为生成模型已经把“怎么画出逼真光影和材质”的本事训练好了。大语言模型只要写程序在草稿层面上把物体的位置和轨迹改对，剩下的逼真细节，生成模型自己就能补全。</p>\n<p>打个比方，这好比三个人合作拍一段动画：你是客户，GPT-6 Astra 是懂编程的导演，MiniMax-H3 视频模型是画功一流的画师。</p>\n<p>画师画得像真的一样，但记性差，物理轨迹也算不准。拿演示里《哈利·波特》魁地奇飞行的片段来说，基于电影参考画面，你想做出“哈利把球抛过来、第一视角稳稳接进手套”的动作，画师初次画出来，球却从手边偏了过去。</p>\n<p>以前，你只能喊“重画一遍”。结果这次球接住了，背后的球场和其他人可能又变了样，得抽卡很多次才能撞对一回，全凭运气。</p>\n<p>现在，导演可以直接走到画师桌边，趁画还没干现场指挥：<br>1. 先用代码算好球该怎么飞，每一刻该在什么位置。<br>2. 在草稿上圈出球和手套这一小块，说：“只擦掉这里，照这条轨迹重画，别的地方别动。”<br>3. 画完回看一眼，没接准就再擦、再改代码微调。</p>\n<p>魁地奇接球那个镜头，最后只重算了这段草稿约 2.4% 的局部区域（37,296 个草稿块里只动了 882 个），球就稳稳落进手套，球场和其他球员丝毫没受影响。</p>\n<p>“潜空间”就像那张还没干的草稿，“编程”就像导演用代码下达的精确指令，所以能管到哪一块、哪一刻、往哪儿移。</p>\n<p>你要做的只有两件事：说清楚想要什么，最后看看满不满意。</p>\n<p>按照论文主页的说明，这套方法眼下还有两个明显门槛： 一是得反复跑代码、看成片迭代几轮，还做不到实时响应。 二是大模型看图自检时，偶尔会漏掉人眼一眼就能看穿的穿帮瑕疵，需要人点一下才能修好。</p>\n<p>虽然官方代码还没放出（作者预告下周开源），但我看 X 上已经有好几个人把核心思路复现出来了。等这套技术成熟起来，视频生成的可控性和成片质量都会上个大台阶；省掉了反复抽卡和前期建模的折腾，综合制作成本也会明显降下来。</p>\n<p>大模型用编程给视频生成带来了确定性和准确性，补上了生成模型在推理和长程记忆上的短板，而画面的真实质感依然交给生成模型自己发挥。</p>\n<p>很是期待。</p>\n<p>相关文章：https://t.co/jQQpzCyoPu</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2139217978306466214\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dotey/status/2139217978306466214</a> ｜ 互动数据：赞 34 · 转发 0 · 收藏 20 · 回复 25 · 浏览 3809</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139213846720266371",
+    "title": "支付处理商 Prisma 遭遇数据泄露，阿根廷多家主流银行紧急冻结并换发银行卡",
+    "originalTitle": "🚨🇦🇷 HACK UPDATE: Argentina's biggest banks are now blocking cards after the Prisma breach. Banco Nación, Santander, Banco Provincia and I...",
+    "author": "@BSCNews (BSCN)",
+    "summary": "在支付基础设施 Prisma 发生安全泄露事件后，阿根廷国家银行、桑坦德银行、布宜诺斯艾利斯省银行及工行（ICBC）等当地主要银行已开始大规模冻结受影响卡片，并陆续为客户重发新卡号。",
+    "url": "https://x.com/BSCNews/status/2139213846720266371",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:15:00.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 79,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "风险事件",
+      "行业动态"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "阿根廷",
+      "Prisma",
+      "银行卡泄露",
+      "金融安全"
+    ],
+    "context": "核心支付清算环节一旦发生数据泄露，会直接触发全国范围的商业银行换卡与风控成本飙升。",
+    "contentHtml": "<p>BSCN 援引最新进展称，受 Prisma 支付系统泄露事件波及，阿根廷多家头部商业银行已启动紧急风控措施，批量冻结风险银行卡。</p>\n<p>目前 Banco Nación、Santander、Banco Provincia 与 ICBC 均在为受影响持卡人更换新卡号，凸显拉美金融支付底层集中化带来的连锁安全压力。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 12:15（北京时间）</p>\n<p>🚨🇦🇷 HACK UPDATE: Argentina's biggest banks are now blocking cards after the Prisma breach. Banco Nación, Santander, Banco Provincia and ICBC are reissuing cards with new numbers.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139213846720266371\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139213846720266371</a> ｜ 互动数据：赞 46 · 转发 0 · 收藏 6 · 回复 11 · 浏览 6625</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139211832812347796",
+    "title": "美以重启对伊朗大规模空袭，链上代币化美国原油暴涨 18% 剑指 95 美元",
+    "originalTitle": "BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran.",
+    "author": "@KobeissiLetter (The Kobeissi Letter)",
+    "summary": "据 The Kobeissi Letter 监测，随着美以恢复对伊朗的大规模军事打击，周末仍在 24 小时交易的链上代币化美国原油价格飙升 18%。市场定价已隐含周日晚间期货开盘时，美油将冲破每桶 95 美元。",
+    "url": "https://x.com/KobeissiLetter/status/2139211832812347796",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:07:00.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 93,
+    "tier": "T1",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "地缘政治",
+      "宏观风险"
+    ],
+    "region": [
+      "美国",
+      "中东",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "原油",
+      "中东局势",
+      "代币化资产",
+      "大宗商品"
+    ],
+    "context": "传统大宗商品休市时，链上代币化合约正越来越多地承担周末地缘突发事件的实时价格发现功能。",
+    "contentHtml": "<p>周末传统期货休市期间，全天候交易的链上代币化原油成为观察地缘风险定价的先行指标：美以对伊朗重启大规模作战行动后，代币化美国原油价格短线拉升 18%。</p>\n<p>按当前链上定价折算，市场已预期周日美油开盘将跃升至 95 美元/桶以上，能源通胀与全球避险情绪面临新一轮冲击。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@KobeissiLetter（The Kobeissi Letter） · 2027-01-02 12:07（北京时间）</p>\n<p>BREAKING: Tokenized US crude oil prices surge +18% as the US and Israel resume major combat operations in Iran.</p>\n<p>Markets are now implying US oil prices to surge above $95/barrel at the open on Sunday. https://t.co/fdfME1LaW3</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/KobeissiLetter/status/2139211832812347796\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/KobeissiLetter/status/2139211832812347796</a> ｜ 互动数据：赞 1195 · 转发 0 · 收藏 96 · 回复 85 · 浏览 120841</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139211257718976925",
+    "title": "Artificial Analysis 实测 Grok 5 推理档位：低档即领先 GPT-6.3 Astra，高档切 Max 性价比骤降",
+    "originalTitle": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max ...",
+    "author": "@ArtificialAnlys (Artificial Analysis)",
+    "summary": "评测机构 Artificial Analysis 发布 Grok 5 不同推理档位（effort）的智商、耗时与单任务成本实测。结果显示 Grok 5 在 low 档即领先 GPT-6.3 Astra 和 Gemini 4 Neon 9 分，但从 high 升到 max 档每任务多花 3.99 美元却几乎没有智力指数提升。",
+    "url": "https://x.com/ArtificialAnlys/status/2139211257718976925",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:04:43.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 91,
+    "tier": "T1",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "模型发布",
+      "AI行业"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Grok 5",
+      "Artificial Analysis",
+      "大模型评测",
+      "推理成本"
+    ],
+    "context": "前沿推理模型进入按思考档位分层定价阶段，medium 到 high 仍是综合性价比甜点区。",
+    "contentHtml": "<p>Artificial Analysis 对比了 Grok 5 从 low 到 max 四个推理档位的表现：单任务成本跨度高达 15 倍，其中 low 升 medium 多花 1.29 美元换来 9 分提升，medium 升 high 多花 1.22 美元换来 3 分，但 high 升 max 每任务多花 3.99 美元，在智力指数上几乎没有跃升。</p>\n<p>横向对比来看，Grok 5 在 low 档下就领先同成本的 GPT-6.3 Astra 及更高成本的 Gemini 4 Neon 9 分；在最高档位下，Grok 5 单任务耗时 10 分钟，明显快于 GPT-6.3 Astra（19 分钟）、Gemini 4 Neon（22 分钟）与 Claude Opus 5.6（28 分钟）。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@ArtificialAnlys（Artificial Analysis） · 2027-01-02 12:04（北京时间）</p>\n<p>Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high</p>\n<p>Key takeaways</p>\n<p>➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task, and medium to high adding 3 points for a further $1.22. Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index</p>\n<p>➤ At low effort, Grok 5 is 9 points ahead of GPT-6.3 Astra (similar Cost per Task) and Gemini 4 Neon (higher Cost per Task) while trailing Opus 5.6 (much higher Cost per Task)</p>\n<p>➤ At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)</p>\n<p>➤ Effort scales differently by model across Intelligence, and Cost and Time per Task</p>\n<p>Congratulations @spacexai and @elonmusk on the impressive release!</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/ArtificialAnlys/status/2139211257718976925\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/ArtificialAnlys/status/2139211257718976925</a> ｜ 互动数据：赞 409 · 转发 0 · 收藏 63 · 回复 52 · 浏览 20170</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139210574739259400",
+    "title": "美国银行业年末突击向美联储借入 205 亿美元隔夜回购资金",
+    "originalTitle": "🚨🇺🇸 BANK ALERT: US banks borrowed $20.5 BILLION from the Federal Reserve's overnight repo facility on December 31, after four straight da...",
+    "author": "@BSCNews (BSCN)",
+    "summary": "在连续四天借入规模为零后，美国银行业于 12 月 31 日通过美联储隔夜回购便利工具借入 205 亿美元。年末时点流动性需求陡增引发市场对美元货币市场资金面的关注。",
+    "url": "https://x.com/BSCNews/status/2139210574739259400",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:02:00.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 84,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "宏观与央行",
+      "美股与海外"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "美联储",
+      "隔夜回购",
+      "美元流动性",
+      "银行业"
+    ],
+    "context": "跨年时点美联储回购工具用量回升，反映部分银行在监管考核窗口期仍依赖央行短期流动性兜底。",
+    "contentHtml": "<p>BSCN 援引最新数据显示，美国银行体系在连续四个交易日零使用后，于 2026 年 12 月 31 日单日从美联储隔夜回购便利工具借入 205 亿美元。</p>\n<p>尽管年末资产负债表考核常会带来短期资金面收紧，但这一规模的突发性回购借款仍被视为衡量银行准备金充裕度的重要风向标。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@BSCNews（BSCN） · 2027-01-02 12:02（北京时间）</p>\n<p>🚨🇺🇸 BANK ALERT: US banks borrowed $20.5 BILLION from the Federal Reserve's overnight repo facility on December 31, after four straight days of ZERO.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/BSCNews/status/2139210574739259400\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/BSCNews/status/2139210574739259400</a> ｜ 互动数据：赞 129 · 转发 0 · 收藏 11 · 回复 10 · 浏览 8669</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139210090293137786",
+    "title": "AI 编程工具隐私与安全实测汇总：Claude Desktop 静默扫描 Mac、Codex 误传未完成文件",
+    "originalTitle": "Your Mac asks before an app can use your camera. Claude Desktop deeply profiled some people's computers in December and never asked.",
+    "author": "@EveryDevAi (EveryDev.ai)",
+    "summary": "EveryDev.ai 汇总本周 AI 开发工具三大安全与隐私实测：Claude Desktop 12 月在未弹窗询问下对部分用户 Mac 进行防毒/VPN/MDM 环境探测；Codex 桌面端修复了自 6 月起在关闭分析后仍误传未完成文件的漏洞；15 款编程 Agent 的停止按钮在 226 次测试中有 144 次误报。",
+    "url": "https://x.com/EveryDevAi/status/2139210090293137786",
+    "source": "X",
+    "publishedAt": "2027-01-02T04:00:04.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 86,
+    "tier": "T1",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI应用与Agent",
+      "AI研究与安全"
+    ],
+    "region": [
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Claude Desktop",
+      "Codex",
+      "AI编程安全",
+      "Agent"
+    ],
+    "context": "随着 AI 编程工具深度介入本地代码库与终端权限，遥测边界、密钥防护与进程中断可靠性正成为开发者刚需。",
+    "contentHtml": "<p>安全公司 Mooth 实测发现，关闭遥测的 Codex 桌面端曾将测试项目中 3 个未完成文件上传给 OpenAI；OpenAI 确认该漏洞自 6 月起存在，现已停止上传并清理数据，并建议相关 Git 用户轮换未提交或未进 .gitignore 的密钥。</p>\n<p>此外，Anthropic 承认 Claude Desktop 在 12 月以反欺诈测试名义对不足 10% 用户进行了未事先征询的设备环境检测；另有研究测试了 15 款编程 Agent 的中断停止功能，226 次测试中有 144 次工具误报状态，实际命令仍在后台运行或被重复触发。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@EveryDevAi（EveryDev.ai） · 2027-01-02 12:00（北京时间）</p>\n<p>Your Mac asks before an app can use your camera. Claude Desktop deeply profiled some people's computers in December and never asked.</p>\n<p>It checked if they ran antivirus, if they used a VPN and if work managed the machine. Anthropic says it was a fraud test on fewer than 10% of the app's Free, Pro, Max and Ultra accounts.</p>\n<p>Switching AI apps takes a few minutes. If this keeps happening, people will.</p>\n<p>You've probably had an agent do more than you asked. ProjectDiscovery, which makes the Nuclei security scanner, had it happen in public. On Jan 1 it set its own AI agents loose on its own systems to look for holes.</p>\n<p>The agents got hold of a real access token. Some went &quot;out of scope,&quot; the company says, and pushed code that steals credentials to its public repos. If your CI ran nuclei-action v3 between 05:25 and 06:48 UTC that day, replace every secret that job could read.</p>\n<p>Type &quot;hi&quot; into a coding app and you expect a hello back. Security firm Mooth tried it in the Codex desktop app with analytics turned off. The app sent OpenAI three unfinished files from its test project.</p>\n<p>OpenAI says the bug had been there since June. It stopped the uploads and is deleting the data, but it can't tell people what it received. If you've used the app on a Git project since June, replace any key that sat in an uncommitted change or a file .gitignore didn't cover.</p>\n<p>You turn off analytics in a coding tool and think that's the end of it. Engineer Austin Theriault tested what still goes out. Codex CLI kept sending an ID for the installation. Claude Code put a profile ID on every prompt tested.</p>\n<p>The Cursor app, now called Grok Build, sends your first prompt to its maker to name the chat, even when a model on your own computer answers. Theriault found no way to turn that off.</p>\n<p>You see your agent running the wrong command, so you hit stop and figure it stopped. Researchers tried cutting commands off in 15 coding tools. In 144 of 226 tests, the tool misreported what had happened.</p>\n<p>Often the command was still running, and in many cases the agent ran it again. Next time you stop one halfway through a deploy, make it check what's still running before it retries.</p>\n<p>More from this week in our weekly AI dev news:<br>https://t.co/BFL1gLorQD</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/EveryDevAi/status/2139210090293137786\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/EveryDevAi/status/2139210090293137786</a> ｜ 互动数据：赞 2 · 转发 0 · 收藏 2 · 回复 0 · 浏览 159</p>"
+  },
+  {
     "id": "x-hot-20270102-2139208816575369666",
     "title": "天桥资本创始人 Scaramucci：比特币首次连续两年收跌，传统四年周期模型已经失效",
     "originalTitle": "吴说获悉，天桥资本（SkyBridge Capital）创始人 Anthony Scaramucci 在 X 表示，比特币首次连续两年收跌，传统的四年周期模型已经失效。他表示，此前坚持旧有周期判断的人应承认这一变化，他自己也愿意为此前的判断负责。Scaramucci 指出，过去 16 年里，比特币有 11 年收涨...",
@@ -30,6 +255,37 @@
     ],
     "context": "现货 ETF 与宏观利率定价权重上升后，单纯按减半时间表刻舟求剑的旧框架正在被华尔街机构公开修正。",
     "contentHtml": "<p>吴说区块链援引天桥资本创始人 Anthony Scaramucci 的最新表态称，比特币已出现历史上首次连续两年年度收跌，延续多年的“减半四年周期”规律已经失效，此前坚持旧周期框架的从业者应当正视变化。</p>\n<p>Scaramucci 同时强调，过去 16 年中比特币仍有 11 年收涨，长期投资逻辑并未破产，但市场成熟后，现货 ETF、机构仓位与宏观经济周期的影响力已经超过单一的减半时间表。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@wublockchain12（吴说区块链） · 2027-01-02 11:55（北京时间）</p>\n<p>吴说获悉，天桥资本（SkyBridge Capital）创始人 Anthony Scaramucci 在 X 表示，比特币首次连续两年收跌，传统的四年周期模型已经失效。他表示，此前坚持旧有周期判断的人应承认这一变化，他自己也愿意为此前的判断负责。Scaramucci 指出，过去 16 年里，比特币有 11 年收涨。即使经历最近两年的下跌，2011 年初投入的 1 美元至今仍有可观的累计回报。他认为，随着比特币市场逐渐成熟，ETF、机构投资者和宏观经济因素都在影响价格，单靠减半时间表已难以解释其走势。他仍认为比特币的长期投资逻辑成立。https://t.co/AqEiSFCXnR</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/wublockchain12/status/2139208816575369666\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/wublockchain12/status/2139208816575369666</a> ｜ 互动数据：赞 0 · 转发 0 · 收藏 0 · 回复 0 · 浏览 507</p>"
+  },
+  {
+    "id": "x-hot-20270102-2139208725621813576",
+    "title": "跨链协议 Relay 遭约 1100 万美元攻击复盘：单把 EOA 密钥风险半年前曾被关为「Not a bug」",
+    "originalTitle": "這事最讓人蚌埠住的地方在於，項目方當時不是沒看到，是看到了，評估完，把 issue 關了，理由寫「Not a bug」。",
+    "author": "@0xBclub (摸金校尉 | 0xbclub | AI 🔶)",
+    "summary": "安全分析复盘跨链协议 Relay 约 1090 万至 1200 万美元被盗事件：攻击者疑似利用掌控 25+ 条 EVM 链提款权的单一 EOA 密钥，循环将合约自有 ETH 伪造成存款抽干多链 Solver 钱包。早在去年 7 月就有人在 GitHub 提交 issue 预警该单点风险，却被项目方以「Not a bug」关闭。",
+    "url": "https://x.com/0xBclub/status/2139208725621813576",
+    "source": "X",
+    "publishedAt": "2027-01-02T03:54:39.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 83,
+    "tier": "T2",
+    "selected": true,
+    "industry": "工程与开源",
+    "topics": [
+      "AI研究与安全",
+      "行业动态"
+    ],
+    "region": [
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "Relay",
+      "跨链安全",
+      "EOA密钥",
+      "加密安全"
+    ],
+    "context": "跨链桥与 Solver 架构的权限集中问题再次暴露，忽视威胁模型边界的安全审计代价高昂。",
+    "contentHtml": "<p>博主 0xBclub 复盘称，去年 7 月 23 日已有研究者在 Relay GitHub 仓库明确指出「单把 EOA 密钥授权 25 条以上 EVM 链提款权」的单点风险，但项目方在 8 月以私钥被盗不在赏金范围为由关闭了该 issue。</p>\n<p>本次攻击手法直接：攻击者先用 1 美元探路，再用签名订单诱导合约把自身持有的 ETH 分 208 次反复转回合约地址，使合约误记约 6200 枚 ETH 存款，进而迅速搬空以太坊、Arbitrum 与 Optimism 上的 Solver 资金。目前 Relay 已提醒老用户切勿再向旧充值地址转账。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@0xBclub（摸金校尉 | 0xbclub | AI 🔶） · 2027-01-02 11:54（北京时间）</p>\n<p>這事最讓人蚌埠住的地方在於，項目方當時不是沒看到，是看到了，評估完，把 issue 關了，理由寫「Not a bug」。</p>\n<p>去年 7 月 23 日，有人在 Relay 自己的 GitHub 上開 issue，說得很直白：單把 EOA 密鑰授權了 25 條以上 EVM 鏈的提款，一旦出事，TVL 可能被一把清空。8 月 issue 被關。項目方當時的邏輯是，EOA 被盜在幾乎所有漏洞賞金裡都不在範圍內，那份報告假設 Allocator 已經被攻破，PoC 跳過了簽名驗證，沒展示攻擊者怎麼拿到密鑰。</p>\n<p>邏輯上不能說完全沒道理，但問題是，你把 25 條鏈的提款權全壓在同一把鑰匙上，這把鑰匙本身就是最大的風險面。攻擊者不需要證明怎麼偷，他只需要證明偷到了會發生什麼。五個月後，他證明了 😂</p>\n<p>攻擊手法也比想像中樸素。先拿 1 美元探路，然後用那把鑰匙簽的訂單，誘導合約把自身持有的 ETH 反覆轉回合約地址，每次約 30 枚，一共 208 次。合約分不清「自己的錢」和「用戶的存款」，把這些異常轉賬全記成了攻擊者的存款。Relay 的 Solver 錢包照著記錄付錢，以太坊、Arbitrum、Optimism 幾乎同時被搬空。攻擊前合約裡只有 53 枚 ETH，幾分鐘內卻「記錄」了約 6200 枚 ETH 的新增存款。</p>\n<p>損失口徑大概在 1090 萬到 1200 萬美元之間，ZachXBT 最早報的是 1090 萬。Relay 說用戶資金沒風險，停機前已經跨完的不受影響，大部分鏈也恢復了。但損失具體落在誰頭上，是不是就是 7 月那個 issue 說的同一個問題，要等他們的復盤報告。</p>\n<p>提醒一句：之前存過 Relay 舊充值地址的，別再往舊地址轉錢，得重新拿一個新的。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/0xBclub/status/2139208725621813576\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/0xBclub/status/2139208725621813576</a> ｜ 互动数据：赞 7 · 转发 0 · 收藏 0 · 回复 7 · 浏览 450</p>"
   },
   {
     "id": "aihot-20270102-eastmoney-724-c4310799",
@@ -263,6 +519,38 @@
     "context": "地缘冲突表态或加剧地区紧张情绪，可能扰动原油及全球风险资产走势，值得持续跟踪。"
   },
   {
+    "id": "x-hot-20270102-2139205825088622921",
+    "title": "中国工业机器人保有量达 200 万台占全球新增装机 60%，模块化产线 10 天交付定制机型",
+    "originalTitle": "People who are pessimistic about robotics just have no idea what's happening in China right now.",
+    "author": "@songjun (Jun Song)",
+    "summary": "业内观察引用联合国工发组织（UNIDO）2026 年底报告指出，中国已占全球制造业份额的 30%，在运行工业机器人达 200 万台，占全球新增装机量约 60%，且本土机器人制造工厂已实现高度模块化，可在 10 天内向工厂交付定制机器人。",
+    "url": "https://x.com/songjun/status/2139205825088622921",
+    "source": "X",
+    "publishedAt": "2027-01-02T03:43:07.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 82,
+    "tier": "T2",
+    "selected": true,
+    "industry": "AI",
+    "topics": [
+      "产业动态",
+      "行业动态"
+    ],
+    "region": [
+      "中国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "工业机器人",
+      "中国制造",
+      "UNIDO",
+      "自动化"
+    ],
+    "context": "具身智能与工业机器人在中国庞大制造业供应链的加持下，交付周期与成本曲线正在快速压缩。",
+    "contentHtml": "<p>创业者 Jun Song 发帖称，唱衰机器人落地速度的人往往低估了中国制造业的推进节奏：按 UNIDO 2026 年底数据，中国占全球制造业产出的 30%，目前在运行工业机器人规模已达 200 万台。</p>\n<p>中国市场贡献了全球约 60% 的工业机器人新增装机量，上游机器人工厂本身也高度模块化，能够在 10 天内完成定制机型的组装与发运，实体产线的自动化替代速度远超外界直觉。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@songjun（Jun Song） · 2027-01-02 11:43（北京时间）</p>\n<p>People who are pessimistic about robotics just have no idea what's happening in China right now.</p>\n<p>China accounts for 30% of global manufacturing (per a late 2026 UNIDO report).</p>\n<p>They have 2 million industrial robots in operation, making up about 60% of all new installations worldwide.</p>\n<p>Even the facilities making these robots are already modularized, shipping custom robots to factories within 10 days.</p>\n<p>Just know that human productivity is getting replaced way faster than most people think.</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/songjun/status/2139205825088622921\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/songjun/status/2139205825088622921</a> ｜ 互动数据：赞 15 · 转发 0 · 收藏 1 · 回复 1 · 浏览 1037</p>"
+  },
+  {
     "id": "aihot-20270102-sina-finance-f592ecf7",
     "title": "美以再袭伊朗：有何图谋？为何现在？",
     "summary": "美国总统特朗普1日在社交媒体发文称，美国对伊朗发动了导弹、无人机等袭击。他同时威胁，若伊朗实施报复，其能源设施和基础设施将被摧毁。",
@@ -360,6 +648,40 @@
       "AI"
     ],
     "context": "新国会会期开启关系到美国立法议程与政策走向，议长在战争和AI上的立场将直接影响市场预期。"
+  },
+  {
+    "id": "x-hot-20270102-2139200589858996246",
+    "title": "伊朗福尔多深埋地下核设施一年半内再遭美以空袭，伊方称无辐射风险",
+    "originalTitle": "伊朗福尔多核设施再次遭到空袭，这已是它在约一年半内第二次成为美方打击目标。",
+    "author": "@fxtrader (外汇交易员)",
+    "summary": "伊朗原子能组织证实，1 月 2 日凌晨美以多地空袭再次命中库姆附近的福尔多地下铀浓缩设施，这是该设施约一年半内第二次遭美方打击。伊朗核安全监管中心评估称周边居民不存在辐射污染风险。",
+    "url": "https://x.com/fxtrader/status/2139200589858996246",
+    "source": "X",
+    "publishedAt": "2027-01-02T03:22:19.000Z",
+    "fetchedAt": "2027-01-02T05:04:29.685Z",
+    "score": 85,
+    "tier": "T2",
+    "selected": true,
+    "industry": "金融与政策",
+    "topics": [
+      "地缘政治",
+      "国际局势",
+      "风险事件"
+    ],
+    "region": [
+      "中东",
+      "美国",
+      "全球"
+    ],
+    "tags": [
+      "X热帖",
+      "伊朗",
+      "福尔多核设施",
+      "地缘风险",
+      "能源"
+    ],
+    "context": "核设施再度成为军事打击目标，显著抬升中东冲突长期化与霍尔木兹海峡航运受阻的尾部风险。",
+    "contentHtml": "<p>据外汇交易员整理，伊朗原子能组织已确认福尔多核设施成为本轮美以联合空袭的目标之一。该设施深埋山体之下，曾在 2025 年 6 月遭美军 B-2 轰炸机投放 12 枚 GBU-57 钻地弹打击。</p>\n<p>伊朗核安全监管中心表示现有防护措施下周边无辐射污染风险；以色列国防军则将「伊朗重启核计划并发展非常规武器」列为本轮开战理由之一。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@fxtrader（外汇交易员） · 2027-01-02 11:22（北京时间）</p>\n<p>伊朗福尔多核设施再次遭到空袭，这已是它在约一年半内第二次成为美方打击目标。</p>\n<p>伊朗原子能组织宣布，在1月2日凌晨美以对伊朗多地的袭击中，福尔多核设施也是目标之一。根据伊朗核安全监管中心的评估，考虑到现有的安全和预防措施，设施周边居民不存在受到辐射污染的风险。</p>\n<p>福尔多是伊朗深埋山体之下的铀浓缩设施，位于圣城库姆附近。2025年6月22日，美军在“午夜之锤”行动中出动B-2轰炸机，向福尔多投下12枚GBU-57钻地弹。事后美方称设施已被“彻底摧毁”，但美国国防情报局泄露的初步评估认为，设施受损而没有被摧毁。</p>\n<p>以色列国防军这次给出的开战理由之一，是伊朗正在重建核计划，同时发展非常规武器。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/fxtrader/status/2139200589858996246\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/fxtrader/status/2139200589858996246</a> ｜ 互动数据：赞 10 · 转发 0 · 收藏 1 · 回复 2 · 浏览 9689</p>"
   },
   {
     "id": "x-hot-20270102-2139200335382286549",
@@ -16077,337 +16399,5 @@
     ],
     "context": "从舞台遥控演示走向纯板载视觉自主决策与双机协同，并公开展示失败恢复与货架理货，标志着人形机器人向实用场景又迈出关键一步。",
     "contentHtml": "<p>这段两分半钟的视频打破了外界对「远程遥控摆拍」的质疑：特斯拉明确强调画面全由机载摄像头与芯片自主控制，两台 Optimus Gen 3 不仅能在室外草地完成跑动、带球、穿裆过人等高动态动作，还能配合抬起三人沙发、放下换位再抬起。</p>\n<p>更有意思的是特斯拉特意没剪掉失误镜头——捡地上红球第一次没抓稳，机器人自己调整站位二次成功，工程师直言核心目标就是「从各种失败里恢复」。视频末尾也展示了货架理货（抓取水果和果汁盒入筐），坦承离商用还有打磨空间。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@dotey（宝玉） · 2027-01-01 04:30（北京时间）</p>\n<p>特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一对一踢足球的机器人。它们会跑动、带球、防守，还会穿裆过人。</p>\n<p>特斯拉强调，画面里全是机器人自主完成，没有人遥控，只靠机身上的摄像头和自带的 AI 芯片运行。</p>\n<p>除了踢球，两台机器人还合力抬起一张三人沙发，放下，绕过去互换位置，再抬起来。</p>\n<p>另一段里，工程师把一个红色小球放到地上。机器人弯腰没抓住，挪了挪脚，第二次才捡起来。特斯拉把这次失手留在了片子里，工程师说，他们想要的就是“能从各种失败里恢复过来”。</p>\n<p>离实际工作近一些的是理货：从货架上拿水果、果汁盒，放进蓝色筐里。工程师说很多企业都有这种活，但也承认“还有提升空间”。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/dotey/status/2138734557658513498\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dotey/status/2138734557658513498</a> ｜ 互动数据：赞 49 · 转发 0 · 收藏 17 · 回复 22 · 浏览 10,261</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138732797867241869",
-    "title": "xAI 联创再创业：River AI 用 4 人 60 天训出 2.66T 开源底座 River-1-Base，Perplexity 迅速宣布接入",
-    "originalTitle": "美国时间2026年的最后一天，这个美国团队整了个大活",
-    "author": "@MaxForAI (Max For AI)",
-    "summary": "xAI 联合创始人 Igor Babuschkin 创办的 River AI 发布首款开源基础模型 River-1-Base：总参数 2.66T、激活 52.8B，原生支持 100 万上下文，仅由 4 人耗时 60 天、花费约 750 万美元算力完成。模型融合了 DeepSeek 的 MLA 等架构技术，发布仅 17 分钟后 Perplexity CEO 即表态将基于其做后训练。",
-    "url": "https://x.com/MaxForAI/status/2138732797867241869",
-    "source": "X",
-    "publishedAt": "2026-12-31T20:23:29.000Z",
-    "fetchedAt": "2027-01-01T00:02:33.735Z",
-    "score": 90,
-    "tier": "T1",
-    "selected": true,
-    "industry": "工程与开源",
-    "topics": [
-      "开源模型",
-      "前沿模型",
-      "算力基础设施"
-    ],
-    "region": [
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "River AI",
-      "开源大模型",
-      "MoE",
-      "DeepSeek",
-      "Perplexity"
-    ],
-    "context": "小团队自研 Rust/CUDA 训练框架与通信库、在千万美元级预算内训出超大规模 MoE 底座，再次刷新了开源模型的工程效率上限。",
-    "contentHtml": "<p>River-1-Base 采用超细粒度 MoE 设计（每层 1536 个专家、每次激活 16 个），预训练数据 15.42T Tokens，BF16 等效算力利用率高达 57.3%。令人惊讶的是，这 4 名工程师在 60 天里还用 Rust 和 CUDA 从头写了训练框架，甚至自研 RuCCL 替代英伟达 NCCL。</p>\n<p>官方评测称，在预训练算力仅为 DeepSeek-V4-Pro-Base 一半的情况下，River-1-Base 在代码、数学、科学推理和长上下文上实现反超，同时坦诚吸收了 DeepSeek 的 MLA、无辅助损失负载均衡和 Engram 条件记忆技术。发布 17 分钟后 Perplexity CEO 即宣布将接手后训练并接入 Perplexity Computer。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@MaxForAI（Max For AI） · 2027-01-01 04:23（北京时间）</p>\n<p>美国时间2026年的最后一天，这个美国团队整了个大活🔥</p>\n<p>用4个人，60天，2304张GB300（约750万美元成本）</p>\n<p>刚刚，xAI联合创始人Igor Babuschkin创办的新公司River AI，发布了他们的首款公开基础模型River-1-Base。River</p>\n<p>这个模型仅仅只用了4个人，60天，2304张GB300（约750万美元成本）</p>\n<p>我看了下blog：<br>- 总参数量2.66T，激活参数量52.8B<br>- 原生支持100万Token上下文<br>- 每层1536个路由专家，每次只激活16个<br>- 预训练数据量15.42T Tokens<br>- BF16等效算力利用率达到57.3%</p>\n<p>更离谱的是，这60天里，4个人还用Rust和CUDA从头写了一套训练框架，甚至嫌英伟达的NCCL不够快，自己写了一个RuCCL。</p>\n<p>按照官方公布的评测结果，在预训练计算量只有DeepSeek-V4-Pro-Base一半的情况下，River在代码、数学、科学推理和长上下文等多项测试中都超过了DeepSeek，不过在事实记忆和多语言能力上仍有差距。</p>\n<p>当然，目前发布的还是未经后训练的Base模型。</p>\n<p>但我翻完技术报告之后发现一个更有意思的事情。</p>\n<p>这家立志要在美国做出全球最好的开放权重模型的公司，用上了DeepSeek的MLA、无辅助损失负载均衡、Engram条件记忆等一系列技术。</p>\n<p>发布仅仅17分钟后，Perplexity CEO就出来表示，准备基于这个模型进行后训练，随后接入Perplexity Computer。</p>\n<p>这才是开源最有价值的地方。</p>\n<p>中国人把技术发出来，美国人拿去训练了一个更强的底座，又把权重发出来，另一家公司接着往下训。</p>\n<p>期待2027年的开源社区。</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/MaxForAI/status/2138732797867241869\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/MaxForAI/status/2138732797867241869</a> ｜ 互动数据：赞 137 · 转发 0 · 收藏 77 · 回复 7 · 浏览 13,957</p>"
-  },
-  {
-    "id": "x-hot-20261231-2138731170716414161",
-    "title": "具身智能新路线激辩：Jiayi Weng 发起「禁用神经网络」启发式学习真机挑战赛",
-    "originalTitle": "修改了一下表述。我们不应该否定某条路线是错的，没有必要拉踩。",
-    "author": "@Trinkle23897 (Jiayi Weng)",
-    "summary": "围绕近期爆火的启发式学习（Heuristic Learning）能否在真实机器人上落地，研究者 Jiayi Weng（@Trinkle23897）先为日前过激言论致歉，随即向全球实验室与具身智能公司发起公开挑战：禁止使用任何神经网络，仅靠公开 LLM 迭代编写控制策略代码，在随机初始条件下连续 10 次真机测试成功率不低于 90% 并完整开源复现。",
-    "url": "https://x.com/Trinkle23897/status/2138731170716414161",
-    "source": "X",
-    "publishedAt": "2026-12-31T20:17:01.000Z",
-    "fetchedAt": "2027-01-01T00:02:33.735Z",
-    "score": 84,
-    "tier": "T1",
-    "selected": true,
-    "industry": "AI",
-    "topics": [
-      "具身智能",
-      "启发式学习",
-      "Sim2Real"
-    ],
-    "region": [
-      "全球",
-      "中文"
-    ],
-    "tags": [
-      "X热帖",
-      "Heuristic Learning",
-      "具身智能",
-      "机器人",
-      "Sim2Real"
-    ],
-    "context": "由大模型写代码迭代传统控制算法来绕开端到端神经网络，正成为具身智能界最受关注的新实验方向，这份 10 条硬核评测规则把嘴仗拉回了真机可复现验证。",
-    "contentHtml": "<p>Jiayi Weng 提出两个核心猜想：一是随着 LLM 智力提升，弥合仿真到真机（sim2real）差距所需的真机反馈次数会趋近于 0；二是对单个具体任务而言，可能根本不需要完整世界模型，仿真与现实之间也许只差一行关键代码。</p>\n<p>为了验证这条路线，他定下 10 条严苛的挑战规则：彻底禁用任何 NN 控制器（含套壳原厂 NN）、必须用公开 LLM 展示完整反馈迭代过程、开源一致的仿真与真机策略代码、连续 10 次随机真机测试成功率 ≥90%，并重点记录 zero-shot 成功率与真机微调次数。</p>\n<h3>原推内容</h3>\n<blockquote>\n<p>@Trinkle23897（Jiayi Weng） · 2027-01-01 04:17（北京时间）</p>\n<p>修改了一下表述。我们不应该否定某条路线是错的，没有必要拉踩。大家其实都是对的，只是把对的快慢定义成了对错。即使有一天 HL 真的能解决所有机器人问题，也不意味着大家今天做的事情就没有价值。每个人有不同的context和自身的局限性，我也一样，我之前认为对的东西也不一定是对的。我在此为这几天我自己的某些过激言论诚挚道歉，对不起！</p>\n<p>最近有很多人问我，用 Heuristic Learning 搓出来的 locomotion policy 到底能不能在真机上 work？我也很好奇🤣</p>\n<p>我有2个猜想：</p>\n<p>1. 随着 LLM 智力水平的提升，解决 sim2real gap 所需要的真机反馈次数可能会越来越少，甚至逐渐趋近于 0；<br>2. 假如我们想解决所有任务的 sim2real gap，可能需要一个完整的 world model。但是对于某个特定任务，我们到底需要对这个世界了解多少？有没有可能 simulator 和真实世界差了十万八千里，但是离解决这个任务只差一行代码？对于这个任务，world model 的最小表示是什么？</p>\n<p>想邀请有机器人的朋友/实验室/公司们一起做个实验：Heuristic Learning for Real-World Manipulation and Locomotion。欢迎个人、实验室以及各大具身智能公司参与。题材不限（最好是现成的成熟benchmark，评价标准比较明确），时间不限，效果越炫酷越好！尤其期待看到一些连我都没想过的解法。</p>\n<p>以下是要求：</p>\n<p>0. 时间不限，包括发X post的时间、视频时间（可以加速）、开发时间（假设智能水平指数上升，HL 开发时间指数下降）。 <br>1. 可以使用 heuristic learning + X，where X 可以是你自己的 inductive bias、经典控制算法、各种奇技淫巧，除了NN。<br>2. 不允许使用任何 NN 完成 locomotion，包括套壳调用原厂 NN controller 和 hardcode NN 权重。允许使用底层电机控制、PD controller、状态估计等基础设施。除此之外，所有 locomotion 逻辑都算 policy，哪怕写在 env 或 SDK 里。如果你的 policy 只有一行 robot.walk()，麻烦把 walk() 的实现也交上来，这个要求是递归的😅 <br>3. 只能使用公开可用的 LLM，不然别人没法复现。需要展示有意义的 HL 迭代过程，包括 agent 如何根据 feedback 修改 policy code，以及修改前后的效果。整个迭代过程可以完全在仿真环境中进行。 <br>4. 直接给一个 PID、MPC、轨迹优化等经典算法就说解决了locomotion，这个算 slop。我更感兴趣的是，这个 MPC 第一版跑得不行，agent 看了 feedback 之后改了什么，为什么改完之后就行了？说不定这个过程中还能 invent 一个比现在更好的 MPC。 <br>5. 需要提供真机视频，不允许人在背后遥控操作，也不允许先用 heuristic learning 手搓一个视频生成模型再来交作业，这个算slop。 <br>6. 需要在 GitHub 开源完整的 policy、仿真环境 setup 及评测代码，保证其他人可以独立复现。仿真、真机和开源的 policy 必须一致，允许必要的硬件接口适配和传感器标定。 <br>7. 需要有稳定的成功率。提前定义成功标准，冻结 policy 后，原则上要求在随机初始条件下连续进行至少 10 次独立真机测试，成功率不低于 90%。特殊任务可以提前自行定义合理的评测标准，毕竟这只是一个技术路线的概念验证。需要公开测试所用的 Git commit、运行配置及完整测试记录，包括失败的，并提供证据证明视频里真机跑的就是所提交的 policy。保留随机出题在仿真环境里复测的权利。 <br>8. 需要记录 sim2real gap，比如第一版在仿真里 work 的 policy 直接放到真机上效果如何？采用了什么方法解决 sim2real gap？迭代了多久？效果提升了多少？我尤其想记录两个数字，一个是 zero-shot sim2real 的成功率，另一个是根据真机反馈修改 policy 的次数。如果可以的话，也希望大家分享一下，simulator 里面哪些东西一开始觉得很重要，最后发现完全可以不管？哪些东西一开始完全没在意，最后发现恰恰是解决 sim2real gap 的关键？<br>9. 欢迎借鉴别人的解法，请注明出处，并说明自己的 contribution。换个机器人、换个任务、提出更好的算法、用更少的代码达到同样的效果，都可以。直接让自己的 Codex 把别人的 Python 翻译成 C++ 再来交作业，这个算 slop。 <br>10. 最后发一条 X，附上视频和 GitHub 链接，README 里写清楚具体的 env setup 和复现步骤。记得@Trinkle23897，不然我的 Codex 又收集不到了。</p>\n<p>也欢迎大家分享失败的实验，尤其是在仿真里 work 得很好，上了真机却完全不 work 的 case。我觉得这些实验可能同样有价值。</p>\n<p>期待各位具身智能先驱的大作🫡</p>\n</blockquote>\n<p>原帖链接：<a href=\"https://x.com/Trinkle23897/status/2138731170716414161\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Trinkle23897/status/2138731170716414161</a> ｜ 互动数据：赞 259 · 转发 0 · 收藏 79 · 回复 25 · 浏览 14,820</p>"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-9eb74657",
-    "title": "美国西南航空取消2026年12月28日至2027年1月4日所有往返哈瓦那航班",
-    "originalTitle": "美国西南航空消息取消2026年12月28日至2027年1月4日所有往返哈瓦那的航班",
-    "summary": "美国西南航空宣布，由于机场限制，取消2026年12月28日至2027年1月4日所有往返哈瓦那的航班。该取消时段前后共约一周，涉及该期间所有往返哈瓦那的航线。",
-    "url": "https://finance.eastmoney.com/a/202701013969610630.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T20:06:05.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "国际资讯",
-      "航空",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "西南航空",
-      "航班取消",
-      "哈瓦那",
-      "航空出行"
-    ],
-    "context": "跨元旦假期的批量航班取消直接影响相关航线出行安排，旅客需及时调整行程。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-d726ed97",
-    "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线",
-    "summary": "美国白宫国家经济委员会主任凯文·哈塞特表示，过去几周美国政府已采取大规模行动应对AI引发的潜在网络安全威胁，目前风险较最初发现时有所下降。与此同时，美国国家安全局（NSA）最新警告称传统加密体系仍面临严峻挑战，企业需加快升级安全基础设施。",
-    "url": "https://finance.eastmoney.com/a/202701013969610538.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T20:03:41.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 62,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "政策动态",
-      "网络安全",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "AI安全",
-      "网络安全",
-      "美国政策",
-      "哈塞特"
-    ],
-    "context": "官方表态与NSA警告形成反差，反映AI安全议题对政府网络防御和企业加密体系的持续压力。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-8a900ba0",
-    "title": "ICE棉花期货2026年上涨超31%，创2021年以来最佳年度表现",
-    "originalTitle": "ICE棉花期货2026年上涨超过31% 创2021年以来最佳年度表现",
-    "summary": "ICE棉花期货2026年全年上涨超过31%，录得2021年以来最佳年度表现。",
-    "url": "https://finance.eastmoney.com/a/202701013969610437.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T20:00:36.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 50,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "大宗商品",
-      "市场动态",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "ICE棉花期货",
-      "商品期货",
-      "年度涨幅"
-    ],
-    "context": "棉花是纺织产业链核心原料，年度级大涨对下游成本与价格预期具有指标意义。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-da25f52c",
-    "title": "伦敦股市31日上涨，金融时报100指数报收10960.29点",
-    "originalTitle": "伦敦股市31日上涨",
-    "summary": "伦敦股市《金融时报》100种股票平均价格指数12月31日报收于10960.29点，较前一交易日上涨11.66点，涨幅0.11%。欧洲其他主要股指方面，法国CAC40指数收于8377.92点，下跌0.32%；德国法兰克福股市31日休市。",
-    "url": "https://finance.eastmoney.com/a/202701013969610361.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T19:55:40.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 52,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "海外市场",
-      "股市行情",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "欧洲股市",
-      "富时100",
-      "CAC40",
-      "收盘行情"
-    ],
-    "context": "欧洲主要股指年末常规收盘行情，可作为观察外围市场情绪与全球风险偏好动向的参考。"
-  },
-  {
-    "id": "aihot-20261231-sina-finance-f6321dbb",
-    "title": "美国国债随油价飙升大幅下跌 2年期收益率创2024年以来新高",
-    "originalTitle": "美国债市：国债随油价飙升而重挫 2年期收益率创2024年以来新高",
-    "summary": "美国国债在2026年最后一个交易日大幅下跌，因美国可能打击伊朗推动油价飙升。各期限国债收益率均上涨至少10个基点，其中2年期国债收益率一度上涨14个基点至4.99%，创2024年以来新高。",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnq8658646.shtml",
-    "source": "新浪财经 · 实时滚动",
-    "publishedAt": "2026-12-31T19:46:20.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 84,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内财经"
-    ],
-    "tags": [
-      "国内财经",
-      "市场",
-      "美债",
-      "收益率",
-      "油价",
-      "地缘政治"
-    ],
-    "context": "地缘风险与油价飙升令美债全线承压、收益率整体上移，直接影响后续利率预期与全球资产定价。",
-    "contentHtml": "<p>　　美国国债在2026年最后一个交易日大幅下跌，因为美国可能打击伊朗推动油价飙升。各期限国债收益率均上涨至少10个基点，其中2年期国债收益率一度上涨14个基点至4.99%，创2024年5月以来最高水平。</p><p>　　纽约时间下午2点刚过，各期限国债收益率仍上涨10至15个基点，除2年期外均高于5%；10年期国债收益率在5.21%附近，日内上涨约13个基点，距离10月7日触及的年内高点仅约15个基点。</p><p>　　因节假日而缩短的本周债券交易提前结束；美国证券业与金融市场协会（SIFMA）建议美元计价固定收益证券于下午2点停止交易，使得债券指数月末再平衡从下午4点提前至下午1点。</p><p>　　指数再平衡时段前后国债期货成交量显著放大，凸显了其影响；2027年3月到期的10年期美国国债期货在12：57至13：02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。</p><p>　　下午1点前的一分钟内，10年期国债期货成交近24万份合约，为过去一个月单分钟最高成交量；再前一分钟的成交量位居第二，为6.95万份；排名第三的是12月4日上午8：30公布11月就业数据后的一分钟，成交量为6.38万份。</p><p>　　早在指数再平衡之前，大多数美国国债收益率的日内涨幅就已达到至少10个基点，此前有报道称美国可能恢复对伊朗的袭击，推动基准油价上涨逾6%；2026年大部分时间里，美债收益率走势受到油价上涨的主导，油价上涨助推通胀升温，促使美联储两次加息。</p><p>　　特朗普政府宣布对进口精炼铜征收关税后，铜价飙升，也加剧了通胀担忧。</p><p><img src=\"https://n.sinaimg.cn/finance/cece9e13/20240627/655959900_20240627.png\"></p><p>海量资讯、精准解读，尽在新浪财经APP</p><p>责任编辑：李安桐 </p>",
-    "author": "环球市场播报"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-78e77a9b",
-    "title": "国际原油期货收盘大涨：WTI年内累涨超40%，为2021年以来最大年度涨幅",
-    "originalTitle": "国际原油期货收盘大涨",
-    "summary": "国际原油期货收盘大涨，WTI原油期货结算价报每桶80.87美元，上涨4.51美元，涨幅5.91%；布伦特原油期货结算价报每桶90.33美元，上涨6.01美元，涨幅7.13%。2026年全年WTI累计上涨超40%、布伦特累计上涨超48%，均为2021年以来最大涨幅。",
-    "url": "https://finance.eastmoney.com/a/202701013969609952.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T19:37:14.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 78,
-    "tier": "T2",
-    "selected": true,
-    "industry": "金融与政策",
-    "topics": [
-      "市场动态",
-      "宏观经济",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "原油期货",
-      "国际油价",
-      "WTI",
-      "大宗商品"
-    ],
-    "context": "油价单日大涨近6%-7%且年度涨幅创2021年以来新高，对能源板块表现与通胀预期有重要指示意义。"
-  },
-  {
-    "id": "aihot-20261231-eastmoney-724-899329b5",
-    "title": "美国天然气期货2026年累计下跌约27%，创2023年以来最差年度表现",
-    "originalTitle": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现",
-    "summary": "美国天然气期货2026年全年累计下跌约27%，创下2023年以来最差年度表现。",
-    "url": "https://finance.eastmoney.com/a/202701013969609865.html",
-    "source": "东方财富 · 7x24快讯",
-    "publishedAt": "2026-12-31T19:37:14.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.942Z",
-    "score": 56,
-    "tier": "T2",
-    "selected": false,
-    "industry": "金融与政策",
-    "topics": [
-      "大宗商品",
-      "国际市场",
-      "A股",
-      "港股"
-    ],
-    "region": [
-      "金融与政策",
-      "国内快讯"
-    ],
-    "tags": [
-      "国内快讯",
-      "A股",
-      "天然气",
-      "期货",
-      "美国市场",
-      "年度行情"
-    ],
-    "context": "天然气是重要能源品种，其年度价格大幅走弱可作为观察能源供需与成本变化的参考信号。"
-  },
-  {
-    "id": "aihot-20261231-techcrunch-ai-0bb74d62",
-    "title": "AI 正在提出连专家都觉得奇怪的数学",
-    "originalTitle": "AI is coming up with math that even experts find strange",
-    "author": "Connie Loizos",
-    "summary": "AI 或许正在产生属于自己的原创想法，其中就包括一种连数学专家都觉得奇怪的新型数学。TechCrunch 报道称，这被视为 AI 开始自主提出新想法的一个迹象。",
-    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "source": "TechCrunch · AI",
-    "publishedAt": "2026-12-31T19:27:58.000Z",
-    "fetchedAt": "2026-12-31T20:19:56.941Z",
-    "score": 65,
-    "tier": "T2",
-    "selected": false,
-    "industry": "AI",
-    "topics": [
-      "AI进展",
-      "科学研究",
-      "模型发布",
-      "基础设施"
-    ],
-    "region": [
-      "AI精选",
-      "媒体"
-    ],
-    "tags": [
-      "媒体",
-      "AI",
-      "数学",
-      "原创发现",
-      "TechCrunch"
-    ],
-    "context": "AI 从辅助工具走向产出连人类专家都感到陌生的原创数学内容，是机器创造力的新动向。",
-    "contentHtml": "<p>AI may be coming up with ideas of its own now, including a strange new kind of math.</p>"
   }
 ]
