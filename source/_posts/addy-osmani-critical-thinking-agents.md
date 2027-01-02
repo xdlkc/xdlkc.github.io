@@ -11,6 +11,9 @@ tags:
   - 批判性思维
 categories:
   - 翻译
+audio: /uploads/addy-osmani-critical-thinking-agents/audio.mp3
+audio_mode: podcast
+audio_duration: "07:10"
 ---
 
 中文翻译｜原作者 [Addy Osmani](https://x.com/addyosmani)
